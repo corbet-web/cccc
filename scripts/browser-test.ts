@@ -31,7 +31,7 @@ try{
  await evaluate('document.getElementById("tab-modes").click()');assert.equal(await evaluate('document.querySelectorAll("#modalContent tbody tr").length'),5);
  await shot('device-modes');await evaluate('document.getElementById("modalClose").click()');
  await evaluate('for(const id of ["ezcap-401","cloneralliance-uhd-halo","yuan-sc6g0-hdmi"]){const el=document.querySelector(`[data-compare="${id}"]`);el.checked=true;el.dispatchEvent(new Event("change",{bubbles:true}))}document.getElementById("compareOpen").click()');
- assert.equal(await evaluate('document.querySelectorAll(".compare-table thead th").length'),4);await shot('comparison');await evaluate('document.getElementById("modalClose").click()');
+ assert.equal(await evaluate('document.querySelectorAll(".compare-table thead th").length'),4);assert.equal(await evaluate('document.getElementById("modalContent").getAttribute("aria-labelledby")'), 'modalTitle');await shot('comparison');await evaluate('document.getElementById("modalClose").click()');
  await set({category:'hdmi_processor'});assert.equal(await evaluate('document.querySelectorAll("#compareNames .compare-item").length'),3);
  await reset();await dimensions(375,812);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));

@@ -112,11 +112,12 @@ $('results').addEventListener('change',e=>{const input=e.target as HTMLInputElem
 });
 $('compareClear').addEventListener('click',()=>{compared.clear();render()});
 $('compareOpen').addEventListener('click',()=>{
- returnFocus=$('compareOpen');deviceId=null;$('modalTitle').textContent='Compare capture hardware';$('modalTabs').innerHTML='';$('modalContent').innerHTML=comparison([...compared].map(id=>byId.get(id)!));showDialog();
+ returnFocus=$('compareOpen');deviceId=null;$('modalTitle').textContent='Compare capture hardware';$('modalTabs').innerHTML='';$('modalTabs').hidden=true;$('modalContent').setAttribute('role','region');$('modalContent').setAttribute('aria-labelledby','modalTitle');$('modalContent').innerHTML=comparison([...compared].map(id=>byId.get(id)!));showDialog();
 });
 function showDialog(){if(!dialog.open)dialog.showModal();$('modalContent').scrollTop=0;$('modalClose').focus()}
 function openDevice(id:string,save=true){
  const entry=byId.get(id);if(!entry)return;
+ $('modalTabs').hidden=false;$('modalContent').setAttribute('role','tabpanel');
  returnFocus=document.activeElement as HTMLElement;deviceId=id;
  $('modalTitle').textContent=`${entry.device.brand} ${entry.device.model}`;
  const tabs:[string,string,()=>string][]=[['overview','Overview',()=>overview(entry)],['modes',`Capture modes (${entry.modes.length})`,()=>modeTable(entry)],['offers',`Offers (${entry.device.offers.length})`,()=>offerCards(entry)],['evidence','HDCP & chipset',()=>evidence(entry)],['sources',`Sources (${entry.device.sources.length})`,()=>sources(entry)]];
