@@ -1,0 +1,22 @@
+{
+  "name": "@corbet-labs/cptr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A sourced capture-hardware market explorer",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "dev": "node scripts/serve.ts",
+    "verify": "npm run check && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}

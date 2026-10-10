@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "generator": "ccid render v1",
+  "tool_revision": "b6efb8e612fb3bcca806286bf3927dae8ea6167f",
+  "manifest_sha256": "f4f535894cbd70223903364e1f09ccc85d0470ffc94ac6458003b1ad39d2708b",
+  "jobs": {
+    "verify": {
+      "job": "verify",
+      "scheduler": "crow",
+      "checks": [
+        "verify"
+      ],
+      "workflow": "repository-jobs",
+      "command": [
+        "bash",
+        ".ci/run-job.sh"
+      ],
+      "environment": {
+        "CI_JOBS": "2",
+        "CI_TEST_THREADS": "2",
+        "CI_TIMEOUT": "600"
+      }
+    }
+  }
+}

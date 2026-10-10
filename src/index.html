@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore capture hardware, documented video modes, onboard encoding, HDCP evidence and native-currency prices.">
+  <title>cptr · Capture hardware explorer</title>
+  <!-- STYLE -->
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to devices</a>
+  <header class="site-header">
+    <button class="brand" type="button" data-reset aria-label="cptr home"><span class="brand-mark" aria-hidden="true">c</span><span>cptr<span class="brand-subtitle">capture hardware explorer</span></span></button>
+    <nav class="header-links" aria-label="Database resources"><details class="downloads"><summary>Download data ↓</summary><div><a href="devices.json" download>Complete JSON</a><a href="devices.sqlite" download>SQLite database</a><a href="overview.csv" download>Spreadsheet CSV</a><a href="offers.csv" download>Seller offers CSV</a><a href="claims.csv" download>HDCP / chipset CSV</a></div></details><span class="snapshot">Research snapshot <time id="researchDate"></time></span></nav>
+  </header>
+
+  <main class="workspace">
+    <section class="intro" aria-labelledby="pageTitle">
+      <div class="intro-copy"><p class="eyebrow">The capture hardware market, in detail</p><h1 id="pageTitle">Compare capture hardware.</h1><p class="intro-description">Explore devices, recording modes and prices. Capture and passthrough are separate; unknown specifications remain available.</p><div id="stats" class="stats" aria-label="Database statistics"></div></div>
+      <div class="search-area"><label for="search">Search the market</label><div class="search-box"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Brand, model, chipset or seller…" autocomplete="off" spellcheck="false"></div><p class="search-hint">A product name, a chip number, or a detail worth investigating.</p></div>
+    </section>
+
+    <section class="quick-views" aria-labelledby="quickTitle"><div class="section-title"><h2 id="quickTitle">Start exploring</h2><span class="muted small">Then refine your view</span></div><div id="presets" class="preset-list"></div></section>
+
+    <div class="research-layout">
+      <aside id="filterPanel" class="filter-panel" aria-labelledby="filtersTitle">
+        <div class="filter-heading"><h2 id="filtersTitle">Refine the view</h2><button id="reset" class="text-button" type="button">Reset all</button></div>
+        <form id="filterForm" aria-label="Device filters"></form>
+        <p class="filter-footnote">Specifications are published claims. Open a device to inspect its modes, conditions and sources.</p>
+      </aside>
+
+      <section class="results-panel" aria-labelledby="resultsTitle">
+        <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">Devices &amp; leads</h2><p id="resultCount" aria-live="polite" aria-atomic="true"></p></div><div class="result-actions"><button id="toggleFilters" class="button mobile-filter-toggle" type="button" aria-controls="filterPanel" aria-expanded="false"><span aria-hidden="true">☷</span> Filters</button><label class="sort-control" for="sort"><span>Sort</span><select id="sort"><option value="name">Name</option><option value="capture">Capture rate</option><option value="loop">Passthrough rate</option><option value="encoding">Onboard encoding</option><option value="price" disabled>Price · choose currency</option></select></label><button id="export" class="button export-button" type="button">Export view <span aria-hidden="true">↓</span></button></div></div>
+        <div id="chips" class="active-filters" aria-label="Active filters"></div>
+        <div id="results" tabindex="-1"></div>
+        <div id="empty" class="empty-state" hidden><span class="empty-icon" aria-hidden="true">⌕</span><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset>Clear filters</button></div>
+        <p class="results-footnote">Prices retain their original currencies. Shipping, tax, revisions and availability may vary.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><span class="footer-brand">cptr</span><p>A source-backed market record. Keep promising devices and unanswered questions in view.</p><a href="devices.json" download>Research data ↓</a></footer>
+
+  <div id="compareBar" class="compare-bar" hidden aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names"></div></div><div class="compare-actions"><button id="compareClear" class="text-button" type="button">Clear</button><button id="compareOpen" class="button button-primary" type="button">Compare devices <span aria-hidden="true">→</span></button></div></div>
+
+  <dialog id="detailDialog" aria-labelledby="modalTitle"><div class="dialog-head"><div><p class="eyebrow">Capture hardware explorer</p><h2 id="modalTitle"></h2></div><button id="modalClose" class="close-button" type="button" aria-label="Close device details">×</button></div><div id="modalTabs" class="dialog-tabs" role="tablist" aria-label="Device information"></div><div id="modalContent" class="dialog-content"></div></dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite" aria-atomic="true"></div>
+  <!-- DATA -->
+  <!-- APP -->
+</body>
+</html>

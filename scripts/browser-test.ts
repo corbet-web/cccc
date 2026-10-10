@@ -1,0 +1,57 @@
+import {mkdir,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const endpoint=process.env.CPTR_CDP??'http://127.0.0.1:9336';
+const pageURL=process.env.CPTR_PREVIEW??'file:///tmp/cptr-preview-20261010/index.html';
+const target=await (await fetch(endpoint+'/json/new?'+encodeURIComponent(pageURL),{method:'PUT'})).json();
+const ws=new WebSocket(target.webSocketDebuggerUrl.replace('127.0.0.1:9335',new URL(endpoint).host));
+await new Promise<void>((resolve,reject)=>{ws.onopen=()=>resolve();ws.onerror=reject});
+let seq=0;const pending=new Map<number,{resolve:(r:any)=>void;reject:(r:any)=>void;timer:ReturnType<typeof setTimeout>}>();
+const errors:unknown[]=[];
+ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
+const call=(method:string,params:Record<string,unknown>={})=>new Promise<any>((resolve,reject)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(new Error(`CDP timeout ${method}`))},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
+const evaluate=async(expression:string)=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value};
+async function dimensions(width:number,height:number){await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<700});await evaluate('new Promise(r=>setTimeout(r,150))')}
+async function shot(name:string){const r=await call('Page.captureScreenshot',{format:'png'});await writeFile(`.qa/${name}.png`,Buffer.from(r.data,'base64'))}
+const set=async(values:Record<string,string|boolean>)=>evaluate(`(()=>{const form=document.getElementById('filterForm');for(const [k,v] of Object.entries(${JSON.stringify(values)})){const el=form.elements.namedItem(k);if(el.type==='checkbox')el.checked=v;else el.value=v}form.dispatchEvent(new Event('change',{bubbles:true}));return [...document.querySelectorAll('#results tr[data-id]')].map(x=>x.dataset.id)})()`);
+const reset=()=>evaluate("document.getElementById('reset').click()");
+try{
+ await mkdir('.qa',{recursive:true});await call('Runtime.enable');await call('Page.enable');await call('Page.bringToFront');
+ await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.title.includes("cptr")&&document.querySelector("#results tr[data-id]")?resolve(true):++n>200?reject(new Error("Load timeout")):setTimeout(check,50);check()})');
+ await dimensions(1440,1000);
+ assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
+ assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
+ await shot('desktop');
+ assert((await set({resolution:'2160',fps:'120',format:'mjpeg'})).includes('ezcap-401'));
+ assert(!(await set({format:'raw'})).includes('ezcap-401'));
+ await reset();assert((await set({resolution:'2160',fps:'60',format:'h265',path:'local'})).includes('cloneralliance-uhd-halo'));
+ assert(!(await set({path:'usb'})).includes('cloneralliance-uhd-halo'));assert((await set({path:'usb'})).includes('yuan-sc6g0-hdmi'));
+ await shot('encoded-usb');await reset();
+ await evaluate('document.querySelector("[data-device=\\"ezcap-401\\"]").click()');
+ assert(await evaluate('document.getElementById("detailDialog").open'));
+ await evaluate('document.getElementById("tab-modes").click()');assert.equal(await evaluate('document.querySelectorAll("#modalContent tbody tr").length'),5);
+ await shot('device-modes');await evaluate('document.getElementById("modalClose").click()');
+ await evaluate('for(const id of ["ezcap-401","cloneralliance-uhd-halo","yuan-sc6g0-hdmi"]){const el=document.querySelector(`[data-compare="${id}"]`);el.checked=true;el.dispatchEvent(new Event("change",{bubbles:true}))}document.getElementById("compareOpen").click()');
+ assert.equal(await evaluate('document.querySelectorAll(".compare-table thead th").length'),4);await shot('comparison');await evaluate('document.getElementById("modalClose").click()');
+ await set({category:'hdmi_processor'});assert.equal(await evaluate('document.querySelectorAll("#compareNames .compare-item").length'),3);
+ await reset();await dimensions(375,812);
+ assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
+ await shot('mobile');await evaluate('document.getElementById("toggleFilters").click()');assert(await evaluate('getComputedStyle(document.getElementById("filterPanel")).display!=="none"'));
+ assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));await shot('mobile-filters');
+ await evaluate('document.getElementById("toggleFilters").click();document.querySelector("[data-device=\\"ezcap-401\\"]").click()');
+ assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));await shot('mobile-detail');
+ await evaluate('document.getElementById("modalClose").click()');
+ await dimensions(320,740);assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
+ await reset();await set({resolution:'2160',fps:'120'});
+ const savedHash=await evaluate('location.hash');await evaluate('document.querySelector(".skip-link").click()');assert.equal(await evaluate('location.hash'),savedHash);
+ await evaluate('document.querySelector("[data-device=\\"ezcap-401\\"]").click()');
+ assert((await evaluate('location.hash')).includes('device=ezcap-401'));await call('Page.reload');
+ await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.querySelector("#detailDialog")?.open?resolve(true):++n>100?reject(new Error("Deep link reload failed")):setTimeout(check,50);check()})');
+ assert((await evaluate('location.hash')).includes('device=ezcap-401'));await evaluate('document.getElementById("modalClose").click()');
+ await reset();await set({currency:'USD',maxPrice:'40'});assert(await evaluate('!document.getElementById("f-maxPrice").disabled'));
+ await evaluate('document.getElementById("sort").value="price";document.getElementById("sort").dispatchEvent(new Event("change"))');
+ await set({currency:''});assert(await evaluate('document.getElementById("f-maxPrice").disabled&&document.getElementById("f-maxPrice").value===""&&document.getElementById("sort").value==="name"'));
+ await reset();await set({resolution:'2160',fps:'240',format:'rgb24'});assert(await evaluate('!document.getElementById("empty").hidden'));
+ await evaluate('document.querySelector("[data-reset]").click()');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
+ assert.deepEqual(errors,[]);
+ console.log('Browser checks passed: filters, details, comparison, reset, price controls, 1440/375/320px layouts; no runtime exceptions.');
+}finally{ws.close();await fetch(endpoint+'/json/close/'+target.id)}

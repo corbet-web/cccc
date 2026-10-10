@@ -1,0 +1,20 @@
+schema = 1
+project = "cptr"
+repository = "https://git.corbet.ch/julian-corbet/cptr.git"
+
+[render]
+tool_revision = "b6efb8e612fb3bcca806286bf3927dae8ea6167f"
+
+[checks.verify]
+kind = "javascript"
+manager = "npm"
+scripts = ["check", "test", "build"]
+install = true
+cache_tools = [["node", "--version"], ["npm", "--version"]]
+
+[jobs.verify]
+scheduler = "crow"
+checks = ["verify"]
+workflow = "repository-jobs"
+command = ["bash", ".ci/run-job.sh"]
+environment = { CI_JOBS = "2", CI_TEST_THREADS = "2", CI_TIMEOUT = "600" }

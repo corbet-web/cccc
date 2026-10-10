@@ -1,0 +1,362 @@
+{
+  "name": "cptr",
+  "checked_at": "2026-10-10T20:56:45.228453+00:00",
+  "summary": "PyPI cptr is occupied by Open WebUI Computer, which provides a cptr CLI. No public exact package found in other checked registries. JSR package API404 and scope API200 on retry; corbet-labs scope exists, but control by our account and publication permission remain unverified.",
+  "limits": [
+    "Checks concern public package entries, not trademark clearance or name reservation.",
+    "404 is observed absence of a public entry, not guaranteed right to publish.",
+    "Distro checks cover their official indexed repositories, not arbitrary third-party repositories.",
+    "Nixpkgs checks cover current indexed unstable and26.05channels.",
+    "No package name or namespace was reserved or published."
+  ],
+  "checks": [
+    {
+      "registry": "crates.io",
+      "queried_name": "cptr",
+      "url": "https://crates.io/api/v1/crates/cptr",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "application/json",
+        "response_excerpt": "{\"errors\":[{\"detail\":\"crate `cptr` does not exist\"}]}",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "npm",
+      "queried_name": "cptr",
+      "url": "https://registry.npmjs.org/cptr",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "application/json",
+        "response_excerpt": "{\"error\":\"Not found\"}",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "npm",
+      "queried_name": "@corbet-labs/cptr",
+      "url": "https://registry.npmjs.org/@corbet-labs%2fcptr",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "application/json",
+        "response_excerpt": "{\"error\":\"Not found\"}",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "JSR",
+      "queried_name": "@corbet-labs/cptr",
+      "url": "https://jsr.io/@corbet-labs/cptr/meta.json",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "text/plain;charset=UTF-8",
+        "response_excerpt": "404 - Not Found",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "PyPI",
+      "queried_name": "cptr",
+      "url": "https://pypi.org/pypi/cptr/json",
+      "http_status": 200,
+      "classification": "occupied",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "application/json",
+        "name": "cptr",
+        "version": "0.9.21",
+        "summary": "Your computer, from anywhere. Code, manage, and control your machine from the web.",
+        "project": "Open WebUI Computer",
+        "project_url": "https://pypi.org/project/cptr/",
+        "source_repository": "https://github.com/open-webui/computer",
+        "cli_name": "cptr",
+        "cli_source": "https://github.com/open-webui/computer/blob/main/pyproject.toml"
+      }
+    },
+    {
+      "registry": "Arch official",
+      "queried_name": "cptr",
+      "url": "https://archlinux.org/packages/search/json/?name=cptr",
+      "http_status": 200,
+      "classification": "no_exact_public_package",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "application/json",
+        "result_count": 0,
+        "response": {
+          "version": 2,
+          "limit": 250,
+          "valid": true,
+          "results": [],
+          "num_pages": 1,
+          "count": 0,
+          "page": 1
+        }
+      }
+    },
+    {
+      "registry": "AUR",
+      "queried_name": "cptr",
+      "url": "https://aur.archlinux.org/rpc/v5/info?arg[]=cptr",
+      "http_status": 200,
+      "classification": "no_exact_public_package",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "application/json",
+        "result_count": 0,
+        "response": {
+          "resultcount": 0,
+          "results": [],
+          "type": "multiinfo",
+          "version": 5
+        }
+      }
+    },
+    {
+      "registry": "Debian",
+      "queried_name": "cptr",
+      "url": "https://packages.debian.org/search?keywords=cptr&searchon=names&suite=all&section=all",
+      "http_status": 200,
+      "classification": "no_exact_public_package",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "text/html; charset=UTF-8",
+        "search_type": "Name contains cptr, all suites/sections/architectures; extracted package names checked for exact cptr",
+        "matching_names": [
+          "tcptrace",
+          "tcptrace-dbgsym",
+          "tcptraceroute",
+          "tcptraceroute-dbgsym",
+          "tcptrack",
+          "tcptrack-dbgsym"
+        ],
+        "exact_matches": []
+      }
+    },
+    {
+      "registry": "Ubuntu",
+      "queried_name": "cptr",
+      "url": "https://packages.ubuntu.com/search?keywords=cptr&searchon=names&suite=all&section=all",
+      "http_status": 200,
+      "classification": "no_exact_public_package",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "text/html; charset=UTF-8",
+        "search_type": "Name contains cptr, all suites/sections/architectures; extracted package names checked for exact cptr",
+        "matching_names": [
+          "tcptrace",
+          "tcptraceroute",
+          "tcptrack"
+        ],
+        "exact_matches": []
+      }
+    },
+    {
+      "registry": "Fedora packages",
+      "queried_name": "cptr",
+      "url": "https://packages.fedoraproject.org/pkgs/cptr/",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "text/html",
+        "response_excerpt": "HTML 404 Not Found page",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "Fedora dist-git",
+      "queried_name": "rpms/cptr",
+      "url": "https://src.fedoraproject.org/api/0/rpms/cptr",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "application/json",
+        "response_excerpt": "{\n  \"error\": \"Project not found\", \n  \"error_code\": \"ENOPROJECT\"\n}\n",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "Homebrew formula",
+      "queried_name": "cptr",
+      "url": "https://formulae.brew.sh/api/formula/cptr.json",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "text/html; charset=utf-8",
+        "response_excerpt": "HTML 404 Not Found page",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "Homebrew cask",
+      "queried_name": "cptr",
+      "url": "https://formulae.brew.sh/api/cask/cptr.json",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "content_type": "text/html; charset=utf-8",
+        "response_excerpt": "HTML 404 Not Found page",
+        "reservation_or_publication_eligibility": "Unknown; absence is not a guarantee of publishing eligibility"
+      }
+    },
+    {
+      "registry": "JSR API",
+      "queried_name": "@corbet-labs/cptr",
+      "url": "https://jsr.io/api/scopes/corbet-labs/packages/cptr",
+      "http_status": 404,
+      "classification": "public_entry_not_found",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "response_excerpt": "{\n  \"code\": \"packageNotFound\",\n  \"message\": \"The requested package was not found.\"\n}",
+        "scope_ownership": "Not established",
+        "retry_note": "Initial default Python user-agent request returned403; research user-agent retry returned404."
+      }
+    },
+    {
+      "registry": "JSR API",
+      "queried_name": "@corbet-labs",
+      "url": "https://jsr.io/api/scopes/corbet-labs",
+      "http_status": 200,
+      "classification": "scope_exists_ownership_unverified",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "response_excerpt": "{\"scope\":\"corbet-labs\",\"description\":\"\",\"updatedAt\":\"2026-09-06T14:30:51.956973Z\",\"createdAt\":\"2026-09-06T14:30:51.956973Z\"}",
+        "scope_ownership": "Not established",
+        "public_scope_metadata": {
+          "scope": "corbet-labs",
+          "description": "",
+          "updatedAt": "2026-09-06T14:30:51.956973Z",
+          "createdAt": "2026-09-06T14:30:51.956973Z"
+        },
+        "retry_note": "Initial request using default Python user agent returned403 Cloudflare1010; explicit research user-agent retry succeeded200."
+      }
+    },
+    {
+      "registry": "Nixpkgs nixos-unstable",
+      "queried_name": "cptr",
+      "url": "https://search.nixos.org/backend/latest-51-nixos-unstable/_search",
+      "http_status": 200,
+      "classification": "no_exact_public_package",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "method": "POST read-only search",
+        "query": {
+          "size": 100,
+          "query": {
+            "bool": {
+              "should": [
+                {
+                  "term": {
+                    "package_attr_name": "cptr"
+                  }
+                },
+                {
+                  "term": {
+                    "package_pname": "cptr"
+                  }
+                },
+                {
+                  "match_phrase": {
+                    "package_attr_name": "cptr"
+                  }
+                },
+                {
+                  "match_phrase": {
+                    "package_pname": "cptr"
+                  }
+                }
+              ],
+              "minimum_should_match": 1
+            }
+          }
+        },
+        "total_hits": {
+          "value": 0,
+          "relation": "eq"
+        },
+        "matches": [],
+        "frontend_configuration_source": "https://search.nixos.org/static/js/index.cc272be5.js",
+        "positive_control": "Same API exact zlib lookup returned1 hit;field names verified",
+        "human_url": "https://search.nixos.org/packages?channel=unstable&query=cptr"
+      }
+    },
+    {
+      "registry": "Nixpkgs nixos-26.05",
+      "queried_name": "cptr",
+      "url": "https://search.nixos.org/backend/latest-51-nixos-26.05/_search",
+      "http_status": 200,
+      "classification": "no_exact_public_package",
+      "checked_at": "2026-10-10T20:56:45.228453+00:00",
+      "scope": "Public exact-name lookup; no package was reserved or published",
+      "details": {
+        "method": "POST read-only search",
+        "query": {
+          "size": 100,
+          "query": {
+            "bool": {
+              "should": [
+                {
+                  "term": {
+                    "package_attr_name": "cptr"
+                  }
+                },
+                {
+                  "term": {
+                    "package_pname": "cptr"
+                  }
+                },
+                {
+                  "match_phrase": {
+                    "package_attr_name": "cptr"
+                  }
+                },
+                {
+                  "match_phrase": {
+                    "package_pname": "cptr"
+                  }
+                }
+              ],
+              "minimum_should_match": 1
+            }
+          }
+        },
+        "total_hits": {
+          "value": 0,
+          "relation": "eq"
+        },
+        "matches": [],
+        "frontend_configuration_source": "https://search.nixos.org/static/js/index.cc272be5.js",
+        "positive_control": "Same API exact zlib lookup returned1 hit;field names verified",
+        "human_url": "https://search.nixos.org/packages?channel=26.05&query=cptr"
+      }
+    }
+  ]
+}

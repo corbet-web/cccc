@@ -1,0 +1,10 @@
+name = "cptr"
+compatibility_date = "2026-10-10"
+workers_dev = true
+
+[assets]
+directory = "./dist"
+
+[[routes]]
+pattern = "cptr.corbet.ch"
+custom_domain = true
