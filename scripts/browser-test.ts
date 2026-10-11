@@ -35,12 +35,20 @@ const set=async(values:Record<string,string|boolean>)=>{
  return result.ids;
 };
 const reset=()=>click('button.brand');
+let originalPreferences: string | null | undefined;
 try{
  await mkdir('.qa',{recursive:true});await call('Runtime.enable');await call('Page.enable');await call('Page.bringToFront');
  const navigation=new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('Navigation timeout')),15000);loaded=()=>{clearTimeout(timeout);resolve()}});
  await call('Page.navigate',{url:pageURL});await navigation;loaded=undefined;
  await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.title.includes("cccc")&&document.querySelector("#results tr[data-id]")?resolve(true):++n>200?reject(new Error("Load timeout")):setTimeout(check,50);check()})');
  await evaluate('new Promise(r=>setTimeout(r,700))'); await dimensions(1440,1000);
+ originalPreferences=await evaluate('localStorage.getItem("cccc.preferences.v1")');
+ await evaluate('document.getElementById("countryPreference").value="CH";document.getElementById("countryPreference").dispatchEvent(new Event("change",{bubbles:true}));document.getElementById("languagePreference").value="de-DE";document.getElementById("languagePreference").dispatchEvent(new Event("change",{bubbles:true}))');await settle();
+ assert.deepEqual(await evaluate('JSON.parse(localStorage.getItem("cccc.preferences.v1"))'),{version:1,country:'CH',language:'de-DE'});
+ assert(await evaluate('document.getElementById("localeHelp").textContent.includes("Schweiz")&&document.getElementById("localeHelp").textContent.includes("de-DE")'));
+ await evaluate('document.getElementById("countryPreference").value="all";document.getElementById("countryPreference").dispatchEvent(new Event("change",{bubbles:true}))');await settle();
+ assert.equal(await evaluate('document.getElementById("languagePreference").value'),'de-DE');
+ assert(await evaluate('document.getElementById("localeHelp").textContent.includes("all markets")'));
  assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
  await shot('desktop');
@@ -77,6 +85,8 @@ try{
  const reloaded=new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('Reload timeout')),15000);loaded=()=>{clearTimeout(timeout);resolve()}});
  await call('Page.reload');await reloaded;loaded=undefined;
  await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.querySelector("#detailDialog")?.open?resolve(true):++n>100?reject(new Error("Deep link reload failed")):setTimeout(check,50);check()})');
+ assert.equal(await evaluate('document.getElementById("countryPreference").value'),'all');
+ assert.equal(await evaluate('document.getElementById("languagePreference").value'),'de-DE');
  assert((await evaluate('location.hash')).includes('device=ezcap-401'));await click('#modalClose');
  await reset();await set({currency:'USD',maxPrice:'40'});assert(await evaluate('!document.getElementById("f-maxPrice").disabled'));
  await evaluate('document.getElementById("sort").value="price";document.getElementById("sort").dispatchEvent(new Event("change",{bubbles:true}))');
@@ -84,5 +94,5 @@ try{
  await reset();await set({resolution:'2160',fps:'240',format:'rgb24'});assert(await evaluate('!document.getElementById("empty").hidden'));
  await click('[data-reset]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
  assert.deepEqual(errors,[]);
- console.log('Browser checks passed: filters, details, comparison, reset, price controls, 1440/375/320px layouts; no runtime exceptions.');
-}finally{ws.close();await fetch(endpoint+'/json/close/'+target.id)}
+ console.log('Browser checks passed: filters, details, comparison, reset, price controls, independent country/language persistence, 1440/375/320px layouts; no runtime exceptions.');
+}finally{if(originalPreferences!==undefined){try{await evaluate(originalPreferences===null?'localStorage.removeItem("cccc.preferences.v1")':`localStorage.setItem("cccc.preferences.v1",${JSON.stringify(originalPreferences)})`)}catch{/* Target may already be unavailable. */}}ws.close();await fetch(endpoint+'/json/close/'+target.id)}

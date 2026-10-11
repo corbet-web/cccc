@@ -1,11 +1,11 @@
 # Dated price observations
 
 Device specifications remain in readable Git YAML. Frequently changing prices
-have a separate append-only observation contract in `src/prices.ts` and a
-SQLite-compatible schema in `prices/schema.sql`. The prepared-statement adapter
-in `prices/store.ts` can run behind the selected hosting integration. No price
-database, polling job, affiliate programme or credentials are provisioned by
-these files. Existing Git offers remain preserved while migration is prepared.
+have a separate observation contract in `src/prices.ts`. The Netlify integration
+uses private Blobs through `prices/blobs.ts`; the SQLite-compatible schema and
+prepared-statement implementation remain an alternative. Collection requires
+an explicit production opt-in. These files do not provision credentials or
+enroll affiliate programmes. All 107 Git offers remain preserved and historical.
 
 ## Observation identity and evidence
 
@@ -61,17 +61,18 @@ and expired observations are omitted from public responses. History additionally
 requires history permission, including historical-origin and explicitly historic
 references in the latest route. Current-display-only responses omit nested
 `offer.price_history`. HTTP cache lifetime is limited by the earliest published
-expiry. The browser applies the same policy to cached snapshots. Source records
-remain intact in the store; this is a publication gate, not a licence-specific
-retention or deletion job. Only ingest sources whose permitted retention fits
-the selected store.
+expiry. The browser applies the same policy to cached snapshots. The SQL
+alternative retains source records unchanged. The Netlify store keeps permitted
+permanent history separately from deletable transient quotes and purges expired
+quotes through the production collector. Only ingest sources whose permitted
+retention fits the selected store.
 
 ## Public reads and authenticated writes
 
 | Route | Contract |
 |---|---|
 | `GET /api/v1/prices` | `{schema_version: 1, generated_at, observations}` with the latest observation per offer |
-| `GET /api/v1/prices/history?device_id=<id>` | Same envelope containing the full dated history for one known device |
+| `GET /api/v1/prices/history?device_id=<id>` | Netlify returns a cached window of up to 100 latest permitted observations, ordered chronologically, with `history_window: {limit: 100, archive_retained: true}`; the private immutable archive remains retained |
 | `POST /api/v1/prices/observations` | One observation, `Content-Type: application/json`, server-side `Authorization: Bearer <write token>` |
 
 Reads permit public CORS and a 60-second HTTP cache. Writes have no public CORS,
@@ -87,8 +88,67 @@ outside this interface.
 
 Latest selection prefers a live observation to a historical import, then the
 newest observed date, with observation ID as a deterministic tie breaker. Full
-history remains in storage and the history route. Read payload size therefore
-depends on current offers rather than the number of previous updates.
+permitted history remains in private storage. Latest payload size depends on
+current offers, and the Netlify history payload has a fixed 100-record window.
+
+## Netlify deployment boundary
+
+`netlify/edge-functions/prices.ts` exposes only the two GET routes. The generic
+authenticated POST contract above is not routed on Netlify. Public clients
+cannot write or query arbitrary storage keys, and receive no SDK credentials.
+`prices/netlify.ts` uses the site-provided private `cccc-prices-v1` store with
+strong reads, three-second SDK request timeouts and conditional writes.
+Both public routes use one cached storage read, with a four-second overall
+deadline linked to caller cancellation. Policy and cache expiry are checked
+after the read completes, so a quote expiring during I/O is suppressed.
+
+`netlify/functions/collect-prices.ts` is a scheduled function at `0 * * * *`
+(hourly UTC). It requires an explicit production-scoped
+`CCCC_PRICE_CONTEXT=production` and
+`PRICE_COLLECTION_ENABLED=true`; preview and disabled calls perform no reads,
+writes or merchant requests. `CONTEXT` is a build variable and is not relied on
+at Functions runtime. The shared 25-second deadline covers HTTP and
+storage calls; individual merchant GETs have six-second deadlines and a 2 MiB
+body limit. Source failures are isolated and never manufacture an unavailable
+price. The stored observation time is the actual successful collection time.
+
+The initial allowlist in `prices/sources.ts` contains three public HTML sources:
+ACASIS AC-2584 product/variant `8166263423205`/`43794572345573`, AVerMedia US GC575
+product/variant `8847796044068`/`47369084469540`, and Zowietek ZowieBox Pro SKU
+`30721-110`. Parsing checks SKU, canonical product URL, selected variant/product
+attributes where applicable, native USD price and explicit stock together.
+No merchant script executes, and no `.js`, `/cart.js`, authenticated or licensed
+feed is fetched. Literal line breaks in quoted product descriptions are escaped
+for JSON parsing; malformed numeric prices, unknown currencies, unsupported
+stock states and ambiguous offers still fail closed. A merchant's
+`priceValidUntil` stays separate from collection freshness and source expiry.
+US is an AVerMedia storefront market; delivery and shipping fees remain unknown.
+
+Blobs stores each observation under a unique create-only key and rejects ID or
+offer-identity reuse. Permanent history contains only non-expiring observations
+that permit history; other quotes live under a deletable transient prefix.
+The latest state is one compact snapshot updated with ETag compare-and-set.
+Expiry removes the quote and its compact copy, retaining only a non-price
+ordering watermark so an older quote cannot reappear. Superseded no-history
+quotes are deleted. The API still enforces policy on every read, including the
+period before the next scheduled cleanup. Cleanup is idempotent.
+
+Conditional writes are atomic per key, not across history and latest state.
+Use one production collector. Interrupted writes can be recovered by the
+private `BlobPriceStore.repair()` operation or retried with identical evidence;
+public latest and history reads never scan the archive. Each device's public
+history is a CAS-maintained cache of up to 100 permitted observations; its
+window metadata makes the bound explicit. Complete immutable records remain
+in the private archive. Repair rebuilds both projections, and retries do not
+duplicate window entries. Expired/private/no-history quotes are omitted from
+the cache; expiry cleanup also removes cached copies. Repair is an explicit
+maintenance operation, not a public endpoint. Preview writes are rejected even
+though site-wide Netlify stores are shared across deploy contexts.
+
+Licensed feeds remain disabled. Before enabling one, review its deletion timing,
+provider backup/restore behavior and retained identity fingerprints/watermarks;
+an hourly cleanup and a public display gate alone do not establish compliance
+with a feed's erasure terms. Affiliate integration remains independent.
 
 ## Browser freshness
 

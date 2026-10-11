@@ -35,9 +35,9 @@ export function external(url: unknown, label: unknown): string {
   return typeof url==='string' && /^https?:\/\//.test(url)
     ? `<a href="${escaped(url)}" target="_blank" rel="noopener noreferrer">${escaped(label)} ↗</a>` : escaped(label);
 }
-export function money(o: Offer): string {
+export function money(o: Offer, locale = 'en'): string {
   if(o.amount==null) return 'Quote / price unknown';
-  const format=(n:number)=>new Intl.NumberFormat('en',{maximumFractionDigits:2,minimumFractionDigits:n%1?2:0}).format(n);
+  const format=(n:number)=>new Intl.NumberFormat(locale,{maximumFractionDigits:2,minimumFractionDigits:n%1?2:0}).format(n);
   return `${o.currency??'?'} ${format(o.amount)}${o.amount_max==null?'':`–${format(o.amount_max)}`}`;
 }
 export function modeLabel(m: Mode): string {

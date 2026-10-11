@@ -93,3 +93,9 @@ body{background:var(--bg);min-width:0}
 }
 
 @media(max-width:700px){.result-actions{flex-wrap:wrap;min-width:0}.sort-control{flex:1;min-width:0}.sort-control select{width:100%;max-width:130px;min-width:0}.export-button{flex:none}}
+/* Country is an offer-market preference; language changes formatting independently. */
+.locale-controls{display:flex;flex-wrap:wrap;gap:.75rem 1rem;align-items:flex-end;margin:.75rem 0 1rem;padding:.75rem 1rem;border:1px solid var(--line);border-radius:.6rem}
+.locale-controls label{display:flex;flex-direction:column;gap:.3rem;min-width:0;flex:1 1 12rem;max-width:24rem;font-size:.8rem}
+.locale-controls select,.locale-controls input{width:100%;min-width:0;max-width:100%}
+.locale-controls p{flex:1 1 22rem;margin:0;font-size:.75rem;line-height:1.5;color:var(--muted)}
+.locale-controls .preference-error{flex-basis:100%;color:var(--danger,#a22)}

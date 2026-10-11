@@ -5,6 +5,4 @@ workers_dev = true
 [assets]
 directory = "./dist"
 
-[[routes]]
-pattern = "cccc.corbet.ch"
-custom_domain = true
+# Optional static-only rollback target. The product custom domain is managed on Netlify.

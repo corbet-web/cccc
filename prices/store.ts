@@ -7,6 +7,12 @@ export interface PriceStatement {
 }
 /** A prepared-statement boundary only; adapters own credentials and connection lifecycle. */
 export interface PriceDatabase {prepare(sql: string): PriceStatement}
+export interface PriceRepository {
+  readonly historyWindow?: number;
+  append(observation: PriceObservation): Promise<boolean>;
+  latest(): Promise<PriceObservation[]>;
+  history(deviceId: string): Promise<PriceObservation[]>;
+}
 export class ObservationConflict extends Error {}
 
 function canonical(value: unknown): unknown {
@@ -14,12 +20,13 @@ function canonical(value: unknown): unknown {
   if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).filter(([, v]) => v !== undefined).sort(([a], [b]) => a.localeCompare(b)).map(([k, v]) => [k, canonical(v)]));
   return value;
 }
+export function observationJSON(value: PriceObservation): string {return JSON.stringify(canonical(value));}
 export class PriceStore {
   constructor(database: PriceDatabase) {this.database = database;}
   private database: PriceDatabase;
   async append(observation: PriceObservation): Promise<boolean> {
     validateObservation(observation);
-    const json = JSON.stringify(canonical(observation));
+    const json = observationJSON(observation);
     const {meta} = await this.database.prepare(`INSERT INTO price_observations
       (observation_id, offer_id, device_id, observed_at, origin, offer_identity, observation_json) VALUES (?, ?, ?, ?, ?, ?, ?)
       ON CONFLICT(observation_id) DO NOTHING`).bind(observation.observation_id, observation.offer_id, observation.device_id, observation.observed_at, observation.origin, offerIdentity(observation), json).run()

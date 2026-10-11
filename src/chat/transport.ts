@@ -6,6 +6,8 @@ export interface ChatContext {
   visible_device_ids: string[];
   selected_device_ids: string[];
   catalogue_checked_at: string;
+  country?: string | null;
+  language?: string;
 }
 export interface ChatHistory { id: string; title: string; message_count?: number }
 export interface ChatSession {

@@ -22,12 +22,24 @@
     "jmespath": "npm:jmespath@^0.16.0",
     "yaml": "npm:yaml@^2.9.1",
     "zod": "npm:zod@^4.6.5",
-    "zod/": "npm:zod@^4.6.5/"
+    "zod/": "npm:zod@^4.6.5/",
+    "@netlify/blobs": "npm:@netlify/blobs@11.1.4",
+    "@netlify/functions": "npm:@netlify/functions@6.0.2",
+    "@netlify/edge-functions": "npm:@netlify/edge-functions@4.0.2",
+    "linkedom": "npm:linkedom@0.18.13",
+    "iso-3166": "npm:iso-3166@4.4.0"
   },
   "compilerOptions": {
     "strict": true,
-    "lib": ["deno.window", "dom", "dom.iterable"],
-    "types": ["npm:@types/node@26.6.5", "npm:@types/jmespath@^0.15.2"]
+    "lib": [
+      "deno.window",
+      "dom",
+      "dom.iterable"
+    ],
+    "types": [
+      "npm:@types/node@26.6.5",
+      "npm:@types/jmespath@^0.15.2"
+    ]
   },
   "tasks": {
     "cli": "deno run --allow-read --allow-net --allow-env cli/main.ts",
@@ -37,9 +49,30 @@
     "verify": "deno task check && deno task test && deno task build",
     "dev": "deno run -A npm:vite --host 127.0.0.1 --port 4173",
     "preview": "deno run -A npm:vite preview --host 127.0.0.1 --port 4173",
-    "browser-test": "deno run -A scripts/browser-test.ts"
+    "browser-test": "deno run -A scripts/browser-test.ts",
+    "netlify:prepare": "deno run --allow-read --allow-write scripts/prepare-netlify.ts",
+    "netlify:deploy": "npm exec --yes --package=netlify-cli@27.12.0 -- netlify deploy --no-build --dir=dist --functions=netlify/functions",
+    "netlify:check": "deno check netlify/edge-functions/*.ts netlify/functions/*.ts"
   },
   "publish": {
-    "include": ["deno.json", "mod.ts", "README.md", "LICENSE.md", "CONTRIBUTING.md", "cli/*.ts", "src/core/", "src/model.ts", "src/filters.ts", "src/facets.ts", "src/prices.ts", "src/version.ts", "schema/", "skills/", "docs/mcp.md", "docs/data.md", "docs/prices.md"]
+    "include": [
+      "deno.json",
+      "mod.ts",
+      "README.md",
+      "LICENSE.md",
+      "CONTRIBUTING.md",
+      "cli/*.ts",
+      "src/core/",
+      "src/model.ts",
+      "src/filters.ts",
+      "src/facets.ts",
+      "src/prices.ts",
+      "src/version.ts",
+      "schema/",
+      "skills/",
+      "docs/mcp.md",
+      "docs/data.md",
+      "docs/prices.md"
+    ]
   }
 }

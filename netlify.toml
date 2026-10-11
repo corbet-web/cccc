@@ -1,0 +1,36 @@
+# Manual deploys only: build and verify with Deno before invoking Netlify CLI.
+[build]
+  publish = "dist"
+  functions = "netlify/functions"
+  edge_functions = "netlify/edge-functions"
+
+[functions]
+  node_bundler = "esbuild"
+  deno_import_map = ".generated/netlify-import-map.json"
+
+[[edge_functions]]
+  function = "prices"
+  path = "/api/v1/prices"
+
+[[edge_functions]]
+  function = "prices"
+  path = "/api/v1/prices/history"
+
+[[edge_functions]]
+  function = "location"
+  path = "/api/v1/location"
+
+[[headers]]
+  for = "/api/v1/snapshots/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/api/v1/manifest.json"
+  [headers.values]
+    Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/_app/immutable/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

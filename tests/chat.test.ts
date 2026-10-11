@@ -5,6 +5,8 @@ import { createConversation } from '@corbet-labs/ccht';
 import { browserTransport } from '../src/chat/browser.ts';
 import { ChatController, configurationStep, chatMessages } from '../src/chat/state.ts';
 import { createChatTools } from '../src/chat/tools.ts';
+import { createChatRelay } from '../src/server/chat-relay.ts';
+import { freeRestrictionMessage } from '../src/chat/provider.ts';
 import type { ToolSet } from 'ai';
 import type { PriceSnapshot, PriceObservation } from '../src/prices.ts';
 import type { ChatContext } from '../src/chat/transport.ts';
@@ -24,7 +26,7 @@ const catalogue: Dataset = { metadata: { checked_at: '2026-10-11' }, suppliers: 
     { seller: 'Historical', amount: 20, currency: 'USD', price_type: 'historic', checked_at: '2025-01-01', url: source },
   ], sources: [{ url: source, checked_at: '2026-10-10' }], notes: ['An unmeasured fixture.'], hdcp_claims: [], chipset_claims: [], research_status: 'documented',
 }] };
-const context: ChatContext = { filters: {}, visible_device_ids: ['test-card'], selected_device_ids: ['test-card'], catalogue_checked_at: '2026-10-11' };
+const context: ChatContext = { filters: {}, visible_device_ids: ['test-card'], selected_device_ids: ['test-card'], catalogue_checked_at: '2026-10-11', country: 'CH', language: 'de-CH' };
 function storage() {
   const values = new Map<string, string>();
   return { getItem: (key: string) => values.get(key) ?? null, setItem: (key: string, value: string) => { values.set(key, value); } };
@@ -59,12 +61,15 @@ test('browser tools share mode, offer and contribution rules without changing th
   assert.equal((await invoke<{ valid: boolean }>(tools, 'validate_contribution', { yaml_text: 'id: incomplete' })).valid, false);
 });
 
-test('browser streaming executes a real read-only tool and replays persisted ccht events', async () => {
+test('default browser streaming passes through the relay, executes a real tool and replays persisted ccht events', async () => {
   const store = storage();
   let requests = 0;
-  const fetcher: typeof fetch = async (url, init) => {
+  const upstream: typeof fetch = async (url, init) => {
+    assert.ok(String(url).startsWith('https://opencode.ai/zen/v1/'));
     if (String(url).endsWith('/models')) return models();
     const input = JSON.parse(String(init?.body));
+    assert.ok(input.messages.some((message: { content?: unknown }) => typeof message.content === 'string' &&
+      message.content.includes('"language":"de-CH"') && message.content.includes('"country":"CH"')));
     assert.equal(input.model, 'space-bunny-free');
     assert.equal(new Headers(init?.headers).has('authorization'), false);
     assert.equal(init?.credentials, 'omit');
@@ -76,6 +81,11 @@ test('browser streaming executes a real read-only tool and replays persisted cch
     assert.ok(input.messages.some((message: { role: string; content: unknown }) => message.role === 'tool'));
     return sse([chunk({ content: `The record lists 4K30 [source](${source}).` }), chunk({}, 'stop'),
       { ...chunk({}), choices: [], usage: { prompt_tokens: 120, completion_tokens: 20, total_tokens: 140 } }]);
+  };
+  const relay = createChatRelay({ inferenceAvailable: true, fetcher: upstream });
+  const fetcher: typeof fetch = async (url, init) => {
+    assert.ok(String(url).startsWith('https://localhost/api/ai/'));
+    return await relay(new Request(url, init));
   };
   const transport = browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store, fetcher });
   const controller = new ChatController(transport, factory, () => {});
@@ -125,6 +135,7 @@ test('cancel stops browser inference and records a cancelled ccht turn without r
 test('blocked browser provider access is explicit and never sends an inference request', async () => {
   let requests = 0;
   const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory,
+    endpoint: 'https://opencode.ai/zen/v1',
     fetcher: async () => { requests++; throw new TypeError('Failed to fetch'); } }), factory, () => {});
   await controller.connect();
   assert.equal(controller.view.host?.ready, false);
@@ -132,6 +143,38 @@ test('blocked browser provider access is explicit and never sends an inference r
   await assert.rejects(controller.send('Do not silently choose another provider.', context));
   assert.equal(requests, 1);
   controller.dispose();
+});
+
+test('unavailable inference metadata disables sending and preserves storage warnings without trusting remote reason text', async () => {
+  const store = storage(); store.setItem('cccc.chat.v1', 'invalid history');
+  let calls = 0;
+  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store,
+    fetcher: async () => { calls++; return Response.json({ data: [{ id: 'space-bunny-free' }], inference_available: false, reason: 'untrusted private detail' }); },
+  }), factory, () => {});
+  await controller.connect();
+  assert.equal(controller.view.host?.ready, false);
+  assert.match(controller.view.host?.message ?? '', /only within OpenCode/);
+  assert.match(controller.view.host?.message ?? '', /Saved history could not be read/);
+  assert.doesNotMatch(controller.view.host?.message ?? '', /untrusted private detail/);
+  await assert.rejects(controller.send('This must not send an inference request.', context));
+  assert.equal(calls, 1); controller.dispose();
+});
+
+test('a recognized Free-tier restriction becomes a clear failed ccht turn with no retry or raw error details', async () => {
+  let calls = 0;
+  const relay = createChatRelay({ inferenceAvailable: true, fetcher: async url => {
+    if (String(url).endsWith('/models')) return models();
+    calls++;
+    return Response.json({ type: 'error', error: { type: 'FreeTierError',
+      message: "OpenCode's free tier can only be used from within OpenCode", private: 'secret' } }, { status: 403 });
+  } });
+  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory,
+    fetcher: async (url, init) => await relay(new Request(url, init)),
+  }), factory, () => {});
+  await controller.connect(); await controller.send('A fixture request.', context);
+  assert.equal(controller.view.snapshot!.turns[0].status, 'failed');
+  assert.equal(controller.view.error, freeRestrictionMessage);
+  assert.equal(calls, 1); controller.dispose();
 });
 
 test('Stop during local preparation prevents inference and persists cancellation', async () => {

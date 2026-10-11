@@ -70,7 +70,9 @@
         {#if messages.length}<button type="button" class="chat-secondary" onclick={download}>Export</button>{/if}
       {/snippet}
       {#snippet statusNote()}
-        <p class="chat-status">{view.loading ? 'Connecting…' : view.host?.message ?? 'OpenCode Free'}</p>
+        {#if view.loading || !view.host?.ready || view.host?.message}
+          <p class="chat-status">{view.loading ? 'Connecting…' : view.host?.message ?? 'OpenCode Free'}</p>
+        {/if}
         <p class="chat-context">{context.selected_device_ids.length ? `${context.selected_device_ids.length} selected` : `${context.visible_device_ids.length} visible`} · catalogue {context.catalogue_checked_at || 'date unknown'}</p>
         {#if view.host?.ready}<p class="chat-context">Questions and selected catalogue data are sent to OpenCode.</p>{/if}
         {#if view.error}<p class="chat-error" role="alert">{view.error}</p>{/if}

@@ -104,6 +104,10 @@ export function publicObservationView(o: PriceObservation): PriceObservation {
 }
 
 /** Latest live observation wins; historical imports cannot turn an old quote into a live one. */
+export function comparePriceVersions(a: Pick<PriceObservation, 'origin' | 'observed_at' | 'observation_id'>, b: Pick<PriceObservation, 'origin' | 'observed_at' | 'observation_id'>): number {
+  return (Number(a.origin === 'live') - Number(b.origin === 'live')) || (Date.parse(a.observed_at) - Date.parse(b.observed_at)) ||
+    (a.observation_id < b.observation_id ? -1 : a.observation_id > b.observation_id ? 1 : 0);
+}
 export function latestObservations(observations: PriceObservation[]): PriceObservation[] {
   const latest = new Map<string, PriceObservation>();
   const identities = new Map<string, string>();
@@ -112,8 +116,7 @@ export function latestObservations(observations: PriceObservation[]): PriceObser
     if (identities.has(o.offer_id) && identities.get(o.offer_id) !== identity) throw new Error('Offer identity cannot change between observations');
     identities.set(o.offer_id, identity);
     const key = JSON.stringify([o.device_id, o.offer_id]), previous = latest.get(key);
-    if (!previous || (o.origin === 'live' && previous.origin === 'historical') || o.origin === previous.origin &&
-        (Date.parse(o.observed_at) > Date.parse(previous.observed_at) || Date.parse(o.observed_at) === Date.parse(previous.observed_at) && o.observation_id > previous.observation_id)) latest.set(key, o);
+    if (!previous || comparePriceVersions(o, previous) > 0) latest.set(key, o);
   }
   const compare = (a: string, b: string) => a < b ? -1 : a > b ? 1 : 0;
   return [...latest.values()].sort((a, b) => compare(a.device_id, b.device_id) || compare(a.offer_id, b.offer_id));

@@ -1,8 +1,8 @@
 import {publicObservation, publicObservationView, validateObservation} from '../src/prices.ts';
-import {ObservationConflict, type PriceStore} from './store.ts';
+import {ObservationConflict, type PriceRepository} from './store.ts';
 
 export interface PriceHandlerOptions {
-  store?: PriceStore;
+  store?: PriceRepository;
   writeToken?: string;
   deviceIds: ReadonlySet<string>;
   now?: () => Date;
@@ -35,7 +35,7 @@ export async function handlePriceRequest(request: Request, options: PriceHandler
   if (write && !options.writeToken) return response({error: 'Price writes are not configured'}, 503);
   if (write && request.headers.get('authorization') !== `Bearer ${options.writeToken}`) return response({error: 'Authentication required'}, 401);
   if (!options.store) return response({error: 'Price service is not configured'}, 503);
-  const now = (options.now ?? (() => new Date()))();
+  const clock = options.now ?? (() => new Date());
   if (!write) {
     let observations;
     if (path.endsWith('/history')) {
@@ -43,17 +43,19 @@ export async function handlePriceRequest(request: Request, options: PriceHandler
       if (!device || !options.deviceIds.has(device)) return response({error: 'A known device_id is required'}, 400);
       observations = await options.store.history(device);
     } else observations = await options.store.latest();
+    const now = clock();
     observations = observations.filter(observation => publicObservation(observation, now.getTime(), path.endsWith('/history'))).map(publicObservationView);
     const maxAge = observations.reduce((seconds, observation) => observation.source_policy?.expires_at ?
       Math.min(seconds, Math.max(0, Math.floor((Date.parse(observation.source_policy.expires_at) - now.getTime()) / 1000))) : seconds, 60);
-    return response({schema_version: 1, generated_at: now.toISOString(), observations}, 200, true, maxAge);
+    return response({schema_version: 1, generated_at: now.toISOString(), observations,
+      ...(path.endsWith('/history') && options.store.historyWindow ? {history_window: {limit: options.store.historyWindow, archive_retained: true}} : {})}, 200, true, maxAge);
   }
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get('content-type') ?? '')) return response({error: 'application/json is required'}, 415);
   const body = await boundedBody(request);
   if (body === null) return response({error: 'Observation exceeds 64 KiB'}, 413);
   let observation: unknown;
   try {observation = JSON.parse(body); validateObservation(observation);} catch {return response({error: 'Invalid price observation'}, 422);}
-  if (!options.deviceIds.has(observation.device_id) || Date.parse(observation.observed_at) > now.getTime()) return response({error: 'Unknown device or future observation date'}, 422);
+  if (!options.deviceIds.has(observation.device_id) || Date.parse(observation.observed_at) > clock().getTime()) return response({error: 'Unknown device or future observation date'}, 422);
   try {
     const created = await options.store.append(observation);
     return response({observation_id: observation.observation_id, created}, created ? 201 : 200);

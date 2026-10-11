@@ -4,7 +4,8 @@
 `prices` snapshot, optional `displayedCatalogue` price overlay and optional
 OpenAI-compatible `endpoint` base URL. `catalogue` is the authoritative original
 dataset; correction drafts never use the generated display overlay.
-Its default endpoint is `https://opencode.ai/zen/v1`.
+Its default endpoint is the same-origin `/api/ai`, resolved to an absolute URL
+before constructing the AI SDK provider. An explicit HTTPS base URL remains supported.
 
 All conversation reduction runs in `@corbet-labs/ccht` 0.2.10 Wasm. The package's
 Svelte Dock, ChatDock and StepConfig render the panel, history, composer,
@@ -19,11 +20,35 @@ Model controls and output-token limits are supported; native ACP modes,
 permission ceremonies, subscription login and process tools are not available
 through this browser HTTP protocol.
 
-The direct OpenCode endpoint answered an anonymous Free streaming request on
-2026-10-11, but did not return CORS headers and rejected the browser preflight.
-A standard cross-origin browser therefore cannot currently use that direct
-endpoint. The UI reports this limitation. An alternative endpoint must be an
-explicit product configuration; this component neither creates nor deploys one.
+An earlier bounded anonymous request on 2026-10-11 succeeded, but that historical
+result did not establish permission to use Free inference from a website. The
+latest direct and deployed website attempts return HTTP 403 `FreeTierError`:
+OpenCode's free tier can only be used from within OpenCode. Model discovery
+succeeding is not evidence that inference is permitted. Direct browser CORS is
+also blocked; an HTTP relay cannot remove the provider's usage restriction.
+
+The Netlify Edge adapter in `netlify/edge-functions/chat.ts` uses the reusable
+Web API handler `src/server/chat-relay.ts`. Its default `GET /api/ai/models`
+returns an empty list, `inference_available: false` and a safe restriction reason;
+`POST /api/ai/chat/completions` returns a specific safe 403 locally. Neither route
+contacts OpenCode while anonymous inference is known to be restricted. The
+browser disables sending and displays the restriction. No other provider,
+credentials, paid fallback or spoofed OpenCode client is selected.
+
+Fixture tests explicitly opt in to inference to validate the reusable transport.
+If a future permitted channel is explicitly configured, both browser and relay
+enforce the same Free model allowlist. The relay strips credentials and
+cookies, refuses alternate upstreams, hosted tools and redirects, limits input to
+256 KiB and output to 4096 tokens, and requires streaming. Model discovery exposes
+only allowed model IDs when enabled. Responses are private/no-store; no bodies are logged and
+no transcript, account secret, database or tool execution exists on the server.
+Headers must arrive within 35 seconds (below Netlify Edge's 40-second deadline);
+streams are capped at 120 seconds after headers. Stop aborts the upstream request.
+Provider HTTP errors keep their status and Retry-After without exposing raw error
+details. The Netlify entry declares its route and a native limit of 100 requests
+per 60 seconds per IP/domain. Native enforcement can lag up to 10 seconds; this
+is not a global monthly cap. No automatic retry or paid fallback exists. Deployment is a separate step;
+an ordinary static preview needs a local relay fixture to test chat.
 
 The seven catalogue tools consume the same definitions, schemas, validation and
 contribution implementation as CLI/MCP in `src/core/`. Two browser-only tools

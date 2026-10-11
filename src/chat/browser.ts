@@ -1,4 +1,4 @@
-import { ToolLoopAgent, isStepCount, type ModelMessage } from 'ai';
+import { APICallError, ToolLoopAgent, isStepCount, type ModelMessage } from 'ai';
 import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
 import type { CchtEvent, SessionConfiguration, WireEvent } from '@corbet-labs/ccht';
 import type { Dataset } from '../model.ts';
@@ -6,16 +6,9 @@ import type { PriceSnapshot } from '../prices.ts';
 import type { ConversationFactory } from './state.ts';
 import type { ChatContext, ChatSession, ChatTransport } from './transport.ts';
 import { createChatTools, chatInstructions } from './tools.ts';
-
-// Official zero-priced chat-completion models, checked 2026-10-11:
-// https://docs.opencode.ai/docs/zen/#pricing . Unknown models fail closed.
-export const freeModels = [
-  { value: 'space-bunny-free', name: 'Space Bunny Free' },
-  { value: 'big-pickle', name: 'Big Pickle' },
-  { value: 'mimo-v2.6-flash-free', name: 'MiMo V2.6 Flash Free' },
-  { value: 'longcat-2.5-preview-free', name: 'LongCat 2.5 Preview Free' },
-];
-export const directEndpoint = 'https://opencode.ai/zen/v1';
+import { freeModels, directEndpoint, modelEndpoint, responseTokenLimits,
+  freeRestrictionCode, freeRestrictionMessage, isFreeRestriction } from './provider.ts';
+export { freeModels, directEndpoint } from './provider.ts';
 const storageKey = 'cccc.chat.v1';
 const maxStoredBytes = 8 * 1024 * 1024;
 type Store = Pick<Storage, 'getItem' | 'setItem'>;
@@ -24,7 +17,7 @@ function configuration(models = freeModels): SessionConfiguration {
   return { modes: null, options: [
     { id: 'model', name: 'Model', category: 'model', type: 'select', currentValue: 'space-bunny-free', options: models },
     { id: 'max_tokens', name: 'Maximum response tokens', type: 'select', currentValue: '2048',
-      options: [512, 1024, 2048, 4096].map(value => ({ value: String(value), name: String(value) })) },
+      options: responseTokenLimits.map(value => ({ value: String(value), name: String(value) })) },
   ] };
 }
 
@@ -38,12 +31,7 @@ export function browserTransport(options: {
   fetcher?: typeof fetch;
 }): ChatTransport {
   const fetcher = options.fetcher ?? fetch;
-  const base = new URL(options.endpoint || directEndpoint, typeof location === 'undefined' ? 'https://localhost/' : location.href);
-  if (base.username || base.password || base.search || base.hash ||
-      (base.protocol !== 'https:' && !(base.protocol === 'http:' && ['localhost', '127.0.0.1', '[::1]'].includes(base.hostname)))) {
-    throw new Error('Use an HTTPS model endpoint without URL credentials.');
-  }
-  const baseURL = base.href.replace(/\/$/, '');
+  const baseURL = modelEndpoint(options.endpoint, typeof location === 'undefined' ? 'https://localhost/' : location.href);
   const sessions = new Map<string, ChatSession>();
   const active = new Map<string, AbortController>();
   let available = freeModels;
@@ -90,15 +78,19 @@ export function browserTransport(options: {
       try {
         const response = await fetcher(`${baseURL}/models`, { credentials: 'omit' });
         if (!response.ok) return { ready: false, backend: 'opencode-free', history: history(), message: `The Free model list returned HTTP ${response.status}. Check connection to retry.` };
-        const catalogue = await response.json() as { data?: Array<{ id: string }> };
+        const catalogue = await response.json() as { data?: Array<{ id: string }>; inference_available?: boolean };
         const ids = new Set(catalogue.data?.map(model => model.id) ?? []);
         available = freeModels.filter(model => ids.has(model.value));
+        if (catalogue.inference_available === false) return { ready: false, backend: 'opencode-free', history: history(),
+          message: [freeRestrictionMessage, storageWarning].filter(Boolean).join(' ') };
         return { ready: available.some(model => model.value === 'space-bunny-free'), backend: 'opencode-free', history: history(),
           message: storageWarning || (available.some(model => model.value === 'space-bunny-free')
-            ? 'Questions and selected catalogue data are sent to OpenCode.' : 'The selected default Free model is unavailable.') };
+            ? '' : 'The selected default Free model is unavailable.') };
       } catch {
         return { ready: false, backend: 'opencode-free', history: history(),
-          message: 'OpenCode Free could not be reached from this browser. Its direct endpoint currently blocks cross-origin requests (CORS).' };
+          message: baseURL === directEndpoint
+            ? 'OpenCode Free could not be reached from this browser. Its direct endpoint currently blocks cross-origin requests (CORS).'
+            : 'The OpenCode Free connection could not be reached. Check connection to retry.' };
       }
     },
     async create() {
@@ -126,7 +118,7 @@ export function browserTransport(options: {
       if (!available.some(item => item.value === model)) throw new Error('The selected Free model is unavailable.');
       const limit = session.configuration.options.find(item => item.id === 'max_tokens');
       const maxOutputTokens = limit?.type === 'select' ? Number(limit.currentValue) : 2048;
-      if (![512, 1024, 2048, 4096].includes(maxOutputTokens)) throw new Error('Unsupported response size.');
+      if (!responseTokenLimits.includes(maxOutputTokens)) throw new Error('Unsupported response size.');
       const replay = await options.createModel(id);
       let messages: ModelMessage[];
       try {
@@ -175,14 +167,16 @@ export function browserTransport(options: {
           } else if (part.type === 'abort') {
             terminal = true; yield event({ kind: 'completed', stop_reason: 'cancelled' });
           } else if (part.type === 'error') {
-            terminal = true; yield event({ kind: 'error', code: 'provider_error', message: 'OpenCode Free failed. Check availability and browser access; no other model was selected.' }); break;
+            const restricted = APICallError.isInstance(part.error) && part.error.statusCode === 403 && isFreeRestriction(part.error.data);
+            terminal = true; yield event({ kind: 'error', code: restricted ? freeRestrictionCode : 'provider_error',
+              message: restricted ? freeRestrictionMessage : 'OpenCode Free failed. Check availability and browser access; no other model was selected.' }); break;
           }
         }
         if (!terminal) yield event(controller.signal.aborted ? { kind: 'completed', stop_reason: 'cancelled' }
           : { kind: 'error', code: 'incomplete_stream', message: 'The provider stream ended before completion. Your prompt was not retried.' });
       } catch {
         if (!terminal) yield event(controller.signal.aborted ? { kind: 'completed', stop_reason: 'cancelled' }
-          : { kind: 'error', code: 'connection_failed', message: 'OpenCode Free could not respond. Check browser CORS access or model availability. No paid fallback was used.' });
+          : { kind: 'error', code: 'connection_failed', message: 'OpenCode Free could not respond. Check connection or model availability. No paid fallback was used.' });
       } finally {
         signal.removeEventListener('abort', abort); active.delete(id); persist();
       }

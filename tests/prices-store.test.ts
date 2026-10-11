@@ -125,3 +125,11 @@ test('migration retains every original offer unchanged and never invents live av
   assert.equal(JSON.stringify(data), before);
   assert.deepEqual(seedFromCatalogue(data, '8331ec0'), seed);
 });
+test('a quote that expires during storage I/O is suppressed using the response-time clock', async () => {
+  let now = new Date('2026-10-11T12:00:00.000Z');
+  const value = {...fixture(), access: 'licensed_feed' as const,
+    source_policy: {public_display_allowed: true, history_allowed: true, expires_at: '2026-10-11T12:00:01.000Z'}};
+  const store = {async append() {return false;}, async history() {return [];}, async latest() {now = new Date('2026-10-11T12:00:02.000Z'); return [value];}};
+  const response = (await handlePriceRequest(new Request('https://example.org/api/v1/prices'), {store, deviceIds: new Set(['card']), now: () => now}))!;
+  assert.deepEqual((await response.json()).observations, []);
+});

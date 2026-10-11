@@ -6,15 +6,27 @@
   import {prepare, query, defaults, type State} from '../filters.ts';
   import {groups, type Control} from '../controls.ts';
   import {resultTable, overview, modeTable, offerCards, evidence, sources, comparison, exportCSV} from '../render.ts';
+  import {defaultPreferences, loadPreferences, savePreferences, resolvePreferences, validatedPreferences, countryOptions, fetchCountryHint, offersForCountry, type Preferences} from '../preferences.ts';
 
   let {data}: {data: {catalogue: Dataset}} = $props();
   const catalogue = $derived(data.catalogue);
   let priceSnapshot = $state<PriceSnapshot | null>(null);
   let priceChecked = $state(false);
   let priceNow = $state(Date.now());
+  let preferences = $state<Preferences>({...defaultPreferences});
+  let browserLanguages = $state<string[]>([]);
+  let countryHint = $state<string | null>(null);
+  let hintChecked = false;
+  let preferenceError = $state('');
+  const locale = $derived(resolvePreferences(preferences, browserLanguages, countryHint));
+  const countries = $derived(countryOptions(locale.language));
+  const countryName = $derived(countries.find(country => country.value === locale.country)?.label ?? 'unknown');
+  const hintName = $derived(countries.find(country => country.value === countryHint)?.label ?? 'country unknown');
+  const languageSuggestions = ['auto', 'en', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'pl', 'ru', 'uk', 'tr', 'ar', 'hi', 'zh', 'ja', 'ko', 'sv', 'da', 'fi', 'no', 'cs'];
   const pricedCatalogue = $derived({...catalogue, devices: overlayPrices(catalogue.devices, priceSnapshot, priceNow, 60 * 60 * 1000)});
-  const entries = $derived(prepare(pricedCatalogue.devices));
-  const byId = $derived(new Map(entries.map(entry => [entry.device.id, entry])));
+  const marketCatalogue = $derived({...pricedCatalogue, devices: pricedCatalogue.devices.map(device => ({...device, offers: offersForCountry(device.offers, locale.country)}))});
+  const entries = $derived(prepare(marketCatalogue.devices));
+  const byId = $derived(new Map(prepare(pricedCatalogue.devices).map(entry => [entry.device.id, entry])));
   const filterGroups = $derived(groups(pricedCatalogue.devices));
   const controls = $derived(new Map(filterGroups.flatMap(group => group.controls).map(control => [control.key, control])));
   const keys = Object.keys(defaults) as (keyof State)[];
@@ -48,8 +60,8 @@
     ['offers', `Offers (${device.device.offers.length})`], ['evidence', 'HDCP & chipset'],
     ['sources', `Sources (${device.device.sources.length})`],
   ] : []);
-  const detail = $derived(compareView ? comparison(selected.map(id => byId.get(id)!)) : !device ? '' :
-    tab === 'modes' ? modeTable(device) : tab === 'offers' ? offerCards(device) :
+  const detail = $derived(compareView ? comparison(selected.map(id => byId.get(id)!), locale.language) : !device ? '' :
+    tab === 'modes' ? modeTable(device) : tab === 'offers' ? offerCards(device, locale.language) :
     tab === 'evidence' ? evidence(device) : tab === 'sources' ? sources(device) : overview(device));
   const chips = $derived(keys.filter(key => key !== 'sort' && filters[key] !== defaults[key]).map(key => {
     const control = controls.get(key);
@@ -62,6 +74,18 @@
   function normalize(next: State): State {
     if (!next.currency) {next.minPrice = ''; next.maxPrice = ''; if (next.sort === 'price') next.sort = 'name';}
     return next;
+  }
+  async function detectCountry() {
+    if (hintChecked) return;
+    hintChecked = true;
+    const hint = await fetchCountryHint();
+    if (ready) countryHint = hint;
+  }
+  function changePreference(key: keyof Preferences, value: string) {
+    const next = validatedPreferences({...preferences, [key]: value.trim()});
+    if (!next) {preferenceError = 'Use a language tag such as en, de-CH or ja, or auto.'; return;}
+    preferences = next; preferenceError = '';
+    if (next.country === 'auto') void detectCountry();
   }
   function update(key: keyof State, value: string | boolean) {filters = normalize({...filters, [key]: value});}
   function controlChange(control: Control, event: Event) {
@@ -134,14 +158,19 @@
     tab = tabs[index][0]; void tick().then(() => document.getElementById(`tab-${tab}`)?.focus());
   }
   onMount(() => {
+    browserLanguages = [...navigator.languages];
+    try {preferences = loadPreferences(window.localStorage);} catch {preferences = {...defaultPreferences};}
     restoreHash(); ready = true;
+    if (preferences.country === 'auto') void detectCountry();
     let disposed = false;
     const refreshPrices = async () => {const snapshot = await fetchPrices('/api/v1/prices'); if (disposed) return; if (snapshot) priceSnapshot = snapshot; priceNow = Date.now(); priceChecked = true;};
     void refreshPrices();
     const priceTimer = setInterval(() => {if (document.visibilityState === 'visible') void refreshPrices();}, 5 * 60 * 1000);
     const restore = () => {if (dialog.open) dialog.close(); restoreHash();};
     window.addEventListener('hashchange', restore);
-    return () => {disposed = true; clearInterval(priceTimer); window.removeEventListener('hashchange', restore); document.body.classList.remove('filters-open');};
+    const updateLanguages = () => {browserLanguages = [...navigator.languages];};
+    window.addEventListener('languagechange', updateLanguages);
+    return () => {disposed = true; ready = false; clearInterval(priceTimer); window.removeEventListener('hashchange', restore); window.removeEventListener('languagechange', updateLanguages); document.body.classList.remove('filters-open');};
   });
   $effect(() => {
     if (!ready) return;
@@ -152,6 +181,7 @@
     history.replaceState(null, '', location.pathname + location.search + (params.size ? '#' + params.toString() : ''));
   });
   $effect(() => {if (ready) document.body.classList.toggle('filters-open', filtersOpen);});
+  $effect(() => {if (ready) {try {savePreferences(window.localStorage, preferences);} catch { /* Preferences still work when storage is unavailable. */ }}});
   $effect(() => {if (!notice) return; const timer = setTimeout(() => notice = '', 5000); return () => clearTimeout(timer);});
 </script>
 
@@ -174,6 +204,12 @@
   <section class="catalogue-toolbar" aria-labelledby="pageTitle">
     <div class="catalogue-heading"><h1 id="pageTitle">Capture cards</h1><p id="stats">{entries.length} devices · {sourceCount} sources <span class="price-feed-status" title="Historical observations are kept when a live price feed is unavailable. Freshness is assessed over one hour.">{priceSnapshot ? '· Price feed connected' : priceChecked ? '· Historical prices' : ''}</span></p></div>
     <div class="search-box"><label class="sr-only" for="search">Search devices</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" value={filters.search} oninput={(event) => update('search', event.currentTarget.value)} placeholder="Search model, chipset, brand…" autocomplete="off" spellcheck="false" /></div>
+  </section>
+  <section class="locale-controls" aria-label="Country and language preferences">
+    <label for="countryPreference"><span>Price market</span><select id="countryPreference" value={preferences.country} onchange={(event) => changePreference('country', event.currentTarget.value)}><option value="auto">Automatic ({hintName})</option><option value="all">All markets</option>{#each countries as country}<option value={country.value}>{country.label}</option>{/each}</select></label>
+    <label for="languagePreference"><span>Language / number format</span><input id="languagePreference" list="languageOptions" value={preferences.language} onchange={(event) => changePreference('language', event.currentTarget.value)} aria-describedby="localeHelp" autocomplete="off" spellcheck="false" /><datalist id="languageOptions">{#each languageSuggestions as language}<option value={language}>{language === 'auto' ? 'Browser default' : language}</option>{/each}</datalist></label>
+    <p id="localeHelp">{locale.country ? `Price references for ${countryName} and unknown markets.` : 'Price references from all markets.'} Numbers and chat use {locale.language}; interface labels remain English. Country detection is approximate; shipping eligibility is unverified.</p>
+    {#if preferenceError}<p class="preference-error" role="alert">{preferenceError}</p>{/if}
   </section>
   <section class="quick-views" aria-label="Presets"><div id="presets" class="preset-list">{#each presets as preset}<button type="button" class="quick-view" class:active={activePreset(preset.changes)} data-preset={preset.id} onclick={() => filters = {...defaults, ...preset.changes}}>{preset.label}</button>{/each}</div></section>
   <div class="research-layout">
@@ -205,15 +241,15 @@
       </div></div>
       <div id="chips" class="active-filters" aria-label="Active filters">{#each chips as chip}<button class="active-chip" data-clear={chip.key} aria-label={`Remove ${chip.label}`} onclick={() => update(chip.key, defaults[chip.key])}>{chip.label} ×</button>{/each}</div>
       <!-- svelte-ignore a11y_no_static_element_interactions, a11y_click_events_have_key_events (events delegate to native buttons and checkboxes) -->
-      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} hidden={!rows.length}>{@html resultTable(rows, new Set(selected), modeActive)}</div>
+      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} hidden={!rows.length}>{@html resultTable(rows, new Set(selected), modeActive, locale.language)}</div>
       <div id="empty" class="empty-filters" hidden={!!rows.length}><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset onclick={reset}>Clear filters</button></div>
-      <p class="results-footnote">Prices are dated observations in their original currencies. Shipping and tax are shown with each offer.</p>
+      <p class="results-footnote">Prices are dated observations in their original currencies. Unknown markets stay visible; offer details and comparison include all recorded markets. Shipping and tax are shown with each offer.</p>
     </section>
   </div>
 </main>
 
 <footer class="site-footer"><span>cccc · Capture Card Comparison Catalogue</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></footer>
-<ChatPanel catalogue={catalogue} displayedCatalogue={pricedCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: rows.map(row => row.entry.device.id), selected_device_ids: selected, catalogue_checked_at: researchDate}} />
+<ChatPanel catalogue={catalogue} displayedCatalogue={marketCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: rows.map(row => row.entry.device.id), selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />
 <div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{byId.get(id)!.device.brand} {byId.get(id)!.device.model}<button data-remove={id} aria-label={`Remove ${byId.get(id)!.device.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog id="detailDialog" bind:this={dialog} aria-labelledby="modalTitle" onclose={closeDialog} onclick={(event) => {if (event.target !== dialog) return; const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();}}>

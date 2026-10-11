@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .wrangler/
+.netlify/
 .env*
 .qa/
 .ci/runtime/

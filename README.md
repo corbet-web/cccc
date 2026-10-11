@@ -90,9 +90,16 @@ with local history, source-linked Markdown, read-only catalogue tools, correctio
 proposals and Stop. OpenCode Free is the default provider. Inference happens at
 OpenCode; conversation state and tools execute in the browser.
 
-The direct OpenCode endpoint currently lacks browser CORS support. The transport
-choice remains pending; no relay or native chat service has been deployed. Tests
-exercise real ccht Wasm and browser controls using labelled provider fixtures.
+The Netlify integration provides a bounded HTTP/SSE relay for OpenCode Free model
+discovery and requests at `/api/ai/*`, including browser CORS. It forwards
+inference requests while conversation state and tools remain in the browser.
+Tests exercise real ccht Wasm, relay behavior and browser controls using labelled
+provider fixtures. A live anonymous inference request on 2026-10-11 returned
+`FreeTierError`: OpenCode Free currently permits use only within OpenCode. The
+website therefore reports this channel unavailable and sends no default model
+requests. Model discovery alone does not establish inference access; another
+permitted transport/provider needs to be selected. Deployment is a separate
+operator step.
 
 ## Development
 
@@ -104,11 +111,15 @@ deno task verify
 deno task dev
 ```
 
-SvelteKit generates static pages. Cloudflare Workers Static Assets serves `dist`; specification pages and downloads need no application runtime. Development starts at `http://127.0.0.1:4173`. `deno task verify` checks types, Svelte, regression tests, CLI/MCP integration and the production build. For browser checks, start `deno task preview`, point `CCCC_CDP` at an existing isolated Chromium debugging endpoint, then run `deno task browser-test`.
+SvelteKit generates static pages and downloads in `dist`. The Netlify integration serves those assets alongside Edge routes for prices, country hints and the chat relay, plus a short scheduled merchant collector writing private Blobs. Git YAML remains authoritative for specifications, and all 107 original research offers remain historical references. Development starts at `http://127.0.0.1:4173`. `deno task verify` checks types, Svelte, regression tests, CLI/MCP integration and the production build. For browser checks, start `deno task preview`, point `CCCC_CDP` at an existing isolated Chromium debugging endpoint, then run `deno task browser-test`.
 
 `src/core/` owns catalogue validation, queries, contribution drafts, price visibility and tool definitions. The website, CLI, MCP server and ccht tools reuse it. `mod.ts` exposes the browser-safe library; the `/load` export adds filesystem/HTTP loading, `/cli` runs the command and `/mcp` exposes the stdio server. Commander, the official MCP SDK, JMESPath, YAML and Ajv supply the CLI and validation machinery. ccht's existing Wasm remains a dependency; application and build code use TypeScript.
 
-Direct Git contributions are the editing interface. Prices and chat transport still need their separately configured integrations. Manual release is temporary while delivery infrastructure is impaired; CI/CD configuration is outside this change.
+Direct Git contributions are the editing interface. Netlify deployment and production price-collection activation are explicit operator steps; the prepared code does not establish that either is live. CLI/MCP publication remains on JSR. Manual release is temporary while delivery infrastructure is impaired; CI/CD configuration is outside this change.
+
+[Manual Netlify deployment](docs/netlify.md) documents the prepared static/Edge
+routes, scheduled collector, free-plan checks and independent country/language
+preferences. Deployment and collector activation are explicit operator steps.
 
 ## License
 
