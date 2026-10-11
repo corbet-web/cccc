@@ -1,4 +1,4 @@
-import {copyFileSync, mkdirSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
+import {copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {loadCatalogue} from './catalogue.ts';
@@ -15,6 +15,13 @@ for (const file of readdirSync('snapshots')) {
   const content = readFileSync(`snapshots/${file}`);
   if (!/^[0-9a-f]{64}\.json$/.test(file) || createHash('sha256').update(content).digest('hex') !== file.slice(0, -5)) {
     throw new Error(`Invalid immutable snapshot: ${file}`);
+  }
+}
+if (existsSync('static/api/v1/snapshots')) {
+  for (const file of readdirSync('static/api/v1/snapshots')) {
+    if (!existsSync(`snapshots/${file}`) && file !== `${sha256}.json`) {
+      throw new Error(`Unarchived generated snapshot: ${file}; retain its verified bytes in snapshots before publishing`);
+    }
   }
 }
 writeFileSync(`snapshots/${sha256}.json`, json);
