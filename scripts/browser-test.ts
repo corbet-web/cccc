@@ -19,7 +19,21 @@ const click=async(selector:string)=>{
  await call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...point});
  await call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point});await settle();
 };
-const set=async(values:Record<string,string|boolean>)=>{await evaluate(`(()=>{const form=document.getElementById('filterForm');for(const [k,v] of Object.entries(${JSON.stringify(values)})){const el=form.elements.namedItem(k);if(el.type==='checkbox')el.checked=v;else el.value=v;el.dispatchEvent(new Event('change',{bubbles:true}));el.dispatchEvent(new Event('input',{bubbles:true}))}})()`);await settle();return evaluate(`[...document.querySelectorAll('#results tr[data-id]')].map(x=>x.dataset.id)`)};
+const set=async(values:Record<string,string|boolean>)=>{
+ await evaluate(`(()=>{const form=document.getElementById('filterForm');for(const [k,v] of Object.entries(${JSON.stringify(values)})){
+  const el=form.elements.namedItem(k);if(!el)throw new Error('Missing filter '+k);
+  if(el.tagName==='SELECT'&&![...el.options].some(option=>option.value===String(v)))throw new Error('Invalid option '+k+'='+v);
+  if(el.type==='checkbox')el.checked=v;else el.value=v;
+  el.dispatchEvent(new Event('change',{bubbles:true}));el.dispatchEvent(new Event('input',{bubbles:true}));
+ }})()`);
+ await settle();
+ const result=await evaluate(`({ids:[...document.querySelectorAll('#results tr[data-id]')].map(x=>x.dataset.id),state:Object.fromEntries(new URLSearchParams(location.hash.slice(1)))})`);
+ for(const [key,value] of Object.entries(values)){
+  const expected=value===false||value===''?undefined:String(value);
+  assert.equal(result.state[key],expected,`Filter ${key} did not update reactive URL state; check hydration and preview assets.`);
+ }
+ return result.ids;
+};
 const reset=()=>click('button.brand');
 try{
  await mkdir('.qa',{recursive:true});await call('Runtime.enable');await call('Page.enable');await call('Page.bringToFront');
