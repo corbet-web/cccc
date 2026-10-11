@@ -1,0 +1,71 @@
+"id": "cloneralliance-uhd-pro"
+"brand": "ClonerAlliance"
+"model": "UHD Pro CA-989UP"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
+"summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
+"specs":
+  "host_interface": "USB 3.0 UVC"
+  "hdmi_input": "HDMI 2.0, 3840x2160p60"
+  "passthrough": "3840x2160p60"
+  "capture_summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MP4 standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+  "encoded_host_output": "Not established; distinguish USB video from onboard storage encoding"
+  "standalone_recording": "USB storage / micro SD"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing"
+  "os_support": "Windows / mac OS / Linux UVC"
+  "uvc_uac": "UVC; UAC not independently specified"
+  "edid_controls": "unknown"
+  "latency": "Passthrough <90 ms"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer-wide policy says ClonerAlliance products cannot display or capture HDCP-protected content."
+    "scope": "capture"
+    "source_url": "https://www.cloner-alliance.com/blog/post/cloneralliance-standalone-video-recorders-support-external-media-sticks/"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "ClonerAlliance"
+    "seller_country": "US brand; shipment origin varies"
+    "amount": 278.5
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "IN STOCK and Add to Cart on model page"
+    "shipping": "Worldwide free standard 15–20 business days; recipient pays import taxes"
+    "tax": "Import taxes extra"
+    "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
+    "title": "Cloner Alliance UHD Pro CA-989UP"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.cloner-alliance.com/blog/post/cloneralliance-standalone-video-recorders-support-external-media-sticks/"
+    "title": "ClonerAlliance protected-content policy"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "H.264/H.265 encode local recordings; the UVC 4K60 claim does not establish encoded H.26x output to the host."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,89 @@
+"id": "zowietek-zowiebox"
+"brand": "Zowietek"
+"model": "ZowieBox New Gen 30621-XYZ"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://enterprise.zowietek.com/product/4k-video-streaming-encoder-decoder/"
+"summary": "30fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet"
+  "hdmi_input": "HDMI 2.0up to4K60"
+  "passthrough": "4K60/1080p120 loop; those inputs capture 1080p60"
+  "capture_summary": "4K30 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/product/4k-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 max 50 Mbps"
+  "encoded_host_output": "H26x IP; USB output not established"
+  "standalone_recording": "TF/USB/NASfiles"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "HDR10/Dolbylisted forloopthrough"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "B&HHDCPsupport Yes; scopeundefined; not protectedcaptureproof"
+    "scope": "unspecified"
+    "source_url": "https://www.bhphotovideo.com/c/product/1945271-REG/zowietek_30621_102_4k_hdmi_ndi_video.html/overview"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers":
+  - "seller": "Zowietekofficial"
+    "seller_country": "China"
+    "amount": 189
+    "amount_max": 199
+    "currency": "USD"
+    "price_type": "range"
+    "moq": 1
+    "stock": "Select NDI/non NDI/color; Add to Cart"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": "Taxes not included on official store; local marketplace tax/shipping rules differ."
+    "url": "https://zowietek.com/store/product/4k-ndi-video-encoder-decoder/"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "seller": "B&H"
+    "seller_country": "USA"
+    "amount": 199
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "In stock"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": ""
+    "url": "https://www.bhphotovideo.com/c/product/1945271-REG/zowietek_30621_102_4k_hdmi_ndi_video.html/overview"
+    "checked_at": "2026-10-10"
+    "notes": "Exactretail SKU30621-102; variant equivalenceunverified."
+"sources":
+  - "url": "https://enterprise.zowietek.com/product/4k-video-streaming-encoder-decoder/"
+    "title": "Zowietek Zowie Box New Gen 30621-XYZ"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://zowietek.com/store/product/4k-ndi-video-encoder-decoder/"
+    "title": "Zowietekofficial Zowie Box New Gen 30621-XYZ"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.bhphotovideo.com/c/product/1945271-REG/zowietek_30621_102_4k_hdmi_ndi_video.html/overview"
+    "title": "B&H Zowie Box New Gen 30621-XYZ"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "4K30 encoding requires input within 4K30. 4K60/1080p120 input is downscaled to 1080p60. The 30621 family varies in NDI license, color and hardware revision."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,83 @@
+"id": "velocap-x-superpro"
+"brand": "Velocap"
+"model": "X-SuperPro"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "4K60 H26x local files; 4K60 MJPEG USB host output"
+"specs":
+  "host_interface": "USB 3.0 UVC"
+  "hdmi_input": "HDMI 2.0, 3840x2160p60; DP Alt Mode source input"
+  "passthrough": "3840x2160p60"
+  "capture_summary": "4K60 H26x local files; 4K60 MJPEG USB host output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-superpro-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "USB UVC"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-superpro-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+  "encoded_host_output": "MJPEG 4K60 USB; H.264/H.265 documented for local recording, not USB stream"
+  "standalone_recording": "USB storage / micro SD"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing"
+  "os_support": "Windows / mac OS / Linux UVC"
+  "uvc_uac": "UVC / UAC"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "C4i claims localHDCP1.4/2.2 removal for relatedUMS600. X-SuperPro compatibility/equivalence is seller-attributed; exactX-SuperPro firmware behavior not demonstrated."
+    "scope": "standalone"
+    "source_url": "https://c4i.com.pl/artykuly/nagraj-swoje-ulubione-mecze-w-4k/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers":
+  - "seller": "C4i"
+    "seller_country": "Poland"
+    "amount": 1579
+    "amount_max": null
+    "currency": "PLN"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "1 unit shown on fresh open; search cache had 6"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": "VAT inclusion not confirmed in extracted page"
+    "url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-superpro-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-superpro-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
+    "title": "C4i X-Super Pro"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://c4i.com.pl/artykuly/nagraj-swoje-ulubione-mecze-w-4k/"
+    "title": "C4i market article with local HDCP removal statement"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Cannot record to PC and local USB/micro SD simultaneously, per seller."
+  - "C4i says U600/UMS600 and X-Super Pro are compatible; equivalence to UMAGICAP UMS600 firmware unverified and public OEM site explicitly blocks protected content."
+  - "Do not transfer the relatedUMS600 HDCP removal claim to this exact model without identity/firmware evidence."
+"research_status": "documented"
+"research_group": "encoded_oem"

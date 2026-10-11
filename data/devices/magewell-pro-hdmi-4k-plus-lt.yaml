@@ -1,0 +1,67 @@
+"id": "magewell-pro-hdmi-4k-plus-lt"
+"brand": "Magewell"
+"model": "ProCapture HDMI4KPlusLT11152"
+"category": "pcie_capture"
+"origin": "China,Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt"
+"summary": "Raw4K60;8bit4:2:0/4:2:2/4:4:4;10bit4:4:4;1440p144/1080p240withEDID"
+"specs":
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "host_interface": "PCIeGen2×4"
+  "hdmi_input": "HDMI2.0 594MHzreceiver"
+  "passthrough": "4K60HDMIloopthrough"
+  "capture_summary": "Raw4K60;8bit4:2:0/4:2:2/4:4:4;10bit4:4:4;1440p144/1080p240withEDID"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2/BGR24"
+      "codec": null
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "HDR10/full10bit processing"
+  "edid_controls": "CustomEDID"
+  "os_support": "Windows/Linux/macOS driver"
+  "latency": "SDKlowlatencymode64scanlines"
+  "audio": "Up to8channelHDMI viaSDK"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "GeneralMagewellcapture policy excludesHDCP signals;model-specific test not found."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "iViewData"
+    "seller_country": "United Kingdom"
+    "amount": 604
+    "currency": "GBP"
+    "price_type": "unverified"
+    "moq": 1
+    "stock": "UK stock;same-day dispatch"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "ExVAT"
+    "url": "https://iviewdata.com/product/pro-capture-hdmi-4k-plus-lt/"
+    "checked_at": "2026-10-10"
+    "notes": "Search result;direct page verification pending"
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt"
+    "title": "ProCapture HDMI4KPlusLT11152 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://iviewdata.com/product/pro-capture-hdmi-4k-plus-lt/"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "kind": "manufacturer"
+    "title": "Claim reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "8K60does not establish4K120;4K120 absent from listed modes."
+"research_status": "partial"
+"research_group": "professional_capture"

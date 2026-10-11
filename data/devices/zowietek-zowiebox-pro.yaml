@@ -1,0 +1,76 @@
+"id": "zowietek-zowiebox-pro"
+"brand": "Zowietek"
+"model": "ZowieBox Pro 30721-110"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
+"summary": "60fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet/Wi Fi6; USB UVCin/out advertised"
+  "hdmi_input": "HDMI 2.0up to4K60"
+  "passthrough": "4K60 HDMI loop"
+  "capture_summary": "4K60 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 max 200 Mbps/H.265 max 120 Mbps"
+  "encoded_host_output": "H.264/H.265 over IP. USB UVC webcam output exists, but its supported codecs are not specified."
+  "standalone_recording": "TF/USB/NASfiles"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Manufacturer confirms macOS native UVC output in OBS, Zoom and QuickTime; IP reception depends on application."
+  "uvc_uac": "USB UVC device mode explicitly works as a webcam; host mode supports storage and UVC cameras."
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "123x68x29.6mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "Zowietekofficial"
+    "seller_country": "China"
+    "amount": 399
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Add to Cart; launch/preorderstatus differsacrosspages"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": "Taxes not included on official store; local marketplace tax/shipping rules differ."
+    "url": "https://zowietek.com/store/product/zowiebox-pro-4k60-ai-video-encoder-decoder-ndi6-wifi6/"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
+    "title": "Zowietek Zowie Box Pro 30721-110"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://zowietek.com/store/product/zowiebox-pro-4k60-ai-video-encoder-decoder-ndi6-wifi6/"
+    "title": "Zowietekofficial Zowie Box Pro 30721-110"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://zowietek.com/knowledge-base/does-zowiebox-pros-uvc-out-support-mac/"
+    "title": "ZowieBox Pro UVC output and macOS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Direct HTTP read of article body; web fetch intermittently timed out."
+  - "url": "https://zowietek.com/knowledge-base/how-to-switch-usb-host-device-mode/"
+    "title": "ZowieBox Pro USB host/device switching"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Direct HTTP read of article body; web fetch intermittently timed out."
+"notes":
+  - "The $399 offer is SKU 30721-110 with NDI; 30721-100 without NDI also exists with no checked price. HDR and HDCP policy remain unknown. UVC output is real, but H.264/H.265 over UVC is not established."
+"research_status": "documented"
+"research_group": "encoded_oem"

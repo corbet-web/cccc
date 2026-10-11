@@ -1,0 +1,53 @@
+"id": "acasis-vc-002pro"
+"brand": "ACASIS"
+"model": "VC-002Pro"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+"summary": "Manufacturer claims; hands-on verification pending."
+"specs":
+  "host_interface": "USB3.2 Gen1"
+  "hdmi_input": "4K60 HDMI"
+  "passthrough": "No HDMI loop-out documented"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12/MJPEG; 1080p240 MJPEG"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG; no H.264/H.265 documented"
+  "encoded_host_output": "MJPEG/raw"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 26.9
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed"
+    "shipping": "Free over $29 advertised; destination eligibility unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+    "checked_at": "2026-10-10"
+    "notes": "Live manufacturer Shopify catalogue variant available=true."
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+    "title": "ACASIS VC-002Pro"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "Model name inferred from manufacturer image filenames VC-002Pro; verify printed model."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

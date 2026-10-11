@@ -60,3 +60,6 @@ body:has(#compareBar:not([hidden])){padding-bottom:105px}
 .downloads{position:relative;font-size:12px}.downloads summary{cursor:pointer;font-weight:600;list-style:none}.downloads>div{position:absolute;right:0;top:28px;display:grid;gap:10px;width:190px;padding:15px;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 8px 24px #16212b18;z-index:5}.downloads a{white-space:nowrap}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 button.brand{padding:0;border:0;background:transparent}
+
+/* Status messages announce results without intercepting the controls below. */
+.notice{pointer-events:none}

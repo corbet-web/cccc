@@ -1,0 +1,56 @@
+"id": "mirabox-hsv321"
+"brand": "Mirabox"
+"model": "HSV321"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Market catalogue record;claim precision noted in fields."
+"specs":
+  "host_interface": "USB3.0"
+  "hdmi_input": "HDMI;maximum not verified here"
+  "passthrough": "HDMI loop-out;4K60 not established"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://images-na.ssl-images-amazon.com/images/I/91TynouyHEL.pdf"
+      "evidence_type": "manufacturer"
+  "os_support": "Linux/Windows/macOS marketed;2019test firmware caveat"
+  "onboard_encoding": "Not documented"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "2019 hands-on reviewer reports HDCP capture after firmware update;HDCP version/source unspecified"
+    "scope": "capture"
+    "source_url": "https://www.reddit.com/r/linux_gaming/comments/c5m1at/i_tested_4_linuxcompatible_usb_30_hdmi_capture/"
+    "evidence_type": "hands_on"
+    "status": "claimed_supported"
+"offers":
+  - "seller": "2019review Amazon offer"
+    "seller_country": ""
+    "amount": 99
+    "currency": "USD"
+    "price_type": "historic"
+    "moq": 1
+    "stock": "unknown"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Unspecified"
+    "url": "https://www.reddit.com/r/linux_gaming/comments/c5m1at/i_tested_4_linuxcompatible_usb_30_hdmi_capture/"
+    "checked_at": "2026-10-10"
+    "notes": "Historic reviewer price;not current offer."
+"sources":
+  - "url": "https://images-na.ssl-images-amazon.com/images/I/91TynouyHEL.pdf"
+    "title": "Mirabox HSV321"
+    "kind": "manual"
+    "checked_at": "2026-10-10"
+  - "url": "https://www.reddit.com/r/linux_gaming/comments/c5m1at/i_tested_4_linuxcompatible_usb_30_hdmi_capture/"
+    "title": "2019 four capture card Linux test"
+    "kind": "forum"
+    "checked_at": "2026-10-10"
+    "notes": "Historic anecdote;firmware sensitive and videoquality instability reported."
+"notes":
+  - "Firmware update needed for audio;Windows updater.2019review not evidence for current revisions."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

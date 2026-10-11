@@ -1,4 +1,4 @@
-name = "cptr"
+name = "cccc"
 compatibility_date = "2026-10-10"
 workers_dev = true
 
@@ -6,5 +6,5 @@ workers_dev = true
 directory = "./dist"
 
 [[routes]]
-pattern = "cptr.corbet.ch"
+pattern = "cccc.corbet.ch"
 custom_domain = true

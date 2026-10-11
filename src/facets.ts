@@ -2,7 +2,7 @@
 export type ClaimState = 'claimed' | 'no' | 'unknown';
 export type EncodingPath = 'usb' | 'ip' | 'local' | 'unspecified' | 'silicon';
 export interface CaptureMode {
-  width?: number; height?: number; fps?: number; format?: string | null;
+  width?: number | null; height?: number | null; fps?: number | null; format?: string | null;
   codec?: string | null; hdr?: boolean | null; os?: string | null;
   source_url?: string; evidence_type?: string; [key: string]: unknown;
 }

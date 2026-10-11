@@ -1,0 +1,73 @@
+"id": "ezcap-406"
+"brand": "ezcap / ForwardVideo"
+"model": "406"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap406"
+"summary": "Manufacturer-documented capture product; no encrypted-input behavior established."
+"specs":
+  "host_interface": "PCIe3.0 x2"
+  "hdmi_input": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "passthrough": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "capture_summary": "4K144 MJPEG; 4K60 NV12; 4K50 YUY2; 4K30 RGB24; 4K30 P010"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap406"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap406"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap406"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap406"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "source_url": "https://www.ezcap.com/ezcap406"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows10/11"
+  "hdr_capture": "P010 modes listed"
+  "hdr_passthrough": "Yes"
+  "vrr": "Yes"
+  "dimensions": "151x121x22mm"
+  "audio": "HDMI, microphone input, line output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap406"
+    "title": "ezcap 406 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "Manufacturer warns DSC-capable monitor may limit input/passthrough to 4K120."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

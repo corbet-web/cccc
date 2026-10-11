@@ -1,22 +1,29 @@
 {
-  "name": "@corbet-labs/cptr",
+  "name": "@corbet-labs/cccc",
   "version": "0.1.0",
   "private": true,
-  "description": "A sourced capture-hardware market explorer",
+  "description": "Capture Card Comparison Catalogue",
   "type": "module",
   "engines": {
     "node": ">=26"
   },
   "scripts": {
-    "build": "node scripts/build.ts",
-    "check": "tsc --noEmit",
-    "test": "node --test tests/*.test.ts",
-    "dev": "node scripts/serve.ts",
-    "verify": "npm run check && npm test && npm run build"
+    "build": "node scripts/build.ts && vite build",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "node --test tests/*.test.ts && uv run python -m unittest discover -s tests -p test_cli.py",
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "verify": "npm run check && npm test && npm run build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
   },
   "devDependencies": {
+    "@sveltejs/adapter-static": "^4.0.0",
+    "@sveltejs/kit": "^3.0.1",
     "@types/node": "26.6.5",
-    "esbuild": "0.28.2",
-    "typescript": "7.0.2"
-  }
+    "svelte": "^5.57.2",
+    "svelte-check": "^4.7.6",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.4",
+    "yaml": "^2.9.1"
+  },
+  "license": "FSL-1.1-ALv2"
 }

@@ -1,0 +1,44 @@
+"id": "hdfury-vrroom"
+"brand": "HDFury"
+"model": "8K VRROOM 40Gbps"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/8k-vrroom-40gbps/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Configurable HDMI processor frontend; no capture function."
+"specs":
+  "passthrough": "HDMI 2.1 FRL5, 40 Gbps; up to 4K120 with HDR / VRR"
+  "capture_summary": "No capture function"
+  "onboard_encoding": "None"
+  "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision advertised"
+  "vrr": "FRL VRR supported"
+  "edid_controls": "Custom EDID and HDCP conversion controls"
+"notes":
+  - "PCB V2/V3 is required for FRL-to-TMDS downscaling."
+  - "Manufacturer pricing includes power-supply and bulk variants; the recorded starting price is not the Swiss landed cost."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/8k-vrroom-40gbps/"
+    "title": "HDFury 8K VRROOM40Gbps"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "HDFury"
+    "amount": 549
+    "currency": "USD"
+    "url": "https://hdfury.com/product/8k-vrroom-40gbps/"
+    "price_type": "from"
+    "stock": "InStock in product structured data"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": "Lowest listed variant price; bulk variants are not individual prices."
+    "seller_country": null
+"hdcp_claims":
+  - "statement": "HDCP version conversion advertised; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/8k-vrroom-40gbps/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

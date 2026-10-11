@@ -1,0 +1,76 @@
+"id": "zowietek-zowierec"
+"brand": "Zowietek"
+"model": "ZowieREC"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://enterprise.zowietek.com/product/4k-hdmi-video-recorder/"
+"summary": "H.264/H.265 local 4K30 files; 4K60 input downscales to 1080p60"
+"specs":
+  "host_interface": "Gigabit Ethernet"
+  "hdmi_input": "HDMI 2.0up to4K60"
+  "passthrough": "4K60 HDMI loop"
+  "capture_summary": "H.264/H.265 local 4K30 files; 4K60 input downscales to 1080p60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Standalone MP4/MOV/TS recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/product/4k-hdmi-video-recorder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 max 50 Mbps"
+  "encoded_host_output": "H26x localfiles; IPstreamavailability variantdependent"
+  "standalone_recording": "TF/USB/NASfiles"
+  "hdr_capture": "No permanufacturer FAQ"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Protocol/app dependent; OS exclusion not established"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer FAQ says HDCPinput giveserror/nothing"
+    "scope": "standalone"
+    "source_url": "https://enterprise.zowietek.com/knowledge-base/does-it-support-hdcp/"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "ZowietekOfficialStore/Walmart"
+    "seller_country": "USA"
+    "amount": 199
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Add to Cart"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": "Taxes not included on official store; local marketplace tax/shipping rules differ."
+    "url": "https://www.walmart.com/ip/19714113026?classType=undefined&variantFieldId=actual_color"
+    "checked_at": "2026-10-10"
+    "notes": "HDMIonly199; HDMI+CVBSbundle179 onsamepage."
+"sources":
+  - "url": "https://enterprise.zowietek.com/product/4k-hdmi-video-recorder/"
+    "title": "Zowietek Zowie REC"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://enterprise.zowietek.com/knowledge-base/does-it-support-hdcp/"
+    "title": "Zowie REC HDCPFAQ"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.walmart.com/ip/19714113026?classType=undefined&variantFieldId=actual_color"
+    "title": "Zowietek Official Store/Walmart Zowie REC"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "4K60 input records 1080p60; native 4K30 input permits 4K30 recording. Do not infer 4K60 recording from the generic resolution list."
+"research_status": "documented"
+"research_group": "encoded_oem"

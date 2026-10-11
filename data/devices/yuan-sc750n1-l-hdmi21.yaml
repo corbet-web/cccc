@@ -1,0 +1,50 @@
+"id": "yuan-sc750n1-l-hdmi21"
+"brand": "YUAN"
+"model": "SC750N1-L HDMI2.1"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/6"
+"summary": "4K120raw capture and loop;8Kinput also advertised"
+"specs":
+  "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "host_interface": "PCIeGen3×8"
+  "hdmi_input": "HDMI2.1"
+  "passthrough": "8K60/4K120HDMI2.1loopthrough"
+  "capture_summary": "4K120raw capture and loop;8Kinput also advertised"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": "Raw; per-format120fps limits unspecified"
+      "codec": null
+      "source_url": "https://www.yuan.com.tw/product/6"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels"
+  "audio": "Stereo16bit32–48kHz"
+  "dimensions": "120×68.9mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "YUAN/BVM UKdistribution"
+    "seller_country": "Taiwan/UnitedKingdom"
+    "amount": null
+    "currency": "USD"
+    "price_type": "quote"
+    "moq": null
+    "stock": "unknown"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": ""
+    "url": "https://www.yuan.com.tw/product/6"
+    "checked_at": "2026-10-10"
+    "notes": "No public price;quotationneeded."
+"sources":
+  - "url": "https://www.yuan.com.tw/product/6"
+    "title": "SC750N1-L HDMI2.1 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Manufacturer resolution list includes3840x2160 and4096x2160 at120fps. Per-format120fps limits are not separately tabulated."
+"research_status": "partial"
+"research_group": "professional_capture"

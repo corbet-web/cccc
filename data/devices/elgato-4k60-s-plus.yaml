@@ -1,0 +1,56 @@
+"id": "elgato-4k60-s-plus"
+"brand": "Elgato"
+"model": "4K60 S+ (legacy)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/360038454271-Elgato-Game-Capture-4K60-S-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "Legacy 4K60 onboard H.264/HEVC recorder, distinct from the current 4K S."
+"specs":
+  "host_interface": "USB 3.0 Type-C plus separate Type-C power"
+  "hdmi_input": "HDMI 2.0, unencrypted"
+  "passthrough": "4K60"
+  "capture_summary": "4K60 H.264 SDR or HEVC HDR"
+  "onboard_encoding": "H.264 SDR up to 200 Mbps; HEVC HDR up to 140 Mbps"
+  "encoded_host_output": "Encoded USB behavior in Elgato 4K Capture Utility; generic compressed UVC not established"
+  "standalone_recording": "SD card standalone recording"
+  "hdr_capture": "HEVC 4K60 HDR"
+  "os_support": "Windows 10 listed; macOS unsupported"
+  "dimensions": "142 x 111 x 32 mm; 345 g"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Standalone / encoded USB"
+      "codec": "H.264"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360038454271-Elgato-Game-Capture-4K60-S-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Standalone / encoded USB"
+      "codec": "H.265"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360038454271-Elgato-Game-Capture-4K60-S-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": true
+"notes":
+  - "EOL status is explicitly documented; no current used/refurbished seller price established."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/360038454271-Elgato-Game-Capture-4K60-S-Technical-Specifications"
+    "title": "Elgato 4K60 S+ (legacy)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360027963752-Elgato-4K-Capture-Utility-Software-Interface"
+    "title": "Elgato 4K Capture Utility encoded S+ USB behavior"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"offers": []
+"hdcp_claims":
+  - "statement": "Unencrypted HDMI only."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/360038454271-Elgato-Game-Capture-4K60-S-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

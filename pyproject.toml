@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cccc"
+version = "0.1.0"
+description = "Capture Card Comparison Catalogue command line client"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "FSL-1.1-ALv2"
+license-files = ["LICENSE.md"]
+dependencies = ["typer>=0.16,<1", "jmespath>=1,<2", "ruamel.yaml>=0.18,<1", "jsonschema>=4,<5"]
+
+[project.scripts]
+cccc = "cccc.cli:app"
+
+[project.urls]
+Repository = "https://git.corbet.ch/corbet-web/cccc"
+
+[tool.hatch.build.targets.wheel]
+packages = ["cli/cccc"]

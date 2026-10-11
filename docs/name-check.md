@@ -1,3 +1,9 @@
+# Current name: cccc
+
+Selected 2026-10-11: Capture Card Comparison Catalogue. Bare npm `cccc` and crates.io `cccc` are occupied by unrelated projects. PyPI `cccc` and scoped npm/JSR `@corbet-labs/cccc` had no exact entries at the time of the check; absence is not a reservation.
+
+The following dated screen records the former working name.
+
 # cptr package-name check
 
 Checked 2026-10-10T20:56:45.228453+00:00. Read-only; no packages reserved or published.

@@ -1,0 +1,51 @@
+"id": "ezcap-350-hd-pvr-pro"
+"brand": "ezcap"
+"model": "350 HD PVR Pro"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.ezcap.com/ezcap350"
+"summary": "Manufacturer claims pending hands-on verification."
+"specs":
+  "host_interface": "USB3.0 Type-C;Ethernet"
+  "hdmi_input": "HDMI2.0 4K60"
+  "passthrough": "4K60"
+  "capture_summary": "1080p60 maximum;4K passthrough only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "source_url": "https://www.ezcap.com/ezcap350"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "source_url": "https://www.ezcap.com/ezcap350"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.ezcap.com/ezcap350"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 up16Mbps"
+  "encoded_host_output": "USB H.264 explicitly listed;RTMP/RTSP output"
+  "standalone_recording": "H.264 MP4 to USB flash/HDD up2TB,FAT32/exFAT"
+  "audio": "HDMI,microphone input,headphone output"
+  "uvc_uac": "UVC stated"
+  "dimensions": "140x80x27mm;180g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap350"
+    "title": "ezcap 350 HD PVR Pro"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

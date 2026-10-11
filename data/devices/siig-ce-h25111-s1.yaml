@@ -1,0 +1,65 @@
+"id": "siig-ce-h25111-s1"
+"brand": "SIIG"
+"model": "Live Game HDMI Capture PCIe Card CE-H25111-S1"
+"category": "pcie_capture"
+"manufacturer_url": "https://siig.com/products/live-game-hdmi-capture-pcie-card"
+"origin": "US brand; TAA compliant advertised"
+"summary": "1080p60 capture with 4K60 HDMI input/loopout and a published chipset combination."
+"specs":
+  "host_interface": "PCIe 2.0 x1"
+  "hdmi_input": "4K60 YUV444"
+  "passthrough": "4K60 YUV444"
+  "capture_summary": "1080p60 MJPEG / YUY2"
+  "onboard_encoding": "MJPEG; H.264 software compression"
+  "encoded_host_output": "MJPEG/YUY2"
+  "audio": "Line-in mix with HDMI audio"
+  "os_support": "Exact current OS support not established in this sweep"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "hdr": null
+      "source_url": "https://siig.com/products/live-game-hdmi-capture-pcie-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "hdr": null
+      "source_url": "https://siig.com/products/live-game-hdmi-capture-pcie-card"
+      "evidence_type": "manufacturer"
+"notes": []
+"research_status": "documented"
+"sources":
+  - "url": "https://siig.com/products/live-game-hdmi-capture-pcie-card"
+    "title": "SIIG Live Game HDMI Capture PCIe Card CE-H25111-S1"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://siig.com/products/live-game-hdmi-capture-pcie-card.js"
+    "title": "SIIG public product/variant data"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": "SKU and USD 399.99 / available=true; USD confirmed in storefront Shopify.currency."
+"offers":
+  - "seller": "SIIG"
+    "amount": 399.99
+    "currency": "USD"
+    "url": "https://siig.com/products/live-game-hdmi-capture-pcie-card.js"
+    "price_type": "fixed"
+    "stock": "Available=true in product data"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": "Default variant SKU CE-H25111-S1. Stock data is not a checkout confirmation."
+    "seller_country": "US"
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "EJ168A + ITE6663 + ITE6881"
+    "statement": "EJ168A + ITE6663 + ITE6881"
+    "source_url": "https://siig.com/products/live-game-hdmi-capture-pcie-card"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,64 @@
+"id": "econsystems-sx3-hdmi-rdk"
+"brand": "e-con Systems"
+"model": "SX3 HDMI 4K to USB3 Capture RDK"
+"category": "reference_platform"
+"manufacturer_url": "https://www.e-consystems.com/cypress-sx3/hdmi-4k-to-usb3-capture-card-rdk.asp"
+"origin": "India / Infineon platform"
+"summary": "Assembled reference-kit purchase lead for 4K30 capture."
+"specs":
+  "host_interface": "USB 3.1"
+  "hdmi_input": "HDMI"
+  "passthrough": "Not established"
+  "capture_summary": "4K30 / 1080p60 YUV"
+  "onboard_encoding": "Raw YUV, no H26x documented"
+  "uvc_uac": "UVC/UAC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUV"
+      "codec": null
+      "hdr": null
+      "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-SX3-HDMI-4K-Capture-Card-Solution-Demo-Kit/ta-p/282512"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV"
+      "codec": null
+      "hdr": null
+      "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-SX3-HDMI-4K-Capture-Card-Solution-Demo-Kit/ta-p/282512"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The seller page fetch failed; Infineon links it as the RDK purchase path."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.e-consystems.com/cypress-sx3/hdmi-4k-to-usb3-capture-card-rdk.asp"
+    "title": "e-con Systems SX3 HDMI 4K to USB3 Capture RDK"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-SX3-HDMI-4K-Capture-Card-Solution-Demo-Kit/ta-p/282512"
+    "title": "Infineon SX3 HDMI capture reference"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "e-con Systems"
+    "amount": null
+    "currency": null
+    "url": "https://www.e-consystems.com/cypress-sx3/hdmi-4k-to-usb3-capture-card-rdk.asp"
+    "price_type": "quote"
+    "stock": "unknown"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": ""
+    "seller_country": "India"
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "EZ-USB SX3 + Lattice ECP5 + unspecified HDMI receiver"
+    "statement": "EZ-USB SX3 + Lattice ECP5 + unspecified HDMI receiver"
+    "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-SX3-HDMI-4K-Capture-Card-Solution-Demo-Kit/ta-p/282512"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

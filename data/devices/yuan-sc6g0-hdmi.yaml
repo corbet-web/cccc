@@ -1,0 +1,86 @@
+"id": "yuan-sc6g0-hdmi"
+"brand": "YUAN"
+"model": "SC6G0N1 HDMI 2.0"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/ja/product/428"
+"summary": "60fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet +USB 3.0 UVC"
+  "hdmi_input": "HDMI 2.0 UHD 4K60"
+  "passthrough": "4K60 HDMI output; concurrent loop mode needs verification"
+  "capture_summary": "4K60 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.yuan.com.tw/ja/product/428"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "USB UVC"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.yuan.com.tw/ja/product/428"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "USB UVC NV12"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.yuan.com.tw/ja/product/428"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 up to 64 Mbps"
+  "encoded_host_output": "Explicit H.264/H.265 UVC at2160p60; also IP"
+  "standalone_recording": "unknown"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
+  "uvc_uac": "UVC supported; UAC unspecified"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "Assured Systems"
+    "seller_country": "UK/USA"
+    "amount": null
+    "amount_max": null
+    "currency": "GBP"
+    "price_type": "quote"
+    "moq": null
+    "stock": "Available; Request quote"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": ""
+    "url": "https://www.assured-systems.com/yuan-sc6g0n1-hdmi2-0-1ch-hdmi2-0-4kp60-encoderdecoder/"
+    "checked_at": "2026-10-10"
+    "notes": "EMEA dispatch DHL from UK; price notpublic."
+"sources":
+  - "url": "https://www.yuan.com.tw/ja/product/428"
+    "title": "YUAN SC6G0N1 HDMI 2.0"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.assured-systems.com/yuan-sc6g0n1-hdmi2-0-1ch-hdmi2-0-4kp60-encoderdecoder/"
+    "title": "Assured Systems SC6G0N1 HDMI 2.0"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "H.264/H.265 over USB UVC explicitly reaches 4K60. HDMI output is listed, but concurrent input-to-output passthrough needs confirmation."
+"research_status": "documented"
+"research_group": "encoded_oem"

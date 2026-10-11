@@ -1,0 +1,309 @@
+- "name": "ForwardVideo / ezcap"
+  "origin": "Shenzhen, China"
+  "url": "https://www.ezcap.com"
+  "contact": "info@ezcap.com"
+  "capabilities": "USB/PCIe capture and recorder products"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "https://www.ezcap.com/ezcap401"
+  "notes": []
+- "name": "ACASIS Electronics"
+  "origin": "China"
+  "url": "https://www.acasis.com"
+  "contact": "support@acasis.com; partner@acasis.com"
+  "capabilities": "USB,PCIe,Thunderbolt/USB4 capture;multi-channel boards"
+  "sample_moq": 1
+  "chipset_families": []
+  "sources":
+    - "https://www.acasis.com/products.json?limit=250"
+  "notes":
+    - "Retailvariants and availability from official live catalogue."
+- "name": "Hagibis"
+  "origin": "Shanghai,China"
+  "url": "https://en.hagibis.com"
+  "contact": "support@hagibis.com"
+  "capabilities": "Consumer capture, docks and cableproducts"
+  "sample_moq": null
+  "chipset_families":
+    - "MS2130onUHC10"
+  "sources":
+    - "https://cn.hagibis.com/products/ch10"
+  "notes": []
+- "name": "MiraBox"
+  "origin": "China (verify current corporate identity)"
+  "url": "https://mirabox.net"
+  "contact": "support@mirabox.net; business@mirabox.net"
+  "capabilities": "Capture products historically;currentfocusstreamcontrol panels"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "https://mirabox.net/ja/collections/capture"
+  "notes":
+    - "Search-indexed capturecollectionlists$84.99product,but live catalogue contains nocaptureSKU;do notclaimcurrent availability."
+- "name": "UMAGICAP"
+  "origin": "China; exact legal entity not established"
+  "url": "https://www.umagicap.com/"
+  "contact": "Not extracted"
+  "capabilities": "Recorder and USB capture-card product family; possible OEM lead"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://www.umagicap.com/js/umagicap.js"
+      "title": "Manufacturer site product data"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No public price or verified chipset identification."
+- "name": "C4i / Consultants for Industry"
+  "origin": "Poland"
+  "url": "https://c4i.com.pl/"
+  "contact": "Website inquiry form; no inquiry sent"
+  "capabilities": "Sells Velocap recorder variants with local HDCP removal claim"
+  "sample_moq": 1
+  "chipset_families": []
+  "sources":
+    - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-u600-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
+      "title": "U600 product listing"
+      "kind": "seller"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "International delivery/variant/firmware needs confirmation."
+- "name": "YUAN High-Tech"
+  "origin": "Taiwan"
+  "url": "https://www.yuan.com.tw/"
+  "contact": "Websitecontact"
+  "capabilities": "Professionalencoder/capturehardware; ODM"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://www.yuan.com.tw/"
+      "title": "YUAN High-Tech"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No supplier inquiry or purchase performed."
+- "name": "Shenzhen Mine Technology"
+  "origin": "China"
+  "url": "https://www.szminetech.com/"
+  "contact": "Websiteinquiry"
+  "capabilities": "H26x4K60IPencoders; customization"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://www.szminetech.com/"
+      "title": "Shenzhen Mine Technology"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No supplier inquiry or purchase performed."
+- "name": "Shenzhen URay Technology"
+  "origin": "China"
+  "url": "https://www.szuray.com/"
+  "contact": "sales@szuray.com;laura@szuray.com"
+  "capabilities": "OEM/ODMlogo/shell/language/function"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://www.szuray.com/"
+      "title": "Shenzhen URay Technology"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No supplier inquiry or purchase performed."
+- "name": "Zowietek Electronics"
+  "origin": "Shanghai, China"
+  "url": "https://zowietek.com/"
+  "contact": "sales@zowietek.com;+86-21-50277371"
+  "capabilities": "Brandedencoders/recorders; OEM/ODM"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://zowietek.com/"
+      "title": "Zowietek Electronics"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No supplier inquiry or purchase performed."
+- "name": "Tevii"
+  "origin": "Taiwan"
+  "url": "https://www.tevii.com/"
+  "contact": "Websitecontact"
+  "capabilities": "Standalone4Krecorders"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://www.tevii.com/"
+      "title": "Tevii"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No supplier inquiry or purchase performed."
+- "name": "GoMax Electronics"
+  "origin": "Hsinchu County, Taiwan"
+  "url": "https://www.gomax-electronics.com.tw/"
+  "contact": "sales@gomax-electronics.com.tw; +886-3-668-1958"
+  "capabilities": "Video streaming/capture/recording hardware and ODM customization"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://www.gomax-electronics.com.tw/products/listContent/3"
+      "title": "GoMax Live Streaming catalog"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No supplier inquiry or purchase performed."
+- "name": "AVMATRIX/ZhangzhouMatrixElectronicTechnology"
+  "origin": "China,Zhangzhou"
+  "url": "https://www.avmatrix.com/"
+  "contact": "sales@avmatrix.com"
+  "capabilities": "USB/PCIecapture;switchers;NDIencoders"
+  "sample_moq": "Retail single units"
+  "chipset_families": "Undisclosed"
+  "sources":
+    - "url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
+      "title": "Regional distributor"
+      "kind": "seller"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "Official.com/.net/.cn fetchfailed."
+- "name": "RGBlink"
+  "origin": "China,Xiamen"
+  "url": "https://www.rgblink.com/"
+  "contact": "sales@rgblink.com;+865925771197"
+  "capabilities": "USBcapture,mixers,streaming,recording,HDMIprocessing"
+  "sample_moq": "Retail single units"
+  "chipset_families": "Undisclosed"
+  "sources":
+    - "url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
+      "title": "Capturecarddatasheet"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "HDCPinput/loopcapabilitydoes not proveencrypted capture."
+- "name": "Magewell"
+  "origin": "China,Nanjing"
+  "url": "https://www.magewell.com/"
+  "contact": "Manufacturercontact/channelpages"
+  "capabilities": "ProfessionalUSB/PCIe/M.2capture,encoders,SDK"
+  "sample_moq": "Retail single units"
+  "chipset_families": "FPGA processing;exact ICs undisclosed"
+  "sources":
+    - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+      "title": "HDCP policy"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "Sellerdecryptionclaimcontradictsmanufacturer policy."
+- "name": "YUANHigh-Tech"
+  "origin": "Taiwan"
+  "url": "https://www.yuan.com.tw/"
+  "contact": "Manufacturercontactform"
+  "capabilities": "OEMPCIe/M.2capture;HDMI2.1 4K120/8K60;FPGA+ASIC;SDK;encoderplatforms"
+  "sample_moq": "Unknown;quotesample"
+  "chipset_families": "In-houseFPGA/ASIC;exact ICs undisclosed"
+  "sources":
+    - "url": "https://www.yuan.com.tw/product-info/7"
+      "title": "Official PCIe family"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "BVMUKdistributor https://www.bvm.co.uk/products/yuan-pcie-video-capture-cards-for-industrial-ai-and-broadcast-applications/"
+- "name": "SPARKLE/TUL"
+  "origin": "Taiwan"
+  "url": "https://www.sparkle.com.tw/en/EJ525DX"
+  "contact": "SPARKLEcontactform;+886277088708"
+  "capabilities": "RetailPCIecapture card"
+  "sample_moq": "1retail card"
+  "chipset_families": "EJ525DlinkedTUL;frontend unknown"
+  "sources":
+    - "url": "https://www.eevertech.com/edcontent_d.php?id=353&lang=tw&tb=1"
+      "title": "TUL integration"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "Siliconencoderdoes not proveH26xfinishedcardhost output."
+- "name": "THXtek"
+  "origin": "Shenzhen, China"
+  "url": "https://www.thxtek.com/news/CompanyNews/19.html"
+  "contact": "sales@thxtek.com; +86 75586583632"
+  "capabilities": "eEver designated IDH; capture design and ODM hardware/software"
+  "sample_moq": null
+  "chipset_families":
+    - "EJ511"
+    - "EJ521"
+    - "EJ523"
+    - "EJ525"
+    - "EJ535"
+    - "EJ537"
+  "sources":
+    - "url": "https://www.thxtek.com/news/CompanyNews/19.html"
+      "title": "THXtek eEver IDH announcement"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "Ready 4K60 H26x board sample and HDMI frontend are not confirmed."
+- "name": "OnwayTech"
+  "origin": "Shenzhen, China"
+  "url": "https://www.onwaytech.com/en/spcs/194.html"
+  "contact": "carl.deng@onwaytech.com"
+  "capabilities": "GSV2011 + FPGA + T630 HDMI-to-USB capture design"
+  "sample_moq": null
+  "chipset_families":
+    - "GSV2011"
+    - "FPGA"
+    - "T630"
+  "sources":
+    - "url": "https://www.onwaytech.com/en/spcs/194.html"
+      "title": "Onway capture platform"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "Board SKU, price and capture output fps are unknown."
+- "name": "GoMax Electronics"
+  "origin": "Taiwan"
+  "url": "https://www.gomax-electronics.com.tw/"
+  "contact": "sales@gomax-electronics.com.tw; +88636681958"
+  "capabilities": "Branded AV capture products and ODM services"
+  "sample_moq": null
+  "chipset_families": []
+  "sources":
+    - "url": "https://www.gomax-electronics.com.tw/products/view/1040"
+      "title": "GoMax capture device / ODM footer"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "Public prices are rare; retain models as quote leads."
+- "name": "Macnica / ITE / Infineon"
+  "origin": "Japan/Taiwan/Germany"
+  "url": "https://www.linkedin.com/posts/ite-tech-_itetech-it66651-macnica-activity-7496415975039303680-Ir_G"
+  "contact": "Manufacturer/distributorcontactroute"
+  "capabilities": "IT66651 + FX20 demonstration / reference platform"
+  "sample_moq": null
+  "chipset_families":
+    - "IT66651"
+    - "FX20"
+  "sources":
+    - "url": "https://www.linkedin.com/posts/ite-tech-_itetech-it66651-macnica-activity-7496415975039303680-Ir_G"
+      "title": "ITE Automation Taipei / Macnica demo"
+      "kind": "manufacturer"
+      "checked_at": "2026-10-10"
+      "notes": ""
+  "notes":
+    - "No assembled retail card or quote confirmed."

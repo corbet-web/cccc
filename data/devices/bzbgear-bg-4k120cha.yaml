@@ -1,0 +1,70 @@
+"id": "bzbgear-bg-4k120cha"
+"brand": "BZBGEAR"
+"model": "BG-4K120CHA"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/usb-c-4k120-video-capture-box-with-scaler-hdmi-2-1-loopout-audio-hdr10-to-sdr-conversion/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Raw 4K30 USB capture with higher-rate HDMI loopout."
+"specs":
+  "host_interface": "USB 3.1 Gen 1 Type-C, 5 Gbps"
+  "hdmi_input": "HDMI 2.1 FRL5, 40 Gbps, up to 4K120"
+  "passthrough": "4K120"
+  "capture_summary": "4K30 / 1080p120"
+  "onboard_encoding": "Software compression; raw RGB/YUY2/NV12/P010"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "hdr_capture": "HDR10-to-SDR conversion; HDR capture not established"
+  "hdr_passthrough": "4K120 HDR advertised"
+  "os_support": "Windows, Mac, Linux"
+  "uvc_uac": "UVC 1.0/1.1/1.5"
+  "audio": "HDMI and analog input; analog/TOSLINK output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "source_url": "https://bzbgear.com/product/usb-c-4k120-video-capture-box-with-scaler-hdmi-2-1-loopout-audio-hdr10-to-sdr-conversion/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "hdr": null
+      "source_url": "https://bzbgear.com/product/usb-c-4k120-video-capture-box-with-scaler-hdmi-2-1-loopout-audio-hdr10-to-sdr-conversion/"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The product headline describes passthrough, not capture."
+"research_status": "documented"
+"sources":
+  - "url": "https://bzbgear.com/product/usb-c-4k120-video-capture-box-with-scaler-hdmi-2-1-loopout-audio-hdr10-to-sdr-conversion/"
+    "title": "BZBGEAR BG-4K120CHA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://bzbgear.com/products/capture-cards-converters/capture-cards/?line=ProGear"
+    "title": "BZBGEAR capture catalogue prices"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "BZBGEAR"
+    "amount": 449
+    "currency": "USD"
+    "url": "https://bzbgear.com/products/capture-cards-converters/capture-cards/?line=ProGear"
+    "price_type": "fixed"
+    "stock": "unknown"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": "Catalogue advertised price; stock and Swiss shipping not established."
+    "seller_country": "US"
+"hdcp_claims":
+  - "statement": "HDCP compliance advertised; protected capture not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/usb-c-4k120-video-capture-box-with-scaler-hdmi-2-1-loopout-audio-hdr10-to-sdr-conversion/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

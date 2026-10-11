@@ -1,0 +1,86 @@
+"id": "minetech-e1026-4k"
+"brand": "MINE/MineTech"
+"model": "E1026-4K"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.szminetech.com/video-encoder/hdmi-video-encoder/4k60-hdmi-encoder.html"
+"summary": "60fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet"
+  "hdmi_input": "4096x2160p60/UHD 4K60/1440p144"
+  "passthrough": "Audio/video passthrough claimed; timing matrix not provided"
+  "capture_summary": "4K60 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.szminetech.com/video-encoder/hdmi-video-encoder/4k60-hdmi-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.szminetech.com/video-encoder/hdmi-video-encoder/4k60-hdmi-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.szminetech.com/video-encoder/hdmi-video-encoder/4k60-hdmi-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265/MJPEG; 0.1–100Mbps"
+  "encoded_host_output": "H26x IP; USB output not established"
+  "standalone_recording": "USB 3.0/TF files; SMB networkaccess"
+  "hdr_capture": "HDR10 and BT.2020; HEVC Main10 for 10-bit"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded; 3.5mm analog"
+  "os_support": "Protocol/app dependent; OS exclusion not established"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "150x110x45mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "Uquid"
+    "seller_country": "Unknown; listing Guangdongorigin"
+    "amount": 1614.02
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Buy Now; stock unquantified"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": ""
+    "url": "https://uquid.com/shop/product/h265-4k60fps-hdmi-to-ip-iptv-video-encoder-support-rtmp-rtsp-udp-protocol-with-loop-out-iOJzTdZdLZxsD"
+    "checked_at": "2026-10-10"
+    "notes": "Marketplace figure; not manufacturer MSRP.No directmanufacturer price."
+"sources":
+  - "url": "https://www.szminetech.com/video-encoder/hdmi-video-encoder/4k60-hdmi-encoder.html"
+    "title": "MINE/Mine Tech E1026-4K"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://uquid.com/shop/product/h265-4k60fps-hdmi-to-ip-iptv-video-encoder-support-rtmp-rtsp-udp-protocol-with-loop-out-iOJzTdZdLZxsD"
+    "title": "Uquid E1026-4K"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Manufacturer explicitly claims 1440p144 input and encoding; passthrough at that rate needs verification. HiLinux wording does not identify a chip part. Uquid price is a marketplace offer, not manufacturer MSRP."
+"research_status": "documented"
+"research_group": "encoded_oem"

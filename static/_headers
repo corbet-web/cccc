@@ -1,0 +1,7 @@
+/api/v1/manifest.json
+  Cache-Control: public, max-age=300
+/api/v1/snapshots/*
+  Cache-Control: public, max-age=31536000, immutable
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

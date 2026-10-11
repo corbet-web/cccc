@@ -1,0 +1,66 @@
+"id": "kiloview-e3"
+"brand": "Kiloview"
+"model": "E3"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/products/encoders/e3/"
+"summary": "30fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet"
+  "hdmi_input": "HDMI 1.4b 4K30 +3GSDI/USB inputs"
+  "passthrough": "HDMI 1.4b 4K30 loop"
+  "capture_summary": "4K30 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.kiloview.com/products/encoders/e3/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265/MJPEG; 8 destinations; combined≤160Mbps"
+  "encoded_host_output": "H26x IP; USB output not established"
+  "standalone_recording": "unknown"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "CVC"
+    "seller_country": "Germany"
+    "amount": 495
+    "amount_max": null
+    "currency": "EUR"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "In stock"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": "Includes VAT; net EUR 415.97"
+    "url": "https://www.cvc.de/en/kiloview-e3.html"
+    "checked_at": "2026-10-10"
+    "notes": "Seller supplies an enclosure without the Kiloview logo; customized white-label software is optional."
+"sources":
+  - "url": "https://www.kiloview.com/products/encoders/e3/"
+    "title": "Kiloview E3"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.cvc.de/en/kiloview-e3.html"
+    "title": "CVC E3"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "A reseller claims dual 4K60 HDMI engines, contradicting the manufacturer specification of one HDMI 4K30 input plus SDI. Use the official modes; retain reseller conflict as evidence."
+"research_status": "documented"
+"research_group": "encoded_oem"

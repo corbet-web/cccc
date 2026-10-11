@@ -1,0 +1,69 @@
+"id": "ugreen-25173"
+"brand": "UGREEN"
+"model": "25173"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Market catalogue record;claim precision noted in fields."
+"specs":
+  "host_interface": "USB3.0"
+  "hdmi_input": "4K60"
+  "passthrough": "4K60 HDR/VRR"
+  "capture_summary": "4K60 MJPEG;1440p144MJPEG;1080p240MJPEG;raw1080p60/1440p60NV12"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+  "onboard_encoding": "MJPEG;H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG/raw"
+  "hdr_passthrough": "Yes"
+  "hdr_capture": "Not separately established"
+  "vrr": "Yes"
+  "os_support": "Windows8.1/10/11;macOS;Linux;Android5+;iOS17/18"
+  "dimensions": "129.5x65x18.5mm;230g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Authorized India distributor excludes protected streaming/Blu-ray capture"
+    "scope": "capture"
+    "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+    "evidence_type": "seller"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "Sophus Technosol / UGREEN India"
+    "seller_country": "India"
+    "amount": 13300
+    "currency": "INR"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "out_of_stock"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Included"
+    "url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+    "checked_at": "2026-10-10"
+    "notes": "Authorized national distributor;Indian offer,not Swiss landed price."
+"sources":
+  - "url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+    "title": "UGREEN 25173"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

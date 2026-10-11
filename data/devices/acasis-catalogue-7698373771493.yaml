@@ -1,0 +1,99 @@
+"id": "acasis-catalogue-7698373771493"
+"brand": "ACASIS"
+"model": "TP4HD-US / TP4HD-UK / TP4HD-EU"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd"
+"summary": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3"
+"specs":
+  "host_interface": "USB4/Thunderbolt40Gbps host required"
+  "hdmi_input": "Not yet separately verified"
+  "passthrough": "DisplayPort4K60 monitor extension/mirroring listed;HDMIinput loopout not established"
+  "capture_summary": "Catalogue body advertises1080p60 or4K30 capture;per-channel/format limits not tabulated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://www.acasis.com/products.json?limit=250"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://www.acasis.com/products.json?limit=250"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not yet extracted"
+  "encoded_host_output": "Not yet extracted"
+  "os_support": "Windows10 or later;USB4 required"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 515
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed"
+    "shipping": "Destination eligibility and fees unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528507621"
+    "checked_at": "2026-10-10"
+    "notes": "Exact variant: US Plug; SKU: TP4HD-US. Before any coupon."
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 515
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed"
+    "shipping": "Destination eligibility and fees unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528540389"
+    "checked_at": "2026-10-10"
+    "notes": "Exact variant: UK plug; SKU: TP4HD-UK. Before any coupon."
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 515
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed"
+    "shipping": "Destination eligibility and fees unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528573157"
+    "checked_at": "2026-10-10"
+    "notes": "Exact variant: EU plug; SKU: TP4HD-EU. Before any coupon."
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd"
+    "title": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+  - "url": "https://www.acasis.com/products.json?limit=250"
+    "title": "ACASIS live retail catalogue"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Exact listed variant price and available boolean obtained directly."
+  - "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528507621"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528540389"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528573157"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

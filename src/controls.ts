@@ -1,5 +1,5 @@
-import {type State,defaults} from './filters.ts';
-import {categoryLabels,escaped, type Device} from './model.ts';
+import {type State} from './filters.ts';
+import {categoryLabels, type Device} from './model.ts';
 export interface Control {key:keyof State;label:string;options?:[string,string][];type?:'check'|'number';help?:string}
 export interface Group {title:string;open?:boolean;help?:string;controls:Control[]}
 const any=(items:[string,string][],label='Any'):[string,string][]=>[['',label],...items];
@@ -17,7 +17,7 @@ export function groups(devices:Device[]):Group[]{
  {key:'bitDepth',label:'Minimum bit depth',options:any([['8','8 bit'],['10','10 bit']])},
  {key:'modeHDR',label:'HDR in this exact mode',options:any([['yes','Explicit HDR mode'],['no','Explicit SDR mode']]),help:'Missing HDR metadata stays unknown. P010 alone is not proof of HDR.'},
  {key:'unknownModes',label:'Keep unknown mode specifications',type:'check'},
- {key:'tier',label:'Peak 4K capture tier',options:any([['30','4K30–59'],['60','4K60'],['high','4K above 60'],['lower','Known capture, below 4K'],['unknown','No published capture modes']]),help:'Peak can describe USB, PCIe, IP or local capture. Use output path to distinguish.'}]},
+ {key:'tier',label:'Peak 4K capture tier',options:any([['30','4K30–59'],['60','4K60'],['high','4K above 60'],['lower','Known capture, below 4K'],['unknown','4K tier unestablished']]),help:'Peak can describe USB, PCIe, IP or local capture. Use output path to distinguish.'}]},
  {title:'Passthrough',open:true,controls:[
  {key:'passthrough',label:'Minimum 4K loop rate',options:any([['30','4K30'],['60','4K60'],['120','4K120'],['144','4K144']])},
  {key:'loopKind',label:'Loop interface',options:any([['hdmi','HDMI loop-out'],['displayport','DisplayPort loop-out'],['none','No loop-out documented'],['unknown','Loop interface unknown']])},
@@ -40,17 +40,4 @@ export function groups(devices:Device[]):Group[]{
  {key:'minPrice',label:'Minimum price',type:'number'},
  {key:'maxPrice',label:'Maximum price',type:'number'}]}
  ];
-}
-export function renderControls(groupList:Group[]):string{return groupList.map(g=>`<details class="filter-group" ${g.open?'open':''}><summary>${escaped(g.title)}</summary>${g.help?`<p class="filter-help">${escaped(g.help)}</p>`:''}<div class="filter-grid">${g.controls.map(c=>{
- if(c.type==='check')return `<label class="check"><input type="checkbox" name="${c.key}" id="f-${c.key}"><span>${escaped(c.label)}</span></label>`;
- return `<label class="field" for="f-${c.key}"><span>${escaped(c.label)}</span>${c.type==='number'?`<input type="number" min="0" step="any" inputmode="decimal" name="${c.key}" id="f-${c.key}" disabled placeholder="Select a currency">`:`<select name="${c.key}" id="f-${c.key}">${c.options!.map(([value,label])=>`<option value="${escaped(value)}">${escaped(label)}</option>`).join('')}</select>`}${c.help?`<small>${escaped(c.help)}</small>`:''}</label>`;
- }).join('')}</div></details>`).join('')}
-export function controlsState(form:HTMLFormElement,search:string,sort:string):State{
- const state={...defaults,search,sort};
- for(const key of Object.keys(defaults) as (keyof State)[]){const el=form.elements.namedItem(key);if(!(el instanceof HTMLInputElement||el instanceof HTMLSelectElement))continue;
- const value=el instanceof HTMLInputElement&&el.type==='checkbox'?el.checked:el.value;
- (state as unknown as Record<string,unknown>)[key]=value;
- }
- if(!state.currency){state.minPrice='';state.maxPrice='';if(state.sort==='price')state.sort='name'}
- return state;
 }

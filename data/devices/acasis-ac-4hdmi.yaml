@@ -1,0 +1,49 @@
+"id": "acasis-ac-4hdmi"
+"brand": "ACASIS"
+"model": "AC-4HDMI"
+"category": "pcie_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-quad-hdmi-pcie-video-capture-card-1080p-60fps-4-channel-built-in-capture-device-ultra-low-latency-for-live-broadcasting-multiview-camera-capture-card-recording-for-live-streaming-ac-4hdmi"
+"summary": "Manufacturer claims; hands-on verification pending."
+"specs":
+  "host_interface": "PCIe2.0 x4"
+  "hdmi_input": "Four HDMI inputs, up1080p60"
+  "passthrough": "Not listed"
+  "capture_summary": "Four channels1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "source_url": "https://www.acasis.com/products/acasis-quad-hdmi-pcie-video-capture-card-1080p-60fps-4-channel-built-in-capture-device-ultra-low-latency-for-live-broadcasting-multiview-camera-capture-card-recording-for-live-streaming-ac-4hdmi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Manufacturer explicitly claims H.264 Main profile hardware compression"
+  "encoded_host_output": "H.264 host transport/mode unspecified; YUY2 also listed"
+  "audio": "Stereo16bit48kHz"
+  "os_support": "LegacyWindows OS listed; SDK includes V4L2"
+  "dimensions": "100x86mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 209
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed"
+    "shipping": "Free over $29 advertised; destination eligibility unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/acasis-quad-hdmi-pcie-video-capture-card-1080p-60fps-4-channel-built-in-capture-device-ultra-low-latency-for-live-broadcasting-multiview-camera-capture-card-recording-for-live-streaming-ac-4hdmi"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-quad-hdmi-pcie-video-capture-card-1080p-60fps-4-channel-built-in-capture-device-ultra-low-latency-for-live-broadcasting-multiview-camera-capture-card-recording-for-live-streaming-ac-4hdmi"
+    "title": "ACASIS AC-4HDMI"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "Retained below4K target because onboard H.264 claim; verify encoder availability through driver/SDK."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

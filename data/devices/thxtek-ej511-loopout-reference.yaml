@@ -1,0 +1,60 @@
+"id": "thxtek-ej511-loopout-reference"
+"brand": "THXtek"
+"model": "EJ511HDMIloopoutUSBcapture design"
+"category": "reference_platform"
+"manufacturer_url": "https://www.thxtek.com/solution/AVtechnology/162.html"
+"origin": "Shenzhen, China"
+"summary": "Older published USB board design with 4K60 loopout and 1080p60 capture."
+"specs":
+  "host_interface": "USB 3.0"
+  "hdmi_input": "4K60"
+  "passthrough": "4K60"
+  "capture_summary": "1080p60 YUY2 / MJPEG"
+  "onboard_encoding": "MJPEG; no H26x listed"
+  "os_support": "Windows, Linux, Mac"
+  "uvc_uac": "UVC/UAC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "hdr": null
+      "source_url": "https://www.thxtek.com/solution/AVtechnology/162.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "hdr": null
+      "source_url": "https://www.thxtek.com/solution/AVtechnology/162.html"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The block diagram labels HDMI-TRX generically; the frontend chip is not identified."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.thxtek.com/solution/AVtechnology/162.html"
+    "title": "THXtek EJ511HDMIloopoutUSBcapture design"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "THXtek"
+    "amount": null
+    "currency": null
+    "url": "https://www.thxtek.com/solution/AVtechnology/162.html"
+    "price_type": "quote"
+    "stock": "unknown"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": ""
+    "seller_country": "China"
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "EJ511 + unspecified HDMI-TRX"
+    "statement": "EJ511 + unspecified HDMI-TRX"
+    "source_url": "https://www.thxtek.com/solution/AVtechnology/162.html"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

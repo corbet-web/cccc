@@ -1,0 +1,52 @@
+"id": "infineon-fx20-ite-hdmi-demo"
+"brand": "Infineon / ITE"
+"model": "DEMO_FX20_MIPI_001 + DEMO_HDMI 2.1_ADAP"
+"category": "reference_platform"
+"manufacturer_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/HDMI-2-1-ITE-to-USB-3-2-Gen-2x2-Card/ta-p/1208258"
+"origin": "InfineonGermany / ITETaiwan"
+"summary": "Manufacturer demonstrated 4K120 / 8K30 HDMI capture development platform."
+"specs":
+  "host_interface": "USB 3.2 Gen 2x2, 20 Gbps"
+  "hdmi_input": "HDMI 2.1"
+  "passthrough": "Not established for this adapter"
+  "capture_summary": "4K120 and 8K30 streaming demonstrated"
+  "onboard_encoding": "Uncompressed FPGA / USB pipeline; no H26x encoder listed"
+  "uvc_uac": "UVC / UAC or USB3 Vision firmware"
+  "os_support": "Windows demo applications"
+  "audio": "REV01 needs I2S wiring changes; REV02 does not"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": null
+      "codec": null
+      "hdr": null
+      "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/HDMI-2-1-ITE-to-USB-3-2-Gen-2x2-Card/ta-p/1208258"
+      "evidence_type": "manufacturer"
+    - "width": 7680
+      "height": 4320
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/HDMI-2-1-ITE-to-USB-3-2-Gen-2x2-Card/ta-p/1208258"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The HDMI adapter is explicitly not for sale; design files are provided."
+  - "The article identifies IT6626 firmware. The separate ITE IT66651 demo is a different record."
+  - "The article flags washed-out RGB colors and an HDR-to-SDR configuration workaround."
+"research_status": "documented"
+"sources":
+  - "url": "https://community.infineon.com/t5/Knowledge-Base-Articles/HDMI-2-1-ITE-to-USB-3-2-Gen-2x2-Card/ta-p/1208258"
+    "title": "Infineon / ITE DEMO_FX20_MIPI_001 + DEMO_HDMI 2.1_ADAP"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "FX20 + Efinix Ti180 + ITE adapter (IT6626 firmware references)"
+    "statement": "FX20 + Efinix Ti180 + ITE adapter (IT6626 firmware references)"
+    "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/HDMI-2-1-ITE-to-USB-3-2-Gen-2x2-Card/ta-p/1208258"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

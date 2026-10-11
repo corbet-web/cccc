@@ -1,0 +1,86 @@
+"id": "cloneralliance-flint-4kp"
+"brand": "ClonerAlliance"
+"model": "Flint 4KP CA-1080F4P"
+"category": "usb_capture"
+"origin": "US marketed brand; manufacturing origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp/"
+"summary": "Legacy 1080p60 raw/MJPEG USB capture, 4K30 passthrough; protected-capture anecdote retained."
+"specs":
+  "host_interface": "USB 3.0 Type-C"
+  "hdmi_input": "Up to 3840 x 2160p30"
+  "passthrough": "3840 x 2160p30"
+  "capture_summary": "1920 x 1080p60 MJPEG or YUY2"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG / YUY2"
+      "codec": "MJPEG / raw"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG; no H.264/H.265 output established"
+  "encoded_host_output": "MJPEG / YUY2 USB"
+  "standalone_recording": "No"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Line in / mic in / line out"
+  "os_support": "Windows, macOS, Linux, Android"
+  "uvc_uac": "UVC"
+  "edid_controls": "unknown"
+  "latency": "Manufacturer says ultra-low; no numerical specification"
+  "dimensions": "3.63 x 3.63 x 0.67 inches"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "2019 reviewer reports the tested Flint 4KP strips HDCP; protection version, source test and firmware unspecified."
+    "scope": "capture"
+    "source_url": "https://www.reddit.com/r/linux_gaming/comments/c5m1at/i_tested_4_linuxcompatible_usb_30_hdmi_capture/"
+    "evidence_type": "hands_on"
+    "status": "claimed_supported"
+  - "statement": "Current manufacturer-wide policy rejects protected-content capture."
+    "scope": "capture"
+    "source_url": "https://www.cloner-alliance.com/blog/post/cloneralliance-standalone-video-recorders-support-external-media-sticks/"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "ClonerAlliance store index"
+    "seller_country": "USA"
+    "amount": 154.99
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "historic"
+    "moq": 1
+    "stock": "Discontinued on current product navigation; model page has no buy button"
+    "shipping": "unknown"
+    "tax": "unknown"
+    "url": "https://www.cloner-alliance.com/store/"
+    "checked_at": "2026-10-10"
+    "notes": "Older store overview lists sale figure; not a confirmed purchasable offer."
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp/"
+    "title": "Flint 4KP manufacturer specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.reddit.com/r/linux_gaming/comments/c5m1at/i_tested_4_linuxcompatible_usb_30_hdmi_capture/"
+    "title": "2019 Linux capture-card hands-on comparison"
+    "kind": "forum"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.cloner-alliance.com/blog/post/cloneralliance-standalone-video-recorders-support-external-media-sticks/"
+    "title": "ClonerAlliance current HDCP policy"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.cloner-alliance.com/store/"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Do not transfer the old tested variant behavior to Flint Plus/Pro, UHD Halo or other current models. A separate commenter reports overly dark video; another Plus owner reports washed-out colors."
+"research_status": "documented"
+"research_group": "encoded_oem"

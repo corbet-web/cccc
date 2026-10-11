@@ -1,0 +1,57 @@
+"id": "ezcap-334P"
+"brand": "ezcap / ForwardVideo"
+"model": "334P"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap334p"
+"summary": "Manufacturer-documented capture product; no encrypted-input behavior established."
+"specs":
+  "host_interface": "PCIe3.0 x1"
+  "hdmi_input": "HDMI2.0; 4K60; 1440p144/120; 1080p240"
+  "passthrough": "HDMI2.0; 4K60; 1440p144/120; 1080p240"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12; 4K30 I420"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap334p"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap334p"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap334p"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows10/11"
+  "hdr_capture": "HDR claimed without precise capture matrix"
+  "hdr_passthrough": "HDR/VRR advertised"
+  "vrr": "Yes"
+  "dimensions": "151x121x22mm"
+  "audio": "HDMI, line input/output"
+  "latency": "Claim <50ms"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap334p"
+    "title": "ezcap 334P official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

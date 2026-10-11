@@ -1,0 +1,65 @@
+"id": "sparkle-ej525dx"
+"brand": "SPARKLE"
+"model": "Streamer4K60 EJ525DX"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.sparkle.com.tw/en/EJ525DX"
+"summary": "4K60;dual-input PiP;exact host format/encoder exposure pending"
+"specs":
+  "onboard_encoding": "eEver EJ525D silicon contains H.264/H.265; product exposure unverified"
+  "encoded_host_output": "Unknown; advertised hardware compression does not identify USB/PCIe codec delivery"
+  "host_interface": "PCIe2.0×1"
+  "hdmi_input": "HDMI2.0primary4K60HDR;HDMI1.4secondary1080p60"
+  "passthrough": "4K60HDR;1440p120;1080p240"
+  "capture_summary": "4K60hardware compressedRGB/YUV;codec undisclosed;outputtable1080p120contradictsheadline1080p240capture"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "HardwarecompressedRGB/YUV;codec undisclosed"
+      "codec": null
+      "source_url": "https://www.sparkle.com.tw/files/20240826154557507.pdf"
+      "evidence_type": "manufacturer"
+  "dimensions": "160×129×19mm"
+"chipset_claims":
+  - "chipset": "eEverEJ525D"
+    "statement": "eEverconfirmsEJ525DinTULPCIecapture card;association with SPARKLE EJ525DX is a strong model/corporate inference,notexplicitpart-number statement on SPARKLE page. Exact HDMIfrontend unknown."
+    "source_url": "https://www.eevertech.com/edcontent_d.php?id=353&lang=tw&tb=1"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers":
+  - "seller": "PLEComputers"
+    "seller_country": "Australia"
+    "amount": 199
+    "currency": "AUD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Cockburnin stock;VICout;otherWAapprox1day"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "GST status not explicitly checked"
+    "url": "https://www.ple.com.au/products/677909/sparkle-streamer-4k60-pcie-capture-card"
+    "checked_at": "2026-10-10"
+    "notes": "Limit 1 per household;direct price199AUD;stale snippets99/149AUD."
+"sources":
+  - "url": "https://www.sparkle.com.tw/en/EJ525DX"
+    "title": "Streamer4K60 EJ525DX specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://www.sparkle.com.tw/files/20240826154557507.pdf"
+    "title": "EJ525DXdatasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.ple.com.au/products/677909/sparkle-streamer-4k60-pcie-capture-card"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.eevertech.com/edcontent_d.php?id=353&lang=tw&tb=1"
+    "kind": "manufacturer"
+    "title": "Claim reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes": []
+"research_status": "partial"
+"research_group": "professional_capture"

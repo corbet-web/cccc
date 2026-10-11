@@ -1,0 +1,49 @@
+"id": "ugreen-25773"
+"brand": "UGREEN"
+"model": "25773"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
+"summary": "Market catalogue record;claim precision noted in fields."
+"specs":
+  "host_interface": "USB-A/USB-C"
+  "hdmi_input": "HDMI1.4 4K30"
+  "passthrough": "4K30"
+  "capture_summary": "2K30 or1080p60;not4K capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer saysHDCP devices unsupported"
+    "scope": "capture"
+    "source_url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "UGREEN EU"
+    "seller_country": "EU"
+    "amount": 29.99
+    "currency": "EUR"
+    "price_type": "unverified"
+    "moq": 1
+    "stock": "out_of_stock"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Unspecified"
+    "url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
+    "checked_at": "2026-10-10"
+    "notes": "Manufacturer search-rendered page price;directwebfetchfailed,needs recheck."
+"sources":
+  - "url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
+    "title": "UGREEN 25773"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

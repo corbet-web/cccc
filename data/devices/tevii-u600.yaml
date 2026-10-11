@@ -1,0 +1,53 @@
+"id": "tevii-u600"
+"brand": "Tevii"
+"model": "U600"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturingoriginunverified"
+"manufacturer_url": "https://www.tevii.com/u600.html"
+"summary": "H.264/H.265 local recording; 4K30 listed with conflicting 4K60 claims"
+"specs":
+  "host_interface": "USB 3 UVC+local USB storage"
+  "hdmi_input": "HDMI 2.0up to4K60"
+  "passthrough": "HDMI 4K60"
+  "capture_summary": "H.264/H.265 local recording; 4K30 listed with conflicting 4K60 claims"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Standalone MP4 / TS files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.tevii.com/u600.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265, up to 50 Mbps; exact 4K60 codec limits unresolved"
+  "encoded_host_output": "UVC streamformat unspecified; H26x localfiles"
+  "standalone_recording": "TF/USB/HDD MP4/TS"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Windows/Linux/mac OSUVC"
+  "uvc_uac": "UVC to computer advertised; USB video codec not specified"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP2.2compliance statedforpassthrough; protectedcapturenot established"
+    "scope": "passthrough"
+    "source_url": "https://www.tevii.com/u600.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/u600.html"
+    "title": "Tevii U600"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Manufacturer title and bitrate rows claim 4K60; capture resolution list says 4K30; package text says U600 4K30 even on the E350 page. Treat 60fps local recording as unresolved. UVC 4K60 is advertised without a format matrix. C4i firmware equivalence is unknown."
+"research_status": "partial"
+"research_group": "encoded_oem"

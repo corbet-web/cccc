@@ -1,3 +1,4 @@
+import {loadCatalogue} from '../scripts/catalogue.ts';
 import {deriveFacets, type ResearchDevice, type Facets} from '../src/facets.ts';
 import {test} from 'node:test';
 import {readFileSync} from 'node:fs';
@@ -105,8 +106,8 @@ export function runCanonicalFacetChecks(devices: ResearchDevice[]): number {
   return count;
 }
 
-const canonical = JSON.parse(readFileSync(new URL('../data/devices.json', import.meta.url), 'utf8'));
+const canonical = loadCatalogue();
 test('conservative facet adversarial fixtures', () => { runFacetSelfChecks(); });
 test('canonical facet audit and immutability', () => { runCanonicalFacetChecks(canonical.devices); });
 
-test('P010 alone never creates an HDR capture claim',()=>{for(const id of ['ezcap-401','ezcap-406','ezcap-364']){const d=canonical.devices.find((d:ResearchDevice)=>d.id===id);if(deriveFacets(d).hdrCapture!=='unknown')throw new Error('P010 HDR false positive '+id)}});
+test('P010 alone never creates an HDR capture claim',()=>{for(const id of ['ezcap-401','ezcap-406','ezcap-364']){const d=canonical.devices.find((d:ResearchDevice)=>d.id===id);if(deriveFacets(d!).hdrCapture!=='unknown')throw new Error('P010 HDR false positive '+id)}});

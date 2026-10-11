@@ -1,14 +1,31 @@
+import {loadCatalogue} from '../scripts/catalogue.ts';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {prepare,query,defaults,modeFormats,modePaths,peak, type State} from '../src/filters.ts';
 import {modeLabel,type Dataset} from '../src/model.ts';
 import {priceSummary} from '../src/render.ts';
-const data=JSON.parse(readFileSync('data/devices.json','utf8')) as Dataset;
+const data=loadCatalogue() as Dataset;
 const entries=prepare(data.devices);
 const find=(change:Partial<State>)=>query(entries,{...defaults,...change});
 const has=(rows:ReturnType<typeof find>,id:string)=>rows.some(r=>r.entry.device.id===id);
 test('default and reset preserve every device and partial lead',()=>assert.equal(find({}).length,data.devices.length));
+test('an unknown 4K frame rate remains unknown rather than zero or a lower capture tier',()=>{
+ const device=structuredClone(data.devices.find(d=>d.id==='ezcap-401')!);
+ device.specs.capture_modes=[{width:3840,height:2160,fps:null,format:'NV12',source_url:device.sources[0].url}];
+ const records=prepare([device]);
+ assert.equal(records[0].peak4k,null);
+ assert.equal(query(records,{...defaults,tier:'unknown'}).length,1);
+ assert.equal(query(records,{...defaults,tier:'lower'}).length,0);
+});
+test('only explicitly below-4K modes qualify for the lower tier',()=>{
+ const device=structuredClone(data.devices.find(d=>d.id==='ezcap-401')!);
+ device.specs.capture_modes=[{width:1920,height:1080,fps:60,format:'NV12',source_url:device.sources[0].url}];
+ assert.equal(query(prepare([device]),{...defaults,tier:'lower'}).length,1);
+ device.specs.capture_modes=[{width:7680,height:4320,fps:60,format:'NV12',source_url:device.sources[0].url}];
+ assert.equal(query(prepare([device]),{...defaults,tier:'lower'}).length,0);
+ assert.equal(query(prepare([device]),{...defaults,tier:'unknown'}).length,1);
+});
 test('frame rate and format must match one mode',()=>{
  assert(has(find({resolution:'2160',fps:'60',format:'raw'}),'ezcap-401'));
  assert(!has(find({resolution:'2160',fps:'120',format:'raw'}),'ezcap-401'));

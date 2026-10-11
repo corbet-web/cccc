@@ -1,0 +1,62 @@
+"id": "avmatrix-uc1218-4ks"
+"brand": "AVMATRIX"
+"model": "UC1218-4KS"
+"category": "usb_capture"
+"origin": "China,Zhangzhou"
+"manufacturer_url": "https://www.avmatrix.com/"
+"summary": "Title4K30;tableMJPEG/P0104K60,NV12/I4204K30;RGB24max1440p30"
+"specs":
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "host_interface": "USB3.0 Type-C5Gbit/s"
+  "hdmi_input": "HDMI2.0"
+  "passthrough": "4K60;1440p144;1080p240"
+  "capture_summary": "Title4K30;tableMJPEG/P0104K60,NV12/I4204K30;RGB24max1440p30"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12/I420"
+      "codec": null
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4KS/"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4KS/"
+      "evidence_type": "seller"
+  "uvc_uac": "UVC/UAC"
+  "os_support": "Windows/Linux/macOS"
+  "audio": "Mic/line/headphone"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "B&H"
+    "seller_country": "United States"
+    "amount": 149
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Temporarily out of stock per comparison"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "Tax extra"
+    "url": "https://www.bhphotovideo.com/c/product/1910426-REG/avmatrix_uc1218_4ks_hdmi_to_usb.html"
+    "checked_at": "2026-10-10"
+    "notes": "Comparison price;individual page not opened."
+"sources":
+  - "url": "https://www.lilliputuk.com/product/UC1218-4KS/"
+    "title": "UC1218-4KS specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.bhphotovideo.com/c/product/1910426-REG/avmatrix_uc1218_4ks_hdmi_to_usb.html"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Title4K30 vs table4K60MJPEG;P0104K60 over5Gbit/s suspect bandwidth claim."
+"research_status": "partial"
+"research_group": "professional_capture"

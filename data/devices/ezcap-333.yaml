@@ -1,0 +1,40 @@
+"id": "ezcap-333"
+"brand": "ezcap / ForwardVideo"
+"model": "333"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap333"
+"summary": "Manufacturer-documented capture product; no encrypted-input behavior established."
+"specs":
+  "host_interface": "USB-C3.1 Gen1"
+  "hdmi_input": "HDMI1.4; 4K30; 1440p60;1080p120"
+  "passthrough": "HDMI1.4; 4K30; 1440p60;1080p120"
+  "capture_summary": "4K30 NV12"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap333"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Only raw YUY2/NV12/RGB listed; no H.264/H.265"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows, Mac, Linux, Android advertised"
+  "audio": "HDMI, microphone, line, headset"
+  "uvc_uac": "UVC"
+  "dimensions": "110x63x22mm"
+  "latency": "Claim <50ms"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap333"
+    "title": "ezcap 333 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "Retained below-baseline passthrough product; page marketing subheading mentions 2K120 but detailed table says1440p60."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

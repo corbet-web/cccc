@@ -1,0 +1,84 @@
+"id": "kiloview-n60"
+"brand": "Kiloview"
+"model": "N60"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/ndi/n60/"
+"summary": "60fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Dual Gigabit Ethernet; USB hostfunctions"
+  "hdmi_input": "HDMI 2.0 UHD 4K60"
+  "passthrough": "HDMI UHD 4K60 loop"
+  "capture_summary": "4K60 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.kiloview.com/en/products/ndi/n60/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265/Speed HQ; H26x 1–200Mbps per manual"
+  "encoded_host_output": "H26x IP; USB output not established"
+  "standalone_recording": "TF/USB/NAS, MP4/MOV currentfirmware"
+  "hdr_capture": "HDR8/10-bit supported"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Manufacturer manual:encode-to-decode aslow as80ms"
+  "dimensions": "135x105x35mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "Teltec"
+    "seller_country": "Germany"
+    "amount": 938.91
+    "amount_max": null
+    "currency": "EUR"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "3–5 working days from order"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": "German gross price incl. VAT; net EUR 789.00"
+    "url": "https://teltec.de/kiloview-n60.html?c=800"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "seller": "Digitec"
+    "seller_country": "Switzerland"
+    "amount": 929
+    "amount_max": null
+    "currency": "CHF"
+    "price_type": "historic"
+    "moq": 1
+    "stock": "Currently unavailable; fresh page shows no price"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": ""
+    "url": "https://www.digitec.ch/de/s1/product/kiloview-n60-4k-hdmiusb-to-ndi-bi-directional-converter-video-converter-34606212"
+    "checked_at": "2026-10-10"
+    "notes": "CHF 929 was only in an older search result; retained as historical."
+"sources":
+  - "url": "https://www.kiloview.com/en/products/ndi/n60/"
+    "title": "Kiloview N60"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://teltec.de/kiloview-n60.html?c=800"
+    "title": "Teltec N60"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.digitec.ch/de/s1/product/kiloview-n60-4k-hdmiusb-to-ndi-bi-directional-converter-video-converter-34606212"
+    "title": "Digitec N60"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "UHD 4K60 is established. DCI 4K input timing list differs from output timing list. USB ports do not establish H.264/H.265 output over USB."
+"research_status": "documented"
+"research_group": "encoded_oem"

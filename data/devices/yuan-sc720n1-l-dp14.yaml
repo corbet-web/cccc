@@ -1,0 +1,50 @@
+"id": "yuan-sc720n1-l-dp14"
+"brand": "YUAN"
+"model": "SC720N1-L DP1.4a"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/7"
+"summary": "4K120raw capture and loop;8Kinput also advertised"
+"specs":
+  "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "host_interface": "PCIeGen2x8"
+  "hdmi_input": "DP1.4a;not HDMI"
+  "passthrough": "DP1.4a loop-through;8K30/4K120 manufacturer-listed"
+  "capture_summary": "4K120raw capture and loop;8Kinput also advertised"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": "Raw;per-format120fpslimits unspecified"
+      "codec": null
+      "source_url": "https://www.yuan.com.tw/product/7"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels"
+  "audio": "Stereo16bit32–48kHz"
+  "dimensions": "134.21x68.9mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "YUAN/BVM UKdistribution"
+    "seller_country": "Taiwan/UnitedKingdom"
+    "amount": null
+    "currency": "USD"
+    "price_type": "quote"
+    "moq": null
+    "stock": "unknown"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": ""
+    "url": "https://www.yuan.com.tw/product/7"
+    "checked_at": "2026-10-10"
+    "notes": "No public price;quotationneeded."
+"sources":
+  - "url": "https://www.yuan.com.tw/product/7"
+    "title": "SC720N1-L DP1.4a specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Manufacturer resolution list explicitly includes3840x2160/4096x2160 at120fps. Maximum8K30/25;per-formatcapture limits not separately tabulated."
+"research_status": "partial"
+"research_group": "professional_capture"

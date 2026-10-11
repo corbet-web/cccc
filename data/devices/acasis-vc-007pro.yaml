@@ -1,0 +1,67 @@
+"id": "acasis-vc-007pro"
+"brand": "ACASIS"
+"model": "VC-007Pro"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-4k60-hdr10-usb-c-professional-camera-video-capture-card"
+"summary": "Manufacturer claims pending hands-on verification."
+"specs":
+  "host_interface": "USB-C;USB3"
+  "hdmi_input": "4K60"
+  "passthrough": "4K60 HDR/VRR"
+  "capture_summary": "4K60 MJPEG;4K30 NV12;1440p144 MJPEG;1080p240 MJPEG"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://device.report/m/b7504bb99b3946119b8170ea907c59274ba4e5f46beddb676be03e702132bdf1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "source_url": "https://device.report/m/b7504bb99b3946119b8170ea907c59274ba4e5f46beddb676be03e702132bdf1.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG; manual tells OBS to use hostNVENC for H.264"
+  "encoded_host_output": "Not documented"
+  "hdr_capture": "HDR10 advertised;scope unclear"
+  "hdr_passthrough": "Yes"
+  "vrr": "Yes"
+  "audio": "Headset on007Pro;mic/line input/output on009Air"
+  "os_support": "Windows7/8/10/11,Vista,Linux,macOS10.3+ permanual"
+  "dimensions": "99x79x20mm;152.9g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer says device does not support HDCP"
+    "scope": "capture"
+    "source_url": "https://www.acasis.com/products/acasis-4k60-hdr10-usb-c-professional-camera-video-capture-card"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 99
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "out_of_stock"
+    "shipping": "Free over$29 advertised;destination eligibility unverified"
+    "tax": "Not specified"
+    "url": "https://www.acasis.com/products/acasis-4k60-hdr10-usb-c-professional-camera-video-capture-card"
+    "checked_at": "2026-10-10"
+    "notes": "Before optional14% FALL14 coupon."
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-4k60-hdr10-usb-c-professional-camera-video-capture-card"
+    "title": "ACASIS VC-007Pro"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://device.report/m/b7504bb99b3946119b8170ea907c59274ba4e5f46beddb676be03e702132bdf1.pdf"
+    "title": "OriginalVC007Pro manual"
+    "kind": "manual"
+    "checked_at": "2026-10-10"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

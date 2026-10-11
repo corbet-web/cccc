@@ -1,0 +1,74 @@
+"id": "elgato-4k-s"
+"brand": "Elgato"
+"model": "4K S"
+"category": "usb_capture"
+"manufacturer_url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+"origin": "Germany brand"
+"summary": "4K60 USB capture benchmark; support and store pages give different lower-resolution frame rates."
+"specs":
+  "host_interface": "USB 3.0 Type-C"
+  "hdmi_input": "HDMI 2.0, unencrypted"
+  "passthrough": "4K60 / 1440p120 / 1080p240, HDR / VRR"
+  "capture_summary": "4K60; 1440p60; 1080p120 in support table versus 1080p240 on current store page"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "hdr_capture": "Support table: 1080p60 HDR, Windows only"
+  "hdr_passthrough": "4K60 HDR 10-bit"
+  "vrr": "Yes"
+  "os_support": "Windows, macOS and iPadOS listed"
+  "audio": "3.5 mm stereo line input"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/37196014096017-Elgato-Game-Capture-4K-S-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/37196014096017-Elgato-Game-Capture-4K-S-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "source_url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "The current store page advertises 1080p240 capture, but the July 2025 support specifications stop at 1080p120. Preserve both until the firmware mode matrix is verified."
+"sources":
+  - "url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+    "title": "Elgato 4K S"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://help.elgato.com/hc/en-us/articles/37196014096017-Elgato-Game-Capture-4K-S-Technical-Specifications"
+    "title": "Elgato 4K S support specification"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"offers":
+  - "url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+    "seller": "Elgato direct US"
+    "amount": 159.99
+    "currency": "USD"
+    "price_type": "fixed"
+    "checked_at": "2026-10-10"
+    "stock": "Add to cart offered; physical stock not confirmed"
+    "tax": "Not established"
+    "shipping": "Destination and fees not established"
+    "notes": ""
+"hdcp_claims":
+  - "statement": "Manufacturer requires unencrypted HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/37196014096017-Elgato-Game-Capture-4K-S-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

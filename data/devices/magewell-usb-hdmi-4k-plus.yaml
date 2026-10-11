@@ -1,0 +1,46 @@
+"id": "magewell-usb-hdmi-4k-plus"
+"brand": "Magewell"
+"model": "USB Capture HDMI4K Plus"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-capture-hdmi-4k-plus"
+"summary": "4K30 raw capture;1440p60;NV12/I420/YUY2/UYVY/RGB24/RGB32"
+"specs":
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established"
+  "host_interface": "USB3.0 5Gbit/s"
+  "hdmi_input": "HDMI2.0,4096×2160p60 4:4:4"
+  "passthrough": "4096×2160p60 4:4:4"
+  "capture_summary": "4K30 raw capture;1440p60;NV12/I420/YUY2/UYVY/RGB24/RGB32"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Raw (format-dependent)"
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-hdmi-4k-plus"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows/Linux/macOS/ChromeOS"
+  "edid_controls": "Custom EDID"
+  "audio": "HDMI embedded up to8-channel input;stereo capture;3.5mm mic/headphones"
+  "dimensions": "98.1×56.8×17mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer general policy says capture devices do not capture HDCP-encrypted signals. FAQ indexes older USB models."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-capture-hdmi-4k-plus"
+    "title": "USB Capture HDMI4K Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "HDCP policy"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes": []
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,55 @@
+"id": "gomax-pcie-502mjz"
+"brand": "GoMax"
+"model": "PCIE-502MJZ"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/308"
+"origin": "Taiwan"
+"summary": "1080p60 PCIe capture with 4K60 HDMI loopout; the H.264 specification means software compression."
+"specs":
+  "host_interface": "PCIe Gen 2 x1"
+  "hdmi_input": "HDMI 2.0a, 4K60 YUV444"
+  "passthrough": "4K60 YUV444"
+  "capture_summary": "1080p60 MJPEG / YUY2"
+  "onboard_encoding": "MJPEG/raw; H.264 explicitly uses software compression"
+  "encoded_host_output": "MJPEG/YUY2"
+  "os_support": "Windows 7/8.1/10, Mac, Linux"
+  "audio": "HDMI stereo and line-input mixing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/308"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/308"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "The specification table lists H.264, but the feature list clarifies that compression occurs in software."
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/308"
+    "title": "GoMax PCIE-502MJZ"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"offers":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/308"
+    "seller": "GoMax"
+    "amount": null
+    "currency": null
+    "price_type": "quote"
+    "checked_at": "2026-10-10"
+    "stock": "Unknown;manufacturer inquiry route"
+    "tax": "Not established"
+    "shipping": "Destination and fees not established"
+    "notes": ""
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

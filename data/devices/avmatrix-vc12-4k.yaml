@@ -1,0 +1,56 @@
+"id": "avmatrix-vc12-4k"
+"brand": "AVMATRIX"
+"model": "VC12-4K"
+"category": "pcie_capture"
+"origin": "China,Zhangzhou"
+"manufacturer_url": "https://www.avmatrix.com/"
+"summary": "UncompressedYUY2 4:2:2 8bit4K60 advertised;lower-resolution HFR limits pending"
+"specs":
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "host_interface": "PCIeGen2×4"
+  "hdmi_input": "HDMI2.0"
+  "passthrough": "4K60;1440p144;1080p240"
+  "capture_summary": "UncompressedYUY2 4:2:2 8bit4K60 advertised;lower-resolution HFR limits pending"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "source_url": "https://www.lilliputuk.com/product/VC12-4K/"
+      "evidence_type": "seller"
+      "bit_depth": 8
+  "os_support": "Windows7+;Linux18.04+"
+  "audio": "HDMI16bit48kHz"
+  "dimensions": "120.1×95.7×21.6mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "RCBLogic"
+    "seller_country": "United Kingdom"
+    "amount": 199
+    "currency": "GBP"
+    "price_type": "unverified"
+    "moq": 1
+    "stock": "unknown"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "ExVAT;238.80incVAT"
+    "url": "https://www.rcblogic.co.uk/manufacturer/capture-cards-boxes-avmatrix"
+    "checked_at": "2026-10-10"
+    "notes": "Search-result catalogue price."
+"sources":
+  - "url": "https://www.lilliputuk.com/product/VC12-4K/"
+    "title": "VC12-4K specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.rcblogic.co.uk/manufacturer/capture-cards-boxes-avmatrix"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Input and capture timing table not fully separated;lower-resolution HFR not established as measured."
+"research_status": "partial"
+"research_group": "professional_capture"

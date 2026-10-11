@@ -131,7 +131,7 @@ function csv(headers: string[], rows: Entry[]): string {
   return [headers.map(cell).join(','), ...rows.map(row => headers.map(key => cell(row[key])).join(','))].join('\r\n') + '\r\n';
 }
 
-export function run({ inputPath = join(root, 'data/devices.json'), outputDir = join(root, 'dist') } = {}): Entry {
+export function run({ inputPath = join(root, '.generated/catalogue.json'), outputDir = join(root, 'dist') } = {}): Entry {
   const data: unknown = JSON.parse(readFileSync(inputPath, 'utf8'));
   validateDataset(data); // Validate before touching existing exports.
   mkdirSync(outputDir, { recursive: true });

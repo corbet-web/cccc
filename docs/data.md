@@ -1,6 +1,6 @@
 # Research schema and interpretation
 
-The JSON dataset has metadata, devices, suppliers and search_log arrays. Each device has a stable id, brand/model/category/origin, a specification object, capture modes, offers, HDCP/chipset claims, sources, research status and notes.
+Authoritative records live in `data/devices/<id>.yaml`; catalogue metadata, suppliers and search history also live in YAML. The generated JSON dataset has metadata, devices, suppliers and search_log arrays. Each device has a stable id, brand/model/category/origin, a specification object, capture modes, offers, HDCP/chipset claims, sources, research status and notes.
 
 SQLite exports tables metadata, devices, specs, capture_modes, claims, offers, sources, device_sources, suppliers and search_log. Device-specific tables join on devices.id. Nested details remain in JSON columns, and the full original device record is retained. Duplicate source URLs have one global row while per-device source metadata/revisions are preserved in device_sources.details_json.
 

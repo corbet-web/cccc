@@ -1,0 +1,47 @@
+"id": "avmatrix-uc2218-4k"
+"brand": "AVMATRIX"
+"model": "UC2218-4K"
+"category": "usb_capture"
+"origin": "China, Zhangzhou"
+"manufacturer_url": "https://lilliputweb.com/uc2218-4k/"
+"summary": "Two channels:primary1080p60 YUY2,secondary1080p30 MJPEG;4K in name is input/loopout"
+"specs":
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established"
+  "host_interface": "USB3.1 Gen1 5Gbit/s"
+  "hdmi_input": "HDMI2.0 primary up to4K60 plus second1080p HDMI"
+  "passthrough": "HDMI2.0 loopout4K60"
+  "capture_summary": "Two channels:primary1080p60 YUY2,secondary1080p30 MJPEG;4K in name is input/loopout"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "source_url": "https://lilliputweb.com/uc2218-4k/"
+      "evidence_type": "seller"
+  "uvc_uac": "UVC/UAC"
+  "os_support": "Windows/Linux/macOS"
+  "audio": "HDMI,mic,line in,out"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "Lilliputweb"
+    "seller_country": "United States"
+    "amount": 249
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Quantityorder;stock count blank"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "Tax unknown"
+    "url": "https://lilliputweb.com/uc2218-4k/"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://lilliputweb.com/uc2218-4k/"
+    "title": "UC2218-4K specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+"notes": []
+"research_status": "partial"
+"research_group": "professional_capture"

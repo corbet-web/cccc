@@ -1,0 +1,44 @@
+"id": "hdfury-integral2"
+"brand": "HDFury"
+"model": "Integral2"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/integral-2/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Configurable HDMI processor frontend; no capture function."
+"specs":
+  "passthrough": "4K60 RGB444 8-bit; vendor also advertises 4K120 YUV420 8-bit"
+  "capture_summary": "No capture function"
+  "onboard_encoding": "None"
+  "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision advertised"
+  "vrr": "Not established"
+  "edid_controls": "Custom EDID and HDCP conversion controls"
+"notes":
+  - "Do not equate 18 Gbps 4K120 YUV420 with full-bandwidth HDMI 2.1 FRL."
+  - "Manufacturer pricing includes power-supply and bulk variants; the recorded starting price is not the Swiss landed cost."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/integral-2/"
+    "title": "HDFury Integral2"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "HDFury"
+    "amount": 269
+    "currency": "USD"
+    "url": "https://hdfury.com/product/integral-2/"
+    "price_type": "from"
+    "stock": "InStock in product structured data"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": "Lowest listed variant price; bulk variants are not individual prices."
+    "seller_country": null
+"hdcp_claims":
+  - "statement": "HDCP version conversion advertised; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/integral-2/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

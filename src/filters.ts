@@ -12,7 +12,7 @@ export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',re
 export interface Entry {device:Device; facets:Facets; search:string; modes:Mode[]; peak4k:number|null}
 export interface Match {entry:Entry; matchingModes:Mode[]; possible:boolean; matchingOffers:Offer[]}
 export function prepare(devices:Device[]):Entry[]{return devices.map(device=>({device,facets:deriveFacets(device),search:normalize(JSON.stringify(device)),modes:device.specs.capture_modes??[],peak4k:peak(device.specs.capture_modes??[])}))}
-export function peak(modes:Mode[]):number|null {const fps=modes.filter(m=>((m.width??0)===3840||(m.width??0)===4096)&&(m.height??0)===2160).map(m=>m.fps??0);return fps.length?Math.max(...fps):null}
+export function peak(modes:Mode[]):number|null {const fps=modes.filter(m=>((m.width??0)===3840||(m.width??0)===4096)&&(m.height??0)===2160).map(m=>m.fps).filter((fps):fps is number=>typeof fps==='number'&&Number.isFinite(fps)&&fps>0);return fps.length?Math.max(...fps):null}
 export function normalize(s:string):string {return s.toLowerCase().replace(/h\.?26([45])/g,'h26$1').replace(/hevc/g,'h265').replace(/\bavc\b/g,'h264').replace(/\bmjpg\b/g,'mjpeg').replace(/mac\s*os/g,'macos')}
 export function modePaths(m:Mode,e:Entry):string[]{
  const f=String(m.format??'').toLowerCase();const p:string[]=[];
@@ -75,7 +75,8 @@ export function eligibleOffers(d:Device,s:State):Offer[]{return d.offers.filter(
 })}
 export function matchEntry(e:Entry,s:State):Match|null{
  const d=e.device,f=e.facets;
- if(s.tier==='30'&&(e.peak4k==null||e.peak4k<30||e.peak4k>=60)||s.tier==='60'&&e.peak4k!==60||s.tier==='high'&&(e.peak4k==null||e.peak4k<=60)||s.tier==='lower'&&(e.peak4k!=null||!e.modes.length)||s.tier==='unknown'&&e.modes.length)return null;
+ const onlyBelow4K=e.modes.length>0&&e.modes.every(m=>typeof m.width==='number'&&typeof m.height==='number'&&m.width>0&&m.height>0&&(m.width<3840||m.height<2160));
+ if(s.tier==='30'&&(e.peak4k==null||e.peak4k<30||e.peak4k>=60)||s.tier==='60'&&e.peak4k!==60||s.tier==='high'&&(e.peak4k==null||e.peak4k<=60)||s.tier==='lower'&&!onlyBelow4K||s.tier==='unknown'&&(e.peak4k!=null||onlyBelow4K))return null;
  if(s.search.trim()&&!normalize(s.search).match(/"[^"]+"|\S+/g)?.every(token=>e.search.includes(token.replace(/^"|"$/g,''))))return null;
  if(s.category&&d.category!==s.category||s.brand&&d.brand!==s.brand||s.origin&&f.originGroup!==s.origin||s.status&&d.research_status!==s.status)return null;
  if(s.encoding==='h264'&&!f.h264||s.encoding==='h265'&&!f.h265||s.encoding==='h26'&&!f.h264&&!f.h265)return null;

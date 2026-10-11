@@ -1,5 +1,5 @@
 export interface Mode {
-  width?: number; height?: number; fps?: number; format?: string|null; codec?: string|null;
+  width?: number|null; height?: number|null; fps?: number|null; format?: string|null; codec?: string|null;
   bit_depth?: number|null; hdr?: boolean|null; os?: string|null; source_url?: string; evidence_type?: string;
   [key: string]: unknown;
 }

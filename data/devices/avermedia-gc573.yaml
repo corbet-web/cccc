@@ -1,0 +1,65 @@
+"id": "avermedia-gc573"
+"brand": "AVerMedia"
+"model": "Live Gamer4K GC573"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/dp/product-detail/GC573"
+"summary": "2160p60 HDR;1440p144;1080p240 raw YUY2/NV12/RGB24/P010"
+"specs":
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 ×4"
+  "hdmi_input": "HDMI2.0"
+  "passthrough": "2160p60HDR;1440p144;1080p240"
+  "capture_summary": "2160p60 HDR;1440p144;1080p240 raw YUY2/NV12/RGB24/P010"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "source_url": "https://www.avermedia.com/dp/product-detail/GC573"
+      "evidence_type": "manufacturer"
+      "bit_depth": 10
+      "hdr": true
+  "hdr_capture": "4K60 HDR10"
+  "hdr_passthrough": "4K60 HDR"
+  "audio": "HDMI;7.1/5.1 LPCM passthrough"
+  "os_support": "Windows10x64+"
+  "edid_controls": "Custom resolution EDID /Assist Central Pro"
+  "dimensions": "125×151×21.5mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page explicitly excludes viewing/recording/streaming protected HDCP signals."
+    "scope": "capture"
+    "source_url": "https://www.avermedia.com/dp/product-detail/GC573"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "AVerMedia US official store"
+    "seller_country": "United States"
+    "amount": 149.99
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Add to cart;count not exposed"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "Tax extra"
+    "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-gc573"
+    "checked_at": "2026-10-10"
+    "notes": "Sale;regular249.99USD"
+"sources":
+  - "url": "https://www.avermedia.com/dp/product-detail/GC573"
+    "title": "Live Gamer4K GC573 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-gc573"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Legacy manufacturer requirements restrict4K/HDR/HFR recording to NVIDIA GPU."
+"research_status": "partial"
+"research_group": "professional_capture"

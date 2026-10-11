@@ -1,0 +1,76 @@
+"id": "velocap-e350"
+"brand": "Velocap"
+"model": "E350"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "4K30 H26x local files; 4K60 MJPEG USB host output"
+"specs":
+  "host_interface": "USB 3.0 UVC"
+  "hdmi_input": "HDMI 2.0, 3840x2160p60"
+  "passthrough": "3840x2160p60"
+  "capture_summary": "4K30 H26x local files; 4K60 MJPEG USB host output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "USB UVC"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+  "encoded_host_output": "MJPEG 4K60 USB; H.264/H.265 documented for local recording, not USB stream"
+  "standalone_recording": "USB storage / micro SD"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing"
+  "os_support": "Windows / mac OS / Linux UVC"
+  "uvc_uac": "UVC / UAC"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller claims HDCP1.4/2.2 compatibility and operation with TV tuners; precise protected-capture scope not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers":
+  - "seller": "C4i"
+    "seller_country": "Poland"
+    "amount": 1235
+    "amount_max": null
+    "currency": "PLN"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "2 units shown"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": "VAT inclusion not confirmed in extracted page"
+    "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
+    "title": "C4i E350"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Cannot record to PC and local USB/micro SD simultaneously, per seller."
+"research_status": "documented"
+"research_group": "encoded_oem"

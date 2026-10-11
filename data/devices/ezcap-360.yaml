@@ -1,0 +1,68 @@
+"id": "ezcap-360"
+"brand": "ezcap"
+"model": "360"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.ezcap.com/ezcap360"
+"summary": "Manufacturer claims pending hands-on verification."
+"specs":
+  "host_interface": "USB-C3.2 Gen1 5Gbps"
+  "hdmi_input": "HDMI2.0"
+  "passthrough": "4K60 HDR;1080p240;1440p120"
+  "capture_summary": "4K60 MJPEG;4K30 NV12/I420;1440p144 MJPEG;1080p240 MJPEG"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.ezcap.com/ezcap360"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "source_url": "https://www.ezcap.com/ezcap360"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "source_url": "https://www.ezcap.com/ezcap360"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.ezcap.com/ezcap360"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.ezcap.com/ezcap360"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG;H.264/H.265 not listed"
+  "encoded_host_output": "MJPEG"
+  "os_support": "Windows10/11;macOS11/12"
+  "hdr_passthrough": "Yes"
+  "hdr_capture": "360: not established;364:1080p60 P010 listed"
+  "vrr": "Yes;YCbCr420 VRR unsupported"
+  "audio": "HDMI LPCM5.1/7.1;line-in;headset microphone/headphone"
+  "dimensions": "128x92x28mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap360"
+    "title": "ezcap 360"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "1440p capture144 vs loop120 is manufacturer inconsistency."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

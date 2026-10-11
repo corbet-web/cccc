@@ -1,75 +1,11 @@
 {
   "metadata": {
-    "title": "cptr capture device market database",
+    "title": "cccc — Capture Card Comparison Catalogue",
     "checked_at": "2026-10-10",
     "purpose": "Sourced capture hardware market research. Specifications and prices are attributed observations, not independent measurements.",
     "interpretation": "Unknown is not unsupported. Vendor specs are claims, not independent measurements. Prices remain in native currency; shipping/tax/variant uncertainties retained. Peak 4K fps is derived only from structured capture modes and is not a passthrough measure."
   },
   "devices": [
-    {
-      "id": "acasis-catalogue-8166263423205",
-      "brand": "ACASIS",
-      "model": "AC-2584",
-      "category": "pcie_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming",
-      "summary": "Acasis 2 Channel HDMI/SDI HD 1920*1080P 60FPS PCIe Video Capture Card",
-      "specs": {
-        "host_interface": "PCIe (generation/lane count not extracted)",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 189.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming?variant=43794572345573",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-2584. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming",
-          "title": "Acasis 2 Channel HDMI/SDI HD 1920*1080P 60FPS PCIe Video Capture Card",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming?variant=43794572345573",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
     {
       "id": "acasis-ac-4hdmi",
       "brand": "ACASIS",
@@ -130,726 +66,6 @@
         "Retained below4K target because onboard H.264 claim; verify encoder availability through driver/SDK."
       ],
       "research_status": "partial",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-8166609879269",
-      "brand": "ACASIS",
-      "model": "AC-4HDMIPlus",
-      "category": "pcie_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card",
-      "summary": "Acasis 4 HDMI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
-      "specs": {
-        "host_interface": "PCIe (generation/lane count not extracted)",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 249.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card?variant=43795577045221",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-4HDMIPlus. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card",
-          "title": "Acasis 4 HDMI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card?variant=43795577045221",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-7657560309989",
-      "brand": "ACASIS",
-      "model": "AC-4SDI",
-      "category": "pcie_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming",
-      "summary": "Acasis 4 SDI Input 1080P 60FPS 4 Channel PCIe Video Capture Card",
-      "specs": {
-        "host_interface": "PCIe (generation/lane count not extracted)",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 209.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming?variant=42592686145765",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-4SDI. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming",
-          "title": "Acasis 4 SDI Input 1080P 60FPS 4 Channel PCIe Video Capture Card",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming?variant=42592686145765",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-8166283313381",
-      "brand": "ACASIS",
-      "model": "AC-4SDIPlus",
-      "category": "pcie_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card",
-      "summary": "Acasis 4 SDI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
-      "specs": {
-        "host_interface": "PCIe (generation/lane count not extracted)",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 249.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card?variant=43794618482917",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-4SDIPlus. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card",
-          "title": "Acasis 4 SDI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card?variant=43794618482917",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-7743714427109",
-      "brand": "ACASIS",
-      "model": "AC-HD33",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming",
-      "summary": "Acasis 4K 30Hz HDMI Loopout HD Video Capture Card for Live Streaming",
-      "specs": {
-        "host_interface": "Not yet extracted",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 22.99,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming?variant=42805038809317",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Type C to HDMI; SKU: AC-HD33. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming",
-          "title": "Acasis 4K 30Hz HDMI Loopout HD Video Capture Card for Live Streaming",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming?variant=42805038809317",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-9149336551653",
-      "brand": "ACASIS",
-      "model": "AC-TP3H1S-US / AC-TP3H1S-EU / AC-TP3H1S-UK",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows",
-      "summary": "Acasis 40Gbps 3 HDMI 1 SDI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
-      "specs": {
-        "host_interface": "USB4 / Thunderbolt40Gbps advertised",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 555.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327909093",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: US Plug; SKU: AC-TP3H1S-US. Before any coupon."
-        },
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 555.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327941861",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: EU Plug; SKU: AC-TP3H1S-EU. Before any coupon."
-        },
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 555.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327974629",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: UK Plug; SKU: AC-TP3H1S-UK. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows",
-          "title": "Acasis 40Gbps 3 HDMI 1 SDI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327909093",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327941861",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327974629",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-8171338924261",
-      "brand": "ACASIS",
-      "model": "AC-U3SDH",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch",
-      "summary": "Acasis 2 Channel HDMI/SDI 4K 30Hz Input USB 3.0 Video Capture Card",
-      "specs": {
-        "host_interface": "USB3.0 advertised",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [
-        {
-          "statement": "India seller page lists HDCP support without clarifying protected-input capture; do not infer bypass.",
-          "scope": "unspecified",
-          "source_url": "https://acasis.in/product/acu3sdh/",
-          "evidence_type": "seller",
-          "status": "unknown"
-        }
-      ],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 109.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch?variant=43805462659301",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-U3SDH. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch",
-          "title": "Acasis 2 Channel HDMI/SDI 4K 30Hz Input USB 3.0 Video Capture Card",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://acasis.in/product/acu3sdh/",
-          "title": "ACASIS India AC-U3SDH listing",
-          "kind": "seller",
-          "checked_at": "2026-10-10",
-          "notes": "Search-indexed lead; exact HDCP behavior not tested."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch?variant=43805462659301",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-7975084851429",
-      "brand": "ACASIS",
-      "model": "AC-VS007",
-      "category": "pcie_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007",
-      "summary": "Acasis 2 HDMI In 1080P 60Hz PCIe Video Capture Card with Line In Port",
-      "specs": {
-        "host_interface": "PCIe (generation/lane count not extracted)",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 169.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007?variant=43338413113573",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-VS007. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007",
-          "title": "Acasis 2 HDMI In 1080P 60Hz PCIe Video Capture Card with Line In Port",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007?variant=43338413113573",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-8171446272229",
-      "brand": "ACASIS",
-      "model": "AC-VS009 / VC-009PRO",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming",
-      "summary": "Acasis 4K60 HDR Game Live Video Capture Card",
-      "specs": {
-        "host_interface": "Not yet extracted",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 109.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785372389",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: VS009; SKU: AC-VS009. Before any coupon."
-        },
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 119.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785405157",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: VS009PRO; SKU: VC-009PRO. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming",
-          "title": "Acasis 4K60 HDR Game Live Video Capture Card",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785372389",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785405157",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture.",
-        "Variant SKU VC-009PRO may duplicate VC-009Pro on another manufacturer page; hardware identity and revision not established. Keep offer provenance distinct pending verification."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-8171499454693",
-      "brand": "ACASIS",
-      "model": "AC-VS023",
-      "category": "other",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station",
-      "summary": "Acasis 1-in-3 Out USB to SDI/HDMI HD Video Capture Card 1080P 60FPS",
-      "specs": {
-        "host_interface": "Not yet extracted",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 109.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station?variant=43805736403173",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-VS023. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station",
-          "title": "Acasis 1-in-3 Out USB to SDI/HDMI HD Video Capture Card 1080P 60FPS",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station?variant=43805736403173",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture.",
-        "Title says USB-to-SDI/HDMI display output; may be a display adapter rather than an input capture device; retained for verification."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-7975112474853",
-      "brand": "ACASIS",
-      "model": "AC-VS026",
-      "category": "pcie_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026",
-      "summary": "Acasis 3 HDMI 1 SDI In 1080P PCIe Video Capture Card with Linein Port",
-      "specs": {
-        "host_interface": "PCIe (generation/lane count not extracted)",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 299.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026?variant=43338484318437",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-VS026. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026",
-          "title": "Acasis 3 HDMI 1 SDI In 1080P PCIe Video Capture Card with Linein Port",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026?variant=43338484318437",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
       "research_group": "Chinese consumer brands"
     },
     {
@@ -921,15 +137,15 @@
       "research_group": "Chinese consumer brands"
     },
     {
-      "id": "acasis-catalogue-8166883885285",
+      "id": "acasis-catalogue-7657560309989",
       "brand": "ACASIS",
-      "model": "AC-VS2851",
-      "category": "usb_capture",
+      "model": "AC-4SDI",
+      "category": "pcie_capture",
       "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook",
-      "summary": "Acasis 4 Channel AHD USB 3.0 720P 30FPS Video Capture Card",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming",
+      "summary": "Acasis 4 SDI Input 1080P 60FPS 4 Channel PCIe Video Capture Card",
       "specs": {
-        "host_interface": "USB3.0 advertised",
+        "host_interface": "PCIe (generation/lane count not extracted)",
         "hdmi_input": "Not yet separately verified",
         "passthrough": "Not yet separately verified",
         "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
@@ -943,22 +159,22 @@
         {
           "seller": "ACASIS direct",
           "seller_country": "China",
-          "amount": 99.0,
+          "amount": 209,
           "currency": "USD",
           "price_type": "fixed",
           "moq": 1,
           "stock": "out_of_stock",
           "shipping": "Destination eligibility and fees unverified",
           "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook?variant=43796115718373",
+          "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming?variant=42592686145765",
           "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: AC-VS2851. Before any coupon."
+          "notes": "Exact variant: Default Title; SKU: AC-4SDI. Before any coupon."
         }
       ],
       "sources": [
         {
-          "url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook",
-          "title": "Acasis 4 Channel AHD USB 3.0 720P 30FPS Video Capture Card",
+          "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming",
+          "title": "Acasis 4 SDI Input 1080P 60FPS 4 Channel PCIe Video Capture Card",
           "kind": "manufacturer",
           "checked_at": "2026-10-10",
           "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
@@ -971,7 +187,7 @@
           "notes": "Exact listed variant price and available boolean obtained directly."
         },
         {
-          "url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook?variant=43796115718373",
+          "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming?variant=42592686145765",
           "kind": "seller",
           "title": "Offer reference",
           "checked_at": "2026-10-10",
@@ -982,132 +198,6 @@
         "Partial catalogue row; no title advertised resolution is assumed to be true capture."
       ],
       "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-7698373771493",
-      "brand": "ACASIS",
-      "model": "TP4HD-US / TP4HD-UK / TP4HD-EU",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd",
-      "summary": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
-      "specs": {
-        "host_interface": "USB4/Thunderbolt40Gbps host required",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "DisplayPort4K60 monitor extension/mirroring listed;HDMIinput loopout not established",
-        "capture_summary": "Catalogue body advertises1080p60 or4K30 capture;per-channel/format limits not tabulated",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 30,
-            "format": "unspecified",
-            "codec": null,
-            "source_url": "https://www.acasis.com/products.json?limit=250",
-            "evidence_type": "manufacturer"
-          },
-          {
-            "width": 1920,
-            "height": 1080,
-            "fps": 60,
-            "format": "unspecified",
-            "codec": null,
-            "source_url": "https://www.acasis.com/products.json?limit=250",
-            "evidence_type": "manufacturer"
-          }
-        ],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted",
-        "os_support": "Windows10 or later;USB4 required"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 515.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528507621",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: US Plug; SKU: TP4HD-US. Before any coupon."
-        },
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 515.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528540389",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: UK plug; SKU: TP4HD-UK. Before any coupon."
-        },
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 515.0,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528573157",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: EU plug; SKU: TP4HD-EU. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd",
-          "title": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528507621",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528540389",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528573157",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "partial",
       "research_group": "Chinese consumer brands"
     },
     {
@@ -1133,7 +223,7 @@
         {
           "seller": "ACASIS direct",
           "seller_country": "China",
-          "amount": 515.0,
+          "amount": 515,
           "currency": "USD",
           "price_type": "fixed",
           "moq": 1,
@@ -1147,7 +237,7 @@
         {
           "seller": "ACASIS direct",
           "seller_country": "China",
-          "amount": 515.0,
+          "amount": 515,
           "currency": "USD",
           "price_type": "fixed",
           "moq": 1,
@@ -1161,7 +251,7 @@
         {
           "seller": "ACASIS direct",
           "seller_country": "China",
-          "amount": 515.0,
+          "amount": 515,
           "currency": "USD",
           "price_type": "fixed",
           "moq": 1,
@@ -1217,6 +307,938 @@
       "research_group": "Chinese consumer brands"
     },
     {
+      "id": "acasis-catalogue-7698373771493",
+      "brand": "ACASIS",
+      "model": "TP4HD-US / TP4HD-UK / TP4HD-EU",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd",
+      "summary": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
+      "specs": {
+        "host_interface": "USB4/Thunderbolt40Gbps host required",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "DisplayPort4K60 monitor extension/mirroring listed;HDMIinput loopout not established",
+        "capture_summary": "Catalogue body advertises1080p60 or4K30 capture;per-channel/format limits not tabulated",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 30,
+            "format": "unspecified",
+            "codec": null,
+            "source_url": "https://www.acasis.com/products.json?limit=250",
+            "evidence_type": "manufacturer"
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "fps": 60,
+            "format": "unspecified",
+            "codec": null,
+            "source_url": "https://www.acasis.com/products.json?limit=250",
+            "evidence_type": "manufacturer"
+          }
+        ],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted",
+        "os_support": "Windows10 or later;USB4 required"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 515,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528507621",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: US Plug; SKU: TP4HD-US. Before any coupon."
+        },
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 515,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528540389",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: UK plug; SKU: TP4HD-UK. Before any coupon."
+        },
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 515,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528573157",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: EU plug; SKU: TP4HD-EU. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd",
+          "title": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528507621",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528540389",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd?variant=44387528573157",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "partial",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-7743714427109",
+      "brand": "ACASIS",
+      "model": "AC-HD33",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming",
+      "summary": "Acasis 4K 30Hz HDMI Loopout HD Video Capture Card for Live Streaming",
+      "specs": {
+        "host_interface": "Not yet extracted",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 22.99,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming?variant=42805038809317",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Type C to HDMI; SKU: AC-HD33. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming",
+          "title": "Acasis 4K 30Hz HDMI Loopout HD Video Capture Card for Live Streaming",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-4k-type-c-to-hdmi-compatible-video-capture-card-1080p-game-capture-card-recorder-box-device-for-live-streaming?variant=42805038809317",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-7975084851429",
+      "brand": "ACASIS",
+      "model": "AC-VS007",
+      "category": "pcie_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007",
+      "summary": "Acasis 2 HDMI In 1080P 60Hz PCIe Video Capture Card with Line In Port",
+      "specs": {
+        "host_interface": "PCIe (generation/lane count not extracted)",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 169,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007?variant=43338413113573",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-VS007. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007",
+          "title": "Acasis 2 HDMI In 1080P 60Hz PCIe Video Capture Card with Line In Port",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-pcie-capture-card-with-2-hdmi-inputs-stream-and-record-1080p60-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-vmix-vs007?variant=43338413113573",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-7975112474853",
+      "brand": "ACASIS",
+      "model": "AC-VS026",
+      "category": "pcie_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026",
+      "summary": "Acasis 3 HDMI 1 SDI In 1080P PCIe Video Capture Card with Linein Port",
+      "specs": {
+        "host_interface": "PCIe (generation/lane count not extracted)",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 299,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026?variant=43338484318437",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-VS026. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026",
+          "title": "Acasis 3 HDMI 1 SDI In 1080P PCIe Video Capture Card with Linein Port",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-pcie-hdmi-sdi-capture-card-stream-and-record-1080p60-ultra-low-latency-for-video-conferencing-teaching-broadcasting-on-obs-zoom-vs026?variant=43338484318437",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8166263423205",
+      "brand": "ACASIS",
+      "model": "AC-2584",
+      "category": "pcie_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming",
+      "summary": "Acasis 2 Channel HDMI/SDI HD 1920*1080P 60FPS PCIe Video Capture Card",
+      "specs": {
+        "host_interface": "PCIe (generation/lane count not extracted)",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 189,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming?variant=43794572345573",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-2584. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming",
+          "title": "Acasis 2 Channel HDMI/SDI HD 1920*1080P 60FPS PCIe Video Capture Card",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-hd-capture-card-sdi-hdmi-compatible-pcie-1920-1080p-60fps-capture-record-image-for-ps5-ns-computer-live-streaming?variant=43794572345573",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8166283313381",
+      "brand": "ACASIS",
+      "model": "AC-4SDIPlus",
+      "category": "pcie_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card",
+      "summary": "Acasis 4 SDI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
+      "specs": {
+        "host_interface": "PCIe (generation/lane count not extracted)",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 249,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card?variant=43794618482917",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-4SDIPlus. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card",
+          "title": "Acasis 4 SDI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-sdi-video-capture-card?variant=43794618482917",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8166609879269",
+      "brand": "ACASIS",
+      "model": "AC-4HDMIPlus",
+      "category": "pcie_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card",
+      "summary": "Acasis 4 HDMI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
+      "specs": {
+        "host_interface": "PCIe (generation/lane count not extracted)",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 249,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card?variant=43795577045221",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-4HDMIPlus. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card",
+          "title": "Acasis 4 HDMI PCIe Video Capture Card 1080P 60FPS with Built-in Fan",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card?variant=43795577045221",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8166883885285",
+      "brand": "ACASIS",
+      "model": "AC-VS2851",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook",
+      "summary": "Acasis 4 Channel AHD USB 3.0 720P 30FPS Video Capture Card",
+      "specs": {
+        "host_interface": "USB3.0 advertised",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 99,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook?variant=43796115718373",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-VS2851. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook",
+          "title": "Acasis 4 Channel AHD USB 3.0 720P 30FPS Video Capture Card",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-4-channel-ahd-capture-card-usb3-0-720p-30fps-live-streaming-video-record-box-ultra-low-latency-for-pc-macbook?variant=43796115718373",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8171338924261",
+      "brand": "ACASIS",
+      "model": "AC-U3SDH",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch",
+      "summary": "Acasis 2 Channel HDMI/SDI 4K 30Hz Input USB 3.0 Video Capture Card",
+      "specs": {
+        "host_interface": "USB3.0 advertised",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [
+        {
+          "statement": "India seller page lists HDCP support without clarifying protected-input capture; do not infer bypass.",
+          "scope": "unspecified",
+          "source_url": "https://acasis.in/product/acu3sdh/",
+          "evidence_type": "seller",
+          "status": "unknown"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 109,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch?variant=43805462659301",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-U3SDH. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch",
+          "title": "Acasis 2 Channel HDMI/SDI 4K 30Hz Input USB 3.0 Video Capture Card",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://acasis.in/product/acu3sdh/",
+          "title": "ACASIS India AC-U3SDH listing",
+          "kind": "seller",
+          "checked_at": "2026-10-10",
+          "notes": "Search-indexed lead; exact HDCP behavior not tested."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch?variant=43805462659301",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8171446272229",
+      "brand": "ACASIS",
+      "model": "AC-VS009 / VC-009PRO",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming",
+      "summary": "Acasis 4K60 HDR Game Live Video Capture Card",
+      "specs": {
+        "host_interface": "Not yet extracted",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 109,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785372389",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: VS009; SKU: AC-VS009. Before any coupon."
+        },
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 119,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785405157",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: VS009PRO; SKU: VC-009PRO. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming",
+          "title": "Acasis 4K60 HDR Game Live Video Capture Card",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785372389",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming?variant=44190785405157",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture.",
+        "Variant SKU VC-009PRO may duplicate VC-009Pro on another manufacturer page; hardware identity and revision not established. Keep offer provenance distinct pending verification."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8171499454693",
+      "brand": "ACASIS",
+      "model": "AC-VS023",
+      "category": "other",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station",
+      "summary": "Acasis 1-in-3 Out USB to SDI/HDMI HD Video Capture Card 1080P 60FPS",
+      "specs": {
+        "host_interface": "Not yet extracted",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 109,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station?variant=43805736403173",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: AC-VS023. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station",
+          "title": "Acasis 1-in-3 Out USB to SDI/HDMI HD Video Capture Card 1080P 60FPS",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station?variant=43805736403173",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture.",
+        "Title says USB-to-SDI/HDMI display output; may be a display adapter rather than an input capture device; retained for verification."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8272239296741",
+      "brand": "ACASIS",
+      "model": "VS047",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card",
+      "summary": "Acasis 4 Channel 1080P HDMI USB 3.0 Video Capture Card",
+      "specs": {
+        "host_interface": "USB3.0 advertised",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 389.14,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card?variant=44042211754213",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: VS047. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card",
+          "title": "Acasis 4 Channel 1080P HDMI USB 3.0 Video Capture Card",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card?variant=44042211754213",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-8330522656997",
+      "brand": "ACASIS",
+      "model": "VC-003",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream",
+      "summary": "Acasis 4K 30Hz HDMI HD Input/Loopout Video Capture Card 1080P 60FPS",
+      "specs": {
+        "host_interface": "Not yet extracted",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 29.9,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream?variant=46577860935909",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: United States Only; SKU: VC-003. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream",
+          "title": "Acasis 4K 30Hz HDMI HD Input/Loopout Video Capture Card 1080P 60FPS",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream?variant=46577860935909",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
       "id": "acasis-catalogue-8399259697381",
       "brand": "ACASIS",
       "model": "TV004",
@@ -1239,7 +1261,7 @@
         {
           "seller": "ACASIS direct",
           "seller_country": "China",
-          "amount": 500.0,
+          "amount": 500,
           "currency": "USD",
           "price_type": "fixed",
           "moq": 1,
@@ -1345,6 +1367,176 @@
       "research_group": "Chinese consumer brands"
     },
     {
+      "id": "acasis-catalogue-8761617088741",
+      "brand": "ACASIS",
+      "model": "VC-003Pro",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch",
+      "summary": "Acasis 2-in-1 1080P60 Capture Card and Dock for Nintendo Switch",
+      "specs": {
+        "host_interface": "Not yet extracted",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 36.9,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch?variant=45617169858789",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: Default Title; SKU: VC-003Pro. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch",
+          "title": "Acasis 2-in-1 1080P60 Capture Card and Dock for Nintendo Switch",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch?variant=45617169858789",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "acasis-catalogue-9149336551653",
+      "brand": "ACASIS",
+      "model": "AC-TP3H1S-US / AC-TP3H1S-EU / AC-TP3H1S-UK",
+      "category": "usb_capture",
+      "origin": "China",
+      "manufacturer_url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows",
+      "summary": "Acasis 40Gbps 3 HDMI 1 SDI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
+      "specs": {
+        "host_interface": "USB4 / Thunderbolt40Gbps advertised",
+        "hdmi_input": "Not yet separately verified",
+        "passthrough": "Not yet separately verified",
+        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
+        "capture_modes": [],
+        "onboard_encoding": "Not yet extracted",
+        "encoded_host_output": "Not yet extracted"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 555,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327909093",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: US Plug; SKU: AC-TP3H1S-US. Before any coupon."
+        },
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 555,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327941861",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: EU Plug; SKU: AC-TP3H1S-EU. Before any coupon."
+        },
+        {
+          "seller": "ACASIS direct",
+          "seller_country": "China",
+          "amount": 555,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "out_of_stock",
+          "shipping": "Destination eligibility and fees unverified",
+          "tax": "Unspecified",
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327974629",
+          "checked_at": "2026-10-10",
+          "notes": "Exact variant: UK Plug; SKU: AC-TP3H1S-UK. Before any coupon."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows",
+          "title": "Acasis 40Gbps 3 HDMI 1 SDI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+        },
+        {
+          "url": "https://www.acasis.com/products.json?limit=250",
+          "title": "ACASIS live retail catalogue",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Exact listed variant price and available boolean obtained directly."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327909093",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327941861",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        },
+        {
+          "url": "https://www.acasis.com/products/acasis-thunderbolt-3-3-hdmi-1-sdi-1080p-60fps-video-capture-card-for-windows?variant=46765327974629",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+      ],
+      "research_status": "unverified_lead",
+      "research_group": "Chinese consumer brands"
+    },
+    {
       "id": "acasis-vc-002pro",
       "brand": "ACASIS",
       "model": "VC-002Pro",
@@ -1410,134 +1602,6 @@
         "Model name inferred from manufacturer image filenames VC-002Pro; verify printed model."
       ],
       "research_status": "partial",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-8330522656997",
-      "brand": "ACASIS",
-      "model": "VC-003",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream",
-      "summary": "Acasis 4K 30Hz HDMI HD Input/Loopout Video Capture Card 1080P 60FPS",
-      "specs": {
-        "host_interface": "Not yet extracted",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 29.9,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream?variant=46577860935909",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: United States Only; SKU: VC-003. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream",
-          "title": "Acasis 4K 30Hz HDMI HD Input/Loopout Video Capture Card 1080P 60FPS",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream?variant=46577860935909",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "acasis-catalogue-8761617088741",
-      "brand": "ACASIS",
-      "model": "VC-003Pro",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch",
-      "summary": "Acasis 2-in-1 1080P60 Capture Card and Dock for Nintendo Switch",
-      "specs": {
-        "host_interface": "Not yet extracted",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 36.9,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch?variant=45617169858789",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: VC-003Pro. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch",
-          "title": "Acasis 2-in-1 1080P60 Capture Card and Dock for Nintendo Switch",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch?variant=45617169858789",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
       "research_group": "Chinese consumer brands"
     },
     {
@@ -1882,153 +1946,61 @@
       "research_group": "Chinese consumer brands"
     },
     {
-      "id": "acasis-catalogue-8272239296741",
-      "brand": "ACASIS",
-      "model": "VS047",
-      "category": "usb_capture",
-      "origin": "China",
-      "manufacturer_url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card",
-      "summary": "Acasis 4 Channel 1080P HDMI USB 3.0 Video Capture Card",
-      "specs": {
-        "host_interface": "USB3.0 advertised",
-        "hdmi_input": "Not yet separately verified",
-        "passthrough": "Not yet separately verified",
-        "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction",
-        "capture_modes": [],
-        "onboard_encoding": "Not yet extracted",
-        "encoded_host_output": "Not yet extracted"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "ACASIS direct",
-          "seller_country": "China",
-          "amount": 389.14,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "out_of_stock",
-          "shipping": "Destination eligibility and fees unverified",
-          "tax": "Unspecified",
-          "url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card?variant=44042211754213",
-          "checked_at": "2026-10-10",
-          "notes": "Exact variant: Default Title; SKU: VS047. Before any coupon."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card",
-          "title": "Acasis 4 Channel 1080P HDMI USB 3.0 Video Capture Card",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
-        },
-        {
-          "url": "https://www.acasis.com/products.json?limit=250",
-          "title": "ACASIS live retail catalogue",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Exact listed variant price and available boolean obtained directly."
-        },
-        {
-          "url": "https://www.acasis.com/products/acasis-4-channel-1080p-hdmi-usb-3-0-video-capture-card?variant=44042211754213",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-      ],
-      "research_status": "unverified_lead",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "avermedia-gc575",
+      "id": "avermedia-gc553",
       "brand": "AVerMedia",
-      "model": "Live Gamer 4K 2.1 GC575",
-      "category": "pcie_capture",
+      "model": "Live GamerULTRA GC553",
+      "category": "usb_capture",
       "origin": "Taiwan",
-      "manufacturer_url": "https://www.avermedia.com/uk/product-detail/GC575",
-      "summary": "Up to4K144 via Streaming Center; formats YUY2/NV12/RGB24/P010/MJPEG",
+      "manufacturer_url": "https://www.avermedia.com/product-detail/GC553",
+      "summary": "4K30;1440p60;1080p120;HDR1080p60",
       "specs": {
-        "onboard_encoding": "No H.264/H.265 output documented",
-        "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established",
-        "host_interface": "PCIe Gen3 ×4",
-        "hdmi_input": "HDMI2.1",
-        "passthrough": "2160p144 HDR/VRR;1440p240;1080p360",
-        "capture_summary": "Up to4K144 via Streaming Center; formats YUY2/NV12/RGB24/P010/MJPEG",
+        "onboard_encoding": "No H.264/H.265 host output documented",
+        "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established",
+        "host_interface": "USB3.1 Gen1 Type-C5Gbit/s",
+        "hdmi_input": "HDMI2.0",
+        "passthrough": "4K60HDR;1440p144;1080p240;VRR4K60/1440p120/1080p120 after firmware",
+        "capture_summary": "4K30;1440p60;1080p120;HDR1080p60",
         "capture_modes": [
           {
             "width": 3840,
             "height": 2160,
-            "fps": 144,
-            "format": "4K144 advertised; codec confirmation pending manufacturer format matrix",
+            "fps": 30,
+            "format": "Raw (format-dependent)",
             "codec": null,
-            "os": "Windows Streaming Center",
-            "source_url": "https://www.avermedia.com/uk/product-detail/GC575",
+            "source_url": "https://www.avermedia.com/product-detail/GC553",
             "evidence_type": "manufacturer"
           }
         ],
-        "hdr_capture": "HDR10/P010 supported, rate limits pending",
-        "hdr_passthrough": "Yes",
-        "vrr": "Yes",
-        "os_support": "Windows10/11 x64",
-        "edid_controls": "Merge/Copy/Internal via Assist Central Pro",
-        "audio": "5.1 Windows capture; LPCM stereo only",
-        "dimensions": "121×160.5×21.5mm"
+        "hdr_capture": "1080p60 HDR",
+        "hdr_passthrough": "4K60 HDR",
+        "vrr": "Firmware support; RECentral4 needed for Windows VRR capture; no4KVRRcapture",
+        "os_support": "Windows10x64/macOS10.13+",
+        "uvc_uac": "UVC",
+        "dimensions": "112.6×66.2×26mm"
       },
       "chipset_claims": [],
       "hdcp_claims": [
         {
-          "statement": "Protected Blu-ray/streaming HDMI cannot be captured even with HDCP disabled in Assist Central Pro; option changes source handshake, not protected-content bypass.",
+          "statement": "Product page excludes protected HDCP recording/viewing/streaming.",
           "scope": "capture",
-          "source_url": "https://www.avermedia.com/uk/support/faq/Z71K716p",
+          "source_url": "https://www.avermedia.com/product-detail/GC553",
           "evidence_type": "manufacturer",
           "status": "claimed_blocked"
         }
       ],
-      "offers": [
-        {
-          "seller": "AVerMedia US official store",
-          "seller_country": "United States",
-          "amount": 199.99,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "25 in stock",
-          "shipping": "Switzerland shipping and landed cost not established",
-          "tax": "Tax/shipping at checkout",
-          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-2-1-gc575",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        }
-      ],
+      "offers": [],
       "sources": [
         {
-          "url": "https://www.avermedia.com/uk/product-detail/GC575",
-          "title": "Live Gamer 4K 2.1 GC575 specifications",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10"
-        },
-        {
-          "url": "https://www.avermedia.com/uk/support/faq/Z71K716p",
-          "title": "HDCP FAQ",
+          "url": "https://www.avermedia.com/product-detail/GC553",
+          "title": "Live GamerULTRA GC553 specifications",
           "kind": "manufacturer",
           "checked_at": "2026-10-10",
           "notes": ""
-        },
-        {
-          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-2-1-gc575",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
         }
       ],
-      "notes": [],
+      "notes": [
+        "Legacy4K30capture benchmark. Datasheet H.264/H.265 record format is computer application output,not established onboard encoder."
+      ],
       "research_status": "partial",
       "research_group": "professional_capture"
     },
@@ -2124,148 +2096,6 @@
       "research_group": "professional_capture"
     },
     {
-      "id": "avermedia-gc573",
-      "brand": "AVerMedia",
-      "model": "Live Gamer4K GC573",
-      "category": "pcie_capture",
-      "origin": "Taiwan",
-      "manufacturer_url": "https://www.avermedia.com/dp/product-detail/GC573",
-      "summary": "2160p60 HDR;1440p144;1080p240 raw YUY2/NV12/RGB24/P010",
-      "specs": {
-        "onboard_encoding": "No H.264/H.265 host output documented",
-        "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established",
-        "host_interface": "PCIe Gen2 ×4",
-        "hdmi_input": "HDMI2.0",
-        "passthrough": "2160p60HDR;1440p144;1080p240",
-        "capture_summary": "2160p60 HDR;1440p144;1080p240 raw YUY2/NV12/RGB24/P010",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 60,
-            "format": "P010",
-            "codec": null,
-            "source_url": "https://www.avermedia.com/dp/product-detail/GC573",
-            "evidence_type": "manufacturer",
-            "bit_depth": 10,
-            "hdr": true
-          }
-        ],
-        "hdr_capture": "4K60 HDR10",
-        "hdr_passthrough": "4K60 HDR",
-        "audio": "HDMI;7.1/5.1 LPCM passthrough",
-        "os_support": "Windows10x64+",
-        "edid_controls": "Custom resolution EDID /Assist Central Pro",
-        "dimensions": "125×151×21.5mm"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [
-        {
-          "statement": "Product page explicitly excludes viewing/recording/streaming protected HDCP signals.",
-          "scope": "capture",
-          "source_url": "https://www.avermedia.com/dp/product-detail/GC573",
-          "evidence_type": "manufacturer",
-          "status": "claimed_blocked"
-        }
-      ],
-      "offers": [
-        {
-          "seller": "AVerMedia US official store",
-          "seller_country": "United States",
-          "amount": 149.99,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Add to cart;count not exposed",
-          "shipping": "Switzerland shipping and landed cost not established",
-          "tax": "Tax extra",
-          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-gc573",
-          "checked_at": "2026-10-10",
-          "notes": "Sale;regular249.99USD"
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.avermedia.com/dp/product-detail/GC573",
-          "title": "Live Gamer4K GC573 specifications",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        },
-        {
-          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-gc573",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Legacy manufacturer requirements restrict4K/HDR/HFR recording to NVIDIA GPU."
-      ],
-      "research_status": "partial",
-      "research_group": "professional_capture"
-    },
-    {
-      "id": "avermedia-gc553",
-      "brand": "AVerMedia",
-      "model": "Live GamerULTRA GC553",
-      "category": "usb_capture",
-      "origin": "Taiwan",
-      "manufacturer_url": "https://www.avermedia.com/product-detail/GC553",
-      "summary": "4K30;1440p60;1080p120;HDR1080p60",
-      "specs": {
-        "onboard_encoding": "No H.264/H.265 host output documented",
-        "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established",
-        "host_interface": "USB3.1 Gen1 Type-C5Gbit/s",
-        "hdmi_input": "HDMI2.0",
-        "passthrough": "4K60HDR;1440p144;1080p240;VRR4K60/1440p120/1080p120 after firmware",
-        "capture_summary": "4K30;1440p60;1080p120;HDR1080p60",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 30,
-            "format": "Raw (format-dependent)",
-            "codec": null,
-            "source_url": "https://www.avermedia.com/product-detail/GC553",
-            "evidence_type": "manufacturer"
-          }
-        ],
-        "hdr_capture": "1080p60 HDR",
-        "hdr_passthrough": "4K60 HDR",
-        "vrr": "Firmware support; RECentral4 needed for Windows VRR capture; no4KVRRcapture",
-        "os_support": "Windows10x64/macOS10.13+",
-        "uvc_uac": "UVC",
-        "dimensions": "112.6×66.2×26mm"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [
-        {
-          "statement": "Product page excludes protected HDCP recording/viewing/streaming.",
-          "scope": "capture",
-          "source_url": "https://www.avermedia.com/product-detail/GC553",
-          "evidence_type": "manufacturer",
-          "status": "claimed_blocked"
-        }
-      ],
-      "offers": [],
-      "sources": [
-        {
-          "url": "https://www.avermedia.com/product-detail/GC553",
-          "title": "Live GamerULTRA GC553 specifications",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        }
-      ],
-      "notes": [
-        "Legacy4K30capture benchmark. Datasheet H.264/H.265 record format is computer application output,not established onboard encoder."
-      ],
-      "research_status": "partial",
-      "research_group": "professional_capture"
-    },
-    {
       "id": "avermedia-gc553pro",
       "brand": "AVerMedia",
       "model": "Live GamerULTRA S GC553Pro",
@@ -2349,6 +2179,267 @@
       ],
       "notes": [
         "8K60does not establish4K120;4K120 absent from listed modes."
+      ],
+      "research_status": "partial",
+      "research_group": "professional_capture"
+    },
+    {
+      "id": "avermedia-gc573",
+      "brand": "AVerMedia",
+      "model": "Live Gamer4K GC573",
+      "category": "pcie_capture",
+      "origin": "Taiwan",
+      "manufacturer_url": "https://www.avermedia.com/dp/product-detail/GC573",
+      "summary": "2160p60 HDR;1440p144;1080p240 raw YUY2/NV12/RGB24/P010",
+      "specs": {
+        "onboard_encoding": "No H.264/H.265 host output documented",
+        "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established",
+        "host_interface": "PCIe Gen2 ×4",
+        "hdmi_input": "HDMI2.0",
+        "passthrough": "2160p60HDR;1440p144;1080p240",
+        "capture_summary": "2160p60 HDR;1440p144;1080p240 raw YUY2/NV12/RGB24/P010",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 60,
+            "format": "P010",
+            "codec": null,
+            "source_url": "https://www.avermedia.com/dp/product-detail/GC573",
+            "evidence_type": "manufacturer",
+            "bit_depth": 10,
+            "hdr": true
+          }
+        ],
+        "hdr_capture": "4K60 HDR10",
+        "hdr_passthrough": "4K60 HDR",
+        "audio": "HDMI;7.1/5.1 LPCM passthrough",
+        "os_support": "Windows10x64+",
+        "edid_controls": "Custom resolution EDID /Assist Central Pro",
+        "dimensions": "125×151×21.5mm"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [
+        {
+          "statement": "Product page explicitly excludes viewing/recording/streaming protected HDCP signals.",
+          "scope": "capture",
+          "source_url": "https://www.avermedia.com/dp/product-detail/GC573",
+          "evidence_type": "manufacturer",
+          "status": "claimed_blocked"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "AVerMedia US official store",
+          "seller_country": "United States",
+          "amount": 149.99,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Add to cart;count not exposed",
+          "shipping": "Switzerland shipping and landed cost not established",
+          "tax": "Tax extra",
+          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-gc573",
+          "checked_at": "2026-10-10",
+          "notes": "Sale;regular249.99USD"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.avermedia.com/dp/product-detail/GC573",
+          "title": "Live Gamer4K GC573 specifications",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        },
+        {
+          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-gc573",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Legacy manufacturer requirements restrict4K/HDR/HFR recording to NVIDIA GPU."
+      ],
+      "research_status": "partial",
+      "research_group": "professional_capture"
+    },
+    {
+      "id": "avermedia-gc575",
+      "brand": "AVerMedia",
+      "model": "Live Gamer 4K 2.1 GC575",
+      "category": "pcie_capture",
+      "origin": "Taiwan",
+      "manufacturer_url": "https://www.avermedia.com/uk/product-detail/GC575",
+      "summary": "Up to4K144 via Streaming Center; formats YUY2/NV12/RGB24/P010/MJPEG",
+      "specs": {
+        "onboard_encoding": "No H.264/H.265 output documented",
+        "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established",
+        "host_interface": "PCIe Gen3 ×4",
+        "hdmi_input": "HDMI2.1",
+        "passthrough": "2160p144 HDR/VRR;1440p240;1080p360",
+        "capture_summary": "Up to4K144 via Streaming Center; formats YUY2/NV12/RGB24/P010/MJPEG",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 144,
+            "format": "4K144 advertised; codec confirmation pending manufacturer format matrix",
+            "codec": null,
+            "os": "Windows Streaming Center",
+            "source_url": "https://www.avermedia.com/uk/product-detail/GC575",
+            "evidence_type": "manufacturer"
+          }
+        ],
+        "hdr_capture": "HDR10/P010 supported, rate limits pending",
+        "hdr_passthrough": "Yes",
+        "vrr": "Yes",
+        "os_support": "Windows10/11 x64",
+        "edid_controls": "Merge/Copy/Internal via Assist Central Pro",
+        "audio": "5.1 Windows capture; LPCM stereo only",
+        "dimensions": "121×160.5×21.5mm"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [
+        {
+          "statement": "Protected Blu-ray/streaming HDMI cannot be captured even with HDCP disabled in Assist Central Pro; option changes source handshake, not protected-content bypass.",
+          "scope": "capture",
+          "source_url": "https://www.avermedia.com/uk/support/faq/Z71K716p",
+          "evidence_type": "manufacturer",
+          "status": "claimed_blocked"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "AVerMedia US official store",
+          "seller_country": "United States",
+          "amount": 199.99,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "25 in stock",
+          "shipping": "Switzerland shipping and landed cost not established",
+          "tax": "Tax/shipping at checkout",
+          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-2-1-gc575",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.avermedia.com/uk/product-detail/GC575",
+          "title": "Live Gamer 4K 2.1 GC575 specifications",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10"
+        },
+        {
+          "url": "https://www.avermedia.com/uk/support/faq/Z71K716p",
+          "title": "HDCP FAQ",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        },
+        {
+          "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-2-1-gc575",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [],
+      "research_status": "partial",
+      "research_group": "professional_capture"
+    },
+    {
+      "id": "avmatrix-uc1218-4k-pro",
+      "brand": "AVMATRIX",
+      "model": "UC1218-4K PRO",
+      "category": "usb_capture",
+      "origin": "China,Zhangzhou",
+      "manufacturer_url": "https://www.avmatrix.com/",
+      "summary": "Distributor claims4K60P010/MJPEG/YUY2/NV12/I420;RGB24 max1440p60",
+      "specs": {
+        "onboard_encoding": "No H.264/H.265 host output documented",
+        "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established",
+        "host_interface": "USB3.1 Gen2 Type-C10Gbit/s",
+        "hdmi_input": "HDMI2.0",
+        "passthrough": "4K60;1440p144;1080p240;HDR10/VRR",
+        "capture_summary": "Distributor claims4K60P010/MJPEG/YUY2/NV12/I420;RGB24 max1440p60",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 60,
+            "format": "NV12/YUY2",
+            "codec": null,
+            "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/",
+            "evidence_type": "seller"
+          },
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 60,
+            "format": "MJPEG",
+            "codec": "MJPEG",
+            "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/",
+            "evidence_type": "seller"
+          }
+        ],
+        "hdr_capture": "P0104K60 listed; measured verification needed",
+        "hdr_passthrough": "HDR10",
+        "vrr": "Passthrough",
+        "os_support": "Windows7+/Linux/macOS10.8+",
+        "uvc_uac": "UVC/UAC",
+        "audio": "Mic/line/headphone",
+        "dimensions": "104×75.5×19mm"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [
+        {
+          "statement": "B&H table says HDCP Support:No;scope not explained.",
+          "scope": "unspecified",
+          "source_url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview",
+          "evidence_type": "seller",
+          "status": "claimed_blocked"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "B&H",
+          "seller_country": "United States",
+          "amount": 249,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Add to cart",
+          "shipping": "Switzerland shipping and landed cost not established",
+          "tax": "Tax extra",
+          "url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/",
+          "title": "UC1218-4K PRO specifications",
+          "kind": "seller",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        },
+        {
+          "url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview",
+          "kind": "seller",
+          "title": "Offer reference",
+          "checked_at": "2026-10-10",
+          "notes": "Linked by the corresponding structured record."
+        }
+      ],
+      "notes": [
+        "Regional distributor specs;main AVMATRIX domains inaccessible;exact revision required."
       ],
       "research_status": "partial",
       "research_group": "professional_capture"
@@ -2457,97 +2548,6 @@
       "notes": [
         "P0104K60 over5Gbit/s is suspect bandwidth claim; verify actual device descriptors, bit depth and achieved rate.",
         "Older seller pages instead describe1080p60capture; possible revision or stale specifications."
-      ],
-      "research_status": "partial",
-      "research_group": "professional_capture"
-    },
-    {
-      "id": "avmatrix-uc1218-4k-pro",
-      "brand": "AVMATRIX",
-      "model": "UC1218-4K PRO",
-      "category": "usb_capture",
-      "origin": "China,Zhangzhou",
-      "manufacturer_url": "https://www.avmatrix.com/",
-      "summary": "Distributor claims4K60P010/MJPEG/YUY2/NV12/I420;RGB24 max1440p60",
-      "specs": {
-        "onboard_encoding": "No H.264/H.265 host output documented",
-        "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established",
-        "host_interface": "USB3.1 Gen2 Type-C10Gbit/s",
-        "hdmi_input": "HDMI2.0",
-        "passthrough": "4K60;1440p144;1080p240;HDR10/VRR",
-        "capture_summary": "Distributor claims4K60P010/MJPEG/YUY2/NV12/I420;RGB24 max1440p60",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 60,
-            "format": "NV12/YUY2",
-            "codec": null,
-            "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/",
-            "evidence_type": "seller"
-          },
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 60,
-            "format": "MJPEG",
-            "codec": "MJPEG",
-            "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/",
-            "evidence_type": "seller"
-          }
-        ],
-        "hdr_capture": "P0104K60 listed; measured verification needed",
-        "hdr_passthrough": "HDR10",
-        "vrr": "Passthrough",
-        "os_support": "Windows7+/Linux/macOS10.8+",
-        "uvc_uac": "UVC/UAC",
-        "audio": "Mic/line/headphone",
-        "dimensions": "104×75.5×19mm"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [
-        {
-          "statement": "B&H table says HDCP Support:No;scope not explained.",
-          "scope": "unspecified",
-          "source_url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview",
-          "evidence_type": "seller",
-          "status": "claimed_blocked"
-        }
-      ],
-      "offers": [
-        {
-          "seller": "B&H",
-          "seller_country": "United States",
-          "amount": 249,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Add to cart",
-          "shipping": "Switzerland shipping and landed cost not established",
-          "tax": "Tax extra",
-          "url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/",
-          "title": "UC1218-4K PRO specifications",
-          "kind": "seller",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        },
-        {
-          "url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview",
-          "kind": "seller",
-          "title": "Offer reference",
-          "checked_at": "2026-10-10",
-          "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [
-        "Regional distributor specs;main AVMATRIX domains inaccessible;exact revision required."
       ],
       "research_status": "partial",
       "research_group": "professional_capture"
@@ -3248,6 +3248,89 @@
       "research_group": "encoded_oem"
     },
     {
+      "id": "cloneralliance-uhd-pro-max",
+      "brand": "ClonerAlliance",
+      "model": "UHD Pro Max CA-989UPM",
+      "category": "standalone_recorder",
+      "origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified",
+      "manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
+      "summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately",
+      "specs": {
+        "host_interface": "USB 3.0 UVC",
+        "hdmi_input": "HDMI 2.0, 3840x2160p60",
+        "passthrough": "3840x2160p60",
+        "capture_summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 30,
+            "format": "MP4 standalone storage",
+            "codec": "H.264/H.265",
+            "bit_depth": null,
+            "hdr": null,
+            "os": null,
+            "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
+            "evidence_type": "manufacturer"
+          }
+        ],
+        "onboard_encoding": "H.264 / H.265, up to 50 Mbps",
+        "encoded_host_output": "NV12, YUY2 and MJPEG listed for USB host capture; onboard H.264/H.265 record local files.",
+        "standalone_recording": "USB storage / micro SD",
+        "hdr_capture": "No HDR input support stated",
+        "hdr_passthrough": "unknown",
+        "vrr": "unknown",
+        "audio": "HDMI embedded audio; analog microphone/line mixing",
+        "os_support": "Windows / mac OS / Linux UVC",
+        "uvc_uac": "UVC; UAC not independently specified",
+        "edid_controls": "unknown",
+        "latency": "Passthrough <100 ms",
+        "dimensions": "118 x 118 x 28 mm"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [
+        {
+          "statement": "Manufacturer says protected sources are unsupported",
+          "scope": "unspecified",
+          "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
+          "evidence_type": "manufacturer",
+          "status": "claimed_blocked"
+        }
+      ],
+      "offers": [
+        {
+          "seller": "ClonerAlliance",
+          "seller_country": "US brand; shipment origin varies",
+          "amount": 295.8,
+          "amount_max": null,
+          "currency": "USD",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "IN STOCK and Add to Cart on model page",
+          "shipping": "Worldwide free standard 15–20 business days; recipient pays import taxes",
+          "tax": "Import taxes extra",
+          "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
+          "title": "Cloner Alliance UHD Pro Max CA-989UPM",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        }
+      ],
+      "notes": [
+        "PC up-to-4K60 claim does not establish H26x UVC output; exact USB format matrix not extracted.",
+        "Stock conflict: product index says SOLD OUT, direct model page says IN STOCK; confirm checkout."
+      ],
+      "research_status": "documented",
+      "research_group": "encoded_oem"
+    },
+    {
       "id": "cloneralliance-uhd-pro",
       "brand": "ClonerAlliance",
       "model": "UHD Pro CA-989UP",
@@ -3332,89 +3415,6 @@
       ],
       "notes": [
         "H.264/H.265 encode local recordings; the UVC 4K60 claim does not establish encoded H.26x output to the host."
-      ],
-      "research_status": "documented",
-      "research_group": "encoded_oem"
-    },
-    {
-      "id": "cloneralliance-uhd-pro-max",
-      "brand": "ClonerAlliance",
-      "model": "UHD Pro Max CA-989UPM",
-      "category": "standalone_recorder",
-      "origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified",
-      "manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
-      "summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately",
-      "specs": {
-        "host_interface": "USB 3.0 UVC",
-        "hdmi_input": "HDMI 2.0, 3840x2160p60",
-        "passthrough": "3840x2160p60",
-        "capture_summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 30,
-            "format": "MP4 standalone storage",
-            "codec": "H.264/H.265",
-            "bit_depth": null,
-            "hdr": null,
-            "os": null,
-            "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
-            "evidence_type": "manufacturer"
-          }
-        ],
-        "onboard_encoding": "H.264 / H.265, up to 50 Mbps",
-        "encoded_host_output": "NV12, YUY2 and MJPEG listed for USB host capture; onboard H.264/H.265 record local files.",
-        "standalone_recording": "USB storage / micro SD",
-        "hdr_capture": "No HDR input support stated",
-        "hdr_passthrough": "unknown",
-        "vrr": "unknown",
-        "audio": "HDMI embedded audio; analog microphone/line mixing",
-        "os_support": "Windows / mac OS / Linux UVC",
-        "uvc_uac": "UVC; UAC not independently specified",
-        "edid_controls": "unknown",
-        "latency": "Passthrough <100 ms",
-        "dimensions": "118 x 118 x 28 mm"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [
-        {
-          "statement": "Manufacturer says protected sources are unsupported",
-          "scope": "unspecified",
-          "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
-          "evidence_type": "manufacturer",
-          "status": "claimed_blocked"
-        }
-      ],
-      "offers": [
-        {
-          "seller": "ClonerAlliance",
-          "seller_country": "US brand; shipment origin varies",
-          "amount": 295.8,
-          "amount_max": null,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "IN STOCK and Add to Cart on model page",
-          "shipping": "Worldwide free standard 15–20 business days; recipient pays import taxes",
-          "tax": "Import taxes extra",
-          "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/",
-          "title": "Cloner Alliance UHD Pro Max CA-989UPM",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        }
-      ],
-      "notes": [
-        "PC up-to-4K60 claim does not establish H26x UVC output; exact USB format matrix not extracted.",
-        "Stock conflict: product index says SOLD OUT, direct model page says IN STOCK; confirm checkout."
       ],
       "research_status": "documented",
       "research_group": "encoded_oem"
@@ -3837,6 +3837,126 @@
       "research_group": "Chinese consumer brands"
     },
     {
+      "id": "ezcap-333",
+      "brand": "ezcap / ForwardVideo",
+      "model": "333",
+      "category": "usb_capture",
+      "origin": "Shenzhen, China",
+      "manufacturer_url": "https://www.ezcap.com/ezcap333",
+      "summary": "Manufacturer-documented capture product; no encrypted-input behavior established.",
+      "specs": {
+        "host_interface": "USB-C3.1 Gen1",
+        "hdmi_input": "HDMI1.4; 4K30; 1440p60;1080p120",
+        "passthrough": "HDMI1.4; 4K30; 1440p60;1080p120",
+        "capture_summary": "4K30 NV12",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 30,
+            "format": "NV12",
+            "codec": null,
+            "bit_depth": 8,
+            "source_url": "https://www.ezcap.com/ezcap333",
+            "evidence_type": "manufacturer"
+          }
+        ],
+        "onboard_encoding": "Only raw YUY2/NV12/RGB listed; no H.264/H.265",
+        "encoded_host_output": "Not documented",
+        "os_support": "Windows, Mac, Linux, Android advertised",
+        "audio": "HDMI, microphone, line, headset",
+        "uvc_uac": "UVC",
+        "dimensions": "110x63x22mm",
+        "latency": "Claim <50ms"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [],
+      "sources": [
+        {
+          "url": "https://www.ezcap.com/ezcap333",
+          "title": "ezcap 333 official specifications",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10"
+        }
+      ],
+      "notes": [
+        "Retained below-baseline passthrough product; page marketing subheading mentions 2K120 but detailed table says1440p60."
+      ],
+      "research_status": "partial",
+      "research_group": "Chinese consumer brands"
+    },
+    {
+      "id": "ezcap-334P",
+      "brand": "ezcap / ForwardVideo",
+      "model": "334P",
+      "category": "pcie_capture",
+      "origin": "Shenzhen, China",
+      "manufacturer_url": "https://www.ezcap.com/ezcap334p",
+      "summary": "Manufacturer-documented capture product; no encrypted-input behavior established.",
+      "specs": {
+        "host_interface": "PCIe3.0 x1",
+        "hdmi_input": "HDMI2.0; 4K60; 1440p144/120; 1080p240",
+        "passthrough": "HDMI2.0; 4K60; 1440p144/120; 1080p240",
+        "capture_summary": "4K60 MJPEG; 4K30 NV12; 4K30 I420",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 60,
+            "format": "MJPEG",
+            "codec": "MJPEG",
+            "bit_depth": 8,
+            "source_url": "https://www.ezcap.com/ezcap334p",
+            "evidence_type": "manufacturer"
+          },
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 30,
+            "format": "NV12",
+            "codec": null,
+            "bit_depth": 8,
+            "source_url": "https://www.ezcap.com/ezcap334p",
+            "evidence_type": "manufacturer"
+          },
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 30,
+            "format": "I420",
+            "codec": null,
+            "bit_depth": 8,
+            "source_url": "https://www.ezcap.com/ezcap334p",
+            "evidence_type": "manufacturer"
+          }
+        ],
+        "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented",
+        "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented",
+        "os_support": "Windows10/11",
+        "hdr_capture": "HDR claimed without precise capture matrix",
+        "hdr_passthrough": "HDR/VRR advertised",
+        "vrr": "Yes",
+        "dimensions": "151x121x22mm",
+        "audio": "HDMI, line input/output",
+        "latency": "Claim <50ms"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [],
+      "sources": [
+        {
+          "url": "https://www.ezcap.com/ezcap334p",
+          "title": "ezcap 334P official specifications",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10"
+        }
+      ],
+      "notes": [],
+      "research_status": "partial",
+      "research_group": "Chinese consumer brands"
+    },
+    {
       "id": "ezcap-350-hd-pvr-pro",
       "brand": "ezcap",
       "model": "350 HD PVR Pro",
@@ -4086,126 +4206,6 @@
           "title": "Offer reference",
           "checked_at": "2026-10-10",
           "notes": "Linked by the corresponding structured record."
-        }
-      ],
-      "notes": [],
-      "research_status": "partial",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "ezcap-333",
-      "brand": "ezcap / ForwardVideo",
-      "model": "333",
-      "category": "usb_capture",
-      "origin": "Shenzhen, China",
-      "manufacturer_url": "https://www.ezcap.com/ezcap333",
-      "summary": "Manufacturer-documented capture product; no encrypted-input behavior established.",
-      "specs": {
-        "host_interface": "USB-C3.1 Gen1",
-        "hdmi_input": "HDMI1.4; 4K30; 1440p60;1080p120",
-        "passthrough": "HDMI1.4; 4K30; 1440p60;1080p120",
-        "capture_summary": "4K30 NV12",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 30,
-            "format": "NV12",
-            "codec": null,
-            "bit_depth": 8,
-            "source_url": "https://www.ezcap.com/ezcap333",
-            "evidence_type": "manufacturer"
-          }
-        ],
-        "onboard_encoding": "Only raw YUY2/NV12/RGB listed; no H.264/H.265",
-        "encoded_host_output": "Not documented",
-        "os_support": "Windows, Mac, Linux, Android advertised",
-        "audio": "HDMI, microphone, line, headset",
-        "uvc_uac": "UVC",
-        "dimensions": "110x63x22mm",
-        "latency": "Claim <50ms"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [],
-      "sources": [
-        {
-          "url": "https://www.ezcap.com/ezcap333",
-          "title": "ezcap 333 official specifications",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10"
-        }
-      ],
-      "notes": [
-        "Retained below-baseline passthrough product; page marketing subheading mentions 2K120 but detailed table says1440p60."
-      ],
-      "research_status": "partial",
-      "research_group": "Chinese consumer brands"
-    },
-    {
-      "id": "ezcap-334P",
-      "brand": "ezcap / ForwardVideo",
-      "model": "334P",
-      "category": "pcie_capture",
-      "origin": "Shenzhen, China",
-      "manufacturer_url": "https://www.ezcap.com/ezcap334p",
-      "summary": "Manufacturer-documented capture product; no encrypted-input behavior established.",
-      "specs": {
-        "host_interface": "PCIe3.0 x1",
-        "hdmi_input": "HDMI2.0; 4K60; 1440p144/120; 1080p240",
-        "passthrough": "HDMI2.0; 4K60; 1440p144/120; 1080p240",
-        "capture_summary": "4K60 MJPEG; 4K30 NV12; 4K30 I420",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 60,
-            "format": "MJPEG",
-            "codec": "MJPEG",
-            "bit_depth": 8,
-            "source_url": "https://www.ezcap.com/ezcap334p",
-            "evidence_type": "manufacturer"
-          },
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 30,
-            "format": "NV12",
-            "codec": null,
-            "bit_depth": 8,
-            "source_url": "https://www.ezcap.com/ezcap334p",
-            "evidence_type": "manufacturer"
-          },
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 30,
-            "format": "I420",
-            "codec": null,
-            "bit_depth": 8,
-            "source_url": "https://www.ezcap.com/ezcap334p",
-            "evidence_type": "manufacturer"
-          }
-        ],
-        "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented",
-        "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented",
-        "os_support": "Windows10/11",
-        "hdr_capture": "HDR claimed without precise capture matrix",
-        "hdr_passthrough": "HDR/VRR advertised",
-        "vrr": "Yes",
-        "dimensions": "151x121x22mm",
-        "audio": "HDMI, line input/output",
-        "latency": "Claim <50ms"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [],
-      "sources": [
-        {
-          "url": "https://www.ezcap.com/ezcap334p",
-          "title": "ezcap 334P official specifications",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10"
         }
       ],
       "notes": [],
@@ -5272,63 +5272,6 @@
       "research_group": "root-oem-frontends"
     },
     {
-      "id": "hdfury-vrroom",
-      "brand": "HDFury",
-      "model": "8K VRROOM 40Gbps",
-      "category": "hdmi_processor",
-      "manufacturer_url": "https://hdfury.com/product/8k-vrroom-40gbps/",
-      "origin": "Brand / manufacturing origin not verified",
-      "summary": "Configurable HDMI processor frontend; no capture function.",
-      "specs": {
-        "passthrough": "HDMI 2.1 FRL5, 40 Gbps; up to 4K120 with HDR / VRR",
-        "capture_summary": "No capture function",
-        "onboard_encoding": "None",
-        "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision advertised",
-        "vrr": "FRL VRR supported",
-        "edid_controls": "Custom EDID and HDCP conversion controls"
-      },
-      "notes": [
-        "PCB V2/V3 is required for FRL-to-TMDS downscaling.",
-        "Manufacturer pricing includes power-supply and bulk variants; the recorded starting price is not the Swiss landed cost."
-      ],
-      "research_status": "documented",
-      "sources": [
-        {
-          "url": "https://hdfury.com/product/8k-vrroom-40gbps/",
-          "title": "HDFury 8K VRROOM40Gbps",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        }
-      ],
-      "offers": [
-        {
-          "seller": "HDFury",
-          "amount": 549,
-          "currency": "USD",
-          "url": "https://hdfury.com/product/8k-vrroom-40gbps/",
-          "price_type": "from",
-          "stock": "InStock in product structured data",
-          "shipping": "Not established",
-          "tax": "Not established",
-          "checked_at": "2026-10-10",
-          "notes": "Lowest listed variant price; bulk variants are not individual prices.",
-          "seller_country": null
-        }
-      ],
-      "hdcp_claims": [
-        {
-          "statement": "HDCP version conversion advertised; not proof of unencrypted output.",
-          "scope": "passthrough",
-          "status": "unknown",
-          "evidence_type": "manufacturer",
-          "source_url": "https://hdfury.com/product/8k-vrroom-40gbps/"
-        }
-      ],
-      "chipset_claims": [],
-      "research_group": "root-oem-frontends"
-    },
-    {
       "id": "hdfury-integral2",
       "brand": "HDFury",
       "model": "Integral2",
@@ -5380,6 +5323,63 @@
           "status": "unknown",
           "evidence_type": "manufacturer",
           "source_url": "https://hdfury.com/product/integral-2/"
+        }
+      ],
+      "chipset_claims": [],
+      "research_group": "root-oem-frontends"
+    },
+    {
+      "id": "hdfury-vrroom",
+      "brand": "HDFury",
+      "model": "8K VRROOM 40Gbps",
+      "category": "hdmi_processor",
+      "manufacturer_url": "https://hdfury.com/product/8k-vrroom-40gbps/",
+      "origin": "Brand / manufacturing origin not verified",
+      "summary": "Configurable HDMI processor frontend; no capture function.",
+      "specs": {
+        "passthrough": "HDMI 2.1 FRL5, 40 Gbps; up to 4K120 with HDR / VRR",
+        "capture_summary": "No capture function",
+        "onboard_encoding": "None",
+        "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision advertised",
+        "vrr": "FRL VRR supported",
+        "edid_controls": "Custom EDID and HDCP conversion controls"
+      },
+      "notes": [
+        "PCB V2/V3 is required for FRL-to-TMDS downscaling.",
+        "Manufacturer pricing includes power-supply and bulk variants; the recorded starting price is not the Swiss landed cost."
+      ],
+      "research_status": "documented",
+      "sources": [
+        {
+          "url": "https://hdfury.com/product/8k-vrroom-40gbps/",
+          "title": "HDFury 8K VRROOM40Gbps",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        }
+      ],
+      "offers": [
+        {
+          "seller": "HDFury",
+          "amount": 549,
+          "currency": "USD",
+          "url": "https://hdfury.com/product/8k-vrroom-40gbps/",
+          "price_type": "from",
+          "stock": "InStock in product structured data",
+          "shipping": "Not established",
+          "tax": "Not established",
+          "checked_at": "2026-10-10",
+          "notes": "Lowest listed variant price; bulk variants are not individual prices.",
+          "seller_country": null
+        }
+      ],
+      "hdcp_claims": [
+        {
+          "statement": "HDCP version conversion advertised; not proof of unencrypted output.",
+          "scope": "passthrough",
+          "status": "unknown",
+          "evidence_type": "manufacturer",
+          "source_url": "https://hdfury.com/product/8k-vrroom-40gbps/"
         }
       ],
       "chipset_claims": [],
@@ -8163,6 +8163,76 @@
       "research_group": "encoded_oem"
     },
     {
+      "id": "yuan-ite-hidplus-reference",
+      "brand": "YUAN / ITE",
+      "model": "HDMI 2.0HID+IT66631+IT9335reference",
+      "category": "reference_platform",
+      "manufacturer_url": "https://www.ite.com.tw/en/news/20250522?cate=all",
+      "origin": "Taiwan",
+      "summary": "Manufacturer-announced HDMI/USB capture platform; product SKU and price are unknown.",
+      "specs": {
+        "host_interface": "USB 3.1 Gen 1",
+        "hdmi_input": "HDMI 2.0 up to 4K60",
+        "passthrough": "HDMI / TTL frontend output; finished device ports unknown",
+        "capture_summary": "4K60 capture platform advertised; per-format limits not established",
+        "onboard_encoding": "MJPEG/raw; no H26x listed",
+        "uvc_uac": "UVC / UAC; HID return channel"
+      },
+      "notes": [
+        "The ITE site returned 503; the official manufacturer LinkedIn post and indexed announcement were retained."
+      ],
+      "research_status": "partial",
+      "sources": [
+        {
+          "url": "https://www.ite.com.tw/en/news/20250522?cate=all",
+          "title": "YUAN / ITE HDMI 2.0HID+IT66631+IT9335reference",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        },
+        {
+          "url": "https://tw.linkedin.com/company/ite-tech-",
+          "title": "ITEofficialIT66631+IT9335demoannouncement",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        }
+      ],
+      "offers": [
+        {
+          "seller": "YUAN",
+          "amount": null,
+          "currency": null,
+          "url": "https://www.ite.com.tw/en/news/20250522?cate=all",
+          "price_type": "quote",
+          "stock": "unknown",
+          "shipping": "Not established",
+          "tax": "Not established",
+          "checked_at": "2026-10-10",
+          "notes": "",
+          "seller_country": "Taiwan"
+        }
+      ],
+      "hdcp_claims": [
+        {
+          "statement": "IT66631HDCP2.3/1.xcompliance; notproofencryptedcapture.",
+          "scope": "unspecified",
+          "status": "unknown",
+          "evidence_type": "manufacturer",
+          "source_url": "https://tw.linkedin.com/company/ite-tech-"
+        }
+      ],
+      "chipset_claims": [
+        {
+          "chipset": "IT66631 + IT9335",
+          "statement": "IT66631 + IT9335",
+          "source_url": "https://tw.linkedin.com/company/ite-tech-",
+          "evidence_type": "manufacturer"
+        }
+      ],
+      "research_group": "root-oem-frontends"
+    },
+    {
       "id": "yuan-sc6f0-pro",
       "brand": "YUAN",
       "model": "SC6F0N1 HDMI 2.0 PRO",
@@ -8621,6 +8691,69 @@
       "research_group": "professional_capture"
     },
     {
+      "id": "yuan-sc750n1-l-hdmi21",
+      "brand": "YUAN",
+      "model": "SC750N1-L HDMI2.1",
+      "category": "pcie_capture",
+      "origin": "Taiwan",
+      "manufacturer_url": "https://www.yuan.com.tw/product/6",
+      "summary": "4K120raw capture and loop;8Kinput also advertised",
+      "specs": {
+        "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A",
+        "encoded_host_output": "Raw pixel data",
+        "host_interface": "PCIeGen3×8",
+        "hdmi_input": "HDMI2.1",
+        "passthrough": "8K60/4K120HDMI2.1loopthrough",
+        "capture_summary": "4K120raw capture and loop;8Kinput also advertised",
+        "capture_modes": [
+          {
+            "width": 3840,
+            "height": 2160,
+            "fps": 120,
+            "format": "Raw; per-format120fps limits unspecified",
+            "codec": null,
+            "source_url": "https://www.yuan.com.tw/product/6",
+            "evidence_type": "manufacturer"
+          }
+        ],
+        "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels",
+        "audio": "Stereo16bit32–48kHz",
+        "dimensions": "120×68.9mm"
+      },
+      "chipset_claims": [],
+      "hdcp_claims": [],
+      "offers": [
+        {
+          "seller": "YUAN/BVM UKdistribution",
+          "seller_country": "Taiwan/UnitedKingdom",
+          "amount": null,
+          "currency": "USD",
+          "price_type": "quote",
+          "moq": null,
+          "stock": "unknown",
+          "shipping": "Switzerland shipping and landed cost not established",
+          "tax": "",
+          "url": "https://www.yuan.com.tw/product/6",
+          "checked_at": "2026-10-10",
+          "notes": "No public price;quotationneeded."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.yuan.com.tw/product/6",
+          "title": "SC750N1-L HDMI2.1 specifications",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": ""
+        }
+      ],
+      "notes": [
+        "Manufacturer resolution list includes3840x2160 and4096x2160 at120fps. Per-format120fps limits are not separately tabulated."
+      ],
+      "research_status": "partial",
+      "research_group": "professional_capture"
+    },
+    {
       "id": "yuan-sc750n1-m2-hdmi21",
       "brand": "YUAN",
       "model": "SC750N1 M2 HDMI2.1",
@@ -8685,137 +8818,99 @@
       "research_group": "professional_capture"
     },
     {
-      "id": "yuan-sc750n1-l-hdmi21",
-      "brand": "YUAN",
-      "model": "SC750N1-L HDMI2.1",
-      "category": "pcie_capture",
-      "origin": "Taiwan",
-      "manufacturer_url": "https://www.yuan.com.tw/product/6",
-      "summary": "4K120raw capture and loop;8Kinput also advertised",
+      "id": "zowietek-zowiebox-pro",
+      "brand": "Zowietek",
+      "model": "ZowieBox Pro 30721-110",
+      "category": "ip_encoder",
+      "origin": "Shanghai, China",
+      "manufacturer_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/",
+      "summary": "60fps at 4K onboard H26x; distinguish IP from USB",
       "specs": {
-        "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A",
-        "encoded_host_output": "Raw pixel data",
-        "host_interface": "PCIeGen3×8",
-        "hdmi_input": "HDMI2.1",
-        "passthrough": "8K60/4K120HDMI2.1loopthrough",
-        "capture_summary": "4K120raw capture and loop;8Kinput also advertised",
+        "host_interface": "Gigabit Ethernet/Wi Fi6; USB UVCin/out advertised",
+        "hdmi_input": "HDMI 2.0up to4K60",
+        "passthrough": "4K60 HDMI loop",
+        "capture_summary": "4K60 H.264/H.265 over IP",
         "capture_modes": [
           {
             "width": 3840,
             "height": 2160,
-            "fps": 120,
-            "format": "Raw; per-format120fps limits unspecified",
-            "codec": null,
-            "source_url": "https://www.yuan.com.tw/product/6",
+            "fps": 60,
+            "format": "IP stream",
+            "codec": "H.264/H.265",
+            "bit_depth": null,
+            "hdr": null,
+            "os": null,
+            "source_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/",
             "evidence_type": "manufacturer"
           }
         ],
-        "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels",
-        "audio": "Stereo16bit32–48kHz",
-        "dimensions": "120×68.9mm"
+        "onboard_encoding": "H.264 max 200 Mbps/H.265 max 120 Mbps",
+        "encoded_host_output": "H.264/H.265 over IP. USB UVC webcam output exists, but its supported codecs are not specified.",
+        "standalone_recording": "TF/USB/NASfiles",
+        "hdr_capture": "unknown",
+        "hdr_passthrough": "unknown",
+        "vrr": "unknown",
+        "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model.",
+        "os_support": "Manufacturer confirms macOS native UVC output in OBS, Zoom and QuickTime; IP reception depends on application.",
+        "uvc_uac": "USB UVC device mode explicitly works as a webcam; host mode supports storage and UVC cameras.",
+        "edid_controls": "unknown",
+        "latency": "unknown",
+        "dimensions": "123x68x29.6mm"
       },
       "chipset_claims": [],
       "hdcp_claims": [],
       "offers": [
         {
-          "seller": "YUAN/BVM UKdistribution",
-          "seller_country": "Taiwan/UnitedKingdom",
-          "amount": null,
+          "seller": "Zowietekofficial",
+          "seller_country": "China",
+          "amount": 399,
+          "amount_max": null,
           "currency": "USD",
-          "price_type": "quote",
-          "moq": null,
-          "stock": "unknown",
-          "shipping": "Switzerland shipping and landed cost not established",
-          "tax": "",
-          "url": "https://www.yuan.com.tw/product/6",
-          "checked_at": "2026-10-10",
-          "notes": "No public price;quotationneeded."
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.yuan.com.tw/product/6",
-          "title": "SC750N1-L HDMI2.1 specifications",
-          "kind": "manufacturer",
+          "price_type": "fixed",
+          "moq": 1,
+          "stock": "Add to Cart; launch/preorderstatus differsacrosspages",
+          "shipping": "Shipping to Switzerland and landed total not verified.",
+          "tax": "Taxes not included on official store; local marketplace tax/shipping rules differ.",
+          "url": "https://zowietek.com/store/product/zowiebox-pro-4k60-ai-video-encoder-decoder-ndi6-wifi6/",
           "checked_at": "2026-10-10",
           "notes": ""
         }
       ],
-      "notes": [
-        "Manufacturer resolution list includes3840x2160 and4096x2160 at120fps. Per-format120fps limits are not separately tabulated."
-      ],
-      "research_status": "partial",
-      "research_group": "professional_capture"
-    },
-    {
-      "id": "yuan-ite-hidplus-reference",
-      "brand": "YUAN / ITE",
-      "model": "HDMI 2.0HID+IT66631+IT9335reference",
-      "category": "reference_platform",
-      "manufacturer_url": "https://www.ite.com.tw/en/news/20250522?cate=all",
-      "origin": "Taiwan",
-      "summary": "Manufacturer-announced HDMI/USB capture platform; product SKU and price are unknown.",
-      "specs": {
-        "host_interface": "USB 3.1 Gen 1",
-        "hdmi_input": "HDMI 2.0 up to 4K60",
-        "passthrough": "HDMI / TTL frontend output; finished device ports unknown",
-        "capture_summary": "4K60 capture platform advertised; per-format limits not established",
-        "onboard_encoding": "MJPEG/raw; no H26x listed",
-        "uvc_uac": "UVC / UAC; HID return channel"
-      },
-      "notes": [
-        "The ITE site returned 503; the official manufacturer LinkedIn post and indexed announcement were retained."
-      ],
-      "research_status": "partial",
       "sources": [
         {
-          "url": "https://www.ite.com.tw/en/news/20250522?cate=all",
-          "title": "YUAN / ITE HDMI 2.0HID+IT66631+IT9335reference",
+          "url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/",
+          "title": "Zowietek Zowie Box Pro 30721-110",
           "kind": "manufacturer",
           "checked_at": "2026-10-10",
           "notes": ""
         },
         {
-          "url": "https://tw.linkedin.com/company/ite-tech-",
-          "title": "ITEofficialIT66631+IT9335demoannouncement",
-          "kind": "manufacturer",
+          "url": "https://zowietek.com/store/product/zowiebox-pro-4k60-ai-video-encoder-decoder-ndi6-wifi6/",
+          "title": "Zowietekofficial Zowie Box Pro 30721-110",
+          "kind": "seller",
           "checked_at": "2026-10-10",
           "notes": ""
-        }
-      ],
-      "offers": [
+        },
         {
-          "seller": "YUAN",
-          "amount": null,
-          "currency": null,
-          "url": "https://www.ite.com.tw/en/news/20250522?cate=all",
-          "price_type": "quote",
-          "stock": "unknown",
-          "shipping": "Not established",
-          "tax": "Not established",
+          "url": "https://zowietek.com/knowledge-base/does-zowiebox-pros-uvc-out-support-mac/",
+          "title": "ZowieBox Pro UVC output and macOS",
+          "kind": "manufacturer",
           "checked_at": "2026-10-10",
-          "notes": "",
-          "seller_country": "Taiwan"
-        }
-      ],
-      "hdcp_claims": [
+          "notes": "Direct HTTP read of article body; web fetch intermittently timed out."
+        },
         {
-          "statement": "IT66631HDCP2.3/1.xcompliance; notproofencryptedcapture.",
-          "scope": "unspecified",
-          "status": "unknown",
-          "evidence_type": "manufacturer",
-          "source_url": "https://tw.linkedin.com/company/ite-tech-"
+          "url": "https://zowietek.com/knowledge-base/how-to-switch-usb-host-device-mode/",
+          "title": "ZowieBox Pro USB host/device switching",
+          "kind": "manufacturer",
+          "checked_at": "2026-10-10",
+          "notes": "Direct HTTP read of article body; web fetch intermittently timed out."
         }
       ],
-      "chipset_claims": [
-        {
-          "chipset": "IT66631 + IT9335",
-          "statement": "IT66631 + IT9335",
-          "source_url": "https://tw.linkedin.com/company/ite-tech-",
-          "evidence_type": "manufacturer"
-        }
+      "notes": [
+        "The $399 offer is SKU 30721-110 with NDI; 30721-100 without NDI also exists with no checked price. HDR and HDCP policy remain unknown. UVC output is real, but H.264/H.265 over UVC is not established."
       ],
-      "research_group": "root-oem-frontends"
+      "research_status": "documented",
+      "research_group": "encoded_oem"
     },
     {
       "id": "zowietek-zowiebox",
@@ -8924,101 +9019,6 @@
       ],
       "notes": [
         "4K30 encoding requires input within 4K30. 4K60/1080p120 input is downscaled to 1080p60. The 30621 family varies in NDI license, color and hardware revision."
-      ],
-      "research_status": "documented",
-      "research_group": "encoded_oem"
-    },
-    {
-      "id": "zowietek-zowiebox-pro",
-      "brand": "Zowietek",
-      "model": "ZowieBox Pro 30721-110",
-      "category": "ip_encoder",
-      "origin": "Shanghai, China",
-      "manufacturer_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/",
-      "summary": "60fps at 4K onboard H26x; distinguish IP from USB",
-      "specs": {
-        "host_interface": "Gigabit Ethernet/Wi Fi6; USB UVCin/out advertised",
-        "hdmi_input": "HDMI 2.0up to4K60",
-        "passthrough": "4K60 HDMI loop",
-        "capture_summary": "4K60 H.264/H.265 over IP",
-        "capture_modes": [
-          {
-            "width": 3840,
-            "height": 2160,
-            "fps": 60,
-            "format": "IP stream",
-            "codec": "H.264/H.265",
-            "bit_depth": null,
-            "hdr": null,
-            "os": null,
-            "source_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/",
-            "evidence_type": "manufacturer"
-          }
-        ],
-        "onboard_encoding": "H.264 max 200 Mbps/H.265 max 120 Mbps",
-        "encoded_host_output": "H.264/H.265 over IP. USB UVC webcam output exists, but its supported codecs are not specified.",
-        "standalone_recording": "TF/USB/NASfiles",
-        "hdr_capture": "unknown",
-        "hdr_passthrough": "unknown",
-        "vrr": "unknown",
-        "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model.",
-        "os_support": "Manufacturer confirms macOS native UVC output in OBS, Zoom and QuickTime; IP reception depends on application.",
-        "uvc_uac": "USB UVC device mode explicitly works as a webcam; host mode supports storage and UVC cameras.",
-        "edid_controls": "unknown",
-        "latency": "unknown",
-        "dimensions": "123x68x29.6mm"
-      },
-      "chipset_claims": [],
-      "hdcp_claims": [],
-      "offers": [
-        {
-          "seller": "Zowietekofficial",
-          "seller_country": "China",
-          "amount": 399,
-          "amount_max": null,
-          "currency": "USD",
-          "price_type": "fixed",
-          "moq": 1,
-          "stock": "Add to Cart; launch/preorderstatus differsacrosspages",
-          "shipping": "Shipping to Switzerland and landed total not verified.",
-          "tax": "Taxes not included on official store; local marketplace tax/shipping rules differ.",
-          "url": "https://zowietek.com/store/product/zowiebox-pro-4k60-ai-video-encoder-decoder-ndi6-wifi6/",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/",
-          "title": "Zowietek Zowie Box Pro 30721-110",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        },
-        {
-          "url": "https://zowietek.com/store/product/zowiebox-pro-4k60-ai-video-encoder-decoder-ndi6-wifi6/",
-          "title": "Zowietekofficial Zowie Box Pro 30721-110",
-          "kind": "seller",
-          "checked_at": "2026-10-10",
-          "notes": ""
-        },
-        {
-          "url": "https://zowietek.com/knowledge-base/does-zowiebox-pros-uvc-out-support-mac/",
-          "title": "ZowieBox Pro UVC output and macOS",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Direct HTTP read of article body; web fetch intermittently timed out."
-        },
-        {
-          "url": "https://zowietek.com/knowledge-base/how-to-switch-usb-host-device-mode/",
-          "title": "ZowieBox Pro USB host/device switching",
-          "kind": "manufacturer",
-          "checked_at": "2026-10-10",
-          "notes": "Direct HTTP read of article body; web fetch intermittently timed out."
-        }
-      ],
-      "notes": [
-        "The $399 offer is SKU 30721-110 with NDI; 30721-100 without NDI also exists with no checked price. HDR and HDCP policy remain unknown. UVC output is real, but H.264/H.265 over UVC is not established."
       ],
       "research_status": "documented",
       "research_group": "encoded_oem"

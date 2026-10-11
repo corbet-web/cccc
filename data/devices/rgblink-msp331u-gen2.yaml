@@ -1,0 +1,70 @@
+"id": "rgblink-msp331u-gen2"
+"brand": "RGBlink"
+"model": "MSP331U Gen2 601-0331-04-1"
+"category": "usb_capture"
+"origin": "China,Xiamen"
+"manufacturer_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
+"summary": "4K60MJPEG;raw 4K30YUY2/NV12/I420;P0101080p60;1440p144/1080p240MJPEG"
+"specs":
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "host_interface": "USB3.2 Type-C5Gbit/s"
+  "hdmi_input": "HDMI2.0 up to4096×2160p60"
+  "passthrough": "4K60 4:4:4 8bit;1440p144;1080p240"
+  "capture_summary": "4K60MJPEG;raw 4K30YUY2/NV12/I420;P0101080p60;1440p144/1080p240MJPEG"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12/YUY2/I420"
+      "codec": null
+      "source_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "P010 only1080p60 in matrix"
+  "hdr_passthrough": "HDR advertised"
+  "uvc_uac": "UVC1.5/UAC1.0"
+  "os_support": "Windows/macOS/Linux"
+  "audio": "Linein+HDMI mix;24bit48kHz;analogout"
+  "dimensions": "131×81×24mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "DatasheetHDCP2.3support appliesHDMIinput/loop;encrypted captureunspecified."
+    "scope": "passthrough"
+    "source_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
+    "evidence_type": "manufacturer"
+    "status": "claimed_supported"
+"offers":
+  - "seller": "RGBlinkofficialstore"
+    "seller_country": "China"
+    "amount": 269
+    "currency": "USD"
+    "price_type": "unverified"
+    "moq": 1
+    "stock": "unknown"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "Unknown"
+    "url": "https://store.rgblink.com/products/"
+    "checked_at": "2026-10-10"
+    "notes": "Search resultonly;direct store526."
+"sources":
+  - "url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
+    "title": "MSP331U Gen2 601-0331-04-1 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://store.rgblink.com/products/"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Headline4Kuncompressed does notmeanraw 4K60;matrixlimitsraw 4K30. Intro2K240contradicts1440p144table."
+"research_status": "partial"
+"research_group": "professional_capture"

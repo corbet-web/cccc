@@ -1,0 +1,48 @@
+"id": "kiloview-s2"
+"brand": "Kiloview"
+"model": "S2"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/new-release-kiloview-s2-h-265-h-264-4k-hdmi-video-encoder/"
+"summary": "30fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet"
+  "hdmi_input": "HDMI 2.0 UHD 4K60"
+  "passthrough": "HDMI 4K60 loop"
+  "capture_summary": "4K30 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.kiloview.com/en/new-release-kiloview-s2-h-265-h-264-4k-hdmi-video-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265"
+  "encoded_host_output": "H26x IP; USB output not established"
+  "standalone_recording": "USB storage/NAS"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Encoding<34ms claimed"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/new-release-kiloview-s2-h-265-h-264-4k-hdmi-video-encoder/"
+    "title": "Kiloview S2"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "The 2021 launch explicitly states 4K60 input/passthrough and 4K30 encoding. Older S-series pages contradict input timing."
+"research_status": "documented"
+"research_group": "encoded_oem"

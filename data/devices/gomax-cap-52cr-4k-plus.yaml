@@ -1,0 +1,83 @@
+"id": "gomax-cap-52cr-4k-plus"
+"brand": "GoMax"
+"model": "CAP-52CR-4K-PLUS"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1040"
+"origin": "Taiwan"
+"summary": "4K144 describes HDMI input/loopout; USB capture reaches 4K60 SDR or 4K30 HDR."
+"specs":
+  "host_interface": "USB 3.2 Gen 2 Type-C, 10 Gbps"
+  "hdmi_input": "HDMI 2.1 FRL6, 48 Gbps, up to 4K144 without DSC"
+  "passthrough": "4K144; 4K120 HDR supported"
+  "capture_summary": "4K60 SDR / 4K30 HDR; 1440p120; 1080p240"
+  "onboard_encoding": "MJPEG/raw output; recording compression performed in software"
+  "encoded_host_output": "No H.264/H.265 output documented"
+  "hdr_capture": "4K30 HDR; HDR10-to-SDR conversion"
+  "hdr_passthrough": "4K120 HDR advertised"
+  "os_support": "Windows, macOS, Linux"
+  "uvc_uac": "UVC 1.0/1.1/1.5"
+  "latency": "5–6 frames at 4K60 vendor claim"
+  "audio": "Mic mixing, HDMI audio extraction"
+  "dimensions": "216 g; aluminum enclosure"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": false
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1040"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": true
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1040"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": null
+      "codec": null
+      "hdr": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1040"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "hdr": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1040"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The 4K144 headline must not be entered as 4K144 capture. The exact per-format 4K60 matrix is not published."
+"research_status": "documented"
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1040"
+    "title": "GoMax CAP-52CR-4K-PLUS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "GoMax"
+    "amount": null
+    "currency": null
+    "url": "https://www.gomax-electronics.com.tw/products/view/1040"
+    "price_type": "quote"
+    "stock": "unknown"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": "No public price on manufacturer page."
+    "seller_country": "Taiwan"
+"hdcp_claims":
+  - "statement": "HDCP 2.2/1.4 compliance advertised; this does not establish encrypted capture."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1040"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

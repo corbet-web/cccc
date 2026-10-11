@@ -1,0 +1,60 @@
+"id": "rgblink-ystreamer"
+"brand": "RGBlink"
+"model": "Ystreamer230-0013-01-0"
+"category": "usb_capture"
+"origin": "China,Xiamen"
+"manufacturer_url": "https://www.rgblink.tv/en/products/ystreamer"
+"summary": "Dual4KUVC; seller4096×2160p60MJPEG/YUY2;simultaneousmode matrix unknown"
+"specs":
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "host_interface": "USB-C dualUVC;manufacturer overview10Gbit/s"
+  "hdmi_input": "DualHDMI2.0"
+  "passthrough": "Dualindependent 4K60HDMIloopouts"
+  "capture_summary": "Dual4KUVC; seller4096×2160p60MJPEG/YUY2;simultaneousmode matrix unknown"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG/YUY2,seller;simultaneous limits unknown"
+      "source_url": "https://www.coremicro.com/products/rgblink-ystreamer"
+      "evidence_type": "seller"
+  "audio": "9channelmix:XLR/TRS48V,line,headset,Bluetooth5.2,HDMI;balancedout,speaker"
+  "os_support": "SellerWindows10x64/macOS11+"
+  "uvc_uac": "DualUVC"
+  "dimensions": "187.5×109×64.8mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "SellerlistsHDCP2.3inputs;encrypted capture behavior unknown."
+    "scope": "unspecified"
+    "source_url": "https://www.coremicro.com/products/rgblink-ystreamer"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers":
+  - "seller": "Coremicro"
+    "seller_country": "United States"
+    "amount": 399
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Specialorder1–3businessdays"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "Tax extra"
+    "url": "https://www.coremicro.com/products/rgblink-ystreamer"
+    "checked_at": "2026-10-10"
+    "notes": "Freeexpeditedshipping scope unknown"
+"sources":
+  - "url": "https://www.rgblink.tv/en/products/ystreamer"
+    "title": "Ystreamer230-0013-01-0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.coremicro.com/products/rgblink-ystreamer"
+    "title": "Seller specification"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "8K60does not establish4K120;4K120 absent from listed modes."
+"research_status": "partial"
+"research_group": "professional_capture"

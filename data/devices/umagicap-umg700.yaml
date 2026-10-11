@@ -1,0 +1,53 @@
+"id": "umagicap-umg700"
+"brand": "UMAGICAP"
+"model": "UMG700"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/umg700"
+"summary": "4K60 onboard H.264/H.265 recording; USB UVC mode separately advertised"
+"specs":
+  "host_interface": "USB 3.0 UVC"
+  "hdmi_input": "HDMI 2.0, 3840x2160p60; analog AV/VGA/component via MMI; 7-inch panel"
+  "passthrough": "3840x2160p60"
+  "capture_summary": "4K60 onboard H.264/H.265 recording; USB UVC mode separately advertised"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MP4/TS standalone"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+  "encoded_host_output": "Not established; distinguish USB video from onboard storage encoding"
+  "standalone_recording": "USB storage / micro SD"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing"
+  "os_support": "Windows / mac OS / Linux UVC"
+  "uvc_uac": "UVC stated; encoded UVC format unspecified"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 compliance stated for passthrough; capture authorization unspecified"
+    "scope": "passthrough"
+    "source_url": "https://www.umagicap.com/js/umagicap.js"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "Manufacturer says UVC to PC 4K60 but does not identify pixel/codec format."
+"research_status": "documented"
+"research_group": "encoded_oem"

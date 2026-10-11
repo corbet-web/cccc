@@ -1,0 +1,80 @@
+"id": "hagibis-ch10"
+"brand": "Hagibis"
+"model": "CH10"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/ch10"
+"summary": "Manufacturer claims pending hands-on verification."
+"specs":
+  "host_interface": "USB-A/USB-C dual plug;speed unspecified"
+  "hdmi_input": "HDMI2.1 advertised;4K60"
+  "passthrough": "4K60;1440p144/120;1080p240"
+  "capture_summary": "4K60;1440p60;1080p120;format matrix absent"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://en.hagibis.com/products/ch10"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://en.hagibis.com/products/ch10"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "hdr_capture": "HDR advertised;scope unclear"
+  "hdr_passthrough": "HDR advertised"
+  "vrr": "Yes"
+  "audio": "Microphone/headset/mixer support"
+  "uvc_uac": "Driver-free advertised"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "Nexlly viaNewegg"
+    "seller_country": "China"
+    "amount": 177.99
+    "currency": "USD"
+    "price_type": "unverified"
+    "moq": 1
+    "stock": "unknown"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Unspecified"
+    "url": "https://www.newegg.com/p/2S7-09SW-002Y7"
+    "checked_at": "2026-10-10"
+    "notes": "Search price;fresh page did not expose price; present as unconfirmed offer."
+  - "seller": "EmpressTech viaNewegg"
+    "seller_country": "China"
+    "amount": 197.99
+    "currency": "USD"
+    "price_type": "unverified"
+    "moq": 1
+    "stock": "unknown"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Unspecified"
+    "url": "https://www.newegg.com/p/0TP-033D-00GX0"
+    "checked_at": "2026-10-10"
+    "notes": "Search price;fresh page did not expose price; present as unconfirmed offer."
+"sources":
+  - "url": "https://en.hagibis.com/products/ch10"
+    "title": "Hagibis CH10"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://www.newegg.com/p/2S7-09SW-002Y7"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.newegg.com/p/0TP-033D-00GX0"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Chinese CH10 page lists100W PD;THB05 retailer alias not proven identical."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

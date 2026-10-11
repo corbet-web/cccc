@@ -1,0 +1,76 @@
+"id": "gomax-rec-525uhd"
+"brand": "GoMax"
+"model": "REC-525UHD"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1022"
+"summary": "HEVC 4K60 or AVC 4K30 encoder/recorder with HDMI loop-through."
+"specs":
+  "host_interface": "EthernetIP streaming and microSD recording;do not transfer REC-515-specificUSBstorage details."
+  "hdmi_input": "HDMI 2.0 / 2.0a, up to 4K60"
+  "passthrough": "HDMI loop-through listed; up to 4K60 implied by HDMI timing/bandwidth, not independently tested"
+  "capture_summary": "H.265 4K60; H.264 4K30"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.265"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1022"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1022"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "HEVC up to 120 Mbps / AVC up to 100 Mbps; main 4:2:0 8-bit"
+  "encoded_host_output": "RTSP, RTMP(S), RTP/UDP, SRT; REC-525 also lists NDI HX2; no encoded USB host output established"
+  "standalone_recording": "microSD MP4 recording"
+  "hdr_capture": "unknown; 8-bit encoding specified"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "AAC stereo; analog input ports differ"
+  "os_support": "Web control from Windows, macOS and mobile; network reception app-dependent"
+  "uvc_uac": "not established"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 compliance stated; REC-525 additionally lists 1.4. Protected-capture policy unclear."
+    "scope": "unspecified"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1022"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers":
+  - "seller": "GoMax"
+    "seller_country": "Taiwan"
+    "amount": null
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "quote"
+    "moq": null
+    "stock": "Manufacturer inquiry route; no public price found"
+    "shipping": "unknown"
+    "tax": "unknown"
+    "url": "https://www.gomax-electronics.com.tw/products/view/1022"
+    "checked_at": "2026-10-10"
+    "notes": "No inquiry sent."
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1022"
+    "title": "REC-525UHD manufacturer specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "No exact chip identification or public price located. REC-515 overview mentions 4K60 4:4:4 while codec specification says 4:2:0 8-bit; preserve input/output distinction."
+"research_status": "documented"
+"research_group": "encoded_oem"

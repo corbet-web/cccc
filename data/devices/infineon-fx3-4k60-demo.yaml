@@ -1,0 +1,41 @@
+"id": "infineon-fx3-4k60-demo"
+"brand": "Infineon / ITE"
+"model": "FX3HDMI4K60VideoCaptureKit"
+"category": "reference_platform"
+"manufacturer_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-FX3-Streaming-uncompressed-4K60-video-and-audio/ta-p/456225"
+"origin": "InfineonGermany / ITETaiwan"
+"summary": "Development platform splits 4K60 across three UVC streams and requires host reassembly."
+"specs":
+  "host_interface": "Three FX3 devices behind an HX3PD USB 10 Gbps hub"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "Not documented"
+  "capture_summary": "4K60 YUY2 after three-stream host reassembly"
+  "onboard_encoding": "Raw YUY2, no H26x"
+  "os_support": "Windows custom Python Viewer example"
+  "uvc_uac": "Three UVC devices"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "hdr": null
+      "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-FX3-Streaming-uncompressed-4K60-video-and-audio/ta-p/456225"
+      "evidence_type": "manufacturer"
+"notes":
+  - "This does not provide a single ordinary UVC 4K60 stream. Availability and kit price are unknown."
+"research_status": "documented"
+"sources":
+  - "url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-FX3-Streaming-uncompressed-4K60-video-and-audio/ta-p/456225"
+    "title": "Infineon / ITE FX3 HDMI 4K60 Video Capture Kit"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "ITE68051 + Efinix T120 + 3 x FX3 + HX3PD"
+    "statement": "ITE68051 + Efinix T120 + 3 x FX3 + HX3PD"
+    "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-FX3-Streaming-uncompressed-4K60-video-and-audio/ta-p/456225"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

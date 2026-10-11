@@ -1,0 +1,57 @@
+"id": "sandberg-136-70"
+"brand": "Sandberg"
+"model": "HDMI Capture Link to USB-C/A 136-70"
+"category": "usb_capture"
+"manufacturer_url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb-ca"
+"origin": "Denmark brand; Made inChina documented"
+"summary": "MS2130-based 1080p60 capture stick with 4K30 input; no loopout."
+"specs":
+  "host_interface": "USB-C/A; USB 3.0 required for 1080p60"
+  "hdmi_input": "4K30 maximum"
+  "passthrough": "No HDMI loopout listed"
+  "capture_summary": "1080p60"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "uvc_uac": "UVC"
+  "os_support": "Windows 10/11, macOS"
+  "dimensions": "185 x 23 x 10 mm; 25 g"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "source_url": "https://cdn.sandberg.world/products/pdf/en/136-70en.pdf"
+      "evidence_type": "manufacturer"
+"notes": []
+"research_status": "documented"
+"sources":
+  - "url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb-ca"
+    "title": "Sandberg HDMI Capture Link to USB-C/A136-70"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://cdn.sandberg.world/products/pdf/en/136-70en.pdf"
+    "title": "Sandberg136-70specificationPDF"
+    "kind": "manual"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "Sandberg recommended retail"
+    "amount": 43.99
+    "currency": "USD"
+    "url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb-ca"
+    "price_type": "fixed"
+    "stock": "Not established"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": "Suggested retail price, not a purchasable dealer quote; page also gives36.66USDexVAT."
+    "seller_country": "Denmark"
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MS2130"
+    "statement": "MS2130"
+    "source_url": "https://cdn.sandberg.world/products/pdf/en/136-70en.pdf"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

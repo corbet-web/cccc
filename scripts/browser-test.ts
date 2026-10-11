@@ -1,7 +1,7 @@
 import {mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
-const endpoint=process.env.CPTR_CDP??'http://127.0.0.1:9336';
-const pageURL=process.env.CPTR_PREVIEW??'file:///tmp/cptr-preview-20261010/index.html';
+const endpoint=process.env.CCCC_CDP??'http://127.0.0.1:9340';
+const pageURL=process.env.CCCC_PREVIEW??'http://127.0.0.1:4173';
 const target=await (await fetch(endpoint+'/json/new?'+encodeURIComponent(pageURL),{method:'PUT'})).json();
 const ws=new WebSocket(target.webSocketDebuggerUrl.replace('127.0.0.1:9335',new URL(endpoint).host));
 await new Promise<void>((resolve,reject)=>{ws.onopen=()=>resolve();ws.onerror=reject});
@@ -12,12 +12,18 @@ const call=(method:string,params:Record<string,unknown>={})=>new Promise<any>((r
 const evaluate=async(expression:string)=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value};
 async function dimensions(width:number,height:number){await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<700});await evaluate('new Promise(r=>setTimeout(r,150))')}
 async function shot(name:string){const r=await call('Page.captureScreenshot',{format:'png'});await writeFile(`.qa/${name}.png`,Buffer.from(r.data,'base64'))}
-const set=async(values:Record<string,string|boolean>)=>evaluate(`(()=>{const form=document.getElementById('filterForm');for(const [k,v] of Object.entries(${JSON.stringify(values)})){const el=form.elements.namedItem(k);if(el.type==='checkbox')el.checked=v;else el.value=v}form.dispatchEvent(new Event('change',{bubbles:true}));return [...document.querySelectorAll('#results tr[data-id]')].map(x=>x.dataset.id)})()`);
-const reset=()=>evaluate("document.getElementById('reset').click()");
+const settle=()=>evaluate('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
+const click=async(selector:string)=>{
+ const point=await evaluate(`(async()=>{const el=document.querySelector(${JSON.stringify(selector)});if(!el)throw new Error('Missing '+${JSON.stringify(selector)});el.scrollIntoView({block:'center'});await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));const rect=el.getBoundingClientRect();const x=rect.x+rect.width/2,y=rect.y+rect.height/2;const hit=document.elementFromPoint(x,y);if(!el.contains(hit))throw new Error('Pointer blocked by '+hit?.outerHTML.slice(0,160));return {x,y}})()`);
+ await call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...point});
+ await call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point});await settle();
+};
+const set=async(values:Record<string,string|boolean>)=>{await evaluate(`(()=>{const form=document.getElementById('filterForm');for(const [k,v] of Object.entries(${JSON.stringify(values)})){const el=form.elements.namedItem(k);if(el.type==='checkbox')el.checked=v;else el.value=v;el.dispatchEvent(new Event('change',{bubbles:true}));el.dispatchEvent(new Event('input',{bubbles:true}))}})()`);await settle();return evaluate(`[...document.querySelectorAll('#results tr[data-id]')].map(x=>x.dataset.id)`)};
+const reset=()=>click('button.brand');
 try{
  await mkdir('.qa',{recursive:true});await call('Runtime.enable');await call('Page.enable');await call('Page.bringToFront');
- await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.title.includes("cptr")&&document.querySelector("#results tr[data-id]")?resolve(true):++n>200?reject(new Error("Load timeout")):setTimeout(check,50);check()})');
- await dimensions(1440,1000);
+ await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.title.includes("cccc")&&document.querySelector("#results tr[data-id]")?resolve(true):++n>200?reject(new Error("Load timeout")):setTimeout(check,50);check()})');
+ await evaluate('new Promise(r=>setTimeout(r,700))'); await dimensions(1440,1000);
  assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
  await shot('desktop');
@@ -26,32 +32,38 @@ try{
  await reset();assert((await set({resolution:'2160',fps:'60',format:'h265',path:'local'})).includes('cloneralliance-uhd-halo'));
  assert(!(await set({path:'usb'})).includes('cloneralliance-uhd-halo'));assert((await set({path:'usb'})).includes('yuan-sc6g0-hdmi'));
  await shot('encoded-usb');await reset();
- await evaluate('document.querySelector("[data-device=\\"ezcap-401\\"]").click()');
+ await click('[data-device="ezcap-401"]');
  assert(await evaluate('document.getElementById("detailDialog").open'));
- await evaluate('document.getElementById("tab-modes").click()');assert.equal(await evaluate('document.querySelectorAll("#modalContent tbody tr").length'),5);
- await shot('device-modes');await evaluate('document.getElementById("modalClose").click()');
- await evaluate('for(const id of ["ezcap-401","cloneralliance-uhd-halo","yuan-sc6g0-hdmi"]){const el=document.querySelector(`[data-compare="${id}"]`);el.checked=true;el.dispatchEvent(new Event("change",{bubbles:true}))}document.getElementById("compareOpen").click()');
- assert.equal(await evaluate('document.querySelectorAll(".compare-table thead th").length'),4);assert.equal(await evaluate('document.getElementById("modalContent").getAttribute("aria-labelledby")'), 'modalTitle');await shot('comparison');await evaluate('document.getElementById("modalClose").click()');
+ await click('#tab-modes');assert.equal(await evaluate('document.querySelectorAll("#modalContent tbody tr").length'),5);
+ await shot('device-modes');
+ await evaluate('location.hash="device=ezcap-406"');
+ await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.getElementById("detailDialog").open&&document.getElementById("modalTitle").textContent.includes("406")?resolve(true):++n>100?reject(new Error("Modal hash navigation failed")):setTimeout(check,20);check()})');
+ assert((await evaluate('location.hash')).includes('device=ezcap-406'));await click('#modalClose');
+ await click('tr[data-id="ezcap-401"] td:nth-child(2)');
+ assert(await evaluate('document.getElementById("detailDialog").open&&document.getElementById("modalTitle").textContent.includes("401")'));await click('#modalClose');
+ for(const id of ['ezcap-401','cloneralliance-uhd-halo','yuan-sc6g0-hdmi'])await click(`[data-compare="${id}"]`);
+ await click('#compareOpen');
+ assert.equal(await evaluate('document.querySelectorAll(".compare-table thead th").length'),4);assert.equal(await evaluate('document.getElementById("modalContent").getAttribute("aria-labelledby")'), 'modalTitle');await shot('comparison');await click('#modalClose');
  await set({category:'hdmi_processor'});assert.equal(await evaluate('document.querySelectorAll("#compareNames .compare-item").length'),3);
  await reset();await dimensions(375,812);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
- await shot('mobile');await evaluate('document.getElementById("toggleFilters").click()');assert(await evaluate('getComputedStyle(document.getElementById("filterPanel")).display!=="none"'));
+ await shot('mobile');await click('#toggleFilters');assert(await evaluate('getComputedStyle(document.getElementById("filterPanel")).display!=="none"'));
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));await shot('mobile-filters');
- await evaluate('document.getElementById("toggleFilters").click();document.querySelector("[data-device=\\"ezcap-401\\"]").click()');
+ await click('#toggleFilters');await click('[data-device="ezcap-401"]');
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));await shot('mobile-detail');
- await evaluate('document.getElementById("modalClose").click()');
+ await click('#modalClose');
  await dimensions(320,740);assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
  await reset();await set({resolution:'2160',fps:'120'});
  const savedHash=await evaluate('location.hash');await evaluate('document.querySelector(".skip-link").click()');assert.equal(await evaluate('location.hash'),savedHash);
- await evaluate('document.querySelector("[data-device=\\"ezcap-401\\"]").click()');
+ await click('[data-device="ezcap-401"]');
  assert((await evaluate('location.hash')).includes('device=ezcap-401'));await call('Page.reload');
  await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.querySelector("#detailDialog")?.open?resolve(true):++n>100?reject(new Error("Deep link reload failed")):setTimeout(check,50);check()})');
- assert((await evaluate('location.hash')).includes('device=ezcap-401'));await evaluate('document.getElementById("modalClose").click()');
+ assert((await evaluate('location.hash')).includes('device=ezcap-401'));await click('#modalClose');
  await reset();await set({currency:'USD',maxPrice:'40'});assert(await evaluate('!document.getElementById("f-maxPrice").disabled'));
- await evaluate('document.getElementById("sort").value="price";document.getElementById("sort").dispatchEvent(new Event("change"))');
+ await evaluate('document.getElementById("sort").value="price";document.getElementById("sort").dispatchEvent(new Event("change",{bubbles:true}))');
  await set({currency:''});assert(await evaluate('document.getElementById("f-maxPrice").disabled&&document.getElementById("f-maxPrice").value===""&&document.getElementById("sort").value==="name"'));
  await reset();await set({resolution:'2160',fps:'240',format:'rgb24'});assert(await evaluate('!document.getElementById("empty").hidden'));
- await evaluate('document.querySelector("[data-reset]").click()');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
+ await click('[data-reset]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
  assert.deepEqual(errors,[]);
  console.log('Browser checks passed: filters, details, comparison, reset, price controls, 1440/375/320px layouts; no runtime exceptions.');
 }finally{ws.close();await fetch(endpoint+'/json/close/'+target.id)}

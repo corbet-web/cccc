@@ -1,0 +1,39 @@
+"id": "acasis-vc-018max"
+"brand": "ACASIS"
+"model": "VC-018MAX"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com.cn/h-pd-77.html"
+"summary": "Manufacturer claims; hands-on verification pending."
+"specs":
+  "host_interface": "USB5Gbps"
+  "hdmi_input": "TwoHDMI2.0 inputs"
+  "passthrough": "Not confidently established"
+  "capture_summary": "Manufacturer calls it dual-channel4K60 capture; exact simultaneous modes unknown"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://www.acasis.com.cn/h-pd-77.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not established"
+  "dimensions": "80x130x21mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com.cn/h-pd-77.html"
+    "title": "ACASIS VC-018MAX"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://manuals.plus/ae/1005009222186446"
+    "title": "CombinedMax/Pro summary"
+    "kind": "manual"
+    "checked_at": "2026-10-10"
+    "notes": "Conflated variants; not reliable for Max capture matrix."
+"notes":
+  - "Chineseprimary indexed but directsite blocked. Third-party combinedMax/Pro manual mixes1080p and4Kclaims; variantsmustbe separated."
+"research_status": "unverified_lead"
+"research_group": "Chinese consumer brands"

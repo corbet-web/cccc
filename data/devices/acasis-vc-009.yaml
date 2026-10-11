@@ -1,0 +1,53 @@
+"id": "acasis-vc-009"
+"brand": "ACASIS"
+"model": "VC-009"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/vc009pro"
+"summary": "Manufacturer claims; hands-on verification pending."
+"specs":
+  "host_interface": "USB-C"
+  "hdmi_input": "4K60"
+  "passthrough": "4K60 HDR/VRR"
+  "capture_summary": "4K60 marketed; page shared with009Air and009 variants"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://www.acasis.com/products/vc009pro"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "Scope unconfirmed"
+  "hdr_passthrough": "HDR,12bit advertised"
+  "vrr": "Yes"
+  "onboard_encoding": "H.264/H.265 not documented"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer requires disabling consoleHDCP"
+    "scope": "capture"
+    "source_url": "https://www.acasis.com/products/vc009pro"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 99
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "out_of_stock"
+    "shipping": "Free over $29 advertised; destination eligibility unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/vc009pro"
+    "checked_at": "2026-10-10"
+    "notes": "Price attached to exact manufacturer variant; shared-page specifications may conflate variants."
+"sources":
+  - "url": "https://www.acasis.com/products/vc009pro"
+    "title": "ACASIS VC-009"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "Shared three-variant page also includes009Air with4K30capture; verify exact SKU modes."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

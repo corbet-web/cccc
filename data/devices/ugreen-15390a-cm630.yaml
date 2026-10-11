@@ -1,0 +1,56 @@
+"id": "ugreen-15390a-cm630"
+"brand": "UGREEN"
+"model": "15390A / CM630"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
+"summary": "Market catalogue record;claim precision noted in fields."
+"specs":
+  "host_interface": "USB3.0 USB-A/USB-C"
+  "hdmi_input": "HDMI4K60 4:2:0"
+  "passthrough": "4K60 4:2:0"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "hdr_capture": "No"
+  "hdr_passthrough": "HDR unsupported perproduct"
+  "os_support": "Windows8.1/10/11;macOS;Linux;Android5+;iOS17+"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer says unsupported;disable consoleHDCP"
+    "scope": "capture"
+    "source_url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "UGREEN France"
+    "seller_country": "France"
+    "amount": 45.99
+    "currency": "EUR"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "unknown"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Unspecified"
+    "url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
+    "checked_at": "2026-10-10"
+"sources":
+  - "url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
+    "title": "UGREEN 15390A / CM630"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://m.media-amazon.com/images/I/A1NOBdpUWtL.pdf"
+    "title": "UGREEN CM630 original manual"
+    "kind": "manual"
+    "checked_at": "2026-10-10"
+    "notes": "Confirms4K60loop4:2:0;consoleHDCP must be disabled."
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,84 @@
+"id": "avmatrix-uc1218-4k"
+"brand": "AVMATRIX"
+"model": "UC1218-4K"
+"category": "usb_capture"
+"origin": "China, Zhangzhou"
+"manufacturer_url": "https://www.lilliputuk.com/product/UC1218-4K/"
+"summary": "Distributor table:P010/MJPEG4K60;NV12/I4204K30;YUY2 1440p60;RGB24 1440p30"
+"specs":
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established"
+  "host_interface": "USB3.0 Type-C5Gbit/s"
+  "hdmi_input": "HDMI2.0 up to4K60"
+  "passthrough": "4K60;1440p144;1080p240"
+  "capture_summary": "Distributor table:P010/MJPEG4K60;NV12/I4204K30;YUY2 1440p60;RGB24 1440p30"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4K/"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12/I420"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4K/"
+      "evidence_type": "seller"
+  "audio": "Mic,line input,headphone;2ch16bit44.1kHz"
+  "os_support": "Windows7+/Linux/macOS10.8+"
+  "uvc_uac": "UVC/UAC"
+  "dimensions": "104×75.5×19mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller lists two variants:noHDCPsupport /HDCPcompliant;encrypted capture behavior unproven."
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/avmatrix-uc1218-4k-grabber-hdmi-4k-60hz-pass-through-na-usb-c-3-1-gen1/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers":
+  - "seller": "LilliputDirect"
+    "seller_country": "United Kingdom"
+    "amount": 179
+    "currency": "GBP"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Backorder15–20workingdays"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "ExVAT;214.80incVAT"
+    "url": "https://www.lilliputdirect.com/products/uc1218-4k"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "seller": "C4i"
+    "seller_country": "Poland"
+    "amount": 1129
+    "currency": "PLN"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Onorder10–14workingdays"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "VAT status unknown"
+    "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/avmatrix-uc1218-4k-grabber-hdmi-4k-60hz-pass-through-na-usb-c-3-1-gen1/"
+    "checked_at": "2026-10-10"
+    "notes": "Seller1080p60capture/twoHDMIoutputs differsfromLilliput revision/spec."
+"sources":
+  - "url": "https://www.lilliputuk.com/product/UC1218-4K/"
+    "title": "UC1218-4K specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/avmatrix-uc1218-4k-grabber-hdmi-4k-60hz-pass-through-na-usb-c-3-1-gen1/"
+    "title": "C4i alternative revision/HDCP variants"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.lilliputdirect.com/products/uc1218-4k"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "P0104K60 over5Gbit/s is suspect bandwidth claim; verify actual device descriptors, bit depth and achieved rate."
+  - "Older seller pages instead describe1080p60capture; possible revision or stale specifications."
+"research_status": "partial"
+"research_group": "professional_capture"

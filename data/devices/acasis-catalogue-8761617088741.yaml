@@ -1,0 +1,50 @@
+"id": "acasis-catalogue-8761617088741"
+"brand": "ACASIS"
+"model": "VC-003Pro"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch"
+"summary": "Acasis 2-in-1 1080P60 Capture Card and Dock for Nintendo Switch"
+"specs":
+  "host_interface": "Not yet extracted"
+  "hdmi_input": "Not yet separately verified"
+  "passthrough": "Not yet separately verified"
+  "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction"
+  "capture_modes": []
+  "onboard_encoding": "Not yet extracted"
+  "encoded_host_output": "Not yet extracted"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 36.9
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "Orderable (catalogue available=true);physicalstock not independently confirmed"
+    "shipping": "Destination eligibility and fees unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch?variant=45617169858789"
+    "checked_at": "2026-10-10"
+    "notes": "Exact variant: Default Title; SKU: VC-003Pro. Before any coupon."
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch"
+    "title": "Acasis 2-in-1 1080P60 Capture Card and Dock for Nintendo Switch"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+  - "url": "https://www.acasis.com/products.json?limit=250"
+    "title": "ACASIS live retail catalogue"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Exact listed variant price and available boolean obtained directly."
+  - "url": "https://www.acasis.com/products/acasis-2-in-1-1080p60-capture-card-and-dock-for-nintendo-switch?variant=45617169858789"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+"research_status": "unverified_lead"
+"research_group": "Chinese consumer brands"

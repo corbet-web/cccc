@@ -1,0 +1,52 @@
+"id": "acasis-vc-009air"
+"brand": "ACASIS"
+"model": "VC-009Air"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
+"summary": "Manufacturer claims pending hands-on verification."
+"specs":
+  "host_interface": "USB-C;USB3"
+  "hdmi_input": "4K60"
+  "passthrough": "4K60 HDR/VRR"
+  "capture_summary": "4K30;formats unspecified"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Output described raw;H.264/H.265 not documented"
+  "encoded_host_output": "Not documented"
+  "hdr_capture": "HDR10 advertised;scope unclear"
+  "hdr_passthrough": "Yes"
+  "vrr": "Yes"
+  "audio": "Headset on007Pro;mic/line input/output on009Air"
+  "os_support": "Not specified"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 79
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "out_of_stock"
+    "shipping": "Free over$29 advertised;destination eligibility unverified"
+    "tax": "Not specified"
+    "url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
+    "checked_at": "2026-10-10"
+    "notes": "Before optional14% FALL14 coupon."
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
+    "title": "ACASIS VC-009Air"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "URL/title saysHDMI2.1 but body saysHDMI2.0."
+  - "Body inconsistently describes1080p120 and240 capture."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

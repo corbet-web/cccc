@@ -1,0 +1,44 @@
+"id": "thxtek-ej52x-design-lead"
+"brand": "THXtek"
+"model": "EJ52x4K60capture design lead"
+"category": "reference_platform"
+"manufacturer_url": "https://www.thxtek.com/products/eEver/176.html"
+"origin": "Shenzhen, China"
+"summary": "eEver encoder solution offered by an IDH; no finished board SKU identified."
+"specs":
+  "host_interface": "USB 3.2 Gen 1"
+  "hdmi_input": "External HDMI receiver required; encoder RGB / YCbCr input at 4K60"
+  "passthrough": "Board implementation unknown"
+  "capture_summary": "Encoder-side 4K60 H.264/H.265 advertised; complete board not verified"
+  "onboard_encoding": "H.264/H.265, HDR10 Main10 advertised"
+  "encoded_host_output": "Native UVC 1.0/1.1/1.5/UAC; exact finished board modes unknown"
+  "os_support": "Windows, Linux, Mac, Android"
+  "uvc_uac": "UVC/UAC"
+"notes":
+  - "The page groups EJ521 / EJ523 / EJ525, but the part table lists EJ521D. The exact part and HDMI frontend require qualification."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.thxtek.com/products/eEver/176.html"
+    "title": "THXtek EJ52x4K60capture design lead"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "THXtek"
+    "amount": null
+    "currency": null
+    "url": "https://www.thxtek.com/products/eEver/176.html"
+    "price_type": "quote"
+    "stock": "unknown"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": ""
+    "seller_country": "China"
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "EJ521D / EJ523 / EJ525 family; HDMI receiver unknown"
+    "statement": "EJ521D / EJ523 / EJ525 family; HDMI receiver unknown"
+    "source_url": "https://www.thxtek.com/products/eEver/176.html"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

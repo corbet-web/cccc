@@ -1,0 +1,46 @@
+"id": "mirabox-hsv3202"
+"brand": "Mirabox"
+"model": "HSV3202"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Market catalogue record;claim precision noted in fields."
+"specs":
+  "host_interface": "USB3.0"
+  "hdmi_input": "Seller table4K60"
+  "passthrough": "Seller says4K withoutfps;4K60notestablished"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "source_url": "https://crowcrowcrow.com/p/mirabox-usb3-0-hdmi-video-capture-card-1080p-60fps-game-device-cam-link-passthrough-work/qgm6962"
+      "evidence_type": "seller"
+  "onboard_encoding": "Not documented"
+  "dimensions": "94x63.5x21.8mm;105g"
+  "os_support": "Windows7/8/10;Mac;Unix claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "CrowCrowCrow"
+    "seller_country": "India"
+    "amount": 8424
+    "currency": "INR"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "in_stock"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Duties/GST included"
+    "url": "https://crowcrowcrow.com/p/mirabox-usb3-0-hdmi-video-capture-card-1080p-60fps-game-device-cam-link-passthrough-work/qgm6962"
+    "checked_at": "2026-10-10"
+    "notes": "ImportedfromUSA;Grey model, one unit."
+"sources":
+  - "url": "https://crowcrowcrow.com/p/mirabox-usb3-0-hdmi-video-capture-card-1080p-60fps-game-device-cam-link-passthrough-work/qgm6962"
+    "title": "Mirabox HSV3202"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

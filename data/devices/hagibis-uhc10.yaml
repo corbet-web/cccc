@@ -1,0 +1,45 @@
+"id": "hagibis-uhc10"
+"brand": "Hagibis"
+"model": "UHC10"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://hagibis.com/products/hdmi-video-capture-cable-318"
+"summary": "Manufacturer claims pending hands-on verification."
+"specs":
+  "host_interface": "USB3.0 5Gbps"
+  "hdmi_input": "4K60"
+  "passthrough": "No HDMI loop-out documented"
+  "capture_summary": "1080p60 YUY2/MJPEG"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "source_url": "https://hagibis.com/products/hdmi-video-capture-cable-318"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://hagibis.com/products/hdmi-video-capture-cable-318"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG;no H.264/H.265 documented"
+  "encoded_host_output": "MJPEG"
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2130"
+    "statement": "Manufacturer names MS2130"
+    "source_url": "https://hagibis.com/products/hdmi-video-capture-cable-318"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://hagibis.com/products/hdmi-video-capture-cable-318"
+    "title": "Hagibis UHC10"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "PD100W input;below4K capture target retained."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

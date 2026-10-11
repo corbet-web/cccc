@@ -1,0 +1,68 @@
+"id": "avermedia-gc553pro"
+"brand": "AVerMedia"
+"model": "Live GamerULTRA S GC553Pro"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
+"summary": "2160p60/1440p144/1080p240 SDR;HDR1440p30/1080p60;4K60format matrix pending"
+"specs":
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "host_interface": "USB3.2 Gen1 Type-C5Gbit/s"
+  "hdmi_input": "HDMI2.0"
+  "passthrough": "2160p60HDR/VRR;1440p144HDR/VRR;1080p240HDR/VRR"
+  "capture_summary": "2160p60/1440p144/1080p240 SDR;HDR1440p30/1080p60;4K60format matrix pending"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Format not established at4K60"
+      "codec": null
+      "source_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "1440p30/1080p60;4KHDR not listed"
+  "hdr_passthrough": "Yes"
+  "vrr": "Passthrough;capture1440p60/1080p120/240 in Streaming Center"
+  "os_support": "Windows/macOS/iPad;exact versions pending"
+  "edid_controls": "Merge/Copy/Internal"
+  "dimensions": "112.6×66.2×26mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "AVerMedia general FAQ excludes encrypted protected-source capture."
+    "scope": "capture"
+    "source_url": "https://www.avermedia.com/uk/support/faq/Z71K716p"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "AVerMedia US official store"
+    "seller_country": "United States"
+    "amount": 139.99
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "5 in stock"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": "Tax extra"
+    "url": "https://shop-us.avermedia.com/products/gc553pro-4k-capture-card-live-gamer-ultras-black"
+    "checked_at": "2026-10-10"
+    "notes": "Black variant;regular149.99USD"
+"sources":
+  - "url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
+    "title": "Live GamerULTRA S GC553Pro specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://shop-us.avermedia.com/products/gc553pro-4k-capture-card-live-gamer-ultras-black"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.avermedia.com/uk/support/faq/Z71K716p"
+    "kind": "manufacturer"
+    "title": "Claim reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "8K60does not establish4K120;4K120 absent from listed modes."
+"research_status": "partial"
+"research_group": "professional_capture"

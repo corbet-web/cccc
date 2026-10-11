@@ -1,0 +1,82 @@
+"id": "bzbgear-bg-8kch"
+"brand": "BZBGEAR"
+"model": "BG-8KCH"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+"origin": "US brand; manufacturing country not established"
+"summary": "HDMI 8K60 / 4K144 loopout, with 4K60 MJPEG or 4K30 NV12 capture."
+"specs":
+  "host_interface": "USB 3.2 Gen 1 Type-C, 5 Gbps"
+  "hdmi_input": "HDMI 2.1, 48 Gbps, up to 8K60 / 4K144"
+  "passthrough": "8K60/4K144"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12 / I420; 1440p144 MJPEG"
+  "onboard_encoding": "MJPEG/raw; no H26x output documented"
+  "encoded_host_output": "MJPEG/YUY2/NV12/I420"
+  "hdr_capture": "Exact HDR capture modes unspecified"
+  "hdr_passthrough": "HDR/HDR10/HDR10+/Dolby Vision/HLG listed"
+  "os_support": "Windows, macOS, Linux"
+  "uvc_uac": "UVC/UAC"
+  "edid_controls": "COPY, 8K FRL10G, 4K60 4:4:4 presets"
+  "dimensions": "114 x 82 x 22 mm; 180 g"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "hdr": null
+      "source_url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "hdr": null
+      "source_url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "hdr": null
+      "source_url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "hdr": null
+      "source_url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The 8K capture headline refers to input/loopout; USB capture remains 4K60."
+"research_status": "documented"
+"sources":
+  - "url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+    "title": "BZBGEAR BG-8KCH"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "BZBGEAR"
+    "amount": null
+    "currency": null
+    "url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+    "price_type": "quote"
+    "stock": "unknown"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": "Public price not established in this sweep."
+    "seller_country": "US"
+"hdcp_claims":
+  - "statement": "HDCP 2.3 compliance listed; scope does not prove capture."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

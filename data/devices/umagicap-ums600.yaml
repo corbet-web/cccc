@@ -1,0 +1,53 @@
+"id": "umagicap-ums600"
+"brand": "UMAGICAP"
+"model": "UMS600"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/ums600"
+"summary": "4K60 onboard H.264/H.265 recording; USB UVC mode separately advertised"
+"specs":
+  "host_interface": "USB 3.0 UVC"
+  "hdmi_input": "HDMI 2.0, 3840x2160p60; USB-C DP Alt Mode input, 65 W PD"
+  "passthrough": "3840x2160p60"
+  "capture_summary": "4K60 onboard H.264/H.265 recording; USB UVC mode separately advertised"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MP4/TS standalone"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+  "encoded_host_output": "Not established; distinguish USB video from onboard storage encoding"
+  "standalone_recording": "USB storage / micro SD"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing"
+  "os_support": "Windows / mac OS / Linux UVC"
+  "uvc_uac": "UVC stated; encoded UVC format unspecified"
+  "edid_controls": "unknown"
+  "latency": "Passthrough <50 ms"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Site product data states HDCP-protected content is unsupported"
+    "scope": "unspecified"
+    "source_url": "https://www.umagicap.com/js/umagicap.js"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "Do not transfer C4i Velocap UMS600 local-HDCP-removal claim to this exact OEM variant; firmware equivalence unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

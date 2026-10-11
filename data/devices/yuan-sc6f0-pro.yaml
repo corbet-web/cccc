@@ -1,0 +1,48 @@
+"id": "yuan-sc6f0-pro"
+"brand": "YUAN"
+"model": "SC6F0N1 HDMI 2.0 PRO"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/381"
+"summary": "60fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet"
+  "hdmi_input": "HDMI 2.0 UHD 4K60"
+  "passthrough": "Dedicated HDMI 2.0 loop-through 4096x2160p60"
+  "capture_summary": "4K60 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.yuan.com.tw/product/381"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265"
+  "encoded_host_output": "H26x IP; USB output not established"
+  "standalone_recording": "unknown"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/381"
+    "title": "YUAN SC6F0N1 HDMI 2.0 PRO"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Dedicated HDMI loop-through. USB ports are listed, but encoded USB UVC output is not established. HDCP capture policy and chip part numbers not published."
+"research_status": "documented"
+"research_group": "encoded_oem"

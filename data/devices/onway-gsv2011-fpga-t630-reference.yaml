@@ -1,0 +1,42 @@
+"id": "onway-gsv2011-fpga-t630-reference"
+"brand": "OnwayTech"
+"model": "GSV2011+FPGA+T630 capture solution"
+"category": "reference_platform"
+"manufacturer_url": "https://www.onwaytech.com/en/spcs/194.html"
+"origin": "Shenzhen, China"
+"summary": "OEM capture architecture; assembled sample availability is unknown."
+"specs":
+  "host_interface": "USB 3.0"
+  "hdmi_input": "Up to 4K60 input"
+  "passthrough": "Optional HDMI 2.0 loopout"
+  "capture_summary": "4K60 input stated; actual USB capture mode not separately specified"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Android/Windows"
+  "audio": "Optional audio embedding / loopout, optical / coaxial"
+"notes": []
+"research_status": "partial"
+"sources":
+  - "url": "https://www.onwaytech.com/en/spcs/194.html"
+    "title": "OnwayTech GSV2011+FPGA+T630 capture solution"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"offers":
+  - "seller": "OnwayTech"
+    "amount": null
+    "currency": null
+    "url": "https://www.onwaytech.com/en/spcs/194.html"
+    "price_type": "quote"
+    "stock": "unknown"
+    "shipping": "Not established"
+    "tax": "Not established"
+    "checked_at": "2026-10-10"
+    "notes": ""
+    "seller_country": "China"
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "GSV2011 + FPGA + T630"
+    "statement": "GSV2011 + FPGA + T630"
+    "source_url": "https://www.onwaytech.com/en/spcs/194.html"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

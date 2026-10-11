@@ -1,0 +1,45 @@
+"id": "ezcap-278-hddigi-4k"
+"brand": "ezcap"
+"model": "278 HDDigi 4K"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.ezcap.com/ezcap278"
+"summary": "Manufacturer claims pending hands-on verification."
+"specs":
+  "host_interface": "USB2.0 file transfer"
+  "hdmi_input": "HDMI1.4 4K30"
+  "passthrough": "4K30"
+  "capture_summary": "Standalone4K30 H.264/H.265"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "source_url": "https://www.ezcap.com/ezcap278"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265"
+      "source_url": "https://www.ezcap.com/ezcap278"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 up28Mbps"
+  "encoded_host_output": "Live encoded USB output not established;file download stated"
+  "standalone_recording": "MP4 to microSD or USB flash,FAT32/exFAT"
+  "audio": "HDMI,microphone,headphone,speaker"
+  "dimensions": "149x100x23mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap278"
+    "title": "ezcap 278 HDDigi 4K"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+"notes":
+  - "5-inch display;2900mAh battery."
+  - "Manufacturer page indexed in search;direct fetch403."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

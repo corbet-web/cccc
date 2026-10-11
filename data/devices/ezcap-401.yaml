@@ -1,0 +1,91 @@
+"id": "ezcap-401"
+"brand": "ezcap / ForwardVideo"
+"model": "401"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap401"
+"summary": "Manufacturer-documented capture product; no encrypted-input behavior established."
+"specs":
+  "host_interface": "USB-C 3.2 Gen2 10Gbps"
+  "hdmi_input": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "passthrough": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "capture_summary": "4K144 MJPEG; 4K60 NV12; 4K50 YUY2; 4K30 RGB24; 4K30 P010"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap401"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap401"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap401"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://www.ezcap.com/ezcap401"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "source_url": "https://www.ezcap.com/ezcap401"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows10/11; macOS13/14+; Mac HDR recording unsupported"
+  "hdr_capture": "P010 modes; unsupported on macOS"
+  "hdr_passthrough": "Yes"
+  "vrr": "Yes"
+  "dimensions": "128x92x28mm"
+  "latency": "Manufacturer claims <50ms"
+  "audio": "HDMI, TRS line-in, CTIA headset microphone/headphone"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "StarDragon viaNewegg"
+    "seller_country": ""
+    "amount": 274.99
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "add_to_cart"
+    "shipping": "Destination eligibility and charge unverified"
+    "tax": "Unspecified"
+    "url": "https://www.newegg.com/p/3C6-02VD-03MM7"
+    "checked_at": "2026-10-10"
+    "notes": "Shipping$5.99insearchrender;destinationmustberechecked."
+"sources":
+  - "url": "https://www.ezcap.com/ezcap401"
+    "title": "ezcap 401 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+  - "url": "https://www.newegg.com/p/3C6-02VD-03MM7"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

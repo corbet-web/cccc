@@ -1,0 +1,71 @@
+"id": "uray-uhe265-4-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-4-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-250.html"
+"summary": "30fps at 4K onboard H26x; distinguish IP from USB"
+"specs":
+  "host_interface": "Gigabit Ethernet"
+  "hdmi_input": "4HDMI; ports1/2 4K30; ports3/4 1080p60"
+  "passthrough": "No HDMI loop listed"
+  "capture_summary": "4K30 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.szuray.com/h-pd-250.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265/MJPEG 32kbit–32Mbps; 4 streams per input"
+  "encoded_host_output": "H26x IP; USB output not established"
+  "standalone_recording": "Not established"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
+  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP1.4input support; protectedstreambehavior not demonstrated"
+    "scope": "unspecified"
+    "source_url": "https://www.szuray.com/h-pd-250.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers":
+  - "seller": "URayTech"
+    "seller_country": "China"
+    "amount": null
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "quote"
+    "moq": null
+    "stock": "Contact / quote; publicprice absent"
+    "shipping": "Shipping to Switzerland and landed total not verified."
+    "tax": ""
+    "url": "https://www.szuray.com/h-pd-250.html"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://www.szuray.com/h-pd-250.html"
+    "title": "URay Tech/URay Coder UHE265-4-4K"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+  - "url": "https://www.szuray.com/h-pd-250.html"
+    "title": "URay Tech UHE265-4-4K"
+    "kind": "seller"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "Overview says ports 1/2 capture 4K30 and ports 3/4 capture 1080p60. Separate table claims 120fps at 2K and below. No high-refresh passthrough established."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,50 @@
+"id": "acasis-catalogue-7657560309989"
+"brand": "ACASIS"
+"model": "AC-4SDI"
+"category": "pcie_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming"
+"summary": "Acasis 4 SDI Input 1080P 60FPS 4 Channel PCIe Video Capture Card"
+"specs":
+  "host_interface": "PCIe (generation/lane count not extracted)"
+  "hdmi_input": "Not yet separately verified"
+  "passthrough": "Not yet separately verified"
+  "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction"
+  "capture_modes": []
+  "onboard_encoding": "Not yet extracted"
+  "encoded_host_output": "Not yet extracted"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "ACASIS direct"
+    "seller_country": "China"
+    "amount": 209
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "out_of_stock"
+    "shipping": "Destination eligibility and fees unverified"
+    "tax": "Unspecified"
+    "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming?variant=42592686145765"
+    "checked_at": "2026-10-10"
+    "notes": "Exact variant: Default Title; SKU: AC-4SDI. Before any coupon."
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming"
+    "title": "Acasis 4 SDI Input 1080P 60FPS 4 Channel PCIe Video Capture Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+  - "url": "https://www.acasis.com/products.json?limit=250"
+    "title": "ACASIS live retail catalogue"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": "Exact listed variant price and available boolean obtained directly."
+  - "url": "https://www.acasis.com/products/acasis-quad-sdi-capture-card-4-channel-pcie-video-capture-card-1080p-60fps-capture-device-for-multi-channel-game-live-broadcast-streaming?variant=42592686145765"
+    "kind": "seller"
+    "title": "Offer reference"
+    "checked_at": "2026-10-10"
+    "notes": "Linked by the corresponding structured record."
+"notes":
+  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+"research_status": "unverified_lead"
+"research_group": "Chinese consumer brands"

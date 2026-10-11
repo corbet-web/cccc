@@ -1,0 +1,50 @@
+"id": "yuan-sc710n2-m2-hdmi20"
+"brand": "YUAN"
+"model": "SC710N2 M2 HDMI2.0"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/101"
+"summary": "4K60raw capture;higherinput abilitymaydiffer"
+"specs":
+  "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "host_interface": "M.2TypeM PCIe×4"
+  "hdmi_input": "DualHDMI2.0 each4K60;dual-link8K30"
+  "passthrough": "VideoOutput N/A"
+  "capture_summary": "4K60raw capture;higherinput abilitymaydiffer"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Raw RGB24/RGB32/YUY2/NV12/YV12/P010"
+      "codec": null
+      "source_url": "https://www.yuan.com.tw/product/101"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels"
+  "audio": "Stereo16bit32–48kHz"
+  "dimensions": "22×80mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers":
+  - "seller": "YUAN/BVM UKdistribution"
+    "seller_country": "Taiwan/UnitedKingdom"
+    "amount": null
+    "currency": "USD"
+    "price_type": "quote"
+    "moq": null
+    "stock": "unknown"
+    "shipping": "Switzerland shipping and landed cost not established"
+    "tax": ""
+    "url": "https://www.yuan.com.tw/product/101"
+    "checked_at": "2026-10-10"
+    "notes": "No public price;quotationneeded."
+"sources":
+  - "url": "https://www.yuan.com.tw/product/101"
+    "title": "SC710N2 M2 HDMI2.0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes":
+  - "8K60does not establish4K120;4K120 absent from listed modes."
+"research_status": "partial"
+"research_group": "professional_capture"

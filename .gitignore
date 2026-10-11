@@ -4,3 +4,13 @@ dist/
 .env*
 .qa/
 .ci/runtime/
+.svelte-kit/
+.generated/
+static/*.json
+static/*.csv
+static/*.sqlite
+static/api/
+.venv/
+**/__pycache__/
+*.egg-info/
+pkg/

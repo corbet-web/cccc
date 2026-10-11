@@ -1,0 +1,75 @@
+"id": "cloneralliance-uhd-halo"
+"brand": "ClonerAlliance"
+"model": "UHD Halo CA-989UH"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
+"summary": "4K60 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
+"specs":
+  "host_interface": "USB 3.0 UVC"
+  "hdmi_input": "HDMI 2.0, 3840x2160p60; additional USB-C DP Alt Mode input with 65 W charging"
+  "passthrough": "3840x2160p60"
+  "capture_summary": "4K60 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "USB UVC"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+  "encoded_host_output": "USB output explicitly MJPEG at up to 4K60; H26x is for standalone files"
+  "standalone_recording": "USB storage / micro SD"
+  "hdr_capture": "No HDR input support stated"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing"
+  "os_support": "Windows / mac OS / Linux UVC"
+  "uvc_uac": "UVC; UAC not independently specified"
+  "edid_controls": "unknown"
+  "latency": "Passthrough <50 ms"
+  "dimensions": "118 x 118 x 28 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer says protected sources are unsupported"
+    "scope": "unspecified"
+    "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers":
+  - "seller": "ClonerAlliance"
+    "seller_country": "US brand; shipment origin varies"
+    "amount": 366.5
+    "amount_max": null
+    "currency": "USD"
+    "price_type": "fixed"
+    "moq": 1
+    "stock": "IN STOCK and Add to Cart on model page"
+    "shipping": "Worldwide free standard 15–20 business days; recipient pays import taxes"
+    "tax": "Import taxes extra"
+    "url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
+    "title": "Cloner Alliance UHD Halo CA-989UH"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-10"
+    "notes": ""
+"notes": []
+"research_status": "documented"
+"research_group": "encoded_oem"
