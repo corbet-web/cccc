@@ -6,7 +6,7 @@ An AI application with local MCP support launches the process; no API key,
 catalogue account, hosted AI provider or database service is required.
 
 ```sh
-uv tool install cccc
+uv tool install git+https://git.corbet.ch/corbet-web/cccc.git
 cccc mcp
 ```
 
@@ -15,7 +15,7 @@ Or configure a client to launch it without a persistent tool installation:
 ```json
 {
   "command": "uvx",
-  "args": ["--from", "cccc", "cccc", "mcp"]
+  "args": ["--from", "git+https://git.corbet.ch/corbet-web/cccc.git", "cccc", "mcp"]
 }
 ```
 

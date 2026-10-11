@@ -16,10 +16,10 @@ Search includes negative and uncertain statements. Structured filters require po
 
 ## CLI for people and agents
 
-Python 3.11 or newer. Install the published command line tool:
+Python 3.11 or newer. Install from the repository:
 
 ```sh
-uv tool install cccc
+uv tool install git+https://git.corbet.ch/corbet-web/cccc.git
 cccc list --query "[?brand=='ezcap'].{id:id, model:model}"
 cccc show ezcap-401
 cccc compare ezcap-401 ezcap-406
@@ -28,6 +28,9 @@ cccc schema
 ```
 
 JSON is the default output; `--table` gives a readable table. JMESPath queries execute locally over the original device objects. `compare` returns the selected full records in argument order. Every data command accepts `--source` with a site URL, JSON URL/file, immutable snapshot URL or repository `data` directory. Remote site reads verify the manifest's SHA-256. Use a saved snapshot URL to pin a research revision. No account or API key is required for catalogue reads.
+
+The PyPI name `cccc` belongs to another project. A distribution name has not yet
+been selected; Git installation is available now.
 
 ```sh
 uv run cccc validate --source data
