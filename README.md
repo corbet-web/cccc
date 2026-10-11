@@ -27,6 +27,9 @@ cccc list --table
 cccc schema
 ```
 
+Deno delays newly published dependencies for 24 hours. To install this pinned
+release during its first day, add `--min-dep-age=0` to the install command.
+
 JSON is the default output; `--table` gives a readable table. JMESPath queries execute locally over the original device objects. `compare` returns the selected full records in argument order. Every data command accepts `--source` with a site URL, JSON URL/file, immutable snapshot URL or repository `data` directory. Remote site reads verify the manifest's SHA-256. Use a saved snapshot URL to pin a research revision. No account or API key is required for catalogue reads.
 
 The package is published on JSR; no npm command or Python environment is needed.
