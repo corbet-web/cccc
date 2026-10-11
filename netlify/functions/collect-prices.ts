@@ -5,12 +5,21 @@ import {netlifyPriceStore} from '../../prices/netlify.ts';
 const deviceIds = new Set(snapshot.devices.map(device => device.id));
 export default async function collect(): Promise<Response> {
   const context = process.env.CCCC_PRICE_CONTEXT;
-  if (context !== 'production' || process.env.PRICE_COLLECTION_ENABLED !== 'true') return Response.json({skipped: true});
+  if (context !== 'production' || process.env.PRICE_COLLECTION_ENABLED !== 'true') {
+    console.info(JSON.stringify({event: 'price-collection-skipped', production: context === 'production', enabled: process.env.PRICE_COLLECTION_ENABLED === 'true'}));
+    return Response.json({skipped: true});
+  }
+  let phase = 'initialize-store';
   try {
     const signal = AbortSignal.timeout(25000);
-    return Response.json(await collectPrices({context, enabled: true, deviceIds, signal, store: netlifyPriceStore(context, signal)}));
+    const store = netlifyPriceStore(context, signal);
+    phase = 'collect';
+    const result = await collectPrices({context, enabled: true, deviceIds, signal, store});
+    console.info(JSON.stringify({event: 'price-collection', ...result}));
+    return Response.json(result);
   } catch {
     // Never log merchant bodies, credential-bearing SDK errors or private quote payloads.
+    console.warn(JSON.stringify({event: 'price-collection-failed', phase}));
     return Response.json({error: 'Price collection incomplete; retry required'}, {status: 503});
   }
 }
