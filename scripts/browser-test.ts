@@ -2,12 +2,13 @@ import {mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 const endpoint=process.env.CCCC_CDP??'http://127.0.0.1:9340';
 const pageURL=process.env.CCCC_PREVIEW??'http://127.0.0.1:4173';
-const target=await (await fetch(endpoint+'/json/new?'+encodeURIComponent(pageURL),{method:'PUT'})).json();
+const target=await (await fetch(endpoint+'/json/new?'+encodeURIComponent('about:blank'),{method:'PUT'})).json();
 const ws=new WebSocket(target.webSocketDebuggerUrl.replace('127.0.0.1:9335',new URL(endpoint).host));
 await new Promise<void>((resolve,reject)=>{ws.onopen=()=>resolve();ws.onerror=reject});
+let loaded:(()=>void)|undefined;
 let seq=0;const pending=new Map<number,{resolve:(r:any)=>void;reject:(r:any)=>void;timer:ReturnType<typeof setTimeout>}>();
 const errors:unknown[]=[];
-ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
+ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Page.loadEventFired')loaded?.();if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
 const call=(method:string,params:Record<string,unknown>={})=>new Promise<any>((resolve,reject)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(new Error(`CDP timeout ${method}`))},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
 const evaluate=async(expression:string)=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value};
 async function dimensions(width:number,height:number){await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<700});await evaluate('new Promise(r=>setTimeout(r,150))')}
@@ -22,6 +23,8 @@ const set=async(values:Record<string,string|boolean>)=>{await evaluate(`(()=>{co
 const reset=()=>click('button.brand');
 try{
  await mkdir('.qa',{recursive:true});await call('Runtime.enable');await call('Page.enable');await call('Page.bringToFront');
+ const navigation=new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('Navigation timeout')),15000);loaded=()=>{clearTimeout(timeout);resolve()}});
+ await call('Page.navigate',{url:pageURL});await navigation;loaded=undefined;
  await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.title.includes("cccc")&&document.querySelector("#results tr[data-id]")?resolve(true):++n>200?reject(new Error("Load timeout")):setTimeout(check,50);check()})');
  await evaluate('new Promise(r=>setTimeout(r,700))'); await dimensions(1440,1000);
  assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
@@ -56,7 +59,9 @@ try{
  await reset();await set({resolution:'2160',fps:'120'});
  const savedHash=await evaluate('location.hash');await evaluate('document.querySelector(".skip-link").click()');assert.equal(await evaluate('location.hash'),savedHash);
  await click('[data-device="ezcap-401"]');
- assert((await evaluate('location.hash')).includes('device=ezcap-401'));await call('Page.reload');
+ assert((await evaluate('location.hash')).includes('device=ezcap-401'));
+ const reloaded=new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('Reload timeout')),15000);loaded=()=>{clearTimeout(timeout);resolve()}});
+ await call('Page.reload');await reloaded;loaded=undefined;
  await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.querySelector("#detailDialog")?.open?resolve(true):++n>100?reject(new Error("Deep link reload failed")):setTimeout(check,50);check()})');
  assert((await evaluate('location.hash')).includes('device=ezcap-401'));await click('#modalClose');
  await reset();await set({currency:'USD',maxPrice:'40'});assert(await evaluate('!document.getElementById("f-maxPrice").disabled'));

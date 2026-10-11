@@ -7,6 +7,8 @@ import json
 import math
 import re
 from datetime import date, datetime
+from importlib.metadata import PackageNotFoundError, version
+from importlib.resources import files
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
@@ -18,7 +20,13 @@ from ruamel.yaml import YAML
 from ruamel.yaml.tokens import AliasToken, AnchorToken
 
 app = typer.Typer(no_args_is_help=True, help="Capture Card Comparison Catalogue. JSON output by default.")
+skills_app = typer.Typer(no_args_is_help=True, help="Read the bundled provider-neutral AI skills.")
+app.add_typer(skills_app, name="skills")
 source_option = typer.Option("https://cccc.corbet.ch", "--source", help="Site URL, JSON snapshot, or repository data directory.")
+try:
+    package_version = version("cccc")
+except PackageNotFoundError:
+    package_version = "unknown"
 
 
 def emit(value):
@@ -26,7 +34,7 @@ def emit(value):
 
 
 def fetch(url):
-    with urlopen(Request(url, headers={"User-Agent": "cccc/0.1.0"}), timeout=20) as response:
+    with urlopen(Request(url, headers={"User-Agent": f"cccc/{package_version}"}), timeout=20) as response:
         return response.read()
 
 
@@ -87,7 +95,7 @@ def evidence_links(data):
             http_url(source if isinstance(source, str) else source["url"], supplier["name"])
 
 
-def manifest_data(source, manifest):
+def manifest_data(source, manifest, provenance=None):
     if manifest.get("schema_version") != 1:
         raise ValueError("Unsupported catalogue schema version")
     dataset_url = urljoin(source, manifest["dataset_url"])
@@ -96,24 +104,34 @@ def manifest_data(source, manifest):
     raw = fetch(dataset_url)
     if hashlib.sha256(raw).hexdigest() != manifest["dataset_sha256"]:
         raise ValueError("Snapshot does not match the manifest's SHA-256")
+    if provenance is not None:
+        provenance.update(dataset_url=dataset_url, dataset_sha256=manifest["dataset_sha256"],
+                          source_revision=manifest.get("source_revision"), source_dirty=manifest.get("source_dirty"))
     return json_value(raw)
 
 
 def yaml_value(path):
-    text = path.read_text(encoding="utf-8")
+    return parse_yaml(path.read_text(encoding="utf-8"), str(path))
+
+
+def parse_yaml(text, label="contribution"):
+    """Apply the same strict YAML policy to files and in-memory contributions."""
     yaml = YAML(typ="safe", pure=True)
     yaml.allow_duplicate_keys = False
     # Match the repository's YAML 1.2 core interpretation of plain dates.
     for rules in yaml.resolver.versioned_resolver.values():
         rules[:] = [(tag, pattern) for tag, pattern in rules if tag != "tag:yaml.org,2002:timestamp"]
     if any(isinstance(token, (AliasToken, AnchorToken)) for token in yaml.scan(text)):
-        raise ValueError(f"{path}: anchors and aliases are not supported")
+        raise ValueError(f"{label}: anchors and aliases are not supported")
     return yaml.load(text)
 
 
-def load(source):
+def load(source, provenance=None):
     """Keep raw values intact; validation must never normalize evidence away."""
     path = Path(source)
+    if provenance is not None:
+        provenance.update(source=source, source_revision=None, source_dirty=None,
+                          dataset_url=None, dataset_sha256=None)
     if path.is_dir():
         device_directory = path / "devices"
         if not device_directory.is_dir():
@@ -127,7 +145,10 @@ def load(source):
         data = {"metadata": yaml_value(path / "metadata.yaml"), "devices": devices,
                 "suppliers": yaml_value(path / "suppliers.yaml"), "search_log": yaml_value(path / "search-log.yaml")}
     elif path.is_file():
-        data = json_value(path.read_bytes())
+        raw = path.read_bytes()
+        data = json_value(raw)
+        if provenance is not None:
+            provenance.update(dataset_sha256=hashlib.sha256(raw).hexdigest())
     elif urlsplit(source).scheme in ("http", "https"):
         if urlsplit(source).path.endswith(".json"):
             raw = fetch(source)
@@ -135,20 +156,45 @@ def load(source):
             if digest and hashlib.sha256(raw).hexdigest() != digest[1]:
                 raise ValueError("Snapshot does not match the SHA-256 in its filename")
             payload = json_value(raw)
-            data = payload if "devices" in payload else manifest_data(source, payload)
+            if "devices" in payload:
+                data = payload
+                if provenance is not None:
+                    provenance.update(dataset_url=source, dataset_sha256=hashlib.sha256(raw).hexdigest())
+            else:
+                data = manifest_data(source, payload, provenance)
         else:
             manifest_url = source.rstrip("/") + "/api/v1/manifest.json"
-            data = manifest_data(manifest_url, json_value(fetch(manifest_url)))
+            data = manifest_data(manifest_url, json_value(fetch(manifest_url)), provenance)
     else:
         raise ValueError(f"Catalogue source not found: {source}")
-    schema = json.loads(Path(__file__).with_name("schema.json").read_text(encoding="utf-8"))
-    Draft202012Validator(schema).validate(data)
+    return validate_data(data)
+
+
+def schema_value():
+    return json.loads(Path(__file__).with_name("schema.json").read_text(encoding="utf-8"))
+
+
+def validate_data(data):
+    """Shared structural and evidence validation, without repairing raw values."""
+    Draft202012Validator(schema_value()).validate(data)
     json_numbers(data)
     ids = [device["id"] for device in data["devices"]]
     if len(ids) != len(set(ids)):
         raise ValueError("Duplicate device ids")
     evidence_links(data)
     return data
+
+
+def query_devices(data, query):
+    return jmespath.search(query, data["devices"])
+
+
+def selected_devices(data, device_ids):
+    records = {device["id"]: device for device in data["devices"]}
+    for device_id in device_ids:
+        if device_id not in records:
+            raise ValueError(f"Unknown device id: {device_id}")
+    return [records[device_id] for device_id in device_ids]
 
 
 def catalogue(source):
@@ -167,7 +213,7 @@ def catalogue(source):
 def list_devices(source: str = source_option, query: str = typer.Option("@", help="JMESPath expression over the device array."), table: bool = typer.Option(False, "--table", help="Render a human-readable table instead of JSON.")):
     """List devices; evaluate queries locally against their actual records."""
     try:
-        result = jmespath.search(query, catalogue(source)["devices"])
+        result = query_devices(catalogue(source), query)
     except jmespath.exceptions.JMESPathError as error:
         typer.echo(str(error), err=True)
         raise typer.Exit(2) from error
@@ -187,20 +233,20 @@ def list_devices(source: str = source_option, query: str = typer.Option("@", hel
 @app.command()
 def show(device_id: str, source: str = source_option):
     """Show every recorded field, offer and source for one device."""
-    record = next((device for device in catalogue(source)["devices"] if device["id"] == device_id), None)
-    if record is None:
-        raise typer.BadParameter(f"Unknown device id: {device_id}")
+    try:
+        record = selected_devices(catalogue(source), [device_id])[0]
+    except ValueError as error:
+        raise typer.BadParameter(str(error)) from error
     emit(record)
 
 
 @app.command()
 def compare(device_ids: list[str] = typer.Argument(...), source: str = source_option):
     """Return selected devices in argument order for local comparison."""
-    records = {device["id"]: device for device in catalogue(source)["devices"]}
-    for device_id in device_ids:
-        if device_id not in records:
-            raise typer.BadParameter(f"Unknown device id: {device_id}")
-    emit([records[device_id] for device_id in device_ids])
+    try:
+        emit(selected_devices(catalogue(source), device_ids))
+    except ValueError as error:
+        raise typer.BadParameter(str(error)) from error
 
 
 @app.command()
@@ -226,7 +272,7 @@ def export(source: str = source_option, format: str = typer.Option("json", help=
 @app.command()
 def schema():
     """Print the structural schema shared by the CLI and repository tooling."""
-    emit(json.loads(Path(__file__).with_name("schema.json").read_text(encoding="utf-8")))
+    emit(schema_value())
 
 
 @app.command()
@@ -234,6 +280,48 @@ def validate(source: str = source_option):
     """Check syntax, schema, ids, evidence references and price/date constraints."""
     data = catalogue(source)
     emit({"valid": True, "devices": len(data["devices"]), "suppliers": len(data["suppliers"])})
+
+
+def skill_directory():
+    directory = files("cccc").joinpath("skills")
+    if not directory.is_dir():
+        # Editable source checkouts retain the same canonical skills/ directory.
+        directory = Path(__file__).resolve().parents[2] / "skills"
+    if not directory.is_dir():
+        raise typer.BadParameter("The installed package has no bundled skills")
+    return directory
+
+
+def skill_names():
+    return sorted(child.name for child in skill_directory().iterdir()
+                  if child.is_dir() and child.joinpath("SKILL.md").is_file())
+
+
+@skills_app.command("list")
+def list_skills():
+    """List skills included in this package; no catalogue request is made."""
+    emit(skill_names())
+
+
+@skills_app.command("show")
+def show_skill(name: str):
+    """Print a bundled SKILL.md for your AI or save it to its skill directory."""
+    if name not in skill_names():
+        raise typer.BadParameter(f"Unknown skill: {name}")
+    typer.echo(skill_directory().joinpath(name, "SKILL.md").read_text(encoding="utf-8"), nl=False)
+
+
+@app.command("mcp")
+def mcp_server(source: str = source_option,
+               prices_source: str | None = typer.Option(None, "--prices-source", help="Optional read-only prices API URL or JSON file.")):
+    """Serve catalogue queries and contribution drafts over MCP stdio."""
+    from cccc.mcp_server import create_server
+    try:
+        server = create_server(source, prices_source)
+    except Exception as error:
+        typer.echo(f"Cannot read catalogue: {error}", err=True)
+        raise typer.Exit(1) from error
+    server.run(transport="stdio")
 
 
 if __name__ == "__main__":

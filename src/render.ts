@@ -1,3 +1,4 @@
+import type {PricedOffer} from './prices.ts';
 import {type Entry,type Match,modeFormats,modePaths,peak} from './filters.ts';
 import {type Mode,type Offer,escaped as esc,text,external,money,modeLabel,categoryLabels} from './model.ts';
 export const badge=(label:string,kind='muted',title?:string)=>`<span class="tag ${kind}"${title?` title="${esc(title)}"`:''}>${esc(label)}</span>`;
@@ -17,10 +18,11 @@ export function priceSummary(offers:Offer[]):string{
  for(const c of currencies.slice(0,2)){
   const set=offers.filter(o=>o.currency===c&&o.amount!=null);
   const best=set.sort((a,b)=>a.amount!-b.amount!)[0];
-  const label=best.price_type==='fixed'?'Observed':best.price_type==='from'?'From':best.price_type==='historic'?'Historical':best.price_type==='unverified'?'Unverified':'Reference';
+  const status=(best as Partial<PricedOffer>).price_status;
+  const label=status?({current:'Observed',stale:'Stale',historical:'Historical',unavailable:'Unavailable',unverified:'Unverified',unknown:'Unknown'}[status]):best.price_type==='fixed'?'Observed':best.price_type==='from'?'From':best.price_type==='historic'?'Historical':best.price_type==='unverified'?'Unverified':'Reference';
   rows.push(`<div class="price" title="${esc(`${best.seller} · ${best.checked_at??'Date unknown'} · ${best.stock??'Stock unknown'}`)}"><strong>${esc(money(best))}</strong><span class="small muted">${label}</span></div>`);
  }
- if(!rows.length)rows.push('<span class="muted">Request quote</span>');
+ if(!rows.length)rows.push(`<span class="muted">${offers.every(o=>(o as Partial<PricedOffer>).price_status==='unavailable')?'Unavailable':'Request quote'}</span>`);
  if(currencies.length>2)rows.push(`<span class="small muted">+${currencies.length-2} currencies</span>`);
  return rows.join('');
 }
@@ -37,8 +39,14 @@ export function modeTable(e:Entry,modes:Mode[]=e.modes):string{
  return modes.length?`<div class="table-scroll"><table class="data-table"><thead><tr><th>Resolution / fps</th><th>Format / codec</th><th>Path</th><th>Bit depth / HDR</th><th>Conditions / source</th></tr></thead><tbody>${modes.map(m=>`<tr><td><strong>${esc(modeLabel(m))}</strong><div class="small muted">${m.width??'?'} × ${m.height??'?'}</div></td><td>${esc(m.format??'Unspecified')}<div class="small muted">${esc(m.codec??'Codec unspecified')}</div></td><td>${esc(modePaths(m,e).join(' / '))}</td><td>${esc(m.bit_depth==null?'Depth unknown':`${m.bit_depth} bit`)}<div class="small muted">${m.hdr===true?'HDR':m.hdr===false?'SDR':'HDR unestablished'}</div></td><td>${m.os?`${esc(text(m.os))}<br>`:''}${external(m.source_url,m.evidence_type??'Source')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">No structured capture modes recorded. The source may still contain additional capabilities.</p>';
 }
 export function offerCards(e:Entry):string{
- return e.device.offers.length?e.device.offers.map(o=>`<article class="evidence-card"><div class="card-heading"><strong>${esc(money(o))}</strong>${badge(o.price_type??'Quote',o.price_type==='historic'||o.price_type==='unverified'?'warning':'muted')}</div><p>${external(o.url,o.seller)}${o.seller_country?` · ${esc(o.seller_country)}`:''}</p><dl class="spec-grid"><dt>Observed</dt><dd>${esc(o.checked_at??'Unknown')}</dd><dt>Availability</dt><dd>${esc(o.stock??'Unknown')}</dd><dt>Quantity / MOQ</dt><dd>${esc(text(o.moq))}</dd><dt>Shipping</dt><dd>${esc(o.shipping??'Unknown')}</dd><dt>Tax</dt><dd>${esc(o.tax??'Unknown')}</dd></dl>${o.notes?`<p class="small muted">${esc(o.notes)}</p>`:''}</article>`).join(''):'<p class="muted">No seller offer recorded. Manufacturer/contact leads remain in Sources.</p>';
+ return e.device.offers.length?e.device.offers.map(o=>{
+  const priced=o as Partial<PricedOffer>, observation=priced.price_observation, affiliate=observation?.affiliate;
+  const state=priced.price_status??o.price_type??'Quote';
+  const link=affiliate?`<a href="${esc(affiliate.outbound_url)}" target="_blank" rel="sponsored noopener noreferrer">${esc(o.seller)} ↗</a> <span class="small muted">Affiliate link</span>`:external(observation?.merchant_url??o.url,o.seller);
+  return `<article class="evidence-card"><div class="card-heading"><strong>${esc(state==='unavailable'?'Unavailable':money(o))}</strong>${badge(state,['historical','stale','unverified'].includes(state)?'warning':'muted')}</div><p>${link}${o.seller_country?` · ${esc(o.seller_country)}`:''}</p><dl class="spec-grid"><dt>Observed</dt><dd>${esc(observation?.observed_at??o.checked_at??'Unknown')}</dd><dt>Availability</dt><dd>${esc(o.stock??observation?.availability??'Unknown')}</dd><dt>Quantity / MOQ</dt><dd>${esc(text(o.moq))}</dd><dt>Shipping</dt><dd>${esc(o.shipping??'Unknown')}</dd><dt>Tax</dt><dd>${esc(o.tax??'Unknown')}</dd></dl>${o.notes?`<p class="small muted">${esc(o.notes)}</p>`:''}${observation?`<p class="small">${external(observation.source_url??o.url,'Price source')}</p>`:''}</article>`;
+ }).join(''):'<p class="muted">No seller offer recorded. Manufacturer links are listed in Sources.</p>';
 }
+
 export function evidence(e:Entry):string{
  const section=(title:string,claims:Entry['device']['hdcp_claims'])=>`<h3>${title}</h3>${claims.length?claims.map(c=>`<article class="evidence-card"><div class="tags">${badge(c.status??'Unclassified')}${badge(c.scope??'Scope unknown')}${badge(c.evidence_type??'Source type unknown')}</div><p>${esc(c.statement)}</p>${external(c.source_url,'Read source')}</article>`).join(''):'<p class="muted">No scoped evidence recorded.</p>'}`;
  return section('HDCP evidence',e.device.hdcp_claims)+section('Chipset evidence',e.device.chipset_claims);

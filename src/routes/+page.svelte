@@ -1,15 +1,21 @@
 <script lang="ts">
   import {onMount, tick} from 'svelte';
   import type {Dataset} from '../model.ts';
+  import ChatPanel from '../chat/ChatPanel.svelte';
+  import {fetchPrices, overlayPrices, type PriceSnapshot} from '../prices.ts';
   import {prepare, query, defaults, type State} from '../filters.ts';
   import {groups, type Control} from '../controls.ts';
   import {resultTable, overview, modeTable, offerCards, evidence, sources, comparison, exportCSV} from '../render.ts';
 
   let {data}: {data: {catalogue: Dataset}} = $props();
   const catalogue = $derived(data.catalogue);
-  const entries = $derived(prepare(catalogue.devices));
+  let priceSnapshot = $state<PriceSnapshot | null>(null);
+  let priceChecked = $state(false);
+  let priceNow = $state(Date.now());
+  const pricedCatalogue = $derived({...catalogue, devices: overlayPrices(catalogue.devices, priceSnapshot, priceNow, 60 * 60 * 1000)});
+  const entries = $derived(prepare(pricedCatalogue.devices));
   const byId = $derived(new Map(entries.map(entry => [entry.device.id, entry])));
-  const filterGroups = $derived(groups(catalogue.devices));
+  const filterGroups = $derived(groups(pricedCatalogue.devices));
   const controls = $derived(new Map(filterGroups.flatMap(group => group.controls).map(control => [control.key, control])));
   const keys = Object.keys(defaults) as (keyof State)[];
   let filters = $state<State>({...defaults});
@@ -129,9 +135,13 @@
   }
   onMount(() => {
     restoreHash(); ready = true;
+    let disposed = false;
+    const refreshPrices = async () => {const snapshot = await fetchPrices('/api/v1/prices'); if (disposed) return; if (snapshot) priceSnapshot = snapshot; priceNow = Date.now(); priceChecked = true;};
+    void refreshPrices();
+    const priceTimer = setInterval(() => {if (document.visibilityState === 'visible') void refreshPrices();}, 5 * 60 * 1000);
     const restore = () => {if (dialog.open) dialog.close(); restoreHash();};
     window.addEventListener('hashchange', restore);
-    return () => {window.removeEventListener('hashchange', restore); document.body.classList.remove('filters-open');};
+    return () => {disposed = true; clearInterval(priceTimer); window.removeEventListener('hashchange', restore); document.body.classList.remove('filters-open');};
   });
   $effect(() => {
     if (!ready) return;
@@ -161,14 +171,14 @@
 </header>
 
 <main class="workspace">
-  <section class="intro" aria-labelledby="pageTitle">
-    <div class="intro-copy"><p class="eyebrow">The capture hardware market, in detail</p><h1 id="pageTitle">Compare capture hardware.</h1><p class="intro-description">Explore devices, recording modes and prices. Capture and passthrough are separate; unknown specifications remain available.</p><div id="stats" class="stats">{entries.length} records · {sourceCount} sources · maintained in Git</div></div>
-    <div class="search-area"><label for="search">Search the market</label><div class="search-box"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" value={filters.search} oninput={(event) => update('search', event.currentTarget.value)} placeholder="Brand, model, chipset or seller…" autocomplete="off" spellcheck="false" /></div><p class="search-hint">A product name, a chip number, or a detail worth investigating.</p></div>
+  <section class="catalogue-toolbar" aria-labelledby="pageTitle">
+    <div class="catalogue-heading"><h1 id="pageTitle">Capture cards</h1><p id="stats">{entries.length} devices · {sourceCount} sources <span class="price-feed-status" title="Historical observations are kept when a live price feed is unavailable. Freshness is assessed over one hour.">{priceSnapshot ? '· Price feed connected' : priceChecked ? '· Historical prices' : ''}</span></p></div>
+    <div class="search-box"><label class="sr-only" for="search">Search devices</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" value={filters.search} oninput={(event) => update('search', event.currentTarget.value)} placeholder="Search model, chipset, brand…" autocomplete="off" spellcheck="false" /></div>
   </section>
-  <section class="quick-views" aria-labelledby="quickTitle"><div class="section-title"><h2 id="quickTitle">Start exploring</h2><span class="muted small">Then refine your view</span></div><div id="presets" class="preset-list">{#each presets as preset}<button type="button" class="quick-view" class:active={activePreset(preset.changes)} data-preset={preset.id} onclick={() => filters = {...defaults, ...preset.changes}}>{preset.label}</button>{/each}</div></section>
+  <section class="quick-views" aria-label="Presets"><div id="presets" class="preset-list">{#each presets as preset}<button type="button" class="quick-view" class:active={activePreset(preset.changes)} data-preset={preset.id} onclick={() => filters = {...defaults, ...preset.changes}}>{preset.label}</button>{/each}</div></section>
   <div class="research-layout">
     <aside id="filterPanel" class="filter-panel" aria-labelledby="filtersTitle">
-      <div class="filter-heading"><h2 id="filtersTitle">Refine the view</h2><button id="reset" class="text-button" type="button" onclick={reset}>Reset all</button></div>
+      <div class="filter-heading"><h2 id="filtersTitle">Filters</h2><button id="reset" class="text-button" type="button" onclick={reset}>Reset all</button></div>
       <form id="filterForm" aria-label="Device filters" onsubmit={(event) => event.preventDefault()}>
         {#each filterGroups as group}
           <details class="filter-group" open={group.open}><summary>{group.title}</summary>{#if group.help}<p class="filter-help">{group.help}</p>{/if}<div class="filter-grid">
@@ -185,24 +195,25 @@
           </div></details>
         {/each}
       </form>
-      <p class="filter-footnote">Specifications are published claims. Open a device to inspect its modes, conditions and sources.</p>
+      <p class="filter-footnote">Published claims. Check device conditions and sources.</p>
     </aside>
     <section class="results-panel" aria-labelledby="resultsTitle">
-      <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">Devices &amp; leads</h2><p id="resultCount" aria-live="polite" aria-atomic="true">{rows.length} of {entries.length} records{possibleCount ? ` · ${possibleCount} possible leads` : ''}</p></div><div class="result-actions">
+      <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">Devices</h2><p id="resultCount" aria-live="polite" aria-atomic="true">{rows.length} of {entries.length} records{possibleCount ? ` · ${possibleCount} possible leads` : ''}</p></div><div class="result-actions">
         <button id="toggleFilters" class="button mobile-filter-toggle" type="button" aria-controls="filterPanel" aria-expanded={filtersOpen} onclick={() => filtersOpen = !filtersOpen}>☷ Filters</button>
         <label class="sort-control" for="sort"><span>Sort</span><select id="sort" value={filters.sort} onchange={(event) => update('sort', event.currentTarget.value)}><option value="name">Name</option><option value="capture">Capture rate</option><option value="loop">Passthrough rate</option><option value="encoding">Onboard encoding</option><option value="price" disabled={!filters.currency}>{filters.currency ? `Price: low to high (${filters.currency})` : 'Price: choose a currency'}</option></select></label>
-        <button id="export" class="button export-button" type="button" onclick={exportView} disabled={!rows.length}>Export view ↓</button>
+        <button id="export" class="button export-button" type="button" onclick={exportView} disabled={!rows.length} title="Export filtered devices as CSV">CSV ↓</button>
       </div></div>
       <div id="chips" class="active-filters" aria-label="Active filters">{#each chips as chip}<button class="active-chip" data-clear={chip.key} aria-label={`Remove ${chip.label}`} onclick={() => update(chip.key, defaults[chip.key])}>{chip.label} ×</button>{/each}</div>
       <!-- svelte-ignore a11y_no_static_element_interactions, a11y_click_events_have_key_events (events delegate to native buttons and checkboxes) -->
       <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} hidden={!rows.length}>{@html resultTable(rows, new Set(selected), modeActive)}</div>
       <div id="empty" class="empty-filters" hidden={!!rows.length}><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset onclick={reset}>Clear filters</button></div>
-      <p class="results-footnote">Prices retain their original currencies. Shipping, tax, revisions and availability may vary.</p>
+      <p class="results-footnote">Prices are dated observations in their original currencies. Shipping and tax are shown with each offer.</p>
     </section>
   </div>
 </main>
 
-<footer class="site-footer"><span class="footer-brand">cccc</span><p>A source-backed community catalogue. Correct a field or add a device through a repository pull request.</p><a href="https://gitlab.com/corbet-web/cccc">Repository ↗</a></footer>
+<footer class="site-footer"><span>cccc · Capture Card Comparison Catalogue</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></footer>
+<ChatPanel catalogue={pricedCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: rows.map(row => row.entry.device.id), selected_device_ids: selected, catalogue_checked_at: researchDate}} />
 <div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{byId.get(id)!.device.brand} {byId.get(id)!.device.model}<button data-remove={id} aria-label={`Remove ${byId.get(id)!.device.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog id="detailDialog" bind:this={dialog} aria-labelledby="modalTitle" onclose={closeDialog} onclick={(event) => {if (event.target !== dialog) return; const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();}}>

@@ -16,10 +16,10 @@ Search includes negative and uncertain statements. Structured filters require po
 
 ## CLI for people and agents
 
-Python 3.11 or newer. Install from this repository:
+Python 3.11 or newer. Install the published command line tool:
 
 ```sh
-uv tool install git+https://git.corbet.ch/corbet-web/cccc.git
+uv tool install cccc
 cccc list --query "[?brand=='ezcap'].{id:id, model:model}"
 cccc show ezcap-401
 cccc compare ezcap-401 ezcap-406
@@ -27,7 +27,7 @@ cccc list --table
 cccc schema
 ```
 
-JSON is the default output; `--table` gives a readable table. JMESPath queries execute locally over the original device objects. `compare` returns the selected full records in argument order. Every data command accepts `--source` with a site URL, JSON URL/file, immutable snapshot URL or repository `data` directory. Remote site reads verify the manifest's SHA-256. Use a saved snapshot URL to pin a research revision. No account or API key is required.
+JSON is the default output; `--table` gives a readable table. JMESPath queries execute locally over the original device objects. `compare` returns the selected full records in argument order. Every data command accepts `--source` with a site URL, JSON URL/file, immutable snapshot URL or repository `data` directory. Remote site reads verify the manifest's SHA-256. Use a saved snapshot URL to pin a research revision. No account or API key is required for catalogue reads.
 
 ```sh
 uv run cccc validate --source data
@@ -35,9 +35,22 @@ uv run cccc show ezcap-401 --source data
 uv run cccc export --source data --format json > catalogue.json
 ```
 
+## MCP and AI skills
+
+Run `cccc mcp` to serve the same validated catalogue over stdio. AI clients can
+search, inspect, compare, read observed prices, and draft/validate contributions.
+Contribution tools return YAML and diffs; they do not write, push or merge.
+Use `--prices-source` to read a separate price snapshot. Restricted or expired
+feed data is excluded, and unavailable sources explicitly fall back to historical
+research. [MCP configuration and tools](docs/mcp.md).
+
+`cccc skills list` lists the bundled `cccc-query` and `cccc-contribute` skills;
+`cccc skills show NAME` prints one. The canonical instructions live in `skills/`
+and ship in the Python package for use by existing AI clients.
+
 ## The database is Git
 
-Edit `data/devices/<id>.yaml`, one file per stable device identity. Metadata, suppliers and search history also live in readable YAML. Git history and blame retain attribution; submit corrections through a normal pull/merge request. No separate database is required to run the product.
+Edit `data/devices/<id>.yaml`, one file per stable device identity. Existing dated offers remain historical research; new live prices belong in the separate price store. Metadata, suppliers and search history also live in readable YAML. Git history and blame retain attribution; submit corrections through a normal pull/merge request. The specification catalogue remains usable independently of the live price service.
 
 The build validates syntax, structure, IDs, evidence references, dates and price ranges. It rejects duplicate keys, aliases, custom tags and unsafe numbers. Validation cannot prove hardware claims. Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting.
 
@@ -48,6 +61,30 @@ The build validates syntax, structure, IDs, evidence references, dates and price
 - `/api/v1/schema.json`: contribution structure.
 
 A dirty build sets `source_revision` to null and marks `source_dirty`; publish only a clean build. Generate and commit a changed snapshot with its YAML inputs, then rebuild from that clean commit. Browser and CLI read the same published catalogue.
+
+## Prices and affiliates
+
+`prices/` contains a separate SQLite-compatible observation store with latest and
+history reads, authenticated writes, and stable offer identities. Browser price
+states distinguish observed, stale, historical, unavailable and unknown values.
+Original research is preserved. Source, merchant and verified affiliate links
+remain separate. Licensed feed observations require explicit display/history
+permissions and expiry; private or expired observations are withheld.
+
+Live merchant collectors and a production database provider have not been enabled.
+Geizhals, Amazon, eBay and AliExpress access findings are in [docs/prices.md](docs/prices.md).
+Programme access and credentials must be established before a collector can run.
+
+## Browser chat
+
+The source includes browser-only ccht Wasm and its chat/settings/dock components,
+with local history, source-linked Markdown, read-only catalogue tools, correction
+proposals and Stop. OpenCode Free is the default provider. Inference happens at
+OpenCode; conversation state and tools execute in the browser.
+
+The direct OpenCode endpoint currently lacks browser CORS support. The transport
+choice remains pending; no relay or native chat service has been deployed. Tests
+exercise real ccht Wasm and browser controls using labelled provider fixtures.
 
 ## Development
 
@@ -60,9 +97,9 @@ npm run verify
 npm run dev
 ```
 
-SvelteKit generates static pages. Cloudflare Workers Static Assets serves `dist`; there is no application server, database service, analytics or runtime account requirement. Development starts at `http://127.0.0.1:4173`. `npm run verify` checks Svelte/types, filter/export regression tests, Python tests and the production build. For browser checks, start `npm run preview` and point `CCCC_CDP` at an existing isolated Chromium debugging endpoint, then run `node scripts/browser-test.ts`.
+SvelteKit generates static pages. Cloudflare Workers Static Assets serves `dist`; specification pages and downloads need no application runtime. The separate price API and chat transport require their own configured integration. Development starts at `http://127.0.0.1:4173`. `npm run verify` checks Svelte/types, filter/export regression tests, Python tests and the production build. For browser checks, start `npm run preview` and point `CCCC_CDP` at an existing isolated Chromium debugging endpoint, then run `node scripts/browser-test.ts`.
 
-The Python CLI uses Typer, JMESPath, ruamel.yaml and jsonschema. The build reuses the existing TypeScript evidence/filter code and validates through the Python schema contract. Sveltia is optional; direct Git contributions are the current editing interface.
+The Python CLI uses Typer, JMESPath, ruamel.yaml and jsonschema. The build reuses the existing TypeScript evidence/filter code and validates through the Python schema contract. Direct Git contributions are the editing interface. Manual release is temporary while delivery infrastructure is impaired; CI/CD configuration is outside this change.
 
 ## License
 
