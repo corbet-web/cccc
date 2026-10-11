@@ -1,11 +1,10 @@
 import {copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-import {loadCatalogue} from './catalogue.ts';
+import {loadCatalogue} from '../src/core/load.ts';
 import {run} from './export.ts';
 
-execFileSync('uv', ['run', 'cccc', 'validate', '--source', 'data'], {stdio: 'inherit'});
-const data = loadCatalogue(); // Validate before replacing published files.
+const {data} = await loadCatalogue('data'); // Validate before replacing published files.
 const json = JSON.stringify(data, null, 2) + '\n';
 const sha256 = createHash('sha256').update(json).digest('hex');
 const revision = execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim();
@@ -31,7 +30,7 @@ run({inputPath: '.generated/catalogue.json', outputDir: 'static'});
 mkdirSync('static/api/v1/snapshots', {recursive: true});
 for (const file of readdirSync('snapshots')) copyFileSync(`snapshots/${file}`, `static/api/v1/snapshots/${file}`);
 writeFileSync('static/devices.json', json);
-copyFileSync('cli/cccc/schema.json', 'static/api/v1/schema.json');
+copyFileSync('schema/catalogue.schema.json', 'static/api/v1/schema.json');
 const dirty = !!execFileSync('git', ['status', '--porcelain', '--untracked-files=normal'], {encoding: 'utf8'}).trim();
 writeFileSync('static/api/v1/manifest.json', JSON.stringify({
   schema_version: 1,

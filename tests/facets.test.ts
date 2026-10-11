@@ -1,4 +1,4 @@
-import {loadCatalogue} from '../scripts/catalogue.ts';
+import {loadCatalogue} from '../src/core/load.ts';
 import {deriveFacets, type ResearchDevice, type Facets} from '../src/facets.ts';
 import {test} from 'node:test';
 import {readFileSync} from 'node:fs';
@@ -106,7 +106,7 @@ export function runCanonicalFacetChecks(devices: ResearchDevice[]): number {
   return count;
 }
 
-const canonical = loadCatalogue();
+const canonical = (await loadCatalogue('data')).data;
 test('conservative facet adversarial fixtures', () => { runFacetSelfChecks(); });
 test('canonical facet audit and immutability', () => { runCanonicalFacetChecks(canonical.devices); });
 

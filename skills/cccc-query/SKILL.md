@@ -13,12 +13,13 @@ provenance and schema, `search_devices` for a JMESPath query, then `get_device`
 or `compare_devices` to inspect full records. `get_prices` returns historical
 offers and explicitly reports whether live prices are available.
 
-Otherwise use the same public Python package with Python 3.11+ and uv:
+Otherwise install the public TypeScript CLI from JSR with Deno 2:
 
 ```sh
-uvx --from cccc cccc list --query "[?contains(model, '401')].{id:id, brand:brand, model:model}"
-uvx --from cccc cccc show ezcap-401
-uvx --from cccc cccc compare ezcap-401 ezcap-406
+deno install --global --name cccc --allow-read --allow-net --allow-env jsr:@corbet-labs/cccc/cli
+cccc list --query "[?contains(model, '401')].{id:id, brand:brand, model:model}"
+cccc show ezcap-401
+cccc compare ezcap-401 ezcap-406
 ```
 
 Every data command accepts `--source` with a site, immutable JSON snapshot,

@@ -11,7 +11,7 @@
   import { ChatController, chatMessages, configurationStep, type ChatView } from './state.ts';
   import { markdown } from './markdown.ts';
 
-  let { catalogue, context, endpoint, prices = null }: { catalogue: Dataset; context: ChatContext; endpoint?: string; prices?: PriceSnapshot | null } = $props();
+  let { catalogue, context, endpoint, prices = null, displayedCatalogue = catalogue }: { catalogue: Dataset; context: ChatContext; endpoint?: string; prices?: PriceSnapshot | null; displayedCatalogue?: Dataset } = $props();
   let open = $state(false);
   let draft = $state('');
   let settings = $state(false);
@@ -34,7 +34,7 @@
       const createModel = (id: string) => createConversation(id, { wasm: wasmUrl });
       let storage: Storage | undefined;
       try { storage = localStorage; } catch { /* Tab-only history when browser storage is disabled. */ }
-      controller = new ChatController(browserTransport({ catalogue: () => catalogue, prices: () => prices, createModel, endpoint, storage }), createModel, next => { view = next; });
+      controller = new ChatController(browserTransport({ catalogue: () => catalogue, displayedCatalogue: () => displayedCatalogue, prices: () => prices, createModel, endpoint, storage }), createModel, next => { view = next; });
       await controller.connect();
     } catch (error) {
       if (!disposed) view = { ...view, loading: false, error: error instanceof Error ? error.message : 'Chat could not initialize.' };

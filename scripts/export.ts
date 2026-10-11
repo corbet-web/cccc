@@ -2,77 +2,15 @@ import { DatabaseSync, type SQLInputValue } from 'node:sqlite';
 import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {validateData} from '../src/core/catalogue.ts';
 
 // Detail JSON preserves fields beyond the queryable columns, including historical offers.
 type Entry = Record<string, any>;
 type Dataset = { metadata: Entry; devices: Entry[]; suppliers: Entry[]; search_log: Entry[] };
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const json = (value: unknown): string => JSON.stringify(value ?? null);
-const object = (value: unknown): value is Entry => !!value && typeof value === 'object' && !Array.isArray(value);
-function fail(message: string): never { throw new Error(message); }
-function url(value: unknown, label: string): void {
-  if (typeof value !== 'string' || !value.trim()) fail(`${label}: missing URL`);
-  let parsed: URL;
-  try { parsed = new URL(value as string); } catch { fail(`${label}: invalid URL`); }
-  if (!['http:', 'https:'].includes(parsed!.protocol)) fail(`${label}: expected HTTP(S) URL`);
-}
-function positive(value: unknown, label: string, integer = false): void {
-  if (value == null) return;
-  if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0 || (integer && !Number.isInteger(value))) {
-    fail(`${label}: expected a positive ${integer ? 'integer' : 'number'} or null`);
-  }
-}
-
 export function validateDataset(value: unknown): asserts value is Dataset {
-  if (!object(value) || !object(value.metadata)) fail('Dataset needs an object metadata field');
-  for (const key of ['devices', 'suppliers', 'search_log']) {
-    if (!Array.isArray(value[key])) fail(`Dataset ${key} must be an array`);
-  }
-  const ids = new Set<string>();
-  for (const d of value.devices) {
-    if (!object(d) || typeof d.id !== 'string' || !d.id.trim() || d.id !== d.id.trim()) fail('Device needs a nonempty trimmed ID');
-    if (ids.has(d.id)) fail(`Duplicate device ID: ${d.id}`);
-    ids.add(d.id);
-    if (typeof d.brand !== 'string' || !d.brand.trim() || typeof d.model !== 'string' || !d.model.trim()) fail(`${d.id}: brand/model required`);
-    if (!object(d.specs) || !Array.isArray(d.sources) || !d.sources.length) fail(`${d.id}: specs and sources required`);
-    const refs = new Set<string>();
-    for (const s of d.sources) {
-      if (!object(s)) fail(`${d.id}: invalid source`);
-      url(s.url, `${d.id} source`); refs.add(s.url);
-    }
-    for (const [name, records] of [
-      ['capture_modes', d.specs.capture_modes ?? []], ['hdcp_claims', d.hdcp_claims ?? []],
-      ['chipset_claims', d.chipset_claims ?? []], ['offers', d.offers ?? []],
-    ] as [string, unknown][]) {
-      if (!Array.isArray(records)) fail(`${d.id}: ${name} must be an array`);
-      for (const item of records) {
-        if (!object(item)) fail(`${d.id}: invalid ${name} record`);
-        const ref = name === 'offers' ? item.url : item.source_url;
-        url(ref, `${d.id} ${name}`);
-        if (!refs.has(ref)) fail(`${d.id}: ${name} URL absent from device sources: ${ref}`);
-        if (name === 'capture_modes') {
-          for (const key of ['width', 'height', 'bit_depth']) positive(item[key], `${d.id} mode ${key}`, true);
-          positive(item.fps, `${d.id} mode fps`);
-        }
-        if (name === 'offers') {
-          positive(item.amount, `${d.id} offer amount`); positive(item.amount_max, `${d.id} offer amount_max`);
-          if ((item.amount != null || item.amount_max != null) && !item.currency) fail(`${d.id}: priced offer needs currency`);
-          if (item.amount != null && item.amount_max != null && item.amount_max < item.amount) fail(`${d.id}: reversed price range`);
-          if (typeof item.checked_at !== 'string' || !/^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(item.checked_at) || !Number.isFinite(Date.parse(item.checked_at))) fail(`${d.id}: offer needs valid checked_at date`);
-        }
-      }
-    }
-  }
-  for (const s of value.suppliers) {
-    if (!object(s) || typeof s.name !== 'string' || !s.name.trim()) fail('Supplier needs a name');
-    if (s.url) url(s.url, `${s.name} supplier`);
-    if (s.sources != null && !Array.isArray(s.sources)) fail(`${s.name}: sources must be an array`);
-    for (const ref of s.sources ?? []) {
-      if (typeof ref === 'string') url(ref, `${s.name} source`);
-      else { if (!object(ref)) fail(`${s.name}: invalid source`); url(ref.url, `${s.name} source`); }
-    }
-  }
-  for (const entry of value.search_log) if (!object(entry)) fail('Invalid search_log entry');
+  validateData(value);
 }
 
 const schema = `
@@ -172,7 +110,7 @@ export function run({ inputPath = join(root, '.generated/catalogue.json'), outpu
     for (const s of data.search_log) insert('search_log', { ...select(s, ['research_group', 'query', 'platform', 'outcome']), details_json: json(s) });
     db.exec('COMMIT');
     const integrity = db.prepare('PRAGMA integrity_check').all();
-    if (integrity.length !== 1 || integrity[0].integrity_check !== 'ok' || db.prepare('PRAGMA foreign_key_check').all().length) fail('SQLite integrity/foreign-key validation failed');
+    if (integrity.length !== 1 || integrity[0].integrity_check !== 'ok' || db.prepare('PRAGMA foreign_key_check').all().length) { throw new Error('SQLite integrity/foreign-key validation failed'); }
     const counts: Entry = {};
     for (const table of ['devices', 'specs', 'capture_modes', 'claims', 'offers', 'sources', 'device_sources', 'suppliers', 'search_log']) {
       const statement = db.prepare(`SELECT * FROM ${table}`), rows = statement.all();

@@ -4,7 +4,9 @@ import { test } from 'node:test';
 import { createConversation } from '@corbet-labs/ccht';
 import { browserTransport } from '../src/chat/browser.ts';
 import { ChatController, configurationStep, chatMessages } from '../src/chat/state.ts';
-import { catalogueTools } from '../src/chat/tools.ts';
+import { createChatTools } from '../src/chat/tools.ts';
+import type { ToolSet } from 'ai';
+import type { PriceSnapshot, PriceObservation } from '../src/prices.ts';
 import type { ChatContext } from '../src/chat/transport.ts';
 import type { Dataset } from '../src/model.ts';
 
@@ -33,19 +35,28 @@ function sse(parts: unknown[]): Response {
 const chunk = (delta: unknown, finish_reason: string | null = null) => ({ id: 'fixture', model: 'space-bunny-free', created: 1, object: 'chat.completion.chunk', choices: [{ index: 0, delta, finish_reason }] });
 function models(): Response { return Response.json({ data: [{ id: 'space-bunny-free' }, { id: 'paid-model' }] }); }
 
-test('browser catalogue tools keep modes, prices, unknowns and correction proposals intact', () => {
-  const tools = catalogueTools(catalogue, context);
-  assert.equal(tools.search({ resolution: '2160', fps: '60' }).total, 0);
-  assert.equal(tools.search({ currency: 'EUR', maxPrice: '50' }).total, 0);
-  assert.equal(tools.prices('test-card').offers[1].price_type, 'historic');
-  assert.deepEqual(tools.inspect('test-card'), catalogue.devices[0]);
-  assert.throws(() => tools.inspect('unknown'));
-  assert.throws(() => tools.search({ unknownFilter: true } as never));
+async function invoke<T>(tools: ToolSet, name: string, input: unknown): Promise<T> {
+  const execute = tools[name]?.execute;
+  assert.ok(execute);
+  return await execute(input, { toolCallId: 'test-call', messages: [], context: {} }) as T;
+}
+
+test('browser tools share mode, offer and contribution rules without changing the catalogue', async () => {
+  const tools = createChatTools(catalogue, context);
+  assert.equal((await invoke<{ total: number }>(tools, 'catalogue_filter', { filters: { resolution: '2160', fps: '60' } })).total, 0);
+  assert.equal((await invoke<{ total: number }>(tools, 'catalogue_filter', { filters: { currency: 'EUR', maxPrice: '50' } })).total, 0);
+  assert.equal((await invoke<{ observations: PriceObservation[] }>(tools, 'get_prices', { device_ids: ['test-card'] })).observations[1].origin, 'historical');
+  assert.deepEqual((await invoke<{ device: unknown }>(tools, 'get_device', { device_id: 'test-card' })).device, catalogue.devices[0]);
+  await assert.rejects(invoke(tools, 'get_device', { device_id: 'unknown' }));
+  await assert.rejects(invoke(tools, 'catalogue_filter', { filters: { unknownFilter: true } }));
   const original = JSON.stringify(catalogue);
-  const proposal = tools.propose('test-card', 'Check the exact variant.', source);
-  assert.equal(proposal.applied, false);
+  const corrected = structuredClone(catalogue.devices[0]); corrected.notes.push('Check the exact variant.');
+  const proposal = await invoke<{ valid: boolean; yaml: string; diff: string }>(tools, 'draft_contribution', { device: corrected });
+  assert.equal(proposal.valid, true);
+  assert.match(proposal.diff, /Check the exact variant/);
+  assert.equal((await invoke<{ valid: boolean }>(tools, 'validate_contribution', { yaml_text: proposal.yaml })).valid, true);
   assert.equal(JSON.stringify(catalogue), original);
-  assert.throws(() => tools.propose('test-card', 'Change it', 'javascript:alert(1)'));
+  assert.equal((await invoke<{ valid: boolean }>(tools, 'validate_contribution', { yaml_text: 'id: incomplete' })).valid, false);
 });
 
 test('browser streaming executes a real read-only tool and replays persisted ccht events', async () => {
@@ -59,7 +70,7 @@ test('browser streaming executes a real read-only tool and replays persisted cch
     assert.equal(init?.credentials, 'omit');
     requests++;
     if (requests === 1) return sse([
-      chunk({ tool_calls: [{ index: 0, id: 'tool1', type: 'function', function: { name: 'catalogue_inspect', arguments: '{"id":"test-card"}' } }] }),
+      chunk({ tool_calls: [{ index: 0, id: 'tool1', type: 'function', function: { name: 'get_device', arguments: '{"device_id":"test-card"}' } }] }),
       chunk({}, 'tool_calls'),
     ]);
     assert.ok(input.messages.some((message: { role: string; content: unknown }) => message.role === 'tool'));
@@ -77,7 +88,7 @@ test('browser streaming executes a real read-only tool and replays persisted cch
   const snapshot = controller.view.snapshot!;
   assert.equal(snapshot.turns[0].status, 'completed');
   assert.equal(snapshot.turns[0].tools.tool1.status, 'completed');
-  assert.deepEqual(snapshot.turns[0].tools.tool1.rawOutput, catalogue.devices[0]);
+  assert.deepEqual((snapshot.turns[0].tools.tool1.rawOutput as { device: unknown }).device, catalogue.devices[0]);
   assert.equal(chatMessages(snapshot)[0].content, 'Inspect this card.');
   assert.match(snapshot.turns[0].text, /4K30/);
   const reloaded = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store, fetcher }), factory, () => {});
@@ -146,4 +157,80 @@ test('a Free provider error becomes a failed ccht turn with no automatic retry o
   assert.equal(calls, 1);
   assert.equal(controller.view.busy, false);
   controller.dispose();
+});
+
+function restrictedPrices() {
+  const policies = [
+    { public_display_allowed: false, history_allowed: true, expires_at: null },
+    { public_display_allowed: true, history_allowed: false, expires_at: null },
+    { public_display_allowed: true, history_allowed: true, expires_at: '2026-10-12T12:00:00Z' },
+    { public_display_allowed: true, history_allowed: true, expires_at: '2026-10-10T12:00:00Z' },
+    { public_display_allowed: true, history_allowed: true, expires_at: null },
+  ];
+  const observations: PriceObservation[] = policies.map((source_policy, index) => ({
+    observation_id: `observation-${index}`, offer_id: `offer-${index}`, device_id: 'test-card',
+    observed_at: '2026-10-10', origin: 'live', availability: 'available', access: 'licensed_feed', source_policy,
+    offer: { seller: 'Licensed fixture', amount: 99901 + index, currency: 'EUR', price_type: 'fixed',
+      checked_at: '2026-10-10', url: source, price_history: [{ amount: 99901 + index, date: '2026-10-09' }] },
+  }));
+  const snapshot: PriceSnapshot = { schema_version: 1, generated_at: '2026-10-11', observations };
+  const data = structuredClone(catalogue);
+  data.devices[0].offers = observations.map(observation => ({ ...observation.offer, price_observation: observation }));
+  return { data, snapshot };
+}
+
+test('all browser tool returns exclude prices that deny display or history or have an expiry', async () => {
+  const { data, snapshot } = restrictedPrices();
+  const original = JSON.stringify({ data, snapshot });
+  const tools = createChatTools(data, context, snapshot, data, () => Date.parse('2026-10-11T12:00:00Z'));
+  const requests: [string, unknown][] = [
+    ['get_device', { device_id: 'test-card' }], ['compare_devices', { device_ids: ['test-card'] }],
+    ['search_devices', { query: '@' }], ['get_prices', { device_ids: ['test-card'] }],
+    ['catalogue_filter', { filters: {} }], ['catalogue_view', {}],
+    ['draft_contribution', { device: data.devices[0] }],
+    ['validate_contribution', { yaml_text: JSON.stringify(data.devices[0]) }],
+  ];
+  for (const [name, input] of requests) {
+    const result = JSON.stringify(await invoke(tools, name, input));
+    for (const forbidden of [99901, 99902, 99903, 99904]) assert.doesNotMatch(result, new RegExp(String(forbidden)), name);
+    assert.match(result, /99905/, name);
+  }
+  assert.equal(JSON.stringify({ data, snapshot }), original);
+});
+
+test('restricted prices cannot enter provider tool context or persisted ccht tool events', async () => {
+  const { data, snapshot } = restrictedPrices();
+  const store = storage();
+  let calls = 0;
+  const fetcher: typeof fetch = async (url, init) => {
+    if (String(url).endsWith('/models')) return models();
+    calls++;
+    if (calls === 1) return sse([
+      chunk({ tool_calls: [{ index: 0, id: 'prices', type: 'function', function: { name: 'get_prices', arguments: '{"device_ids":["test-card"]}' } }] }),
+      chunk({}, 'tool_calls'),
+    ]);
+    for (const forbidden of [99901, 99902, 99903, 99904]) assert.doesNotMatch(String(init?.body), new RegExp(String(forbidden)));
+    return sse([chunk({ content: 'The permitted observation records EUR 99905.' }), chunk({}, 'stop')]);
+  };
+  const controller = new ChatController(browserTransport({ catalogue: () => data, prices: () => snapshot,
+    createModel: factory, fetcher, storage: store }), factory, () => {});
+  await controller.connect(); await controller.send('Read permitted price evidence.', context);
+  assert.equal(controller.view.snapshot!.turns[0].status, 'completed');
+  assert.equal(calls, 2);
+  const saved = store.getItem('cccc.chat.v1')!;
+  for (const forbidden of [99901, 99902, 99903, 99904]) assert.doesNotMatch(saved, new RegExp(String(forbidden)));
+  assert.match(saved, /99905/);
+  controller.dispose();
+});
+
+test('contribution drafts use authoritative records while structured filters use the displayed overlay', async () => {
+  const displayed = structuredClone(catalogue);
+  displayed.devices[0].offers[0].amount = 4321;
+  displayed.devices[0].offers[0].price_type = 'historic';
+  const tools = createChatTools(catalogue, context, null, displayed);
+  const filtered = await invoke<{ records: { offers: { amount: number }[] }[] }>(tools, 'catalogue_filter', {});
+  assert.equal(filtered.records[0].offers[0].amount, 4321);
+  const draft = await invoke<{ yaml: string; diff: string }>(tools, 'draft_contribution', { device: catalogue.devices[0] });
+  assert.doesNotMatch(draft.yaml, /4321/);
+  assert.equal(draft.diff.includes('@@'), false);
 });

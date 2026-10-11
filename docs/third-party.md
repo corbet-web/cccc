@@ -10,6 +10,6 @@ The site serves the unmodified license and upstream dependency notices under
 `/third-party/ccht/`. The application's FSL license does not replace those terms.
 
 Other browser dependencies include Svelte/SvelteKit, AI SDK, marked and DOMPurify;
-each retains its package license. The Python CLI depends on the official MCP
-SDK, Typer, JMESPath, ruamel.yaml and jsonschema. Dependency installation does not
+each retains its package license. The TypeScript CLI and shared
+core depend on the official MCP SDK, Commander, JMESPath, YAML, Ajv, Zod and diff. Dependency installation does not
 relicense them under the application's FSL license.

@@ -5,7 +5,7 @@ import {test} from 'node:test';
 import {PriceStore, ObservationConflict, type PriceDatabase} from '../prices/store.ts';
 import {handlePriceRequest} from '../prices/handler.ts';
 import {seedFromCatalogue} from '../prices/migrate.ts';
-import {loadCatalogue} from '../scripts/catalogue.ts';
+import {loadCatalogue} from '../src/core/load.ts';
 import type {PriceObservation} from '../src/prices.ts';
 
 function fixture(): PriceObservation {
@@ -114,8 +114,8 @@ test('public reads enforce feed display, expiry and history policy without delet
   assert.equal((await store.history('card')).length, 3);
 });
 
-test('migration retains every original offer unchanged and never invents live availability', () => {
-  const data = loadCatalogue(), before = JSON.stringify(data);
+test('migration retains every original offer unchanged and never invents live availability', async () => {
+  const data = (await loadCatalogue('data')).data, before = JSON.stringify(data);
   const seed = seedFromCatalogue(data, '8331ec0');
   assert.equal(seed.observations.length, 107);
   const original = data.devices.flatMap(device => device.offers);

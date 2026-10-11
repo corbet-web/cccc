@@ -16,10 +16,10 @@ Search includes negative and uncertain statements. Structured filters require po
 
 ## CLI for people and agents
 
-Python 3.11 or newer. Install from the repository:
+Install [Deno](https://deno.com/) 2.9 or newer, then install the JSR package:
 
 ```sh
-uv tool install git+https://git.corbet.ch/corbet-web/cccc.git
+deno install -g --allow-read --allow-net --allow-env -n cccc jsr:@corbet-labs/cccc@0.3.0/cli
 cccc list --query "[?brand=='ezcap'].{id:id, model:model}"
 cccc show ezcap-401
 cccc compare ezcap-401 ezcap-406
@@ -29,13 +29,15 @@ cccc schema
 
 JSON is the default output; `--table` gives a readable table. JMESPath queries execute locally over the original device objects. `compare` returns the selected full records in argument order. Every data command accepts `--source` with a site URL, JSON URL/file, immutable snapshot URL or repository `data` directory. Remote site reads verify the manifest's SHA-256. Use a saved snapshot URL to pin a research revision. No account or API key is required for catalogue reads.
 
-The PyPI name `cccc` belongs to another project. A distribution name has not yet
-been selected; Git installation is available now.
+The package is published on JSR; no npm command or Python environment is needed.
+Deno resolves its dependencies, including libraries hosted on npm. The command
+needs read access for local catalogues, network access for published snapshots,
+and environment access for CLI settings. It has no write or subprocess permission.
 
 ```sh
-uv run cccc validate --source data
-uv run cccc show ezcap-401 --source data
-uv run cccc export --source data --format json > catalogue.json
+deno task cli validate --source data
+deno task cli show ezcap-401 --source data
+deno task cli export --source data --format json > catalogue.json
 ```
 
 ## MCP and AI skills
@@ -49,7 +51,7 @@ research. [MCP configuration and tools](docs/mcp.md).
 
 `cccc skills list` lists the bundled `cccc-query` and `cccc-contribute` skills;
 `cccc skills show NAME` prints one. The canonical instructions live in `skills/`
-and ship in the Python package for use by existing AI clients.
+and ship in the JSR package for use by existing AI clients.
 
 ## The database is Git
 
@@ -91,18 +93,19 @@ exercise real ccht Wasm and browser controls using labelled provider fixtures.
 
 ## Development
 
-Node 26+, Python 3.11+ and uv:
+Deno 2.9 or newer:
 
 ```sh
-npm ci --ignore-scripts
-uv sync
-npm run verify
-npm run dev
+deno install
+deno task verify
+deno task dev
 ```
 
-SvelteKit generates static pages. Cloudflare Workers Static Assets serves `dist`; specification pages and downloads need no application runtime. The separate price API and chat transport require their own configured integration. Development starts at `http://127.0.0.1:4173`. `npm run verify` checks Svelte/types, filter/export regression tests, Python tests and the production build. For browser checks, start `npm run preview` and point `CCCC_CDP` at an existing isolated Chromium debugging endpoint, then run `node scripts/browser-test.ts`.
+SvelteKit generates static pages. Cloudflare Workers Static Assets serves `dist`; specification pages and downloads need no application runtime. Development starts at `http://127.0.0.1:4173`. `deno task verify` checks types, Svelte, regression tests, CLI/MCP integration and the production build. For browser checks, start `deno task preview`, point `CCCC_CDP` at an existing isolated Chromium debugging endpoint, then run `deno task browser-test`.
 
-The Python CLI uses Typer, JMESPath, ruamel.yaml and jsonschema. The build reuses the existing TypeScript evidence/filter code and validates through the Python schema contract. Direct Git contributions are the editing interface. Manual release is temporary while delivery infrastructure is impaired; CI/CD configuration is outside this change.
+`src/core/` owns catalogue validation, queries, contribution drafts, price visibility and tool definitions. The website, CLI, MCP server and ccht tools reuse it. `mod.ts` exposes the browser-safe library; the `/load` export adds filesystem/HTTP loading, `/cli` runs the command and `/mcp` exposes the stdio server. Commander, the official MCP SDK, JMESPath, YAML and Ajv supply the CLI and validation machinery. ccht's existing Wasm remains a dependency; application and build code use TypeScript.
+
+Direct Git contributions are the editing interface. Prices and chat transport still need their separately configured integrations. Manual release is temporary while delivery infrastructure is impaired; CI/CD configuration is outside this change.
 
 ## License
 

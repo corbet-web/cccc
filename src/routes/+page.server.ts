@@ -1,5 +1,5 @@
-import {loadCatalogue} from '../../scripts/catalogue.ts';
+import {loadCatalogue} from '../core/load.ts';
 
-export function load() {
-  return {catalogue: loadCatalogue()};
+export async function load() {
+  return {catalogue: (await loadCatalogue('data')).data};
 }

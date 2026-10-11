@@ -1,6 +1,6 @@
 # Current name: cccc
 
-Selected 2026-10-11: Capture Card Comparison Catalogue. Bare npm `cccc` and crates.io `cccc` are occupied by unrelated projects. PyPI `cccc` and scoped npm/JSR `@corbet-labs/cccc` had no exact entries at the time of the check; absence is not a reservation.
+Selected 2026-10-11: Capture Card Comparison Catalogue. Bare npm `cccc` and crates.io `cccc` are occupied by unrelated projects. The initial PyPI JSON404 was misleading: its name is owned by JangYuSeung, and an attempted upload was rejected. No Python release was published. Authenticated JSR management verified our admin membership in `corbet-labs` and registered `@corbet-labs/cccc` on 2026-10-11. Version publication is separate from registration; public release metadata establishes the published version.
 
 The following dated screen records the former working name.
 

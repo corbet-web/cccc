@@ -1,12 +1,11 @@
-import { ToolLoopAgent, isStepCount, tool, jsonSchema, type ModelMessage } from 'ai';
+import { ToolLoopAgent, isStepCount, type ModelMessage } from 'ai';
 import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
 import type { CchtEvent, SessionConfiguration, WireEvent } from '@corbet-labs/ccht';
 import type { Dataset } from '../model.ts';
 import type { PriceSnapshot } from '../prices.ts';
-import { defaults, type State } from '../filters.ts';
 import type { ConversationFactory } from './state.ts';
 import type { ChatContext, ChatSession, ChatTransport } from './transport.ts';
-import { catalogueTools, chatInstructions } from './tools.ts';
+import { createChatTools, chatInstructions } from './tools.ts';
 
 // Official zero-priced chat-completion models, checked 2026-10-11:
 // https://docs.opencode.ai/docs/zen/#pricing . Unknown models fail closed.
@@ -31,6 +30,7 @@ function configuration(models = freeModels): SessionConfiguration {
 
 export function browserTransport(options: {
   catalogue: () => Dataset;
+  displayedCatalogue?: () => Dataset;
   prices?: () => PriceSnapshot | null;
   createModel: ConversationFactory;
   endpoint?: string;
@@ -136,23 +136,12 @@ export function browserTransport(options: {
         ]);
       } finally { replay.free(); }
       messages.push({ role: 'user', content: text });
-      const local = catalogueTools(options.catalogue(), context, options.prices?.());
-      const schema = jsonSchema<{ filters?: Partial<State>; limit?: number }>({ type: 'object', additionalProperties: false,
-        properties: { filters: { type: 'object', additionalProperties: false, properties: Object.fromEntries(Object.entries(defaults).map(([key, value]) => [key, { type: typeof value === 'boolean' ? 'boolean' : 'string' }])) }, limit: { type: 'integer', minimum: 1, maximum: 40 } } });
-      const idSchema = jsonSchema<{ id: string }>({ type: 'object', properties: { id: { type: 'string' } }, required: ['id'], additionalProperties: false });
+      const tools = createChatTools(options.catalogue(), context, options.prices?.(), options.displayedCatalogue?.());
       const agent = new ToolLoopAgent({ model: provider.chatModel(model), instructions: `${chatInstructions}\nCurrent view: ${JSON.stringify(context)}`,
         stopWhen: isStepCount(4), maxOutputTokens, maxRetries: 0,
         // The SDK forwards prepared options to streamText; suppress its raw-error logger.
         prepareCall: parameters => ({ ...parameters, onError: () => {} }),
-        tools: {
-          catalogue_search: tool({ description: 'Search the catalogue using the same exact mode/offer filters as the page.', inputSchema: schema, execute: ({ filters, limit }) => local.search(filters, limit) }),
-          catalogue_inspect: tool({ description: 'Read the full exact device record, caveats, claims and source citations.', inputSchema: idSchema, execute: ({ id }) => local.inspect(id) }),
-          catalogue_prices: tool({ description: 'Read actual observed prices and offers in native currencies, with source dates.', inputSchema: idSchema, execute: ({ id }) => local.prices(id) }),
-          catalogue_view: tool({ description: 'Read current page filters and selected devices.', inputSchema: jsonSchema<Record<string, never>>({ type: 'object', properties: {}, additionalProperties: false }), execute: () => local.view() }),
-          propose_correction: tool({ description: 'Return a reviewable correction proposal. Never writes to the catalogue.',
-            inputSchema: jsonSchema<{ id: string; correction: string; source_url: string }>({ type: 'object', properties: { id: { type: 'string' }, correction: { type: 'string', maxLength: 4000 }, source_url: { type: 'string' } }, required: ['id', 'correction', 'source_url'], additionalProperties: false }),
-            execute: ({ id, correction, source_url }) => local.propose(id, correction, source_url) }),
-        } });
+        tools });
       const controller = new AbortController();
       active.set(id, controller);
       const abort = () => controller.abort();

@@ -11,7 +11,7 @@ function fixture() {
   return {
     metadata: { title: 'Fixture', extra: { nullable: null, flags: [true, false] } },
     devices: [{
-      id: 'fixture-card', brand: 'Fixture', model: 'Card', category: 'usb_capture',
+      id: 'fixture-card', brand: 'Fixture', model: 'Card', category: 'usb_capture', research_status: 'unverified',
       notes: ['Comma, quote " and\nnewline'], custom: { preserve: [1, null, 'unknown'] },
       specs: {
         capture_summary: '4K60 advertised; format dependent',
@@ -101,14 +101,14 @@ test('invalid identities, numbers, URLs and references are rejected before exist
   const valid = fixture(); writeFileSync(inputPath, JSON.stringify(valid)); run({ inputPath, outputDir });
   const previous = readFileSync(join(outputDir, 'devices.sqlite'));
   const cases: [string, (data: ReturnType<typeof fixture>) => void, RegExp][] = [
-    ['duplicate IDs', d => { d.devices.push(structuredClone(d.devices[0])); }, /Duplicate device ID/],
-    ['blank ID', d => { d.devices[0].id = ' '; }, /nonempty trimmed ID/],
-    ['invalid source URL', d => { d.devices[0].sources[0].url = 'not-a-url'; }, /invalid URL/],
-    ['non-HTTP source', d => { d.devices[0].sources[0].url = 'file:///tmp/source'; }, /HTTP\(S\)/],
+    ['duplicate IDs', d => { d.devices.push(structuredClone(d.devices[0])); }, /Duplicate device ids/],
+    ['blank ID', d => { d.devices[0].id = ' '; }, /Invalid catalogue.*id/],
+    ['invalid source URL', d => { d.devices[0].sources[0].url = 'not-a-url'; }, /Invalid catalogue.*sources.*url/],
+    ['non-HTTP source', d => { d.devices[0].sources[0].url = 'file:///tmp/source'; }, /Invalid catalogue.*sources.*url|HTTP\(S\)/],
     ['unlinked offer', d => { d.devices[0].offers[0].url = 'https://example.org/missing'; }, /absent from device sources/],
-    ['zero price', d => { d.devices[0].offers[0].amount = 0; }, /positive number/],
-    ['negative frame rate', d => { d.devices[0].specs.capture_modes[0].fps = -1; }, /positive number/],
-    ['missing currency', d => { d.devices[0].offers[0].currency = ''; }, /needs currency/],
+    ['zero price', d => { d.devices[0].offers[0].amount = 0; }, /Invalid catalogue/],
+    ['negative frame rate', d => { d.devices[0].specs.capture_modes[0].fps = -1; }, /Invalid catalogue/],
+    ['missing currency', d => { d.devices[0].offers[0].currency = ''; }, /Invalid catalogue.*currency|needs currency/],
   ];
   for (const [name, change, expected] of cases) {
     const invalid = structuredClone(valid); change(invalid);

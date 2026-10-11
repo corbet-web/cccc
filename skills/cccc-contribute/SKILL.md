@@ -29,12 +29,13 @@ draft. `validate_contribution` checks one device YAML in memory. Neither tool
 writes files or submits changes, and invalid drafts must be corrected rather
 than silently repaired.
 
-Without MCP, use the public Python package's validation in a checkout:
+Without MCP, install the public Deno CLI from JSR and validate a checkout:
 
 ```sh
-uvx --from cccc cccc schema
-uvx --from cccc cccc show ezcap-401 --source data
-uvx --from cccc cccc validate --source data
+deno install --global --name cccc --allow-read --allow-net --allow-env jsr:@corbet-labs/cccc/cli
+cccc schema
+cccc show ezcap-401 --source data
+cccc validate --source data
 ```
 
 Use ordinary mappings/lists and quote text, dates and identifiers. Duplicate
@@ -45,7 +46,7 @@ or a final landed cost.
 
 When applying an authorized draft, compare its baseline with the current
 checkout, review the YAML diff and validate the complete `data` directory.
-Run `npm run verify` for code/filter changes. Explain changed evidence, source
+Run `deno task verify` for code/filter changes. Explain changed evidence, source
 URLs, dates, scope and checks in the contribution description; disclose checks
 that could not be run.
 

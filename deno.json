@@ -1,0 +1,45 @@
+{
+  "name": "@corbet-labs/cccc",
+  "version": "0.3.0",
+  "license": "FSL-1.1-ALv2",
+  "exports": {
+    ".": "./mod.ts",
+    "./cli": "./cli/main.ts",
+    "./mcp": "./cli/mcp.ts",
+    "./load": "./src/core/load.ts",
+    "./schema": "./schema/catalogue.schema.json"
+  },
+  "nodeModulesDir": "auto",
+  "imports": {
+    "@modelcontextprotocol/server": "npm:@modelcontextprotocol/server@^2.3.1",
+    "@modelcontextprotocol/server/": "npm:@modelcontextprotocol/server@^2.3.1/",
+    "@modelcontextprotocol/client": "npm:@modelcontextprotocol/client@^2.3.1",
+    "@modelcontextprotocol/client/": "npm:@modelcontextprotocol/client@^2.3.1/",
+    "ajv": "npm:ajv@^8.20.0",
+    "ajv/": "npm:ajv@^8.20.0/",
+    "commander": "npm:commander@^15.0.0",
+    "diff": "npm:diff@^9.0.0",
+    "jmespath": "npm:jmespath@^0.16.0",
+    "yaml": "npm:yaml@^2.9.1",
+    "zod": "npm:zod@^4.6.5",
+    "zod/": "npm:zod@^4.6.5/"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "lib": ["deno.window", "dom", "dom.iterable"],
+    "types": ["npm:@types/node@26.6.5", "npm:@types/jmespath@^0.15.2"]
+  },
+  "tasks": {
+    "cli": "deno run --allow-read --allow-net --allow-env cli/main.ts",
+    "check": "deno check mod.ts cli/main.ts && deno run -A npm:@sveltejs/kit sync && deno run -A npm:svelte-check --tsconfig ./tsconfig.json",
+    "test": "deno test -A --no-check tests/*.test.ts",
+    "build": "deno run -A scripts/build.ts && deno run -A npm:vite build",
+    "verify": "deno task check && deno task test && deno task build",
+    "dev": "deno run -A npm:vite --host 127.0.0.1 --port 4173",
+    "preview": "deno run -A npm:vite preview --host 127.0.0.1 --port 4173",
+    "browser-test": "deno run -A scripts/browser-test.ts"
+  },
+  "publish": {
+    "include": ["deno.json", "mod.ts", "README.md", "LICENSE.md", "CONTRIBUTING.md", "cli/*.ts", "src/core/", "src/model.ts", "src/filters.ts", "src/facets.ts", "src/prices.ts", "src/version.ts", "schema/", "skills/", "docs/mcp.md", "docs/data.md", "docs/prices.md"]
+  }
+}

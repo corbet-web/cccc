@@ -14,3 +14,4 @@ static/api/
 **/__pycache__/
 *.egg-info/
 pkg/
+.deno/

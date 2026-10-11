@@ -7,7 +7,7 @@ Use your existing GitLab identity to fork [corbet-web/cccc](https://gitlab.com/c
 1. Find the exact device/revision in `data/devices/`. Edit its YAML file; for a new record, copy a similar existing record and change every value that differs or is unknown. The filename must equal its unique `id`.
 2. Record URLs in `sources`, then reference those URLs from modes, offers and chipset/HDCP claims. Include observation dates and variant, OS, app or firmware conditions where known. Describe the claim in your own words rather than copying a whole vendor page.
 3. Preserve unknowns using `null` or omission. Do not invent dimensions, frame rates, prices, encoding paths or defaults. A product's independent maxima do not establish simultaneous capture. A successful observation belongs to its exact device, revision, input and recording path.
-4. Run `uv run cccc validate --source data`. For code/filter changes, run `npm run verify` as well. Explain the changed evidence in the request. If you cannot run checks, say so; the maintainer must validate before publication.
+4. Run `deno task cli validate --source data`. For code/filter changes, run `deno task verify` as well. Explain the changed evidence in the request. If you cannot run checks, say so; the maintainer must validate before publication.
 
 Use spaces, readable named fields and ordinary lists. Quote text, dates and identifiers. Do not use duplicate keys, YAML anchors/aliases, custom tags or includes. Extra research fields are preserved; required fields and known structured values follow `cccc schema`. The schema intentionally allows new descriptive fields rather than deleting useful evidence.
 

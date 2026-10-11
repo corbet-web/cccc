@@ -1,12 +1,12 @@
 # Use cccc through your AI
 
-The same Python package provides the human CLI and an MCP server. It uses the
-[official Python MCP SDK](https://py.sdk.modelcontextprotocol.io/) v2 over stdio.
+The same TypeScript package provides the Deno CLI and an MCP server. It uses the
+[official TypeScript MCP SDK](https://ts.sdk.modelcontextprotocol.io/v2/) v2 over stdio.
 An AI application with local MCP support launches the process; no API key,
 catalogue account, hosted AI provider or database service is required.
 
 ```sh
-uv tool install git+https://git.corbet.ch/corbet-web/cccc.git
+deno install --global --name cccc --allow-read --allow-net --allow-env jsr:@corbet-labs/cccc/cli
 cccc mcp
 ```
 
@@ -14,16 +14,22 @@ Or configure a client to launch it without a persistent tool installation:
 
 ```json
 {
-  "command": "uvx",
-  "args": ["--from", "git+https://git.corbet.ch/corbet-web/cccc.git", "cccc", "mcp"]
+  "command": "deno",
+  "args": ["run", "--allow-read", "--allow-net", "--allow-env", "jsr:@corbet-labs/cccc/cli", "mcp"]
 }
 ```
 
 Put that command/argument pair in your application's stdio MCP configuration.
 Configuration field names and installation locations vary by application. From
-a source checkout, use `uv run cccc mcp --source data`; for an installed package,
+a source checkout, use `deno task cli mcp --source data`; for an installed package,
 append `--source` with an absolute data-directory path, JSON file, site URL or
 immutable snapshot URL. The default source is `https://cccc.corbet.ch`.
+
+The executable uses file-read permission for local catalogues and skill assets,
+network permission for public sources and JSR assets, and environment permission
+for its command-line dependencies. It does not require write or subprocess
+permission. Published skill files are part of the JSR package; remote module
+execution reads them from that same registry rather than assuming a checkout.
 
 To read a configured price service, append
 `--prices-source https://example.org/api/v1/prices` or a saved price-snapshot
@@ -57,6 +63,9 @@ Without a configured service, it labels observations `origin: historical`,
 `availability: unknown`, `price_service_available: false` and
 `live_prices_available: false`. A missing, unreachable or invalid price source
 produces the same fallback with `price_service_error` explaining the failure.
+If a supplied catalogue already carries permitted cached observations, their
+original IDs, origin and observation dates remain intact in the fallback.
+Service availability and observation freshness remain separate.
 
 A configured source must follow the [latest-observations contract](prices.md).
 The server validates its schema version, identities, dates, URLs, currency and
@@ -68,12 +77,16 @@ include `origin: live`. Neither flag asserts freshness or purchasability. No
 universal freshness window, currency conversion or landed cost is inferred.
 The server never writes to the merchant pricing database.
 
-Feed/API observations require an explicit `source_policy`. Local snapshots and
-remote reads both exclude expired or non-public observations, require history
-permission for historical observations, and remove embedded `price_history`
-when history publication is forbidden. A successful restricted read returns
-only permitted observations; it does not revive an older restricted quote.
-Validation errors identify fields without exposing rejected private payloads.
+Feed/API observations require an explicit `source_policy`. MCP clients and
+browser chat retain tool results in durable conversation context, so their
+price tools exclude non-public observations, observations without history
+permission, and observations with any expiry, including a future one. The
+transient price UI may display a currently permitted quote with an expiry; it
+does not grant permission to retain that quote in an AI conversation. This
+projection also applies to embedded prices in device reads and contribution
+drafts. A successful restricted read returns only permitted observations; it
+does not revive an older restricted quote. Validation errors identify fields
+without exposing rejected private payloads.
 
 ## Evidence and revisions
 
@@ -116,7 +129,7 @@ location, or ask it to read the `SKILL.md` directly. The skills use the MCP
 tools when available and the same CLI as a fallback; neither depends on a
 specific model vendor or private environment.
 
-The Python package ships both skills. Read them without cloning the repository:
+The JSR package ships both skills. Read them without cloning the repository:
 
 ```sh
 cccc skills list

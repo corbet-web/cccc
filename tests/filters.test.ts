@@ -1,11 +1,11 @@
-import {loadCatalogue} from '../scripts/catalogue.ts';
+import {loadCatalogue} from '../src/core/load.ts';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {prepare,query,defaults,modeFormats,modePaths,peak, type State} from '../src/filters.ts';
 import {modeLabel,type Dataset} from '../src/model.ts';
 import {priceSummary} from '../src/render.ts';
-const data=loadCatalogue() as Dataset;
+const data=(await loadCatalogue('data')).data as Dataset;
 const entries=prepare(data.devices);
 const find=(change:Partial<State>)=>query(entries,{...defaults,...change});
 const has=(rows:ReturnType<typeof find>,id:string)=>rows.some(r=>r.entry.device.id===id);

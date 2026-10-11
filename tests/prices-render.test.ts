@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {loadCatalogue} from '../scripts/catalogue.ts';
+import {loadCatalogue} from '../src/core/load.ts';
 import {overlayPrices, type PriceObservation, type PriceSnapshot} from '../src/prices.ts';
 import {prepare} from '../src/filters.ts';
 import {offerCards, priceSummary} from '../src/render.ts';
 
-const original=loadCatalogue().devices.find(device=>device.offers.some(offer=>offer.amount!=null))!;
+const original=(await loadCatalogue('data')).data.devices.find(device=>device.offers.some(offer=>offer.amount!=null))!;
 const offer=original.offers.find(offer=>offer.amount!=null)!;
 const now=Date.parse('2026-10-11T12:00:00Z');
 function view(observation:PriceObservation){
