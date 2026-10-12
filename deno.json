@@ -52,6 +52,7 @@
     "browser-test": "deno run -A scripts/browser-test.ts",
     "netlify:prepare": "deno run --allow-read --allow-write scripts/prepare-netlify.ts",
     "netlify:deploy": "npm exec --yes --package=netlify-cli@27.12.0 -- netlify deploy --no-build --dir=dist --functions=netlify/functions",
+    "discover-offers": "deno run -A scripts/discover-offers.ts",
     "netlify:check": "deno check netlify/edge-functions/*.ts netlify/functions/*.ts"
   },
   "publish": {

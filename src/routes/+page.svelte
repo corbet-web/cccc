@@ -2,7 +2,7 @@
   import {onMount, tick} from 'svelte';
   import {categoryLabels, type Dataset, type Device} from '../model.ts';
   import ChatPanel from '../chat/ChatPanel.svelte';
-  import {fetchPrices, overlayPrices, type PriceSnapshot} from '../prices.ts';
+  import {fetchPrices, overlayPrices, PRICE_MAX_AGE_MS, type PriceSnapshot} from '../prices.ts';
   import {prepare, query, defaults, type State} from '../filters.ts';
   import {entriesFromIndex, withDevices, type CatalogueIndex, type Manifest} from '../slim.ts';
   import {groups, presets, type Control} from '../controls.ts';
@@ -11,7 +11,7 @@
 
   let {data}: {data: {summary: {records: number; sources: number; checkedAt: string}}} = $props();
   const summary = $derived(data.summary);
-  const priceMaxAge = 60 * 60 * 1000;
+  const priceMaxAge = PRICE_MAX_AGE_MS;
   let manifest = $state.raw<Manifest | null>(null);
   let index = $state.raw<CatalogueIndex | null>(null);
   let loadState = $state<'loading' | 'ready' | 'error'>('loading');

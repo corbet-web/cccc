@@ -161,3 +161,41 @@ test('history CAS merges a concurrent publication instead of losing committed ob
   assert.deepEqual(await store.history('card'), [first, middle, later]);
   assert.deepEqual(await store.latest(), [later]);
 });
+test('a refresh advances only the latest copy and leaves the permanent archive and history windows untouched', async () => {
+  const {blobs, store} = setup(), first = observation();
+  await store.append(first);
+  const archive = () => [...blobs.values.keys()].filter(key => /^(history|event|history-window-v1)\//.test(key)).sort();
+  const before = archive(), refreshed = observation({observation_id: 'refresh', observed_at: '2026-10-11T12:45:00.000Z'});
+  assert.equal(await store.refreshBatch([refreshed]), 1);
+  assert.deepEqual(await store.latest(), [refreshed]);
+  assert.deepEqual(archive(), before);
+  assert.deepEqual(await store.history('card'), [first]);
+  await store.repair();
+  assert.deepEqual(await store.latest(), [refreshed], 'repair only merges newer archive entries and never downgrades the latest copy');
+  await assert.rejects(store.refreshBatch([observation({observation_id: 'x', offer_id: 'card:unknown', observed_at: '2026-10-11T12:50:00.000Z'})]), ObservationConflict);
+  await assert.rejects(store.refreshBatch([observation({observation_id: 'y', observed_at: '2026-10-11T12:50:00.000Z', region: 'US'})]), ObservationConflict);
+  await assert.rejects(store.refreshBatch([observation({observation_id: 'z', observed_at: '2026-10-12'})]), /future/);
+  await assert.rejects(store.refreshBatch([observation({observation_id: 'r', observed_at: '2026-10-11T12:50:00.000Z', source_policy: {public_display_allowed: true, history_allowed: false, expires_at: null}})]), /permanent/);
+  await assert.rejects(new BlobPriceStore(blobs, {context: 'deploy-preview'}).refreshBatch([refreshed]), /production/);
+});
+test('the rotation cursor is stored with compare-and-set and ignores malformed state', async () => {
+  const {blobs, store} = setup();
+  assert.equal(await store.readCursor(), null);
+  const first = {schema_version: 1 as const, position: 7, updated_at: NOW};
+  assert.equal(await store.writeCursor(first), true);
+  assert.deepEqual(await store.readCursor(), first);
+  assert.equal(await store.writeCursor({...first, position: 12}), true);
+  assert.equal((await store.readCursor())!.position, 12);
+  blobs.values.set('collector-cursor-v1', {value: {schema_version: 1, position: -1, updated_at: NOW}, etag: 'bad'});
+  assert.equal(await store.readCursor(), null);
+  await assert.rejects(new BlobPriceStore(blobs, {context: undefined}).writeCursor(first), /production/);
+});
+test('cleanup after a batch of permanent quotes does not read every device window', async () => {
+  const {blobs, store} = setup();
+  await store.appendBatch(Array.from({length: 40}, (_, i) => observation({observation_id: `o${i}`, offer_id: `d${i}:shop`, device_id: `d${i}`})));
+  const gets = blobs.gets;
+  await store.purgeExpired();
+  assert.ok(blobs.gets - gets <= 4, `purge read ${blobs.gets - gets} blobs`);
+  await store.appendBatch([observation({observation_id: 'again', offer_id: 'd1:shop', device_id: 'd1', observed_at: '2026-10-11T12:30:00.000Z'})]);
+  assert.equal((await store.history('d1')).length, 2);
+});

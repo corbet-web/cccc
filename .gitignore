@@ -16,3 +16,4 @@ static/api/
 *.egg-info/
 pkg/
 .deno/
+.cache/

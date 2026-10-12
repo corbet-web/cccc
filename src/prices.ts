@@ -16,6 +16,8 @@ export interface PriceObservation {
   source_policy?: {public_display_allowed: boolean; history_allowed: boolean; expires_at: string | null};
   affiliate?: {outbound_url: string; network: string; region: string; participation_verified_at: string};
 }
+/** Live quotes are refreshed about every 12 hours and at least daily; older ones are shown as stale. */
+export const PRICE_MAX_AGE_MS = 36 * 60 * 60 * 1000;
 export interface PriceSnapshot {schema_version: 1; generated_at: string; observations: PriceObservation[]}
 export type PriceStatus = 'current' | 'stale' | 'historical' | 'unavailable' | 'unverified' | 'unknown';
 export interface PricedOffer extends Offer {

@@ -42,6 +42,19 @@ async function hash(value: string): Promise<string> {
 async function observationKey(o: PriceObservation): Promise<string> {
   return `${transient(o) ? 'transient' : 'history'}/${await hash(o.device_id)}/${await hash(o.observation_id)}`;
 }
+/** Run independent storage operations with bounded concurrency; the first failure rejects after in-flight work settles. */
+async function each<T>(items: readonly T[], limit: number, run: (item: T) => Promise<void>): Promise<void> {
+  let next = 0, failure: unknown;
+  await Promise.all(Array.from({length: Math.min(limit, items.length)}, async () => {
+    while (next < items.length && failure === undefined) {
+      try {await run(items[next++]);} catch (error) {failure ??= error ?? new Error('Storage operation failed');}
+    }
+  }));
+  if (failure !== undefined) throw failure;
+}
+export interface CollectorCursor {schema_version: 1; position: number; updated_at: string}
+const CURSOR = 'collector-cursor-v1';
+const CONCURRENCY = 8;
 function readProjection(value: unknown): Projection {
   if (!value || typeof value !== 'object' || !('schema_version' in value) || value.schema_version !== 1 || !('entries' in value) || !Array.isArray(value.entries)) throw new Error('Invalid price projection');
   const seen = new Set<string>();
@@ -67,7 +80,8 @@ export class BlobPriceStore implements PriceRepository {
   async appendBatch(observations: PriceObservation[]): Promise<number> {
     this.writer();
     let created = 0;
-    for (const observation of observations) {
+    // Independent keys are written concurrently; a batch repeating one offer still resolves through the create-only keys.
+    await each(observations, CONCURRENCY, async observation => {
       validateObservation(observation);
       const json = observationJSON(observation);
       if (new TextEncoder().encode(json).length > 65536 || Date.parse(observation.observed_at) > this.time()) throw new Error('Invalid observation size or future date');
@@ -86,12 +100,39 @@ export class BlobPriceStore implements PriceRepository {
           if (!existing || observationJSON(existing.value as PriceObservation) !== json) throw new ObservationConflict('An observation ID cannot be reused for changed evidence');
         }
       }
-    }
+    });
     // A failed projection publication leaves observations repairable; retries still publish.
     await this.publish(observations);
     await this.publishHistories(observations);
     await this.purgeExpired();
     return created;
+  }
+  /**
+   * Advance only the latest copy of quotes whose evidence is unchanged since their archived observation, so a daily
+   * refresh does not grow permanent history. The refreshed observation ID is deliberately not archived (an archived
+   * observation for the same evidence exists); `repair()` merges and never downgrades it. Restricted quotes use `append`.
+   */
+  async refreshBatch(observations: PriceObservation[]): Promise<number> {
+    this.writer();
+    const current = await this.blobs.get(PROJECTION), known = new Map((current ? readProjection(current.value).entries : []).map(entry => [entry.offer_id, entry]));
+    for (const observation of observations) {
+      validateObservation(observation);
+      const old = known.get(observation.offer_id)?.observation;
+      if (!old || offerIdentity(old) !== offerIdentity(observation)) throw new ObservationConflict('A refresh needs an existing latest observation of the same listing');
+      if (transient(observation) || Date.parse(observation.observed_at) > this.time()) throw new Error('Only permanent, non-future quotes can be refreshed');
+    }
+    await this.publish(observations);
+    return observations.length;
+  }
+  async readCursor(): Promise<CollectorCursor | null> {
+    const stored = await this.blobs.get(CURSOR), value = stored?.value as Partial<CollectorCursor> | undefined;
+    return value && value.schema_version === 1 && Number.isSafeInteger(value.position) && value.position! >= 0 && typeof value.updated_at === 'string' ? value as CollectorCursor : null;
+  }
+  /** Losing a compare-and-set race only repeats a window; an overlapping run cannot corrupt the rotation. */
+  async writeCursor(cursor: CollectorCursor): Promise<boolean> {
+    this.writer();
+    const current = await this.blobs.get(CURSOR);
+    return await this.blobs.put(CURSOR, cursor, current ? {onlyIfMatch: current.etag} : {onlyIfNew: true});
   }
   private async publish(observations: PriceObservation[]): Promise<void> {
     for (let attempt = 0; attempt < 6; attempt++) {
@@ -119,7 +160,7 @@ export class BlobPriceStore implements PriceRepository {
     return cached ? readHistory(cached.value, deviceId).observations.filter(o => publicObservation(o, this.time(), true)) : [];
   }
   private async publishHistories(observations: PriceObservation[], devices: string[] = []): Promise<void> {
-    for (const deviceId of new Set([...devices, ...observations.map(o => o.device_id)])) {
+    await each([...new Set([...devices, ...observations.map(o => o.device_id)])], CONCURRENCY, async deviceId => {
       const key = `history-window-v1/${await hash(deviceId)}`;
       let published = false;
       for (let attempt = 0; attempt < 6; attempt++) {
@@ -131,7 +172,7 @@ export class BlobPriceStore implements PriceRepository {
         if (await this.blobs.put(key, next, current ? {onlyIfMatch: current.etag} : {onlyIfNew: true})) {published = true; break;}
       }
       if (!published) throw new Error('Price history publication conflicted; retry or repair required');
-    }
+    });
   }
   async purgeExpired(): Promise<number> {
     this.writer();
@@ -142,11 +183,15 @@ export class BlobPriceStore implements PriceRepository {
       validateObservation(stored.value);
       quotes.push({key, observation: stored.value});
     }
+    // Only devices whose cached window can contain a restricted or already redacted quote are rewritten;
+    // an all-permanent catalogue costs no per-device reads here.
+    const before = await this.blobs.get(PROJECTION), restricted = new Set((before ? readProjection(before.value).entries : [])
+      .filter(entry => !entry.observation || entry.observation.source_policy?.expires_at != null || entry.observation.source_policy?.history_allowed === false).map(entry => entry.device_id));
     // An expired orphan must advance the watermark before deletion, even if a prior
     // invocation persisted its quote but died before publishing the latest copy.
     await this.publish(quotes.map(quote => quote.observation));
     const current = await this.blobs.get(PROJECTION), latest = new Map(current ? readProjection(current.value).entries.map(entry => [entry.offer_id, entry]) : []);
-    await this.publishHistories(quotes.map(quote => quote.observation), [...latest.values()].map(entry => entry.device_id));
+    await this.publishHistories(quotes.map(quote => quote.observation), [...restricted, ...[...latest.values()].filter(entry => !entry.observation).map(entry => entry.device_id)]);
     let removed = 0;
     for (const {key, observation: o} of quotes) {
       const newest = latest.get(o.offer_id);

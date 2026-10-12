@@ -108,21 +108,94 @@ after the read completes, so a quote expiring during I/O is suppressed.
 `PRICE_COLLECTION_ENABLED=true`; preview and disabled calls perform no reads,
 writes or merchant requests. `CONTEXT` is a build variable and is not relied on
 at Functions runtime. The shared 25-second deadline covers HTTP and
-storage calls; individual merchant GETs have six-second deadlines and a 2 MiB
+storage calls; individual merchant GETs have five-second deadlines and a 2 MiB
 body limit. Source failures are isolated and never manufacture an unavailable
 price. The stored observation time is the actual successful collection time.
 
-The initial allowlist in `prices/sources.ts` contains three public HTML sources:
-ACASIS AC-2584 product/variant `8166263423205`/`43794572345573`, AVerMedia US GC575
-product/variant `8847796044068`/`47369084469540`, and Zowietek ZowieBox Pro SKU
-`30721-110`. Parsing checks SKU, canonical product URL, selected variant/product
-attributes where applicable, native USD price and explicit stock together.
-No merchant script executes, and no `.js`, `/cart.js`, authenticated or licensed
-feed is fetched. Literal line breaks in quoted product descriptions are escaped
-for JSON parsing; malformed numeric prices, unknown currencies, unsupported
-stock states and ambiguous offers still fail closed. A merchant's
-`priceValidUntil` stays separate from collection freshness and source expiry.
-US is an AVerMedia storefront market; delivery and shipping fees remain unknown.
+## Merchant sources
+
+Sources are reviewed data in `prices/sources.yaml`, one entry per device, seller listing and variant. `prices/sources.json`
+is its bundled copy for the scheduled function (esbuild cannot read YAML); `deno task discover-offers` rewrites both and a
+test fails if they differ. `validateSourceFile` in `prices/sources.ts` checks everything on load: exact keys, unique IDs
+and listings, https URLs without credentials, method-specific identity, ISO 4217 currency, ISO 3166 region, date and
+evidence. A bad file fails the build and the function, never a half-loaded list.
+
+| Field | Meaning |
+|---|---|
+| `id`, `device_id` | Stable source identity (it becomes the offer ID, so it never changes) and the catalogue device |
+| `seller`, `url` | Merchant label and the exact listing URL the collector fetches (no redirects accepted) |
+| `method` | `json-ld`: SKU pinned in schema.org Product markup. `shopify`: product and variant ID pinned, price and currency read from the page's JSON-LD offer for that variant. `woocommerce`: public Store API for one product ID |
+| `sku`, `product_id`, `variant_id` | Identity the collector re-verifies on every fetch; a mismatch fails the source, never a guess |
+| `currency` | Native storefront currency; the collector fails if the merchant returns another |
+| `region`, `region_basis` | Storefront country, only from explicit evidence (country subdomain or path locale, or a country-code domain quoting that country's currency). Global stores carry none |
+| `discovered_at`, `evidence` | When and why the listing was accepted as exactly this device and variant |
+
+Live observations carry `region` from the source, so the browser's country filter (`offersForCountry`) keeps a global
+store visible everywhere and hides a country storefront elsewhere. Region is a storefront market, not a shipping
+claim: shipping stays "Destination eligibility and fees unverified". Observations keep the merchant's stock claim; a
+page without a stated availability is stored as `unknown`, a pre-order or back-order state fails closed.
+
+The three original entries (ACASIS AC-2584, AVerMedia US GC575, Zowietek ZowieBox Pro) keep their IDs and strict HTML
+checks. Parsing never executes merchant scripts. The collector fetches only the listing page (or the Store API product),
+never Shopify `.js`/`.json` or `/cart.js`; those are read by discovery alone, because product JSON has no currency.
+
+## Discovery
+
+`deno task discover-offers [--device=id,..] [--brand=name] [--limit=N] [--dry-run] [--show] [--no-cache]` examines each
+device's own candidate URLs (`manufacturer_url`, `sources[]` of manufacturer/seller kind, `offers[].url`) and writes
+accepted listings to `prices/sources.yaml` plus every refusal with its reason to `prices/discovery-skips.jsonl`
+(full runs only). Existing entries are never removed by a failed discovery; a listing already present keeps its entry.
+
+A listing is accepted only when all of this holds:
+
+| Check | Rule |
+|---|---|
+| Brand | Brand named in the product brand or name, or the page is the brand's own site |
+| Model | All distinctive model codes (mixed letter/digit tokens such as `GC575`) appear in the product name, SKU or MPN; a model without a code must be the whole title, up to a separator |
+| Uniqueness | No other catalogue device of the brand matches as well or more specifically (`GC573` vs `GC573 Plus`); duplicate models are ambiguous |
+| Condition | Bundles, kits, used or refurbished goods are rejected unless the model names them |
+| Offer | One exact Offer with a native decimal price and one currency; JSON-LD, Shopify product JSON (exact variant, by SKU equal to the model code, or the only variant) or WooCommerce Store API (simple products, unique slug) |
+| Collector | The production parser must accept the resulting source on the live page (for Shopify, on the `?variant=` page, with a price equal to the product JSON) |
+
+Politeness: `robots.txt` per origin and redirect hop (a server error blocks the origin, a missing file allows it), at most
+one request per second per host, 15 s timeouts, 2 MiB limit, `cccc-price-collector/1.0 (+https://cccc.corbet.ch)`, and a
+response cache in the gitignored `.cache/discover-offers/`. Marketplaces and comparison sites (Amazon, eBay,
+AliExpress, Geizhals, Idealo and similar) and web archives are never fetched; affiliate or API access comes later.
+
+## Batching and limits
+
+The hourly function takes a window of the source list, ordered so each host is spread evenly through it, from a cursor in
+Blobs (`collector-cursor-v1`, compare-and-set). The window is `max(3, ceil(N/12))` sources, so every source is nominally
+refreshed twice a day and at least daily when a run fails. Concurrency is 8 globally and 1 per host with a 1 s gap, and
+every host's `robots.txt` is fetched once per run. No source starts after 14 s; in-flight requests end within their
+5 s deadlines, then writes run inside the shared 25 s deadline (the platform limit is 30 s). The cursor advances only
+over sources actually attempted, so a slow run shortens its window instead of skipping sources. Failed sources count as
+attempted and are only reported; they never become `unavailable` records.
+
+Storage cost is bounded: an unchanged quote only advances the latest copy (`refreshBatch`), while a changed price,
+availability or variant, a first sighting and a weekly per-source heartbeat are archived as permanent history. Storage
+writes run with concurrency 8, and cleanup rewrites only device windows that can contain restricted quotes, so it does not
+read one blob per device. Browser freshness is 36 hours (`PRICE_MAX_AGE_MS`).
+
+| Budget (Netlify Legacy Free) | Estimate for the 458 committed sources on 30 hosts |
+|---|---|
+| Scheduled invocations | 24 a day, about 745 a month, against 125,000 |
+| Function time | At most 30 s each; 14 s dispatch plus in-flight 5 s requests plus writes. 745 x 30 s x 1 GB is at most 6.2 GB-hours a month against 100 |
+| Window | `ceil(458 / 12)` = 39 sources, so at most 39 pages, 30 `robots.txt` files and a few Blob operations per run; every source is refreshed about every 12 hours |
+| Capacity | 8 workers x 14 s at about 1.2 s a request is roughly 90 sources a run, enough for a daily refresh of about 2,000 sources or twice a day for about 1,000; beyond that the cycle lengthens, never the run |
+| Blob operations | Unchanged run: 2 projection reads, 1 write and the cursor. A changed or heartbeat source adds 4 to 5 (event, identity, history, device window). Roughly 65 archived observations a day |
+| Payload | One observation is about 1.4 KB, so the single latest-prices blob and `/api/v1/prices` response are about 0.65 MB for 458 sources (about 4 MB at 3,000) and are cached for 60 s at the edge |
+
+Edge-function reads of the latest blob are billed separately from the 125,000 function invocations. If the list ever
+outgrows the daily capacity, raise concurrency first, then split the list across two schedules; do not shorten the
+1 s per-host gap.
+
+## Affiliate slot, inactive
+
+`merchants.<host>.affiliate` in `prices/sources.yaml` holds `enabled`, `network`, `template` (https, with `{url}` or
+`{url_encoded}`), `region` and `participation_verified_at`. All are disabled. Once enabled and complete, the collector
+adds the existing `affiliate` observation field; evidence and merchant URLs stay separate and no link is shown without the
+existing disclosure rules. Programme access then needs only this configuration.
 
 Blobs stores each observation under a unique create-only key and rejects ID or
 offer-identity reuse. Permanent history contains only non-expiring observations
