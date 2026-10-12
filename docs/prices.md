@@ -177,18 +177,34 @@ availability or variant, a first sighting and a weekly per-source heartbeat are 
 writes run with concurrency 8, and cleanup rewrites only device windows that can contain restricted quotes, so it does not
 read one blob per device. Browser freshness is 36 hours (`PRICE_MAX_AGE_MS`).
 
-| Budget (Netlify Legacy Free) | Estimate for the 458 committed sources on 30 hosts |
+| Budget (Netlify Legacy Free) | Estimate for the 443 committed sources on 29 hosts |
 |---|---|
 | Scheduled invocations | 24 a day, about 745 a month, against 125,000 |
 | Function time | At most 30 s each; 14 s dispatch plus in-flight 5 s requests plus writes. 745 x 30 s x 1 GB is at most 6.2 GB-hours a month against 100 |
-| Window | `ceil(458 / 12)` = 39 sources, so at most 39 pages, 30 `robots.txt` files and a few Blob operations per run; every source is refreshed about every 12 hours |
+| Window | `ceil(443 / 12)` = 37 sources, so at most 37 pages, 29 `robots.txt` files and a few Blob operations per run; every source is refreshed about every 12 hours |
 | Capacity | 8 workers x 14 s at about 1.2 s a request is roughly 90 sources a run, enough for a daily refresh of about 2,000 sources or twice a day for about 1,000; beyond that the cycle lengthens, never the run |
 | Blob operations | Unchanged run: 2 projection reads, 1 write and the cursor. A changed or heartbeat source adds 4 to 5 (event, identity, history, device window). Roughly 65 archived observations a day |
-| Payload | One observation is about 1.4 KB, so the single latest-prices blob and `/api/v1/prices` response are about 0.65 MB for 458 sources (about 4 MB at 3,000) and are cached for 60 s at the edge |
+| Payload | One observation is about 1.4 KB, so the single latest-prices blob and `/api/v1/prices` response are about 0.6 MB for 443 sources (about 4 MB at 3,000) and are cached for 60 s at the edge |
 
 Edge-function reads of the latest blob are billed separately from the 125,000 function invocations. If the list ever
 outgrows the daily capacity, raise concurrency first, then split the list across two schedules; do not shorten the
 1 s per-host gap.
+
+### Coverage of the first full run, 2026-10-12
+
+2,949 devices examined over about 3,800 requests; 443 sources on 441 devices (15%) across 29 hosts and 29 of 101 brands.
+Most manufacturer pages state no price in machine-readable markup, so the rest stay historical research.
+
+| Cut | Result |
+|---|---|
+| Brands | J-Tech Digital 113, StarTech.com 69, BZBGEAR 66, IOGEAR 60, DDMALL 35, j5create 24, ACASIS 21, Teradek 11, Velocap 7, Avedio Links 6, Elgato 4, SIIG 4, 17 further brands 1 to 2 each |
+| Currency | USD 414, EUR 10, PLN 8, CHF 6, INR 2, AUD, EGP and GBP 1 each |
+| Region | Unscoped global stores 364, US 67, PL 8, IN, NL, AU and GB 1 each |
+| Method | `json-ld` 286, `shopify` 155, `woocommerce` 2 |
+| Skips | `prices/discovery-skips.jsonl`: no product markup 2,021 attempts, excluded host (marketplaces, comparison sites, archives, large retailers) 758, not a product page 312, model not evidenced 137, HTTP errors, robots.txt refusals 55, collector refusal 51, ambiguous model or variant 34 |
+
+Discovery runs from one network vantage. A store that localises currency by visitor location is detected at
+collection time: the currency check fails closed and the failure is reported, never stored.
 
 ## Affiliate slot, inactive
 

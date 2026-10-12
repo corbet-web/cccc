@@ -154,7 +154,7 @@ test('WooCommerce Store API products are used only when unique, simple and verif
 test('sources get stable, collision-free IDs and candidate URLs exclude marketplaces and comparison sites', () => {
   assert.equal(sourceId('acme-xc200', 'https://www.Acme-Shop.de/p'), 'acme-xc200.acme-shop-de');
   assert.equal(sourceId('acme-xc200', 'https://www.Acme-Shop.de/p', '4711'), 'acme-xc200.acme-shop-de.4711');
-  for (const host of ['www.amazon.com', 'amazon.de', 'www.ebay.co.uk', 'de.aliexpress.com', 'geizhals.eu', 'www.idealo.de', 'web.archive.org', 'pricerunner.com', 'www.newegg.com']) assert.equal(forbiddenHost(host), true, host);
+  for (const host of ['www.amazon.com', 'amazon.de', 'www.ebay.co.uk', 'de.aliexpress.com', 'geizhals.eu', 'www.idealo.de', 'web.archive.org', 'pricerunner.com', 'www.newegg.com', 'www.bhphotovideo.com', 'www.adorama.com', 'www.galaxus.ch']) assert.equal(forbiddenHost(host), true, host);
   for (const host of ['www.startech.com', 'shop.acme.example', 'notamazon.example.org', 'amazonia.example']) assert.equal(forbiddenHost(host), false, host);
   const {urls, skips} = candidateURLs({id: 'x', brand: 'Acme', model: 'X1', manufacturer_url: 'https://www.acme.example/x1#specs',
     sources: [{kind: 'manufacturer', url: 'https://www.acme.example/x1'}, {kind: 'seller', url: 'https://www.amazon.com/dp/1'}, {kind: 'manual', url: 'https://www.acme.example/manual'}, {kind: 'seller', url: 'https://shop.example.org/manual.pdf'}],

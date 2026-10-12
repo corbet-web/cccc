@@ -4,8 +4,8 @@ import {HostScheduler} from './batch.ts';
 import {COLLECTOR_AGENT, robotsAllows} from './collect.ts';
 
 export const CRAWL_AGENT = COLLECTOR_AGENT;
-/** Marketplaces and price-comparison sites forbid automated collection (affiliate or API access comes later); archives and social sites hold no live offers. */
-const FORBIDDEN_HOSTS = /(?:^|\.)(?:amazon\.[a-z.]+|amzn\.[a-z]+|ebay\.[a-z.]+|aliexpress\.[a-z.]+|alibaba\.[a-z.]+|1688\.com|taobao\.com|tmall\.com|walmart\.com|etsy\.com|temu\.com|dhgate\.com|made-in-china\.com|mercari\.[a-z.]+|rakuten\.[a-z.]+|newegg\.[a-z.]+|geizhals\.[a-z.]+|idealo\.[a-z.]+|skinflint\.[a-z.]+|pricerunner\.[a-z.]+|pricespy\.[a-z.]+|prisjakt\.[a-z.]+|kakaku\.com|kelkoo\.[a-z.]+|shopzilla\.com|camelcamelcamel\.com|keepa\.com|web\.archive\.org|archive\.org|archive\.ph|google\.[a-z.]+|youtube\.com|facebook\.com|reddit\.com)$/i;
+/** Marketplaces, price-comparison sites and large retail chains forbid automated collection in their terms (affiliate or API access comes later); archives and social sites hold no live offers. */
+const FORBIDDEN_HOSTS = /(?:^|\.)(?:amazon\.[a-z.]+|amzn\.[a-z]+|ebay\.[a-z.]+|aliexpress\.[a-z.]+|alibaba\.[a-z.]+|1688\.com|taobao\.com|tmall\.com|walmart\.com|etsy\.com|temu\.com|dhgate\.com|made-in-china\.com|mercari\.[a-z.]+|rakuten\.[a-z.]+|newegg\.[a-z.]+|bhphotovideo\.com|adorama\.com|bestbuy\.[a-z.]+|target\.com|costco\.[a-z.]+|microcenter\.com|mediamarkt\.[a-z.]+|saturn\.[a-z.]+|galaxus\.[a-z.]+|digitec\.ch|conrad\.[a-z.]+|alternate\.[a-z.]+|cyberport\.[a-z.]+|notebooksbilliger\.de|currys\.co\.uk|argos\.co\.uk|bol\.com|coolblue\.[a-z.]+|fnac\.[a-z.]+|jbhifi\.com\.au|geizhals\.[a-z.]+|idealo\.[a-z.]+|skinflint\.[a-z.]+|pricerunner\.[a-z.]+|pricespy\.[a-z.]+|prisjakt\.[a-z.]+|kakaku\.com|kelkoo\.[a-z.]+|shopzilla\.com|camelcamelcamel\.com|keepa\.com|web\.archive\.org|archive\.org|archive\.ph|google\.[a-z.]+|youtube\.com|facebook\.com|reddit\.com)$/i;
 export function forbiddenHost(host: string): boolean {return FORBIDDEN_HOSTS.test(host);}
 
 /** A reason the crawler declined or could not use a URL; recorded in the skip log, never fatal. */
