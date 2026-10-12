@@ -10,6 +10,7 @@
   import type { ChatContext } from './transport.ts';
   import { ChatController, chatMessages, configurationStep, type ChatView } from './state.ts';
   import { markdown } from './markdown.ts';
+  import { completeConnect, pendingCallback } from './byok.ts';
 
   let { catalogue, context, endpoint, prices = null, displayedCatalogue = catalogue }: { catalogue: Dataset; context: ChatContext; endpoint?: string; prices?: PriceSnapshot | null; displayedCatalogue?: Dataset } = $props();
   let open = $state(false);
@@ -18,24 +19,34 @@
   let controller: ChatController | null = null;
   let starting = false;
   let disposed = false;
-  let view = $state<ChatView>({ host: null, sessionId: null, snapshot: null, configuration: { options: [], modes: null }, busy: false, loading: true, error: '' });
+  let view = $state<ChatView>({ host: null, sessionId: null, snapshot: null, configuration: { options: [], modes: null }, busy: false, loading: true, error: '', errorCode: '' });
   const messages = $derived(view.snapshot ? chatMessages(view.snapshot) : []);
-  const step = $derived(configurationStep(view.configuration, view.busy || view.loading));
+  const step = $derived(configurationStep(view.configuration, view.busy || view.loading, view.host));
 
-  onMount(() => () => { disposed = true; controller?.dispose(); });
+  const sessionStore = () => { try { return sessionStorage; } catch { return undefined; } };
+  onMount(() => {
+    // Returning from OpenRouter sign-in: reopen the chat and finish the key exchange.
+    if (pendingCallback(location.search, sessionStore())) void start();
+    return () => { disposed = true; controller?.dispose(); };
+  });
   async function start() {
     open = true;
     if (controller || starting) return;
     starting = true;
-    view = { ...view, loading: true, error: '' };
+    view = { ...view, loading: true, error: '', errorCode: '' };
+    let signInError = '';
     try {
       const {browserTransport} = await import('./browser.ts');
       if (disposed) return;
       const createModel = (id: string) => createConversation(id, { wasm: wasmUrl });
       let storage: Storage | undefined;
       try { storage = localStorage; } catch { /* Tab-only history when browser storage is disabled. */ }
-      controller = new ChatController(browserTransport({ catalogue: () => catalogue, displayedCatalogue: () => displayedCatalogue, prices: () => prices, createModel, endpoint, storage }), createModel, next => { view = next; });
+      const session = sessionStore();
+      try { await completeConnect({ page: location, replace: url => history.replaceState(null, '', url), fetcher: fetch, local: storage, session }); }
+      catch (error) { signInError = error instanceof Error ? error.message : 'OpenRouter sign-in failed.'; }
+      controller = new ChatController(browserTransport({ catalogue: () => catalogue, displayedCatalogue: () => displayedCatalogue, prices: () => prices, createModel, endpoint, storage, session }), createModel, next => { view = next; });
       await controller.connect();
+      if (signInError) view = { ...view, error: signInError };
     } catch (error) {
       if (!disposed) view = { ...view, loading: false, error: error instanceof Error ? error.message : 'Chat could not initialize.' };
     } finally {starting = false;}
@@ -58,8 +69,8 @@
 <div class="catalogue-chat">
   <Dock side="right" title="Chat" {open} onOpen={() => void start()} onClose={() => { open = false; }}
     tabLabel="Chat" tabSummary="catalogue" panelId="catalogue-chat-panel">
-    <ChatDock kicker="cccc" title="OpenCode Free" composerId="catalogue-chat-input" composerLabel="Your question"
-      composerPlaceholder="Compare devices, modes, prices or evidence…" sendLabel="Send" welcomeTitle="OpenCode Free"
+    <ChatDock kicker="cccc" title="Catalogue chat" composerId="catalogue-chat-input" composerLabel="Your question"
+      composerPlaceholder="Compare devices, modes, prices or evidence…" sendLabel="Send" welcomeTitle="Catalogue chat"
       welcomeBody="What do you need to capture?" newConversationLabel="New"
       welcomeExample="Which devices support 4K60 capture on Linux?" {messages} bind:draft
       history={view.host?.history ?? []} activeHistoryId={view.sessionId} showHistoryPicker={(view.host?.history.length ?? 0) > 0}
@@ -71,30 +82,40 @@
       {/snippet}
       {#snippet statusNote()}
         {#if view.loading || !view.host?.ready || view.host?.message}
-          <p class="chat-status">{view.loading ? 'Connecting…' : view.host?.message ?? 'OpenCode Free'}</p>
+          <p class="chat-status">{view.loading ? 'Connecting…' : view.host?.message || 'Chat is unavailable.'}</p>
         {/if}
         <p class="chat-context">{context.selected_device_ids.length ? `${context.selected_device_ids.length} selected` : `${context.visible_device_ids.length} visible`} · catalogue {context.catalogue_checked_at || 'date unknown'}</p>
-        {#if view.host?.ready}<p class="chat-context">Questions and selected catalogue data are sent to OpenCode.</p>{/if}
+        {#if view.host?.ready}<p class="chat-context">Questions and selected catalogue data are sent to {view.host.backend === 'openrouter' ? 'OpenRouter with your account' : 'free Groq and OpenRouter models'}.</p>{/if}
         {#if view.error}<p class="chat-error" role="alert">{view.error}</p>{/if}
         {#if !view.host?.ready && !view.loading}
           <button type="button" class="chat-secondary" onclick={() => void (controller ? controller.connect() : start())}>Check connection</button>
         {/if}
+        {#if !view.host?.connected && !view.loading && !view.busy && (view.errorCode === 'free_capacity_exhausted' || (view.host && !view.host.ready))}
+          <button type="button" class="chat-secondary" onclick={() => void controller?.signIn()}>Connect OpenRouter</button>
+        {/if}
         {#if settings}
           <div inert={view.loading || view.busy}>
           <StepConfig steps={[step]} refreshing={view.loading || view.busy}
-            onSelectBackend={() => {}}
+            onSelectBackend={(_, value) => void controller?.backend(value === 'openrouter' ? 'openrouter' : 'free')}
             onSelectModel={(_, value) => void controller?.configure('model', value)}
             onSelectOption={(_, option, value) => void controller?.configure(option.id, value)}
             onRefresh={() => void controller?.refresh()} />
           </div>
+          {#if view.host?.connected}
+            <button type="button" class="chat-secondary" onclick={() => void controller?.signOut()}>Disconnect OpenRouter</button>
+          {:else}
+            <button type="button" class="chat-secondary" onclick={() => void controller?.signIn()}>Connect OpenRouter</button>
+            <p class="chat-context">Use your own free OpenRouter account when shared capacity runs out. The key stays in this browser.</p>
+          {/if}
           <p class="chat-context">Tools only read this catalogue. Corrections produce proposals for review.</p>
         {/if}
       {/snippet}
       {#snippet messageBody(message)}
         {#if message.role === 'assistant'}
           <div class="chat-markdown">{@html markdown(message.content)}</div>
-          {@const usage = (message.activity?.updates.session_info_update as { _meta?: { 'cccc/token_usage'?: { totalTokens?: number } } } | undefined)?._meta?.['cccc/token_usage']}
-          {#if typeof usage?.totalTokens === 'number'}<small class="chat-context">{usage.totalTokens.toLocaleString()} tokens this response</small>{/if}
+          {@const info = (message.activity?.updates.session_info_update as { _meta?: { 'cccc/token_usage'?: { totalTokens?: number }; 'cccc/served'?: unknown } } | undefined)?._meta}
+          {@const served = Array.isArray(info?.['cccc/served']) ? info['cccc/served'].filter(item => typeof item === 'string').join(', ') : ''}
+          {#if served || typeof info?.['cccc/token_usage']?.totalTokens === 'number'}<small class="chat-context">{[served && `via ${served}`, typeof info?.['cccc/token_usage']?.totalTokens === 'number' && `${info['cccc/token_usage'].totalTokens.toLocaleString()} tokens`].filter(Boolean).join(' · ')}</small>{/if}
         {:else}<p class="chat-user-text">{message.content}</p>{/if}
       {/snippet}
     </ChatDock>

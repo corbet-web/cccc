@@ -1,7 +1,7 @@
 import type { Conversation, ConversationSnapshot, SessionConfiguration, SessionConfigOption } from '@corbet-labs/ccht';
 import type { ChatDockMessage } from '@corbet-labs/ccht/components/ChatDock.svelte';
 import type { StepData } from '@corbet-labs/ccht/components/StepConfig.svelte';
-import type { ChatContext, ChatHost, ChatSession, ChatTransport } from './transport.ts';
+import type { ChatBackend, ChatContext, ChatHost, ChatSession, ChatTransport } from './transport.ts';
 
 export function chatMessages(snapshot: ConversationSnapshot): ChatDockMessage[] {
   return snapshot.turns.flatMap(turn => [
@@ -11,7 +11,7 @@ export function chatMessages(snapshot: ConversationSnapshot): ChatDockMessage[] 
   ]);
 }
 
-export function configurationStep(configuration: SessionConfiguration, busy: boolean): StepData {
+export function configurationStep(configuration: SessionConfiguration, busy: boolean, host: ChatHost | null = null): StepData {
   const model = configuration.options.find(option => option.category === 'model' || option.id === 'model');
   const choices = model?.type === 'select' ? model.options.flatMap(item => 'options' in item ? item.options : [item]) : [];
   const extraOptions: SessionConfigOption[] = configuration.options.filter(option => option !== model);
@@ -22,8 +22,9 @@ export function configurationStep(configuration: SessionConfiguration, busy: boo
       options: configuration.modes.availableModes.map(mode => ({ value: mode.id, name: mode.name, description: mode.description })) });
   }
   return {
-    id: 'catalogue', label: 'Catalogue', backendValue: 'opencode-free',
-    backendOptions: [{ value: 'opencode-free', name: 'OpenCode Free' }], backendPlaceholder: 'Choose assistant',
+    id: 'catalogue', label: 'Catalogue', backendValue: host?.backend ?? 'free',
+    backendOptions: [{ value: 'free', name: 'Shared free models' },
+      ...(host?.connected ? [{ value: 'openrouter', name: 'My OpenRouter account' }] : [])], backendPlaceholder: 'Choose source',
     accountConnected: true, accountBusy: busy, modelValue: model?.type === 'select' ? model.currentValue : '',
     modelOptions: choices, refreshable: true, extraOptions, extraValues: {},
   };
@@ -37,6 +38,8 @@ export interface ChatView {
   busy: boolean;
   loading: boolean;
   error: string;
+  /** Code of the last provider or relay error, so the page can offer a matching action. */
+  errorCode: string;
 }
 export type ConversationFactory = (id: string) => Promise<Conversation>;
 
@@ -49,7 +52,7 @@ export class ChatController {
   #disposed = false;
   #notify: (view: ChatView) => void;
   view: ChatView = { host: null, sessionId: null, snapshot: null,
-    configuration: { options: [], modes: null }, busy: false, loading: false, error: '' };
+    configuration: { options: [], modes: null }, busy: false, loading: false, error: '', errorCode: '' };
 
   constructor(transport: ChatTransport, createModel: ConversationFactory, notify: (view: ChatView) => void) {
     this.#transport = transport;
@@ -60,7 +63,7 @@ export class ChatController {
     this.view = { ...this.view, ...change };
     if (!this.#disposed) this.#notify(this.view);
   }
-  #error(error: unknown) { this.#publish({ error: error instanceof Error ? error.message : 'Chat request failed.' }); }
+  #error(error: unknown) { this.#publish({ error: error instanceof Error ? error.message : 'Chat request failed.', errorCode: '' }); }
   async #replace(session: ChatSession) {
     const next = await this.#createModel(session.id);
     try { for (const event of session.events) next.applyEvent(event); }
@@ -71,10 +74,9 @@ export class ChatController {
   }
   async connect() {
     if (this.view.loading || this.view.busy) return;
-    this.#publish({ loading: true, error: '' });
+    this.#publish({ loading: true, error: '', errorCode: '' });
     try {
       const host = await this.#transport.status();
-      if (host.backend !== 'opencode-free') throw new Error('Only OpenCode Free is supported.');
       this.#publish({ host });
       if (!this.view.sessionId) await this.#replace(await this.#transport.create());
     } catch (error) { this.#error(error); }
@@ -82,7 +84,7 @@ export class ChatController {
   }
   async select(id: string) {
     if (this.view.busy || this.view.loading) return;
-    this.#publish({ loading: true, error: '' });
+    this.#publish({ loading: true, error: '', errorCode: '' });
     try {
       const host = await this.#transport.status();
       this.#publish({ host });
@@ -93,10 +95,29 @@ export class ChatController {
   }
   async configure(option: string, value: string | boolean) {
     if (!this.view.sessionId || this.view.busy || this.view.loading) return;
-    this.#publish({ loading: true, error: '' });
+    this.#publish({ loading: true, error: '', errorCode: '' });
     try { this.#publish({ configuration: await this.#transport.configure(this.view.sessionId, option, value) }); }
     catch (error) { this.#error(error); }
     finally { this.#publish({ loading: false }); }
+  }
+  async backend(value: ChatBackend) {
+    if (!this.view.sessionId || this.view.busy || this.view.loading) return;
+    this.#publish({ loading: true, error: '', errorCode: '' });
+    try {
+      const configuration = await this.#transport.backend(this.view.sessionId, value);
+      this.#publish({ configuration, host: await this.#transport.status() });
+    } catch (error) { this.#error(error); }
+    finally { this.#publish({ loading: false }); }
+  }
+  async signIn() {
+    try { await this.#transport.signIn(); } catch (error) { this.#error(error); }
+  }
+  async signOut() {
+    if (this.view.busy) return;
+    try {
+      await this.#transport.signOut();
+      await this.refresh();
+    } catch (error) { this.#error(error); }
   }
   async refresh() {
     if (this.view.sessionId) await this.select(this.view.sessionId);
@@ -107,7 +128,7 @@ export class ChatController {
       throw new Error('Chat is not ready.');
     }
     this.#abort = new AbortController();
-    this.#publish({ busy: true, error: '' });
+    this.#publish({ busy: true, error: '', errorCode: '' });
     let completed = false;
     try {
       for await (const event of this.#transport.prompt(this.view.sessionId, text, context, this.#abort.signal)) {
@@ -116,7 +137,7 @@ export class ChatController {
         const terminal = event.event.kind === 'completed' || event.event.kind === 'error';
         completed ||= terminal;
         this.#publish({ snapshot,
-          ...(event.event.kind === 'error' ? { error: event.event.message } : {}),
+          ...(event.event.kind === 'error' ? { error: event.event.message, errorCode: event.event.code } : {}),
           ...(event.event.kind === 'update' && event.event.update.sessionUpdate === 'config_option_update'
             ? { configuration: snapshot.configuration } : {}),
         });

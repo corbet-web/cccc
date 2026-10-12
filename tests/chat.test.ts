@@ -6,7 +6,7 @@ import { browserTransport } from '../src/chat/browser.ts';
 import { ChatController, configurationStep, chatMessages } from '../src/chat/state.ts';
 import { createChatTools } from '../src/chat/tools.ts';
 import { createChatRelay } from '../src/server/chat-relay.ts';
-import { freeRestrictionMessage } from '../src/chat/provider.ts';
+import { exhaustedMessage, unavailableMessage } from '../src/chat/provider.ts';
 import type { ToolSet } from 'ai';
 import type { PriceSnapshot, PriceObservation } from '../src/prices.ts';
 import type { ChatContext } from '../src/chat/transport.ts';
@@ -34,8 +34,9 @@ function storage() {
 function sse(parts: unknown[]): Response {
   return new Response(parts.map(part => `data: ${JSON.stringify(part)}\n\n`).join('') + 'data: [DONE]\n\n', { headers: { 'content-type': 'text/event-stream' } });
 }
-const chunk = (delta: unknown, finish_reason: string | null = null) => ({ id: 'fixture', model: 'space-bunny-free', created: 1, object: 'chat.completion.chunk', choices: [{ index: 0, delta, finish_reason }] });
-function models(): Response { return Response.json({ data: [{ id: 'space-bunny-free' }, { id: 'paid-model' }] }); }
+const chunk = (delta: unknown, finish_reason: string | null = null) => ({ id: 'fixture', model: 'openai/gpt-oss-120b', created: 1, object: 'chat.completion.chunk', choices: [{ index: 0, delta, finish_reason }] });
+const groqKey = 'gsk_fixture_key';
+function models(): Response { return Response.json({ data: [{ id: 'auto' }, { id: 'openai/gpt-oss-120b' }, { id: 'paid-model' }], inference_available: true }); }
 
 async function invoke<T>(tools: ToolSet, name: string, input: unknown): Promise<T> {
   const execute = tools[name]?.execute;
@@ -65,13 +66,12 @@ test('default browser streaming passes through the relay, executes a real tool a
   const store = storage();
   let requests = 0;
   const upstream: typeof fetch = async (url, init) => {
-    assert.ok(String(url).startsWith('https://opencode.ai/zen/v1/'));
-    if (String(url).endsWith('/models')) return models();
+    assert.equal(String(url), 'https://api.groq.com/openai/v1/chat/completions');
     const input = JSON.parse(String(init?.body));
     assert.ok(input.messages.some((message: { content?: unknown }) => typeof message.content === 'string' &&
       message.content.includes('"language":"de-CH"') && message.content.includes('"country":"CH"')));
-    assert.equal(input.model, 'space-bunny-free');
-    assert.equal(new Headers(init?.headers).has('authorization'), false);
+    assert.equal(input.model, 'openai/gpt-oss-120b');
+    assert.equal(new Headers(init?.headers).get('authorization'), `Bearer ${groqKey}`);
     assert.equal(init?.credentials, 'omit');
     requests++;
     if (requests === 1) return sse([
@@ -82,17 +82,21 @@ test('default browser streaming passes through the relay, executes a real tool a
     return sse([chunk({ content: `The record lists 4K30 [source](${source}).` }), chunk({}, 'stop'),
       { ...chunk({}), choices: [], usage: { prompt_tokens: 120, completion_tokens: 20, total_tokens: 140 } }]);
   };
-  const relay = createChatRelay({ inferenceAvailable: true, fetcher: upstream });
+  const relay = createChatRelay({ keys: { groq: groqKey }, fetcher: upstream });
   const fetcher: typeof fetch = async (url, init) => {
     assert.ok(String(url).startsWith('https://localhost/api/ai/'));
+    assert.equal(new Headers(init?.headers).has('authorization'), false);
     return await relay(new Request(url, init));
   };
   const transport = browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store, fetcher });
   const controller = new ChatController(transport, factory, () => {});
   await controller.connect();
   assert.equal(controller.view.host?.ready, true);
-  assert.equal(configurationStep(controller.view.configuration, false).modelOptions.length, 1);
+  assert.deepEqual(configurationStep(controller.view.configuration, false, controller.view.host).modelOptions.map(model => model.value),
+    ['auto', 'openai/gpt-oss-120b', 'qwen/qwen3.8-27b', 'openai/gpt-oss-20b']);
+  assert.equal(controller.view.configuration.options[0].type === 'select' && controller.view.configuration.options[0].currentValue, 'auto');
   await assert.rejects(transport.configure(controller.view.sessionId!, 'model', 'paid-model'));
+  await assert.rejects(transport.configure(controller.view.sessionId!, 'model', 'nvidia/nemotron-3-super-120b-a12b:free'));
   await controller.send('Inspect this card.', context);
   assert.equal(requests, 2);
   const snapshot = controller.view.snapshot!;
@@ -101,6 +105,8 @@ test('default browser streaming passes through the relay, executes a real tool a
   assert.deepEqual((snapshot.turns[0].tools.tool1.rawOutput as { device: unknown }).device, catalogue.devices[0]);
   assert.equal(chatMessages(snapshot)[0].content, 'Inspect this card.');
   assert.match(snapshot.turns[0].text, /4K30/);
+  assert.deepEqual((snapshot.turns[0].updates.session_info_update as { _meta: Record<string, unknown> })._meta['cccc/served'], ['Groq · GPT-OSS 120B']);
+  assert.equal(JSON.stringify(store.getItem('cccc.chat.v1')).includes(groqKey), false);
   const reloaded = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store, fetcher }), factory, () => {});
   await reloaded.connect();
   assert.equal(reloaded.view.host?.history.length, 1);
@@ -132,49 +138,47 @@ test('cancel stops browser inference and records a cancelled ccht turn without r
   controller.dispose();
 });
 
-test('blocked browser provider access is explicit and never sends an inference request', async () => {
+test('an unreachable shared relay is explicit and never sends an inference request', async () => {
   let requests = 0;
   const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory,
-    endpoint: 'https://opencode.ai/zen/v1',
     fetcher: async () => { requests++; throw new TypeError('Failed to fetch'); } }), factory, () => {});
   await controller.connect();
   assert.equal(controller.view.host?.ready, false);
-  assert.match(controller.view.host?.message ?? '', /CORS/);
+  assert.equal(controller.view.host?.connected, false);
+  assert.match(controller.view.host?.message ?? '', /could not be reached/);
   await assert.rejects(controller.send('Do not silently choose another provider.', context));
   assert.equal(requests, 1);
   controller.dispose();
 });
 
-test('unavailable inference metadata disables sending and preserves storage warnings without trusting remote reason text', async () => {
+test('unconfigured relay disables sending, offers own-account sign-in and preserves storage warnings without trusting remote reason text', async () => {
   const store = storage(); store.setItem('cccc.chat.v1', 'invalid history');
   let calls = 0;
   const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store,
-    fetcher: async () => { calls++; return Response.json({ data: [{ id: 'space-bunny-free' }], inference_available: false, reason: 'untrusted private detail' }); },
+    fetcher: async () => { calls++; return Response.json({ data: [], inference_available: false, reason: 'untrusted private detail' }); },
   }), factory, () => {});
   await controller.connect();
   assert.equal(controller.view.host?.ready, false);
-  assert.match(controller.view.host?.message ?? '', /only within OpenCode/);
+  assert.match(controller.view.host?.message ?? '', new RegExp(unavailableMessage.slice(0, 20)));
   assert.match(controller.view.host?.message ?? '', /Saved history could not be read/);
   assert.doesNotMatch(controller.view.host?.message ?? '', /untrusted private detail/);
   await assert.rejects(controller.send('This must not send an inference request.', context));
   assert.equal(calls, 1); controller.dispose();
 });
 
-test('a recognized Free-tier restriction becomes a clear failed ccht turn with no retry or raw error details', async () => {
+test('exhausted shared capacity becomes a failed ccht turn that offers own-account sign-in, with no retry in the browser', async () => {
   let calls = 0;
-  const relay = createChatRelay({ inferenceAvailable: true, fetcher: async url => {
-    if (String(url).endsWith('/models')) return models();
-    calls++;
-    return Response.json({ type: 'error', error: { type: 'FreeTierError',
-      message: "OpenCode's free tier can only be used from within OpenCode", private: 'secret' } }, { status: 403 });
-  } });
+  const relay = createChatRelay({ keys: { groq: groqKey }, fetcher: async () => { calls++; return Response.json({ error: { message: 'secret detail' } }, { status: 429 }); } });
   const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory,
     fetcher: async (url, init) => await relay(new Request(url, init)),
   }), factory, () => {});
   await controller.connect(); await controller.send('A fixture request.', context);
   assert.equal(controller.view.snapshot!.turns[0].status, 'failed');
-  assert.equal(controller.view.error, freeRestrictionMessage);
-  assert.equal(calls, 1); controller.dispose();
+  assert.equal(controller.view.error, exhaustedMessage);
+  assert.equal(controller.view.errorCode, 'free_capacity_exhausted');
+  assert.equal(controller.view.host?.connected, false);
+  assert.equal(calls, 3, 'one relay request walked the three Groq models; the browser did not repeat it');
+  controller.dispose();
 });
 
 test('Stop during local preparation prevents inference and persists cancellation', async () => {
@@ -189,14 +193,14 @@ test('Stop during local preparation prevents inference and persists cancellation
   controller.dispose();
 });
 
-test('a Free provider error becomes a failed ccht turn with no automatic retry or paid fallback', async () => {
+test('a generic provider error becomes a failed ccht turn with no automatic retry or paid fallback', async () => {
   let calls = 0;
   const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory,
     fetcher: async (url) => { if (String(url).endsWith('/models')) return models(); calls++; return Response.json({ error: { message: 'Rate limited', type: 'rate_limit', code: 'rate_limit' } }, { status: 429 }); } }), factory, () => {});
   await controller.connect();
   await controller.send('Check failure behavior.', context);
   assert.equal(controller.view.snapshot!.turns[0].status, 'failed');
-  assert.match(controller.view.error, /no other model/i);
+  assert.match(controller.view.error, /free providers failed/i);
   assert.equal(calls, 1);
   assert.equal(controller.view.busy, false);
   controller.dispose();

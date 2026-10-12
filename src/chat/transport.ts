@@ -15,9 +15,13 @@ export interface ChatSession {
   events: WireEvent[];
   configuration: SessionConfiguration;
 }
+/** `free` is the shared relay; `openrouter` is the visitor's own account, called directly. */
+export type ChatBackend = 'free' | 'openrouter';
 export interface ChatHost {
   ready: boolean;
-  backend: 'opencode-free';
+  backend: ChatBackend;
+  /** True while this browser holds an OpenRouter key. */
+  connected: boolean;
   message?: string;
   history: ChatHistory[];
 }
@@ -28,5 +32,9 @@ export interface ChatTransport {
   configure(id: string, option: string, value: string | boolean): Promise<SessionConfiguration>;
   prompt(id: string, text: string, context: ChatContext, signal: AbortSignal): AsyncIterable<WireEvent>;
   cancel(id: string): Promise<void>;
+  backend(id: string, backend: ChatBackend): Promise<SessionConfiguration>;
+  /** Start OpenRouter sign-in; the page is left for the provider. */
+  signIn(): Promise<void>;
+  signOut(): Promise<void>;
 }
 
