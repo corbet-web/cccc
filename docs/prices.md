@@ -203,7 +203,8 @@ Most manufacturer pages state no price in machine-readable markup, so the rest s
 | Method | `json-ld` 286, `shopify` 155, `woocommerce` 2 |
 | Skips | `prices/discovery-skips.jsonl`: no product markup 2,021 attempts, excluded host (marketplaces, comparison sites, archives, large retailers) 758, not a product page 312, model not evidenced 137, HTTP errors, robots.txt refusals 55, collector refusal 51, ambiguous model or variant 34 |
 
-Discovery runs from one network vantage. A store that localises currency by visitor location is detected at
+A dry run of the production collector over the whole list (live merchants, in-memory store) collected 443 of 443
+sources in 12 windows of 37, each taking 7 to 11 s, from the same network vantage as discovery. A store that localises currency by visitor location is detected at
 collection time: the currency check fails closed and the failure is reported, never stored.
 
 ## Affiliate slot, inactive
