@@ -1,0 +1,47 @@
+"id": "tbs-2812"
+"brand": "TBS"
+"model": "2812"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2812-hdmi-video-encoder.html"
+"summary": "Twelve-input 1U rack HDMI streaming encoder with single-LAN output; per-input H.265 encode to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1U appliance; single LAN port with web UI and OLED display"
+  "hdmi_input": "12x HDMI 1.4a inputs; timings to 3840x2160p30"
+  "capture_summary": "Twelve-channel 4K30 H.265 IP encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input; real-time 4K30 encode on all twelve channels"
+      "source_url": "https://www.tbsdtv.com/products/tbs2812-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, SRT, UDP multicast and RTMP"
+  "standalone_recording": "Page states HD content capture and recording from the HDMI inputs"
+  "os_support": "Standalone Linux operation with web UI"
+  "audio": "HDMI embedded audio; MP2 encoding"
+  "dimensions": "410 x 210 mm 1U chassis; under 50 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs2812-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2812-hdmi-video-encoder.html"
+    "title": "TBS2812 1U 12-channel 4K H.265/H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only the explicitly stated 4K30 H.265 encode is recorded; H.264 at 4K30 is never paired and smaller sizes lack an fps pairing."
+"research_status": "documented"
+"research_group": "encoded_oem"

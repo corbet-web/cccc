@@ -1,0 +1,40 @@
+"id": "gospell-g6-multiviewer"
+"brand": "Gospell"
+"model": "G6 multiviewer monitoring system"
+"category": "hdmi_processor"
+"manufacturer_url": "https://gospellf518.en.made-in-china.com/product/gxMpdbUYgrVo/China-Multi-Viewer-HDMI-VGA-CVBS-USB-Inputs-HD-Video-Quad-Screen-for-LCD-Display-Monitor.html"
+"origin": "China"
+"summary": "Linux-based multi-picture monitoring server; IP stream inputs with dual 1080p display outputs and 1 to 40 screen layouts."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+    - "ip"
+  "host_interface": "Linux-based server appliance; management path not established in the listing"
+  "hdmi_input": "HDMI inputs stated in the listing title; port counts not detailed in the listing body"
+  "vga_input": "VGA inputs stated in the listing title; port counts not detailed in the listing body"
+  "analog_input": "CVBS inputs stated in the listing title; port counts not detailed in the listing body"
+  "stream_input": "Direct TS-over-IP code stream input with multicast IPTV front-end monitoring; DVB-C/S2/T/T2 monitoring via acquisition equipment"
+  "video_output": "Dual-screen 1920x1080P output to TV display or monitor with anti-burn function; 1 to 40 screen split layouts"
+  "capture_summary": "No capture established; multiview monitoring server with program recording and carousel stated"
+  "capture_modes": []
+  "decode_summary": "20 SD H.264/AVS+ or 5 HD H.264/AVS+ programs monitored; MPEG-2, H.264 and AVS+ with still-frame, black-field and mosaic alarms"
+  "multiview": "1 to 40 screen split layouts with smooth round-robin switching; audio level and phase meters"
+"notes":
+  - "Multiviewers record no capture modes; I/O is described in specs."
+  - "Baseband HDMI, VGA and CVBS inputs rest only on the listing title; the listing body details IP-stream inputs and display outputs, so this record stays partial."
+  - "Two further generic-titled storefront multiviewer listings (video-wall and 1-to-40-screen HDMI monitor) carry no model identity and are not recorded as separate products."
+  - "Specifications come from the vendor official storefront listing, which is weaker evidence than the vendor product pages."
+  - "No HDCP statement was found in the opened listing, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "https://gospellf518.en.made-in-china.com/product/gxMpdbUYgrVo/China-Multi-Viewer-HDMI-VGA-CVBS-USB-Inputs-HD-Video-Quad-Screen-for-LCD-Display-Monitor.html"
+    "title": "Gospell official storefront: G6 multiviewer monitoring system listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Official Gospell storefront; G6 multiviewer monitoring system named in the listing body."
+"offers": []
+"hdcp_claims": []
+"research_status": "partial"
+"research_group": "encoded_oem"

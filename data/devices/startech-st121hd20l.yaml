@@ -1,0 +1,44 @@
+"id": "startech-st121hd20l"
+"brand": "StarTech.com"
+"model": "ST121HD20L"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hd20l"
+"summary": "Long-range 4K60 HDMI-over-CAT6 kit to 100 m (1080p to 140 m) with IR and RS232 extension."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT6 RJ45 link; two AC adapters"
+  "hdmi_input": "HDMI input to 4K60 (3840x2160) plus 2560x1600, 1920x1200, 1080p and 720p at 60 Hz"
+  "passthrough": "Point-to-point extension only; IR kit plus RS232 adapters for source/display control"
+  "capture_summary": "No capture; 4K60 HDMI extension appliance to 100 m"
+  "capture_modes": []
+  "onboard_encoding": "Extension-path encoding or compression not stated in the datasheet"
+  "os_support": "Standalone operation"
+  "audio": "All known HDMI audio formats including Dolby TrueHD, Dolby Digital and DTS-HD stated"
+  "dimensions": "11.0 x 7.5 x 2.6 cm; 537 g; steel"
+"chipset_claims":
+  - "statement": "Datasheet names Norelsys NS 5730 and NS5731 chips."
+    "source_url": "https://media.startech.com/cms/pdfs/st121hd20l_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor describes ensured compatibility with HDCP 1.4 and 2.2."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121hd20l_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hd20l"
+    "title": "StarTech.com ST121HD20L HDMI over CAT6 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hd20l_datasheet.pdf"
+    "title": "StarTech.com ST121HD20L datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Long-range sibling of the ST121HD20V; 1080p and lower reach 140 m while 4K60 is rated to 100 m."
+  - "Corrected 2026-10-11: the datasheet states no compression or lossless claim, so none is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

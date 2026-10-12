@@ -1,0 +1,46 @@
+"id": "10moons-sdk2000se"
+"brand": "10Moons"
+"model": "SDK2000SE"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20020705191505/http://www.10moons.com/htm/cpsdk2000se.htm"
+"summary": "Four-channel PCI analog capture card with four BT878A chips, 720x576 single-channel display and quad 320x240 at 25 fps."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Conventional PCI bus via INTEL21152AB bridge chip, Plug and Play"
+  "analog_input": "Four audio-video inputs, one per BT878A chip"
+  "passthrough": null
+  "capture_summary": "Single channel display up to 720x576 24-bit; four-channel same-screen 320x240 at 25 fps per channel"
+  "capture_modes":
+    - "width": 320
+      "height": 240
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Four-channel same-screen display; vendor states 320x240 at 25 fps per channel; capture pixel format not stated"
+      "source_url": "http://web.archive.org/web/20020705191505/http://www.10moons.com/htm/cpsdk2000se.htm"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4 software compression for multi-channel recording stated; stills in BMP, JPG, PCX, GIF, TIF and TGA"
+  "os_support": "Windows with VFW and WDM; BT878 driver compatible stated"
+"chipset_claims":
+  - "chipset": "BT878A"
+    "statement": "Vendor states four BT878A chips, each controlling one independent input"
+    "source_url": "http://web.archive.org/web/20020705191505/http://www.10moons.com/htm/cpsdk2000se.htm"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20020705191505/http://www.10moons.com/htm/cpsdk2000se.htm"
+    "title": "10Moons SDK-2000SE capture card page, archived vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 天敏; the vendor page spells the model SDK-2000 SE."
+  - "The SE revision replaces four single-channel SDK-2000 cards with independent per-channel operation on one PCI card."
+  - "The 720x576 single-channel figure is a display resolution without a stated rate, so it is kept in the summary and not recorded as a mode."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

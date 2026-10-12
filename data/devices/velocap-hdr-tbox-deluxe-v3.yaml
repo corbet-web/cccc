@@ -1,0 +1,117 @@
+"id": "velocap-hdr-tbox-deluxe-v3"
+"brand": "Velocap"
+"model": "HDR TBox Deluxe v3 (K960D)"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone 1080p60 H.264 recorder with HDMI, VGA and analog inputs and 1080p30 PC capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "Micro USB PC capture up to 1080p30; OBS/XSplit support stated"
+  "hdmi_input": "HDMI input accepting 4K30 sources; records scaled to 1080p/720p"
+  "passthrough": "HDMI loop output 1080p60"
+  "capture_summary": "1080p60 and 720p60 H.264 local files from any input; 1080p30 PC stream"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "MMI/VGA input; other input rates scale to the two recording formats"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "MMI composite/component input; other input rates scale to the two recording formats"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture over micro USB per the tech table"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture over micro USB per the features section, contradicting the tech table 1080p30"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/MPEG-4 AVC hardware encoding up to about 18 Mbps; 1024x768 and 1280x1024 recording options also listed"
+  "encoded_host_output": "1080p30 PC capture stated without a transfer-codec split from local encoding"
+  "standalone_recording": "USB storage / HDD up to 8 TB; no simultaneous USB and PC recording"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/MMI audio with microphone and line-in mixing; line-out de-embed option"
+  "os_support": "OBS Studio and XSplit named; OS list not stated"
+  "uvc_uac": "UVC/UAC not stated; PC link is micro USB with streaming-app support"
+  "dimensions": "109 x 109 x 15 mm; 200 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP 1.4/2.0 support and notes HDCP 2.1/2.2 for 4K50/60 is incompatible; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-hdr-tbox-deluxe-v3/"
+    "title": "C4i Velocap HDR Tbox Deluxe v3"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller brand field lists Velocap; unit code K960D."
+"notes":
+  - "A separate Allegro listing for the same K960D unit exists; it is the same product, not a second record."
+  - "Analog path covers composite, component and VGA through one MMI cable per seller."
+  - "PC rate conflict preserved: the features section claims 1080p60 over USB 2.0 while the tech table lists 1080p30 PC recording."
+"research_status": "documented"
+"research_group": "encoded_oem"

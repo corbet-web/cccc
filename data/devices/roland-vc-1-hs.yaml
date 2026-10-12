@@ -1,0 +1,33 @@
+"id": "roland-vc-1-hs"
+"brand": "Roland"
+"model": "VC-1-HS"
+"category": "converter"
+"manufacturer_url": "https://proav.roland.com/global/products/vc-1-hs/"
+"origin": "Japan"
+"summary": "HDMI input to SDI output converter up to 1080p60; protected signals do not reach the SDI output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-B for settings; no USB video output"
+  "hdmi_input": "HDMI type A up to 1080p60 and SD timings per CEA-861-E"
+  "conversion": "HDMI to SDI conversion of video and audio signals up to 1080p60"
+  "max_format": "1080p60"
+  "capture_modes": []
+  "audio": "Embedded HDMI audio to SDI with embedding and de-embedding options"
+"notes":
+  - "A converter with no capture path, so no capture modes are recorded."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vc-1-hs/specifications/"
+    "title": "Roland VC-1-HS specifications (HDMI to SDI conversion formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Series converts or passes HDCP signals except to any SDI output, so protected signals do not reach this model's SDI output."
+    "scope": "conversion"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vc-1-hs/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -6,8 +6,12 @@
 "origin": "Brand / manufacturing origin not verified"
 "summary": "Configurable HDMI processor frontend; no capture function."
 "specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 HDMI inputs; HDMI 2.1 FRL5, 40 Gbps"
   "passthrough": "HDMI 2.1 FRL5, 40 Gbps; up to 4K120 with HDR / VRR"
   "capture_summary": "No capture function"
+  "capture_modes": []
   "onboard_encoding": "None"
   "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision advertised"
   "vrr": "FRL VRR supported"
@@ -15,12 +19,13 @@
 "notes":
   - "PCB V2/V3 is required for FRL-to-TMDS downscaling."
   - "Manufacturer pricing includes power-supply and bulk variants; the recorded starting price is not the Swiss landed cost."
+  - "Re-verified 2026-10-11 against the vendor product page: 4-in matrix with upscale/downscale ports and full-audio extraction; no capture function."
 "research_status": "documented"
 "sources":
   - "url": "https://hdfury.com/product/8k-vrroom-40gbps/"
     "title": "HDFury 8K VRROOM40Gbps"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "offers":
   - "seller": "HDFury"

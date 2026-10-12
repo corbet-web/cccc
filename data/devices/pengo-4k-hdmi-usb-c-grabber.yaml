@@ -1,0 +1,32 @@
+"id": "pengo-4k-hdmi-usb-c-grabber"
+"brand": "Pengo"
+"model": "4K HDMI to USB-C Grabber"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/pengo/page/B3FCA6ED-1E3D-4F55-82E9-AECD3354879C"
+"origin": "Brand origin not verified"
+"summary": "Newer USB-C HDMI capture stick advertised with capture up to 4K; full mode table unverified."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C (adapter and wiring details unverified)"
+  "hdmi_input": "4K HDMI input stated without a timing table"
+  "passthrough": "No passthrough stated in the sources checked"
+  "capture_summary": "Seller teasers say capture up to 4K; no frame rate, format or recording-path table verified"
+  "capture_modes": []
+  "onboard_encoding": "Not documented in the sources checked"
+  "uvc_uac": "Not established in the sources checked"
+"notes":
+  - "Pengo's own site is unreachable (repurposed domain), so only seller teasers could be checked; no manufacturer manual or spec table was found for this stick."
+  - "Do not confuse this USB-C stick with the older 4K HDMI Grabber box (8RGRA-H01HU4T0PE), which captures at most 1080p60 over USB."
+  - "No HDCP statement was found for this product."
+  - "No brand-origin statement was found, so origin is left unverified."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/stores/pengo/page/B3FCA6ED-1E3D-4F55-82E9-AECD3354879C"
+    "title": "pengo: GRABBER - Amazon.com"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

@@ -1,0 +1,59 @@
+"id": "dektec-dta-2195"
+"brand": "DekTec"
+"model": "DTA-2195"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2195/"
+"summary": "12G-SDI input and output PCIe card with HDMI 2.0 monitoring output for 4K-UHD workflows."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe gen3 x4"
+  "sdi_input": "1x 12G-SDI/ASI input for capturing uncompressed 4K-UHD; 1x 12G-SDI/ASI output sharing its stream with the HDMI 2.0 monitoring output; 3x 75-ohm BNC plus genlock in"
+  "passthrough": "HDMI 2.0 output carries the same stream as the 12G-SDI output for monitoring; not a capture loop-through"
+  "capture_summary": "2160p 4K-UHD capture via 12G-SDI input at unstated rate; 1080p, 1080psf, 1080i, 720p and SD listed without rates"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2160p listed with 12G-SDI input for capturing 4K-UHD; the page states 4Kp50/60 only for the output and monitoring path, so the input rate is left null; 10-bit full-frame access noted separately."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2195/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p listed under all common formats without a per-format rate, so the rate is left null."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2195/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame access via Matrix API; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Dolby Atmos supported on the monitoring output path per application note"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2195/"
+    "title": "DTA-2195 product page: 12G-SDI input and output with HDMI 2.0"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The HDMI 2.0 connector is an output for monitoring only, so hdmi is not listed as an input interface."
+  - "HDR support is described for the HDMI monitoring output path, not as HDR capture, so HDR is left null."
+  - "The page marks the DTA-2195 obsolete but still supported with bundle stock."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

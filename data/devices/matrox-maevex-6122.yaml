@@ -1,0 +1,53 @@
+"id": "matrox-maevex-6122"
+"brand": "Matrox Video"
+"model": "Maevex 6122 dual 4K encoder (MVX-E6122-22)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/products/encoders-decoders/maevex-6100-series/6122-dual-4k-encoder-appliance"
+"summary": "Dual-HDMI 4K60 H.264 encoder appliance with zero-latency loops and local/network recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2x RJ45 Gigabit Ethernet; standalone appliance, no host bus"
+  "hdmi_input": "2x HDMI Type A with audio; up to 2x 4K60 input"
+  "passthrough": "2x HDMI zero-latency pass-through"
+  "capture_summary": "4K60 H.264 encode in 2-input combo; multi-1080p stream combos"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "4:2:0 encode combo of 2x 4K60 per datasheet table"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-maevex-6122-encoder-datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC up to High 4:4:4 Predictive, level 5.2; 50 Kbps to 120 Mbps per stream"
+  "standalone_recording": "MP4/MOV/fMP4 to USB drives or shared network drive/NAS"
+  "os_support": "PowerStream Plus management on Windows; REST API and SDK for Windows and Linux"
+  "audio": "HDMI LPCM stereo per input; analog stereo in and mic in; AAC-LC/HE encoding"
+  "dimensions": "8.53 x 7.52 x 1.68 in (21.7 x 19.1 x 4.3 cm)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet states HDCP support only between Maevex 61X2 encoders and the Maevex 6152 decoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-maevex-6122-encoder-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-maevex-6122-encoder-datasheet.pdf"
+    "title": "Maevex 6122 encoder datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/products/encoders-decoders/maevex-6100-series/6122-dual-4k-encoder-appliance"
+    "title": "Maevex 6122 encoder product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Earlier dual appliance was named Maevex 6120; treated as a related model, not a separate record, pending revision-level comparison."
+"research_status": "documented"
+"research_group": "professional_capture"

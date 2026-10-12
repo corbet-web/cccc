@@ -1,0 +1,42 @@
+"id": "magewell-usb-capture-sdi-gen-2"
+"brand": "Magewell"
+"model": "USB Capture SDI Gen 2"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-gen-2"
+"summary": "Single-input SDI USB 3.0 dongle; SD/HD/3G-SDI input to 2048x1080p60 with 1080p60 raw capture and no loop-through stated."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0, compatible with USB 2.0 and USB 3.1 Gen 1"
+  "sdi_input": "SD/HD/3G-SDI BNC input; max 2048x1080p60 4:2:2 10-bit; 3G-SDI signals received up to 150 m"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture up to 2048x1080 at up to 120 fps; listed outputs 1920x1080p and 1280x720p to 60 fps plus SD timings; YUY2, UYVY, RGB24, RGB32"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-gen-2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "os_support": "Windows, Linux, macOS and ChromeOS"
+  "audio": "Up to 8-channel embedded input; 2-channel 48 kHz capture"
+  "dimensions": "92.2 x 40.2 x 12.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-capture-sdi-gen-2"
+    "title": "USB Capture SDI Gen 2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor page states no loop-through for this model; the SDI Plus models add a loop-through connector."
+"research_status": "documented"
+"research_group": "professional_capture"

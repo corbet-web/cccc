@@ -1,0 +1,64 @@
+"id": "inogeni-vga2usb3"
+"brand": "INOGENI"
+"model": "VGA2USB3"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/vga2usb3/"
+"summary": "Discontinued VGA/component/CVBS to USB 3.0 converter; vendor claims 1200p capture at up to 60 fps."
+"specs":
+  "input_interfaces":
+    - "vga"
+    - "analog"
+  "host_interface": "USB 3.0 Type-B; bus-powered at 5 V / 680 mA"
+  "vga_input": "1x HD15 for VGA/component; 1080p, 720p, 480p, 576p and VESA modes including 1920x1200 at up to 60 Hz"
+  "analog_input": "1x RCA for NTSC/PAL composite (CVBS); analog stereo line-level audio input on 3.5 mm"
+  "capture_summary": "Vendor claims 1200p at up to 60 fps and lists 1080p at up to 60 fps; USB 3.0 output codec stated as YUY2 4:2:2 8-bit"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "source_url": "https://inogeni.com/product/vga2usb3/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "source_url": "https://inogeni.com/product/vga2usb3/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "YUY2 4:2:2 8-bit stated for the USB 3.0 path; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "2-channel 48 kHz LPCM from analog line-level input"
+  "uvc_uac": "UVC stated"
+  "dimensions": "8.1 x 7.4 x 1.9 cm; 126 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/vga2usb3/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/vga2usb3/"
+    "title": "INOGENI VGA2USB3 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/vga2usb3/?tpl=techspecs"
+    "title": "INOGENI VGA2USB3 technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists the product as discontinued."
+  - "The 1200p60 and 1080p60 modes record only the explicitly stated capture ceilings (overview and features list); no pixel format is attached because the source never states a USB-output format at a resolution."
+  - "NTSC/PAL composite input is described but no pixel dimensions are stated for it, so no analog capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

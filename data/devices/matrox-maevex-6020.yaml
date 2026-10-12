@@ -1,0 +1,48 @@
+"id": "matrox-maevex-6020"
+"brand": "Matrox Video"
+"model": "Maevex 6020 Remote Recorder"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Dual-HDMI 1080p H.264 recorder and streamer built for the Panopto video platform."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "RJ45 Gigabit Ethernet; standalone appliance, no host bus"
+  "hdmi_input": "2x HDMI Type A with LPCM stereo audio"
+  "passthrough": "2x HDMI zero-latency pass-through; DisplayPort monitoring output"
+  "capture_summary": "Dual 1080p H.264 live streams while recording multi-quality on-device files"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Dual 1080p RTMP streams and 1080p recordings stated without frame rate; 1080p60 input maximum per user guide"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_maevex_6020_panopto_datasheet_0.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC; dual RTMP live streaming to Panopto"
+  "standalone_recording": "Simultaneous multi-quality on-device recordings to integrated SSD with upload to Panopto VMS"
+  "os_support": "Standalone appliance run from Panopto scheduling and on-device buttons"
+  "audio": "HDMI LPCM stereo plus analog stereo and mic in"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_maevex_6020_panopto_datasheet_0.pdf"
+    "title": "Maevex 6020 Remote Recorder datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_matrox_maevex_6020_user_guide.pdf"
+    "title": "Maevex 6020 Remote Recorder user guide (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Found via the Matrox legacy-products page after the first pass; Panopto-integrated recorder on Maevex 6100-series technology."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

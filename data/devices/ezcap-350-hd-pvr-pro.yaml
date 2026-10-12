@@ -2,20 +2,25 @@
 "brand": "ezcap"
 "model": "350 HD PVR Pro"
 "category": "standalone_recorder"
-"origin": "China"
+"origin": "Shenzhen, China"
 "manufacturer_url": "https://www.ezcap.com/ezcap350"
-"summary": "Manufacturer claims pending hands-on verification."
+"summary": "Button-box recorder and streamer with 4K60 passthrough and UVC host capture."
 "specs":
-  "host_interface": "USB3.0 Type-C;Ethernet"
-  "hdmi_input": "HDMI2.0 4K60"
-  "passthrough": "4K60"
-  "capture_summary": "1080p60 maximum;4K passthrough only"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C UVC plus USB 2.0 Type-A input and Ethernet"
+  "hdmi_input": "HDMI 2.0; up to 2160p60"
+  "passthrough": "HDMI 2.0 out; up to 2160p60"
+  "capture_summary": "Standalone and streamed 1080p60 H.264; USB host NV12, H.264 and MJPEG up to 1080p60"
   "capture_modes":
     - "width": 1920
       "height": 1080
       "fps": 60
       "format": "H.264"
       "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap350"
       "evidence_type": "manufacturer"
     - "width": 1920
@@ -23,6 +28,10 @@
       "fps": 60
       "format": "NV12"
       "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 Type-C host output"
       "source_url": "https://www.ezcap.com/ezcap350"
       "evidence_type": "manufacturer"
     - "width": 1920
@@ -30,14 +39,18 @@
       "fps": 60
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 Type-C host output"
       "source_url": "https://www.ezcap.com/ezcap350"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264 up16Mbps"
-  "encoded_host_output": "USB H.264 explicitly listed;RTMP/RTSP output"
-  "standalone_recording": "H.264 MP4 to USB flash/HDD up2TB,FAT32/exFAT"
-  "audio": "HDMI,microphone input,headphone output"
+  "onboard_encoding": "H.264 MP4 up to 16 Mbps at 1080p60; 4 GB per file"
+  "encoded_host_output": "USB H.264 explicitly listed; RTMP and RTSP output"
+  "standalone_recording": "H.264 MP4 to USB flash drive or HDD up to 2 TB; FAT32 and exFAT"
+  "audio": "HDMI, microphone input, headphone output"
   "uvc_uac": "UVC stated"
-  "dimensions": "140x80x27mm;180g"
+  "dimensions": "140 x 80 x 27 mm; 180 g"
 "chipset_claims": []
 "hdcp_claims": []
 "offers": []
@@ -45,7 +58,8 @@
   - "url": "https://www.ezcap.com/ezcap350"
     "title": "ezcap 350 HD PVR Pro"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-"notes": []
-"research_status": "partial"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: 4K timings are input and passthrough only; recording, RTMP and RTSP top out at 1080p60."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

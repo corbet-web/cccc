@@ -1,0 +1,33 @@
+"id": "aja-fido-tr-12g"
+"brand": "AJA Video Systems"
+"model": "FiDO-TR-12G"
+"category": "extender"
+"manufacturer_url": "https://www.aja.com/products/fido-tr-12g"
+"origin": "United States"
+"summary": "Single-channel 12G-SDI/LC single-mode fiber transceiver for bidirectional extension to 10 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; no host connection"
+  "sdi_input": "1x independent 12G-SDI BNC input (SMPTE 259/292/424/2081/2082) plus SDI essence on 1x LC duplex fiber input"
+  "passthrough": "1x independent 12G-SDI BNC output plus 1x LC duplex fiber output; extension-only path, no capture"
+  "capture_summary": "No capture; 12G-SDI fiber transceiver extension, format-agnostic 270 Mbps to 12G"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+"notes":
+  - "The fiber side carries SDI essence, so the input is listed as SDI with the fiber transport described here."
+  - "Dual-channel (FiDO-2T-12G, FiDO-2R-12G) and 3G transceiver (FiDO-TR) siblings share the design at other densities and are not separate records."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/fido-tr-12g"
+    "title": "FiDO-TR-12G product page (12G-SDI and fiber transceiver)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/fido-tr-12g/spec-sheet.pdf"
+    "title": "FiDO-TR-12G spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

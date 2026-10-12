@@ -1,0 +1,44 @@
+"id": "yuan-sc6f0n1-hdmi20-plus"
+"brand": "YUAN"
+"model": "SC6F0N1 HDMI2.0+"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/253"
+"summary": "4K60 H.26x encoder and decoder with license-optional Full NDI, NDI HX and Dante AV-H streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1x RJ45 10/100/1000 Ethernet with optional Wi-Fi; web UI configuration; PoE input supported"
+  "hdmi_input": "1x HDMI 2.0 input with H.26X hardware compression to 3840x2160p60"
+  "passthrough": "1x HDMI 2.0 output listed; concurrent loop semantics not stated"
+  "capture_summary": "4K60 H.26X over IP; NDI and Dante AV-H by optional license"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/253"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.26X hardware compression; RTSP, RTMP, HLS, SRT and TS over UDP listed"
+  "encoded_host_output": "H.26X IP stream; MP4/TS/MOV recording formats listed"
+  "os_support": "Standalone operation; web UI for configuration"
+  "audio": "3.5 mm stereo analog audio in and out; AAC-LC 32-384 kbps at 48 kHz 16-bit stereo"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/253"
+    "title": "YUAN SC6F0N1 HDMI2.0+ specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Full NDI, NDI HX and Dante AV-H are marked as license-optional, so no NDI/Dante mode is recorded; the H.26X resolution table is not widened to them."
+  - "The unit also lists decoder output, but the record is categorized as an encoder with that role described here."
+  - "Possibly overlaps the SC6F0N1 HDMI 2.0 PRO record (product/381) from the same SC6F0 family; kept separate because the model name and page differ."
+"research_status": "documented"
+"research_group": "professional_capture"

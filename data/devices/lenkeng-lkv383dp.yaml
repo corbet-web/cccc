@@ -1,0 +1,37 @@
+"id": "lenkeng-lkv383dp"
+"brand": "Lenkeng"
+"model": "LKV383DP"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20200724114613/http://www.lenkeng.com:80/ProductDetails_LCN6383DP_567.html"
+"summary": "Discontinued HDbitT DisplayPort extender pair carrying 1080p60 to 120 m over CAT6 with bidirectional RS-232."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone TX and RX pair in full-metal wall-mount housings on DC 5 V / 2 A each"
+  "dp_input": "DisplayPort 1.1A input; ceiling 1920x1080 at 60 Hz"
+  "conversion": "HDbitT extension of DisplayPort to 120 m over UTP/STP CAT5E/6 at 1920x1080 at 60 Hz (80 m CAT5, 100 m CAT5E); bidirectional RS-232 passback; plug and play"
+  "power": "DC 5 V / 2 A per side; TX and RX under 4 W each"
+  "dimensions": "137.8 (L) x 97.8 (W) x 23.7 (H) mm per unit; TX 220 g, RX 220 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.2 in the parameter table."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20200724114613/http://www.lenkeng.com:80/ProductDetails_LCN6383DP_567.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200724114613/http://www.lenkeng.com:80/ProductDetails_LCN6383DP_567.html"
+    "title": "LKV383DP HDbitT DisplayPort extender (vendor page archived as LCN6383DP, 2020-07-24)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/stop"
+    "title": "Lenkeng discontinued products listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists LKV383DP among discontinued products; the specifications come from an archived vendor page snapshot of 2020-07-24 titled LCN6383DP, the older HDbitT-series name for this hardware."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

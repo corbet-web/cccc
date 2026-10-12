@@ -1,0 +1,43 @@
+"id": "ezcap-274"
+"brand": "ezcap"
+"model": "274 Full HD Recorder"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap274"
+"summary": "Compact game recorder to microSD with headset and chat mixing and 4K60 HDR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB card-reader download mode only; no host streaming claimed"
+  "hdmi_input": "HDMI; 4K60 HDR input stated"
+  "passthrough": "HDMI 4K60 HDR passthrough stated; recording is 1080p class"
+  "capture_summary": "Standalone 1080p60 H.264 MP4 up to 22 Mbps; 4K60 HDR is passthrough only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap274"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4 up to 22 Mbps at 1080p60; 3.8 GB per file"
+  "encoded_host_output": "Live encoded USB output not established; file download stated"
+  "standalone_recording": "H.264 MP4 to microSD up to 128 GB; FAT32 and exFAT; NTFS unsupported"
+  "audio": "HDMI plus headset and gamepad chat mixing stated"
+  "dimensions": "95 x 73 x 22 mm; 80 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap274"
+    "title": "ezcap274 Full HD Recorder official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Interlaced timings and 2160p60 are input and passthrough only; HDR is explicitly passthrough, so recorded HDR stays null."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

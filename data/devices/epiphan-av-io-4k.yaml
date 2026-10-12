@@ -1,0 +1,85 @@
+"id": "epiphan-av-io-4k"
+"brand": "Epiphan Video"
+"model": "AV.io 4K"
+"category": "usb_capture"
+"origin": "Malaysia"
+"manufacturer_url": "https://web.archive.org/web/2023/https://www.epiphan.com/products/avio-4k/tech-specs/"
+"summary": "Discontinued UVC grabber for HDMI up to 4096x2160; 4K UHD at 30 fps in NV12, 1080p at 60 fps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 B-Type, USB 2.0 backward compatible"
+  "hdmi_input": "HDMI, resolutions from 640x360 up to 4096x2160"
+  "capture_summary": "3840x2160 at 30 fps in NV12-family formats or 20 fps in YUY2; 4096x2160 at 20 fps in NV12-family formats; 1920x1080 at 60 fps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/2023/https://www.epiphan.com/products/avio-4k/tech-specs/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 20
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/2023/https://www.epiphan.com/products/avio-4k/tech-specs/"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 20
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/2023/https://www.epiphan.com/products/avio-4k/tech-specs/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/2023/https://www.epiphan.com/products/avio-4k/tech-specs/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "YUY2, NV12, YV12 or I420 output to host over USB; UVC/UAC"
+  "os_support": "Windows 8.1, Windows 10; Mac OS X 10.10 and up; Linux distribution with kernel 3.5.0 or higher"
+  "uvc_uac": "Native UVC and UAC device"
+  "audio": "HDMI audio input up to 96 kHz; 16-bit 48 kHz stereo output"
+  "latency": "Near zero claimed; third-party applications may add delay"
+  "dimensions": "90 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP-protected content cannot be captured."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2023/https://www.epiphan.com/products/avio-4k/tech-specs/"
+"sources":
+  - "url": "https://web.archive.org/web/2023/https://www.epiphan.com/products/avio-4k/tech-specs/"
+    "title": "AV.io 4K tech specs (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Spec table has one fps column per color space: YUY2 at 15 to 60 fps up to 1920x1200 and at 5/10/15/20 fps above that; NV12/YV12/I420 at 15 to 60 fps up to 1920x1200, 15 to 30 fps from 2048x1024 to 3840x2160, and 5/10/15/20 fps at 4096x2160."
+  - "Both 4K rows carry a footnote marker whose explanatory text is not present on the archived page."
+  - "Absent from the current vendor capture-card lineup, which lists only AV.io HD+ and AV.io SDI+."
+  - "Best 4K results need an Intel USB host controller; other controllers capture at 79 to 96 percent of expected frame rates."
+"research_status": "documented"
+"research_group": "professional_capture"

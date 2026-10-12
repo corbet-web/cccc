@@ -1,0 +1,54 @@
+"id": "linkpi-enc18"
+"brand": "LinkPi"
+"model": "ENC18"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/681"
+"origin": "China"
+"summary": "Eighteen-input HDMI 1.4 rack encoder; encodes up to two 4K30 H.264/H.265 channels for multi-platform streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone rack appliance; 10/100/1000M RJ45; web UI"
+  "hdmi_input": "18x HDMI 1.4 up to 4K30"
+  "passthrough": "No loop or monitor output stated"
+  "capture_summary": "4K30x2 H.264/H.265 over IP (page also lists 1080P×16 without fps)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Eighteen HDMI inputs; two 4K30 encode channels per vendor capability header"
+      "source_url": "https://linkpi.cn/archives/681"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 40 Mbps; SmartP/DualP; CBR/VBR/AVBR; 1-60 fps"
+  "encoded_host_output": "SRT/NDI/RTSP/RTMP/RTMPS/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "SRT, NDI (licence notes apply), RTSP, RTMP, RTMPS, HTTP, HLS, UDP unicast/multicast, ONVIF"
+  "audio": "HDMI input; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "445x255x45 mm"
+  "power": "AC 220 V 1 A; under 40 W"
+"notes":
+  - "The page also lists a 1080P×16 row without fps; without an explicit frame rate it is not recorded as a mode."
+  - "No local video output and no file recording are stated on the vendor page."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims":
+  - "statement": "Vendor specs name the Hi3531DV100 main chip."
+    "source_url": "https://linkpi.cn/archives/681"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/681"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/681"
+    "title": "LinkPi ENC18 encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

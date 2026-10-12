@@ -1,0 +1,51 @@
+"id": "hauppauge-impactvcb-e"
+"brand": "Hauppauge"
+"model": "ImpactVCB-e 1381B"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_impactvcbe.html"
+"summary": "Half-height PCIe analog capture board with S-Video and composite input; MPEG-2 recording at 720x480 NTSC or 720x576 PAL."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCI Express x1 or x16; half height with full-height bracket supplied"
+  "analog_input": "1x S-Video (4-pin DIN), 1x composite video (RCA), stereo audio (3.5 mm mini jack)"
+  "capture_summary": "SD MPEG-2 at 720x480 and 30 fps (NTSC) or 720x576 and 25 fps (PAL) via S-Video; composite video capped at 640x480"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "input": "analog"
+      "conditions": "NTSC via S-Video input; composite video capped at 640x480"
+      "source_url": "https://www.hauppauge.com/pages/products/data_impactvcbe.html"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "input": "analog"
+      "conditions": "PAL via S-Video input; composite video capped at 640x480"
+      "source_url": "https://www.hauppauge.com/pages/products/data_impactvcbe.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-2 with stereo audio in the bundled applications; hardware encoder not documented"
+  "os_support": "Windows 11, 10 (64-bit and 32-bit); Linux via kernel 4.0+ and Ubuntu PPA"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_impactvcbe.html"
+    "title": "Hauppauge ImpactVCB-e product page, model 1381B"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20150109213609/http://www.hauppauge.com/site/products/data_impactvcb.html"
+    "title": "Archived Hauppauge ImpactVCB family page describing the older ImpactVCB-e model 01381"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived ImpactVCB family page describes the older ImpactVCB-e model 01381 with the same S-Video and composite inputs; its recording specs are not stated, so the modes here cover the current 1381B page only."
+  - "The classic PCI ImpactVCB variants are recorded separately as hauppauge-impactvcb."
+"research_status": "documented"
+"research_group": "root-benchmarks"

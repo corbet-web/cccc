@@ -1,0 +1,43 @@
+"id": "ezcap-280h"
+"brand": "ezcap"
+"model": "280H HDMI Recorder"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap280h"
+"summary": "One-button HDMI recorder to USB drive or HDD with microphone mixing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB host port for storage; no PC streaming claimed"
+  "hdmi_input": "HDMI"
+  "passthrough": "HDMI 1080p60 stated"
+  "capture_summary": "Standalone 1080p30 H.264 MP4 up to 16 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap280h"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and AAC MP4 up to 16 Mbps at 1080p30; 2 GB per file"
+  "encoded_host_output": "Live encoded USB output not established"
+  "standalone_recording": "MP4 to USB flash drive or portable HDD; FAT, FAT32 and NTFS"
+  "audio": "HDMI plus microphone mixing stated"
+  "dimensions": "110 x 75 x 27 mm; 125 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap280h"
+    "title": "ezcap280H HDMI Recorder official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Related 280HB, 280PH, 280HC, 280HD and 280HE family models are mentioned but not covered as separate records."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

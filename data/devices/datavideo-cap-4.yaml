@@ -1,0 +1,74 @@
+"id": "datavideo-cap-4"
+"brand": "Datavideo"
+"model": "CAP-4"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/us/product/CAP-4"
+"summary": "4K HDMI to USB-C capture box; up to 4K60 and 1080p120 over USB 3.2 Gen 2 with HDMI loopthrough."
+"specs":
+  "host_interface": "USB-C 3.2 Gen 2 up to 10 Gbps; bus-powered, under 4.5 W"
+  "hdmi_input": "1x HDMI up to FRL 6 (48G) with embedded 2-channel audio plus 3.5 mm stereo line in"
+  "passthrough": "HDMI loopthrough up to 4K60"
+  "capture_summary": "4K60/30, 1440p60, 1080p120/60 and 720p60 over USB-C; RGB/YUY2/NV12/I420/P010/MJPEG pixel formats"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "USB-C output timing; vendor lists RGB/YUY2/NV12/I420/P010/MJPEG without mapping pixel formats to resolutions"
+      "source_url": "https://datavideo.com/us/product/CAP-4"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "USB-C output timing; vendor lists RGB/YUY2/NV12/I420/P010/MJPEG without mapping pixel formats to resolutions"
+      "source_url": "https://datavideo.com/us/product/CAP-4"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "USB-C output timing; vendor lists RGB/YUY2/NV12/I420/P010/MJPEG without mapping pixel formats to resolutions"
+      "source_url": "https://datavideo.com/us/product/CAP-4"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "conditions": "MJPEG listed among USB pixel formats without per-resolution rate mapping"
+      "source_url": "https://datavideo.com/us/product/CAP-4"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw pixel formats plus MJPEG over USB; H.264/H.265 output not documented"
+  "os_support": "Windows 10 x64 and above, macOS High Sierra 10.13 and above, Linux"
+  "audio": "HDMI embedded 2-channel audio plus 3.5 mm stereo line in"
+  "uvc_uac": "Plug-and-play operation; vendor system requirements state the host USB must support the UVC protocol"
+  "dimensions": "105 x 68 x 23 mm; 75 g"
+  "input_interfaces":
+    - "hdmi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://datavideo.com/us/product/CAP-4"
+    "title": "Datavideo CAP-4 4K HDMI to USB-C Capture Box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Modes record USB output timings only; the vendor does not map its RGB/YUY2/NV12/I420/P010/MJPEG pixel-format list to resolutions, so no format is claimed per mode."
+  - "The system-requirement note about host HDMI 4Kp60 HDR support describes the host PC, not a capture HDR claim; hdr stays null."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,43 @@
+"id": "magewell-pro-convert-hdmi-tx"
+"brand": "Magewell"
+"model": "Pro Convert HDMI TX"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-tx"
+"summary": "Compact HD HDMI to NDI High Bandwidth encoder without loop through; NDI output to 2048x1200p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone, browser-based control"
+  "hdmi_input": "HDMI 1.4 and DVI-D; input up to 2048x1200p60 4:4:4/4:2:2"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "NDI High Bandwidth to 2048x1200p60 4:2:2 8-bit; typical 1080p60 outputs; 2-channel embedded audio"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-tx"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth real-time encoding, NDI 6.3"
+  "encoded_host_output": "NDI High Bandwidth over Ethernet; control via WebUI, Control Hub and HTTP APIs"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "edid_controls": "Custom EDID on the input port"
+  "audio": "HDMI embedded 8-channel input; 2-channel NDI-embedded output"
+  "dimensions": "100.9 x 60.2 x 23.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-tx"
+    "title": "Pro Convert HDMI TX specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 640500000 from the vendor encoder list."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,54 @@
+"id": "avmatrix-de21-4k-pro"
+"brand": "AVMATRIX"
+"model": "DE21-4K PRO"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/de21-4k-pro-4k-hdmi-ndi-encoderdecoder/"
+"summary": "Standalone 4K HDMI/NDI bidirectional encoder and decoder; full-bandwidth NDI encode or decode to 4K60 in YCbCr 4:2:2 8-bit."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone; NDI/PoE Ethernet; web configuration; 5 to 18 V USB-C power"
+  "hdmi_input": "1x HDMI 2.0 input; listed timings to 4096x2160p60 and 3840x2160p60 plus HD timings"
+  "passthrough": "HDMI output serves as loop-through while encoding or as video output while decoding; not simultaneous"
+  "capture_summary": "Full-bandwidth NDI encode and decode to 3840x2160p60 in YCbCr 4:2:2 8-bit"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "input": "hdmi"
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Full-bandwidth NDI per vendor manual; one direction at a time; typical rate 250 Mbps at 4Kp60."
+      "source_url": "https://api.syntex.cz/media/document/45533/avmatrix-de21-4k-pro-user-manual.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Full-bandwidth NDI encode or decode in YCbCr 4:2:2 8-bit; typical 250 Mbps at 4Kp60 and 125 Mbps at 1080p60"
+  "encoded_host_output": "NDI over Ethernet; HDMI decode/loop output"
+  "audio": "3.5 mm analog embedding and de-embedding; HDMI/NDI embedded audio"
+  "os_support": "Standalone device; plug-and-play with web configuration; LCD screen with tally and status indicators"
+  "dimensions": "104 x 125.5 x 24.5 mm; net weight 501 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/de21-4k-pro-4k-hdmi-ndi-encoderdecoder/"
+    "title": "AVMATRIX DE21-4K PRO 4K HDMI/NDI Encoder and Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://api.syntex.cz/media/document/45533/avmatrix-de21-4k-pro-user-manual.pdf"
+    "title": "AVMATRIX DE21-4K PRO user manual (dealer-hosted vendor manual)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1941622-REG/avmatrix_de21_4k_pro_4k_hdmi_ndi_encoder.html"
+    "title": "B&H AVMATRIX DE21-4K PRO specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Manual also lists 4096x2160p60 input/output timings; 3840x2160p60 recorded as the canonical UHD encode mode."
+  - "Encoding/decoding operates in one direction at a time, not simultaneously."
+  - "Seller table lists HDR Support as No while vendor material does not address HDR; HDR encode stays unknown."
+"research_status": "documented"
+"research_group": "professional_capture"

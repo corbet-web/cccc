@@ -1,0 +1,51 @@
+"id": "unisheen-uc4k60h"
+"brand": "Unisheen"
+"model": "UC4K60H"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc4k60h-4k60-hdmi-pcie-capture-card--2160p60-ultra-hd-video-input-for-gaming-streaming--professional-production"
+"summary": "Single-channel 4K60 HDMI 2.0 PCIe x4 capture card with YUV2 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4; compatible with x8 and x16 slots"
+  "hdmi_input": "HDMI 2.0 up to 20 Gb/s; 2160p60/30/24, 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "2160p60 and 1080p50/60 capture; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc4k60h-4k60-hdmi-pcie-capture-card--2160p60-ultra-hd-video-input-for-gaming-streaming--professional-production"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc4k60h-4k60-hdmi-pcie-capture-card--2160p60-ultra-hd-video-input-for-gaming-streaming--professional-production"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI 2.0 loop output at 2160p60; vendor headline says capture and monitor simultaneously"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "HDMI embedded"
+  "dimensions": "95x60 mm; full and half-height brackets"
+"notes":
+  - "Vendor lists input timings plus a YUV2 4:2:2 output color space; modes pair the top listed timings with that output."
+"sources":
+  - "url": "https://www.unisheen.cn/uc4k60h-4k60-hdmi-pcie-capture-card--2160p60-ultra-hd-video-input-for-gaming-streaming--professional-production"
+    "title": "UC4K60H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

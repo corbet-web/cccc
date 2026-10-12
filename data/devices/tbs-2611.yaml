@@ -1,0 +1,44 @@
+"id": "tbs-2611"
+"brand": "TBS"
+"model": "2611"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2611-1-hdmi-2-av-or-cvbs-video-encoder.html"
+"summary": "Three-input streaming encoder with one HDMI and two CVBS inputs; H.265/H.264 encode to 1080p60 over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone appliance; 100/1000M Ethernet with browser configuration"
+  "hdmi_input": "1x HDMI input; timings to 1920x1080p"
+  "analog_input": "2x CVBS inputs; SD timings listed among input resolutions"
+  "capture_summary": "1080p60 H.265/H.264 main and sub-stream IP encode; per-input encode sizes not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tbsdtv.com/products/tbs2611-1-hdmi-2-av-or-cvbs-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 main and H.264 baseline/main/high profile encoding; 16 Kbps to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "Main and sub TS streams over RTSP, RTP, RTMP, HTTP, UDP unicast and multicast, ONVIF"
+  "os_support": "Standalone operation with browser configuration"
+  "audio": "HDMI embedded, 2x AV and 3.5 mm audio with gain; MP3 and G.711 encoding"
+  "dimensions": "100 x 118 x 40 mm; 0.3 kg; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2611-1-hdmi-2-av-or-cvbs-video-encoder.html"
+    "title": "TBS2611 1 HDMI plus 2 AV/CVBS video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 1080p60 pairing is stated explicitly as 1080 at 60 fps; no per-input encode size is given for the CVBS inputs, so they carry no mode."
+  - "No HDCP statement found on the page; bit depth is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

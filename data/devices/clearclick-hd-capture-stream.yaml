@@ -1,0 +1,45 @@
+"id": "clearclick-hd-capture-stream"
+"brand": "ClearClick"
+"model": "HD Capture + Stream"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/clearclick-hd-capture-stream-usb-hd-capture-card-for-hdmi-capture-and-live-streaming-simultaneously-4k-input-1080p-capture-to-usb-drive-or-computer"
+"origin": "Brand origin not verified"
+"summary": "Discontinued hybrid device that captures 1080p60 to a USB drive while simultaneously streaming or recording to a computer."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recording to USB flash drive, or live streaming and recording to PC, Mac or Linux"
+  "hdmi_input": "HDMI input up to 4K60"
+  "passthrough": "HDMI passthrough up to 4K60"
+  "capture_summary": "Up to 1080p60 capture to USB drive and simultaneous PC streaming or recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/clearclick-hd-capture-stream-usb-hd-capture-card-for-hdmi-capture-and-live-streaming-simultaneously-4k-input-1080p-capture-to-usb-drive-or-computer"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "USB-drive file container and codec unstated on the page"
+  "os_support": "Windows, Macintosh and Linux; no drivers required"
+  "audio": "3.5 mm microphone input and headphone output stated"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "Input and passthrough maxima (4K60) are kept separate from the recording maximum (1080p60)."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes the device does not record or stream from content-protected or copyrighted HDMI sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/clearclick-hd-capture-stream-usb-hd-capture-card-for-hdmi-capture-and-live-streaming-simultaneously-4k-input-1080p-capture-to-usb-drive-or-computer"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/clearclick-hd-capture-stream-usb-hd-capture-card-for-hdmi-capture-and-live-streaming-simultaneously-4k-input-1080p-capture-to-usb-drive-or-computer"
+    "title": "HD Capture + Stream"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

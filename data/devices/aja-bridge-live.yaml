@@ -1,0 +1,38 @@
+"id": "aja-bridge-live"
+"brand": "AJA Video Systems"
+"model": "BRIDGE LIVE"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/bridge-live"
+"origin": "United States"
+"summary": "1RU streaming appliance with bidirectional 12G/3G-SDI and IP for multi-channel H.265/H.264 encode, decode and transcode."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Standalone 1RU appliance with redundant power; IP network plus SDI I/O"
+  "sdi_input": "Bidirectional SDI I/O across two models: 12G-4 carries up to 4x bidirectional 12G-SDI for multi-channel UHD, 3G-8 carries up to 8x 3G-SDI channels on DIN 1.0/2.3 for multi-channel HD"
+  "passthrough": "Not applicable; encode/decode/transcode between SDI and IP streaming protocols"
+  "capture_summary": "No host capture; bidirectional streaming conversion for UHD or HD workflows"
+  "capture_modes": []
+  "onboard_encoding": "H.265 (HEVC), H.264 (AVC/MPEG-4) and H.262 (MPEG-2) plus optional NDI, JPEG 2000 and JPEG XS"
+  "encoded_host_output": "SRT, UDP, HLS, RTP, RTMP/S and MPEG-TS transport for contribution and direct-to-audience delivery"
+  "streaming_protocols": "SRT, UDP, HLS, RTP, RTMP/S, MPTS input; MPEG-TS, NDI, AVC-TS and fragmented MP4 transport"
+  "audio": "Multi-channel audio with metadata handling per streaming configuration"
+  "hdr_passthrough": "HDR/SDR workflows from SDI source to SDI destination; HDR over SDI end-to-end via VPID signaling"
+"notes":
+  - "Developed with Comprimato; BRIDGE LIVE IP is an ST 2110-focused sibling not covered by this record."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/bridge-live"
+    "title": "BRIDGE LIVE product page (SDI/IP streaming conversion)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/bridge-live/spec-sheet.pdf"
+    "title": "BRIDGE LIVE spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

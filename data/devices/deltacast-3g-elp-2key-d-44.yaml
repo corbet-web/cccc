@@ -1,0 +1,40 @@
+"id": "deltacast-3g-elp-2key-d-44"
+"brand": "Deltacast"
+"model": "DELTA-3G-elp-2key-d 44"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-2key-d-44/"
+"summary": "Dual 3G keyer card with 4 inputs, 4 outputs and dual genlock for 8-channel keying."
+"specs":
+  "host_interface": "PCIe Gen2 x8; low-profile, half-length"
+  "sdi_input": "4 inputs plus 4 outputs, SD to 3G-SDI; DIN 1.0/2.3; dual genlock; bypass relays"
+  "passthrough": "Bypass relays stated"
+  "capture_summary": "8-channel card with two keyers to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed; two keyers dimensioned to 1080p60. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-2key-d-44/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware keyer path with programmable colour converters; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 16 channels per HD link or 32 per 3G link per family spec"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-2key-d-44/"
+    "title": "DELTA-3G-elp-2key-d 44 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,29 @@
+"id": "smtav-av-splitter-1-in-4-out"
+"brand": "SMTAV"
+"model": "1-In 4-Out AV Splitter"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/1-in-4-out-av-audio-and-video-splitter"
+"summary": "Composite analog AV distribution amplifier splitting 1 input to 4 outputs at up to 480p."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone distribution amplifier; no software"
+  "capture_summary": "No capture; analog distribution appliance"
+  "capture_modes": []
+  "audio": "1-channel stereo input, 4-channel stereo output stated"
+  "dimensions": "135 x 81 x 38 mm"
+  "other_features": "1-channel AV input with 4 synchronous AV outputs, each independently amplified; resolution to 480p; 50 Hz to 5.5 MHz video bandwidth; metal shell"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/1-in-4-out-av-audio-and-video-splitter"
+    "title": "SMTAV 1-in 4-out AV splitter official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Composite analog device; no digital video interface applies."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

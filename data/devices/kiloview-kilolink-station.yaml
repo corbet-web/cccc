@@ -1,0 +1,33 @@
+"id": "kiloview-kilolink-station"
+"brand": "Kiloview"
+"model": "KiloLink Station Pro"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/ctrl/kilolink-station/"
+"summary": "Hardware bonding receiver and management platform: up to 8 P3/P3 Mini streams decoded to 4x 1080p60 SDI plus 4Kp60 HDMI, local SSD recording."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "5G and 1G network interfaces with load balancing and failover; half-1U hardware appliance with bonding reception plus device management"
+  "capture_modes": []
+  "video_output": "Pro edition: 4x 3G-SDI up to 1920x1080p60 with synchronization plus 1x 4K HDMI 2.0b up to 4Kp60; 2x2 multiview or single-output modes (Standard edition is IP-only)"
+  "decode_summary": "H.264/H.265 decoding of bonded streams from up to 8 P3 or P3 Mini encoders simultaneously"
+  "stream_input": "KiloLink bonded streams; NDI HX, SRT, RTMP, RTP/RTSP, UDP, HLS conversion for received encoder streams"
+  "standalone_recording": "Local recording to Kiloview Storage Stick SSD (1 TB/2 TB industrial NVMe); the every-incoming-stream wording sits in the general feature block, so per-stream scope for the Pro is not established"
+  "audio": "3.5 mm audio line out"
+  "os_support": "Standalone appliance with user interface and API; centralized management of registered encoders"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/ctrl/kilolink-station/"
+    "title": "Kiloview KiloLink Station Pro Hardware Bonding Receiver"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: 8x P3/P3 Mini reception, 4x SDI 1080p60 plus 4K HDMI outputs, H.264/H.265 decode, SSD local recording."
+"notes":
+  - "Recorded as an IP decoder because its video function is decoding bonded streams to SDI/HDMI; recording and management are described in specs."
+  - "The page covers Standard (IP-only) and Pro (with 4x SDI) editions; video outputs here are the Pro edition."
+  - "No HDR or HDCP statement was found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

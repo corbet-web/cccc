@@ -1,0 +1,33 @@
+"id": "pengo-videosync-game-capture-card"
+"brand": "Pengo"
+"model": "VideoSync Game Capture Card 8RGRAH02C02B0PE"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/pengo/page/B3FCA6ED-1E3D-4F55-82E9-AECD3354879C"
+"origin": "Brand origin not verified"
+"summary": "VideoSync capture card advertised with 4K60 HDR video and high-refresh VRR passthrough; full spec table unverified."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB connection implied by capture-card use; exact interface unverified"
+  "hdmi_input": "HDMI input implied; timing table unverified"
+  "passthrough": "1080p240 and 1440p144 HDMI pass-through with FreeSync (VRR) as stated in the seller teaser"
+  "capture_summary": "Teaser states 4K60 HDR video without recording-versus-passthrough separation; full mode table unverified"
+  "capture_modes": []
+  "onboard_encoding": "Not documented in the sources checked"
+  "uvc_uac": "Not established in the sources checked"
+"notes":
+  - "Pengo's own site is unreachable (repurposed domain); only a seller teaser and a manual index entry proving the model number could be checked."
+  - "The teaser text was captured from search-rendered page text because the store page content did not render statically; a manufacturer manual is needed to confirm."
+  - "No HDCP statement was found for this product."
+  - "The 4K60 HDR teaser gives no recording-versus-passthrough separation, so no capture mode is recorded."
+  - "No brand-origin statement was found, so origin is left unverified."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/stores/pengo/page/B3FCA6ED-1E3D-4F55-82E9-AECD3354879C"
+    "title": "pengo: GRABBER - Amazon.com"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

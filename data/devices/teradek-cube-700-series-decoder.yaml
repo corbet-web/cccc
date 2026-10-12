@@ -1,0 +1,36 @@
+"id": "teradek-cube-700-series-decoder"
+"brand": "Teradek"
+"model": "Cube 700-series decoder"
+"category": "ip_decoder"
+"origin": "United States"
+"manufacturer_url": "https://d1xl95ab8ijfds.cloudfront.net/Public/Cube600/Docs/Teradek_Cube_Reference_Guide_v5_0718.pdf"
+"summary": "Discontinued camera-top HEVC/AVC decoder with HDMI and 3G-SDI outputs to 1080p60, companion to the Cube 700-series encoders."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; Gigabit Ethernet and USB (Wi-Fi on the 775 sibling only)"
+  "capture_modes": []
+  "video_output": "HDMI 1.4a full-size and SD/HD/3G-SDI BNC outputs with supported output resolutions to 1080p60"
+  "decode_summary": "H.265 and H.264 Baseline/Main/High decompression at 250 Kbps to 30 Mbps with scaler and deinterlacer"
+  "stream_input": "RTMP, RTP, RTSP, RTSP over HTTP and MPEG-TS (paid license) from Cube encoders and Core"
+  "audio": "AAC-LC and MPEG Layer 2; embedded output plus analog and headphone output"
+  "os_support": "Standalone operation with web UI and OLED display"
+  "dimensions": "4.75 x 3 x 1.1 in (120.7 x 76.2 x 27.9 mm); 11.6 oz (328.9 g); milled aluminum"
+  "power": "2-pin locking connector, 6 to 28V DC; 8 W nominal (the 7 W no-WiFi figure applies to 700-series encoders only)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://d1xl95ab8ijfds.cloudfront.net/Public/Cube600/Docs/Teradek_Cube_Reference_Guide_v5_0718.pdf"
+    "title": "Cube 600/700 reference guide (700-series decoder table)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and decode capability is described in specs."
+  - "Drafted as teradek-cube-725, but neither 725 nor 10-0735 appears in the opened manual and the Cube 755 page (SKU 10-0755) never mentions a 725, so the record is renamed to cover the documented 700-series decoder family without asserting a 725 SKU."
+  - "The Cube 775 (SKU 10-0775) adds dual-band AC Wi-Fi to identical video specs and is covered by this record."
+  - "The H.264-only 600-series decoders (Cube 625 and 675, same outputs per the 600 decoder column) are noted here and not given a separate file."
+  - "Matched encoder/decoder Cubelet pairs are vendor bundles, not separate hardware."
+  - "No HDCP statement was found in the opened vendor manual."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,44 @@
+"id": "uray-uhe265-8l-3u"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-8L-3U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-182.html"
+"summary": "Discontinued 3U rack 8-channel HDMI H.265, H.264 and MJPEG encoder with loop-outs, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "8 x HDMI, HDCP supported without version stated"
+  "passthrough": "8 x HDMI loop-out per title; loop timing not stated in text"
+  "capture_summary": "1080p60 H.265/H.264/MJPEG over IP per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20220524004638/https://www.szuray.com/h-pd-182.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264, MJPEG; 4 streams per channel"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support without a version; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20220524004638/https://www.szuray.com/h-pd-182.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220524004638/https://www.szuray.com/h-pd-182.html"
+    "title": "URayTech UHE265-8L-3U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

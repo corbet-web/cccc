@@ -1,0 +1,29 @@
+"id": "orivision-eh2016"
+"brand": "Orivision"
+"model": "ZY-EH2016"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20220501224051/https://orivision.cn/"
+"origin": "China, Nantong"
+"summary": "Discontinued 3U rack 16-channel H.265/H.264 HDMI encoder; detail specs not archived."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "3U rackmount chassis with network streaming; details not archived"
+  "hdmi_input": "16 HDMI inputs stated"
+  "capture_summary": "H.265/H.264 over IP from 16 HDMI channels; encode rates not archived"
+  "capture_modes": []
+  "onboard_encoding": "H.265/H.264 stated; rates not archived"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220501224051/https://orivision.cn/"
+    "title": "Orivision home page snapshot 2022-05-01, ZY-EH2016 listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived home lists ZY-EH2016 as a 3U rack 16-channel H.265/H.264 HDMI encoder; absent from the current site."
+"notes":
+  - "The vendor detail page for this model has no archived capture, so modes and specs stay unknown."
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued."
+"research_status": "partial"
+"research_group": "encoded_oem"

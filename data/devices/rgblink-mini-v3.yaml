@@ -1,0 +1,55 @@
+"id": "rgblink-mini-v3"
+"brand": "RGBlink"
+"model": "mini v3 230-0011-01-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-v3.html"
+"summary": "Third-generation 4-input HDMI streaming switcher with USB 3.0 capture output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A 3.0 capture port plus a USB-A 2.0 record port; USB-C PD power at 12 V/2.5 A; 30 W max; LAN"
+  "hdmi_input": "Four HDMI 2.0 inputs to 3840x2160p60"
+  "passthrough": "Two HDMI 1.3 outputs to 1080p60"
+  "capture_summary": "USB program output to 1920x1080p60 and 1280x720p60; capture pixel format not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output row lists 1920x1080p at 24/25/30/50/60; the program feed mixes the HDMI inputs; format not stated."
+      "source_url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-v3.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output row lists 1280x720p at 60; format not stated."
+      "source_url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-v3.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Record encoding details not stated; streaming runs on the connected computer or over LAN services"
+  "encoded_host_output": "USB webcam program output; codec not stated"
+  "standalone_recording": "USB 2.0 record port exists; record format, resolution and rate not stated"
+  "audio": "3.5 mm audio in and out"
+  "dimensions": "180.5 x 112.7 x 55.9 mm; 0.5 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-v3.html"
+    "title": "mini v3 streaming switcher product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Earlier mini generations (mini, mini+, second-generation mini) are separate records; their specs were not copied here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

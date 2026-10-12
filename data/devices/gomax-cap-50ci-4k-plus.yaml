@@ -1,0 +1,83 @@
+"id": "gomax-cap-50ci-4k-plus"
+"brand": "GoMax"
+"model": "CAP-50CI-4K-PLUS"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1016"
+"origin": "Taiwan"
+"summary": "USB-C 4K30 capture box with 4K120 HDMI 2.1 loopout and HDR10 to SDR conversion."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1 Type-C; UVC 1.0/1.1/1.5 stated"
+  "hdmi_input": "HDMI 2.1 input and output up to 4K120 4:4:4/4:2:2/4:2:0"
+  "passthrough": "HDMI 2.1 loopout up to 4K120; 4K120 HDR playback on the output while streaming SDR stated"
+  "capture_summary": "4K30 RGB/YUY2/NV12 and 1080p120 with SDR quality"
+  "onboard_encoding": "Software compression stated; USB format matrix as recorded in modes"
+  "hdr_capture": "HDR10 to SDR conversion; capture stated with SDR quality"
+  "latency": "3-4 ms at 1080p vendor claim"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "HDMI embedded audio, stereo and microphone input with volume knob"
+  "dimensions": "216 g"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen 1 matrix (RGB/YUY2/NV12) captures up to 4K30; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1016"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen 1 matrix captures up to 4K30; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1016"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen 1 matrix captures up to 4K30; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1016"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Recorded with SDR quality; per-format rate table not published for this rate"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1016"
+      "evidence_type": "manufacturer"
+      "hdr": false
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.3 and 1.4 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1016"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1016"
+    "title": "GoMax CAP-50CI-4K-PLUS USB-C 4K120 capture box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 4K120 headline describes input and loopout, not capture."
+  - "Headline bullets give the per-format USB matrix used for the 4K30 modes; 1080p120 has no stated pixel format."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

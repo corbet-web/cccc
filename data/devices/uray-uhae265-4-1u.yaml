@@ -1,0 +1,32 @@
+"id": "uray-uhae265-4-1u"
+"brand": "URayTech/URayCoder"
+"model": "UHAE265-4-1U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-157.html"
+"summary": "Discontinued 1U rack 4-channel HDMI plus analog H.265 and H.264 encoder without captured specs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "hdmi_input": "HDMI input per title"
+  "analog_input": "AV, CVBS and RCA inputs per title"
+  "passthrough": "No loop-out established in captured text"
+  "capture_summary": "4-channel HDMI plus analog encoding over IP per title; no machine-readable combination"
+  "capture_modes": []
+  "onboard_encoding": "H.265, H.264 per title"
+  "encoded_host_output": "IP streams; details not stated in captured text"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Snapshot renders title and model only without a spec table, so no capture mode is recorded and research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220523232636/https://www.szuray.com/h-pd-157.html"
+    "title": "URayTech UHAE265-4-1U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

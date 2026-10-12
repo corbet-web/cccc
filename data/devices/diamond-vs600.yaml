@@ -1,0 +1,37 @@
+"id": "diamond-vs600"
+"brand": "Diamond"
+"model": "VS600 V-Stream Wireless HDMI Extender Kit"
+"category": "extender"
+"origin": "US brand"
+"summary": "Wireless HDMI sender and receiver kit for multi-room 1080p extension with IR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "No PC required; plug-and-play transmitter and receiver"
+  "hdmi_input": "HDMI input on transmitter with HDMI loop output; HDMI output on receiver"
+  "passthrough": "HDMI loop output on transmitter"
+  "capture_summary": "Extender only; no capture modes"
+  "capture_modes": []
+  "onboard_encoding": null
+  "os_support": "No PC required"
+  "audio": "Wireless HDMI audio transmission; IR 20-60 kHz remote passthrough"
+  "wireless": "5 GHz; point-to-point or one sender to up to two receivers; selectable channels"
+  "max_resolution": "1080p full HD; HDMI 1.3"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Supports HDMI 1.3 and is compatible with HDCP 1.2."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20260217202433/https://www.diamondmm.com/product/vs600/"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260217202433/https://www.diamondmm.com/product/vs600/"
+    "title": "Archived Diamond VS600 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states wireless 1080p HDMI TX/RX, HDMI 1.3 with HDCP 1.2, 5 GHz operation, IR passthrough and range figures."
+"notes":
+  - "The vendor page contradicts itself on range (300 ft in the description, 150 ft in the spec bullets); both figures are preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

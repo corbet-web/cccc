@@ -1,0 +1,73 @@
+"id": "atomos-shogun-connect"
+"brand": "Atomos"
+"model": "Shogun Connect"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "7-inch network-connected monitor-recorder; records 4Kp60 video and up to 8Kp30 ProRes RAW with streaming and cloud."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; SSD media; built-in Wi-Fi 6, Gigabit Ethernet and cellular hotspot support"
+  "hdmi_input": "HDMI 2.0 input"
+  "sdi_input": "12G-SDI alongside HDMI"
+  "capture_summary": "4K DCI/UHD up to 60p; 8K RAW up to 30p and 4K RAW up to 120p via HDMI; 1080p up to 120p; livestreaming"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor resolution table lists 4K DCI/UHD up to 4Kp60 with no per-input split."
+      "source_url": "https://web.archive.org/web/20231001175528/https://www.atomos.com/products/shogun-connect"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "input": "hdmi"
+      "conditions": "8K RAW via HDMI from compatible cameras; exact 8K raster not stated."
+      "source_url": "https://web.archive.org/web/20231001175528/https://www.atomos.com/products/shogun-connect"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "input": "hdmi"
+      "conditions": "4K RAW from compatible cameras over HDMI."
+      "source_url": "https://web.archive.org/web/20231001175528/https://www.atomos.com/products/shogun-connect"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "input": "sdi"
+      "conditions": "4K RAW from compatible cameras over SDI."
+      "source_url": "https://web.archive.org/web/20231001175528/https://www.atomos.com/products/shogun-connect"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor resolution table lists FHD up to 1080p120 with no per-input split."
+      "source_url": "https://web.archive.org/web/20231001175528/https://www.atomos.com/products/shogun-connect"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes, Avid DNxHD/HR or H.265; livestreaming to online services"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20231001175528/https://www.atomos.com/products/shogun-connect"
+    "title": "Atomos Shogun Connect product page (archived 2023)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 2K RAW row is scoped to SDI on the vendor page, so no 2K HDMI mode is recorded."
+  - "Seller listings describe this model as recording up to 4K video with 8Kp30/4Kp120 RAW capability, consistent with the vendor table."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,42 @@
+"id": "kiloview-cv190"
+"brand": "Kiloview"
+"model": "CV190"
+"category": "converter"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20220119203453/https://www.kiloview.com/en/product"
+"summary": "Legacy HDMI/VGA/AV to SDI converter: HDMI up to 1080p60, VGA VESA and CVBS inputs to dual 3G/HD/SD-SDI outputs with scaling."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone converter with USB PC connection for remote control and firmware upgrade"
+  "hdmi_input": "1x HDMI up to 1920x1080p60; HDMI 480i/576i/480p/576p/720p/1080i/1080p rate sets"
+  "vga_input": "1x VGA up to 1920x1080p60 with all VESA standard plus common non-VESA resolutions; YPbPr via VGA adapter"
+  "analog_input": "1x BNC AV (CVBS): PAL 576i / NTSC 480i"
+  "capture_modes": []
+  "video_output": "2x BNC SDI (SD/HD/3G) simultaneously"
+  "conversion": "Frame rate and resolution conversion, scaling up/down, interlace/progressive conversion, 3D noise reduction, color conditioning"
+  "audio": "HDMI audio separation or analog audio input embedded into SDI"
+  "os_support": "Remote control and PC configuration via USB"
+  "dimensions": "120 x 100 x 26 mm; 315 g"
+  "power": "12V 1A; 4 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://avtechltda.com/producto/hdmi-vga-cvbs-to-sdi-converter-kiloview"
+    "title": "Kiloview KV-CV190 HDMI/VGA/AV to SDI Converter (seller listing)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller page with parameter table: HDMI/VGA/AV inputs, 2x SDI out, input format lists, dimensions, 4 W."
+  - "url": "https://web.archive.org/web/20220119203453/https://www.kiloview.com/en/product"
+    "title": "Kiloview Product Center (archived 2022-01-19)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor listing names the CV190 as HDMI/VGA/CVBS to SDI converter."
+"notes":
+  - "Pure converter with no capture or encode path, so capture_modes is empty. Seller listing is the detailed source; treat timings as seller-reported."
+  - "The KV-CV190 user manual states HDMI 1.4/HDCP 1.1 input compatibility per a manual reseller copy; the opened seller page does not state HDCP behavior, so hdcp_claims stays empty and this lead is retained, not established."
+"research_status": "partial"
+"research_group": "encoded_oem"

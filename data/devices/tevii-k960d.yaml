@@ -1,0 +1,91 @@
+"id": "tevii-k960d"
+"brand": "Tevii"
+"model": "K960D"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/k960d.html"
+"summary": "UHD standalone recorder with 1080p60 H.264 recording and 1080p60 UVC output to PC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 2.0 UVC output to PC at 1080p60 for OBS, AMCAP and VLC"
+  "hdmi_input": "HDMI input; listed inputs include 4K30, 1080p60 and lower timings"
+  "vga_input": "VGA input through the MMI cable"
+  "analog_input": "Composite and YPbPr component input through the MMI cable"
+  "passthrough": "HDMI pass-through without stated latency; HDMI output at 1920x1080p60"
+  "capture_summary": "Standalone H.264 recording at 1080p60, 720p60, 1024x768p60 and 1280x800p60; UVC output to PC at 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 18 Mbps"
+      "source_url": "https://www.tevii.com/k960d.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 18 Mbps"
+      "source_url": "https://www.tevii.com/k960d.html"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 18 Mbps"
+      "source_url": "https://www.tevii.com/k960d.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 800
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 18 Mbps"
+      "source_url": "https://www.tevii.com/k960d.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC output to PC; stream format not stated"
+      "source_url": "https://www.tevii.com/k960d.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware encoding up to 1080p60 at up to 18 Mbps"
+  "standalone_recording": "USB hard drive up to 8 TB and flash drive up to 512 GB; automatic new file after each 4 GB or 16 GB"
+  "os_support": "Windows PC applications and scheduled OSD recording"
+  "audio": "Microphone input and line input and output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/k960d.html"
+    "title": "Tevii K960D UHD PVR"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording resolutions are stated globally, so the modes use the HDMI input while the device also records from VGA, component and composite inputs."
+  - "The 4K30 input timing is downscaled because standalone recording tops out at 1080p60."
+"research_status": "partial"
+"research_group": "encoded_oem"

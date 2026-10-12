@@ -6,6 +6,9 @@
 "manufacturer_url": "https://www.umagicap.com/product/ums600"
 "summary": "4K60 onboard H.264/H.265 recording; USB UVC mode separately advertised"
 "specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
   "host_interface": "USB 3.0 UVC"
   "hdmi_input": "HDMI 2.0, 3840x2160p60; USB-C DP Alt Mode input, 65 W PD"
   "passthrough": "3840x2160p60"
@@ -19,6 +22,8 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": "HDMI input; 4K60 is the stated overall maximum recording, not a per-input binding"
       "source_url": "https://www.umagicap.com/js/umagicap.js"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
@@ -45,7 +50,7 @@
   - "url": "https://www.umagicap.com/js/umagicap.js"
     "title": "UMAGICAP site application product specification data"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": "HTML is JS-only; read static product data inside site JS."
 "notes":
   - "Do not transfer C4i Velocap UMS600 local-HDCP-removal claim to this exact OEM variant; firmware equivalence unknown."

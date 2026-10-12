@@ -1,0 +1,33 @@
+"id": "aja-v2analog"
+"brand": "AJA Video Systems"
+"model": "V2Analog"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/v2analog"
+"origin": "United States"
+"summary": "SDI-to-analog mini-converter taking HD/SD-SDI input to component or composite analog output over a 10-bit path."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; DIP-switch plus USB Mini-Config setup"
+  "sdi_input": "HD/SD-SDI input for conversion to analog monitoring outputs"
+  "passthrough": "YPbPr (SMPTE/EBU-N10), Betacam or RGB component plus NTSC/PAL and YC composite outputs; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI-to-analog conversion at SD or HD resolutions"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+"notes":
+  - "Built for integrating analog monitors and tape decks into digital workflows."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/v2analog"
+    "title": "V2Analog product page (SDI input, analog outputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/v2analog/spec-sheet.pdf"
+    "title": "V2Analog spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

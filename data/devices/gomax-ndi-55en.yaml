@@ -1,0 +1,47 @@
+"id": "gomax-ndi-55en"
+"brand": "GoMax"
+"model": "NDI-55EN"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/995"
+"origin": "Taiwan"
+"summary": "HDMI 2.0 to NDI encoder with 1080p60 NDI output and 4K60 loop."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet NDI streaming with PoE; web and IP control"
+  "hdmi_input": "HDMI 2.0a input; 4K60 sources accepted"
+  "passthrough": "HDMI loop-out up to 4K60"
+  "capture_summary": "1080p60 NDI encode"
+  "onboard_encoding": "NDI encoding stated"
+  "encoded_host_output": "NDI over Ethernet"
+  "audio": "Stereo input with HDMI embedded audio; tally LED strip"
+  "dimensions": "188 g; portable aluminum housing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI"
+      "codec": "NDI"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/995"
+      "evidence_type": "manufacturer"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/995"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/995"
+    "title": "GoMax NDI-55EN HDMI to NDI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor does not specify NDI High Bandwidth versus HX; the stream type is recorded as NDI only."
+  - "NDI 1080p core with tally, preview and program indicators stated."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

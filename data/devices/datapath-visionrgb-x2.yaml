@@ -1,0 +1,47 @@
+"id": "datapath-visionrgb-x2"
+"brand": "Datapath"
+"model": "VisionRGB-X2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"summary": "Discontinued dual-channel DVI/analogue RGB PCI-X capture; DVI modes to 1920x1200, typically up to 60 fps within bus bandwidth."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "64-bit PCI-X half size plug-in card, 105mm x 170mm (500 MB/s sustained)"
+  "hdmi_input": "2x DVI-I connectors with DVI/HDMI adapter; DVI single link to 165 MHz, analogue RGB to 170 MHz"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Two channels; DVI single-link modes to 1920x1200; update rate typically up to 60 fps limited by PCI bandwidth"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": null
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Highest DVI single-link mode listed at 24-bit sampling; update rate stated only as typically up to 60 fps limited by PCI bandwidth, not bound to this resolution."
+      "source_url": "https://web.archive.org/web/20161216165857/http://datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-X2_capture_card_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP, Server 2003, Vista, Server 2008 and Windows 7 (x86 and x64)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet marks HD modes via the Component-DVI connector as HDCP modes not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://web.archive.org/web/20161216165857/http://datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-X2_capture_card_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20161216165857/http://datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-X2_capture_card_datasheet.pdf"
+    "title": "VisionRGB-X2 archived vendor datasheet (December 2016 snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This card uses a PCI-X host interface rather than PCI Express; the closest catalogue category is retained and the interface is stated exactly here."
+"research_status": "documented"
+"research_group": "professional_capture"

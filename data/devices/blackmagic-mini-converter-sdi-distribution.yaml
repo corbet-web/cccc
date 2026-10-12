@@ -1,0 +1,31 @@
+"id": "blackmagic-mini-converter-sdi-distribution"
+"brand": "Blackmagic Design"
+"model": "Mini Converter SDI Distribution"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "1 to 8 re-clocked SD/HD SDI distribution amplifier with automatic SD, HD and 3G-SDI switching to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "Single SD, HD or 3G-SDI input distributed to 8 re-clocked SDI outputs matching the input up to 1080p60"
+  "max_format": "1080p60"
+  "audio": "Passes ASI, ancillary and embedded audio formats"
+  "host_interface": "Standalone distribution converter; 12V universal power supply"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (SDI Distribution section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SD/HD model for use without the cost of the Ultra HD 4K distribution variant."
+"research_status": "documented"
+"research_group": "professional_capture"

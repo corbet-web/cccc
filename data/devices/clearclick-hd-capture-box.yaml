@@ -1,0 +1,54 @@
+"id": "clearclick-hd-capture-box"
+"brand": "ClearClick"
+"model": "HD Capture Box"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/hd-capture-box"
+"origin": "Brand origin not verified"
+"summary": "Discontinued button-operated standalone HDMI recorder for 1080p and 720p video with no live streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recording to USB flash drive or USB hard drive; no computer required"
+  "hdmi_input": "HDMI video sources including gaming devices"
+  "passthrough": "HDMI pass-through for gaming while recording; passthrough resolution unstated"
+  "capture_summary": "1080p and 720p video stated without frame rates"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/hd-capture-box"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/hd-capture-box"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "File container and codec unstated on the page"
+  "audio": "1/8-inch microphone and headset input jack for extra audio"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "The vendor states this device does not live stream."
+  - "Recording frame rates are unstated, so fps is left null."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor says the device does not record or pass through from HDMI sources with HDCP content protection enabled."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/hd-capture-box"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/hd-capture-box"
+    "title": "HD Capture Box"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

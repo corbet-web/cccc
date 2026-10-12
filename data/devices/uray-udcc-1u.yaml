@@ -1,0 +1,29 @@
+"id": "uray-udcc-1u"
+"brand": "URayTech/URayCoder"
+"model": "UDCC-1U"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-218.html"
+"summary": "Discontinued USB 3.0 DVI host capture dongle without captured specs."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "USB 3.0 per title"
+  "dvi_input": "DVI input per title"
+  "passthrough": "No loop-out established in captured text"
+  "capture_summary": "DVI host capture; resolution, fps and pixel format not stated in captured text"
+  "capture_modes": []
+  "os_support": "Host application details not established"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Snapshot renders model and title only without a spec table, so no capture mode is recorded and research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240915001619/https://www.szuray.com/h-pd-218.html"
+    "title": "URayTech UDCC-1U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

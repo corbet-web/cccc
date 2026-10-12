@@ -1,0 +1,85 @@
+"id": "magewell-pro-convert-xmit-aio-4k"
+"brand": "Magewell"
+"model": "Pro Convert Xmit AIO 4K"
+"category": "converter"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-xmit-aio-4k"
+"summary": "Selectable 4K encoder or decoder; HDMI 2.0 and 12G-SDI inputs encode to 4Kp60 streams, or IP streams decode to simultaneous HDMI and SDI outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Gigabit Ethernet with PoE+ plus SFP; standalone, browser-based control"
+  "hdmi_input": "HDMI 2.0 input; signals to 4096x2160p60 with custom EDID"
+  "sdi_input": "SD/HD/3G/6G/12G-SDI BNC input; signals to 4096x2160p60"
+  "hdmi_output": "HDMI 2.0 output to 4096x2160p60 in decoding mode"
+  "sdi_output": "SD/HD/3G/6G/12G-SDI BNC output to 4096x2160p60 in decoding mode"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Encoding mode: primary stream to 4Kp60 plus secondary stream to 1080p60; SpeedHQ, H.264 and HEVC with NDI HX2/HX3 and NDI High Bandwidth"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/HEVC/SpeedHQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Encoding mode primary stream; HDMI input to 4096x2160p60; product overview states SpeedHQ, H.264 and HEVC encoding to 4K."
+      "source_url": "https://www.magewell.com/products/pro-convert-xmit-aio-4k"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/HEVC/SpeedHQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Encoding mode primary stream; SDI input to 4096x2160p60; product overview states SpeedHQ, H.264 and HEVC encoding to 4K."
+      "source_url": "https://www.magewell.com/products/pro-convert-xmit-aio-4k"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Encoding mode H.26x secondary stream, up to 1080p60; SpeedHQ stated only for the primary stream."
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-xmit-aio-4k"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Encoding mode H.26x secondary stream, up to 1080p60; SpeedHQ stated only for the primary stream."
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-xmit-aio-4k"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ, H.264 and HEVC encoding to 4K 4:2:2 8-bit; H.264/HEVC primary/secondary dual streams; NDI 6.3"
+  "encoded_host_output": "H.264/HEVC/SpeedHQ over RTSP, RTMP/S, SRT, NDI HX2/HX3, NDI High Bandwidth, HLS, RIST, ZIXI and related protocols"
+  "decode_summary": "Decoding mode: one 4K60 NDI High Bandwidth or H.26x stream with simultaneous HDMI and SDI output to 4096x2160p60"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "audio": "HDMI 8-channel and SDI 16-channel embedded input at 24-bit 192 kHz; 8-channel AAC encoding"
+  "dimensions": "197 x 116.4 x 41 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-xmit-aio-4k"
+    "title": "Pro Convert Xmit AIO 4K specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/pro-convert-xmit-aio-4k"
+    "title": "Pro Convert Xmit AIO 4K product page, SKU 643200000"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "One device operates as an encoder or a decoder; decoding outputs are described in specs, not modes."
+"research_status": "documented"
+"research_group": "professional_capture"

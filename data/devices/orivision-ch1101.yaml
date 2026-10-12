@@ -1,0 +1,37 @@
+"id": "orivision-ch1101"
+"brand": "Orivision"
+"model": "ZY-CH1101"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/ch1101-120m-1080p-60-hdmi-network-extender"
+"origin": "China, Nantong"
+"summary": "1080p60 HDMI extender to 120 m over CAT6 (100 m CAT5e) with HDMI loop-out, EDID and one-to-many switch distribution."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over RJ45 (568B); point-to-point or point-to-multipoint via gigabit switch to 253 receivers; DC 12 V / 1 A"
+  "hdmi_input": "HDMI 1.3 input to 1920x1080 at 60 Hz and lower timings; 165 MHz pixel clock"
+  "passthrough": "HDMI loop output on the transmitter for a local display"
+  "conversion": "Extension to 120 m over CAT6 or 100 m over CAT5e; EDID matching; automatic adjustment; digital/analog audio forward; RS232 at 115200 baud"
+  "audio": "3.5 mm digital/analog audio, forward transmission"
+  "power": "DC 12 V / 1 A; 5 W per unit"
+  "dimensions": "162 x 89 x 25 mm; 0.3 kg per unit"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDMI 1.3 and HDCP 1.2 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/ch1101-120m-1080p-60-hdmi-network-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ch1101-120m-1080p-60-hdmi-network-extender"
+    "title": "120m 1080P@60 HDMI Network Extender (ZY-CH1101)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p60 extension to 120 m CAT6, loop-out, EDID, HDCP 1.2."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

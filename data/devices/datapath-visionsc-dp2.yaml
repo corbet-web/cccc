@@ -1,0 +1,46 @@
+"id": "datapath-visionsc-dp2"
+"brand": "Datapath"
+"model": "VisionSC-DP2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-dp2/"
+"summary": "Dual-channel DisplayPort 1.2 PCIe capture; vendor states up to 4096x2160 at 60 Hz per input."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "PCIe x8 plug-in card (Gen 3, 6 GB/s net capture bandwidth)"
+  "hdmi_input": "No HDMI connector; 2x locking DisplayPort 1.2 inputs"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to 4096x2160p at 60 Hz on each of two independent inputs"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "input": "displayport"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Per-input ceiling stated as up to 4096x2160p at 60 Hz; RGB and YUV transfer formats listed without per-timing binding."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-dp2/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Linux, Windows 10, Windows 11, Windows Server 2019 / 2022"
+  "dimensions": "110mm x 177mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP input support when the card is used with Datapath graphics cards."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-dp2/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-dp2/"
+    "title": "VisionSC-DP2 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 8K x 8K figure is a maximum capture resolution, not a stated capture timing, so no 8K mode is recorded."
+  - "DisplayPort inputs carry computer video signals; HDMI compatibility via adapters is not stated by the vendor."
+"research_status": "documented"
+"research_group": "professional_capture"

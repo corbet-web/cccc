@@ -1,0 +1,78 @@
+"id": "unisheen-uc3300h-plus"
+"brand": "Unisheen"
+"model": "UC3300H-Plus"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3300h-plus-dual-4k-hdmi-video-capture-box--2-channel-4k30-usb-31-gen-2-plug-and-play-uvc-for-multi-camera-production"
+"summary": "Dual-channel 4K HDMI USB 3.1 Gen 2 capture box; two-channel 4K30 or high-frame-rate 1080p recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 2; USB 3.0 compatible with reduced channel capacity"
+  "hdmi_input": "2x HDMI; 2160p30/25/24, 1440p60/50, 1080p120, 1080p60/50/30/25/24, 1080i and SD timings"
+  "capture_summary": "2160p30, 1080p120, 1080p50/60, 720p50/60 and 576p/480p SD recording; RGB/YUY2/NV12 output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen2 host; up to 2 channels of 4K30"
+      "source_url": "https://www.unisheen.cn/uc3300h-plus-dual-4k-hdmi-video-capture-box--2-channel-4k30-usb-31-gen-2-plug-and-play-uvc-for-multi-camera-production"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen2 host"
+      "source_url": "https://www.unisheen.cn/uc3300h-plus-dual-4k-hdmi-video-capture-box--2-channel-4k30-usb-31-gen-2-plug-and-play-uvc-for-multi-camera-production"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 host limited to 2 channels of 1080p60"
+      "source_url": "https://www.unisheen.cn/uc3300h-plus-dual-4k-hdmi-video-capture-box--2-channel-4k30-usb-31-gen-2-plug-and-play-uvc-for-multi-camera-production"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Stated 720p50/60 recording resolution"
+      "source_url": "https://www.unisheen.cn/uc3300h-plus-dual-4k-hdmi-video-capture-box--2-channel-4k30-usb-31-gen-2-plug-and-play-uvc-for-multi-camera-production"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 10/11, Linux and Mac OS; driver-free"
+  "uvc_uac": "UVC stated"
+  "audio": "Dual HDMI embedded plus external line in; PCM stereo"
+  "dimensions": "108x70x18 mm"
+"notes":
+  - "Modes come from the vendor recording-resolution row, not the wider input list; 1440p input has no stated recording resolution and is specs-only."
+  - "576p/480p SD recording is stated without dimensions and is described in the capture summary only."
+  - "Output color spaces (RGB, YUY2, NV12) are not mapped per recording resolution, so format and bit depth stay null."
+  - "A vendor related-product link names this box UC3300H-P; that URL now resolves to this UC3300H-Plus page, so it is treated as one product."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3300h-plus-dual-4k-hdmi-video-capture-box--2-channel-4k30-usb-31-gen-2-plug-and-play-uvc-for-multi-camera-production"
+    "title": "UC3300H-Plus official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

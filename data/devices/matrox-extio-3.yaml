@@ -1,0 +1,35 @@
+"id": "matrox-extio-3"
+"brand": "Matrox Video"
+"model": "Extio 3 series IP KVM extender"
+"category": "extender"
+"origin": "Canada"
+"summary": "DisplayPort IP KVM family delivering 4Kp60 4:4:4 or quad-1080p60 desktops with USB, audio and RS-232 over standard GbE."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "capture_modes": []
+  "series_overview": "IP KVM transmitter/receiver pairs on standard Gigabit Ethernet with COTS switches; single-cable extension of video, keyboard, mouse, USB 2.0, audio and RS-232 across LAN, WAN or internet"
+  "video_support": "Series spans single 4Kp60 4:4:4 UHD down to quad 1080p60 4:4:4 configurations at low bitrates with smooth playback; per-model timings live in the N3208 and N3408 records"
+  "member_models": "Extio N3208 dual-channel and Extio N3408 quad-channel/4K appliances and PCIe cards, each covered by its own sibling record"
+  "extension": "One-to-one, one-to-many, many-to-one and many-to-many matrix switching with distributed configuration surviving control-system disconnects; aggregator mode and tile view for multi-system control from one station"
+  "security": "AES hardware encryption of AV and USB signals with password protection, Active Directory, HTTPS, IPSec VPN and multi-factor authentication options"
+  "management": "Extio Central Manager software with OSD source previews and hotkeys; developer APIs and white-label options; no software on source hosts"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/20191115104503/https://matrox.com/graphics/en/products/kvm/extio3/"
+    "title": "Extio 3 series product page, archived 2019-11-15 (Matrox via Wayback Machine)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-extio-3-series-datasheet.pdf"
+    "title": "Extio 3 series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Series-level record; exact per-model input counts and timings are recorded in matrox-extio-n3208 and matrox-extio-n3408, not repeated here."
+  - "The archived 2019 series page already names the N3208 and N3408, so no earlier distinct Extio 3 variant is claimed from opened sources."
+  - "Recorded as an extender with empty capture modes because the series transports desktops over IP instead of capturing to a host."
+  - "HDCP behaviour for this series is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

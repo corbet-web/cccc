@@ -1,0 +1,40 @@
+"id": "atomos-shogun-7"
+"brand": "Atomos"
+"model": "Shogun 7"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "7-inch monitor-recorder-switcher; records 4Kp60 ProRes/DNx over HDMI with multicam switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder-switcher; SATA III SSD media"
+  "hdmi_input": "1 x HDMI 2.0 input and loop output"
+  "sdi_input": "Dual/quad-link SDI alongside HDMI"
+  "capture_summary": "4Kp60 ProRes/DNx over HDMI; RAW and ISO switching rows are SDI-scoped, see notes"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "conditions": "Vendor states up to 4Kp60 ProRes and DNx from HDMI mirrorless/DSLR sources."
+      "source_url": "https://web.archive.org/web/20210124092513/https://www.atomos.com/shogun7"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes, Avid DNxHD/HR or CDNG; multicam ISO plus program recording"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20210124092513/https://www.atomos.com/shogun7"
+    "title": "Atomos Shogun 7 product page (archived 2021)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "ProRes RAW rows name SDI RAW cameras (Canon C300 mkII, Panasonic EVA1, Sony FS5 II); no HDMI RAW video mode is established, so no RAW mode is recorded."
+  - "ISO and program recording apply to the switched input streams on this 4xSDI quad-view switcher, so no ISO mode is recorded as an HDMI-input mode."
+  - "HDR conversion rows describe monitoring and output processing, not a recorded HDR mode."
+"research_status": "documented"
+"research_group": "professional_capture"

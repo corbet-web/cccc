@@ -1,0 +1,40 @@
+"id": "gomax-ndi-305c"
+"brand": "GoMax"
+"model": "NDI-305C"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/994"
+"origin": "Taiwan"
+"summary": "HDMI/3G-SDI to NDI transceiver and bidirectional converter; NDI encode rate not stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Gigabit Ethernet NDI streaming with PoE; web, IP and slide-switch control"
+  "hdmi_input": "HDMI 2.0a input and loop up to 4K60 4:4:4 8-bit"
+  "sdi_input": "3G/HD/SD-SDI input; 3G up to 1080p60 4:2:2"
+  "passthrough": "HDMI loop-out up to 4K60; SDI loop-out up to 1080p60"
+  "capture_summary": "NDI encode rate not stated; decode output to 1080p60 SDI/HDMI"
+  "onboard_encoding": "NDI encode/decode with scaler, bandwidth and frame-rate settings; encode rate not stated"
+  "encoded_host_output": "NDI over Ethernet"
+  "audio": "Stereo in/out with SDI or HDMI embedded audio"
+  "dimensions": "480 g; wall-mountable metal housing"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/994"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/994"
+    "title": "GoMax NDI-305C HDMI and SDI to NDI transceiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Overview describes converting HDMI 4K30-and-below sources to NDI and reverse decoding to SDI/HDMI; no NDI output rate is stated."
+  - "Also functions as an HDMI/SDI bidirectional converter with loop-outs."
+  - "NDI 1080p core with tally, preview and program indicators; analog stereo mix and 500 ms audio delay stated."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,45 @@
+"id": "tbs-6304se"
+"brand": "TBS"
+"model": "6304SE"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6304se_quad_hd_hdmi_capture_card.html"
+"summary": "Discontinued quad-input HDMI 1.4a PCIe capture card with H.264 hardware compression; records 1080p TS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x1; H.264 transport stream output"
+  "hdmi_input": "4x HDMI 1.4a inputs per page description; input timings to 1920x1080 60P with no encode-output pairing"
+  "capture_summary": "1080p H.264 hardware-compressed capture as TS; frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MPEG-TS"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20200921183643/https://www.tbsdtv.com/products/tbs6304se_quad_hd_hdmi_capture_card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware compression, real-time recording mode"
+  "os_support": "Windows XP through 10; Linux"
+  "audio": "HDMI embedded audio"
+  "dimensions": "Card 144 x 104.5 mm; 500 g; 12 V, 6 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states quad HDMI/HDCP inputs and a built-in H.264 encoder with HDCP supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20200921183643/https://www.tbsdtv.com/products/tbs6304se_quad_hd_hdmi_capture_card.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20200921183643/https://www.tbsdtv.com/products/tbs6304se_quad_hd_hdmi_capture_card.html"
+    "title": "Archived TBS6304SE quad HD HDMI capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2020 archived vendor page."
+  - "Page input table tops at 1920x1080 60P with no encode-output or fps pairing, so fps stays null; unlike the TBS6304 it states no encode ceiling."
+"research_status": "partial"
+"research_group": "encoded_oem"

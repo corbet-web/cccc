@@ -1,0 +1,62 @@
+"id": "haivision-makito"
+"brand": "Haivision"
+"model": "Makito Compact HD H.264 Encoder (B-290E-DVI / B-290E-HDSDI, incl. Makito Air)"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20110217114255/http://www.haivision.com/products/makito-encoder"
+"origin": "Canada"
+"summary": "Discontinued first-generation compact H.264 IP encoder: SDI/HD-SDI/3G-SDI plus composite/S-Video, or DVI-I with component, up to 1080p60 over IP."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "dvi"
+    - "analog"
+  "host_interface": "Compact appliance, high-density 4U chassis up to 21 encoders, or ruggedized Makito Air chassis; Ethernet control and streaming"
+  "sdi_input": "BNC plus S-Video connectors: composite (CVBS), S-Video, SD-SDI, HD-SDI and 3G-SDI including 1080p50/60"
+  "dvi_input": "DVI-I connector: component analog (Y,Pb,Pr/RGBHV) or digital (Y,Cb,Cr/DVI), SD/HD video and computer graphics to 1280x1024 at 75 Hz"
+  "capture_summary": "H.264 encoding of SDI, DVI or analog inputs; 1080p60 with metadata over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Makito-SDI 3G-SDI input including 1080p50/60"
+      "source_url": "https://www.manualslib.com/manual/1270837/Haivision-Makito.html"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "DVI-I input, component analog or digital 1080p60"
+      "source_url": "https://www.manualslib.com/manual/1270837/Haivision-Makito.html"
+      "evidence_type": "manual"
+  "onboard_encoding": "H.264 streaming with image snapshots and still-image insertion on pause"
+  "encoded_host_output": "IP streaming of 1080p60 with metadata"
+  "os_support": "Web interface and CLI per user guide; no host capture driver"
+"notes":
+  - "Discontinued predecessor of the Makito X; covers the DVI and SDI models plus the ruggedized Makito Air, which share the encoder."
+  - "The archived 2011 page lists HDMI among the formats (HD-SDI / DVI / Component / SXGA / HDMI) without saying input or output, so no HDMI input is recorded."
+  - "A same-era Makito decoder product page existed (archived 2011) but web.archive.org was offline during research, so no decoder record was created."
+  - "No HDCP statement was found in the opened manual text; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/1270837/Haivision-Makito.html"
+    "title": "Haivision Makito User Manual v2.1.0 (vendor manual hosted by manual library)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor user guide for the B-290E-DVI and B-290E-HDSDI encoders and Makito Air."
+  - "url": "https://web.archive.org/web/20110217114255/http://www.haivision.com/products/makito-encoder"
+    "title": "Makito Encoder product page (archived 2011-02-17; 1080p60 H.264, HD-SDI/DVI/Component, ~55 ms)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

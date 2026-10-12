@@ -1,0 +1,63 @@
+"id": "pengo-4k-hdmi-grabber"
+"brand": "Pengo"
+"model": "4K HDMI Grabber 8RGRA-H01HU4T0PE"
+"category": "usb_capture"
+"manufacturer_url": "https://globalpr.agency/press-room/pengo/press-releases/article/capture-your-4k-gameplay-with-lag-free-full-quality-passthrough"
+"origin": "Brand origin not verified"
+"summary": "USB 3.0 HDMI capture box with uncompressed 1080p60 capture, 4K loop-through and headset audio ports."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-A for power and video (USB 2.0 compatible); UVC"
+  "hdmi_input": "HDMI 2.0 4:4:4 input up to 3840x2160p60"
+  "passthrough": "HDMI loop-through up to 3840x2160p60; vendor press release also claims 4096x2160p60"
+  "capture_summary": "Up to 1080p60 uncompressed over USB 3.0; lighter color-space compression on USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Uncompressed over USB 3.0"
+      "source_url": "https://globalpr.agency/press-room/pengo/press-releases/article/capture-your-4k-gameplay-with-lag-free-full-quality-passthrough"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://static.bhphoto.com/lit_files/628203.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "UVC color spaces YUY2 (4:2:2) and RGB 4:4:4 (MJPG) listed without per-mode mapping; no onboard H.264/H.265 output documented"
+  "audio": "3.5 mm microphone input and headphone output for commentary"
+  "os_support": "Windows 8 and above; Mac OS X 10.13 and above"
+  "uvc_uac": "UVC stated"
+"notes":
+  - "The manual lists further USB rate variants (1080p at 24, 25, 30 and 50 fps; 720p at 30 and 50 fps; 640x480p60), not recorded as separate modes here."
+  - "No 4K USB capture mode is stated; 4K timings are input and loop-through only."
+  - "The press release passthrough claim of 4096x2160p60 differs from the manual 3840x2160p60 input; both are kept as vendor statements."
+  - "The manual states interlaced formats such as 1080i are not supported."
+  - "The press-release dateline city is the PR agency location, not a brand-origin statement, so origin is left unverified."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual notes the device cannot record HDCP content such as DVD or Blu-ray players."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://static.bhphoto.com/lit_files/628203.pdf"
+    "evidence_type": "manual"
+"offers": []
+"sources":
+  - "url": "https://globalpr.agency/press-room/pengo/press-releases/article/capture-your-4k-gameplay-with-lag-free-full-quality-passthrough"
+    "title": "Capture your 4K gameplay with lag-free, full quality passthrough"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://static.bhphoto.com/lit_files/628203.pdf"
+    "title": "Pengo 4K HDMI Grabber user manual (EN)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

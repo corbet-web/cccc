@@ -1,0 +1,65 @@
+"id": "pinnacle-studio-500-pci"
+"brand": "Pinnacle"
+"model": "Studio MovieBoard 500-PCI (AV/DV)"
+"category": "pcie_capture"
+"origin": "Brand origin not verified"
+"summary": "PCI capture board with analog and FireWire input and output; 720x576 PAL at 25 fps and 768x480 NTSC at 30 fps."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCI slot"
+  "hdmi_input": null
+  "passthrough": "Composite, S-Video and FireWire output for print-to-tape and preview"
+  "capture_summary": "PAL 720x576 at 25 fps; NTSC 768x480 at 30 fps; MPEG-1, MPEG-2, DV and MJPEG codec support"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PAL frame size and rate; codec user-selectable among MPEG-1, MPEG-2, DV and MJPEG"
+      "source_url": "https://www.bhphotovideo.com/c/product/462467-REG/Pinnacle_8230_10011_01_Studio_MovieBoard_PCI_Capture.html"
+      "evidence_type": "seller"
+    - "width": 768
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "NTSC frame size and rate; codec user-selectable among MPEG-1, MPEG-2, DV and MJPEG"
+      "source_url": "https://www.bhphotovideo.com/c/product/462467-REG/Pinnacle_8230_10011_01_Studio_MovieBoard_PCI_Capture.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "No hardware encoder documented; codec list is host-side support"
+  "os_support": "Windows XP SP2 per retail spec; crashes during capture on 64-bit Windows with 2 GB or more RAM per Corel KB"
+  "audio": "Stereo audio"
+  "analog_input": "Composite and S-Video input and output; 6-pin FireWire-400 for DV camcorders"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/462467-REG/Pinnacle_8230_10011_01_Studio_MovieBoard_PCI_Capture.html"
+    "title": "Pinnacle Studio MovieBoard PCI retail spec page"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "States PCI card with composite, S-Video and FireWire input/output, PAL 720x576 at 25 fps, NTSC 768x480 at 30 fps and codec support."
+  - "url": "https://kb.corel.com/en/126376"
+    "title": "Corel KB capture hardware supported with Pinnacle Studio"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Aliases 500-PCI to Pinnacle AV/DV and documents the 64-bit capture crash with 2 GB or more RAM."
+  - "url": "http://cdn.pinnaclesys.com/SupportFiles/Hardware_Installer/readmeHW10.htm"
+    "title": "Pinnacle hardware driver matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists Studio 500-PCI and Studio Movieboard as PCI with 10.1.0.238 and 11.50.0.42619 drivers."
+"notes":
+  - "Category uses pcie_capture for the legacy PCI interface, matching catalogue convention for internal capture boards."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,57 @@
+"id": "macrosilicon-ms2130"
+"brand": "MacroSilicon"
+"model": "MS2130 USB 3.0 HDMI capture chip"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=75"
+"origin": "China, Hefei"
+"summary": "Entry USB 3.0 HDMI capture chip with 4K30 input tolerance and 1080p60 YUV422 and MJPEG output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Device with USB 2.0 compatibility; UVC video and UAC audio"
+  "hdmi_input": "HDMI receiver with RGB444, YCbCr 422/444/420 color spaces and 24/30/36-bit deep color; maximum input 3840x2160@30"
+  "capture_summary": "1080p60 default maximum USB output in YUV422 and MJPEG modes"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows XP/7/8/10/11, Android 5.0 or higher, Linux, macOS"
+  "audio": "USB audio 48 kHz stereo output"
+  "dimensions": "QFN-64, 9 mm x 9 mm"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor default maximum USB output; input accepts up to 3840x2160@30"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=75"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor default maximum USB output; input accepts up to 3840x2160@30"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=75"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The 4K figure is an input tolerance, not a capture mode: USB output tops out at 1080p60."
+  - "No HDCP statement was found on the MS2130 vendor page, so no HDCP claim is recorded."
+"research_status": "documented"
+"sources":
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=75"
+    "title": "MacroSilicon MS2130 chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2130"
+    "statement": "MS2130 USB 3.0 HDMI video and audio capture chip"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=75"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

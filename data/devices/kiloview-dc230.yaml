@@ -1,0 +1,35 @@
+"id": "kiloview-dc230"
+"brand": "Kiloview"
+"model": "DC230"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20220521064742/https://www.kiloview.com/en/decoder/h264-dc230/"
+"summary": "Legacy 4-channel H.264 HD decoder: SDI plus DVI-I (HDMI compatible) outputs with 1/2/3/4 split display."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "1x RJ-45 100M/1000M adaptive Ethernet plus 1x USB 2.0 Type-A; standalone appliance with web operation"
+  "capture_modes": []
+  "video_output": "1x SDI plus 1x DVI-I (HDMI/DVI/VGA compatible); SDI/DVI up to 1080p60 with SDI 1080p/1080i/720p/576i/480i sets and HDMI/DVI 1080p/1080i/720p plus VESA sets"
+  "decode_summary": "Up to 4 channels simultaneous H.264 decoding (4x 1080p30 or 2x 1080p60 and below)"
+  "stream_input": "NDI|HX2, SRT, RTMP, HLS, TS over UDP, RTP, RTSP; built-in RTMP service"
+  "audio": "SDI/HDMI embedded or 3.5 mm audio output; AAC/G.711 decoding"
+  "os_support": "Standalone operation with web console"
+  "vga_output": "VGA up to UXGA 1600x1200 plus 1080p/720p and other VESA formats via DVI-I"
+  "dimensions": "138 x 105 x 27 mm; 380 g"
+  "power": "12V 1A; 5 W"
+  "latency": "Decoding latency under 200 ms claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220521064742/https://www.kiloview.com/en/decoder/h264-dc230/"
+    "title": "Kiloview DC230 4CH H.264 Video Decoder (archived 2022-05-21)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: 4-channel decode counts, SDI/DVI timing sets, VGA to UXGA, NDI|HX 2 support, dimensions."
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty."
+  - "No HDR or HDCP statement was found in the opened archived source."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,30 @@
+"id": "clearclick-av2hd-converter-2-0"
+"brand": "ClearClick"
+"model": "AV2HD Converter 2.0 (Second Generation)"
+"category": "converter"
+"manufacturer_url": "https://www.clearclick.com/products/av2hd-converter-2-0-second-generation-convert-record-video-from-av-rca-composite-video-to-hdmi-1080p"
+"origin": "Brand origin not verified"
+"summary": "Analog to HDMI converter and standalone recorder for AV RCA sources with 1080p or 720p HDMI output and MP4 recording to USB."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone MP4 recording to USB flash drive up to 512 GB; no computer required"
+  "analog_input": "AV and RCA composite video input; NTSC and PAL stated"
+  "hdmi_output": "HDMI output at 1080p or 720p with 16:9 or 4:3 aspect"
+  "capture_summary": "MP4 recording stated without a file resolution; output resolutions cannot be equated with file resolution"
+  "capture_modes": []
+  "onboard_encoding": "MP4 files; video codec and file resolution unstated"
+"notes":
+  - "Only the HDMI output resolutions are stated, so no capture mode is recorded."
+  - "Different hardware and recording path from the SoundBeast AV to HDMI Converter and Recorder 2.0."
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/av2hd-converter-2-0-second-generation-convert-record-video-from-av-rca-composite-video-to-hdmi-1080p"
+    "title": "AV2HD Converter 2.0 (Second Generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

@@ -1,0 +1,140 @@
+"id": "umagicap-ump4pro"
+"brand": "UMAGICAP"
+"model": "UMP4 PRO"
+"category": "usb_capture"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/ump4pro"
+"summary": "Dual-HDMI USB capture device on USB 3.1 Gen2 Type-C; records 4K60/4K30 MJPEG and up to 1080p120 NV12."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Type-C USB 3.1 Gen2"
+  "hdmi_input": "Dual HDMI 2.0 input, up to 4K60 (2160p60, 1440p120, 1080p60 input timings)"
+  "passthrough": "HDMI 2.0 loop-through x2 stated; rate not established"
+  "capture_summary": "4K60 and 4K30 MJPEG; 1440p60 NV12 / 1440p50 YUY2; 1080p120 NV12 / 1080p60 YUY2 / 1080p30 RGB; 720p60 NV12 / YUY2 / RGB"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11, macOS High Sierra 10.15 and above, Linux"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Dual HDMI 2.0 standalone device audio; dual 3.5 mm line in"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "Both HDMI channels share one hdmi input value; per-channel simultaneous recording limits beyond dual 4K60 input are not established."
+  - "Maximum recording is stated as 1080p60 and 2160p60 without binding each rate to a format; only the resolution/format/fps table rows are recorded as modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

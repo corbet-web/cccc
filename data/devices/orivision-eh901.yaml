@@ -1,0 +1,67 @@
+"id": "orivision-eh901"
+"brand": "Orivision"
+"model": "ZY-EH901"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/h265-1080p60hz-hdmi-video-encoder-with-lcd"
+"origin": "China, Nantong"
+"summary": "Single-channel H.265/H.264 HDMI encoder with OLED status screen; 4K30 or 1080p60 encode with HDMI loop-out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 1000M full-duplex Ethernet with English web panel"
+  "hdmi_input": "1x HDMI 1.4 input; listed inputs to 3840x2160; 4K at up to 30 Hz, 1080p at up to 60 Hz"
+  "passthrough": "1x HDMI 1.4 loop-out for local monitoring"
+  "capture_summary": "H.265/H.264/MJPEG to 4K30 or 1080p60 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265 (HEVC)/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input in 4K mode; up to 12 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/h265-1080p60hz-hdmi-video-encoder-with-lcd"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265 (HEVC)/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input in 1080p mode; up to 12 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/h265-1080p60hz-hdmi-video-encoder-with-lcd"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 (HEVC) and H.264/MJPEG; 16 kbps to 12 Mbps; CBR/VBR"
+  "encoded_host_output": "IP stream output over Ethernet; 1080p mode offers 4 simultaneous 1080p IP streams"
+  "streaming_protocols": "WebRTC, HTTP/HTTPS, RTSP, RTMP/RTMPS, SRT, HLS, FLV, ONVIF; multicast UDP/RTP"
+  "audio": "HDMI embedded plus external 3.5 mm input and 3.5 mm output; MP2/AAC/G.711/AC3/EAAC variants at 64 to 384 kbps"
+  "os_support": "Standalone operation with web UI; open API"
+  "dimensions": "163 x 111 x 32 mm; 0.35 kg; 5 W on DC 12 V / 1 A"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 support on this HDMI encoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/h265-1080p60hz-hdmi-video-encoder-with-lcd"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/h265-1080p60hz-hdmi-video-encoder-with-lcd"
+    "title": "H265 1080P60/4K30 HDMI Video Encoder With OLED (ZY-EH901)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K30/1080p60 encode modes, H.265/H.264/MJPEG, HDMI loop-out, OLED screen, HDCP 1.4."
+  - "url": "https://web.archive.org/web/20220501224051/https://orivision.cn/"
+    "title": "Orivision home page snapshot 2022-05-01"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived home lists ZY-EH901 as an HEVC H.265/H.264 HDMI encoder with OLED, then described only to 720p/1080p at 30/60 Hz."
+"notes":
+  - "The 2022 archived listing described this model only to 1080p, while the current page states 4K30; this may reflect a hardware or firmware revision, which is not confirmed."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,30 @@
+"id": "gomax-cv-305lr"
+"brand": "GoMax"
+"model": "CV-305LR"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/241"
+"origin": "Taiwan"
+"summary": "3G/HD/SD-SDI to HDMI converter with loopout and stereo audio."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter"
+  "sdi_input": "3G/HD/SD-SDI input"
+  "conversion": "SDI converted to HDMI with re-clocked outputs for daisy chain or multiple monitors"
+  "passthrough": "Two low-jitter re-clocked outputs stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio with stereo output"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/241"
+    "title": "GoMax CV-305LR SDI to HDMI converter legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No specification table survives on the legacy page."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

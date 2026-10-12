@@ -1,0 +1,40 @@
+"id": "uray-uhue265-1"
+"brand": "URayTech/URayCoder"
+"model": "UHUE265-1"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-294.html"
+"summary": "HDMI-or-USB selectable-input to IP streaming encoder, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 x HDMI"
+  "usb_input": "1 x USB video source, switchable with HDMI"
+  "passthrough": "No loop-out listed; page describes switching HDMI or USB video as the stream source"
+  "capture_summary": "1080p60 H.265/H.264/MJPEG over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.szuray.com/h-pd-294.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264, MJPEG; 4 simultaneous streams"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Spec table lists 1 x HDMI plus 1 x USB video inputs; the 1080p60 maximum is recorded against HDMI and the USB path is described but not separately timed."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-294.html"
+    "title": "URayTech UHUE265-1 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,74 @@
+"id": "siig-ce-h27311-s1"
+"brand": "SIIG"
+"model": "4K HDMI Video Capture Box with Volume Control and Loopout CE-H27311-S1"
+"category": "usb_capture"
+"manufacturer_url": "https://siig.com/products/4k-hdmi-video-capture-box-with-volume-control-loopout"
+"origin": "US brand; TAA compliant advertised"
+"summary": "USB-C capture box with 4K30 HDMI capture, 4K60 loopout and volume knobs; ITE9325 chipset."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen 1, 5 Gbps; UVC 1.0/1.1/1.5"
+  "hdmi_input": "HDMI input up to 4K60; 18 Gbps single-link 600 MHz"
+  "passthrough": "HDMI loopout up to 4K60 with auto downscaling to the connected monitor"
+  "capture_summary": "Up to 4K30 in RGB, YUY2 or NV12; USB 2.0 fallback figure ambiguous"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 host"
+      "source_url": "https://siig.com/products/4k-hdmi-video-capture-box-with-volume-control-loopout"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 host"
+      "source_url": "https://siig.com/products/4k-hdmi-video-capture-box-with-volume-control-loopout"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 host"
+      "source_url": "https://siig.com/products/4k-hdmi-video-capture-box-with-volume-control-loopout"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows 11/10/8.x/7, macOS 10.15 to 11.5 and Linux; OBS, AMCap, Potplayer, VLC, XSplit and conferencing apps"
+  "audio": "7.1-channel HDMI surround; microphone in and stereo out with volume knobs"
+  "hdr_capture": "HDR10 to SDR conversion only; HDR capture not established"
+  "dimensions": "11.61 x 2.31 x 6.43 cm; 0.20 kg"
+"chipset_claims":
+  - "chipset": "ITE9325"
+    "statement": "Chipset ITE9325 per vendor spec table."
+    "source_url": "https://siig.com/products/4k-hdmi-video-capture-box-with-volume-control-loopout"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://siig.com/products/4k-hdmi-video-capture-box-with-volume-control-loopout"
+    "title": "SIIG 4K HDMI Video Capture Box CE-H27311-S1"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States 4K30 RGB/YUY2/NV12 capture, 4K60 loopout, USB-C host, ITE9325 chipset, HDR10 to SDR conversion and OS support."
+"notes":
+  - "The USB 2.0 fallback figure (Up to 720 30Hz) is ambiguous and is not recorded as a mode."
+  - "HDR10 to SDR conversion describes tone mapping for non-HDR displays, not HDR capture; hdr stays null."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

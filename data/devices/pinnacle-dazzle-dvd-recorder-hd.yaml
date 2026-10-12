@@ -1,0 +1,39 @@
+"id": "pinnacle-dazzle-dvd-recorder-hd"
+"brand": "Pinnacle"
+"model": "Dazzle DVD Recorder HD"
+"category": "usb_capture"
+"manufacturer_url": "https://www.pinnaclesys.com/en/products/dazzle/dvd-recorder-hd/"
+"origin": "Brand origin not verified"
+"summary": "Current USB analog capture dongle for VHS and camcorder sources with DVD and H.264 output."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Hi-Speed USB 2.0 or better"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "Full DVD-quality resolution from composite or S-Video; numeric resolution not stated on vendor page"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "DVD and H.264 AVC output via bundled Pinnacle Studio for Dazzle"
+  "os_support": "Windows 11/10 recommended, 8.x and 7, 64-bit only"
+  "audio": "Stereo audio RCA input"
+  "analog_input": "Composite RCA or S-Video in; captures from VCRs, camcorders, game systems and DVD players"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.pinnaclesys.com/en/products/dazzle/dvd-recorder-hd/"
+    "title": "Dazzle DVD Recorder HD product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States composite/S-Video and stereo RCA inputs, USB 2.0 host, full DVD-quality capture and DVD/H.264 output."
+  - "url": "https://kb.corel.com/en/126376"
+    "title": "Corel KB capture hardware supported with Pinnacle Studio"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists New Dazzle DVC-100 (Dazzle DVD Recorder HD, black) as supported USB hardware."
+"notes":
+  - "Corel identifies this black unit as the New Dazzle DVC-100; its internal hardware differs from the older DVC-100 family, so it is recorded separately."
+  - "No numeric capture resolution is stated on the vendor page, so no structured mode is recorded."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

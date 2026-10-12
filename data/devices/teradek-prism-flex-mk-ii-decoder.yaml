@@ -1,0 +1,38 @@
+"id": "teradek-prism-flex-mk-ii-decoder"
+"brand": "Teradek"
+"model": "Prism Flex Mk II Decoder 10-2858"
+"category": "ip_decoder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/prism-flex-mk-ii-decoder"
+"summary": "Current portable 4K HEVC/AVC decoder with dual 12G-SDI outputs, decoding one 4K 10-bit 4:2:2 HDR stream (streams row claims 4KDCI p60 while the resolutions table caps DCI at p59.94 with UHD to p60)."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; dual Gigabit Ethernet, Wi-Fi 6 (802.11ax) MIMO, USB-A and 5-pin locking USB with Node modem support"
+  "capture_modes": []
+  "video_output": "2x 12G/6G/3G/HD/SD-SDI BNC per the guide decoder outputs table; HDMI video output unconfirmed"
+  "decode_summary": "Single H.264/HEVC decode to 4K 4:2:2 10-bit at 250 Kbps to 85 Mbps with HDR 2020-PQ, 2020-HLG and P3/D65-PQ; streams row states up to one 4KDCI p60 while the resolutions table caps DCI at p59.94 with UHD to p60, conflict preserved; software decoding for interlaced H.264"
+  "stream_input": "HLS client, MPEG-TS, RTSP, SRT, RTMP/RTMPS, WHIP, Teradek Cloud Protocol and TRT, including bonded-protocol de-bonding"
+  "audio": "AAC-LC; selectable playback tracks with channel re-mapping; embedded SDI/HDMI output plus analog TRS"
+  "os_support": "Standalone operation with web UI and OLED display; Core Cloud remote management"
+  "dimensions": "6.25 x 3.6 x 1.4 in (162 x 92 x 35 mm); 11.6 oz (328.9 g); milled aluminum"
+  "power": "6 to 28V DC on 2-pin locking connector; 20 W nominal, 36 W maximum"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1862550-prism-flex-mk-ii-portable-4k-hevc-video-encoder-decoder"
+    "title": "Prism Flex Mk II encoder/decoder technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/products/prism-flex-mk-ii-decoder"
+    "title": "Prism Flex Mk II Decoder product page (DCI 4K60 10-bit, 12G-SDI/HDMI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and decode capability is described in specs."
+  - "The encoder sibling SKU 10-2856 is recorded separately as teradek-prism-flex-mk-ii."
+  - "Guide table and product page differ on HDMI output detail: the 12G-SDI/HDMI product title, the in-box HDMI cable and the audio row's HDMI-embedding mention do not establish an HDMI video output while the guide decoder video-outputs table lists only the two SDI outputs, so no HDMI video output is claimed."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,56 @@
+"id": "aja-ipt-10g2-hdmi"
+"brand": "AJA Video Systems"
+"model": "IPT-10G2-HDMI"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.aja.com/products/ipt-10g2-hdmi"
+"origin": "United States"
+"summary": "Standalone bridge taking HDMI 1.4b HD input with embedded audio to uncompressed SMPTE ST 2110 over 10 GigE."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone Mini-Converter; 2x SFP+ 10 GigE media cages plus USB eMini-Setup"
+  "hdmi_input": "1x full-size HDMI 1.4b input carrying baseband HD video plus 8 embedded audio channels"
+  "passthrough": "Not applicable; conversion-only path to IP"
+  "capture_summary": "HDMI HD essence encapsulated to SMPTE ST 2110 (-10/-20/-21/-30) with ST 2022-7 hitless redundancy; HD to 60p"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "SMPTE ST 2110 (uncompressed)"
+      "codec": null
+      "hdr": null
+      "conditions": "HDMI 1.4b HD input"
+      "source_url": "https://www.aja.com/products/ipt-10g2-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "SMPTE ST 2110 (uncompressed)"
+      "codec": null
+      "hdr": null
+      "conditions": "HDMI 1.4b HD input"
+      "source_url": "https://www.aja.com/products/ipt-10g2-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ST 2110 encapsulation of uncompressed essence; no H.264/H.265 stated"
+  "encoded_host_output": "SMPTE ST 2110 over 10 GigE (2x SFP+, SFPs not included)"
+  "audio": "8-channel HDMI embedded audio extracted into the ST 2110 stream, or stereo from dual RCA inputs"
+  "os_support": "eMini-Setup on macOS/Windows for network setup; no host capture driver"
+  "dimensions": "5.07 x 0.94 x 5.06 in (128.8 x 23.9 x 128.4 mm); 0.6 lb (0.3 kg)"
+"notes":
+  - "Described as bridging HDMI HD signals; no 4K path is stated for this model."
+  - "1080i and SD timings are listed in the sheet but not recorded as modes."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ipt-10g2-hdmi"
+    "title": "IPT-10G2-HDMI product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ipt-10g2-hdmi/spec-sheet.pdf"
+    "title": "IPT-10G2-HDMI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

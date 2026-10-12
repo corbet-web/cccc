@@ -1,0 +1,44 @@
+"id": "magewell-ultra-stream-hdmi"
+"brand": "Magewell"
+"model": "Ultra Stream HDMI"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-stream-hdmi"
+"summary": "Standalone HDMI streaming and recording encoder; 1080p60 H.264/HEVC streams plus MP4/MOV recording to USB, SD and phone."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wired Ethernet, Wi-Fi and optional USB modem; standalone, app and browser-based control"
+  "hdmi_input": "HDMI 1.4a and DVI-D; input and loop through 4096x2160 60 fps 4:2:0 or 30 fps 4:4:4/4:2:2; 1080p to 120 fps"
+  "passthrough": "HDMI loop through of the input signal"
+  "capture_summary": "Main stream to 1920x1080p60 at 8 Mbps plus sub stream; H.264/HEVC with AAC; recording to USB drive, internal SD, phone and FTP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/ultra-stream-hdmi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/HEVC dual-stream encoding; main stream to 8 Mbps, sub stream to 2 Mbps"
+  "encoded_host_output": "H.264/HEVC over RTMP, RTMPS and RTSP to two destinations; MP4/MOV recording"
+  "standalone_recording": "USB flash drive, 32 GB internal SD, paired phone and FTP/Dropbox/Google Drive upload"
+  "os_support": "Standalone device; control through app, web UI and Control Hub"
+  "edid_controls": "Custom EDID"
+  "audio": "HDMI embedded 8-channel input; 2-channel AAC; 3.5 mm microphone in and headphone out"
+  "dimensions": "94.2 x 94.2 x 22.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-stream-hdmi"
+    "title": "Ultra Stream HDMI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K input and loop through do not establish 4K streaming or recording; listed encode resolutions top out at 1080p."
+"research_status": "documented"
+"research_group": "professional_capture"

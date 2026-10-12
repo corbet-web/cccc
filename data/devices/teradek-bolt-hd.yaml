@@ -1,0 +1,48 @@
+"id": "teradek-bolt-hd"
+"brand": "Teradek"
+"model": "Bolt HD generations (Pro / 500 / XT / LT)"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/bolt-pro-2000-3g-sdi-hdmi-transmitter"
+"summary": "Discontinued 1080p zero-delay wireless generations: Bolt Pro 300/600/2000, Bolt 500/1000/3000 and Bolt XT/LT, all moving uncompressed 1080p60 over 5 GHz under 1 ms (4:2:2 stated for Pro/500-class sources; XT/LT announcement states 1080p60 HD video without chroma detail)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX sets; Bolt Manager app; early RX units add a USB 3.0 GRAB ingest output; no host capture driver"
+  "hdmi_input": "HDMI input on TX with HDMI output on RX (XT receivers add dual SDI outputs)"
+  "sdi_input": "3G-SDI input on TX with SDI loop/output paths depending on generation"
+  "passthrough": "Wireless transport only to 1080p60 (4:2:2 stated for Pro/500-class sources; chroma unstated for XT/LT) with real-time HDMI to SDI cross conversion on later models"
+  "capture_summary": "No capture; uncompressed zero-delay 1080p60 extension, ranges 300 to 3000 ft by model"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed RF transmission; no H.264/H.265 output documented"
+  "audio": "Embedded audio with timecode and metadata pass-through on Pro models"
+  "os_support": "Standalone operation with Bolt Manager; on-screen display configuration"
+  "latency": "Vendor states under 1 ms (Bolt 500 QSG) and zero delay under 1 ms (Bolt Pro)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/bolt-pro-2000-3g-sdi-hdmi-transmitter"
+    "title": "Bolt Pro 2000 product page (1080p60, sub-1ms, 5 GHz, ranges, GRAB, cross conversion)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/blogs/articles/rundown-bolt-xt-bolt-lt"
+    "title": "Bolt XT and LT announcement (1080p60, ranges, inputs, receiver outputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://cdn.teradek.com/Public/Bolt3/Docs/Teradek_Bolt_500_qsg_v1_1116.pdf"
+    "title": "Bolt 500 quick-start guide (1080p60 4:2:2, 500 ft 5 GHz, HDMI/3G-SDI)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/pages/bolt-7"
+    "title": "Bolt 7 page FAQ (Bolt 500/1000/3000 named as incompatible BB2 generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Covers three 1080p generations with identical video ceilings but different ranges and features: Pro (300/600/2000 ft, internal antennas on 300), 500/1000/3000, and XT (500/1000/3000, up to 4 receivers) / LT (500/1000)."
+  - "Early Bolt RX USB 3.0 GRAB output can ingest the uncompressed feed into a computer, but the product is a wireless link, so this record stays an extender per catalogue practice."
+  - "The Bolt 7 FAQ names only Bolt 500/1000/3000 as the incompatible BB2 generation; Pro/XT/LT generation labels and Bolt 7 compatibility are unconfirmed in opened sources."
+  - "No HDCP statement was found in the opened sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

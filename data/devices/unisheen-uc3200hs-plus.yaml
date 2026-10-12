@@ -1,0 +1,56 @@
+"id": "unisheen-uc3200hs-plus"
+"brand": "Unisheen"
+"model": "UC3200HS-Plus"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3200hs-plus-sdi/hdmi-to-usb-30-capture-box--4k30-hdmi-input--loop-1080p60-sdi-uvc-plug-and-play-for-pro-av"
+"summary": "Dual-input USB 3.0 capture box; 4K30 HDMI input with loop plus 1080p60 SDI; 1080p60 UVC host capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB 3.0, 360 MB/s bandwidth; USB 2.0 compatible"
+  "hdmi_input": "HDMI 2.0a; 2160p30/25, 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "sdi_input": "SD/HD/3G-SDI per SMPTE 259/274/296/372/424/425/292; 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "1080p60 on HDMI and SDI; YUY2/NV12/I420 output; UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input format row supports 1080p60 8-bit YUV"
+      "source_url": "https://www.unisheen.cn/uc3200hs-plus-sdi/hdmi-to-usb-30-capture-box--4k30-hdmi-input--loop-1080p60-sdi-uvc-plug-and-play-for-pro-av"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc3200hs-plus-sdi/hdmi-to-usb-30-capture-box--4k30-hdmi-input--loop-1080p60-sdi-uvc-plug-and-play-for-pro-av"
+      "evidence_type": "manufacturer"
+  "passthrough": "One HDMI loop output; vendor notes it does not carry the SDI input"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7 through 11, Android 5.0 and above, Linux and Mac OS"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI and SDI embedded"
+  "dimensions": "70x100x24 mm"
+"notes":
+  - "2160p30/25 is an HDMI input timing only with no stated 4K recording, so no 4K capture mode is recorded; the HDMI mode uses the explicitly stated 1080p60 8-bit YUV support."
+  - "Lower shared timings and the NV12/I420 output variants are described in specs rather than recorded as separate modes."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3200hs-plus-sdi/hdmi-to-usb-30-capture-box--4k30-hdmi-input--loop-1080p60-sdi-uvc-plug-and-play-for-pro-av"
+    "title": "UC3200HS-Plus official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

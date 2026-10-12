@@ -1,0 +1,43 @@
+"id": "hagibis-uhc08"
+"brand": "Hagibis"
+"model": "UHC08"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/uhc08"
+"summary": "USB-A/USB-C capture card with 4K60 recording, advertised RGB24 capture and 100W PD charging."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 5 Gbps; USB-A and USB-C dual plug"
+  "hdmi_input": "4K@60Hz input and capture recording"
+  "passthrough": "No HDMI loop-out documented"
+  "capture_summary": "4K60 recording; RGB24 image capture advertised without a stated resolution"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "hdr": null
+      "conditions": "Vendor states 4K@60Hz input with 4K@60Hz capture recording; RGB24 is advertised in a separate statement without a resolution and is not paired here"
+      "source_url": "https://en.hagibis.com/products/uhc08"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "power": "100W PD charging while capturing"
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2130S"
+    "statement": "Vendor names MS2130S high-speed decoding chip"
+    "source_url": "https://en.hagibis.com/products/uhc08"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/uhc08"
+    "title": "Hagibis UHC08 USB-C/USB-A Video Capture Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page states 4K@60Hz input with 4K@60Hz capture recording; RGB24 image capture is stated separately without a resolution, so format stays unspecified. Lower resolutions and per-format limits are not stated."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

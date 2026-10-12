@@ -1,0 +1,30 @@
+"id": "uray-uhvcyr-1"
+"brand": "URayTech/URayCoder"
+"model": "UHVCYR-1"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-289.html"
+"summary": "HDMI, VGA, DVI and analog recorder box with live preview; specifications are image-only."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "dvi"
+    - "analog"
+  "passthrough": "No loop-out established in text"
+  "capture_summary": "Multi-interface recording with live preview; no machine-readable resolution or frame-rate combination"
+  "capture_modes": []
+  "standalone_recording": "Recorder box per title; storage and formats not stated in text"
+  "os_support": "Live preview stated; control details not established"
+"notes":
+  - "Spec table is image-only with no machine-readable text, so no capture mode is recorded; research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-289.html"
+    "title": "URayTech UHVCYR-1 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,55 @@
+"id": "hagibis-swc11-swc12"
+"brand": "Hagibis"
+"model": "SWC11 / SWC12"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/video-capture-cable-for-switch-333"
+"summary": "Switch capture cable with 2K30 and 1080p60 recording, MS2130 chip and 100W PD."
+"specs":
+  "video_inputs_note": "Console video enters over the Switch-side connection (DP video protocol devices); no HDMI input is documented, so no enum input interface is listed"
+  "host_interface": "USB 3.0 5 Gbps"
+  "passthrough": "Doubles as portable-screen display connection; loop-out rate unspecified"
+  "capture_summary": "2K@30Hz (dimensions unstated) and 1080p60 recording; manual corroborates 1080p60"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "hdr": null
+      "conditions": "Vendor labels this collection resolution 2K at 30 Hz alongside 1080p at 60 Hz; exact pixel dimensions not stated"
+      "source_url": "https://en.hagibis.com/products/video-capture-cable-for-switch-333"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "hdr": null
+      "source_url": "https://en.hagibis.com/products/video-capture-cable-for-switch-333"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "power": "PD 100W maximum"
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2130"
+    "statement": "Vendor names MS2130 high-speed decoding chip"
+    "source_url": "https://en.hagibis.com/products/video-capture-cable-for-switch-333"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/video-capture-cable-for-switch-333"
+    "title": "Hagibis SWC11/SWC12 Video Capture Cable for Switch"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://manuals.plus/hagibis/usb-3-0-switch-dock-video-capture-cable-manual"
+    "title": "Hagibis USB 3.0 Switch Dock Video Capture Cable manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Third-party transcription of the vendor manual. Names the product Switch Dock with Capture Card with 1080p60 capture and 100W PD for Switch 2, Switch, Switch OLED and DP-protocol devices; treated as the SWC11/SWC12 manual on description match."
+"notes":
+  - "SWC11 and SWC12 share one vendor page and are kept in one record; the manual's 1080p60 parameter table corroborates the vendor's 1080p60 claim but does not distinguish the two variants."
+  - "Vendor-labeled 2K keeps null dimensions because the vendor states no size; vendor states no format."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

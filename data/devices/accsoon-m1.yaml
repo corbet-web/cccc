@@ -1,0 +1,41 @@
+"id": "accsoon-m1"
+"brand": "Accsoon"
+"model": "M1"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/accsoon-m1/"
+"summary": "HDMI-to-Android phone monitor adapter; delivers 1080p60 to the phone for monitoring, recording and RTMP streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C output to Android 8.0+ phones; NP-F battery powered and powers the phone, plus DC outputs"
+  "hdmi_input": "HDMI Type-A input; 1080p 60/50/30/25/24"
+  "capture_summary": "1080p up to 60fps to the Android phone; recording and live streaming via the Accsoon SEE app, codec not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Recording/streaming via the Accsoon SEE app on Android 8.0 or above; output codec not stated on the product page"
+      "source_url": "https://accsoon.com/accsoon-m1/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder stated; recording and RTMP streaming to YouTube, Facebook, Twitch and others happens in the phone app"
+  "os_support": "Android 8.0 and above; phones 65-90 mm wide held in the adjustable clamp"
+  "dimensions": "50 x 39 x 82 mm; 75 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/accsoon-m1/"
+    "title": "Accsoon M1 product page with video input/output tables and app recording description"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Predecessor of the SeeMo 4K for Android; page remains live but the model is older (manual v1.0 dated 2022)."
+  - "This is an interface accessory, not a standalone recorder: without a compatible Android phone and the SEE app it captures nothing."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

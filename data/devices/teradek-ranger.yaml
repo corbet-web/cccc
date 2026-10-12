@@ -1,0 +1,40 @@
+"id": "teradek-ranger"
+"brand": "Teradek"
+"model": "Ranger Mk II / Micro"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/pages/ranger"
+"summary": "Long-range zero-delay wireless family for live production: Mk II moves 4Kp60 over 12G-SDI/HDMI and Micro moves 1080p60, across licensed and unlicensed bands including 6 GHz."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX sets; USB-C service, Bluetooth and Ranger Manager app; no host capture driver"
+  "hdmi_input": "Mk II: 1x HDMI 2.0 in with HDMI out; Micro: HDMI input and output at 1080p60 per vendor compare page"
+  "sdi_input": "Mk II: 1x 12G-SDI in with 12G-SDI loopout and dual 12G-SDI RX outputs; Micro: SDI input and output at 1080p60 per vendor compare page"
+  "passthrough": "Wireless transport only; Mk II 4Kp to 60 fps with SDI 4:2:2 10-bit; Micro 1080p60 tier"
+  "capture_summary": "No capture; uncompressed zero-delay extension with under 0.001 s TX-to-RX delay"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed RF transmission; no H.264/H.265 output documented"
+  "audio": "48 kHz 24-bit PCM embedded 2-channel audio"
+  "os_support": "Standalone operation with Ranger Manager app"
+  "latency": "Vendor states under 0.001 s TX to RX without format conversions"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1673760-ranger-mk-ii-system"
+    "title": "Ranger Mk II system specifications (12G-SDI 4Kp60, delay, licensed/unlicensed bands)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/pages/ranger"
+    "title": "Ranger series page (Micro 1080p tier, Mk II 4K tier, ranges, multicast)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Ranges 750, 2500 and 5000 ft (panel antenna for 5000 ft); licensed 4.9/5.3/5.8 GHz plus unlicensed 5 GHz and 6 GHz U-NII-5; one TX to 6 RX, unlimited broadcast on 5000 models."
+  - "Micro per-interface connector detail beyond the compare page was not verified from opened sources."
+  - "The original 2020 Ranger HD/4K models preceded Micro/Mk II; their detailed specs were not verified from opened sources and stay out of this record."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

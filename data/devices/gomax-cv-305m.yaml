@@ -1,0 +1,32 @@
+"id": "gomax-cv-305m"
+"brand": "GoMax"
+"model": "CV-305M"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/197"
+"origin": "Taiwan"
+"summary": "Compact 3G/HD/SD-SDI to HDMI converter with loopout up to 1080p."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter with locking power connector and 1/4-20 mounting"
+  "hdmi_input": "HDMI 1.2 compliant output; converts from SDI up to 1080p"
+  "sdi_input": "3G-SDI and single-link HD-SDI input up to 1080p60 4:2:2"
+  "conversion": "SDI audio and video converted to HDMI format"
+  "passthrough": "One SDI and one HDMI compliant output stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8 channels of LPCM audio"
+  "formats": "4:2:2 video sampling stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/197"
+    "title": "GoMax CV-305M SDI to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Compact mobile-oriented enclosure shared with the CV-513M and CV-315M."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

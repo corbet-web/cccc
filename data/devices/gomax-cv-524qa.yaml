@@ -1,0 +1,34 @@
+"id": "gomax-cv-524qa"
+"brand": "GoMax"
+"model": "CV-524QA"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1044"
+"origin": "Taiwan"
+"summary": "HDMI 2.1 to DisplayPort 1.4 converter with audio extractor up to 4K120."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 2.1 input; 4K120 4:4:4 8-bit conversion stated"
+  "conversion": "HDMI input transformed to DisplayPort output with signal integrity claimed"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Stereo analog audio extracted without losing active channels"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 and 2.2 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1044"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1044"
+    "title": "GoMax CV-524QA HDMI to DisplayPort converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Headline bullets state HDCP 1.4 and 2.2 compliance."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

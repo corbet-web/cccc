@@ -1,0 +1,28 @@
+"id": "atomos-connect-convert-scale-digital-to-analog"
+"brand": "Atomos"
+"model": "Connect Convert Scale SDI/HDMI to Analog"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/converters"
+"summary": "Digital-to-analog video converter with scaling up to 1080p60 to composite, S-Video, DVI and component."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; locking DC power with AC adapter or USB power; removable mounting ears"
+  "hdmi_input": "HDMI input"
+  "sdi_input": "3G/HD/SD-SDI input"
+  "conversion": "3G/HD/SD-SDI and HDMI inputs to composite, S-Video, analogue DVI and component outputs, with resolution and frame scaling up to 1080p60"
+  "power": "Locking DC power; AC adapter or USB power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20181230074548/https://www.atomos.com/converters"
+    "title": "Atomos Connect Converters overview listing all 15 models (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This converter has no capture modes; the single record covers the shared conversion path since the overview does not split behavior per input."
+"research_status": "documented"
+"research_group": "professional_capture"

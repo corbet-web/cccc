@@ -1,0 +1,53 @@
+"id": "cloneralliance-chert-4kc"
+"brand": "ClonerAlliance"
+"model": "Chert 4KC CA-10804KC"
+"category": "usb_capture"
+"origin": "US marketed brand; manufacturing origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-chert-4kc/"
+"summary": "Portable UVC HDMI to USB-C capture dongle with 4K30 input and up to 1080p60 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C output to host; USB Type-C to Type-A and USB 2.0 adapters included"
+  "hdmi_input": "HDMI input up to 3840 x 2160 at 30 fps; NTSC, PAL"
+  "passthrough": "No HDMI pass-through; output is USB Type-C only"
+  "capture_summary": "1080p60 MJPEG or YUY2 capture to PC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG / YUY2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4K30 input captured at up to 1080p60; latency lower than 90 ms"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-chert-4kc/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG and YUY2 output; no H.264/H.265 output established"
+  "encoded_host_output": "MJPEG and YUY2 USB output; up to 140 Mbps supported by software"
+  "standalone_recording": "No"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; 48 kHz sample rate setting noted for OBS Studio"
+  "os_support": "Windows, Mac, Linux and Android; plug and play, no driver needed"
+  "uvc_uac": "UVC stated; UAC not independently specified"
+  "latency": "Lower than 90 ms"
+  "dimensions": "3.5 x 1.6 x 0.4 inches; 1.76 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-chert-4kc/"
+    "title": "ClonerAlliance Chert 4KC - A Super Portable UVC HDMI to USB 3.0 video capture device."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page hero text mentions 2 HDMI inputs and USB storage, but the spec table lists a single HDMI input and USB Type-C output only; the spec table takes precedence."
+"research_status": "documented"
+"research_group": "encoded_oem"

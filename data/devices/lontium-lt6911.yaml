@@ -1,0 +1,31 @@
+"id": "lontium-lt6911"
+"brand": "Lontium"
+"model": "LT6911 HDMI 1.4 to quad-port MIPI receiver"
+"category": "reference_platform"
+"manufacturer_url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+"origin": "China, Hefei"
+"summary": "First-generation HDMI 1.4 receiver bridging to quad-port MIPI CSI/DSI for capture and display pipelines."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI 1.4 receiver with 4-port MIPI CSI/DSI output per vendor catalog"
+  "capture_summary": "Bridge part with MIPI output toward a host processor, so no USB capture modes are recorded"
+  "onboard_encoding": "No encoding; bridge only"
+  "dimensions": "QFN-128 package per vendor catalog"
+"notes":
+  - "The vendor site now lists successor parts, so this record rests on the 2021 Lontium product catalog hosted by a distributor and needs vendor confirmation of full specs."
+  - "Pin-compatible upgrade path per catalog is LT6911UX for HDMI 2.0 input."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+    "title": "Lontium product catalog 2021 via distributor"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "Lontium LT6911"
+    "statement": "LT6911 HDMI 1.4 receiver with 4-port MIPI CSI/DSI output"
+    "source_url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+    "evidence_type": "seller"
+"research_group": "root-oem-frontends"

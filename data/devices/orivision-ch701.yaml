@@ -1,0 +1,38 @@
+"id": "orivision-ch701"
+"brand": "Orivision"
+"model": "ZY-CH701"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/ch701-120m-1080p-60-hdmi-network-extender-with-ir"
+"origin": "China, Nantong"
+"summary": "1080p60 HDMI extender to 120 m over CAT6 with IR and HDMI local preview output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over RJ45 (568B); DC 5 V / 1 A"
+  "hdmi_input": "HDMI 1.3 input to 1920x1080 at 60 Hz, backward compatible; 165 MHz pixel clock"
+  "passthrough": "HDMI local output for preview"
+  "conversion": "Extension to 120 m over CAT6 per title and parameters; intro text states up to 196 ft (60 m) over CAT6/6a/7; unidirectional IR at 20 to 60 kHz"
+  "audio": "HDMI audio with video"
+  "power": "DC 5 V / 1 A; maximum 4 W"
+  "dimensions": "100 x 97.5 x 17 mm"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDMI 1.3 and HDCP 1.2 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/ch701-120m-1080p-60-hdmi-network-extender-with-ir"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ch701-120m-1080p-60-hdmi-network-extender-with-ir"
+    "title": "HDMI Network Extender Over Ethernet 120m 1080P60 With IR (ZY-CH701)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p60 extension to 120 m CAT6, IR, local preview output, HDCP 1.2."
+"notes":
+  - "The intro text also claims keyboard and mouse control, but the parameter table has no USB or KVM row, so no KVM capability is recorded."
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

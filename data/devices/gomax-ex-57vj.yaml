@@ -1,0 +1,34 @@
+"id": "gomax-ex-57vj"
+"brand": "GoMax"
+"model": "EX-57VJ"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/39"
+"origin": "Taiwan"
+"summary": "HDBaseT-Lite HDMI extender to 60 m at 1080p with IR and PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over single Cat5/5e/6; PoC single-supply"
+  "hdmi_input": "HDMI 1.4 input; 4K60 4:2:0 10-bit extension stated"
+  "extension": "Bullets: 1080p 36-bit to 60 m and 4K30 to 35 m. Table: 4K60 to 70 m on Cat5e/6 and 100 m on Cat6a with 1080p60 at 100 m; per-row scope differs, contradiction flagged"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; HDBaseT-Lite baseband transport"
+  "control": "Bidirectional IR pass-through; 3D format support stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/39"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/39"
+    "title": "GoMax EX-57VJ HDBaseT-Lite HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "3D video compatibility is claimed but no capture or recording path exists."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

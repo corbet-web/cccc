@@ -1,0 +1,89 @@
+"id": "velocap-x-pro"
+"brand": "Velocap"
+"model": "X-Pro"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone 4K30 H.264/H.265 recorder with simultaneous 1080p60 UVC PC capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Micro USB 2.0 UVC to Windows, Linux or Mac; simultaneous USB and PC capture stated"
+  "hdmi_input": "HDMI 2.0 up to 4K60 with HDCP 2.2; RGB and YCbCr 4:4:4 to 12-bit"
+  "passthrough": "HDMI loopout up to 4K30"
+  "capture_summary": "4K30, 1080p120 and 1080p60 H.264/H.265 local files; 1080p60 MJPEG PC stream"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-cena-promocyjna/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-cena-promocyjna/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "1080p120 input recorded at the same rate on USB per the seller table"
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-cena-promocyjna/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture over micro USB; MJPEG transfer format per the seller PC section"
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-cena-promocyjna/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 / H.265 hardware encoding with LOW/HIGH bitrate steps"
+  "encoded_host_output": "MJPEG transfer over micro USB UVC up to 1080p60"
+  "standalone_recording": "USB flash to 256 GB / HDD to 8 TB"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing; AAC 48 kHz local, 44.1/48 kHz PCM over PC"
+  "os_support": "Windows, Linux and Mac UVC"
+  "uvc_uac": "UVC / UAC"
+  "dimensions": "117 x 117 x 28 mm; 250 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states 4K60 input with HDCP 2.2; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-cena-promocyjna/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-cena-promocyjna/"
+    "title": "C4i Velocap X-Pro"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Seller presents HDR X Prime 2.2 New as the equivalent unit and X-Pro 3.0 (E300) as the newer generation; keep the three records apart."
+"research_status": "documented"
+"research_group": "encoded_oem"

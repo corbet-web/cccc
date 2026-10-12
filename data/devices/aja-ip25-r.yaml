@@ -1,0 +1,36 @@
+"id": "aja-ip25-r"
+"brand": "AJA Video Systems"
+"model": "IP25-R"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/ip25-r"
+"origin": "United States"
+"summary": "Bidirectional mini-converter between 4x 12G-SDI and SMPTE ST 2110 over 25GigE with HDMI monitoring outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Standalone Mini-Converter; 2x SFP28 10/25GigE media ports plus 1GigE control"
+  "sdi_input": "4x bidirectional 12G-SDI BNC connectors (ST-292/424/2081/2082) with HDR-aware pass-through"
+  "passthrough": "2x HDMI 2.0b monitoring outputs plus 4x SDI outputs in receive mode; conversion-only path, no capture"
+  "capture_summary": "No capture; bidirectional 12G-SDI to ST 2110 conversion to 4096x2160p60"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed ST 2110 essence (-10/-20/-21/-30/-40) with ST 2022-7 redundancy; no H.264/H.265 stated"
+  "encoded_host_output": "ST 2110 over 10/25GigE in transmit mode; baseband SDI/HDMI in receive mode"
+  "audio": "ST 2110 audio essence with SDI embedded audio"
+"notes":
+  - "Transmit mode carries 4x SDI to 2110; receive mode routes essence to 4x SDI plus 2x HDMI outputs."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ip25-r"
+    "title": "IP25-R product page (SDI/IP conversion, HDMI outputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ip25-r/spec-sheet.pdf"
+    "title": "IP25-R spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

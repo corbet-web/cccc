@@ -1,0 +1,71 @@
+"id": "blackmagic-ultrastudio-4k-extreme"
+"brand": "Blackmagic Design"
+"model": "UltraStudio 4K Extreme"
+"category": "thunderbolt_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/ultrastudio"
+"summary": "Discontinued rack mount Thunderbolt 2 capture and playback box with HDMI 2.0 input, 12G-SDI and analog connections for Ultra HD up to 2160p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Thunderbolt 2 for Mac OS and Windows only, or PCI Express 4 lane generation 2"
+  "hdmi_input": "HDMI 2.0 type A connector with support for 2160p60"
+  "capture_summary": "2160p60 and 1080p60 via Desktop Video codecs over HDMI and SDI; hardware H.265 encoder present with no stated capture resolution"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Archived page lists 2160p60 in the shared SDI video standards."
+      "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Archived page lists 1080p60 in the shared SDI video standards."
+      "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware based real-time H.265 encoder stated; vendor does not tie it to a capture resolution, so no H.265 mode is recorded"
+  "os_support": "Mac OS X 10.11 through macOS 10.13, 64-bit Windows 7, 8.1 and 10, and Linux"
+  "audio": "8 channels embedded HDMI audio; 16 channels embedded SDI audio; XLR analog and AES digital audio on the box"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "title": "Archived UltraStudio technical specifications (4K Extreme section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued Thunderbolt 2 generation; distinct from the current UltraStudio 4K Extreme 3 already in the catalogue."
+  - "Category is other because the host link is Thunderbolt 2, not USB video class or PCIe."
+"research_status": "documented"
+"research_group": "professional_capture"

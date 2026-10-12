@@ -1,0 +1,55 @@
+"id": "macrosilicon-ms2107"
+"brand": "MacroSilicon"
+"model": "MS2107 analog video and audio capture chip"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=73"
+"origin": "China, Hefei"
+"summary": "USB 2.0 CVBS and S-Video capture chip with MJPEG and YUV422 output up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 Device with USB 1.1 compatibility; UVC video and UAC audio"
+  "analog_input": "CVBS and S-Video in NTSC/PAL variants with automatic input detection and 3D decoder"
+  "capture_summary": "1080p30 maximum USB output in MJPEG and YUV422 modes"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows XP/7/8/10, Android 5.0 or higher, macOS"
+  "audio": "On-chip 24-bit audio ADC; digital I2S input; USB audio 96 kHz mono output"
+  "dimensions": "LQFP-48, 7 mm x 7 mm"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Chip vendor maximum USB output; user-customizable resolution within this limit"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=73"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Chip vendor maximum USB output; user-customizable resolution within this limit"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=73"
+      "evidence_type": "manufacturer"
+"notes": []
+"research_status": "documented"
+"sources":
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=73"
+    "title": "MacroSilicon MS2107 chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2107"
+    "statement": "MS2107 USB 2.0 analog video and audio capture chip"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=73"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

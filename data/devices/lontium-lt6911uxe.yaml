@@ -1,0 +1,37 @@
+"id": "lontium-lt6911uxe"
+"brand": "Lontium"
+"model": "LT6911UXE HDMI 2.0 to dual-port MIPI bridge"
+"category": "reference_platform"
+"manufacturer_url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+"origin": "China, Hefei"
+"summary": "HDMI 2.0 receiver for CSI capture pipelines, documented on a MediaTek HDMI-to-MIPI daughterboard at up to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI 2.0b, HDMI 1.4 and DVI 1.0 receiver with data rates up to 6 Gbps per board documentation"
+  "mipi_output": "Single or dual-port MIPI DSI/CSI transmitter with up to 4 data lanes per port at up to 2.5 Gbps per lane per board documentation"
+  "capture_summary": "Bridge part demonstrated streaming 3840x2160@30, 1920x1080@60, 1280x720@60 and 720x480@60 as UYVY over CSI on a third-party board; board-level results, so no chip capture modes are recorded"
+  "onboard_encoding": "No encoding; bridge only"
+  "audio": "I2S digital audio output up to 192 kHz per board documentation"
+  "dimensions": "QFN-64 package per vendor catalog; pin compatible with LT6911UXC"
+"notes":
+  - "Capture use is established by MediaTek documentation for its Genio DTB HDMI-to-MIPI board, which uses this chip and streams over CSI on Genio evaluation kits."
+  - "HDCP statements conflict between the board documentation (HDCP 2.3 and 1.4) and distributor text (HDCP 2.2 and 1.4), and no Lontium brief for UXE was opened, so no HDCP claim is recorded."
+"research_status": "partial"
+"sources":
+  - "url": "https://genio.mediatek.com/doc/iot-yocto/latest/sw/yocto/poc/lt6911.html"
+    "title": "MediaTek Genio LT6911UXE HDMI-to-MIPI documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+    "title": "Lontium product catalog 2021 via distributor"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "Lontium LT6911UXE"
+    "statement": "LT6911UXE HDMI 2.0 receiver with dual-port MIPI CSI/DSI output used on an HDMI-to-MIPI capture board"
+    "source_url": "https://genio.mediatek.com/doc/iot-yocto/latest/sw/yocto/poc/lt6911.html"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

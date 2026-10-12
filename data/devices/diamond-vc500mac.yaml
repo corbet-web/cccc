@@ -1,0 +1,32 @@
+"id": "diamond-vc500mac"
+"brand": "Diamond"
+"model": "VC500MAC One-Touch Video Capture"
+"category": "usb_capture"
+"origin": "US brand"
+"summary": "Mac-packaged USB 2.0 analog capture device with RCA and S-Video inputs and Empia software."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "NTSC/PAL analog capture in MPEG-4/2/1; numeric resolution not stated on vendor page"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "os_support": "Mac OS X 10.9 or later; does not support macOS 13.x and higher; iMovie compatible; Big Sur update driver offered"
+  "audio": "Analog audio input; still frame snapshots"
+  "analog_input": "RCA composite and S-Video in; NTSC and PAL compatibility"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250118064806/https://www.diamondmm.com/product/vc500mac-diamond-video-capture-usb-mac/"
+    "title": "Archived Diamond VC500MAC product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states USB 2.0 host, RCA/S-Video inputs, Empia software, NTSC/PAL and MPEG-4/2/1 compatibility and macOS version limits."
+"notes":
+  - "No numeric capture resolution is stated, so no structured mode is recorded."
+  - "The vendor page names Empia capture software only; no USB bridge or chip model is stated, so no chipset claim is recorded."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

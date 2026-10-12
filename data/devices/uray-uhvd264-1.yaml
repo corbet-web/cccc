@@ -1,0 +1,29 @@
+"id": "uray-uhvd264-1"
+"brand": "URayTech/URayCoder"
+"model": "UHVD264-1"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-70.html"
+"summary": "Discontinued single-channel H.264 IP decoder to HDMI plus VGA with audio, 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI plus VGA with stereo audio outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes H.264 IP streams to HDMI plus VGA, up to 1080p60"
+  "capture_modes": []
+  "decode_outputs": "1 x HDMI plus VGA with 3.5 mm stereo audio"
+  "onboard_decoding": "H.264; up to 1080p60 decode with 1080i, 720p and SD timings listed"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Interlaced 1080i input is listed separately and is not recorded as a 60fps progressive mode."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20190426145427/http://www.szuray.com:80/h-pd-70.html"
+    "title": "URayTech UHVD264-1 product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

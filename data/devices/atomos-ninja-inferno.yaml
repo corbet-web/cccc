@@ -1,0 +1,55 @@
+"id": "atomos-ninja-inferno"
+"brand": "Atomos"
+"model": "Ninja Inferno"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "7-inch 4Kp60 HDMI 2.0 monitor-recorder; records 10-bit 4K DCI/UHD ProRes/DNxHR and high-frame-rate HD."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; 2.5-inch SSD/HDD"
+  "hdmi_input": "1 x HDMI 2.0 input and loop output"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60, 1080p up to 120 and 2160p up to 60"
+  "capture_summary": "4K DCI/UHD 24-60p and 2Kp240 in 10-bit ProRes/DNxHR; 1080p up to 120"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "bit_depth": 10
+      "conditions": "Vendor states 4Kp60 recording with 10-bit color information and 4:2:2 encoding."
+      "source_url": "https://web.archive.org/web/20190114132551/https://www.atomos.com/ninja-inferno"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "bit_depth": 10
+      "conditions": "4K DCI 24/25/30/50/60p record rates in the vendor codec table; 10-bit figure stated for 4Kp60 ProRes/DNxHR recording."
+      "source_url": "https://web.archive.org/web/20190114132551/https://www.atomos.com/ninja-inferno"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "1080p high-frame-rate rows carry vendor footnote markers whose footnotes were not captured."
+      "source_url": "https://web.archive.org/web/20190114132551/https://www.atomos.com/ninja-inferno"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT or Avid DNxHR to 2.5-inch SSD/HDD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20190114132551/https://www.atomos.com/ninja-inferno"
+    "title": "Atomos Ninja Inferno product page (archived 2019)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page says the unit can monitor and record HDR or Rec709 signals as Log ProRes/DNxHR; because HDR delivery metadata in the recording is not spelled out, HDR is left unset."
+  - "2K DCI high-frame-rate rows note there is no HDMI specification for 2K DCI, so no 2K HDMI capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

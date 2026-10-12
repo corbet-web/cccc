@@ -1,0 +1,63 @@
+"id": "macrosilicon-ms3220"
+"brand": "MacroSilicon"
+"model": "MS3220 USB 3.0 capture and screen projection chip"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=77"
+"origin": "China, Hefei"
+"summary": "USB 3.0 chip that captures HDMI input or projects host screen output, with 1080p60 YUV422 and MJPEG capture and HDCP 1.4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Device with USB 2.0 compatibility; UVC video and UAC audio in capture mode"
+  "hdmi_input": "HDMI receiver with RGB444, YCbCr 422/444/420 color spaces and 24/30/36-bit deep color; maximum input 4K@30"
+  "capture_summary": "1080p60 maximum capture resolution in YUV422 and MJPEG modes"
+  "screen_projection": "When connected to a display device the chip switches to screen mode with maximum output 1080p60; supported on Windows 7/8/10/11, Android 5.1 or higher, Linux and macOS 10.15 or higher"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Capture mode on Windows XP/7/8/10/11, Android 5.0 or higher, Linux and macOS"
+  "audio": "Digital audio input; audio default 48 kHz stereo"
+  "dimensions": "QFN-76, 9 mm x 9 mm"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor maximum capture resolution in capture mode; input accepts up to 4K@30"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=77"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor maximum capture resolution in capture mode; input accepts up to 4K@30"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=77"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The 4K figure is an input tolerance, not a capture mode: capture tops out at 1080p60."
+  - "Screen projection is a separate operating mode in the opposite signal direction, recorded here in specs text only."
+"research_status": "documented"
+"sources":
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=77"
+    "title": "MacroSilicon MS3220 chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 1.4 support on the MS3220 page."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=77"
+"chipset_claims":
+  - "chipset": "MacroSilicon MS3220"
+    "statement": "MS3220 USB 3.0 HDMI capture and screen projection chip"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=77"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

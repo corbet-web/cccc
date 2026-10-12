@@ -1,0 +1,47 @@
+"id": "matrox-mura-c4k"
+"brand": "Matrox Video"
+"model": "Mura C4K Quad HDMI Capture (Mura-C4K/C4KH)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/video-walls/mura-c4k-with-fan/"
+"summary": "Quad-HDMI 2.1 4K60 PCIe capture card with 10-bit processing for video walls and operator workstations."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen 3 x16 slot (x8 electrical per FAQ)"
+  "hdmi_input": "4x HDMI 2.1; input resolutions up to 4096x2160 at 60 Hz, 10-bit"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to four simultaneous 4Kp60 HDMI inputs with DMA transfer to system or graphics memory"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Four-input 4Kp60 operation per product page; 10-bit 4:4:4 per key-features block; per-format host transfer rates not stated"
+      "source_url": "https://video.matrox.com/en/product/video-walls/mura-c4k-with-fan/"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows 10 and Windows 11 (per FAQ)"
+  "power": "29.8 W typical, 32 W maximum (per product page)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page states the card captures HDCP v1.4/v2.3 protected content for display when paired with Matrox LUMA Pro Series graphics cards."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/en/product/video-walls/mura-c4k-with-fan/"
+"sources":
+  - "url": "https://video.matrox.com/en/product/video-walls/mura-c4k-with-fan/"
+    "title": "Mura C4K With Fan product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Covers the actively cooled Mura C4K (2-year warranty) and the fanless Mura C4KH (3-year warranty) variants of the same capture card."
+  - "The page heading names it a quad HDMI 4K60 PCIe capture card, so it is in scope as a capture device rather than an output-only graphics card."
+"research_status": "documented"
+"research_group": "professional_capture"

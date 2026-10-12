@@ -1,0 +1,47 @@
+"id": "avermedia-c875"
+"brand": "AVerMedia"
+"model": "Live Gamer Portable C875"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/C875"
+"summary": "Original pocket capture box: 1080p30 hardware-encoded capture in PC or PC-free SD mode; 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 2.0 Mini"
+  "hdmi_input": "HDMI / Component"
+  "passthrough": "1080p60"
+  "capture_summary": "1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "PC mode or PC-free SD recording"
+      "source_url": "https://www.avermedia.com/product-detail/C875"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware encoding; MPEG-4 (H.264+AAC)"
+  "standalone_storage": "SD card slot (Class 10 SDHC required; card not included)"
+  "audio": "HDMI, RCA L/R, 3.5 mm microphone input; HDMI and 3.5 mm stereo output"
+  "os_support": "Windows 10 / 8.1 / 7; macOS 10.9 to 10.13"
+  "dimensions": "131 x 70 x 22 mm; 117 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor footnote says HDCP protected content cannot be recorded."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/C875"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/C875"
+    "title": "Live Gamer Portable C875 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "First-generation portable recorder; later replaced by the GC510 series with 1080p60 recording."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,32 @@
+"id": "yuan-sdi-4x1-switch"
+"brand": "YUAN"
+"model": "SDI 4x1 Switch"
+"category": "hdmi_processor"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/191"
+"summary": "Seamless 4x1 SDI switcher with frame synchronizer and reference input; 1080p60 SDI output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone switcher; DIP switch, USB, button and RS485 control; 7.5-15 V DC input"
+  "sdi_input": "4x multi-standard 3G/HD/SD-SDI inputs plus black-burst/tri-level reference"
+  "passthrough": "Dual up/down-converted SDI outputs; independent input and output formats"
+  "capture_summary": "No capture; seamless SDI switching"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband switching"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "SDI up to 8 channels 24-bit 48 kHz in and out; audio mute during switching"
+  "dimensions": "150x82x40.8 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/191"
+    "title": "YUAN SDI 4x1 Switch specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "The listed switching rates describe switcher throughput, not capture modes."
+"research_status": "documented"
+"research_group": "professional_capture"

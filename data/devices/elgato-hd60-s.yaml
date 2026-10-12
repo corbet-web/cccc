@@ -1,0 +1,58 @@
+"id": "elgato-hd60-s"
+"brand": "Elgato"
+"model": "Game Capture HD60 S"
+"category": "usb_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/4409972421133-Elgato-Game-Capture-HD60-S-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "USB 3.0 capture device with 1080p60 capture and lag-free pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 (5 Gbps) Type-C"
+  "hdmi_input": "HDMI input, unencrypted"
+  "passthrough": "HDMI lag-free pass-through"
+  "capture_summary": "1080p60; 1080i; 720p60; 576p; 576i; 480p"
+  "os_support": "Windows 10 (64-bit); macOS 10.11 or later listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/4409972421133-Elgato-Game-Capture-HD60-S-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/4409972421133-Elgato-Game-Capture-HD60-S-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "Maximum recording bitrate of 40 Mbps is listed in the Elgato product comparison."
+  - "480p input is supported at 720 by 480 only; 640 by 480 is not supported."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/4409972421133-Elgato-Game-Capture-HD60-S-Technical-Specifications"
+    "title": "Elgato Game Capture HD60 S technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360028244111-Elgato-Game-Capture-HD60-S-Manual-and-User-s-Guide"
+    "title": "Elgato Game Capture HD60 S manual (1080p60 capture capability)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360027961592-Compare-Elgato-Game-Capture-HD60-S-to-other-Elgato-Gaming-products"
+    "title": "Elgato HD60 S / HD60 / Game Capture HD comparison with resolution matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists unencrypted HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/4409972421133-Elgato-Game-Capture-HD60-S-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

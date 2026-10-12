@@ -1,0 +1,101 @@
+"id": "haivision-makito-x4-encoder"
+"brand": "Haivision"
+"model": "Makito X4 Encoder (Quad / Single)"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x4-video-encoder/"
+"origin": "Canada"
+"summary": "Appliance or blade HEVC/H.264 IP encoder: single 4K UHD up to 2160p60 or up to four simultaneous 1080p HD inputs from SDI, with SRT streaming."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Standalone appliance or mini-blade for MB6X/MB21X chassis; Ethernet control and streaming plus SFP+ cage"
+  "sdi_input": "Quad model: 4x 3G-SDI inputs with 12G-SDI on input 1 for 4K; single model: one SDI input with UHD support"
+  "ip_input": "SMPTE ST 2110 input via optional SWO-MX4-2110 license with 10G SFP+ transceiver"
+  "capture_summary": "HEVC/H.265 and H.264/AVC encoding up to 3840x2160p60 or 4x 1080p60; interlaced input in HEVC only"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4K encode from 12G-SDI input; aggregate engine budget 1x 2160p60 or 4x 1080p60"
+      "source_url": "https://doc.haivision.com/MakitoX4Enc/1.6/video-encoding"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4K encode from 12G-SDI input; H.264 supports progressive content only"
+      "source_url": "https://doc.haivision.com/MakitoX4Enc/1.6/video-encoding"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four simultaneous 1080p HD inputs on the quad model; one on the single-channel model"
+      "source_url": "https://doc.haivision.com/MakitoX4Enc/1.6/video-encoding"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four simultaneous 1080p HD inputs on the quad model; one on the single-channel model"
+      "source_url": "https://doc.haivision.com/MakitoX4Enc/1.6/video-encoding"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input; interlaced encoding in HEVC only, H.264 is progressive-only"
+      "source_url": "https://doc.haivision.com/MakitoX4Enc/1.6/video-encoding"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "HEVC/H.265 (Main, Main 10, Main 4:2:2 10-bit to Level 5.1) and H.264/AVC (to High 4:2:2 10-bit, Level 5.2); 8 encoding cores; 32 kbps to 120 Mbps"
+  "encoded_host_output": "IP streams via SRT, MPEG-TS over UDP/RTP; unicast and multicast with Stream Sync timestamps"
+  "streaming_protocols": "SRT, MPEG-TS over UDP/RTP, RTSP; AES-128/256 encryption with SRT"
+  "hdr_capture": "SDR and HDR (HLG/PQ) with 8/10-bit 4:2:0/4:2:2; HDR needs optional SWO-MX4-HDR license"
+  "audio": "Up to 64 embedded audio channels on quad (16 on single); AAC-LC encoding"
+  "os_support": "Browser-based UI; no host capture driver"
+  "dimensions": "Appliance 24 x 152 x 192 mm; 1.08 kg; 12 VDC, 18 W"
+"notes":
+  - "Covers the quad-channel (S/B-MX4E-SDI4[-UHD]) and single-channel (S/B-MX4E-SDI1-UHD) models; both are 4K capable and share the encode engine."
+  - "ST 2110 ingest and HDR transfer functions are optional software licenses, not base behavior."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x4-video-encoder/"
+    "title": "Makito X4 Ultra-Low Latency Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://doc.haivision.com/MakitoX4Enc/1.6/video-encoding"
+    "title": "Makito X4 Encoder InfoCenter: Video Encoding resolutions and profiles"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+    "title": "Makito X4 Series datasheet HVS-DS-MX4S-230801 (vendor PDF hosted by reseller)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheet mirrored on a reseller site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

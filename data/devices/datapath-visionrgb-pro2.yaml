@@ -1,0 +1,41 @@
+"id": "datapath-visionrgb-pro2"
+"brand": "Datapath"
+"model": "VisionRGB-PRO2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"summary": "Discontinued dual-channel analogue VGA/RGB PCI capture; RGB modes to 1600x1200 with update rate following the source."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Conventional PCI 2.1 half size plug-in card, 105mm x 170mm (132 MB/s scatter-gather DMA)"
+  "vga_input": "2x VGA D-type connectors for analogue RGB in 3-wire, 4-wire and 5-wire sync formats; 280 Mpixel/s maximum sample rate"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Two simultaneous channels; RGB modes 640x480 to 1600x1200; update rate typically up to 30 per second within bus bandwidth"
+  "capture_modes":
+    - "width": 1600
+      "height": 1200
+      "fps": null
+      "input": "vga"
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Highest RGB mode listed at 24-bit (8:8:8) sampling; update rate stated only as typically up to 30 per second, not bound to this resolution."
+      "source_url": "https://web.archive.org/web/20160827042849/http://www.datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-PRO2_capture_card_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output with hardware up and down scaling; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 2000, Server 2003, XP, Vista (x86 and x64) and Windows 7 (x86 and x64)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20160827042849/http://www.datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-PRO2_capture_card_datasheet.pdf"
+    "title": "VisionRGB-PRO2 archived vendor datasheet (August 2016 snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Analogue RGB only with no DVI or HDMI input; discontinued predecessor of the VisionRGB-E1/E2 family. Sourced from the vendor datasheet via web.archive.org."
+  - "This card uses a conventional PCI host interface rather than PCI Express; the closest catalogue category is retained and the interface is stated exactly here."
+  - "No HDCP behaviour is stated in the datasheet, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

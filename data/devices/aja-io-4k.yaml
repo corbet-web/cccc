@@ -1,0 +1,113 @@
+"id": "aja-io-4k"
+"brand": "AJA Video Systems"
+"model": "Io 4K"
+"category": "thunderbolt_capture"
+"manufacturer_url": "https://www.aja.com/products/io-4k"
+"origin": "United States"
+"summary": "Discontinued Thunderbolt 2 desktop I/O; HDMI 4K/UHD to 30p per page note (manual describes 50/60p 8-bit 4:2:0, conflict preserved); HDR on output only."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "2x Thunderbolt 2"
+  "hdmi_input": "1x HDMI 1.4 in/out; page note caps HDMI I/O at 4K/UHD p30 (manual connectors text describes 50/60p 8-bit 4:2:0, conflict preserved)"
+  "sdi_input": "SDI input with 16-channel embedded audio (dedicated 4K-to-2K / UHD-to-HD SDI down-conversion output also listed)"
+  "passthrough": "Dedicated 4K-to-2K / UHD-to-HD SDI down-conversion output; HDMI loop mode not established"
+  "capture_summary": "HDMI or SDI ingest to 4K/UHD p30, HD to 60p; manual 4K50/60 8-bit claim preserved as conflict, not recorded as a mode"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.4 input per manual; page note caps HDMI I/O at 4K/UHD p30"
+      "source_url": "https://www.aja.com/support/item-download/6703/AJA_Manual_Io-4K-XT_Manual_v15.5.pdf"
+      "evidence_type": "manual"
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; shared SDI/HDMI format table, no HDMI-only pairing"
+      "source_url": "https://www.aja.com/products/io-4k/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.4 input per manual; page note caps HDMI I/O at 4K/UHD p30"
+      "source_url": "https://www.aja.com/support/item-download/6703/AJA_Manual_Io-4K-XT_Manual_v15.5.pdf"
+      "evidence_type": "manual"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; shared SDI/HDMI format table, no HDMI-only pairing"
+      "source_url": "https://www.aja.com/products/io-4k/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.4 input per manual; HFR Thunderbolt/host-dependent"
+      "source_url": "https://www.aja.com/support/item-download/6703/AJA_Manual_Io-4K-XT_Manual_v15.5.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; shared SDI/HDMI format table, no HDMI-only pairing; HFR Thunderbolt/host-dependent"
+      "source_url": "https://www.aja.com/products/io-4k/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "hdr_capture": "HDR10/HLG stated for the HDMI 1.4 output path (manual), app-dependent; no HDR capture established"
+  "audio": "8-channel HDMI embedded audio, 16/24-bit 48 kHz; 16-channel SDI embedded"
+  "os_support": "Mac/Windows era Desktop Software (modern-OS support not established)"
+  "dimensions": "8.74 x 7.09 x 1.65 in (222.0 x 180.09 x 41.91 mm); 3.1 lb (1.5 kg)"
+"notes":
+  - "Page marked no-longer-available and replaced by Io 4K Plus."
+  - "Manual connectors text and page note conflict on 4K50/60 over HDMI; both preserved, do not treat 4K60 as settled."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP is not supported on either input or output, and HDCP-bearing input sources are not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://www.aja.com/support/item-download/6703/AJA_Manual_Io-4K-XT_Manual_v15.5.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/io-4k"
+    "title": "Io 4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/io-4k/spec-sheet.pdf"
+    "title": "Io 4K spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/support/item-download/6703/AJA_Manual_Io-4K-XT_Manual_v15.5.pdf"
+    "title": "Io 4K/XT manual v15.5"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/assets/support/files/4705/en/AJA_IoXT_4K_Manual_v14.2.pdf"
+    "title": "Io XT/4K manual v14.2 (HDMI 4:2:0 rates, HDR output scope)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

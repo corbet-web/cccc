@@ -1,0 +1,34 @@
+"id": "gomax-cv-57i-ir"
+"brand": "GoMax"
+"model": "CV-57I-IR"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/92"
+"origin": "Taiwan"
+"summary": "Legacy HDMI extender over IP to 100 m at 1080p with IR and serial control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over Cat5/5e/6"
+  "hdmi_input": "HDMI input; 1080p extension stated"
+  "extension": "1080p to 100 m"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "IP transport codec not named"
+  "control": "IR and RS-232 pass-through"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes the unit as HDCP compliant without naming a version; protected-content policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/92"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/92"
+    "title": "GoMax CV-57I-IR HDMI extender over IP legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "IR-focused sibling of the CV-57IP without USB."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

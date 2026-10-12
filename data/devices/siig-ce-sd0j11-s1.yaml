@@ -1,0 +1,32 @@
+"id": "siig-ce-sd0j11-s1"
+"brand": "SIIG"
+"model": "3G-SDI to HDMI Converter with Scaler and Monitor CE-SD0J11-S1"
+"category": "converter"
+"manufacturer_url": "https://siig.com/products/3g-sdi-to-hdmi-converter-with-scaler-and-monitor"
+"origin": "US brand; TAA compliant advertised"
+"summary": "3G/HD/SD-SDI to HDMI converter with scaler, SDI loopout and built-in LCD monitor; HDMI output up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; micro USB for firmware update only"
+  "hdmi_input": null
+  "sdi_input": "3G/HD/SD-SDI input at up to 2.970 Gbps; not bidirectional (no HDMI to SDI)"
+  "passthrough": "SDI loopout for a 3G/HD/SD-SDI monitor; HDMI output up to 1080p60"
+  "capture_summary": "Converter only; no capture modes"
+  "capture_modes": []
+  "onboard_encoding": null
+  "os_support": "Standalone; no PC required"
+  "audio": "Audio extraction to stereo 3.5 mm output; PCM 7.1-channel over HDMI"
+  "converter_output": "HDMI up to 1080p60 with scaling, noise reduction, mirroring and test patterns; 3.5 in LCD monitor"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://siig.com/products/3g-sdi-to-hdmi-converter-with-scaler-and-monitor"
+    "title": "SIIG 3G-SDI to HDMI Converter CE-SD0J11-S1"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States SDI input standards, scaler, HDMI output up to 1080p60, SDI loopout and standalone operation."
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

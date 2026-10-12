@@ -6,7 +6,9 @@
 "manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1022"
 "summary": "HEVC 4K60 or AVC 4K30 encoder/recorder with HDMI loop-through."
 "specs":
-  "host_interface": "EthernetIP streaming and microSD recording;do not transfer REC-515-specificUSBstorage details."
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Ethernet IP streaming and microSD recording"
   "hdmi_input": "HDMI 2.0 / 2.0a, up to 4K60"
   "passthrough": "HDMI loop-through listed; up to 4K60 implied by HDMI timing/bandwidth, not independently tested"
   "capture_summary": "H.265 4K60; H.264 4K30"
@@ -32,7 +34,7 @@
       "source_url": "https://www.gomax-electronics.com.tw/products/view/1022"
       "evidence_type": "manufacturer"
   "onboard_encoding": "HEVC up to 120 Mbps / AVC up to 100 Mbps; main 4:2:0 8-bit"
-  "encoded_host_output": "RTSP, RTMP(S), RTP/UDP, SRT; REC-525 also lists NDI HX2; no encoded USB host output established"
+  "encoded_host_output": "TCP, RTP, RTSP, SRT, UDP, RTMP, RTMPS and NDI HX2; no encoded USB host output established"
   "standalone_recording": "microSD MP4 recording"
   "hdr_capture": "unknown; 8-bit encoding specified"
   "hdr_passthrough": "unknown"
@@ -68,9 +70,10 @@
   - "url": "https://www.gomax-electronics.com.tw/products/view/1022"
     "title": "REC-525UHD manufacturer specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "notes":
-  - "No exact chip identification or public price located. REC-515 overview mentions 4K60 4:4:4 while codec specification says 4:2:0 8-bit; preserve input/output distinction."
+  - "No exact chip identification or public price located. The codec specification says 4:2:0 8-bit output; preserve the input/output distinction."
+  - "Re-verified 2026-10-11: page states up to 4K60 H.265 and 4K30 H.264 with NDI HX2 streaming and microSD MP4 recording."
 "research_status": "documented"
-"research_group": "encoded_oem"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,57 @@
+"id": "roland-vr-3ex"
+"brand": "Roland"
+"model": "VR-3EX"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vr-3ex/"
+"origin": "Japan"
+"summary": "Discontinued SD AV mixer with Motion JPEG USB streaming output at 480p/576p; HDCP support listed as a feature."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB Type-B for streaming and remote control"
+  "hdmi_input": "4 x HDMI type A; inputs 1-3 accept SD progressive, input 4 accepts up to 1080p"
+  "capture_summary": "480p (NTSC) or 576p (PAL) Motion JPEG USB program output"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "NTSC system setting; internal processing is 480p and the frame rate is not stated."
+      "source_url": "https://proav.roland.com/global/products/vr-3ex/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "PAL system setting; internal processing is 576p and the frame rate is not stated."
+      "source_url": "https://proav.roland.com/global/products/vr-3ex/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Motion JPEG USB output; recording happens on the connected computer"
+  "os_support": "Video Capture for VR recording software and QuickTime; USB output works with webcam-compatible streaming software"
+  "audio": "XLR/TRS combo, RCA and miniature inputs plus internal microphones; audio embedding with delay; USB stereo 48 kHz 16-bit"
+"notes":
+  - "Discontinued; the vendor spec page remains live under discontinued products."
+  - "Input 4 also takes RGB/component on HD DB-15 and all inputs take composite; described here as hdmi, vga and analog interfaces."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vr-3ex/specifications/"
+    "title": "Roland VR-3EX specifications (inputs, USB video format)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP support as a feature; connector-level behavior and protected capture over USB are not stated."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vr-3ex/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

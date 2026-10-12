@@ -1,0 +1,63 @@
+"id": "epiphan-dvi2usb-solo"
+"brand": "Epiphan Video"
+"model": "DVI2USB Solo"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/support/dvi2usb-solo-drivers-documentation/"
+"summary": "Discontinued compact USB 2.0 single-link DVI frame grabber; up to 1920x1200 at content-dependent rates."
+"specs":
+  "host_interface": "USB 2.0 (USB 1.1 supported); external power adapter required"
+  "input_interfaces":
+    - "dvi"
+  "dvi_input": "Single-link DVI input only, digital signals, up to 1920x1200"
+  "capture_summary": "Up to 1920x1200 capture; 1024x768 at up to 60 fps and 1920x1200 at up to 32 fps per brochure update-rate ranges"
+  "capture_modes":
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Upper end of vendor brochure content-dependent 15 to 60 fps lossless update-rate range"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-dvi2usb-solo-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 32
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Upper end of vendor brochure content-dependent 5.2 to 32 fps lossless update-rate range"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-dvi2usb-solo-brochure.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "On-board lossless compression; uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 2000, XP, Vista (x86 and amd64); Mac OS X 10.3 and up; Linux (x86 and amd64)"
+  "dimensions": "116 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-dvi2usb-solo-brochure.pdf"
+    "title": "DVI2USB Solo product brochure (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/support/dvi2usb-solo-drivers-documentation/"
+    "title": "DVI2USB Solo drivers, documentation, and software"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/wp-content/uploads/2015/06/Videograbbers-EOL-Transition.pdf"
+    "title": "Video grabbers end-of-life transition plan (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Names DVI2USB 3.0 as the successor to DVI2USB Solo."
+"offers": []
+"notes":
+  - "Sampling formats (24-bit, 16-bit, 8-bit and grey scale) are listed separately from the update-rate rows, so format is left null."
+  - "Vendor succession plan replaces DVI2USB Solo with DVI2USB 3.0."
+"research_status": "documented"
+"research_group": "professional_capture"

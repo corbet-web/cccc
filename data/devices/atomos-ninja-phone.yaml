@@ -1,0 +1,44 @@
+"id": "atomos-ninja-phone"
+"brand": "Atomos"
+"model": "Ninja Phone"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/ninja-phone/"
+"summary": "HDMI-to-iPhone video interface; feeds a camera into iOS for 4K monitoring, recording and streaming via app."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen1 output to iPhone/iPad running iOS 18 with the Mavis Camera app; recording happens on the phone"
+  "hdmi_input": "HDMI-A input from mirrorless/DSLR camera"
+  "capture_summary": "4Kp24/25/30 and 1080p up to 60 through the phone app in ProRes, H.265 or H.264"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265"
+      "conditions": "Recording by the Mavis Camera app on the attached iPhone/iPad; ProRes needs an iPhone Pro."
+      "source_url": "https://web.archive.org/web/20260617134809/https://www.atomos.com/product/ninja-phone/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "conditions": "Recording by the Mavis Camera app on the attached iPhone/iPad."
+      "source_url": "https://web.archive.org/web/20260617134809/https://www.atomos.com/product/ninja-phone/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; app-side ProRes (iPhone Pro only), H.265 Main 10/8-bit or H.264"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260617134809/https://www.atomos.com/product/ninja-phone/"
+    "title": "Atomos Ninja Phone product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This is an accessory interface, not a standalone recorder: without a compatible iPhone/iPad and the app it captures nothing."
+  - "Two-channel 48 kHz PCM audio comes from the HDMI input with an optional USB-C microphone."
+"research_status": "documented"
+"research_group": "professional_capture"

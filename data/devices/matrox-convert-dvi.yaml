@@ -1,0 +1,36 @@
+"id": "matrox-convert-dvi"
+"brand": "Matrox Video"
+"model": "Matrox Convert DVI HD-SDI Scan Converter"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://web.archive.org/web/20130110094250/http://www.matrox.com/video/en/products/convert_dvi/specs/"
+"summary": "DVI-I scan converter taking computer displays up to 1920x1200 to broadcast SDI and analog outputs."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone; USB configuration via Windows or Mac utility, then standalone operation"
+  "dvi_input": "DVI-I (digital) single-link input up to 1920x1200 at 60 Hz; HDMI sources via adapter"
+  "conversion": "DVI computer content to HD/SD-SDI, analog component, S-Video and composite; 1080i 25/29.97 and 720p 50/59.94 output formats"
+  "capture_summary": "No capture; computer-to-broadcast scan conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation after USB setup on Windows 7/XP or Mac OS X 10.6/10.7"
+  "audio": "Stereo minijack in; up to 8 channels embedded SDI audio and unbalanced stereo RCA out"
+  "genlock": "SD analog black burst or HD tri-level reference with timing offsets"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20130110094250/http://www.matrox.com/video/en/products/convert_dvi/specs/"
+    "title": "Convert DVI technical specifications (Matrox, archived 2013)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Matrox legacy products support page listing Convert DVI and Convert DVI Plus"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live Convert DVI page is gone; specs come from the archived vendor specifications page plus the legacy index entry."
+  - "No HDCP statement found on the archived specifications page."
+"research_status": "documented"
+"research_group": "professional_capture"

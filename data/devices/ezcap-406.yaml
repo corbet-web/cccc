@@ -1,22 +1,27 @@
 "id": "ezcap-406"
-"brand": "ezcap / ForwardVideo"
+"brand": "ezcap"
 "model": "406"
 "category": "pcie_capture"
 "origin": "Shenzhen, China"
 "manufacturer_url": "https://www.ezcap.com/ezcap406"
-"summary": "Manufacturer-documented capture product; no encrypted-input behavior established."
+"summary": "PCIe game capture card with 4K144 MJPEG recording and HDMI 2.1 passthrough."
 "specs":
-  "host_interface": "PCIe3.0 x2"
-  "hdmi_input": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
-  "passthrough": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
-  "capture_summary": "4K144 MJPEG; 4K60 NV12; 4K50 YUY2; 4K30 RGB24; 4K30 P010"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen3 x2"
+  "hdmi_input": "HDMI 2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "passthrough": "HDMI 2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "capture_summary": "4K144 MJPEG; 4K60 NV12; 4K50 YUY2; 4K30 RGB24/P010; 1440p144 NV12/MJPEG"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 144
       "format": "MJPEG"
       "codec": "MJPEG"
-      "bit_depth": 8
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor recommends recent CPU, GPU and 16 GB RAM"
       "source_url": "https://www.ezcap.com/ezcap406"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -25,6 +30,8 @@
       "format": "NV12"
       "codec": null
       "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap406"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -33,6 +40,8 @@
       "format": "YUY2"
       "codec": null
       "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap406"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -41,6 +50,8 @@
       "format": "RGB24"
       "codec": null
       "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap406"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -49,15 +60,37 @@
       "format": "P010"
       "codec": null
       "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap406"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap406"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap406"
       "evidence_type": "manufacturer"
   "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
   "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
-  "os_support": "Windows10/11"
-  "hdr_capture": "P010 modes listed"
+  "os_support": "Windows 10/11 x64"
+  "hdr_capture": "P010 modes listed without an explicit HDR capture statement"
   "hdr_passthrough": "Yes"
   "vrr": "Yes"
-  "dimensions": "151x121x22mm"
+  "dimensions": "151 x 121 x 22 mm"
   "audio": "HDMI, microphone input, line output"
 "chipset_claims": []
 "hdcp_claims": []
@@ -66,8 +99,10 @@
   - "url": "https://www.ezcap.com/ezcap406"
     "title": "ezcap 406 official specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "notes":
-  - "Manufacturer warns DSC-capable monitor may limit input/passthrough to 4K120."
-"research_status": "partial"
+  - "Manufacturer warns DSC-capable monitor may limit input and passthrough to 4K120."
+  - "Re-verified 2026-10-11: page adds 1440p, 1080p, 3440x1440 and 2560x1080 rows not all recorded here."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

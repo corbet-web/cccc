@@ -1,0 +1,29 @@
+"id": "datavideo-nvd-30"
+"brand": "Datavideo"
+"model": "NVD-30"
+"category": "ip_decoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.datavideo.com/us/product/NVD-30"
+"summary": "Wired IP video decoder with HDMI and composite outputs; decodes up to 1080p30."
+"specs":
+  "host_interface": "10/100M Ethernet stream input; standalone appliance with remote control"
+  "capture_modes": []
+  "os_support": "Standalone operation with web UI"
+  "audio": "HDMI embedded audio plus 2x RCA analog stereo out"
+  "video_output": "HDMI (digital) plus composite (analog); decode resolution up to 1080p30/25"
+  "stream_input": "RTSP, RTMP, HLS, MPEG-TS over UDP/TCP, UDP raw; direct decode from YouTube Live, UStream and major CDNs"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datavideo.com/us/product/NVD-30"
+    "title": "Datavideo NVD-30 IP Video Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "Functions as an IPTV set-top box when paired with a Datavideo DVS-200 or dvCloud server."
+"research_status": "documented"
+"research_group": "professional_capture"

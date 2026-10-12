@@ -1,0 +1,44 @@
+"id": "rgblink-stream-go"
+"brand": "RGBlink"
+"model": "stream gO 970-5513-01-0"
+"category": "ip_encoder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/genai/stream-go.html"
+"summary": "Compact AI production companion that encodes HDMI/UVC sources to H.264/H.265 IP streams up to 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone; Gigabit LAN with PoE; USB-C PD power; USB-A 3.0 port"
+  "hdmi_input": "One HDMI 2.0 input to 3840x2160p60 at 8 or 10 bit; one USB-C UVC source input to 1920x1080p60"
+  "passthrough": "One HDMI 2.0 output to 3840x2160p60"
+  "capture_summary": "H.264/H.265 encoding to 3840x2160p60 over HTTP, RTMP and NDI"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Encoding block states H.264/H.265 over HTTP/RTMP/NDI with resolution to 3840x2160p60; per-protocol ceilings not stated."
+      "source_url": "https://www.rgblink.com/genai/stream-go.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 encoding performance stated"
+  "encoded_host_output": "IP streaming over HTTP, RTMP and NDI"
+  "standalone_recording": "Recording is not stated for this model"
+  "audio": "3.5 mm audio input with 0-160 ms delay; embedded HDMI audio output"
+  "dimensions": "91 mm diameter x 40.8 mm high; 180 g; 10 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/genai/stream-go.html"
+    "title": "stream gO AI production companion product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The UVC input is a USB source input, not a host capture output; USB is outside the input_interfaces vocabulary and is described here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

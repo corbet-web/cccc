@@ -1,0 +1,47 @@
+"id": "dektec-dta-2182"
+"brand": "DekTec"
+"model": "DTA-2182"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2182/"
+"summary": "Dual-channel H.264/MPEG-2 HD encoder PCIe card with two HD-SDI inputs and ASI outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Low-profile PCIe gen2 x4 with 6-pin external power connector"
+  "sdi_input": "2x HD-SDI inputs on 75-ohm DIN 1.0/2.3; 2x low-delay ASI outputs"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p to p30, 1080i, 720p and SD in H.264/AVC or MPEG-2 Video, 8-bit 4:2:0, per encoder"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p up to p30 explicitly listed; dual encoders on one card; encoder also offers MPEG-2 Video; 8-bit 4:2:0 stated."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2182/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Two real-time H.264/AVC High and Main to level 4.1 or MPEG-2 Video encoders with onboard multiplexing at 150 to 650 ms latency; optional AC3, AAC and MPEG-1 Layer II audio encoding"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Up to 8x stereo or 2x 5.1 audio channels per encoder; closed captions, XDS, AFD/BAR and VITC support"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2182/"
+    "title": "DTA-2182 product page: dual H.264 HD encoder with two HD-SDI inputs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SD and 720p/1080i input formats are also listed but recorded only in the capture summary, not as separate modes."
+  - "The page pricing shows no stock and the vendor obsolete table marks the DTA-2182 obsolete."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

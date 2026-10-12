@@ -1,0 +1,31 @@
+"id": "avmatrix-sd1151-12g"
+"brand": "AVMATRIX"
+"model": "SD1151-12G"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/12g-sdi-da-sd1151-12g/"
+"summary": "1x5 12G-SDI reclocking distribution amplifier with multi-rate SD/HD/3G/6G/12G handling, DVB-ASI support, and optional SFP output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone distribution amplifier; threaded locking power connector"
+  "sdi_input": "12G/6G/3G/HD/SD-SDI multi-rate input with automatic cable equalization and retiming stated"
+  "passthrough": "1x5 distribution with 5 buffered re-clocked outputs plus 1 optional SFP output; ancillary data passed stated"
+  "capture_summary": "No capture; 1x5 SDI distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/12g-sdi-da-sd1151-12g/"
+    "title": "AVMATRIX SD1151-12G 12G-SDI distribution amplifier product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states LED power and signal-lock indicators and detachable wall-mount bracket."
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

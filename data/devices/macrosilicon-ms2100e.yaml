@@ -1,0 +1,37 @@
+"id": "macrosilicon-ms2100e"
+"brand": "MacroSilicon"
+"model": "MS2100E AV and S-Video to USB processor"
+"category": "reference_platform"
+"manufacturer_url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=31"
+"origin": "China, Hefei"
+"summary": "Analog AV and S-Video to USB capture processor with UVC/UAC output in five fixed resolutions; frame rates not stated."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "High-speed USB Device; UVC video and UAC audio; driverless with on-chip ROM program"
+  "analog_input": "AV and S-Video in NTSC (J/M/4.43) and PAL (B/D/G/H/I/M/N/60) variants with automatic format detection"
+  "capture_summary": "Five output resolutions up to 720x480 and 720x576; frame rates not stated so no numeric mode is recorded"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Windows, Android, iOS and Linux per the vendor medical-application page"
+  "audio": "UAC 48 kHz stereo output; external audio ADC supported"
+  "dimensions": "LQFP-100, 14 mm x 14 mm"
+"notes":
+  - "Frame rates are not stated for any of the five listed output resolutions, so no capture mode combination is recorded."
+"research_status": "partial"
+"sources":
+  - "url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=31"
+    "title": "MacroSilicon MS2100E chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=40"
+    "title": "MacroSilicon MS2100E medical endoscope application page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2100E"
+    "statement": "MS2100E AV and S-Video to USB video/audio processor with UVC/UAC output"
+    "source_url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=31"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

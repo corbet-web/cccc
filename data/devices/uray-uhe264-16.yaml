@@ -1,0 +1,44 @@
+"id": "uray-uhe264-16"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-16"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-42.html"
+"summary": "Discontinued 16-channel HDMI H.264 rack encoder, 1080p60 per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "16 x HDMI"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.264 over IP per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20190417144404/http://www.szuray.com:80/h-pd-42.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 high, main and baseline profiles; 2 streams per channel"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP support with HD Blu-ray wording; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20190417144404/http://www.szuray.com:80/h-pd-42.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20190417144404/http://www.szuray.com:80/h-pd-42.html"
+    "title": "URayTech UHE264-16 product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

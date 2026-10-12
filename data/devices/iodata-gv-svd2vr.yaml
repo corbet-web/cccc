@@ -1,0 +1,61 @@
+"id": "iodata-gv-svd2vr"
+"brand": "I-O DATA"
+"model": "GV-SVD2VR"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/procapture/gv-svd2vr"
+"origin": "Japan"
+"summary": "Discontinued software-encode PCIe capture board with DVI, HDMI and analog inputs, passthrough outputs and uncompressed 1080p60 capture via SDK."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "analog"
+  "host_interface": "PCI Express 1.0 x1; Windows only; application built with vendor SDK; low-profile bracket included"
+  "hdmi_input": "HDMI x1 (via bundled DVI-HDMI adapter); timings up to 1920x1080p60 shared across inputs"
+  "passthrough": "DVI-I, HDMI, YPbPr, CVBS and S-Video passthrough outputs on a second-slot output board"
+  "capture_summary": "Uncompressed capture up to 1080p60 via SDK in YV12, NV12, YUY2, RGB24 or RGB32"
+  "onboard_encoding": "Software encoding; uncompressed frames to the host application"
+  "os_support": "Windows 11/10 and 8.1 down to 7"
+  "dimensions": "69 x 115 mm board; 110 g including output board"
+  "audio": "PCM stereo 16-bit at 32 to 48 kHz; RCA audio input and output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Stated maximum recording resolution of 1080p60 via an application built with the vendor SDK; the vendor lists YV12, NV12, YUY2, RGB24 and RGB32 save formats without pairing any format to a resolution or input"
+      "source_url": "https://www.iodata.jp/product/av/procapture/gv-svd2vr/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Stated maximum recording resolution of 1080p60 via an application built with the vendor SDK and the bundled DVI-HDMI adapter; save formats not paired to a resolution or input"
+      "source_url": "https://www.iodata.jp/product/av/procapture/gv-svd2vr/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "YPbPr, CVBS and S-Video inputs (via bundled cables) share the same stated timing table, but per-input capture pairings are not individually stated, so only DVI and HDMI modes are recorded."
+  - "No HDR statement was found, so HDR is left unknown on all modes."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP-protected video such as DVDs and digital broadcasts cannot be recorded or streamed."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/procapture/gv-svd2vr/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/procapture/gv-svd2vr/spec.htm"
+    "title": "GV-SVD2VR specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

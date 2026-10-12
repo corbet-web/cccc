@@ -1,0 +1,33 @@
+"id": "datapath-activesqx"
+"brand": "Datapath"
+"model": "ActiveSQX"
+"category": "ip_decoder"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/sqx-ip-capture/active-sqx/"
+"summary": "PCIe IP decode-only card with dual Ethernet ports; decodes up to 4096x2160 at 60 fps or 6x 1080p60; no baseband video input."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "PCIe x4 Gen 2 half length full height plug-in card, 174mm x 111mm including heat sink"
+  "ip_input": "2x RJ45 Gigabit Ethernet ports (DHCP or static IP, IPv4 and IPv6); multicast and unicast; HTTP, RTSP, RTP and UDP"
+  "passthrough": "No loop-through output; DisplayPort connector reserved for future use"
+  "capture_summary": "Decode-only: up to 1x 4096x2160 at 60 fps or 3x at 30 fps; 6x 1080p at 60 fps or 12x at 30 fps; 50-plus D1 at 30 fps"
+  "capture_modes": []
+  "onboard_encoding": "Onboard SQX decode of H.264 (CBP/MP/HiP, levels 3 to 5.2), VC-1, MPEG2 Part 2 and MJPEG to NV12 4:2:0"
+  "encoded_host_output": "Decoded frames DMA to host memory at up to 1.3 GB/s with hardware downscaling before transfer"
+  "os_support": "Windows 10 64-bit and Windows Server 2012"
+  "audio": "Audio handling not separately stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/sqx-ip-capture/active-sqx/"
+    "title": "ActiveSQX product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decode-only card: it receives IP streams and has no HDMI, SDI or other baseband video input, so no capture modes are recorded and decode densities stay in specs text."
+  - "Decode density depends on incoming H.264 profiles, levels, pixel format and de-interlacing needs per the vendor footnote."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

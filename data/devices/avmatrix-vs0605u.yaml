@@ -1,0 +1,46 @@
+"id": "avmatrix-vs0605u"
+"brand": "AVMATRIX"
+"model": "VS0605U"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/vs0605u-6ch-streaming-video-switcher/"
+"summary": "Discontinued 6-channel SDI/HDMI streaming switcher with UVC/UAC capture and 1080p60 SD-card recording (archived vendor specs)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+  "host_interface": "Uncompressed capture output for live streaming, UVC and UAC compliant"
+  "hdmi_input": "2 x DVI-I/HDMI/VGA/USB-player inputs in 6-channel combinations"
+  "sdi_input": "4 x SDI inputs"
+  "video_outputs": "3 x SDI/HDMI PGM outputs, 1 x SDI AUX output, 2 x SDI/HDMI multiview outputs"
+  "recording": "Program recording to SD card, up to 1080p60"
+  "capture_summary": "UVC/UAC capture output (rate unstated); SD-card program recording up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Program recording to SD card."
+      "source_url": "https://web.archive.org/web/20221201235558/https://www.avmatrix.com/products/vs0605u-6ch-streaming-video-switcher/"
+      "evidence_type": "manufacturer"
+  "audio": "XLR/RCA audio plus SDI/HDMI/USB embedded audio mixing"
+  "uvc_uac": "Uncompressed capture for live streaming, UVC and UAC compliant"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221201235558/https://www.avmatrix.com/products/vs0605u-6ch-streaming-video-switcher/"
+    "title": "Archived AVMATRIX VS0605U official product page (2022 capture)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Model is discontinued: absent from the current vendor product listing; specs come from an archived vendor page, so manufacturer_url may no longer resolve."
+  - "UVC/UAC capture output is documented without a rate, so no USB capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

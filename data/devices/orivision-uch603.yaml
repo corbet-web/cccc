@@ -1,0 +1,45 @@
+"id": "orivision-uch603"
+"brand": "Orivision"
+"model": "UCH603"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/products/uch603-4k60-usb20-hdmi-video-capture-card-with-audio-loop-out"
+"origin": "China, Nantong"
+"summary": "HDMI to USB2.0 capture card with HDMI loop-out plus mic input and stereo output; captures 1080p60 over UVC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB2.0; UVC video and UAC audio; driver-free"
+  "hdmi_input": "HDMI input up to 4K at 60 Hz plus mic audio input (L-PCM); AWG26 cable to 15 m at 1080p and below"
+  "passthrough": "HDMI loop-out plus 3.5 mm stereo output"
+  "capture_summary": "1080p60 capture from up to 4K60 HDMI input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output up to 1080p60 from up to 4K60 HDMI input"
+      "source_url": "https://www.orivisiontech.com/products/uch603-4k60-usb20-hdmi-video-capture-card-with-audio-loop-out"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed host output; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output; capture format not stated"
+  "audio": "Mic audio input (L-PCM) plus 3.5 mm stereo output"
+  "os_support": "Windows, Android and macOS"
+  "dimensions": "59 x 56 x 19 mm class; 56 g; 0.7 A / 5 V DC"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/uch603-4k60-usb20-hdmi-video-capture-card-with-audio-loop-out"
+    "title": "4K@60 USB2.0 HDMI Video Capture Card With Audio / Loop Out (UCH603)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page header shows ZY-UCH603 while the parameter table shows UCH603; 4K60 HDMI input with 1080p60 USB output, mic input, stereo output, loop-out."
+"notes":
+  - "The capture pixel format is not stated, so format and bit depth stay null."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

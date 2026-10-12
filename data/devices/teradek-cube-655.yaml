@@ -1,0 +1,72 @@
+"id": "teradek-cube-655"
+"brand": "Teradek"
+"model": "Cube 655 10-0655"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/cube-655"
+"summary": "Discontinued camera-top H.264 encoder with 3G-SDI and HDMI inputs; ingests to 1080p60 but encodes at most 1080p30 up to 15 Mbps with matching SD recordings."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet, dual-band 802.11ac Wi-Fi (MIMO) and powered USB 2.0 host with 3G/4G modem support"
+  "hdmi_input": "1x HDMI Type-A input"
+  "sdi_input": "1x 3G/HD/SD-SDI BNC input"
+  "capture_summary": "H.264 Baseline/Main/High stream at most 1080p30 (1080p60 ingest down-converted) at 250 Kbps to 15 Mbps, 10 Mbps over wireless"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p60/59.94/50 signals ingested but encoded at 1080p30 or lower per selection"
+      "source_url": "https://www.bhphotovideo.com/c/product/1188992-REG/teradek_10_0655_cube_655.html"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p60/59.94/50 signals ingested but encoded at 1080p30 or lower per selection"
+      "source_url": "https://www.bhphotovideo.com/c/product/1188992-REG/teradek_10_0655_cube_655.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 Baseline/Main/High at 250 Kbps to 15 Mbps (10 Mbps wireless) with adaptive bitrate, scaler and deinterlacer"
+  "encoded_host_output": "Streams over Ethernet, Wi-Fi or USB modems; monitoring on up to six iOS/Android devices"
+  "standalone_recording": "SD card slot; recorded bitrate and resolution match the encoded stream"
+  "streaming_protocols": "RTMP, RTP, RTSP, RTSP over HTTP and MPEG-TS (paid license); TeraLink bonding"
+  "audio": "AAC-LC and MPEG Layer 2; embedded input plus analog line/mic in and headphone output"
+  "os_support": "Standalone operation with web UI and OLED display; Core remote management"
+  "dimensions": "4.75 x 3 x 1.1 in (12 x 7.6 x 2.8 cm); 11.6 oz (329 g); aluminum housing"
+  "power": "2-pin connector, 6 to 28V DC; 7 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/cube-655"
+    "title": "Cube 655 product page (discontinued)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1188992-REG/teradek_10_0655_cube_655.html"
+    "title": "Cube 655 seller specification tab (encode maxima, bitrates, recording match)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://d1xl95ab8ijfds.cloudfront.net/Public/Cube600/Docs/Teradek_Cube_Reference_Guide_v5_0718.pdf"
+    "title": "Cube 600/700 reference guide (600-series encoder table: inputs, codecs, 15 Mbps, SD recording)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/products/cube-605"
+    "title": "Cube 605 product page (Ethernet-only 600-series sibling, SDI/HDMI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The Ethernet-only Cube 605 (SKU 10-0605) shares the same video specs and differs only in networking (no Wi-Fi); it is covered by this record."
+  - "The 1080p30 ceiling is an explicit seller-quoted encode limit, not an ingest limit; never record 1080p60 for the 600 series."
+  - "No HDCP statement was found in the opened sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

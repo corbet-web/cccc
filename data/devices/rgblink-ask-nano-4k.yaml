@@ -1,0 +1,35 @@
+"id": "rgblink-ask-nano-4k"
+"brand": "RGBlink"
+"model": "ASK nano 4K 450-2002-01-1"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/wireless-video/ask-nano-4k.html"
+"summary": "HDMI-stick wireless presentation set: 4K30 TX input with 4K60 RX output over 5 GHz."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX sticks; USB-C power at 5 V/1 A; 3.5 W max each"
+  "hdmi_input": "One HDMI 1.4b input on TX at 3840x2160p24/25/30, 1080p and 720p"
+  "passthrough": "One HDMI 2.0 output on RX to 3840x2160p60; 5 GHz wireless with 0.1 s latency and 20 m line of sight"
+  "capture_summary": "Wireless extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding stated; wireless screen sharing"
+  "dimensions": "91 x 34 x 13 mm; 0.03 kg per stick"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "TX lists HDCP 1.4 and RX lists HDCP 2.2; capture behavior for protected inputs is not stated."
+    "scope": "passthrough"
+    "source_url": "https://www.rgblink.com/wireless-video/ask-nano-4k.html"
+    "evidence_type": "manufacturer"
+    "status": "claimed_supported"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/wireless-video/ask-nano-4k.html"
+    "title": "ASK nano 4K wireless presentation system product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sets sold as 1TX plus 1RX or 1TX plus 2RX; up to 1 TX to 4 RX; driver-free HDMI mirror or extended display."
+  - "The 1080p-only first-generation ASK nano is a separate record."
+"research_status": "documented"
+"research_group": "professional_capture"

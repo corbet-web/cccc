@@ -1,0 +1,36 @@
+"id": "bzbgear-bg-ipgear-xtreme-w"
+"brand": "BZBGEAR"
+"model": "BG-IPGEAR-XTREME-W"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-ipgear-xtreme-w-4k-uhd-hdmi-over-ip-multicast-wall-plate-with-seamless-matrix-switching-multiview-kvm-usb-3-0-poe-support/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4K120 HDMI-over-IP wall-plate encoder/decoder with multiview, KVM and PoE over Cat cable to 170 m."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1 GbE endpoint over Cat5e/6/6a/7 to 170 m; uncompressed video to 100 m over Cat5e/6; PoE powered; IGMP snooping and VLAN support"
+  "hdmi_input": "HDMI input to 4K120 4:4:4; USB-C alt-mode DP 1.4 and DisplayPort inputs also listed"
+  "passthrough": "Decoded HDMI output; seamless switching with PiP/PbP/PoP multiview and custom scaling"
+  "capture_summary": "No capture; 4K120 AV-over-IP wall-plate extension and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "AVoIP encode and decode; codec not named; transport is not a capture mode"
+  "os_support": "Standalone operation; central management"
+  "audio": "USB for UVC devices; IR, RS-232 and CEC control; EDID management"
+"notes":
+  - "Transport resolution is not a capture mode."
+  - "Interoperates with other XTREME series models on the same multicast network."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.3 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-ipgear-xtreme-w-4k-uhd-hdmi-over-ip-multicast-wall-plate-with-seamless-matrix-switching-multiview-kvm-usb-3-0-poe-support/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-ipgear-xtreme-w-4k-uhd-hdmi-over-ip-multicast-wall-plate-with-seamless-matrix-switching-multiview-kvm-usb-3-0-poe-support/"
+    "title": "BZBGEAR BG-IPGEAR-XTREME-W"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

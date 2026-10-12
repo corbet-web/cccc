@@ -1,0 +1,53 @@
+"id": "yuan-sc720n4-hdmi20"
+"brand": "YUAN"
+"model": "SC720N4 HDMI2.0"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/8"
+"summary": "Four-channel PCIe HDMI 2.0 raw capture card; 4K60 per channel with quad-link 8K60 input support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x8 Gen2, full height 130.49x101.01 mm"
+  "hdmi_input": "4x HDMI 2.0; single, dual and quad-link modes"
+  "passthrough": "Video output N/A"
+  "capture_summary": "DCI 4K60 and UHD 4K60 raw capture per channel; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/8"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/8"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "4x stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/8"
+    "title": "YUAN SC720N4 HDMI2.0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists 4096x2160 and 3840x2160 input timings at up to 60fps plus 1440p144, 1080p240 and lower timings; only the DCI and UHD 4K60 maxima are recorded as modes."
+  - "Page lists RGB24/RGB32/YUY2/YV12/NV12/P010 capture and preview formats, but per-format frame rates are not tabulated, so format and bit depth stay null."
+"research_status": "partial"
+"research_group": "professional_capture"

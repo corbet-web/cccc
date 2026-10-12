@@ -1,0 +1,41 @@
+"id": "linkpi-3g-sdi-usb-capture"
+"brand": "LinkPi"
+"model": "3G-SDI USB3.0 capture card"
+"category": "usb_capture"
+"manufacturer_url": "https://linkpi.cn/archives/2150"
+"origin": "China"
+"summary": "3G-SDI to USB 3.0 capture card with advertised loop; input up to 1080P60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0 device output"
+  "sdi_input": "3G-SDI input up to 1080P60; listed timings mirror the HDMI card list (1080P60 down to 720P50, plus 1080i)"
+  "passthrough": "Loop advertised as lossless in the title; loop resolution not detailed"
+  "capture_summary": "Up to 1080P60 over USB 3.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input up to 1080P60; USB 3.0 host output; output pixel format not stated"
+      "source_url": "https://linkpi.cn/archives/2150"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encode block stated; host-side capture"
+  "power": "DC 5-12 V, max 2.5 W (12 V 1 A recommended)"
+"notes":
+  - "No output pixel format, audio spec, OS support, or dimensions are stated on the vendor page."
+  - "No HDCP statement was found in the opened vendor page."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2150"
+    "title": "LinkPi 3G-SDI USB3.0 capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

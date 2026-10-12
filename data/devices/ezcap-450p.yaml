@@ -1,0 +1,76 @@
+"id": "ezcap-450p"
+"brand": "ezcap"
+"model": "450P CamLink Plus 4K"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap450p"
+"summary": "Single-feed streaming box feeding up to four hosts with loop output and audio mixing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "4x USB-C 3.2 Gen1 for up to four host PCs"
+  "hdmi_input": "HDMI 2.0; up to 2160p60"
+  "passthrough": "HDMI 2.0 loop output; up to 2160p60, 1440p144/120, 1080p240"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12/I420; 1440p144 MJPEG; 1080p240 MJPEG; 1080p120 NV12/I420"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap450p"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap450p"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap450p"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page lists 144fps and 120fps for MJPEG"
+      "source_url": "https://www.ezcap.com/ezcap450p"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64"
+  "hdr_capture": "HDR mentioned alongside input, loop and capture but not tied to a mode"
+  "vrr": "VRR mentioned alongside input, loop and capture but not tied to a mode"
+  "dimensions": "180 x 110 x 38 mm"
+  "audio": "3.5 mm earphone, line input and microphone; earphone output; no HDMI audio listed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap450p"
+    "title": "ezcap450P CamLink Plus 4K official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page writes 1080p60 P10, which is not interpreted as P010, so no such mode is recorded."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

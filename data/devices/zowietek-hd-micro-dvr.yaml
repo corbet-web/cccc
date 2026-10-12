@@ -1,0 +1,67 @@
+"id": "zowietek-hd-micro-dvr"
+"brand": "Zowietek"
+"model": "HD Micro DVR 30261-010"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20191208191702/https://www.zowietek.com/product/hd-micro-dvr/"
+"summary": "Discontinued pocket 1080p30 H.264 recorder with HDMI, DVI, VGA, YPbPr and CVBS inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB device import to PC; no network streaming documented"
+  "hdmi_input": "HDMI input; DVI input via HDMI adapter"
+  "analog_input": "VGA, YPbPr and CVBS inputs via lock-connector adapters; variant-dependent"
+  "passthrough": "YPbPr replay output; no loop output documented"
+  "capture_summary": "1080p30 H.264/MPEG4 local files from HDMI or DVI inputs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone AVI recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208191702/https://www.zowietek.com/product/hd-micro-dvr/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone AVI recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "DVI input variant via HDMI adapter"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208191702/https://www.zowietek.com/product/hd-micro-dvr/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP and MPEG-4 max 12 Mbps"
+  "encoded_host_output": "No streaming output documented"
+  "standalone_recording": "SDHC card up to 32 GB; internal battery for about 90 minutes"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Onboard gain-adjustable microphone; AAC"
+  "os_support": "Files imported to PC via USB or card reader; ExtremeApp replay software supplied"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "87 x 70 x 23.5 mm aluminum; 178 g with battery and card"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191208191702/https://www.zowietek.com/product/hd-micro-dvr/"
+    "title": "Archived Zowietek HD Micro DVR page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; lists 1080p25/30 recording, HDMI/DVI/VGA/YPbPr/CVBS variants 30261-010 to 30261-015."
+"notes":
+  - "Discontinued. Recording frame rates are stated as 24/25/30 fps, so no 50/60 fps modes are recorded. Input fitted depends on the ordered variant. VGA, YPbPr and CVBS inputs are stated but their recording resolution and frame rate mapping is not, so no analog mode is recorded. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,36 @@
+"id": "lenkeng-lkv372mini"
+"brand": "Lenkeng"
+"model": "LKV372mini"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20200731044356/http://www.lenkeng.com:80/ProductDetails_LKV372mini_101.html"
+"summary": "Discontinued mini 1080p HDMI extender pair to 50 m over CAT6 with built-in HDMI plugs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone miniature TX and RX pair with built-in HDMI male plugs, no HDMI cable needed; pure hardware plug and play"
+  "hdmi_input": "HDMI 1.3 input compatible with HDCP; ceiling 1080p60"
+  "conversion": "Lossless real-time extension to 50 m over a single UTP/STP CAT6/6A/7 cable"
+  "power": "DC 5 V / 1 A input; TX 2 W, RX under 2 W"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 1.3 compatible with HDCP."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20200731044356/http://www.lenkeng.com:80/ProductDetails_LKV372mini_101.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200731044356/http://www.lenkeng.com:80/ProductDetails_LKV372mini_101.html"
+    "title": "LKV372mini HDMI extender (vendor page, archived 2020-07-31)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/stop"
+    "title": "Lenkeng discontinued products listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists this model among discontinued products; the specifications come from an archived vendor page snapshot of 2020-07-31. Dimensions are not established from the consulted text."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

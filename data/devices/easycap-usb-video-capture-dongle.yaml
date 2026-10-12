@@ -1,0 +1,28 @@
+"id": "easycap-usb-video-capture-dongle"
+"brand": "EasyCap"
+"model": "USB 2.0 Video Capture to AV RCA Video/S-Video"
+"category": "usb_capture"
+"manufacturer_url": null
+"origin": "Brand origin not verified"
+"summary": "Generic analog capture dongle for composite and S-Video sources over USB 2.0."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 to PC; seller warns against USB extension cables"
+  "capture_summary": "Analog recording to hard drive in DVD/VCD/MP4 formats; no numeric resolution stated"
+  "onboard_encoding": "Software encoding formats listed; no hardware encoder documented"
+  "capture_modes": []
+"notes":
+  - "Video inputs are switchable composite RCA and S-Video for camcorders, VCR/DVD players and CCTV cameras, per the seller page."
+  - "No numeric capture resolution, frame rate, OS list or chipset is stated on the opened page, so no capture modes or chipset claims are recorded."
+  - "The listing carries an iPower brand attribute and is sold by iMedia stores; no chipset is claimed for this item."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.imediastores.com/product/easycap-usb-2-0-video-capture-to-av-rca-video-s-video"
+    "title": "EasyCap USB 2.0 Video Capture to AV RCA Video/S-Video iMedia stores listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

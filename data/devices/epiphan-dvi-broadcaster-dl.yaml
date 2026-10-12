@@ -1,0 +1,59 @@
+"id": "epiphan-dvi-broadcaster-dl"
+"brand": "Epiphan Video"
+"model": "DVI Broadcaster DL"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://web.archive.org/web/20160804000330/https://www.epiphan.com/products/dvi-broadcaster-dl/"
+"summary": "Discontinued portable streamer/recorder for dual-link DVI and HDMI; 640x480 at 60 fps captured, inputs to 2560x1600."
+"specs":
+  "host_interface": "Standalone appliance; Ethernet with PoE (injector included), USB 2.0 storage port"
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "displayport"
+  "hdmi_input": "HDMI capture at native resolution and frame rate via DVI-DL port"
+  "dvi_input": "DVI single-link and dual-link capture at native resolution and frame rate; up to 2048x2048 (2560x1600 widescreen)"
+  "displayport_support": "DisplayPort listed among supported sources; adapter path not detailed in opened sources"
+  "capture_summary": "640x480 at 60 fps captured; input resolutions up to 2048x2048 and 2560x1600 stated as separate maxima"
+  "capture_modes":
+    - "width": 640
+      "height": 480
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20160804000330/https://www.epiphan.com/products/dvi-broadcaster-dl/"
+      "evidence_type": "manufacturer"
+    - "width": 640
+      "height": 480
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "source_url": "https://web.archive.org/web/20160804000330/https://www.epiphan.com/products/dvi-broadcaster-dl/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, MPEG-4 and MJPEG with configurable frame rate, bit rate and key frame interval"
+  "encoded_host_output": "FLV, ASF, MJPEG and MPEG-TS over HTTP, RTSP, RTP/UDP and multicast; RTMP/RTSP publish; UPnP and SAP"
+  "standalone_recording": "4 GB internal solid-state storage; AVI, MPEG-TS or MOV with USB and network offload"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "3.5 mm analog stereo input; MP3, AAC and PCM encoding"
+  "dimensions": "202 mm x 105 mm x 35 mm; 635 g"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/20160804000330/https://www.epiphan.com/products/dvi-broadcaster-dl/"
+    "title": "DVI Broadcaster DL product page (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Encoding codecs are stated without tying one to the 640x480 at 60 fps capture statement, so codec is left null."
+  - "Higher input resolutions are stated as supported maxima, not as combined capture modes, so no mode above 640x480 is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,29 +1,62 @@
 "id": "sparkle-ej525dx"
 "brand": "SPARKLE"
-"model": "Streamer4K60 EJ525DX"
+"model": "Streamer 4K60 EJ525DX"
 "category": "pcie_capture"
 "origin": "Taiwan"
 "manufacturer_url": "https://www.sparkle.com.tw/en/EJ525DX"
-"summary": "4K60;dual-input PiP;exact host format/encoder exposure pending"
+"summary": "Dual-HDMI PCIe capture card with 4K60, 1440p120 and 1080p240 capture and passthrough plus PiP."
 "specs":
-  "onboard_encoding": "eEver EJ525D silicon contains H.264/H.265; product exposure unverified"
-  "encoded_host_output": "Unknown; advertised hardware compression does not identify USB/PCIe codec delivery"
-  "host_interface": "PCIe2.0×1"
-  "hdmi_input": "HDMI2.0primary4K60HDR;HDMI1.4secondary1080p60"
-  "passthrough": "4K60HDR;1440p120;1080p240"
-  "capture_summary": "4K60hardware compressedRGB/YUV;codec undisclosed;outputtable1080p120contradictsheadline1080p240capture"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x1; driver-free plug and play"
+  "hdmi_input": "HDMI 2.0 primary input (Port 1); HDMI 1.4 secondary input (Port 2)"
+  "passthrough": "HDMI 2.0 passthrough at 4K60, 1440p120 and 1080p240"
+  "capture_summary": "4K60, 1440p120 and 1080p240 capture with RGB444/YUV444/YUV422/YUV420 hardware compression"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
-      "format": "HardwarecompressedRGB/YUV;codec undisclosed"
+      "format": null
       "codec": null
-      "source_url": "https://www.sparkle.com.tw/files/20240826154557507.pdf"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Hardware compression stated as RGB444/YUV444/YUV422/YUV420; host codec delivery undisclosed"
+      "source_url": "https://www.sparkle.com.tw/en/media-center/view/305653d54689"
       "evidence_type": "manufacturer"
-  "dimensions": "160×129×19mm"
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Listed as 2K120 capture and passthrough"
+      "source_url": "https://www.sparkle.com.tw/en/media-center/view/305653d54689"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Listed as FHD240 capture and passthrough"
+      "source_url": "https://www.sparkle.com.tw/en/media-center/view/305653d54689"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "eEver EJ525D silicon contains H.264/H.265; product exposure unverified; RGB444/YUV444/YUV422/YUV420 hardware compression stated"
+  "encoded_host_output": "Unknown; advertised hardware compression does not identify the PCIe codec delivery"
+  "pip": "Dual-HDMI picture-in-picture at 1080p60 with frame swapping and cropping via Streamer Assistant software"
+  "os_support": "Compatible with OBS, XSplit and mainstream software; exact OS list not established"
+  "dimensions": "160 x 129 x 19 mm"
 "chipset_claims":
-  - "chipset": "eEverEJ525D"
-    "statement": "eEverconfirmsEJ525DinTULPCIecapture card;association with SPARKLE EJ525DX is a strong model/corporate inference,notexplicitpart-number statement on SPARKLE page. Exact HDMIfrontend unknown."
+  - "chipset": "eEver EJ525D"
+    "statement": "eEver confirms EJ525D in a TUL PCIe capture card; association with SPARKLE EJ525DX is a strong model and corporate inference, not an explicit part-number statement on the SPARKLE page. Exact HDMI frontend unknown."
     "source_url": "https://www.eevertech.com/edcontent_d.php?id=353&lang=tw&tb=1"
     "evidence_type": "manufacturer"
 "hdcp_claims": []
@@ -42,14 +75,19 @@
     "notes": "Limit 1 per household;direct price199AUD;stale snippets99/149AUD."
 "sources":
   - "url": "https://www.sparkle.com.tw/en/EJ525DX"
-    "title": "Streamer4K60 EJ525DX specifications"
+    "title": "Streamer 4K60 EJ525DX specifications"
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
   - "url": "https://www.sparkle.com.tw/files/20240826154557507.pdf"
-    "title": "EJ525DXdatasheet"
+    "title": "EJ525DX datasheet"
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
     "notes": ""
+  - "url": "https://www.sparkle.com.tw/en/media-center/view/305653d54689"
+    "title": "SPARKLE Streamer 4K60 launch announcement"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States 4K60/2K120/FHD240 capture and passthrough, dual HDMI inputs, PiP and hardware compression formats."
   - "url": "https://www.ple.com.au/products/677909/sparkle-streamer-4k60-pcie-capture-card"
     "kind": "seller"
     "title": "Offer reference"
@@ -60,6 +98,8 @@
     "title": "Claim reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
-"notes": []
+"notes":
+  - "No other SPARKLE video capture, converting or extending product was found; the PCIe add-in category lists only this card."
+  - "SPARKLE is located in New Taipei City, Taiwan, per the vendor announcement."
 "research_status": "partial"
-"research_group": "professional_capture"
+"research_group": "root-oem-frontends"

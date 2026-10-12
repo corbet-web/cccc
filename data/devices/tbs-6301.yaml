@@ -1,0 +1,54 @@
+"id": "tbs-6301"
+"brand": "TBS"
+"model": "6301"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6301-hdmi-hd-capture-card.html"
+"summary": "Discontinued single-input HDMI 1.4a PCIe capture card with H.264 hardware compression; records 1080p30 or 720p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x1; H.264 output"
+  "hdmi_input": "1x HDMI 1.4a input; input timings to 1080p30 and 720p60 progressive"
+  "capture_summary": "Single-channel 1080p30 or 720p60 H.264 hardware-compressed capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs6301-hdmi-hd-capture-card.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs6301-hdmi-hd-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware compression, real-time recording mode"
+  "os_support": "Windows XP through 10; Linux"
+  "audio": "HDMI embedded audio"
+  "dimensions": "185 x 165 x 35 mm box; 300 g; 12 V, 6 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states compliance with HDCP 1.4 specifications, without stating protected-input capture behavior."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs6301-hdmi-hd-capture-card.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs6301-hdmi-hd-capture-card.html"
+    "title": "Archived TBS6301 HDMI HD capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2019 archived vendor page."
+  - "Input table tops out at 1080p30 progressive; 1080i timings are inputs only."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,67 @@
+"id": "cloneralliance-viewlite-av"
+"brand": "ClonerAlliance"
+"model": "ViewLite AV CA-996VL"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-viewlite-av/"
+"summary": "Analog-only standalone recorder converting composite and S-Video to 1080p30 MP4 H.264 with HDMI monitoring output."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PC mode for live streaming, file transfer and recording via ClonerAlliance Helper or OBS Studio; Windows required, Mac and Linux not supported"
+  "analog_input": "Composite RCA and S-Video input 480i NTSC / 576i PAL; NTSC, PAL, PAL-60, SECAM"
+  "analog_audio_input": "3.5 mm TRS and L/R RCA, 2-channel stereo; MP3 audio at 320 kbps"
+  "passthrough": "HDMI output up to 1080p60 for TV monitoring; analog pass-through latency less than 20 ms"
+  "capture_summary": "1080p30 NTSC or 1080p25 PAL MP4 H.264 standalone recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite or S-Video sources; comb filtering and de-interlacing to 1080p"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-viewlite-av/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL composite or S-Video sources; comb filtering and de-interlacing to 1080p"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-viewlite-av/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4/H.264 video, MP3 audio; up to 8 Mbps"
+  "encoded_host_output": "PC recording via helper or OBS; host codec not established"
+  "standalone_recording": "USB storage up to 8 TB; FAT32, NTFS, exFAT; MBR, GPT"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Analog stereo in via 3.5 mm TRS and L/R RCA; MP3 recording"
+  "os_support": "Windows required for PC mode; Mac and Linux not supported with PC mode"
+  "uvc_uac": "unknown"
+  "display": "Built-in 3.0-inch 640x480 LCD for monitoring"
+  "dimensions": "Less than 190 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-viewlite-av/"
+    "title": "ClonerAlliance ViewLite AV - Revive Your Memories with Clarity, the Ultimate Analog-to-Digital Bridge!"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI port is output only; this device has no HDMI input."
+  - "Must not be recorded as 1080p60: the page explicitly caps recording at 30 fps for NTSC and 25 fps for PAL."
+  - "Comparison table lists recorded resolution 1080p30/720p and bitrate up to 8 Mbps."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,38 @@
+"id": "rgblink-tao-1pro-2"
+"brand": "RGBlink"
+"model": "TAO 1pro 2 410-5513-11-0"
+"category": "standalone_recorder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/prostream/tao-pro.html"
+"summary": "Touchscreen recorder-switcher-streamer with 2 HDMI inputs, 2 UVC inputs, USB-disk recording and NDI encode/decode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone; LAN for streaming; USB-C power at 9 V/2 A; 18 W max; 5.5-inch 1920x1080 touchscreen"
+  "hdmi_input": "Two HDMI 1.3 inputs to 1920x1080p60; two USB 3.0 Type-A UVC source inputs"
+  "passthrough": "One HDMI 2.0 output to 1080p60 or 2160p60"
+  "capture_summary": "Records to USB disk (format, resolution and rate not stated); no UVC host capture output stated"
+  "capture_modes": []
+  "onboard_encoding": "NDI encoder and NDI decoder stated; record encoding details not stated"
+  "encoded_host_output": "Multistream to up to 2 live platforms simultaneously per the intro; NDI encode and decode"
+  "standalone_recording": "Recording via the USB 2.0 port to a mobile hard disk storing up to 2 TB per the intro; container, resolution and rate not stated"
+  "audio": "3.5 mm audio in and out"
+  "dimensions": "161 x 106 x 36 mm; 0.35 kg without battery, 882 g with battery"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Intro states HDCP is supported, with no version and no capture behavior."
+    "scope": "unspecified"
+    "source_url": "https://www.rgblink.com/prostream/tao-pro.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/prostream/tao-pro.html"
+    "title": "TAO 1pro 2 recorder-switcher-streamer product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The two UVC inputs are USB source inputs, not host capture outputs; USB is outside the input_interfaces vocabulary and is described here."
+  - "The first-generation TAO 1pro and the TAO 1pro-S are separate records; their specs were not copied here."
+"research_status": "partial"
+"research_group": "professional_capture"

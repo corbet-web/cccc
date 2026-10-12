@@ -1,0 +1,41 @@
+"id": "tbs-2630"
+"brand": "TBS"
+"model": "2630"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2630-16-channel-HD-H-264H-265-hdmi-encoder.html"
+"summary": "Discontinued 8 or 16-input HDMI 1.3a streaming encoder; H.264/H.265 encode to 1080p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet"
+  "hdmi_input": "8 or 16x HDMI 1.3a inputs; HDMI resolutions to 1920x1080"
+  "capture_summary": "Multi-channel H.264/H.265 IP encode to 1920x1080; frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/2022/https://www.tbsdtv.com/products/tbs2630-16-channel-HD-H-264H-265-hdmi-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 baseline/main/high and H.265 baseline profile encoding; 0.8 to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, RTSP, RTP, RTMP and UDP, ONVIF"
+  "os_support": "Standalone operation; Windows and Linux management stated"
+  "audio": "HDMI embedded audio; AAC and MP3 encoding"
+  "dimensions": "482 x 320.2 x 108 mm; 17 kg; 96 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2022/https://www.tbsdtv.com/products/tbs2630-16-channel-HD-H-264H-265-hdmi-encoder.html"
+    "title": "Archived TBS2630 8/16-channel HD H.264/H.265 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the archived vendor page."
+  - "No frame rate is stated for any resolution, so fps stays null."
+"research_status": "partial"
+"research_group": "encoded_oem"

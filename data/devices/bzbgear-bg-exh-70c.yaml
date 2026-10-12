@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exh-70c"
+"brand": "BZBGEAR"
+"model": "BG-EXH-70C"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-70c-4k-uhd-hdmi-extender-with-bi-directional-ir-and-zero-latency-up-to-230ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Discontinued 4K60 4:4:4 HDR HDMI extender over Cat6/6a/7 to 70 m with zero latency and audio de-embedding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single Cat6/6a/7 to 70 m"
+  "hdmi_input": "HDMI input to 4K60 4:4:4 HDR at 18 Gbps"
+  "passthrough": "HDMI receiver output to 4K60; HDMI loopout on the transmitter for an additional display; zero-latency lossless-compression transmission stated"
+  "capture_summary": "No capture; 4K60 HDMI extension appliance"
+  "capture_modes": []
+  "audio": "S/PDIF audio de-embedding and ARC on the receiver; DTS-HD, Dolby 5.1 and TrueHD 7.1 listed"
+"notes":
+  - "Product page is live but the unit is listed under discontinued products."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 with HDCP 1.4 compatibility listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-70c-4k-uhd-hdmi-extender-with-bi-directional-ir-and-zero-latency-up-to-230ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-70c-4k-uhd-hdmi-extender-with-bi-directional-ir-and-zero-latency-up-to-230ft/"
+    "title": "BZBGEAR BG-EXH-70C"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

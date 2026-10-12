@@ -1,0 +1,45 @@
+"id": "ezcap-283"
+"brand": "ezcap"
+"model": "283 All-in-1 HD Recorder"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap283"
+"summary": "Industrial HDMI, component and composite recorder with schedule recording and PC mode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Mini-USB PC port for OBS use; streaming modes unspecified"
+  "hdmi_input": "HDMI"
+  "analog_input": "Component via 3x RCA plus composite input"
+  "passthrough": "HDMI 1080p60 stated"
+  "capture_summary": "Standalone 1080p30 H.264 MP4 up to 16 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap283"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and AAC MP4 up to 16 Mbps at 1080p30; 2 GB per file"
+  "encoded_host_output": "PC streaming modes not specified beyond OBS compatibility"
+  "standalone_recording": "MP4 to USB flash drive or HDD; FAT32 and NTFS; exFAT unsupported"
+  "audio": "HDMI plus microphone input stated"
+  "dimensions": "155 x 92 x 30 mm; 390 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap283"
+    "title": "ezcap283 All-in-1 HD Recorder official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A 283S variant is mentioned but not covered as a separate record."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

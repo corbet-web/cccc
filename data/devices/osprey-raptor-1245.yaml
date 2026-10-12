@@ -1,0 +1,70 @@
+"id": "osprey-raptor-1245"
+"brand": "Osprey Video"
+"model": "Raptor 1245"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/raptor-sdi"
+"summary": "Four-channel 12G-SDI PCIe capture card with 10-bit support; channel count at full rate depends on host PCIe generation."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe 3.0 x8"
+  "sdi_input": "4 HD-BNC 12G-SDI inputs; SMPTE 259/292/296/372/424/425/435/2082; UHD and 4K DCI to 60 fps; 16 embedded audio channels per input"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "UHD and 4K DCI to 60 fps; 1080p to 60 fps; simultaneous channel count and bit depth limited by host PCIe generation"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Vendor bandwidth table: 4x 12G-SDI at 8-bit needs a PCIe 3.0 host slot; fewer channels or lower rates apply on PCIe 2.0 or at 10-bit"
+      "source_url": "https://www.ospreyvideo.com/raptor-sdi"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Vendor bandwidth table: 4x 12G-SDI at 8-bit needs a PCIe 3.0 host slot; fewer channels or lower rates apply on PCIe 2.0 or at 10-bit"
+      "source_url": "https://www.ospreyvideo.com/raptor-sdi"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/raptor-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8/10/11 and Server 2008 R2/2012/2016/2019/2022; Raptor-series Linux drivers for x64 Ubuntu, RedHat and openSUSE"
+  "audio": "Embedded SDI, 16 channels per input; 48 kHz at 24-bit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/raptor-sdi"
+    "title": "Raptor SDI capture cards product page (1245, SKU 95-00515)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page lists accepted input video formats and rates plus supported 8-bit and 10-bit color spaces, without tying a pixel format to a rate row, so format and bit depth are left null on the modes."
+  - "4K DCI input formats are listed alongside UHD to the same ceiling; both rasters are recorded as modes."
+"research_status": "documented"
+"research_group": "professional_capture"

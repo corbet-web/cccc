@@ -1,0 +1,46 @@
+"id": "teradek-bond-ii"
+"brand": "Teradek"
+"model": "Bond II SDI 10-0118"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.bhphotovideo.com/c/product/997471-REG/teradek_bond_ii_sdi_bond_ii_integrated_camera_top.html"
+"summary": "Discontinued integrated Cube-plus-Bond camera-top streamer: SDI input with built-in H.264 encoding to 1080p30 bonded over up to six USB modems."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; 10/100BASE-T Ethernet, dual-band Wi-Fi and 6x powered USB host ports for cellular modems"
+  "sdi_input": "SD/HD-SDI input accepting standard formats to 1080p30"
+  "capture_summary": "Built-in H.264 Baseline/Main/High encode to 1080p30 at 250 Kbps to 10 Mbps with scaler and deinterlacer"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.bhphotovideo.com/c/product/997471-REG/teradek_bond_ii_sdi_bond_ii_integrated_camera_top.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "Built-in H.264 Baseline/Main/High at 250 Kbps to 10 Mbps with adaptive bitrate and frame-rate streaming"
+  "encoded_host_output": "Bonded transmission over up to six USB modems, Ethernet, Wi-Fi or BGAN for Sputnik recombination"
+  "streaming_protocols": "MPEG-TS, RTP, RTSP, RTMP and HTTP Live Streaming; MPEG-TS sold separately"
+  "audio": "AAC-LC and MPEG Layer 2; embedded input plus analog line/mic in and headphone output"
+  "os_support": "Standalone operation with web UI and OLED display; iOS/Android local monitoring over built-in Wi-Fi"
+  "dimensions": "2.5 x 3.5 x 1.5 in (6.4 x 8.9 x 3.8 cm); 12 oz (340 g)"
+  "power": "2-pin LEMO input, 6 to 28V DC; 3 W plus 2.5 W per USB device"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/997471-REG/teradek_bond_ii_sdi_bond_ii_integrated_camera_top.html"
+    "title": "Bond II SDI seller specification tab (1080p30 encode, H.264, bitrates, bonding)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Bond II is a single integrated device with its own video input and encoder; unlike the Bond expansion module it does not attach to a separate Cube."
+  - "A possible HDMI-input Bond II variant is unconfirmed in opened sources and is not given a separate file."
+  - "No local file recording is stated, so this record stays an IP encoder."
+  - "No HDCP statement was found in the opened seller specs."
+"research_status": "partial"
+"research_group": "encoded_oem"

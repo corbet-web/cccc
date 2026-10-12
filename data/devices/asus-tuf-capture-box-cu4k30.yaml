@@ -1,0 +1,90 @@
+"id": "asus-tuf-capture-box-cu4k30"
+"brand": "ASUS"
+"model": "TUF Gaming Capture Box CU4K30"
+"category": "usb_capture"
+"manufacturer_url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30"
+"origin": "Brand origin not verified"
+"summary": "Compact USB capture box with uncompressed 4K30 capture and 4K60 HDR passthrough plus console party-chat audio ports."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1x1 Type-C"
+  "hdmi_input": "HDMI 2.0 input; 4K60 HDR, 1440p144 HDR and 1080p240 HDR input timing"
+  "passthrough": "4K up to 60 Hz HDR, 2K up to 144 Hz, Full HD up to 240 Hz; VRR passthrough from 48 to 120 Hz depending on monitor"
+  "capture_summary": "Uncompressed 2160p30, 1440p60, 1080p120 and lower on USB 3.2 Gen 1; 720p30 on USB 2.0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Newer firmware required for Full HD 120 fps capture"
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB 2.0 connection; uncompressed"
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30/techspec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed NV12 and YUV2 output listed without per-mode mapping; no onboard H.264/H.265 output documented"
+  "audio": "Two 3.5 mm jacks for headset and controller party-chat audio"
+  "dimensions": "10.5 x 8 x 2.1 cm; 173 g"
+  "uvc_uac": "UVC stated; OBS Studio certified"
+"notes":
+  - "The spec sheet lists 1080p60, 1080p30, 720p30, 576p and 480p rows without recording them as separate modes here."
+  - "HDR is stated for passthrough only, so HDR is left null for the capture modes."
+  - "VRR passthrough needs HDMI 2.1 support on the connected devices."
+  - "The status lighting includes an HDCP-detected indicator."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes say the product does not support viewing, recording or streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30/techspec"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30"
+    "title": "TUF GAMING CAPTURE BOX-CU4K30"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-cu4k30/techspec"
+    "title": "TUF GAMING CAPTURE BOX-CU4K30 - Tech Specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

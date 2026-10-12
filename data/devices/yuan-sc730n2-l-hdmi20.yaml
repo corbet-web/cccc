@@ -1,0 +1,43 @@
+"id": "yuan-sc730n2-l-hdmi20"
+"brand": "YUAN"
+"model": "SC730N2-L HDMI2.0"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/474"
+"summary": "Dual-channel PCIe HDMI 2.0 raw capture card; 4K60 input timings per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4 Gen3, low profile 122.01x68.9 mm"
+  "hdmi_input": "2x HDMI 2.0; 4096x2160 and 3840x2160 at up to 60fps; HDR10 / HLG input support stated"
+  "passthrough": "Video output N/A"
+  "capture_summary": "4K60 raw capture; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.yuan.com.tw/product/474"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10/11 and Linux 2.6.14+ listed"
+  "audio": "2x HDMI embedded audio; stereo 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/474"
+    "title": "YUAN SC730N2-L HDMI2.0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Spec tab color format is N/A, so the capture pixel format stays unknown; the 4K60 timing comes from the listed video resolutions."
+  - "HDR10 / HLG is stated for the HDMI input, not explicitly for capture, so hdr stays null."
+  - "No loop-through output is listed."
+"research_status": "partial"
+"research_group": "professional_capture"

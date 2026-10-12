@@ -1,0 +1,40 @@
+"id": "hdfury-integral"
+"brand": "HDFury"
+"model": "Integral 4K60 4:4:4 600MHz"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/integral-4k60-444-600mhz/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Discontinued 2x2 HDMI 2.0a splitter and matrix with HDR infoframe injection and audio extraction; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 HDMI inputs; HDMI 2.0a, 600 MHz / 18 Gbps"
+  "passthrough": "4K60 4:4:4 600 MHz / 18 Gbps; secondary output convertible to 4K60 4:2:0 300 MHz"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "No resolution upscale or downscale stated; 600 MHz to 300 MHz secondary output and 2x2 matrix within 300 MHz limits"
+  "hdr_passthrough": "Dolby Vision and HDR with BT.2020 advertised; HDR10+ and HLG not named on the page"
+  "hdr_conversion": "HDR and infoframe live injector and extractor at any resolution; HDR on/off toggle"
+  "vrr": "Not established"
+  "edid_controls": "Selected bank of 25 tables, custom upload, self-generated Automix with 4 algorithms, fixed basic"
+  "audio_extraction": "Up to 5.1 extracted; any format including Atmos passed over HDMI; simultaneous analog stereo and optical 5.1; external audio replace via mic/line input"
+"notes":
+  - "Discontinued and not available anymore; only one output runs at 600 MHz on current units, the other is limited to 375 MHz."
+  - "A user review mentions feeding an external recorder; the unit itself does not record."
+  - "Succeeded by Integral2 according to the Integral2 page."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/integral-4k60-444-600mhz/"
+    "title": "HDFury Integral 4K60 4:4:4 600MHz"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "6 HDCP 1.4 and 2.2 engines for decryption and encryption with both-ways 2.2/1.4 conversion and per-output encryption choice; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/integral-4k60-444-600mhz/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

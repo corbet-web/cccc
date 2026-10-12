@@ -1,0 +1,53 @@
+"id": "cloneralliance-screen-cloner-dongle"
+"brand": "ClonerAlliance"
+"model": "Screen-Cloner Dongle CA-1280SC"
+"category": "usb_capture"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-screen-cloner-dongle/"
+"summary": "Dongle capturing the host computer screen via USB-C DP Alt Mode or DP at 1080p60 H.264 with bundled software."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "USB Type-C to PC; USB 5 V / 1 A power, up to 5 W consumption"
+  "displayport_input": "PC with Type-C DP Alt Mode or DP port, including Thunderbolt with DP Alt Mode; USB-A adapter included"
+  "passthrough": "No passthrough established on product page"
+  "capture_summary": "1080p60 MP4 H.264 screen capture via bundled Screen-Cloner software"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264/AVC"
+      "bit_depth": 8
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Recording via bundled Screen-Cloner software; YUV 4:2:0 8-bit capture"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-screen-cloner-dongle/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC, up to 16 Mbps"
+  "encoded_host_output": "H.264/AVC MP4 via Screen-Cloner software"
+  "standalone_recording": "No; recording happens on the connected PC"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "System internal audio, microphone audio or both; AAC 48 kHz; PCM up to 2-channel capture"
+  "os_support": "Windows 7 or later, Mac OS 10.15 or later"
+  "uvc_uac": "Plug and play, no drivers needed; no UVC or UAC claim on product page"
+  "dimensions": "5.3 x 5.3 x 1.6 cm; 37 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-screen-cloner-dongle/"
+    "title": "ClonerAlliance Screen-Cloner Dongle - Revive Your Memories with Clarity, the Ultimate Analog-to-Digital Bridge!"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This dongle has no HDMI input; it captures the connected computer screen, unlike the RecDual Dongle."
+  - "Maximum input resolution is not stated; comparison table shows a dash for this product."
+"research_status": "documented"
+"research_group": "encoded_oem"

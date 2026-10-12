@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv992kvm-v2-0"
+"brand": "Lenkeng"
+"model": "LKV992KVM-V2.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/275/type/types"
+"summary": "4K60 HDR HDMI KVM optical extender kit to 40 km over single-mode fiber over ipcolor IMAGE."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 2 A with SFP single-mode modules by default"
+  "hdmi_input": "HDMI 2.0 input with deep color, 4K, HDR10 and YUV 4:4:4; ceilings 4K60 and 4096x2160 at 60 Hz"
+  "conversion": "Visually-lossless extension to 40 km over LC fiber with 16 ms or less latency; one-to-one, one-to-many and switch cascading; HDMI loop-out; KVM control; S/PDIF audio output on RX"
+  "audio": "LPCM 2.1, DTS Audio, Dolby Atmos and Dolby Digital Plus over HDMI; LPCM 2.1, DTS Audio and Dolby Digital 5.1 over S/PDIF"
+  "power": "DC 5 V / 2 A; TX and RX under 7.5 W each"
+  "dimensions": "124.6 (L) x 115.0 (W) x 25.0 (H) mm; TX 362.0 g, RX 366.0 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 1.4 and HDCP 2.2 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/275/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/275/type/types"
+    "title": "LKV992KVM-V2.0 KVM optical extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "KVM keyboard and mouse control rides on this extender; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

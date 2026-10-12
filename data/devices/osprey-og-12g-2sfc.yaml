@@ -1,0 +1,29 @@
+"id": "osprey-og-12g-2sfc"
+"brand": "Osprey Video"
+"model": "OG-12G-2SFC"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/opengear-workflow"
+"summary": "Dual-channel openGear 12G-SDI-to-fiber converter card with integrated reclocking."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "openGear card needing a Ross Video OGx, OG3 or DFR8321 frame; Dashboard control"
+  "sdi_input": "2 HD-BNC 12G-SDI inputs to 2 LC single-mode fiber outputs at 1310 nm; SMPTE 259/292/424/2081/2082 and DVB-ASI"
+  "passthrough": "Not applicable; SDI-to-fiber converter"
+  "capture_summary": "No capture; fiber extension card"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with integrated reclocker and cable equalization"
+  "os_support": "Standalone card; openGear Dashboard on Windows, Linux and macOS"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/opengear-workflow"
+    "title": "openGear workflow products page (OG-12G-2SFC, SKU 95-00536)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extenders record no capture modes; transport direction is described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

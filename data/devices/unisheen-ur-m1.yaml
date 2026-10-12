@@ -1,0 +1,40 @@
+"id": "unisheen-ur-m1"
+"brand": "Unisheen"
+"model": "UR-M1"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur-m1-video-recorder-for-pc--laptop-screen-capture"
+"summary": "DisplayPort-over-USB-C screen capture puck for PCs and laptops; 1080p60 recording through host software."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "DisplayPort over USB-C input (DP 1.2/1.3/1.4); USB connection to the recording PC"
+  "capture_summary": "1080p60 recording via Screen Cloner host software from up to 4K60 input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Recording through the vendor Screen Cloner host software"
+      "source_url": "https://www.unisheen.cn/ur-m1-video-recorder-for-pc--laptop-screen-capture"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; recording happens in host software"
+  "audio": "HDMI and RCA audio plus external line in"
+  "dimensions": "55x55x17.6 mm"
+"notes":
+  - "Input adapts up to 3840x2160p60 but the stated recording ceiling is 1080p60, so no 4K capture mode is recorded."
+  - "Recording codec and container are not stated, so format and codec stay null."
+"sources":
+  - "url": "https://www.unisheen.cn/ur-m1-video-recorder-for-pc--laptop-screen-capture"
+    "title": "UR-M1 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

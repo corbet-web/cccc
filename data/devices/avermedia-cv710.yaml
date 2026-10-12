@@ -1,0 +1,49 @@
+"id": "avermedia-cv710"
+"brand": "AVerMedia"
+"model": "ExtremeCap U3 CV710"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/CV710"
+"summary": "USB 3.0 box capturing 1080p60 from HDMI or component input with a USB preview window and no loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 3.0; USB 2.0 not supported; selected chipsets only"
+  "hdmi_input": "HDMI / Component"
+  "passthrough": "No loop output; USB preview window only"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.avermedia.com/product-detail/CV710"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4 (H.264+AAC) record format alongside uncompressed raw/DirectShow data; no onboard-encoder statement found"
+  "audio": "HDMI / RCA L-R input"
+  "os_support": "Windows 8 / 7; macOS 10.9 to 10.13; beta driver supports Windows 10 version 1809 only"
+  "dimensions": "137.2 x 84.8 x 18.6 mm; 182 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/CV710"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/CV710"
+    "title": "ExtremeCap U3 CV710 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/en/eol"
+    "title": "AVerMedia Japan EOL list"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor EOL page lists CV710 as discontinued in January 2019."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exhd-50uwp-w"
+"brand": "BZBGEAR"
+"model": "BG-EXHD-50UWP-W"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdmi-mdp-wall-plate-transmitter-receiver-kit-up-to-164ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDMI/DisplayPort wall-plate transmitter and receiver kit (4K24 to 164ft/50M, 4K60 4:4:4 to 115ft/35M over Cat5e/6)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Wall-plate TX plus RX; single CAT5e/6 to 164ft/50M at 4K24 and 115ft/35M at 4K60 4:4:4; PoC from receiver to transmitter"
+  "hdmi_input": "HDMI input to 4K60 4:4:4 at 18 Gbps and mini-DisplayPort input at 5.4 Gbps; HDR listed"
+  "passthrough": "Receiver HDMI output; 4K24 to 164ft/50M and 4K60 4:4:4 to 115ft/35M"
+  "capture_summary": "No capture; 4K60 wall-plate extension appliance"
+  "capture_modes": []
+  "audio": "LPCM, Dolby Digital/Plus/EX, Dolby TrueHD, DTS, DTS-EX, DTS-96/24, DTS High Res, DTS-HD Master Audio and DSD listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.0b, HDCP 2.2 and DisplayPort 1.2a compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdmi-mdp-wall-plate-transmitter-receiver-kit-up-to-164ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/4k-uhd-18gbps-hdmi-mdp-wall-plate-transmitter-receiver-kit-up-to-164ft/"
+    "title": "BZBGEAR BG-EXHD-50UWP-W"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

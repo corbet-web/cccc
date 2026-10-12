@@ -1,0 +1,60 @@
+"id": "atomos-sumo-19"
+"brand": "Atomos"
+"model": "Sumo 19"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "19-inch production monitor-recorder-switcher; records 10-bit 4Kp60 ProRes/DNxHR over HDMI or SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder-switcher; 2.5-inch SSD/HDD media"
+  "hdmi_input": "1 x HDMI 2.0 input and loop output"
+  "sdi_input": "Quad-link/12G SDI alongside HDMI"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60, 1080p up to 120 and 2160p up to 60"
+  "capture_summary": "4Kp60 and 2Kp240 in 10-bit ProRes/DNxHR; quad-channel HD switching with ISO recording"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "bit_depth": 10
+      "input": "hdmi"
+      "conditions": "Vendor states recording up to 10-bit 4:2:2 ProRes or DNxHR at 4Kp60 from SDI or HDMI sources; recorded here for the HDMI path."
+      "source_url": "https://web.archive.org/web/20190222163408/https://www.atomos.com/sumo19"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "bit_depth": 10
+      "input": "sdi"
+      "conditions": "Vendor states recording up to 10-bit 4:2:2 ProRes or DNxHR at 4Kp60 from SDI or HDMI sources; recorded here for the SDI path."
+      "source_url": "https://web.archive.org/web/20190222163408/https://www.atomos.com/sumo19"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "conditions": "Vendor states live switching of four 1080p channels with separate ISO recordings; ISO codec and frame rate not stated."
+      "source_url": "https://web.archive.org/web/20190222163408/https://www.atomos.com/sumo19"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT, ProRes RAW, Avid DNxHR or CDNG to SSD/HDD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20190222163408/https://www.atomos.com/sumo19"
+    "title": "Atomos Sumo 19 product page (archived 2019)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "RAW rows name Sony, Canon and Panasonic cinema cameras needing RAW output, so no RAW HDMI video mode is recorded here."
+  - "HDR input/output rows describe monitoring and loop-out, not a recorded HDR mode."
+"research_status": "documented"
+"research_group": "professional_capture"

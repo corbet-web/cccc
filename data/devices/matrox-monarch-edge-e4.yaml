@@ -1,0 +1,52 @@
+"id": "matrox-monarch-edge-e4"
+"brand": "Matrox Video"
+"model": "Monarch EDGE E4 10-bit 4K/multi-HD encoder (MDG4/E10/I2)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/monarch-edge-e4/"
+"summary": "SDI remote-production encoder appliance; H.264 10-bit 4:2:2 encode of 1x 4Kp60 or 4x 1080p60 over SRT, MPEG-2 TS and RTSP."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "2x RJ45 100/1000Base-T Ethernet; standalone appliance, no host bus"
+  "sdi_input": "1x 12G-SDI plus 3x 3G-SDI; UHD via quad 3G-SDI square division; resolutions to 2160p60"
+  "capture_summary": "H.264 10-bit 4:2:2 encode of 1x 3840x2160p@60 plus proxy, or 4x 1080p@60 plus proxies"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": 10
+      "hdr": true
+      "os": null
+      "input": "sdi"
+      "conditions": "4:2:2 workflow encode density per datasheet table; vendor describes the UHD 4Kp60 stream as HDR 10-bit 4:2:2"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-monarch-edge-e4-datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC to High 4:2:2 profile, level 5.2; video to 120 Mbps per stream"
+  "encoded_host_output": "SRT, MPEG-2 TS, RTP/RTSP and native RTP; RTMP on the encoder side"
+  "decode_note": "Reconfigurable I/O also allows simultaneous encode/decode mixes (4:0, 3:1 or 2:2) per vendor comparison."
+  "standalone_recording": "H.264 MOV/MP4 recording of SDI inputs to USB 3.0 storage or network locations"
+  "os_support": "Monarch EDGE Command Center web UI and Control Hub Windows app; REST API"
+  "audio": "16 embedded SDI audio channels per input; AAC-HE/LC and PCM; balanced analog input via optional cable"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/monarch-edge-e4/"
+    "title": "Monarch EDGE E4 product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-monarch-edge-e4-datasheet.pdf"
+    "title": "Monarch EDGE E4 10-bit datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-monarch-edge-e4-8-bit-datasheet.pdf"
+    "title": "Monarch EDGE E4 8-bit datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Monarch EDGE E4 8-bit (MDG4/E8/I2) is a separate 4:2:0 8-bit encode-only variant without 4:2:2 10-bit or simultaneous encode/decode, so it is a related model and not covered by this record."
+"research_status": "documented"
+"research_group": "professional_capture"

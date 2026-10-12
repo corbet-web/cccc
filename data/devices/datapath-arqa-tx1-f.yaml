@@ -1,0 +1,45 @@
+"id": "datapath-arqa-tx1-f"
+"brand": "Datapath"
+"model": "Arqa TX1/F"
+"category": "extender"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/arqa-avoip-with-kvm/arqa-tx1-f/"
+"summary": "HD KVM-over-IP transmitter/extender with fibre 1Gb network link; DVI-I input to 1920x1200 at 60 Hz over up to 500 m."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+  "host_interface": "Standalone endpoint; 1x 1Gb KVM link via SFP+ fibre; USB-B host port; RS232 via RJ11"
+  "hdmi_input": "1x DVI-I input with HDMI-to-DVI cables included for DVI or HDMI sources; analogue modes via VGA adapter"
+  "passthrough": "1x DVI-I loop out of the input"
+  "capture_summary": "Transports up to 1920x1200 at 60 Hz 24-bit with visually lossless compression over 1Gb"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Transported video ceiling over the 1Gb KVM link; HDMI sources via included cable, analogue modes via VGA adapter."
+      "source_url": "https://www.datapath.co.uk/datapath-products/arqa-avoip-with-kvm/arqa-tx1-f/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Visually lossless intra-frame compression over the 1Gb distribution network; codec not named"
+  "os_support": "Standalone endpoint; Arqa Network Manager on Windows"
+  "audio": "Analogue line in and out, 16-bit 44 kHz 2-channel"
+  "dimensions": "108mm x 40mm x 98mm; 280 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/arqa-avoip-with-kvm/arqa-tx1-f/"
+    "title": "Arqa TX1/F product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Fibre-network sibling of the TX1/C; video specs are identical and only the network medium and reach differ (500 m over OM3 here, 150 m over copper there)."
+  - "The transported-video ceiling is recorded as a mode because the transmitter encodes a baseband input; no HDCP behaviour is stated, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

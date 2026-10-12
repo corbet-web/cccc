@@ -1,0 +1,93 @@
+"id": "ezcap-404"
+"brand": "ezcap"
+"model": "404 GameDock Extreme DP Pro"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap404"
+"summary": "Flagship USB game capture box with HDMI 2.1 high-refresh and DP-Alt inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "USB 3.2 Gen2 Type-C with Gen1 fallback table; UVC stated"
+  "hdmi_input": "HDMI 2.1; up to 2160p144"
+  "displayport_input": "USB-C DP Alt 1.4 two-lane; up to 4K60"
+  "passthrough": "HDMI 2.1 out; up to 2160p144, 3440x1440p120, 1440p240, 1080p360; HDR and VRR stated"
+  "capture_summary": "4K144 MJPEG; 4K60 NV12; 1440p144 MJPEG/NV12; 1080p240 MJPEG/NV12"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host; vendor recommends recent CPU, GPU and 16 GB RAM"
+      "source_url": "https://www.ezcap.com/ezcap404"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
+      "source_url": "https://www.ezcap.com/ezcap404"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen1 host"
+      "source_url": "https://www.ezcap.com/ezcap404"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
+      "source_url": "https://www.ezcap.com/ezcap404"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
+      "source_url": "https://www.ezcap.com/ezcap404"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64; macOS 13/14 and above; HDR recording unsupported on macOS"
+  "hdr_passthrough": "HDR stated for passthrough; HDR capture not explicitly stated"
+  "vrr": "VRR stated for passthrough"
+  "dimensions": "128 x 128 x 28 mm"
+  "audio": "HDMI and DP plus 3.5 mm line input and headset microphone input"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap404"
+    "title": "ezcap404 GameDock Extreme DP Pro official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "P010 modes are listed without an explicit HDR capture statement, so hdr stays null."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

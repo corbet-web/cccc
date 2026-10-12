@@ -1,0 +1,44 @@
+"id": "rgblink-msp325h"
+"brand": "RGBlink"
+"model": "MSP 325H 601-0325-02-0"
+"category": "ip_encoder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/msp-325h.html"
+"summary": "Single-channel HDMI to H.265/H.264 IP encoder with 1080p encode outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone; RJ45 IP output; web management with OSD and logo overlay; DC 12 V/2 A"
+  "hdmi_input": "One HDMI 1.3 input to 1080p60 with 3.5 mm analog audio in"
+  "passthrough": "No baseband video output; one RJ45 H.265 stream output"
+  "capture_summary": "H.264/H.265 encode outputs to 1920x1080; encode fps not stated; streaming protocol names not stated on the fetched page"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Encode output list tops at 1920x1080 in H.264/H.265; encode fps not stated on the fetched page."
+      "source_url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/msp-325h.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 encode with H.265 in baseline, main and high profiles"
+  "encoded_host_output": "IP streaming with support for a wide range of protocols per the intro; protocol names not stated on the fetched page"
+  "standalone_recording": "Recording is not stated for this model"
+  "audio": "3.5 mm analog audio input"
+  "dimensions": "125 x 103 x 30 mm; 237 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/msp-325h.html"
+    "title": "MSP 325H HDMI to H.265 encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The fetched product page names no streaming protocols and no main/sub stream counts; those details live in the linked specification PDF, which was not opened here, so they are not claimed."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

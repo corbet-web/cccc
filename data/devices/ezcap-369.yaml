@@ -1,0 +1,83 @@
+"id": "ezcap-369"
+"brand": "ezcap"
+"model": "369 Cam Link 4K Plus"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap369"
+"summary": "Single-HDMI 4K30 USB capture dongle with RGB24 up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen1; UVC stated"
+  "hdmi_input": "HDMI 1.4"
+  "passthrough": "No passthrough documented"
+  "capture_summary": "4K30 MJPEG/NV12/I420; 1440p60 NV12/I420/YUY2/MJPG; 1080p120 MJPEG/NV12/I420; 1080p60 YUY2/RGB24"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap369"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap369"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap369"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap369"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap369"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64; macOS 11/12"
+  "dimensions": "86 x 40 x 12 mm; 40 g"
+  "audio": "HDMI audio stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap369"
+    "title": "ezcap369 Cam Link 4K Plus official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

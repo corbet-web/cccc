@@ -1,0 +1,32 @@
+"id": "yuan-sdvoe-to-hdmi20-v2-receiver"
+"brand": "YUAN"
+"model": "SDVoE to HDMI2.0 V2"
+"category": "ip_decoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/277"
+"summary": "SDVoE to HDMI 2.0 receiver with PoE over copper or fiber SDVoE input."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone SDVoE decoder; RJ45 control port; PoE PD supported; 7.5-15 V DC input"
+  "passthrough": "Converted HDMI 2.0 output follows the SDVoE input format"
+  "capture_summary": "No capture; SDVoE decode to HDMI"
+  "capture_modes": []
+  "onboard_encoding": "SDVoE depacketization; internal codec not stated"
+  "os_support": "Standalone operation; USB HID device port plus optional USB 2.0, IR and RS232 transfer"
+  "audio": "3.5 mm L/R analog audio in and out with bidirectional transfer listed"
+  "dimensions": "152x146x33 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/277"
+    "title": "YUAN SDVoE to HDMI2.0 V2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Output resolution is stated only as following the input format, so no decoded-mode timing is recorded."
+  - "Sibling SDVoE receivers for 12G-SDI and DP outputs and fiber/copper-only variants are not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

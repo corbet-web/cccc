@@ -1,0 +1,51 @@
+"id": "deltacast-3g-elp-40"
+"brand": "Deltacast"
+"model": "DELTA-3G-elp 40"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-40/"
+"summary": "4-channel 3G-SDI capture card with BNC connectors; ports team for quadrant 4K to 60fps."
+"specs":
+  "host_interface": "PCIe Gen2 x4; low-profile, half-length"
+  "sdi_input": "4 capture ports, SD to 3G-SDI each; full-size BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Single-link to 1080p60 HDR; 4 teamed ports for quadrant 4K UHD to 60fps (50fps in 10-bit)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Quadrant-based 4K via 4 teamed 3G ports to 60fps, 50fps in 10-bit. 3840x2160 in 8 or 10-bit Square Division; 4096x2160 in 8-bit only to 2160p50."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-40/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "conditions": "Vendor states single-link up to 1080p60 HDR."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-40/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with 4 thumbnail scalers; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 16 channels per HD link or 32 per 3G link per family spec"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-40/"
+    "title": "DELTA-3G-elp 40 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Same scope as the DIN-connector DELTA-3G-elp-d 40, recorded separately."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

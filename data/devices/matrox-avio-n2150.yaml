@@ -1,0 +1,40 @@
+"id": "matrox-avio-n2150"
+"brand": "Matrox Video"
+"model": "Avio N2150 IP KVM extender (AV2-N2150)"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/ip-kvm-extenders-switches/avio-n2150/"
+"summary": "Single-channel HDMI 2.1 IP KVM appliance carrying up to 5K video with USB and audio over 1/10GbE using IPMX and ST 2110."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "capture_modes": []
+  "hdmi_input": "HDMI 2.1 input on the transmitter; HDMI 2.1 output on the receiver plus a zero-latency local HDMI pass-through on the transmitter"
+  "video_support": "Up to 5120x2880 at 30 Hz, 5120x1440 at 60 Hz, 4096x2160 and 3840x2160 at 60 Hz in 4:4:4, and 1080p up to 240 Hz; RGB and YUV 4:4:4/4:2:2/4:2:0 in 8/10-bit SDR/HDR"
+  "host_interface": "1x RJ45 control port plus 2x SFP cages for 1GbE or 10GbE media or control; PoE+ on the control port; external 40 W locking PSU"
+  "extension": "Uncompressed 5Kp60 4:4:4 with zero latency over dual 10GbE; visually lossless Pro AV over 1 or 10GbE with optional JPEG XS; one-to-one, one-to-many, many-to-one and many-to-many topologies with ST 2022-7 redundancy"
+  "audio": "Embedded HDMI digital audio plus analog line in/out (marked for a future software update), microphone in and headphone out on 3.5 mm"
+  "usb": "USB 2.0 HID and peripheral support covering keyboards, mice, touchscreens, pen tablets, joysticks, smart-card readers; USB speakers and headsets marked for a future software update"
+  "network": "IPMX with SMPTE ST 2110 (-10, -20, -21, -22, -30, -31, -40), ST 2059 and ST 2022-7; NMOS IS-04/IS-05 discovery; unicast and multicast; IPv4 with DHCP or static addressing, IPv6 marked for a future software update"
+  "management": "Web UI, receiver-side OSD, REST API and Unified Utility firmware updater; local or Active Directory users; AES-128 AV/USB encryption with HTTPS and digital certificates"
+  "os_support": "Host-OS independent extension; configuration through web UI, OSD and REST API"
+  "dimensions": "7.3 x 7.126 x 1.545 in half-rack appliance; fanless"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/product/ip-kvm-extenders-switches/avio-n2150/"
+    "title": "Avio N2150 product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/04/en-avio-n2150-datasheet.pdf"
+    "title": "Avio N2150 datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "One appliance is configured as either transmitter or receiver; TAA-compliant AV2-N2150Y is a related procurement variant, not a separate record."
+  - "Recorded as an extender with empty capture modes because it transports video over IP instead of capturing to a host."
+  - "KMLync keyboard/mouse switch is listed as a sold-separately accessory for this platform, not part of this record."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

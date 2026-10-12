@@ -1,0 +1,35 @@
+"id": "startech-hd2vid2"
+"brand": "StarTech.com"
+"model": "HD2VID2"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/hd2vid2"
+"summary": "HDMI to composite/Stereo-RCA converter box for legacy TVs and projectors; accepts HD inputs to 1080p with noise reduction and frame-rate conversion."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; AC adapter included"
+  "hdmi_input": "HDMI input accepting TV timings (1080p/720p/576p/480p at 60 Hz) and PC timings to 1920x1080 at 60 Hz"
+  "passthrough": "Analog composite plus stereo RCA outputs; no digital loop-through"
+  "capture_summary": "No capture; HDMI down-conversion to 480i/576p composite output"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with noise reduction, frame-rate conversion and contrast enhancement"
+  "os_support": "Standalone operation; plug-and-play, no software or drivers"
+  "audio": "Stereo RCA audio outputs alongside composite video"
+  "dimensions": "10.8 x 10.0 x 2.5 cm; 286 g; steel"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/hd2vid2"
+    "title": "StarTech.com HD2VID2 HDMI to RCA converter box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/hd2vid2_datasheet.pdf"
+    "title": "StarTech.com HD2VID2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output is stated as 480i and 576p without regional mapping, so both figures are quoted verbatim in specs."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

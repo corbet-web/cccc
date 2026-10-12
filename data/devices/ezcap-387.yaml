@@ -1,0 +1,86 @@
+"id": "ezcap-387"
+"brand": "ezcap"
+"model": "387 Dual CamLink 4K"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/Products_details/133.html"
+"summary": "Dual-HDMI 4K60 USB box with two independent inputs and HDMI passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen2; UVC stated"
+  "hdmi_input": "2x HDMI 2.0"
+  "passthrough": "Two HDMI passthrough outputs stated; resolutions not quantified"
+  "capture_summary": "Per input 4K60 MJPEG; 4K30 NV12/I420; 1440p144 MJPEG; 1080p240 MJPEG; 1080p60 P010"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/Products_details/133.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/Products_details/133.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/Products_details/133.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page lists 144fps and 120fps for MJPEG"
+      "source_url": "https://www.ezcap.com/Products_details/133.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/Products_details/133.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64"
+  "dimensions": "99 x 99 x 23 mm; 190 g"
+  "audio": "HDMI x2 plus two 3.5 mm line inputs for mixing"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/Products_details/133.html"
+    "title": "ezcap387 Dual CamLink 4K official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The P010 listing carries no HDR capture statement, so hdr stays null."
+  - "Simultaneous dual-input maxima are not stated."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

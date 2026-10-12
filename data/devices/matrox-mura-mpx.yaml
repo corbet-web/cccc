@@ -1,0 +1,92 @@
+"id": "matrox-mura-mpx"
+"brand": "Matrox Video"
+"model": "Mura MPX Video Wall Input and Capture Boards (MPX-4/4, MPX-4/2, MPX-SDI, MPX-V8, MPX-V16)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/#mura-mpx-series"
+"summary": "PCIe video-wall capture boards taking DVI, VGA, SDI or multi-channel analog feeds for multi-display controllers."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "vga"
+    - "analog"
+    - "sdi"
+  "host_interface": "PCIe x16 Gen 2 on MPX-4/4, MPX-4/2 and MPX-4/0 boards; lower-lane slots on input-only boards"
+  "dvi_input": "Universal inputs on MPX-4/4 (4x) and MPX-4/2 (2x): SL-DVI 1920x1200 at 60 Hz and 2560x1600 at 30 Hz; RGB/VGA 1920x1200 at 60 Hz and 2048x1536 at 47 Hz; component 1080i"
+  "sdi_input": "MPX-SDI board: 2x 3G/HD/SD-SDI inputs up to 1920x1080 at 60 Hz, plus 2x DVI outputs"
+  "analog_input": "MPX-V8 and MPX-V16 boards: 8 or 16 channels of NTSC/PAL/SECAM capture"
+  "passthrough": "No loop-through input documented; boards drive video-wall display outputs"
+  "capture_summary": "DVI capture to 1920x1200 at 60 Hz or 2560x1600 at 30 Hz and VGA to 2048x1536 at 47 Hz on universal boards; SDI capture to 1080p60 on MPX-SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "MPX-SDI board per datasheet table; 3G/HD/SD-SDI formats"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mura_mpx_series_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Universal-input MPX-4/4 and MPX-4/2 boards per datasheet table"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mura_mpx_series_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1600
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "SL-DVI 2560x1600 at 30 Hz on universal-input MPX-4/4 and MPX-4/2 boards per datasheet table"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mura_mpx_series_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1536
+      "fps": 47
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "RGB/VGA 2048x1536 at 47 Hz on universal-input MPX-4/4 and MPX-4/2 boards per datasheet table"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mura_mpx_series_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "os_support": "Boards: Windows Embedded Standard 7, Windows 7 Professional and Windows Server 2008 R2 64-bit; MuraControl adds Windows XP, 8, 8.1 and 10 (per datasheet)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet states HDCP content capture and scaling from sources such as external Blu-ray players, set-top boxes and video game consoles."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mura_mpx_series_datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mura_mpx_series_datasheet.pdf"
+    "title": "Mura MPX series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Matrox legacy products support page listing Mura MPX series"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Covers the input/capture boards of the MPX family; the output-only MPX-4/0 board is out of scope and not covered here."
+  - "MPX-V8/V16 analog channel counts and universal-board S-Video/composite timings are retained as leads; exact per-input rates not established."
+  - "Datasheet pairs MPX boards with Mura IPX cards for HDMI and IP capture workflows."
+"research_status": "documented"
+"research_group": "professional_capture"

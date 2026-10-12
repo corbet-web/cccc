@@ -1,0 +1,62 @@
+"id": "magewell-usb-fusion"
+"brand": "Magewell"
+"model": "USB Fusion"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-fusion"
+"summary": "Dual-HDMI presentation switcher and UVC capture box; mixes HDMI, webcam and network sources into USB output, RTMP stream and local recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "USB 3.0 Type-C output; UVC/UAC, driver-free"
+  "hdmi_input": "2x HDMI 1.4a Type-A; input to 2048x1080p60"
+  "other_inputs": "USB webcam input to 2040x1080p60; wireless screencast from up to 4 devices; media files to 4K and web pages"
+  "passthrough": "No loop-through output documented; HDMI output shows the program or input image"
+  "capture_summary": "USB output to 1920x1080; RTMP streaming to 1920x1080p60 at up to 20 Mbps; local 1080p60 H.264 recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Recording path to local storage; default 1080p60 H.264 MP4."
+      "source_url": "https://www.magewell.com/tech-specs/usb-fusion"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUYV"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB Type-C output offers 1920x1080, 1280x720 and 640x480 at 60/30/15 fps in YUYV, NV12 and ARGB; per-combination output not stated."
+      "source_url": "https://www.magewell.com/tech-specs/usb-fusion"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 recording and RTMP streaming to 20 Mbps; HEVC stated only for imported-file decoding"
+  "encoded_host_output": "UVC program output over USB; RTMP stream to 1920x1080p60"
+  "standalone_recording": "Manual and scheduled recording to 128 GB local storage as MP4 or MOV; ISO source recording; upload to Google Drive"
+  "os_support": "Windows 7 and later; Linux kernel 2.6.35 and later; macOS"
+  "audio": "Up to 8-channel HDMI embedded; 3.5 mm line in and headset; 2-channel USB audio out"
+  "dimensions": "186 x 101.2 x 30 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-fusion"
+    "title": "USB Fusion specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/capture/usb-fusion"
+    "title": "USB Fusion product page with SKU 350600000"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 350600000 from the vendor product page."
+  - "Sources can be switched or combined picture-in-picture or side-by-side into one output."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,39 @@
+"id": "uray-use265-1lxw-mini"
+"brand": "URayTech/URayCoder"
+"model": "USE265-1LXW-mini"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-270.html"
+"summary": "Mini wireless SDI to IP encoder with loop-out, 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet or Wi-Fi"
+  "sdi_input": "SD/HD/3G SDI"
+  "passthrough": "1 x SDI loop-out for reuse; zero-lag passthrough without loss"
+  "capture_summary": "1080p60 H.265/H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.szuray.com/h-pd-270.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams over Ethernet or Wi-Fi"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-270.html"
+    "title": "URayTech USE265-1LXW-mini product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

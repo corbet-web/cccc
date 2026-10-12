@@ -1,0 +1,55 @@
+"id": "unisheen-bm4kr-hs"
+"brand": "Unisheen"
+"model": "BM4KR-HS"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm4kr-hs--professional-12g-sdi--4k60-hdmi-10-bit-hdr-video-encoder-with-simultaneous-streaming--recording"
+"summary": "4K60 HDMI and 12G-SDI hardware encoder with 10-bit sampling; H.265/H.264 IP streaming to 2160p60 plus local recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "1000M Base-T Ethernet; standalone website and CGI management"
+  "hdmi_input": "HDMI and 12G-SDI input; 4096x2160p60, 3840x2160p60, 1440p144, 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming to 2160p60; H.265/H.264 at 0.32 to 64 Mbps with 10-bit sampling"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Inputs list 4096x2160p60 and 3840x2160p60; encode output stated as 2160p60"
+      "source_url": "https://www.unisheen.cn/bm4kr-hs--professional-12g-sdi--4k60-hdmi-10-bit-hdr-video-encoder-with-simultaneous-streaming--recording"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Inputs list 4096x2160p60 and 3840x2160p60; encode output stated as 2160p60"
+      "source_url": "https://www.unisheen.cn/bm4kr-hs--professional-12g-sdi--4k60-hdmi-10-bit-hdr-video-encoder-with-simultaneous-streaming--recording"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; CBR/AVBR/CVBR/strong-CBR; GOP 5-300; under 100 ms latency; BT.2020/BT.709/BT.601 gamuts; 10-bit sampling"
+  "encoded_host_output": "UTP, SRT, HTTP, RTSP, RTMP, RTMPS, HLS, FLV and UDP unicast/multicast"
+  "audio": "HDMI plus 3.5 mm analog audio; AAC, MP3, MP2 and AC3 encoding"
+  "dimensions": "170x104x38 mm (115x100 mm board)"
+  "storage": "USB disk, SSD and TF card recording (NTFS, exFAT, FAT32) with Samba network access"
+"notes":
+  - "BT.2020 gamut and 10-bit sampling are stated but HDR capture is not explicitly claimed, so hdr stays null and bit depth is not set on the IP-stream mode."
+  - "1440p144 input timing has no stated 1440p encode output and gets no mode."
+"sources":
+  - "url": "https://www.unisheen.cn/bm4kr-hs--professional-12g-sdi--4k60-hdmi-10-bit-hdr-video-encoder-with-simultaneous-streaming--recording"
+    "title": "BM4KR-HS official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,49 @@
+"id": "datapath-visionav-sdi"
+"brand": "Datapath"
+"model": "VisionAV-SDI"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav-sdi/"
+"summary": "Triple-channel capture: 3G-SDI, DVI-I/HDMI up to 1920x1200 at 60 fps, and composite SD, with synchronised audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+    - "sdi"
+  "host_interface": "PCIe x4 half length full height plug-in card, 110mm x 170mm"
+  "hdmi_input": "DVI-I input supporting HDMI 1.3 to 225 MHz including deep colour modes and DVI 1.0 RGB 24-bit to 165 MHz; plus 3G-SDI input with loop-through output and composite SD input"
+  "passthrough": "SDI loop-through output on BNC; no HDMI/DVI loop-through documented"
+  "capture_summary": "DVI-I channel 1920x1200 at 60 fps in 32-bit colour (up to 4096x4096); SDI to 1080p/2K cinema; composite SD"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "DVI-I channel; vendor states 1920x1200 at 60 fps in 32-bit colour."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav-sdi/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Up to Windows 10 and Linux (vendor notes to check Linux-specific features with sales)"
+  "audio": "Embedded SDI audio; HDMI audio selectable as streaming source; balanced/unbalanced analogue via optional module"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP is supported when the card is used with Datapath graphics cards."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav-sdi/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav-sdi/"
+    "title": "VisionAV-SDI product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "All three video channels capture simultaneously; only the DVI-I timing is recorded as a mode."
+"research_status": "documented"
+"research_group": "professional_capture"

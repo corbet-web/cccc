@@ -1,0 +1,57 @@
+"id": "dektec-dtu-225"
+"brand": "DekTec"
+"model": "DTU-225"
+"category": "usb_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/USB/DTU-225/downloads/DTU-225%20Leaflet.pdf"
+"summary": "Legacy bus-powered USB-2 adapter for capturing ASI or SD-SDI streams on laptops."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB-2, bus powered at 5 V up to 400 mA"
+  "sdi_input": "ASI/SDI input adapter with 75-ohm BNC connectors; SD-SDI per SMPTE 259M at 270 Mbps"
+  "passthrough": "Loop-through output of the input signal on the second BNC connector (per leaflet connector footnote)"
+  "capture_summary": "SD-SDI 270 Mbps full-frame in 8 or 10 bit; ASI 0 to 214 Mbps; input with loop-through output"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps; leaflet states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/USB/DTU-225/downloads/DTU-225%20Leaflet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps; leaflet states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/USB/DTU-225/downloads/DTU-225%20Leaflet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Lossless SDI Huffman encoding and decoding for bus bandwidth reduction; no onboard H.264/H.265 output documented"
+  "os_support": "Windows and Linux per the leaflet; exact versions not established"
+  "audio": "Not established in the leaflet"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/USB/DTU-225/downloads/DTU-225%20Leaflet.pdf"
+    "title": "DTU-225 FantASI leaflet: USB-2 ASI/SDI input adapter"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/products/obsolete/"
+    "title": "DekTec obsolete products table listing the DTU-225"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor obsolete table names the DTU-245 as the recommended replacement."
+  - "No HDCP behaviour is stated in the leaflet, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

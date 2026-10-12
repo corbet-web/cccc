@@ -1,0 +1,90 @@
+"id": "teradek-serv-micro"
+"brand": "Teradek"
+"model": "Serv Micro 10-0744"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/serv-micro"
+"summary": "Current compact HDMI-only production-streaming recorder: H.264 encoding to 1080p60 with SD/USB/NFS recording and no HDR support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet, Wi-Fi 6 MIMO, USB-A host port with modem support"
+  "hdmi_input": "1x HDMI 2.0 Type-A receptacle with HDMI loop output"
+  "passthrough": "1x HDMI loop output; loop semantics not established as capture"
+  "capture_summary": "One H.264 Main stream up to 1080p60 at 300 Kbps to 15 Mbps; bit depth and chroma not stated; HDR not supported"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Main)"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://guide.teradek.com/a/1774333-serv-micro"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "H.264"
+      "codec": "H.264/AVC (Main)"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://guide.teradek.com/a/1774333-serv-micro"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Main)"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://guide.teradek.com/a/1774333-serv-micro"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264/AVC (Main)"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://guide.teradek.com/a/1774333-serv-micro"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Main)"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://guide.teradek.com/a/1774333-serv-micro"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Main only, 300 Kbps to 15 Mbps with scaler and deinterlacer; HEVC not stated"
+  "encoded_host_output": "SRT, AirMix and Teradek bonding outputs to Core, Frame.io, Sony Ci and PIX"
+  "standalone_recording": "Full-size SD/SDXC exFAT, USB FAT32 and NFS; recordings keep the configured resolution and bitrate"
+  "streaming_protocols": "SRT, AirMix and Teradek bonding"
+  "audio": "AAC-LC; 2-channel embedded HDMI input plus analog line/microphone input"
+  "os_support": "Standalone operation with web UI, OLED display and Serv iOS/Android app; Core cloud management"
+  "dimensions": "4.1 x 2.9 x 1.1 in (105 x 75 x 28 mm); 190 g (6.7 oz)"
+  "power": "6 to 28V DC on 2-pin locking connector; 18 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1774333-serv-micro"
+    "title": "Serv Micro technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The spec table marks HDR support as not applicable and lists H.264 Main as the only compression, so modes carry that codec with HDR false and null bit depth."
+  - "Interlaced modes use source field rates (50/59.94/60) with explicit interlaced conditions rather than frame-rate conversion; the spec table lists 1080i50/59.94/60 alongside a scaler and deinterlacer with no native field-encoding statement."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

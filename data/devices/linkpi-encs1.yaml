@@ -1,0 +1,62 @@
+"id": "linkpi-encs1"
+"brand": "LinkPi"
+"model": "ENCS1"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/2168"
+"origin": "China"
+"summary": "Single-input 3G-SDI encoder/decoder box with SDI output; encodes up to two 1080P60 H.264/H.265 channels."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; 10/100M RJ45; web UI"
+  "sdi_input": "3G-SDI input up to 1080P60"
+  "passthrough": "SDI output up to 1080P60 stated; loop not stated"
+  "capture_summary": "1080P60x2 / 1080P30x4 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; up to two 1080P60 encode channels per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2168"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; up to four 1080P30 encode channels per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2168"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps per channel; CBR/VBR/AVBR/FIXQP; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "decode_capability": "Network decode up to 4K30x1 / 1080P60x2 / 1080P30x4"
+  "streaming_protocols": "RTSP, RTMP, RTMPS, HTTP, HLS, UDP unicast/multicast, SRT, NDI HX (licence required, 30-minute trial without), ONVIF send/receive, GB28181 send"
+  "standalone_recording": "USB and about 6 GB built-in space; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "SDI stereo 48 kHz; 3.5 mm line in/out; AAC, MP3, MPEG-2, PCMA and OPUS"
+  "dimensions": "128x81x33 mm; 340 g"
+  "power": "DC 12 V 1 A; under 10 W"
+"notes":
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2168"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2168"
+    "title": "LinkPi ENCS1 3G-SDI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,44 @@
+"id": "yuan-hdmi20-to-dante-av-ultra"
+"brand": "YUAN"
+"model": "HDMI2.0 to Dante AV Ultra"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/384"
+"summary": "HDMI 2.0 to Dante AV Ultra hardware-compression encoder reaching DCI 4K60 over Gigabit Ethernet."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1x RJ45 10/100/1000 Ethernet with DHCP client; web UI configuration; PoE input supported"
+  "hdmi_input": "1x HDMI 2.0 input with Dante AV Ultra video feature to 4096x2160p60"
+  "passthrough": "No HDMI loop output listed"
+  "capture_summary": "DCI 4K60 hardware-compressed Dante AV Ultra stream"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (Dante AV Ultra)"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/384"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware compression to Dante AV Ultra; internal codec not stated"
+  "encoded_host_output": "Dante AV Ultra over 1 GigE"
+  "os_support": "Standalone operation; web UI for configuration"
+  "audio": "HDMI 8 channels 24-bit 32-192 kHz and 3.5 mm stereo in; Dante AV Ultra up to 8 channels 24-bit out"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/384"
+    "title": "YUAN HDMI2.0 to Dante AV Ultra specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page marks video encode, CPU and SDK fields as N/C, so the codec stays null rather than copying the Dante AV Ultra codec from other vendors."
+  - "The reverse-direction Dante AV Ultra to HDMI2.0 receiver (product/385) is not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

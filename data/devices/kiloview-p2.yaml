@@ -1,0 +1,48 @@
+"id": "kiloview-p2"
+"brand": "Kiloview"
+"model": "P2"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/encoder/4g-bonding-encoder/"
+"summary": "Legacy 4G bonding encoder: HDMI input, H.264 main stream up to 1080p60 over bonded 4G/Wi-Fi/Ethernet, SD/TF recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2x internal 4G plus 2x USB 4G, Wi-Fi and RJ45 with KiloLink bonding; portable appliance with battery"
+  "hdmi_input": "HDMI input (P2 variant; P1 is the SDI sibling)"
+  "capture_summary": "Main stream up to 1080p60 from HDMI (codec and input timing not combined on the page)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Main stream up to 1080p60 per vendor page; page footer identifies the P1/P2 as H.264 encoders and P2 as the HDMI variant, but no sentence combines input timing with codec"
+      "source_url": "https://www.kiloview.com/en/encoder/4g-bonding-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264; main stream up to 1080p60, sub stream up to 720p60"
+  "encoded_host_output": "H.264 IP streams; up to 16 platforms via main plus sub streams"
+  "streaming_protocols": "RTSP, RTMP(S), SRT, HLS, TS-UDP"
+  "standalone_recording": "SD/TF card recording and storage"
+  "audio": "Voice intercom with Kiloview KIS"
+  "os_support": "Standalone operation with web management; KiloLink Server device management"
+  "dimensions": "400 g including battery"
+  "power": "Built-in battery, 3 to 5 hours; chargeable via power bank or camera battery"
+  "latency": "End-to-end under 1 s with 4G bonding server claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/encoder/4g-bonding-encoder/"
+    "title": "Kiloview P1/P2 4G Cellular Bonding Video Encoder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "P1 SDI input, P2 HDMI input; main stream up to 1080p60, sub 720p60; SD/TF recording; H.264 per page footer."
+"notes":
+  - "Legacy product superseded by the P3 Mini per the vendor P3 Mini page; research status is partial because the input timing table was not established beyond the main-stream statement."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "partial"
+"research_group": "encoded_oem"

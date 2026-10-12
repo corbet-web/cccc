@@ -1,0 +1,35 @@
+"id": "osprey-12sdard-4"
+"brand": "Osprey Video"
+"model": "12SDARD-4"
+"category": "distribution"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/sdi-da"
+"summary": "1x4 12G-SDI reclocking distribution amplifier, USB powered."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone amplifier; USB 5 VDC power with locking cable"
+  "sdi_input": "1 12G-SDI input; 4 reclocking 12G-SDI outputs; 12G, 6G, 3G, HD, SD and DVB-ASI rates"
+  "passthrough": "Four reclocking outputs of the single input"
+  "capture_summary": "No capture; distribution amplifier"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution with automatic input detection and cable equalization"
+  "os_support": "Standalone operation"
+  "audio": "Ancillary data and embedded audio preserved to all outputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/sdi-da"
+    "title": "SDI distribution amplifiers product page (12G-SDI reclocking, SKU 97-11124)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/_files/ugd/2c643c_e5f3fc1d58d545f3a79461355d168312.pdf"
+    "title": "SDI distribution amplifier brochure with 12SDARD-4 model name and specifications (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Distribution amplifiers record no capture modes; I/O is described in specs."
+  - "The 12SDARD-4 model name comes from the cited vendor brochure; the product page identifies this unit by its 12G-SDI reclocking description and SKU 97-11124."
+"research_status": "documented"
+"research_group": "professional_capture"

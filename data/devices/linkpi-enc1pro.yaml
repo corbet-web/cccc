@@ -1,0 +1,63 @@
+"id": "linkpi-enc1pro"
+"brand": "LinkPi"
+"model": "ENC1Pro"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/2250"
+"origin": "China"
+"summary": "Single-input 4K60 HDMI encoder/decoder box with HDMI loop, Tally light and PoE options; encodes up to one 4K60 H.264/H.265 channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45; USB expansion for WiFi/4G/5G modules; web UI"
+  "hdmi_input": "HDMI 2.0 input up to 4K@60fps; listed timings 4K@60/30, 1080P, 720P, 1080i plus VESA modes; USB camera input also listed"
+  "passthrough": "HDMI physical loop up to 4K60; software-controlled HDMI output up to 4K60"
+  "capture_summary": "4K60x1 / 4K30x2 / 1080P60x4 / 1080P30x8 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single 4K60 encode channel per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2250"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Up to four 1080P60 encode channels per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2250"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 160 Mbps per channel; CBR/VBR/AVBR/FIXQP; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, RTMPS, HTTP, HLS, UDP unicast/multicast, SRT, NDI HX (licence required, 30-minute trial without), ONVIF send/receive, GB28181 send"
+  "standalone_recording": "USB and about 6 GB built-in space; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "HDMI stereo up to 48 kHz; 3.5 mm line in/out; AAC, MP3, MPEG-2, PCMA and OPUS"
+  "dimensions": "129x104x34 mm; 447 g"
+  "power": "DC 12 V 2 A; under 15 W"
+"notes":
+  - "Box adds a Tally/status LED, LCD status display, hot-shoe mount and tripod screw per vendor page."
+  - "A USB camera input is listed alongside HDMI; it is not an HDMI capture mode."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2250"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2250"
+    "title": "LinkPi ENC1Pro 4K60 codec product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

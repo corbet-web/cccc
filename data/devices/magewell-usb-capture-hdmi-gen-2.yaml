@@ -1,0 +1,52 @@
+"id": "magewell-usb-capture-hdmi-gen-2"
+"brand": "Magewell"
+"model": "USB Capture HDMI Gen 2"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-capture-hdmi-gen-2"
+"summary": "1080p60 HDMI capture dongle over USB 3.0 in YUY2, UYVY, RGB24 and RGB32."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "host_interface": "USB 3.0, compatible with USB 2.0 and USB 3.1 Gen 1"
+  "hdmi_input": "HDMI 1.4a; 165 MHz receiver, input up to 2048x1080p60 4:4:4"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1920x1080p up to 60 fps (75 fps output timing listed); 1280x720p up to 120 fps output timing; YUY2, UYVY, RGB24, RGB32"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-hdmi-gen-2"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows, Linux, macOS and ChromeOS"
+  "edid_controls": "Custom EDID"
+  "audio": "HDMI embedded up to 8-channel input; stereo capture"
+  "dimensions": "92.2 x 40.2 x 12.3 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals and names this model among the affected USB Capture products."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-capture-hdmi-gen-2"
+    "title": "USB Capture HDMI Gen 2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "720p output timings above 60 fps exceed the stated 1080p60 input ceiling, so they are not recorded as capture modes."
+"research_status": "documented"
+"research_group": "professional_capture"

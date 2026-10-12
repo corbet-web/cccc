@@ -1,0 +1,34 @@
+"id": "tevii-g402"
+"brand": "Tevii"
+"model": "G402"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g402.html"
+"summary": "4K ClickCast dongle pair with up to 4K30 input and up to 4K60 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI 2.0 input up to 4K30"
+  "extension_output": "Video output up to 4K60; multiple transmitters to one receiver"
+  "wireless_link": "IEEE 802.11ac 5 GHz 2T2R; up to 50 m in clear line of sight; about 100 ms latency; automatic pairing and channel selection"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 2.0 with HDCP 2.2."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/g402.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g402.html"
+    "title": "Tevii G402 4K ClickCast Dongle"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "The G401 and G402 pages state identical specifications; they remain separate products and separate records."
+"research_status": "documented"
+"research_group": "encoded_oem"

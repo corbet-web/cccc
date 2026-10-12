@@ -1,0 +1,41 @@
+"id": "unisheen-bm4500s"
+"brand": "Unisheen"
+"model": "BM4500S"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm4500s--professional-4-channel-3g-sdi-video-encoder-with-dual-4k30-support-srt--ultra-low-latency"
+"summary": "Four-channel 3G-SDI hardware encoder with dual 4K30-capable inputs; H.265/H.264 IP streaming to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "1000M Base-T Ethernet; standalone web and CGI management"
+  "sdi_input": "4x HD/3G-SDI Level-B; 4K30 on SDI1/SDI2 only, plus 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming to 1080p60; H.265/H.264 at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Encode output stated as 1080p60 although SDI1/SDI2 accept 4K30 input"
+      "source_url": "https://www.unisheen.cn/bm4500s--professional-4-channel-3g-sdi-video-encoder-with-dual-4k30-support-srt--ultra-low-latency"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC baseline/main/high profile level 4.2; CBR/VBR; GOP 5-300; under 100 ms latency"
+  "encoded_host_output": "SRT, HTTP, UTP low-latency protocol, RTSP, RTMPS, HLS, FLV, UDP and ONVIF"
+  "audio": "4x SDI plus 2x 3.5 mm audio; AAC, MP3, MP2, AC3 and G.711 encoding"
+  "dimensions": "230x150x44 mm"
+"notes":
+  - "4K30 inputs do not make a 4K encode mode: the stated encoding output is 1080p60, so that is the only mode."
+"sources":
+  - "url": "https://www.unisheen.cn/bm4500s--professional-4-channel-3g-sdi-video-encoder-with-dual-4k30-support-srt--ultra-low-latency"
+    "title": "BM4500S official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

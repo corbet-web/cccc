@@ -1,0 +1,47 @@
+"id": "orivision-nh1000"
+"brand": "Orivision"
+"model": "NH1000"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/hdmi-ndi-bi-directional-converter"
+"origin": "China, Nantong"
+"summary": "Full NDI bi-directional converter: encodes HDMI to NDI or decodes NDI to HDMI at 1080p60 with loop-out and PoE."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "1x RJ45 1000M Ethernet with PoE; standalone with web UI and LCD tally display"
+  "hdmi_input": "1x HDMI input; NDI encode resolutions to 1080p60"
+  "passthrough": "1x HDMI output used as loop-out in encode mode or decode output in decode mode"
+  "capture_summary": "Full NDI encode to 1080p60 from HDMI; NDI decode back to HDMI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI"
+      "codec": "Full NDI"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Encode mode with HDMI input; switch working mode in the web UI"
+      "source_url": "https://www.orivisiontech.com/products/hdmi-ndi-bi-directional-converter"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Full NDI codec; 5 to 18 V wide DC input or PoE"
+  "encoded_host_output": "NDI stream on the network in encode mode; HDMI output in decode mode"
+  "streaming_protocols": "NDI"
+  "audio": "3.5 mm analog audio line in and out plus embedded audio"
+  "os_support": "Standalone operation with web UI; PTZ control over IP or USB-to-RS232"
+  "dimensions": "132 x 75 x 26 mm; 0.25 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/hdmi-ndi-bi-directional-converter"
+    "title": "FULL NDI HDMI Converter, bi-directional (NH1000)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states bi-directional Full NDI/HDMI conversion at 1080p60, PoE, loop-out, PTZ."
+"notes":
+  - "Recorded as an IP encoder following the catalogue convention for bi-directional NDI converters; the decode direction is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

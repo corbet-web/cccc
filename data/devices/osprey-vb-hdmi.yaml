@@ -1,0 +1,44 @@
+"id": "osprey-vb-hdmi"
+"brand": "Osprey Video"
+"model": "VB-HDMI"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/usb-capture"
+"summary": "Plug-and-play HDMI to USB 3.x capture bridge for 1080p60 with analog audio embedding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.x; plug-and-play with no drivers required"
+  "hdmi_input": "HDMI input; formats to 1920x1080p60; 2-channel embedded PCM audio"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p60 in YUV2 over USB; output resolutions to 1920x1200"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Vendor input-format list; page states YUV2 color space with no stated bit depth, so format is left null"
+      "source_url": "https://www.ospreyvideo.com/usb-capture"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "YUV2 output to host; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "YUV2 output to host; no H.264/H.265 host output documented"
+  "os_support": "Windows 8/10/11, Linux kernel 2.6.38 and above, macOS 10.8 and above; no drivers required"
+  "audio": "Embedded 2-channel 16-bit PCM at 48 kHz plus external analog stereo input on 3.5 mm"
+  "dimensions": "92 x 58 x 18 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/usb-capture"
+    "title": "USB Video Bridge product page (VB-HDMI, SKU 97-00008)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page lists HDMI input formats and a separate USB output-format list reaching 1920x1200; the recorded mode follows the top input format."
+"research_status": "documented"
+"research_group": "professional_capture"

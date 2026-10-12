@@ -1,0 +1,87 @@
+"id": "haivision-air"
+"brand": "Haivision"
+"model": "Haivision Air Mobile Transmitter (Air320e-5G / Air220 / Air200)"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/air-mobile-transmitter/"
+"origin": "Canada"
+"summary": "Ultra-compact bonded-cellular HD transmitter range: H.264 up to 1080p60 from 3G-SDI and HDMI 1.4 on all models, plus HEVC on the Air320e-5G."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Portable transmitter with internal 48 Wh battery (up to 3 hours); bonded cellular, Ethernet and Wi-Fi; on-screen display plus web UI"
+  "sdi_input": "1x 3G-SDI input (BNC) with 3G-SDI output"
+  "hdmi_input": "1x HDMI 1.4 input with HDMI 1.4 output"
+  "capture_summary": "HD up to 1080p60: H.264/AVC on all models, H.265/HEVC additionally on the Air320e-5G; 200 kbps to 20 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Air320e-5G only; HEVC 4:2:0 8-bit"
+      "source_url": "https://www.haivision.com/products/air-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Air320e-5G only; HEVC 4:2:0 8-bit"
+      "source_url": "https://www.haivision.com/products/air-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "All Air models (Air320e-5G, Air220, Air200)"
+      "source_url": "https://www.haivision.com/products/air-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "All Air models (Air320e-5G, Air220, Air200)"
+      "source_url": "https://www.haivision.com/products/air-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC 4:2:0 8-bit on all models; H.265/HEVC 4:2:0 8-bit on the Air320e-5G; dynamic resolution adjustment"
+  "encoded_host_output": "SST bonded cellular/Ethernet/Wi-Fi plus SRT over Ethernet; Full HD video return and intercom"
+  "streaming_protocols": "SST bonding, SRT"
+  "audio": "AAC-LC; embedded over SDI/HDMI plus analog L/R on mini XLR; up to 4 channels"
+  "standalone_recording": "Live broadcasts can be simultaneously recorded on an SD card with progressive file forwarding"
+  "os_support": "On-screen display, web UI, Haivision Manager and StreamHub control; no host capture driver"
+  "dimensions": "15.8 x 6.6 x 12.0 cm; about 1.2 kg with battery; DC 19 V"
+"notes":
+  - "HD-only range: no 4K encode on any Air model."
+  - "Earlier datasheets name AIR320-5G/AIR220-5G/AIR220/AIR200; the current page lists Air320e-5G, Air220 and Air200 with the same HD video specs."
+  - "Haivision Network Video heritage (Aviwest); origin recorded as Canada per task instruction."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/air-mobile-transmitter/"
+    "title": "Haivision Air Mobile Transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://zest-technologies.co.uk/wp-content/uploads/2023/10/haivision-air-datasheet.pdf"
+    "title": "Haivision Air datasheet HVS-DS-AIR-220901 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheet mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

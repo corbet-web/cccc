@@ -1,0 +1,29 @@
+"id": "uray-uhacd265-4k-1u"
+"brand": "URayTech/URayCoder"
+"model": "UHACD265-4K-1U"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-287.html"
+"summary": "Discontinued 1U rack 4K IP decoder to HDMI plus CVBS and AV output without captured specs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI plus CVBS and AV outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes IP streams to HDMI plus CVBS and AV without stated timing"
+  "capture_modes": []
+  "decode_outputs": "HDMI plus CVBS/AV per title"
+  "onboard_decoding": "Codecs not stated in captured text"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Description and spec table are absent in the captures, so no decode timing or codec is recorded and research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20251008001310/https://szuray.com/h-pd-287.html"
+    "title": "URayTech UHACD265-4K-1U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

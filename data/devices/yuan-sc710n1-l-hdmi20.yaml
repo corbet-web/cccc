@@ -1,0 +1,53 @@
+"id": "yuan-sc710n1-l-hdmi20"
+"brand": "YUAN"
+"model": "SC710N1-L HDMI2.0"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/13"
+"summary": "Single-channel low-profile PCIe HDMI 2.0 raw capture card with loop-through; 4K60 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4 Gen2, low profile 120x68.9 mm"
+  "hdmi_input": "1x HDMI 2.0 single link"
+  "passthrough": "HDMI 2.0 loop-through"
+  "capture_summary": "DCI 4K60 and UHD 4K60 raw capture; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/13"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/13"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "Stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/13"
+    "title": "YUAN SC710N1-L HDMI2.0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists HDR10/HLG and HDR tone mapping as features, but no capture mode is explicitly stated as HDR capture, so hdr stays null."
+  - "Page lists 4096x2160 and 3840x2160 input timings at up to 60fps plus 1440p144, 1080p240 and lower timings; only the DCI and UHD 4K60 maxima are recorded as modes."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,40 @@
+"id": "matrox-convertip-sdm"
+"brand": "Matrox Video"
+"model": "ConvertIP SDM ST 2110/IPMX display receiver module"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-sdm/"
+"summary": "Intel SDM receiver module that decodes ST 2110/IPMX to in-display HDMI output over up to 25G links."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "2x RJ45 1/2.5GbE plus 2x SFP28 10/25GbE media with 1x RJ45 control; Intel SDM module powered inside the display"
+  "conversion": "ST 2110 or IPMX input decoded to HDMI output through the Intel SDM interface; uncompressed HD/UHD via ST 2110-20, Pro AV codec to 6 Gbps, optional JPEG-XS; ST 2110-30 and AES67 audio"
+  "audio": "Transmit and receive audio over ST 2110-30 and AES67"
+  "dimensions": "With bracket 125 x 196 mm, without bracket 116 x 174 mm per series table"
+  "os_support": "Command Center web UI, ConvertIP Manager, REST API, NMOS IS-04 and IS-05"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor comparison table marks HDCP as supported on this model and the product page lists HDCP support among its I/O modes."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-sdm/"
+    "title": "ConvertIP SDM product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+    "title": "ConvertIP series comparison datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Recorded as converter with empty capture modes because this receiver-only module has no baseband video input and no host capture or recording path; IP-to-display output is treated as conversion."
+  - "Series table states resolution up to 4Kp60 without a per-codec timing table, so no resolution plus codec plus frame-rate mode is invented."
+  - "Receiver only, unlike the bidirectional S and D models; ST 2022-7 redundancy, independent control port, bridge, daisy-chain and quad-split modes per page and table."
+  - "On-board scaler converts any IP signal to the display native resolution and slots directly into SDM-compatible displays and projectors per the product page."
+"research_status": "documented"
+"research_group": "professional_capture"

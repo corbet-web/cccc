@@ -1,0 +1,39 @@
+"id": "mygica-u1000"
+"brand": "MyGica"
+"model": "U1000"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"summary": "MyGica external game capture device described by the vendor as recording 120 fps in full HD."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Not stated on the live vendor page"
+  "hdmi_input": "HDMI capture family; input timing not stated on the live vendor page"
+  "passthrough": "Not stated on the live vendor page"
+  "capture_summary": "120 fps full HD recording per vendor marketing text; format not stated"
+  "onboard_encoding": "Not stated on the live vendor page"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor marketing text states 120 fps full HD recording; format and recording path not stated"
+      "source_url": "https://www.geniatech.com/product/u900/"
+      "evidence_type": "manufacturer"
+"notes":
+  - "MyGica is the consumer brand of Geniatech; the U1000 is presented as the game capture member of the vendor HDMI capture family."
+  - "The Geniatech store pages that previously detailed this model no longer load, so input, host, passthrough, dimension and 4K claims are omitted until a live source is found."
+  - "No U1000-specific input connector is stated on the live page; the hdmi interface reflects the HDMI capture family it is presented in, and the mode carries no per-mode input claim."
+"sources":
+  - "url": "https://www.geniatech.com/product/u900/"
+    "title": "Geniatech U900 page describing the U1000 as recording 120 fps in full HD"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "partial"
+"research_group": "root-oem-frontends"

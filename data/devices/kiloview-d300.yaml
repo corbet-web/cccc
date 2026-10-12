@@ -1,0 +1,35 @@
+"id": "kiloview-d300"
+"brand": "Kiloview"
+"model": "D300"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20220119192340/https://www.kiloview.com/en/decoder/h-265-4k/"
+"summary": "Legacy 4K H.265 hardware decoder: up to 9 simultaneous streams to 4K HDMI plus 3G-SDI outputs with free layouts."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "2x RJ45 adaptive Ethernet; standalone appliance with web page"
+  "capture_modes": []
+  "video_output": "1x HDMI up to 3840x2160@60Hz plus 1x SD/HD/3G-SDI up to 1080p60; same or different content, free grid or layout"
+  "decode_summary": "Up to 9 simultaneous streams: 9x 1080p30, 8x 1080p60 or 4x 4Kp30 in H.265/H.264"
+  "stream_input": "NDI|HX 2.0, SRT, RTMP/RTMPS, RTSP, TS-UDP, HLS, RTP"
+  "audio": "SDI/HDMI embedded or analog audio output; AAC/G.711 decoding"
+  "os_support": "Standalone operation with web page; 16-source preview with 9-output switching"
+  "latency": "Decoding delay under 200 ms claimed"
+  "dimensions": "140 x 105 x 28 mm; 380 g"
+  "power": "12V 1A; 6 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220119192340/https://www.kiloview.com/en/decoder/h-265-4k/"
+    "title": "Kiloview D300 4K HDMI HEVC Hardware Decoder (archived 2022-01-19)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: 9-channel decode counts, HDMI 4K plus SDI outputs, H.265/H.264, RTMP server, free layouts."
+"notes":
+  - "Legacy product superseded by the D350 decoder. Decoder with no capture path, so capture_modes is empty."
+  - "No HDR or HDCP statement was found in the opened archived source."
+  - "Archived parameter table lists 140*105*28 mm, 380 g, 12V 1A / 6 W."
+"research_status": "documented"
+"research_group": "encoded_oem"

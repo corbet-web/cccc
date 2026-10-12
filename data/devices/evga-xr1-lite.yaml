@@ -1,0 +1,55 @@
+"id": "evga-xr1-lite"
+"brand": "EVGA"
+"model": "XR1 Lite 141-U1-CB20-LR"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://web.archive.org/web/20231129103437/https://www.evga.com/products/product.aspx?pn=141-U1-CB20-LR"
+"summary": "Compact OBS-certified USB capture box: 1080p60 RAW capture with 4K60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C"
+  "hdmi_input": "HDMI 2.0 per quick guide; inputs 480p / 576p / 720p / 1080i / 1080p / 2160p at up to 60fps"
+  "passthrough": "480p / 576p / 720p / 1080i / 1080p / 2160p at up to 60fps"
+  "capture_summary": "1080p60 RAW"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RAW"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.evga.com/support/manuals/files/141-U1-CB20-LR.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "RAW output; no onboard H.264/H.265 output documented"
+  "audio": "HDMI audio input"
+  "dimensions": "100 x 73 x 15.6 mm; 75 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Quick guide LED table lists an HDCP Protected state that shows red in active mode."
+    "scope": "capture"
+    "status": "unknown"
+    "source_url": "https://www.evga.com/support/manuals/files/141-U1-CB20-LR.pdf"
+    "evidence_type": "manual"
+"offers": []
+"sources":
+  - "url": "https://www.evga.com/support/manuals/files/141-U1-CB20-LR.pdf"
+    "title": "EVGA XR1 Lite quick guide"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20231129103437/https://www.evga.com/products/product.aspx?pn=141-U1-CB20-LR"
+    "title": "EVGA XR1 Lite vendor product page (archived)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.newegg.com/evga-141-u1-cb20-lr-usb-3-0-type-c/p/N82E16815101014"
+    "title": "EVGA XR1 Lite retailer listing mirroring the vendor spec table"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the live EVGA product page redirects, so specs rest on the vendor quick guide, the archived vendor product page and a seller listing mirroring the vendor spec table."
+  - "HDMI version conflicts: the quick guide states HDMI 2.0 while the seller listing's mirrored spec table states HDMI 1.4; 4K60 passthrough points to HDMI 2.0."
+  - "No HDR statement for the capture mode, so capture HDR is left unknown."
+"research_status": "documented"
+"research_group": "root-benchmarks"

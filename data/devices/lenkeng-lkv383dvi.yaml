@@ -1,0 +1,37 @@
+"id": "lenkeng-lkv383dvi"
+"brand": "Lenkeng"
+"model": "LKV383DVI"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20200804120309/http://www.lenkeng.com:80/ProductDetails_LCN6383DVI%20_535.html"
+"summary": "Discontinued HDbitT DVI-D extender pair carrying 1080p60 to 120 m over CAT6 with bidirectional RS-232."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone TX and RX pair in full-metal wall-mount housings on DC 5 V / 1 A each"
+  "dvi_input": "DVI-D 1.0 input; ceiling 1920x1080 at 60 Hz"
+  "conversion": "HDbitT extension of DVI to 120 m over UTP/STP CAT5E/6 at 1920x1080 at 60 Hz; bidirectional RS-232 passback; plug and play"
+  "power": "DC 5 V / 1 A per side; TX and RX under 4 W each"
+  "dimensions": "137.8 (L) x 97.8 (W) x 23.7 (H) mm per unit; TX 220 g, RX 220 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.2 in the parameter table."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20200804120309/http://www.lenkeng.com:80/ProductDetails_LCN6383DVI%20_535.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200804120309/http://www.lenkeng.com:80/ProductDetails_LCN6383DVI%20_535.html"
+    "title": "LKV383DVI HDbitT DVI extender (vendor page archived as LCN6383DVI, 2020-08-04)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/stop"
+    "title": "Lenkeng discontinued products listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists LKV383DVI among discontinued products; the specifications come from an archived vendor page snapshot of 2020-08-04 titled LCN6383DVI, the older HDbitT-series name for this hardware."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

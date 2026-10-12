@@ -1,0 +1,47 @@
+"id": "tbs-2808x"
+"brand": "TBS"
+"model": "2808X"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2808x-8-channels-4k-30hz-h.265-or--h.264-hdmi-video-encoder.html"
+"summary": "Eight-input HDMI 1.4a streaming encoder with single-LAN output; per-input H.265/H.264 encode to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; single LAN port with web Kylone GUI and OLED display"
+  "hdmi_input": "8x HDMI 1.4a inputs; timings to 3840x2160p30"
+  "capture_summary": "Eight-channel 4K30 H.265/H.264 IP encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input; real-time 4K30 encode on all eight channels"
+      "source_url": "https://www.tbsdtv.com/products/tbs2808x-8-channels-4k-30hz-h.265-or--h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, SRT, UDP multicast and RTMP/RTMPS"
+  "standalone_recording": "Page states HD content capture and recording from the HDMI inputs"
+  "os_support": "Standalone operation with web GUI"
+  "audio": "HDMI embedded audio; MP2 encoding"
+  "dimensions": "Under 42 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 supported for protected content handling."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs2808x-8-channels-4k-30hz-h.265-or--h.264-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2808x-8-channels-4k-30hz-h.265-or--h.264-hdmi-video-encoder.html"
+    "title": "TBS2808X 8-channel 4K 30Hz H.265/H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only the explicitly stated 4K30 encode is recorded; smaller encode sizes are listed without an explicit fps pairing."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,66 @@
+"id": "evga-xr1-pro"
+"brand": "EVGA"
+"model": "XR1 Pro 144-U1-CB21-LR"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://web.archive.org/web/20231215003626/https://www.evga.com/products/product.aspx?pn=144-U1-CB21-LR"
+"summary": "OBS-certified USB capture box: 1440p60 and 4K30 RAW capture with 1440p144 and 4K60 HDR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C; USB 3.0 per quick guide, USB 3.1 in the vendor spec table"
+  "hdmi_input": "HDMI 2.0 (up to 4K60); inputs 480p@60fps, 576p@50fps, 720p@50/60fps, 1080p at up to 240fps HDR, 1440p at up to 144fps HDR, 2160p at up to 60fps HDR"
+  "passthrough": "480p@60fps, 576p@50fps, 720p@50/60fps, 1080p at up to 240fps HDR, 1440p at up to 144fps HDR, 2160p at up to 60fps HDR"
+  "capture_summary": "1440p60 and 4K30 RAW"
+  "capture_modes":
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "RAW"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20230811103917/https://www.newegg.com/evga-144-u1-cb21-lr-usb-3-1-type-c/p/N82E16815101015"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RAW"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20230811103917/https://www.newegg.com/evga-144-u1-cb21-lr-usb-3-1-type-c/p/N82E16815101015"
+      "evidence_type": "seller"
+  "onboard_encoding": "RAW output; no onboard H.264/H.265 output documented"
+  "audio": "HDMI audio input; 3.5 mm mic-in and console party link jacks with control-dial mixer"
+  "dimensions": "130 x 86.4 x 32.95 mm with control dial, 130 x 86.4 x 24.15 mm without; 159 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Quick guide LED table maps gradient blue to a USB signal issue labelled HDCP."
+    "scope": "capture"
+    "status": "unknown"
+    "source_url": "https://www.evga.com/support/manuals/files/144-U1-CB21-LR.pdf"
+    "evidence_type": "manual"
+"offers": []
+"sources":
+  - "url": "https://www.evga.com/support/manuals/files/144-U1-CB21-LR.pdf"
+    "title": "EVGA XR1 Pro quick guide"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20231215003626/https://www.evga.com/products/product.aspx?pn=144-U1-CB21-LR"
+    "title": "EVGA XR1 Pro vendor product page (archived)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20230811103917/https://www.newegg.com/evga-144-u1-cb21-lr-usb-3-1-type-c/p/N82E16815101015"
+    "title": "EVGA XR1 Pro retailer listing mirroring the vendor spec table (archived)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the live EVGA product page redirects, so specs rest on the vendor quick guide, the archived vendor product page and an archived seller listing mirroring the vendor spec table."
+  - "Capture modes rest on the vendor feature claim of 1440p60 and 4K30 capture plus the mirrored spec table stating RAW video format and 2160p30 maximum capture; the quick guide corroborates the 2160p30 maximum."
+  - "The product title says HDR capture and passthrough, but HDR is only explicitly attached to passthrough timings, so per-mode capture HDR is left unknown."
+  - "Host interface conflicts: the quick guide states USB 3.0 Type-C while the vendor spec table states USB 3.1 Type-C."
+"research_status": "documented"
+"research_group": "root-benchmarks"

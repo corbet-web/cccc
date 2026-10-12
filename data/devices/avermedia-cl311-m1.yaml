@@ -1,0 +1,40 @@
+"id": "avermedia-cl311-m1"
+"brand": "AVerMedia"
+"model": "CL311-M1"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"summary": "Low-profile PCIe multi-input card (HDMI/DVI/VGA/component/composite) with 4K30 input and 1080p60 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCI Express (low profile)"
+  "hdmi_input": "HDMI plus DVI, VGA, component, composite and S-Video (max input 3840x2160 at 30)"
+  "passthrough": "None documented"
+  "capture_summary": "1920x1080 at 60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=avermedia&product=cl311-m1"
+      "evidence_type": "seller"
+  "onboard_encoding": "Not established"
+  "os_support": null
+  "dimensions": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=avermedia&product=cl311-m1"
+    "title": "CL311-M1 distributor product listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No live vendor spec page was found; specs rest on the distributor listing, so formats, OS support and dimensions stay unknown."
+"research_status": "partial"
+"research_group": "professional_capture"

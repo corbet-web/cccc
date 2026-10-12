@@ -1,0 +1,67 @@
+"id": "datavideo-nvs-20"
+"brand": "Datavideo"
+"model": "NVS-20"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/us/product/NVS-20"
+"summary": "Discontinued single-channel H.264 streaming server with SDI, HDMI and composite inputs; 1080p50/60 in, 25/30p out."
+"specs":
+  "host_interface": "10/100M Ethernet plus USB 2.0 storage output; standalone appliance"
+  "hdmi_input": "1x HDMI 1.3 with embedded 2-channel audio"
+  "sdi_input": "1x HD/SD-SDI with embedded 2-channel audio"
+  "passthrough": null
+  "capture_summary": "1080p25/30 H.264 stream and record from 1080p50/60, 1080i or 720p inputs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "50/60p input recorded and streamed at 25/30p per quick-start guide"
+      "source_url": "https://www.fullcompass.com/common/files/20981-DatavideoCorporationNVS20QuickStartGuide.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "50/60p input recorded and streamed at 25/30p per quick-start guide"
+      "source_url": "https://www.fullcompass.com/common/files/20981-DatavideoCorporationNVS20QuickStartGuide.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "H.264/AVC up to High Profile Level 4.0; configurable bitrate up to 6 Mbps"
+  "standalone_recording": "USB 2.0 storage, FAT32 file system"
+  "os_support": "Standalone operation with web UI; Windows and macOS browser control"
+  "audio": "SDI or HDMI embedded 2-channel audio, or 2-channel analog XLR/RCA input"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.fullcompass.com/common/files/20981-DatavideoCorporationNVS20QuickStartGuide.pdf"
+    "title": "Datavideo NVS-20 quick start guide (dealer-hosted vendor document)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://avsupply.com/ITM/26569/nvs-20.html/"
+    "title": "Discontinued Datavideo NVS-20 listing with input and bitrate summary"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.datavideo.com/faq/360056730754"
+    "title": "Datavideo NVS series encode settings guide (covers NVS-25, notes NVS-20 equivalence)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the NVS-25; vendor FAQ states NVS-25 settings also apply to the NVS-20."
+  - "Composite (CVBS) input exists for SD sources; no SD capture mode is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

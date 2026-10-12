@@ -1,0 +1,29 @@
+"id": "clearclick-present-share-mini-4k"
+"brand": "ClearClick"
+"model": "Present+Share Mini (4K Edition)"
+"category": "extender"
+"manufacturer_url": "https://www.clearclick.com/products/present-share-mini-4k-edition-4k-wireless-presentation-system-for-hdmi-laptops-pc-smartphones-transmit-to-tv-monitor-or-projector"
+"origin": "Brand origin not verified"
+"summary": "Discontinued 4K wireless presentation system with HDMI transmitters for laptops, PCs and smartphones."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "No host connection; wireless transmitter to receiver system"
+  "wireless": "Wireless broadcast up to 4K to a TV, monitor or projector; range up to 150 feet; two transmitters and one receiver included with up to 20 add-on transmitters"
+  "capture_summary": "Extender only; no recording or file encoding"
+  "capture_modes": []
+  "onboard_encoding": "No recording path"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "Add-on transmitter kits are accessories of the same system and get no separate record."
+  - "No HDCP statement was found on the page checked."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/present-share-mini-4k-edition-4k-wireless-presentation-system-for-hdmi-laptops-pc-smartphones-transmit-to-tv-monitor-or-projector"
+    "title": "Present+Share Mini (4K Edition)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

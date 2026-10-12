@@ -1,0 +1,46 @@
+"id": "tbs-6311r"
+"brand": "TBS"
+"model": "6311R"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6311r-4k-hdmi-raw-data-video-capture-card.html"
+"summary": "PCIe raw-data capture card with one HDMI 2.0b input; uncompressed capture to DCI 4K60 plus HDMI loop out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4; raw data output"
+  "hdmi_input": "1x HDMI 2.0b input, compatible with HDMI 1.4; timings to 4096x2160p60 and 3840x2160p60"
+  "passthrough": "HDMI loop out for monitoring; loop rate not stated"
+  "capture_summary": "Raw uncompressed capture to 4096x2160p60; host software compression"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.tbsdtv.com/products/tbs6311r-4k-hdmi-raw-data-video-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7/8/10/11; Ubuntu 22.04/24.04 LTS, Rocky Linux 9, Debian and more"
+  "audio": "HDMI embedded audio; 32/44.1/48 kHz at 16 bit"
+  "dimensions": "155 x 68.9 mm; 70 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states support for HDCP 2.2 and 1.4."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs6311r-4k-hdmi-raw-data-video-capture-card.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6311r-4k-hdmi-raw-data-video-capture-card.html"
+    "title": "TBS6311R 4K HDMI raw data video capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page lists NV12, YV12, YUY2 and 4:2:0 capture formats without per-format fps pairing, so the mode carries no format."
+  - "1080i and SD timings are inputs only and are not recorded as progressive modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

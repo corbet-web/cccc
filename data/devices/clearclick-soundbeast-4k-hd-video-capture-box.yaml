@@ -1,0 +1,68 @@
+"id": "clearclick-soundbeast-4k-hd-video-capture-box"
+"brand": "ClearClick"
+"model": "SoundBeast 4K HD Video Capture Box"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/soundbeast-4k-hd-video-capture-box-capture-or-live-stream-video-with-audio-from-hdmi-av-vhs-vcr-dvd-camcorders-hi8-minidv-5-preview-lcd-speaker-no-computer-required"
+"origin": "Brand origin not verified"
+"summary": "Standalone recorder with 5-inch LCD for HDMI sources at up to 4K30 recording and analog sources at SD resolution."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone recording to USB drive or microSD card up to 512 GB; PC-connected streaming and recording via USB-C cable"
+  "hdmi_input": "HDMI sources up to 4K60 for recording and passthrough"
+  "passthrough": "HDMI passthrough of sources up to 4K60"
+  "capture_summary": "Up to 4K30 or 1080p60 from HDMI; 720x480 or 640x480 from AV and SD sources"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.clearclick.com/products/soundbeast-4k-hd-video-capture-box-capture-or-live-stream-video-with-audio-from-hdmi-av-vhs-vcr-dvd-camcorders-hi8-minidv-5-preview-lcd-speaker-no-computer-required"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.clearclick.com/products/soundbeast-4k-hd-video-capture-box-capture-or-live-stream-video-with-audio-from-hdmi-av-vhs-vcr-dvd-camcorders-hi8-minidv-5-preview-lcd-speaker-no-computer-required"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "AV or RCA source; 640x480 option also stated"
+      "source_url": "https://www.clearclick.com/products/soundbeast-4k-hd-video-capture-box-capture-or-live-stream-video-with-audio-from-hdmi-av-vhs-vcr-dvd-camcorders-hi8-minidv-5-preview-lcd-speaker-no-computer-required"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 files; video codec unstated"
+  "audio": "Microphone and headset input for overlaying extra audio"
+  "os_support": "PC-connected streaming with OBS only; Mac not supported"
+"notes":
+  - "Input and passthrough maxima (4K60) are kept separate from the recording maxima (4K30)."
+  - "SD recording frame rates are unstated, so fps is left null for the analog mode."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes the device does not display, record or stream from copyrighted or content-protected HDMI sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/soundbeast-4k-hd-video-capture-box-capture-or-live-stream-video-with-audio-from-hdmi-av-vhs-vcr-dvd-camcorders-hi8-minidv-5-preview-lcd-speaker-no-computer-required"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/soundbeast-4k-hd-video-capture-box-capture-or-live-stream-video-with-audio-from-hdmi-av-vhs-vcr-dvd-camcorders-hi8-minidv-5-preview-lcd-speaker-no-computer-required"
+    "title": "SoundBeast 4K HD Video Capture Box"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

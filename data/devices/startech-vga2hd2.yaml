@@ -1,0 +1,35 @@
+"id": "startech-vga2hd2"
+"brand": "StarTech.com"
+"model": "VGA2HD2"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/vga2hd2"
+"summary": "Mains-powered VGA or component plus analog audio to HDMI converter; 1080p HD or 1920x1200 PC output."
+"specs":
+  "input_interfaces":
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone converter; AC adapter included"
+  "passthrough": "Single HDMI output combining VGA/component video with RCA stereo audio"
+  "capture_summary": "No capture; VGA/component analog to HDMI conversion, 1080p HD or 1920x1200 PC"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with audio embedding"
+  "os_support": "Standalone operation"
+  "audio": "Analog RCA stereo input combined into the HDMI output"
+  "dimensions": "11.0 x 7.8 x 3.0 cm; 188 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/vga2hd2"
+    "title": "StarTech.com VGA2HD2 VGA/component to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vga2hd2_datasheet.pdf"
+    "title": "StarTech.com VGA2HD2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Ships with a component-to-VGA breakout cable; either the VGA or the component input feeds the single HDMI output."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

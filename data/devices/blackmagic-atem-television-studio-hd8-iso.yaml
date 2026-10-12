@@ -1,0 +1,58 @@
+"id": "blackmagic-atem-television-studio-hd8-iso"
+"brand": "Blackmagic Design"
+"model": "ATEM Television Studio HD8 ISO"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemtelevisionstudio"
+"summary": "8-input 3G-SDI live switcher with integrated control panel, ISO recording of all inputs plus program as H.264 files, hardware RTMP streaming, and USB webcam output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "2 x USB-C (USB 3.0) for external drive recording, webcam out, software control and updates; 4-port Ethernet switch for streaming, control and storage sharing"
+  "sdi_input": "8 x 3G-SDI, 10-bit HD switchable, with re-sync and format converters on every input"
+  "capture_summary": "1080p H.264 ISO recording of 8 inputs plus program at the ATEM video standard; 1080p USB webcam output at program frame rate; RTMP streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "conditions": "ISO recording of 8 SDI inputs as separate .mp4 files at up to 70Mb/s quality at the ATEM video standard with AAC audio."
+      "source_url": "https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "conditions": "Program recording as a H.264 .mp4 file at the streaming quality setting and the ATEM video standard with AAC audio."
+      "source_url": "https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "USB webcam output of the program feed; supports 720p or 1080p at the program frame rate."
+      "source_url": "https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming engine for RTMP; H.264 ISO and program recording to USB disks"
+  "os_support": "ATEM Software Control on Mac and Windows; webcam output works with any webcam-compatible software"
+  "audio": "Embedded SDI audio plus XLR balanced analog, RCA stereo, MADI digital and talkback audio; inputs recorded as separate WAV files"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs"
+    "title": "ATEM Television Studio technical specifications (HD8 ISO section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemtelevisionstudio"
+    "title": "ATEM Television Studio HD8 ISO recording and remote camera details"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "Program switching is saved as a DaVinci Resolve project file; the vendor states support for up to 8 remote streaming cameras with tally and control."
+"research_status": "documented"
+"research_group": "professional_capture"

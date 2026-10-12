@@ -1,0 +1,63 @@
+"id": "teradek-prism-flex-mk-ii"
+"brand": "Teradek"
+"model": "Prism Flex Mk II Encoder 10-2856"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/prism-flex-mk-ii-encoder"
+"summary": "Current portable 4K HEVC/AVC encoder with 12G-SDI and HDMI 2.0 inputs, 10-bit 4:2:2 HDR encoding to 85 Mbps plus SD/USB/NFS recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; dual Gigabit Ethernet, Wi-Fi 6 (802.11ax) MIMO, USB-A and 5-pin locking USB with Node modem support"
+  "hdmi_input": "1x HDMI 2.0 Type-A receptacle"
+  "sdi_input": "1x 12G/6G/3G/HD/SD-SDI BNC with 12G-SDI loop output"
+  "passthrough": "1x 12G-SDI loop output; loop semantics not established as capture"
+  "capture_summary": "Single HEVC stream to UHD p60 4:2:2 10-bit HDR at 250 Kbps to 85 Mbps; an H.264 4K encode rate is not stated in opened sources"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "sdi"
+      "conditions": "UHD p60 per supported-resolutions table; codec row states HEVC Main while streams row states 10-bit 4:2:2, conflict preserved"
+      "source_url": "https://guide.teradek.com/a/1862550-prism-flex-mk-ii-portable-4k-hevc-video-encoder-decoder"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "UHD p60 per supported-resolutions table; codec row states HEVC Main while streams row states 10-bit 4:2:2, conflict preserved"
+      "source_url": "https://guide.teradek.com/a/1862550-prism-flex-mk-ii-portable-4k-hevc-video-encoder-decoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High and H.265 Main, 250 Kbps to 85 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "HLS, MPEG-TS, RIST, RTP Push, RTMP/E-RTMP/RTMPS, RTSP, SRT, WHIP/WHEP and Teradek Cloud/TRT protocols"
+  "standalone_recording": "Full-size SD card, USB drive and NFS"
+  "streaming_protocols": "HLS, MPEG-TS, RIST, RTP Push, RTMP, RTMPS, RTSP, SRT, WHIP/WHEP, Teradek Cloud Protocol and TRT"
+  "audio": "AAC-LC, MPEG Layer II, OPUS and AC3; up to 8 tracks, mono/stereo/5.1/7.1; 16 embedded SDI channels, 8 HDMI channels, analog TRS input"
+  "os_support": "Standalone operation with web UI and OLED display; Core Cloud remote management"
+  "dimensions": "6.25 x 3.6 x 1.4 in (162 x 92 x 35 mm); 11.6 oz (328.9 g); milled aluminum"
+  "power": "6 to 28V DC on 2-pin locking connector; 20 W nominal, 36 W maximum"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1862550-prism-flex-mk-ii-portable-4k-hevc-video-encoder-decoder"
+    "title": "Prism Flex Mk II encoder/decoder technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The decoder-only SKU 10-2858 is a separate product recorded as teradek-prism-flex-mk-ii-decoder; the encoder can add return-video decoding under license."
+  - "Resolution conflict preserved: the streams-count row states 4KDCI p60 4:2:2 10-bit while the supported-resolutions table caps DCI at p59.94 and lists UHD to p60, so modes use the UHD p60 entry."
+  - "Codec conflict preserved: the codec row states HEVC Main (an 8-bit profile) while the streams row states 10-bit 4:2:2; H.264 4K encode rates are not stated, so no H.264 4K mode is recorded."
+  - "Lower input resolutions (1080p, 1080i, 720p, 576i, 480i) are listed as supported inputs without explicit per-resolution encode combinations, so only the stated peak encode combination is recorded as a mode."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

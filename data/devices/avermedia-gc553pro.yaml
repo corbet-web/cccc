@@ -4,28 +4,61 @@
 "category": "usb_capture"
 "origin": "Taiwan"
 "manufacturer_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
-"summary": "2160p60/1440p144/1080p240 SDR;HDR1440p30/1080p60;4K60format matrix pending"
+"summary": "2160p60/1440p144/1080p240 SDR; HDR 1440p30/1080p60; per-format matrix pending"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 host output documented"
   "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "USB3.2 Gen1 Type-C5Gbit/s"
-  "hdmi_input": "HDMI2.0"
-  "passthrough": "2160p60HDR/VRR;1440p144HDR/VRR;1080p240HDR/VRR"
-  "capture_summary": "2160p60/1440p144/1080p240 SDR;HDR1440p30/1080p60;4K60format matrix pending"
+  "host_interface": "USB 3.2 Gen 1 Type-C, 5 Gbit/s"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "2160p60 HDR/VRR; 1440p144 HDR/VRR; 1080p240 HDR/VRR"
+  "capture_summary": "2160p60/1440p144/1080p240 SDR; HDR 1440p30/1080p60"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
-      "format": "Format not established at4K60"
+      "format": null
+      "codec": null
+      "conditions": "Format at 4K60 not established"
+      "source_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": null
       "codec": null
       "source_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
       "evidence_type": "manufacturer"
-  "hdr_capture": "1440p30/1080p60;4KHDR not listed"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": true
+      "source_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": true
+      "source_url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "1440p30/1080p60; 4K HDR not listed"
   "hdr_passthrough": "Yes"
-  "vrr": "Passthrough;capture1440p60/1080p120/240 in Streaming Center"
-  "os_support": "Windows/macOS/iPad;exact versions pending"
+  "vrr": "Passthrough; capture 1440p60/1080p120/240 in Streaming Center"
+  "os_support": "Windows/macOS/iPad; exact versions pending"
   "edid_controls": "Merge/Copy/Internal"
-  "dimensions": "112.6×66.2×26mm"
+  "dimensions": "112.6 x 66.2 x 26 mm"
 "chipset_claims": []
 "hdcp_claims":
   - "statement": "AVerMedia general FAQ excludes encrypted protected-source capture."
@@ -50,7 +83,7 @@
   - "url": "https://www.avermedia.com/AV/product-detail/capture-card-GC553Pro"
     "title": "Live GamerULTRA S GC553Pro specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
   - "url": "https://shop-us.avermedia.com/products/gc553pro-4k-capture-card-live-gamer-ultras-black"
     "kind": "seller"
@@ -60,9 +93,10 @@
   - "url": "https://www.avermedia.com/uk/support/faq/Z71K716p"
     "kind": "manufacturer"
     "title": "Claim reference"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "8K60does not establish4K120;4K120 absent from listed modes."
+  - "8K60 does not establish 4K120; 4K120 absent from listed modes."
+  - "Vendor lists video formats YUY2/NV12/RGB24/P010/MJPEG without per-rate mapping, so modes carry no format."
 "research_status": "partial"
 "research_group": "professional_capture"

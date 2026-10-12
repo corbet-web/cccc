@@ -1,0 +1,58 @@
+"id": "geniatech-u800ii"
+"brand": "Geniatech"
+"model": "U800II"
+"category": "usb_capture"
+"manufacturer_url": "https://www.geniatech.com/product/u800ii/"
+"origin": "China, Shenzhen"
+"summary": "USB 3.0 HDMI capture card with 4K30 input, 1080p60 capture and microphone mixing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0, USB 2.0 compatible"
+  "hdmi_input": "HDMI 1.4b, unencrypted, up to 3840x2160 at 30 Hz"
+  "passthrough": "TV connection for playback while capturing is described; loop timing not stated"
+  "capture_summary": "1080p60 capture stated in text; spec table lists 4K30 max output"
+  "onboard_encoding": "USB 3.0 hardware compression stated; output codec not named"
+  "os_support": "Windows 7 and Windows 10 32-bit and 64-bit; Mac OS X 10.13 and above; Ubuntu 14.0 and above; Android also listed"
+  "audio": "HDMI embedded audio plus microphone input for mixed recording; L-PCM 16-bit, 20-bit and 24-bit at 32, 44.1 and 48 kHz"
+  "dimensions": "96 x 64 x 15 mm; 10 g"
+  "uvc_uac": "UVC stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.geniatech.com/product/u800ii/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Spec table lists 4K30 as max output resolution while the page text describes capture up to 1080p60"
+      "source_url": "https://www.geniatech.com/product/u800ii/"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The page text and the spec table conflict on the maximum capture resolution (1080p60 versus 4K30 output); both statements are preserved with the conflict flagged on the 4K mode."
+"sources":
+  - "url": "https://www.geniatech.com/product/u800ii/"
+    "title": "Geniatech U800II HDMI video capture card page with spec table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor specifies the HDMI 1.4b input as unencrypted."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.geniatech.com/product/u800ii/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

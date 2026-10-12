@@ -1,0 +1,73 @@
+"id": "zowietek-zowiebox-sdi"
+"brand": "Zowietek"
+"model": "ZowieBox SDI 30661-102"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://zowietek.com/product/sdi-ndi-video-streaming-encoder-decoder/"
+"summary": "1080p60 SDI hardware encoder/decoder with NDI HX3 and local recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet and Wi-Fi; USB host for storage and UVC cameras"
+  "sdi_input": "HD/3G SDI input with SDI loop out; 1080p25/30/50/60, 1080i50/60 and 720p50/60 listed"
+  "passthrough": "3G SDI loop through"
+  "capture_summary": "1080p60, 1080p30 and 720p60 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://zowietek.com/product/sdi-ndi-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://zowietek.com/product/sdi-ndi-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://zowietek.com/product/sdi-ndi-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 max 50 Mbps"
+  "encoded_host_output": "H.264/H.265 and NDI HX3/HX2/HX over IP"
+  "standalone_recording": "TF/USB/NAS files in mp4/mov/ts"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "SDI embedded audio and analog line input/output"
+  "os_support": "Network video via compatible host applications; control through web UI"
+  "uvc_uac": "USB port supports UVC cameras as decoder sources; UVC output path not established"
+  "edid_controls": "unknown"
+  "latency": "LAN transmission delay stated around 100 ms; not a capture measurement"
+  "dimensions": "123 x 68 x 22 mm; 166 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://zowietek.com/product/sdi-ndi-video-streaming-encoder-decoder/"
+    "title": "Zowietek SDI NDI Video Streaming Encoder Decoder spec tab"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec lists 1080p25/30/50/60 encode, 3G SDI loop, 50 Mbps max, SKUs 30661-102 (NDI) and 30661-101."
+"notes":
+  - "SKU 30661-102 is the NDI version, 30661-101 without NDI. Interlaced 1080i inputs are listed for input and output but their encoded mapping is not stated, so no interlaced mode is recorded. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

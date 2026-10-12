@@ -1,0 +1,35 @@
+"id": "startech-st121shd30"
+"brand": "StarTech.com"
+"model": "ST121SHD30"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121shd30"
+"summary": "HDMI-bus-powered 1080p HDMI-over-dual-CAT5 kit to 30 m with IR extension and mounting hardware."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; dual CAT5 RJ45 links; powered from the HDMI bus, no power adapter"
+  "hdmi_input": "HDMI input to 1080p (1920x1080)"
+  "passthrough": "Point-to-point extension only; IR dongle extension for source control"
+  "capture_summary": "No capture; 1080p HDMI extension appliance to 30 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "7.1-channel audio support stated"
+  "dimensions": "3.2 x 1.8 x 0.9 in [82.0 x 45.0 x 22.0 mm]; 8.5 oz [241.0 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121shd30"
+    "title": "StarTech.com ST121SHD30 HDMI over dual CAT5 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121shd30_datasheet.pdf"
+    "title": "StarTech.com ST121SHD30 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Short-range bus-powered sibling of the ST121SHD50; no power adapter required."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

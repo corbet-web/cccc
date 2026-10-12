@@ -1,0 +1,37 @@
+"id": "aja-ha5-4k"
+"brand": "AJA Video Systems"
+"model": "HA5-4K"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/ha5-4k"
+"origin": "United States"
+"summary": "Mini-converter taking HDMI 2.0b to quad 3G-SDI outputs to 4096x2160p60; HDCP decryption not supported."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "hdmi_input": "1x HDMI Type A v2.0b input with HDR Infoframe decoding and VPID generation"
+  "passthrough": "4x 3G-SDI distribution outputs (2SI or quadrant mapping); conversion-only path, no capture"
+  "capture_summary": "No capture; HDMI-to-quad-SDI conversion to 4096x2160p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "HDMI embedded audio to SDI embedded audio"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec states HDCP decryption is not supported and SDI outputs are unencrypted by definition."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/ha5-4k"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ha5-4k"
+    "title": "HA5-4K product page (HDMI input, quad SDI outputs, HDCP)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ha5-4k/spec-sheet.pdf"
+    "title": "HA5-4K spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,57 @@
+"id": "atomos-ronin"
+"brand": "Atomos"
+"model": "Ronin"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Half-rack SDI recorder-monitor deck for studios and OB vans; records 1080p up to 30p, 1080i and 720p in ProRes or DNxHD."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone half-rack recorder deck; internal AC supply with DC and NP-series battery backup; 2.5-inch HDD/SSD"
+  "sdi_input": "1 x HD/SD-SDI 1.5G input and loop output"
+  "capture_summary": "1080p 24/SF24/25/SF25/30/SF30, 1080i 50/60i and 720p 50/60p in ProRes or DNxHD"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "sdi"
+      "conditions": "Vendor codec table lists 1080p24-30 recording; signal depth is camera-dependent so bit depth is unset."
+      "source_url": "https://web.archive.org/web/20170710062311/https://www.atomos.com/ronin"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "sdi"
+      "conditions": "Interlaced 1080i50/60 input listed in the record table; exact recorded rate not established."
+      "source_url": "https://web.archive.org/web/20170710062311/https://www.atomos.com/ronin"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "sdi"
+      "conditions": "720p50/60 input."
+      "source_url": "https://web.archive.org/web/20170710062311/https://www.atomos.com/ronin"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT or Avid DNxHD to 2.5-inch HDD/SSD"
+  "audio": "12ch SDI embedded plus 2 x XLR balanced analog input and output"
+  "dimensions": "202 x 120 x 160 mm; 1.8 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170710062311/https://www.atomos.com/ronin"
+    "title": "Atomos Ronin product page with spec tables (archived 2017)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI connectivity needs the optional Connect H2S and S2H converters, listed as optional extras on the vendor page."
+  - "The Ronin Duo bundle pairs two units in a rack adapter for continuous recording."
+"research_status": "documented"
+"research_group": "professional_capture"

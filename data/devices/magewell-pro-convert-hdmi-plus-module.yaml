@@ -1,0 +1,42 @@
+"id": "magewell-pro-convert-hdmi-plus-module"
+"brand": "Magewell"
+"model": "Pro Convert HDMI Plus Module"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-plus-module"
+"summary": "Modator rack module encoding HD HDMI input to NDI High Bandwidth at up to 2048x2160p120."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Modator slot interface; hot-swappable module for the Modator 2U chassis"
+  "hdmi_input": "HDMI 1.4 input and loop-through output; max 4096x2160p30 4:4:4/4:2:2 or 4K60 4:2:0"
+  "passthrough": "HDMI loop through of the input signal"
+  "capture_summary": "NDI High Bandwidth encode to 2048x2160p120 4:2:2 8-bit; 8-channel embedded audio"
+  "capture_modes":
+    - "width": 2048
+      "height": 2160
+      "fps": 120
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-plus-module"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth real-time encoding, NDI 6.3"
+  "encoded_host_output": "NDI High Bandwidth over the chassis network; control via WebUI, Control Hub and HTTP APIs"
+  "os_support": "Chassis-managed module; control through web UI and Control Hub"
+  "audio": "8-channel HDMI embedded input and NDI-embedded output"
+  "dimensions": "184.4 x 30.0 x 81.5 mm; about 295 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-plus-module"
+    "title": "Pro Convert HDMI Plus Module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 2048x2160 encode maximum is quoted literally; no wider 4K encode raster is claimed on the module page."
+"research_status": "documented"
+"research_group": "professional_capture"

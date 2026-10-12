@@ -1,0 +1,48 @@
+"id": "magewell-eco-capture-ql-sdi-4k-m2"
+"brand": "Magewell"
+"model": "Eco Capture QL-SDI 4K M.2"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/eco-capture-ql-sdi-4k-m2"
+"summary": "Discontinued single-channel quad-link 3G-SDI M.2 capture card; 4K capture in dual and quad link 2SI modes."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 2280 Type M, PCIe Gen2 x4"
+  "sdi_input": "SD/HD/3G SDI: single link, dual link 2SI only or quad link 2SI only; input to 4096x2160 in dual and quad link modes"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture up to 4096x2160 in dual and quad link mode (2048x1080 single link) at up to 144 fps; 8-bit NV12, YUY2 and BGR24"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Quad or dual-link 3G-SDI 2SI mode; single-link capture up to 2048x1080; up to 144 fps subject to PCIe bandwidth."
+      "source_url": "https://www.magewell.com/tech-specs/eco-capture-ql-sdi-4k-m2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "os_support": "Windows and Linux; macOS not listed"
+  "audio": "Embedded audio capture stated"
+  "dimensions": "22 x 80 mm, M.2 2280"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/eco-capture-ql-sdi-4k-m2"
+    "title": "Eco Capture QL-SDI 4K M.2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/eco-capture-ql-sdi-4k-m2"
+    "title": "Eco Capture QL-SDI 4K M.2 product page, SKU 115500000, discontinued"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page marks this model discontinued; specs survive on the vendor tech-specs page."
+  - "No 10-bit capture formats are listed for this card."
+"research_status": "documented"
+"research_group": "professional_capture"

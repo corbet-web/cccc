@@ -1,0 +1,27 @@
+"id": "uray-usd265-1s"
+"brand": "URayTech/URayCoder"
+"model": "USD265-1S"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-192.html"
+"summary": "Single-channel IP decoder to SDI output, 1080p60, with single, dual and quad layouts."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "SDI output; decode-only path, no capture"
+  "capture_summary": "No capture; decodes up to 4 IP streams to SDI, 1080p60"
+  "capture_modes": []
+  "decode_outputs": "SD/HD/3G-SDI; 1, 2 and 4-picture layouts"
+  "onboard_decoding": "H.265, H.264; up to 1080p60 decode"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-192.html"
+    "title": "URayTech USD265-1S product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

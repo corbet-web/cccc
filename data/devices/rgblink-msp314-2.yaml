@@ -1,0 +1,30 @@
+"id": "rgblink-msp314-2"
+"brand": "RGBlink"
+"model": "MSP 314-2 611-0001-01-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-314-2.html"
+"summary": "Compact 2K DVI fiber extender set to 2560x816p60 over 2 km single-mode or 300 m multi-mode fiber."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone compact TX/RX set plugging into DVI ports; 5 V DC"
+  "hdmi_input": "No HDMI connector; DVI (S-DVI) input on TX to 2560x816p60 with EDID capture via push-pin"
+  "passthrough": "DVI output on RX; integral LC fiber ports between units"
+  "capture_summary": "Fiber extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; fiber extension"
+  "dimensions": "70 x 39 x 15 mm; 0.16 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-314-2.html"
+    "title": "MSP 314-2 compact DVI fiber extender set product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmission: 300 m over multi-mode or 2 km over single-mode fiber (20 km custom option)."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

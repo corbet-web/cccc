@@ -1,0 +1,43 @@
+"id": "gospell-gn-1866b"
+"brand": "Gospell"
+"model": "GN-1866B"
+"category": "ip_encoder"
+"manufacturer_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=382&FId=t3:85:3"
+"origin": "China"
+"summary": "1RU multi-channel 4K HEVC headend encoder; 2 to 12 HDMI 1.4 inputs with IP streaming to 3840x2160p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1RU appliance; MPEG TS-over-IP streaming and web management over Ethernet"
+  "hdmi_input": "HDMI 1.4 (Type A) ports with S/PDIF audio; 2 to 12 channels depending on configuration, 2 channels per daughter board"
+  "capture_summary": "HEVC/H.264 encode with 4K output at 3840x2160p30; lower outputs include 1080p25/30/50/59.94/60, 720p25/30/50/59.94/60, 576p25 and 480p29.97; 1 to 30 Mbps per sub-board"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4K HEVC encoding; up to 6 channels of 4K plus 6 channels of 2K per chassis stated"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=382&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "HEVC (H.265) and H.264; CBR/VBR; up to 30 Mbps SPTS per sub-board"
+  "encoded_host_output": "MPEG TS-over-IP (SPTS/MPTS) over 100/1000Base-T"
+  "audio": "MPEG-1 Layer II encoding; AC-3 bypass; 32, 44.1 and 48 kHz sampling stated"
+  "os_support": "Standalone operation; web browser management"
+  "dimensions": "483 x 44.5 x 400 mm; up to 5 kg"
+"notes":
+  - "The 4K output resolution is stated only at 30 fps and tied to HEVC; no 4K H.264 combination is recorded."
+  - "No HDCP statement was found on the opened vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=382&FId=t3:85:3"
+    "title": "Gospell GN-1866B 4K Multi-channel HEVC encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

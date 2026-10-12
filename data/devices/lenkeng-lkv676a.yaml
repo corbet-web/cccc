@@ -1,0 +1,28 @@
+"id": "lenkeng-lkv676a"
+"brand": "Lenkeng"
+"model": "LKV676A"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/243/type/types"
+"summary": "4K60 point-to-point HDMI extender kit: 90 m at 4K60 and 120 m at 1080p60 over CAT6/6A/7."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 1 A"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4K60, 4096x2160 at 24/25 Hz and 1080p60"
+  "conversion": "Zero-latency extension over CAT6/6A/7: 4K60 to 90 m, 1080p60 to 120 m; HDMI loop-out on TX; bidirectional IR passback; S/PDIF audio extraction on RX; EDID passthrough with auto downscaling"
+  "audio": "LPCM, DTS-HD, DTS Audio, Dolby Digital 5.1 and Dolby Atmos pass-through"
+  "power": "DC 5 V / 1 A; TX 4 W, RX 4 W"
+  "dimensions": "105.5 (L) x 102.5 (W) x 20 (H) mm; TX 243 g, RX 243 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/243/type/types"
+    "title": "LKV676A 4K60 90M HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

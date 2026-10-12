@@ -1,0 +1,37 @@
+"id": "blackmagic-atem-studio-converter"
+"brand": "Blackmagic Design"
+"model": "ATEM Studio Converter"
+"category": "extender"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemconverters"
+"summary": "1 RU rackmount optical fiber extender at the switcher end; links up to 4 camera converters over single-mode fiber with talkback and tally."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone rackmount converter; 4 bi-directional single-mode optical fiber links with LC connectors to camera converters"
+  "fiber_link": "4 x single-mode optical fiber links with LC connectors to camera converters; primary camera inputs"
+  "sdi_input": "1 x SD/HD switchable program input from the switcher, including tally information"
+  "capture_summary": "No capture; fiber extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband fiber transport"
+  "os_support": "Standalone operation; Converter Utility for setup and firmware updates over USB"
+  "audio": "4 x camera stereo analog audio outputs on XLR; talkback via aviation headsets, front mic input and speaker"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemconverters/techspecs"
+    "title": "ATEM Converters technical specifications (ATEM Studio Converter section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemconverters"
+    "title": "ATEM Studio and Camera Converters optical fiber link details"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extenders record no capture modes; transport direction and reach are described in specs."
+  - "Camera-side feeds arrive as SD/HD video over the optical fiber links; only the switcher-side program input is a copper SDI connector, so input_interfaces lists sdi."
+  - "The 4 single-mode LC optical links are the primary camera inputs; no catalogue interface label covers fiber, so they are described in the fiber_link field."
+  - "The vendor states links run over standard single-mode fiber at up to 28 miles between camera and studio converters."
+"research_status": "documented"
+"research_group": "professional_capture"

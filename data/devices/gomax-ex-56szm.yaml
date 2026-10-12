@@ -1,0 +1,33 @@
+"id": "gomax-ex-56szm"
+"brand": "GoMax"
+"model": "EX-56SZM"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/924"
+"origin": "Taiwan"
+"summary": "4K-HDR HDMI extender over duplex fiber with SFP modules to 300 m or 10 km."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair with pluggable SFP optics over duplex fiber"
+  "hdmi_input": "HDMI 2.0 input; 4K60 4:4:4 8-bit extension stated"
+  "extension": "Uncompressed 4K to 300 m over multi-mode SFP or 10 km over single-mode SFP at up to 18 Gbps per bullets and 10.2 Gb per overview; HDR, 3D and Deep Color to 12-bit stated"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; fiber baseband transport"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/924"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/924"
+    "title": "GoMax EX-56SZM HDMI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Reach depends on the inserted SFP module."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,35 @@
+"id": "j5create-jvaw50"
+"brand": "j5create"
+"model": "JVAW50"
+"category": "extender"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jvaw50"
+"summary": "Wireless HDMI and USB extender kit; 1080p HDMI extension to 60 m with IR pass-through stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter and receiver pair; no host OS required"
+  "hdmi_input": "Transmitter HDMI input; resolutions stated to 1080p including 480p/576p/720p/1080p and 480i/576i/720i/1080i"
+  "extension_output": "Receiver HDMI output to an HDMI TV, projector or monitor; stereo digital audio"
+  "wireless_link": "5G wireless stated; receiver distance to 60 m with latency under 60 ms"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "Wireless extension transport; no baseband capture or encode output"
+  "audio": "Stereo digital audio with IR remote-control signal transfer to the receiver side"
+"capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the extender is fully HDCP compliant via HDMI."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://en.j5create.com/products/jvaw50"
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jvaw50"
+    "title": "j5create JVAW50 Wireless Display HDMI and USB Extender - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extension-only endpoint pair with no baseband video input on a host, so the output ceiling stays in specs text."
+"research_status": "documented"
+"research_group": "root-benchmarks"

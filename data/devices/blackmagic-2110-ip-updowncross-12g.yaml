@@ -1,0 +1,35 @@
+"id": "blackmagic-2110-ip-updowncross-12g"
+"brand": "Blackmagic Design"
+"model": "2110 IP UpDownCross 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "Third-rack standards converter between SMPTE-2110, 12G-SDI and HDMI across all SD, HD and Ultra HD standards."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+    - "ip"
+  "conversion": "Standards conversion between SMPTE-2110 IP video, 12G-SDI and HDMI in all SD, HD and Ultra HD standards up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded SDI and IP audio; 8 channels embedded HDMI audio"
+  "reference": "Reference input and output for built-in re-sync in large broadcast systems"
+  "host_interface": "Third-rack unit with LCD, speaker and headphone jack; USB-C and Ethernet control"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (UpDownCross 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The model's own section states no HDCP handling, so no HDCP claim is recorded."
+  - "The range overview describes a front-panel USB webcam output, but this model's techspecs section lists USB-C for configuration only, so no webcam mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

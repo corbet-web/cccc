@@ -1,0 +1,51 @@
+"id": "blackmagic-intensity-pro-4k"
+"brand": "Blackmagic Design"
+"model": "Intensity Pro 4K"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/intensitypro4k"
+"summary": "PCIe capture and playback card with HDMI and analog breakout connections for SD, HD and Ultra HD up to 2160p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "PCI Express 4 lane"
+  "hdmi_input": "1 x HDMI type A connector; SD, HD and Ultra HD switchable"
+  "capture_summary": "2160p30 and 1080p60 via Desktop Video codecs; no HDR stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/intensitypro4k/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/intensitypro4k/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture with or without compression in Desktop Video codecs"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "8 channels embedded HDMI audio in SD, HD and Ultra HD"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/intensitypro4k/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/intensitypro4k/techspecs"
+    "title": "Intensity Pro 4K technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI 1.4b with Deep Color support is stated; HDR recording is not stated, so HDR stays null."
+"research_status": "documented"
+"research_group": "professional_capture"

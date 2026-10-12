@@ -1,0 +1,52 @@
+"id": "unisheen-uc3520h"
+"brand": "Unisheen"
+"model": "UC3520H"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3520h-2-channel-1080p60-pcie-capture-card--stream-dual-hdmi-sources-for-obs-zoom--vmix"
+"summary": "Dual-channel HDMI PCIe x1 capture card; 1080p60 per channel with YUV2 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x1; compatible with x4, x8 and x16 slots"
+  "hdmi_input": "2x HDMI 1.4a; 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "1080p60 and 720p50/60 capture; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3520h-2-channel-1080p60-pcie-capture-card--stream-dual-hdmi-sources-for-obs-zoom--vmix"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3520h-2-channel-1080p60-pcie-capture-card--stream-dual-hdmi-sources-for-obs-zoom--vmix"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "HDMI embedded and line in"
+  "dimensions": "95x58 mm; full-height bracket"
+"notes":
+  - "Vendor lists input timings plus a YUV2 4:2:2 output color space; modes pair the listed progressive timings with that output."
+  - "1080i input is listed but does not establish a progressive capture mode, so no interlaced-derived mode is recorded."
+  - "Both HDMI channels share the stated timing list."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3520h-2-channel-1080p60-pcie-capture-card--stream-dual-hdmi-sources-for-obs-zoom--vmix"
+    "title": "UC3520H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

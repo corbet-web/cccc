@@ -1,0 +1,33 @@
+"id": "teradek-cube-decoder-gen1"
+"brand": "Teradek"
+"model": "Cube first-generation decoders (3xx SDI / 4xx HDMI)"
+"category": "ip_decoder"
+"origin": "United States"
+"manufacturer_url": "http://cdn.teradek.com/Public/Cube/Docs/Teradek_Cube_Reference_Guide_v1_0911.pdf"
+"summary": "First-generation camera-top H.264 decoders (2011): SDI models output SD/HD-SDI and HDMI models output HDMI, decoding RTP/RTSP and transport streams from Cube encoders."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; Ethernet networking; no host capture driver"
+  "capture_modes": []
+  "video_output": "SD/HD-SDI on Cube 3xx decoder models; HDMI on Cube 4xx decoder models; output format selectable or automatic from the decoded stream"
+  "decode_summary": "H.264 decoding from Cube encoders over RTP/RTSP and transport streams; per-model maximum decode resolution not stated in opened sources"
+  "stream_input": "RTP/RTSP and MPEG transport streams from Cube encoders; HTTP Live streams not compatible"
+  "audio": "2-channel embedded HDMI/SDI audio output"
+  "os_support": "Standalone operation with web UI; browser stream preview needs VLC plugin"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://cdn.teradek.com/Public/Cube/Docs/Teradek_Cube_Reference_Guide_v1_0911.pdf"
+    "title": "Cube first-generation reference guide (decoder outputs, decoder settings, stream types)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and decode capability is described in specs."
+  - "Per-model maximum decode resolution and frame rate remain unconfirmed in opened sources and are left out rather than borrowed from encoder or sibling specs."
+  - "The opened manual describes 3xx SDI and 4xx HDMI decoders with examples such as 320/350 and 420/450; 305/355/405/455 numbers are unconfirmed in opened sources and are not asserted here."
+  - "Matched encoder/decoder Cubelet pairs are vendor-documented bundles, not separate hardware (specific pair numbers unconfirmed in opened sources)."
+  - "No HDCP statement was found in the opened vendor manual."
+"research_status": "partial"
+"research_group": "encoded_oem"

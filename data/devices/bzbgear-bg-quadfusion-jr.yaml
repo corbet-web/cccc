@@ -1,0 +1,55 @@
+"id": "bzbgear-bg-quadfusion-jr"
+"brand": "BZBGEAR"
+"model": "BG-QuadFusion-JR"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-quadfusion-jr-4-channel-1080p-fhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4-channel 1080p production switcher with 1080p60 USB 3.0 program output; 3 HDMI plus 1 HDMI/DP input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "USB 3.0 capture output; RJ45 LAN control"
+  "hdmi_input": "3x HDMI 1.4 plus 1x dual HDMI/DP input to 1080p60"
+  "passthrough": "HDMI program and multiview outputs to 1080p60"
+  "capture_summary": "1080p60 USB 3.0 program output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Switched USB 3.0 program output"
+      "source_url": "https://bzbgear.com/product/bg-quadfusion-jr-4-channel-1080p-fhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Switched USB 3.0 program output"
+      "source_url": "https://bzbgear.com/product/bg-quadfusion-jr-4-channel-1080p-fhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "RTMP streaming via RJ45 LAN stated; Micro SDXC port for direct PGM recording; codec and rates not stated"
+  "encoded_host_output": "RTMP stream over RJ45 LAN and direct PGM recording to Micro SDXC; rates not stated"
+  "os_support": "USB capture output; host OS details not established"
+  "audio": "2-channel microphone inputs and line output; audio embedding and mixing"
+  "dimensions": "280 x 110 x 36 mm"
+"notes":
+  - "USB output carries the switched program; the Micro SDXC port records the program directly and the RJ45 LAN port carries network control and the RTMP stream."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-quadfusion-jr-4-channel-1080p-fhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+    "title": "BZBGEAR BG-QuadFusion-JR"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

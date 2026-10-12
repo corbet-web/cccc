@@ -1,0 +1,52 @@
+"id": "uray-uhcc-1u"
+"brand": "URayTech/URayCoder"
+"model": "UHCC-1U"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-91.html"
+"summary": "Discontinued UVC USB 3.0 HDMI capture dongle, up to 1200p60 raw YUY2 and RGB24."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 with about 300-350 MB/s throughput; USB 2.0 fallback at about 40 MB/s"
+  "hdmi_input": "HDMI video input up to 1920x1200p60 CVT-RB"
+  "passthrough": "No loop-out listed; USB output is host capture, not a loop"
+  "capture_summary": "UVC HDMI host capture up to 1920x1200p60 in YUY2 and RGB24"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Input up to 1920x1200p60 CVT-RB"
+      "source_url": "http://web.archive.org/web/20180716214147/http://www.szuray.com:80/h-pd-91.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Input up to 1920x1200p60 CVT-RB"
+      "source_url": "http://web.archive.org/web/20180716214147/http://www.szuray.com:80/h-pd-91.html"
+      "evidence_type": "manufacturer"
+  "uvc_uac": "UVC stated"
+  "os_support": "Windows 7, 8 and 8.1; Linux kernel 2.6.38 and above; OS X 10.8 and above; DirectShow, V4L2 and QuickTime frameworks stated"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Header states maximum 1080p60 while the capture rows state up to 1200p60 output."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20180716214147/http://www.szuray.com:80/h-pd-91.html"
+    "title": "URayTech UHCC-1U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

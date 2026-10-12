@@ -1,0 +1,31 @@
+"id": "rgblink-msp316h"
+"brand": "RGBlink"
+"model": "MSP 316H 621-0316-01-0"
+"category": "distribution"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-test-tools/msp-316h.html"
+"summary": "1-in-2-out HDMI 2.0 distributor to 4K60 with HDR support, EDID modes and balancer/clock/driver."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone distributor; DC 12 V/1.5 A; 2.2 W constant power"
+  "hdmi_input": "One HDMI input with signals to 2160p60 and 4096x2160p60; intelligent EDID recognition with standard and TV modes"
+  "passthrough": "Two HDMI outputs carrying the input to 2160p60 and 4096x2160p60"
+  "capture_summary": "Signal distribution only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; distribution with balancer, clock and driver features"
+  "audio": "LPCM 7.1-channel, Dolby TrueHD and DTS-HD audio supported"
+  "dimensions": "102 x 58 x 23 mm; 0.17 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-test-tools/msp-316h.html"
+    "title": "MSP 316H HDMI 2.0 distributor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR support describes distributed signals to 4K60 24-bit RGB/YUV 4:4:4, not HDR capture, so no HDR capture mode is recorded."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

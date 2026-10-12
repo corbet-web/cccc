@@ -1,0 +1,56 @@
+"id": "tbs-2804"
+"brand": "TBS"
+"model": "2804"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2804-4-channels-4k-60hz-hd-hdmi-video-encoder.html"
+"summary": "Four-input HDMI 2.0 streaming encoder; per-input H.265/H.264 encode to 4K60 or 1080p60 over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet with web GUI"
+  "hdmi_input": "4x HDMI 2.0 inputs; timings to 3840x2160p60"
+  "capture_summary": "Four-channel 4K60 or 1080p60 H.265/H.264 IP encode, 8-bit"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2804-4-channels-4k-60hz-hd-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2804-4-channels-4k-60hz-hd-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 1 to 70 Mbps, CBR/VBR"
+  "encoded_host_output": "H.265/H.264 over HTTP, HLS, RTSP, UDP unicast and multicast, SRT and RTMP"
+  "os_support": "Standalone operation with web GUI"
+  "audio": "HDMI embedded audio at 44.1/48 kHz"
+  "dimensions": "230 x 180 x 34 mm; 1.27 kg; under 30 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Input row states HDCP 2.2 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs2804-4-channels-4k-60hz-hd-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2804-4-channels-4k-60hz-hd-hdmi-video-encoder.html"
+    "title": "TBS2804 4-channel 4K 60Hz HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Both modes come from the page's explicit video-output list, not from combined maxima."
+"research_status": "documented"
+"research_group": "encoded_oem"

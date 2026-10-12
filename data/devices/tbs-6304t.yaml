@@ -1,0 +1,44 @@
+"id": "tbs-6304t"
+"brand": "TBS"
+"model": "6304T"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6304-t-4k-60fps-4-hdmi-input-encoding-pcie-card.html"
+"summary": "PCIe hardware-encoding card with four HDMI 2.0 inputs; independent per-input H.265/H.264 encode to 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x1; four H.264/H.265 transport streams, works like a DVB tuner card"
+  "hdmi_input": "4x HDMI 2.0 inputs; each to 3840x2160p60"
+  "capture_summary": "Four-channel 4K60 H.265/H.264 hardware encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MPEG-TS"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input; four independent encoded streams"
+      "source_url": "https://www.tbsdtv.com/products/tbs6304-t-4k-60fps-4-hdmi-input-encoding-pcie-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 1 to 70 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264/H.265 transport streams over PCIe for DVB software such as Tvheadend, DVBlast and Astra"
+  "os_support": "Windows XP through 10; Linux CentOS and Ubuntu with kernel 4.4.0 and above"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Input interface row states HDCP 2.2 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs6304-t-4k-60fps-4-hdmi-input-encoding-pcie-card.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6304-t-4k-60fps-4-hdmi-input-encoding-pcie-card.html"
+    "title": "TBS6304T 4K60 4-HDMI input encoding PCIe card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page title uses TBS6304-T while the spec table uses TBS6304T; treated as one product."
+"research_status": "documented"
+"research_group": "encoded_oem"

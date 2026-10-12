@@ -1,0 +1,35 @@
+"id": "yuan-sdi-hdmi-cross"
+"brand": "YUAN"
+"model": "SDI-HDMI Cross Converter"
+"category": "converter"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/187"
+"summary": "Bidirectional SDI/HDMI cross converter with simultaneous SDI-to-HDMI and HDMI-to-SDI conversion up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; 7.5-15 V DC input"
+  "hdmi_input": "1x HDMI input to 1080p60; converts to HDMI and SDI outputs at the same time"
+  "sdi_input": "1x multi-standard 3G/HD/SD-SDI input with amplified loop out; Level A and B listed"
+  "passthrough": "Converted HDMI output mirrors the SDI or HDMI input format; dual converted SDI outputs"
+  "capture_summary": "No capture; bidirectional 1080p60 conversion"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "SDI up to 8 channels 24-bit 48 kHz; HDMI up to 8 channels 24-bit 192 kHz in, 48 kHz out"
+  "dimensions": "153x70.6x26 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/187"
+    "title": "YUAN SDI-HDMI Cross Converter specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "The listed conversion rates describe converter throughput, not capture modes."
+  - "A genlock sibling variant (product/186) is not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

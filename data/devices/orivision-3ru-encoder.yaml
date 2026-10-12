@@ -1,0 +1,71 @@
+"id": "orivision-3ru-encoder"
+"brand": "Orivision"
+"model": "3RU Video Encoder (1-16 channels)"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/h265-1-16-channels-hdmi-sdi-vga-cvbs-video-encoder-3ru"
+"origin": "China, Nantong"
+"summary": "3RU rack chassis mixing up to 16 HDMI/SDI/VGA encoder modules with redundant power; modules encode to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "vga"
+  "host_interface": "Rackmount chassis with redundant power; 1000M RJ45 Ethernet with web management"
+  "hdmi_input": "Up to 16 HDMI inputs with audio and loop, depending on fitted modules"
+  "sdi_input": "Up to 16 SDI inputs with audio and loop, depending on fitted modules"
+  "passthrough": "Per-channel HDMI or SDI loop outputs on encoder modules"
+  "capture_summary": "H.265/H.264/MJPEG to 1080p60 per fitted module"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Fitted HDMI encoder module; resolution stated up to 1080p60"
+      "source_url": "https://www.orivisiontech.com/products/h265-1-16-channels-hdmi-sdi-vga-cvbs-video-encoder-3ru"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Fitted SDI encoder module; resolution stated up to 1080p60"
+      "source_url": "https://www.orivisiontech.com/products/h265-1-16-channels-hdmi-sdi-vga-cvbs-video-encoder-3ru"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "Fitted VGA encoder module; resolution stated up to 1080p60"
+      "source_url": "https://www.orivisiontech.com/products/h265-1-16-channels-hdmi-sdi-vga-cvbs-video-encoder-3ru"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/AVC and MJPEG on encoder modules"
+  "encoded_host_output": "Up to 16 LAN port outputs depending on fitted modules"
+  "streaming_protocols": "HTTP, SRT, RTMP/RTMPS, HLS, TS over UDP/RTP, RTSP"
+  "audio": "3.5 mm analog audio per module; AAC-LC/EAAC/MP2/AC3"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "3U rackmount with dual redundant power; 7x24 h operation claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/h265-1-16-channels-hdmi-sdi-vga-cvbs-video-encoder-3ru"
+    "title": "1-16 Channels Video Encoder 3RU"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states up to 16 HDMI/SDI/VGA modules to 1080p60, redundant power; only the module header names a CVBS variant."
+"notes":
+  - "Only the module header names an HDMI-plus-CVBS variant while its input cell lists HDMI and VGA with audio and no CVBS, so no analog input or mode is recorded."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

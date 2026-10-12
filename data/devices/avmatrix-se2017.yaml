@@ -1,0 +1,68 @@
+"id": "avmatrix-se2017"
+"brand": "AVMATRIX"
+"model": "SE2017"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/se2017/"
+"summary": "Standalone SDI/HDMI streaming encoder with USB/SD recording and USB-C capture; main-stream IP encode to 1080p60 at up to 32 Mbps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone; 100/1000 Mbps Ethernet with PoE; web configuration with remote upgrade; 12 V DC"
+  "hdmi_input": "1x HDMI input; listed input timings 1080p to 60 fps, 1080i, 720p, 576p/i and 480p/i"
+  "sdi_input": "1x 3G-SDI input; listed input timings 1080p to 60 fps, 1080i, 720p and SD timings"
+  "passthrough": "HDMI and SDI loop out of the respective input signals"
+  "capture_summary": "Main-stream IP encode to 1920x1080p60 at 2 to 32 Mbps plus sub stream; USB/SD recording and USB-C capture to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Main-stream encode range 720x480 to 1920x1080 at 24/25/30/50/60p per seller table; one input active at a time; encode codec not stated in consulted sources."
+      "source_url": "https://www.bhphotovideo.com/c/product/1809597-REG/avmatrix_se2017_sdi_hdmi_encoder.html"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "sdi"
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Main-stream encode range 720x480 to 1920x1080 at 24/25/30/50/60p per seller table; one input active at a time; encode codec not stated in consulted sources."
+      "source_url": "https://www.bhphotovideo.com/c/product/1809597-REG/avmatrix_se2017_sdi_hdmi_encoder.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "Dual-stream IP encoding; video bitrate 2 to 32 Mbps; AAC audio at 64/128/256/320 kbps"
+  "encoded_host_output": "RTSP, RTMP, RTP, SRT, UDP and HTTP-FLV; unicast and multicast; USB-C webcam output to 1080p60"
+  "standalone_recording": "USB disk and SD card recording in MP4/TS to 1080p60; file segments 1/5/10/20/30/60/90/120 min; FAT32/exFAT/NTFS"
+  "audio": "3.5 mm line input; AAC IP audio at 64 to 320 kbps"
+  "os_support": "Standalone device; web configuration; USB-C capture works driver-free with common desktop OSs per vendor material"
+  "dimensions": "104 x 125.5 x 24.5 mm; net weight 550 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/se2017/"
+    "title": "AVMATRIX SE2017 SDI/HDMI Encoder and Recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.syntex.cz/media/document/32118/se2017-dm.pdf"
+    "title": "AVMATRIX SE2017 datasheet (dealer-hosted vendor material)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1809597-REG/avmatrix_se2017_sdi_hdmi_encoder.html"
+    "title": "B&H AVMATRIX SE2017 specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Primarily an encoder with recording as a secondary function, so category ip_encoder with recording described in specs."
+  - "Vendor datasheet via dealer lists simultaneous streaming to up to 6 platforms using main and sub streams; not verified independently."
+  - "USB-C capture output format/codec not stated in consulted sources, so no USB capture mode is recorded."
+  - "HDR support not specified by the manufacturer; HDR encode stays unknown."
+"research_status": "documented"
+"research_group": "professional_capture"

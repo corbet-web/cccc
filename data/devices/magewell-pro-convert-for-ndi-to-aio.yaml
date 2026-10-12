@@ -1,0 +1,37 @@
+"id": "magewell-pro-convert-for-ndi-to-aio"
+"brand": "Magewell"
+"model": "Pro Convert for NDI to AIO"
+"category": "ip_decoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-aio"
+"summary": "Standalone IP decoder with simultaneous HDMI and SDI outputs; decodes up to 2Kp60 streams to 1080p60 baseband."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Gigabit Ethernet with PoE; standalone, browser-based control"
+  "hdmi_output": "HDMI 1.4 output; max 1920x1080p60 within 2K; output format follows the monitor EDID"
+  "sdi_output": "SD/HD/3G-SDI BNC output; max 1920x1080p60; 3G signals transmitted to 130 m"
+  "decode_summary": "Decodes up to 2Kp60 streams of NDI High Bandwidth, NDI HX/HX2/HX3, RTSP, HTTP, HLS, RTMP and MPEG-TS over UDP/SRT/RTP with simultaneous HDMI and SDI output; H.264/H.265"
+  "capture_modes": []
+  "passthrough": "No loop-through output documented"
+  "onboard_decoding": "SpeedHQ/H.264/H.265 video decoding, NDI 6.3"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "audio": "8-channel audio output at 48 kHz"
+  "dimensions": "100.9 x 60.2 x 23.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-aio"
+    "title": "Pro Convert for NDI to AIO specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/pro-convert-decoder"
+    "title": "Pro Convert decoder list with SKUs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 642100000 from the vendor decoder list."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

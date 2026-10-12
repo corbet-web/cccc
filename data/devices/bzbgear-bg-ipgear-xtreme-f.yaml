@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-ipgear-xtreme-f"
+"brand": "BZBGEAR"
+"model": "BG-IPGEAR-XTREME-F"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-ipgear-xtreme-f-hdmi-2-1-over-fiber-extender-with-bi-directional-ir-rs-232-1g-ethernet-usb-3-1-kvm-support/"
+"origin": "US brand; manufacturing country not established"
+"summary": "8K60/4K144 HDMI 2.1 fiber extender to 10 km single-mode with USB KVM, Ethernet and eARC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit with fiber modules; single-mode fiber to 10 km at 48 Gbps FRL; USB KVM and 1G Ethernet pass-through"
+  "hdmi_input": "HDMI 2.1 input to 8K60 4:4:4 DSC, 4K144 4:4:4 and uncompressed 4K60 4:4:4 with VRR and ALLM; USB-C alt-mode DP sources also listed"
+  "passthrough": "Fiber receiver HDMI output; zero-frame latency stated"
+  "capture_summary": "No capture; 8K fiber extension appliance"
+  "capture_modes": []
+  "audio": "eARC/ARC with Dolby Atmos and DTS:X; transparent EDID and HDCP handling with CEC pass-through stated"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.1 and HDCP 2.3 compatibility listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-ipgear-xtreme-f-hdmi-2-1-over-fiber-extender-with-bi-directional-ir-rs-232-1g-ethernet-usb-3-1-kvm-support/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-ipgear-xtreme-f-hdmi-2-1-over-fiber-extender-with-bi-directional-ir-rs-232-1g-ethernet-usb-3-1-kvm-support/"
+    "title": "BZBGEAR BG-IPGEAR-XTREME-F"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

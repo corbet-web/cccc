@@ -1,0 +1,52 @@
+"id": "macrosilicon-ms2108"
+"brand": "MacroSilicon"
+"model": "MS2108 parallel digital video capture chip"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=74"
+"origin": "China, Hefei"
+"summary": "USB 2.0 capture chip for parallel digital video inputs with YUV and MJPEG output up to 1080p30."
+"specs":
+  "host_interface": "USB 2.0 Device with USB 1.1 compatibility; UVC video and UAC audio"
+  "parallel_input": "8-bit and 16-bit YUV digital video in BT.601, BT.709, BT.656 and BT.1120 formats; maximum input 1080p60"
+  "capture_summary": "1080p30 maximum USB output in YUV and MJPEG modes"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows XP/7/8/10, Android 5.0 or higher, macOS"
+  "audio": "Digital audio I2S input; USB audio 96 kHz mono output"
+  "dimensions": "QFN-48, 7 mm x 7 mm"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUV"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Chip vendor maximum USB output from up to 1080p60 parallel digital input"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=74"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Chip vendor maximum USB output from up to 1080p60 parallel digital input"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=74"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The input is a parallel digital video bus, which has no matching value in the input_interfaces list, so that field is omitted and the input is described in specs text."
+"research_status": "documented"
+"sources":
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=74"
+    "title": "MacroSilicon MS2108 chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2108"
+    "statement": "MS2108 USB 2.0 parallel digital video and audio capture chip"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=74"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,100 @@
+"id": "gomax-cv-35cak"
+"brand": "GoMax"
+"model": "CV-35CAK"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1049"
+"origin": "Taiwan"
+"summary": "12G-SDI to HDMI 2.0 converter with 10 Gbps USB-C 4K60 capture and audio extractor."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.2 Gen 2 Type-C (10 Gbps) video capture output; UVC 1.0/1.1/1.5 stated"
+  "sdi_input": "12G/6G/3G/HD-SDI input with auto switching; up to 2160p60"
+  "conversion": "SDI to HDMI 2.0 conversion up to 4K60 with low-jitter SDI local loop-out"
+  "passthrough": "SDI local loop-out stated"
+  "capture_summary": "4K60 RGB/YUY2/NV12/I420/MJPEG; 1080p120 with unstated format"
+  "onboard_encoding": "Software compression stated; USB format matrix as recorded in modes; 4:2:2 video sampling stated"
+  "latency": "4 frames at 4K60 vendor claim"
+  "os_support": "Windows 7, 8, 10 and 11, Mac and Linux"
+  "audio": "SDI embedded audio; HDMI/SDI output up to 7.1 channels; analog stereo output"
+  "dimensions": "175 g; metal wall-mountable housing"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "USB 3.2 Gen 2 matrix (RGB/YUY2/NV12/I420/MJPEG) captures up to 4K60"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1049"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "sdi"
+      "conditions": "USB 3.2 Gen 2 matrix captures up to 4K60"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1049"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "input": "sdi"
+      "conditions": "USB 3.2 Gen 2 matrix captures up to 4K60"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1049"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "input": "sdi"
+      "conditions": "USB 3.2 Gen 2 matrix captures up to 4K60"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1049"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "USB 3.2 Gen 2 matrix captures up to 4K60"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1049"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "USB-C video support up to 1080p120; pixel format not isolated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1049"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1049"
+    "title": "GoMax CV-35CAK SDI to HDMI converter with USB-C capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Conversion output reaches 2160p60 over HDMI while the USB-C path independently supports up to 4K60 capture."
+  - "SDI cable reach and SMPTE rate tables are on the vendor page and not fully transcribed here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

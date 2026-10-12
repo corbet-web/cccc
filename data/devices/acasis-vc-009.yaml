@@ -6,25 +6,38 @@
 "manufacturer_url": "https://www.acasis.com/products/vc009pro"
 "summary": "Manufacturer claims; hands-on verification pending."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB-C"
-  "hdmi_input": "4K60"
-  "passthrough": "4K60 HDR/VRR"
-  "capture_summary": "4K60 marketed; page shared with009Air and009 variants"
+  "hdmi_input": "Single HDMI input with HDMI loop-out"
+  "passthrough": "4K60 pass-through stated with 35-50 ms latency; pass-through is not capture"
+  "capture_summary": "4K60 capture claimed in body text; page header claims 4K30 capture instead"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "unspecified"
       "codec": null
+      "bit_depth": null
+      "hdr": null
       "source_url": "https://www.acasis.com/products/vc009pro"
       "evidence_type": "manufacturer"
-  "hdr_capture": "Scope unconfirmed"
-  "hdr_passthrough": "HDR,12bit advertised"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/vc009pro"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "HDR with 12-bit colour claimed without a per-mode mapping; scope unconfirmed"
+  "hdr_passthrough": "HDR, 12-bit advertised"
   "vrr": "Yes"
   "onboard_encoding": "H.264/H.265 not documented"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer requires disabling consoleHDCP"
+  - "statement": "Manufacturer requires disabling console HDCP"
     "scope": "capture"
     "source_url": "https://www.acasis.com/products/vc009pro"
     "evidence_type": "manufacturer"
@@ -46,8 +59,10 @@
   - "url": "https://www.acasis.com/products/vc009pro"
     "title": "ACASIS VC-009"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "notes":
-  - "Shared three-variant page also includes009Air with4K30capture; verify exact SKU modes."
+  - "Product page re-opened 2026-10-11; it covers VC-009Air, VC-009 and VC-009Pro variants."
+  - "Page header claims 4K30 capture while body text claims 4K60 capture; both modes recorded, conflict unresolved."
+  - "Shared three-variant page also includes 009Air with 4K30 capture; verify exact SKU modes."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

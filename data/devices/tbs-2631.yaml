@@ -1,0 +1,40 @@
+"id": "tbs-2631"
+"brand": "TBS"
+"model": "2631"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2631-8-channel-hd-live-stream-iptv-encoder.html"
+"summary": "Discontinued eight-input HDMI live-stream encoder; real-time HD encode to 720p60 over RTMP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1U appliance; RJ45 100/1000M output"
+  "hdmi_input": "8x HDMI inputs; HD format 1280x720p50/60"
+  "capture_summary": "Eight-channel 720p60 IP encode; video codec not stated"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20170705225105/https://www.tbsdtv.com/products/tbs2631-8-channel-hd-live-stream-iptv-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time hardware encoding; codec not stated"
+  "encoded_host_output": "RTMP streams to IPTV streaming media servers"
+  "os_support": "Windows 7 stated"
+  "dimensions": "1U chassis; 4 kg; under 70 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170705225105/https://www.tbsdtv.com/products/tbs2631-8-channel-hd-live-stream-iptv-encoder.html"
+    "title": "Archived TBS2631 8-channel HD live stream IPTV encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2017 archived vendor page."
+  - "Video codec is never stated, so codec stays null; au and SE successors are recorded separately."
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,29 @@
+"id": "samzhe-kvm-82"
+"brand": "SAMZHE"
+"model": "KVM-82"
+"category": "distribution"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://www.samzhe.com/"
+"summary": "Two-computer HDMI 2.1 KVM switch with up to 8K60 output and 4K144 VRR switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Two-host HDMI 2.1 KVM switching with keyboard, mouse and USB peripheral sharing; hotkey switching"
+  "passthrough": "Output up to 8K@60Hz; 4K@144Hz with VRR stated; uncompressed stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "os_support": "Windows, Mac and Linux hosts listed; driver-free"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.samzhe.com/page175?article_id=618"
+    "title": "SAMZHE KVM-82 switcher feature article"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 山泽; the article names the model KVM-82 explicitly."
+  - "KVM switching covers HDMI video plus USB keyboard, mouse and USB hub devices; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

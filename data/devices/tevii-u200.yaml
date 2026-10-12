@@ -1,0 +1,60 @@
+"id": "tevii-u200"
+"brand": "Tevii"
+"model": "U200"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/u200.html"
+"summary": "Pocket HDMI and USB-C recorder with 1080p60 H.264 recording to TF card."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone recorder to TF card; instant playback on Android phone"
+  "hdmi_input": "HDMI 2.0 input and output at 4K60"
+  "transmitter_input": "USB-C DP-Alt video input for phones, tablets and PCs, including iPhone 15 and Android phones"
+  "passthrough": "HDMI 2.0 4K60 pass-through"
+  "capture_summary": "1080p60 H.264 recording from HDMI and USB-C DP-Alt sources"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Hardware recording at up to 16 Mbps"
+      "source_url": "https://www.tevii.com/u200.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "USB-C DP-Alt video source such as a phone, tablet or PC; hardware recording at up to 16 Mbps"
+      "source_url": "https://www.tevii.com/u200.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware recording at up to 16 Mbps with 1080p60 maximum"
+  "standalone_recording": "TF card up to 512 GB; files stored in 16 GB or unlimited chunks"
+  "os_support": "Standalone operation; no computer capture path stated"
+  "audio": "3.5 mm TRRS audio and microphone input for audio overlap; 48 kHz PCM sampling"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 pass-through compliance with HDCP 2.2; protected capture not established."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/u200.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/u200.html"
+    "title": "Tevii U200 USB-C Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The USB-C port can reverse-charge the video source with a power adapter up to 20 W."
+"research_status": "documented"
+"research_group": "encoded_oem"

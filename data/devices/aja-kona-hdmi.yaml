@@ -1,0 +1,65 @@
+"id": "aja-kona-hdmi"
+"brand": "AJA Video Systems"
+"model": "KONA HDMI"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-hdmi"
+"origin": "United States"
+"summary": "Quad-HDMI PCIe ingest card: dual 4K60 on HDMI 2.0 ports or quad 2K/HD60; HDR metadata capture via Control Room."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x8"
+  "hdmi_input": "4x full-size HDMI inputs; ports 1-2 HDMI 2.0 up to 4K60 4:2:2 10-bit; ports 3-4 HDMI 1.4b up to 2K/HD60"
+  "passthrough": "No loop output on card; monitoring depends on host software, not established as a loop mode"
+  "capture_summary": "Simultaneous dual 4K/UHD60 or quad/triple/dual/single 2K/HD/SD60; mixed 1x 4K plus 2x HD; single-channel via Control Room"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Ports 1-2 (HDMI 2.0); 4K60 4:2:2 10-bit per spec; HDR support app-dependent"
+      "source_url": "https://www.aja.com/products/kona-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Ports 1-2 (HDMI 2.0); 4K60 4:2:2 10-bit per spec; HDR support app-dependent"
+      "source_url": "https://www.aja.com/products/kona-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Any port; multi-channel use needs multi-channel capture software"
+      "source_url": "https://www.aja.com/products/kona-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "hdr_capture": "HDR10 Infoframe plus HLG input; PQ, HLG, HDR10 and Dolby Vision support; HDR metadata capture from game consoles via Control Room; app-dependent"
+  "audio": "8-channel embedded audio per HDMI input, 16/24-bit 48 kHz; up to 32 channels quad"
+  "os_support": "macOS, Windows, Linux Ubuntu/Rocky; v18 Apple-silicon-only (macOS 14+), Intel macOS uses v17.6; SDK and V4L2"
+  "dimensions": "0.75 x 6.5 x 5.0 in (19.05 x 165.1 x 127.0 mm); 0.3 lb (0.2 kg)"
+"notes":
+  - "HDR metadata capture is stated for console-type sources through Control Room; support is app-dependent with no per-mode HDR statement, so modes keep hdr null."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-hdmi"
+    "title": "KONA HDMI product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-hdmi/spec-sheet.pdf"
+    "title": "KONA HDMI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

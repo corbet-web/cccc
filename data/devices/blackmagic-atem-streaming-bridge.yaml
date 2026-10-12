@@ -1,0 +1,33 @@
+"id": "blackmagic-atem-streaming-bridge"
+"brand": "Blackmagic Design"
+"model": "ATEM Streaming Bridge"
+"category": "ip_decoder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemmini"
+"summary": "Standalone H.264 stream decoder that converts streams from ATEM Mini Pro, ATEM SDI and Web Presenter sources back to SDI and HDMI video."
+"specs":
+  "host_interface": "10/100/1000 Ethernet stream input; standalone appliance with setup utility over USB"
+  "capture_modes": []
+  "os_support": "Standalone operation; setup utility on Mac and Windows over USB"
+  "audio": "2 channel embedded audio in the SDI and HDMI outputs"
+  "video_output": "2 x 3G-SDI plus HDMI type A; decodes H.264 streams to SDI and HDMI video"
+  "stream_input": "RTMP from Web Presenter, ATEM Mini and ATEM SDI sources; SRT from Web Presenter"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemmini/techspecs"
+    "title": "ATEM Mini technical specifications (ATEM Streaming Bridge section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemsdi"
+    "title": "ATEM SDI remote-studio link via ATEM Streaming Bridge"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "The same Streaming Bridge section also appears under the ATEM SDI tech specs; both pages were opened and either supports the record."
+"research_status": "documented"
+"research_group": "professional_capture"

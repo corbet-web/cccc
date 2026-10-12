@@ -1,0 +1,35 @@
+"id": "rgblink-ask-plus-p2p"
+"brand": "RGBlink"
+"model": "ASK plus p2p 450-3002-01-1"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=259"
+"summary": "Discontinued 4K60 wireless HDMI extender set with point-to-point channels, USB KVM and 150 m range."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX set; USB-C power at 5 V/2 A; TX 7 W, RX 5 W; USB KVM and touch-panel back control"
+  "hdmi_input": "One HDMI 2.0 input on TX plus HDMI output with 4K60, 4K30, 4K24, 1080p, 720p and 480p timings"
+  "passthrough": "One HDMI output on RX; 802.11b/g/n/ac 2.4/5 GHz 2T2R MIMO with about 100 ms latency"
+  "capture_summary": "Wireless extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding stated; point-to-point channels with auto selection and AES high-security protection"
+  "audio": "Stereo 44.1 kHz audio"
+  "dimensions": "154 x 77.5 x 21 mm; 330 g per unit"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec states HDMI 2.0 with HDCP 1.4/2.2; capture behavior for protected inputs is not stated."
+    "scope": "passthrough"
+    "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202311300219264570.pdf"
+    "evidence_type": "manufacturer"
+    "status": "claimed_supported"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202311300219264570.pdf"
+    "title": "Archived RGBlink ASK plus p2p Specification V1.2 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmission about 150 m in clear line of sight for one receiver; up to 20 TX and 20 RX can work simultaneously without interference per the intro."
+"research_status": "documented"
+"research_group": "professional_capture"

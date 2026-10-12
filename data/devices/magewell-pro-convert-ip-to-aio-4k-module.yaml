@@ -1,0 +1,33 @@
+"id": "magewell-pro-convert-ip-to-aio-4k-module"
+"brand": "Magewell"
+"model": "Pro Convert IP to AIO 4K Module"
+"category": "ip_decoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-ip-to-aio-4k-module"
+"summary": "Modator rack multi-view IP decoder with simultaneous HDMI and 12G-SDI outputs to 4096x2160p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Modator slot interface; hot-swappable module for the Modator 2U chassis"
+  "hdmi_output": "HDMI 2.0 output; max 4096x2160p60 4:4:4 8-bit or 4:2:2 12-bit; HDR PQ/HLG; BT.601/BT.709/BT.2020"
+  "sdi_output": "SD/HD/3G/6G/12G-SDI output; max 4096x2160p60 4:2:2 10-bit; HDR PQ/HLG via ANC metadata; 12G signals to 55 m, 6G to 75 m, 3G to 130 m"
+  "decode_summary": "Single view to 4096x2160p60, picture-in-picture of 2 channels or quad view of 4 channels to 1920x1080p60; single view NDI High Bandwidth, NDI HX2/HX3 and MPEG-TS over RTP/UDP/SRT/RIST, RTMP, RTSP, HLS, HTTP, ZIXI with H.264, H.265, SpeedHQ and MPEG2"
+  "capture_modes": []
+  "passthrough": "No loop-through output documented"
+  "onboard_decoding": "H.264, H.265, SpeedHQ and MPEG2 video decoding, NDI 6.3"
+  "os_support": "Chassis-managed module; control through web UI and Control Hub"
+  "audio": "HDMI audio output at 48/96 kHz 8-channel; SDI audio output at 48 kHz 8-channel"
+  "dimensions": "184.4 x 30.0 x 81.5 mm; about 300 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-ip-to-aio-4k-module"
+    "title": "Pro Convert IP to AIO 4K Module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Quad view supports NDI HX2/HX3 but not NDI High Bandwidth; picture-in-picture allows at most one NDI High Bandwidth or MPEG2 signal."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

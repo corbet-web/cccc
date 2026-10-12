@@ -1,0 +1,28 @@
+"id": "bzbgear-bg-da-1x8c50m"
+"brand": "BZBGEAR"
+"model": "BG-DA-1X8C50M"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-da-1x8c50m-hdmi-splitter-1x8-over-cat5e-cat6-50m/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Discontinued 1x8 1080p HDMI splitter and extender kit over Cat5e/6 to 50 m with receivers."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Splitter TX plus 8 RX; Cat5e/6 to 50 m; power over cable"
+  "hdmi_input": "HDMI input to 1080p60 24-bit"
+  "passthrough": "8 remote RJ45 outputs with included receivers"
+  "capture_summary": "No capture; 1080p splitting and extension appliance"
+  "capture_modes": []
+  "audio": "LPCM 7.1, Dolby TrueHD and DTS-HD Master listed"
+"notes":
+  - "Product page is live but the unit is listed under discontinued products."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-da-1x8c50m-hdmi-splitter-1x8-over-cat5e-cat6-50m/"
+    "title": "BZBGEAR BG-DA-1X8C50M"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

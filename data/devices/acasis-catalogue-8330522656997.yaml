@@ -6,13 +6,24 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream"
 "summary": "Acasis 4K 30Hz HDMI HD Input/Loopout Video Capture Card 1080P 60FPS"
 "specs":
-  "host_interface": "Not yet extracted"
-  "hdmi_input": "Not yet separately verified"
-  "passthrough": "Not yet separately verified"
-  "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction"
-  "capture_modes": []
-  "onboard_encoding": "Not yet extracted"
-  "encoded_host_output": "Not yet extracted"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB with Type-C port stated; driver-free plug and play"
+  "hdmi_input": "Single HDMI input with HDMI loop-out"
+  "passthrough": "HDMI loop-out at up to 4K30 stated; loop-out is not capture"
+  "capture_summary": "1080p60 capture stated; YUY2 uncompressed format stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 output not documented"
+  "encoded_host_output": "YUY2 uncompressed stated"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -32,8 +43,8 @@
   - "url": "https://www.acasis.com/products/acasis-hdmi-hd-video-capture-card-4k-30p-in-out-1080p-60fps-for-game-video-live-stream"
     "title": "Acasis 4K 30Hz HDMI HD Input/Loopout Video Capture Card 1080P 60FPS"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+    "checked_at": "2026-10-11"
+    "notes": "Product page opened 2026-10-11; capture, format and loop-out details extracted."
   - "url": "https://www.acasis.com/products.json?limit=250"
     "title": "ACASIS live retail catalogue"
     "kind": "manufacturer"
@@ -45,6 +56,8 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-"research_status": "unverified_lead"
+  - "Product page reviewed 2026-10-11; 4K applies to input/loop-out, 1080p60 YUY2 to USB capture."
+  - "Host OS versions not established from the fetched page text."
+  - "Related model acasis-catalogue-8761617088741 (VC-003Pro) is the Switch dock edition; kept as a separate record."
+"research_status": "partial"
 "research_group": "Chinese consumer brands"

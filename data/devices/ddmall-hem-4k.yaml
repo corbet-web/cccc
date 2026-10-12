@@ -1,0 +1,46 @@
+"id": "ddmall-hem-4k"
+"brand": "DDMALL"
+"model": "HEM-4K"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/hem-4k-compact-uvc-hdmi-encoder-for-4k-live-streaming"
+"summary": "OEM HDMI encoder module; 2160p30 HDMI or UVC input per overview, 2160p30 H.265/H.264 output with SD and NAS recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone module; wired Ethernet; USB-C powered; web UI control; RS232 and GPS interfaces reserved"
+  "hdmi_input": "HDMI 2.0; parameters table lists input to 3840x2160p60, 1080p60 and 720p, while the overview caps HDMI input at 2160p30"
+  "capture_summary": "Primary stream to 2160p30 plus 1080p30 secondary at up to 64 Mbps; H.265 and H.264"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/hem-4k-compact-uvc-hdmi-encoder-for-4k-live-streaming"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 and H.264; 32 Kbps to 64 Mbps"
+  "encoded_host_output": "SRT, HLS, RTMP, RTMPS, RTSP, ONVIF, RTP, TCP, UDP, RTSP-to-SRT; multicast and unicast; 4 simultaneous streams; recording to SD card and NAS"
+  "os_support": "Standalone operation; web UI control"
+  "audio": "HDMI embedded audio; analog audio input interface reserved; AAC encoding at 32 to 256 Kbps"
+  "dimensions": "85 x 63 x 23 mm; 101 g"
+  "power": "USB-C powered 5V/1A; 4 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/hem-4k-compact-uvc-hdmi-encoder-for-4k-live-streaming"
+    "title": "DDMALL HEM-4K encoder module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold as an OEM module with removable acrylic casing and an I/O board design guide; usable as an independent encoder."
+  - "The USB-C port also accepts a UVC camera input to 2160p30 with switching between HDMI and UVC; UVC is described here, not as a separate input interface."
+  - "The overview caps HDMI input at 2160p30 while the parameters table lists 3840x2160p60 input; the 2160p30 encode ceiling is unaffected and both statements are preserved here."
+  - "An older vendor page for this product used a shorter product handle."
+  - "The overview lists RTP, TCP, multicast and unicast among the streaming options while the parameters table lists ONVIF instead of RTP and TCP; both statements are preserved here."
+"research_status": "documented"
+"research_group": "encoded_oem"

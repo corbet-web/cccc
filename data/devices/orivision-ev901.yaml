@@ -1,0 +1,46 @@
+"id": "orivision-ev901"
+"brand": "Orivision"
+"model": "ZY-EV901"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/ev901-h265-1080p-60-vga-video-encode-with-loop-out"
+"origin": "China, Nantong"
+"summary": "Single-channel H.265/H.264 VGA encoder with VGA loop-out; encodes 1080p60 with 4 simultaneous streams."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone appliance; 1000M Ethernet with web panel"
+  "vga_input": "1x VGA input; maximum input and output resolution 1920x1080 at 60 Hz"
+  "passthrough": "1x VGA loop-out"
+  "capture_summary": "H.265/H.264/MJPEG to 1080p60 over IP; streams 1-2 to 1080p60, streams 3-4 to 576p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "VGA input; streams 1 and 2 encode to 1080p60; up to 12 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/ev901-h265-1080p-60-vga-video-encode-with-loop-out"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/MJPEG; 16 kbps to 12 Mbps; CBR/VBR"
+  "encoded_host_output": "Up to 4 simultaneous streams"
+  "streaming_protocols": "HTTP, RTSP, RTMP/RTMPS, SRT, HLS, FLV; multicast UDP/RTP"
+  "audio": "External audio input plus audio output; AAC/EAAC/MP2/AC3 variants at 64 to 384 kbps"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "163 x 111 x 32 mm; 0.35 kg; 5 W on DC 12 V / 1 A"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ev901-h265-1080p-60-vga-video-encode-with-loop-out"
+    "title": "H265 1080P60 VGA Video Encoder With VGA Loop Out (ZY-EV901)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec table covers ZY-EV901 (1080p60, 4 streams) next to ZY-EV1201 (1080p30, 2 streams)."
+"notes":
+  - "The same spec table describes the sibling ZY-EV1201 at 1080p30; it is recorded as a separate product, not merged here."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

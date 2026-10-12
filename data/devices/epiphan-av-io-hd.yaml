@@ -1,0 +1,108 @@
+"id": "epiphan-av-io-hd"
+"brand": "Epiphan Video"
+"model": "AV.io HD"
+"category": "usb_capture"
+"origin": "Malaysia"
+"manufacturer_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+"summary": "UVC grabber for HDMI/DVI/VGA sources up to 1920x1200 at up to 60 fps in YUV 4:2:2."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+  "host_interface": "USB 3.0, USB 2.0"
+  "hdmi_input": "HDMI including audio; DVI and VGA via integrated DVI-I connector"
+  "capture_summary": "Up to 1920x1200 output at up to 60 fps in YUV 4:2:2"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "source_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "source_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "source_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "source_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "YUV 4:2:2 output to host over USB"
+  "os_support": "Windows 7, Windows 8.1, Windows 10; Mac OS X 10.10 and up; Linux distribution with kernel 3.5.0 or higher"
+  "uvc_uac": "UVC and UAC device"
+  "audio": "HDMI PCM input 16-bit and 24-bit at 32 kHz, 44.1 kHz and 48 kHz; 16-bit 48 kHz stereo output"
+  "latency": "Near zero claimed; third-party applications may add delay"
+  "dimensions": "90 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the device cannot capture from video sources protected by HDCP."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+"sources":
+  - "url": "https://www.epiphan.com/products/avio-hd/tech-specs"
+    "title": "AV.io HD tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Spec table lists each output resolution at 15 to 60 fps; recorded modes use the 60 fps end of that stated range."
+  - "Output table applies to any input on the shared DVI-I connector, so each mode is repeated per video input."
+  - "Absent from the current vendor capture-card lineup, which lists only AV.io HD+ and AV.io SDI+."
+"research_status": "documented"
+"research_group": "professional_capture"

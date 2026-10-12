@@ -1,15 +1,17 @@
 "id": "zowietek-zowiebox"
 "brand": "Zowietek"
-"model": "ZowieBox New Gen 30621-XYZ"
+"model": "ZowieBox 30621-102 / 30621-104"
 "category": "ip_encoder"
 "origin": "Shanghai, China"
 "manufacturer_url": "https://enterprise.zowietek.com/product/4k-video-streaming-encoder-decoder/"
 "summary": "30fps at 4K onboard H26x; distinguish IP from USB"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "Gigabit Ethernet"
-  "hdmi_input": "HDMI 2.0up to4K60"
+  "hdmi_input": "HDMI up to 4K60 input; 4K30 and below encoded, higher inputs downscaled"
   "passthrough": "4K60/1080p120 loop; those inputs capture 1080p60"
-  "capture_summary": "4K30 H.264/H.265 over IP"
+  "capture_summary": "4K30 and 1080p60 H.264/H.265 over IP"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -18,8 +20,31 @@
       "codec": "H.264/H.265"
       "bit_depth": null
       "hdr": null
+      "input": "hdmi"
       "os": null
       "source_url": "https://enterprise.zowietek.com/product/4k-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/4k-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/4k-video-streaming-encoder-decoder/"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265 max 50 Mbps"
   "encoded_host_output": "H26x IP; USB output not established"
@@ -32,7 +57,7 @@
   "uvc_uac": "unknown"
   "edid_controls": "unknown"
   "latency": "unknown"
-  "dimensions": "unknown"
+  "dimensions": "123 x 68 x 22 mm; 166 g"
 "chipset_claims": []
 "hdcp_claims":
   - "statement": "B&HHDCPsupport Yes; scopeundefined; not protectedcaptureproof"
@@ -83,7 +108,13 @@
     "kind": "seller"
     "checked_at": "2026-10-10"
     "notes": ""
+  - "url": "https://zowietek.com/product/4k-video-streaming-encoder-decoder/"
+    "title": "ZowieBox 4K HDMI NDI spec tab: 4K30 main stream, 1080p60/720p60, SKUs 30621-102/104"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Same vendor spec content as the enterprise page; adds explicit SKU split."
 "notes":
   - "4K30 encoding requires input within 4K30. 4K60/1080p120 input is downscaled to 1080p60. The 30621 family varies in NDI license, color and hardware revision."
+  - "Re-verified 2026-10-11: 30621-102 is the NDI version, 30621-104 without NDI. Added explicit 1080p60 and 720p60 encode modes; dimensions completed from the vendor spec tab."
 "research_status": "documented"
 "research_group": "encoded_oem"

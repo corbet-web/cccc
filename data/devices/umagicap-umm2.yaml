@@ -1,0 +1,54 @@
+"id": "umagicap-umm2"
+"brand": "UMAGICAP"
+"model": "UMM2"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/umm2"
+"summary": "Pocket recorder with HDMI and USB-C DP Alt Mode inputs; records 1080p60 H.264 to TF card."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "USB-C for power and TF card readout; storage on TF card"
+  "hdmi_input": "HDMI in up to 4K60; recording tops out at 1080p60"
+  "displayport_input": "USB Type-C input carrying DP Alt Mode video from phones and computers"
+  "passthrough": "HDMI OUT 1080p60"
+  "capture_summary": "Records 1080p60 H.264 up to 16 Mbps from HDMI or Type-C sources"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor states device-level recording of 1080p60 from HDMI and Type-C DP Alt Mode sources; no per-input recording rate stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 up to 16 Mbps at 1080p60"
+  "encoded_host_output": "Not established"
+  "standalone_recording": "TF card up to 1 TB; one-button recording; files splittable at 16 GB or unlimited"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "3.5 mm TRRS audio / mic overlap; 48 kHz PCM sampling"
+  "os_support": "unknown"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "Reverse-charges the USB-C video source with up to 30 W when its own power adapter is connected."
+  - "USB-C DisplayPort Alt Mode treated as a displayport input; no separate USB video class capture stated."
+  - "Recording rate is a device-level vendor statement, so the single mode carries no input."
+"research_status": "documented"
+"research_group": "encoded_oem"

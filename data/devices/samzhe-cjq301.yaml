@@ -1,0 +1,47 @@
+"id": "samzhe-cjq301"
+"brand": "SAMZHE"
+"model": "CJQ301"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://www.samzhe.com/"
+"summary": "USB 3.0 HDMI live-streaming capture box with 4K60 loop-out and YUY2 output; vendor OBS tutorial sets 1920x1080."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0, 5 Gbps; bundled USB / Type-C cable"
+  "hdmi_input": "HDMI input with HDMI loop-out port"
+  "passthrough": "HDMI loop-out up to 4K/60Hz"
+  "capture_summary": "1920x1080 YUY2 per vendor OBS tutorial; maximum capture resolution and frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution and format from the vendor OBS setup example; frame rate not stated"
+      "source_url": "http://www.samzhe.com/page175?article_id=612"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "YUY2 output; vendor contrasts MJPEG as the format other cards use, no MJPEG claimed here"
+  "os_support": "Windows, macOS, Linux and Android listed; driver-free"
+  "audio": "USB audio capture with independent output and headset monitoring shown in the tutorial"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.samzhe.com/page175?article_id=613"
+    "title": "SAMZHE USB 3.0 live capture card feature article"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://www.samzhe.com/page175?article_id=612"
+    "title": "SAMZHE CJQ301 capture card OBS tutorial"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 山泽 (vendor company 深圳市山泽基业科技有限公司); the tutorial names the model CJQ301 explicitly."
+  - "The stated 4K/60Hz figure is HDMI loop-out, not capture, and is recorded as passthrough only."
+  - "No capture frame rate is stated in either article, so fps is left null rather than inferred."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,53 @@
+"id": "magewell-pro-capture-dvi-4k"
+"brand": "Magewell"
+"model": "Pro Capture DVI 4K 11160"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-dvi-4k"
+"summary": "Single-channel 4K PCIe capture from single or dual-link DVI, including HDMI signals within single-link limits; raw capture within stated ceilings."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "hdmi"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 x4"
+  "hdmi_input": "DVI-D single or dual link (HDMI 1.4 signals); dual 165 MHz receivers; single-link signals up to 165 MHz pixel rate, dual-link DVI up to 330 MHz; input resolutions up to 4096x2160"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture resolutions up to 4096x2160; frame rates up to 144 fps subject to PCIe bandwidth and resolution; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "4K needs dual-link DVI; single-link HDMI signals are limited to 165 MHz pixel rate (1080p range). Per-format frame rate not stated."
+      "input": "dvi"
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-dvi-4k"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows, Linux and macOS"
+  "edid_controls": "Custom EDID"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-dvi-4k"
+    "title": "Pro Capture DVI 4K 11160 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11160 from the vendor Pro Capture comparison list."
+"research_status": "documented"
+"research_group": "professional_capture"

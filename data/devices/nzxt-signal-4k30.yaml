@@ -1,0 +1,83 @@
+"id": "nzxt-signal-4k30"
+"brand": "NZXT"
+"model": "Signal 4K30 ST-SESC1-WW"
+"category": "usb_capture"
+"manufacturer_url": "https://nzxt.com/product/signal-4k30"
+"origin": "Brand origin not verified"
+"summary": "USB external capture card that records up to 4K30 with 4K60 HDR and high-refresh zero-lag passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 Type-C for power and data; USB-C to USB-A cable included"
+  "hdmi_input": "HDMI 2.0 input, DVI 1.0 compatible; 2-channel 16-bit 48 kHz audio"
+  "passthrough": "Zero-lag passthrough up to 4K60 HDR, 1440p144 HDR or 1080p240 HDR"
+  "capture_summary": "4K up to 30 fps; 1440p up to 60 fps; 1080p up to 120 fps; 720p up to 60 fps; SD rows also listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20250113165928/https://nzxt.com/product/signal-4k30"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn-g.nzxt.com/dl/1676420030-streaming_coke_signal_4k30_digital-manual_en_pdf_2211.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn-g.nzxt.com/dl/1676420030-streaming_coke_signal_4k30_digital-manual_en_pdf_2211.pdf"
+      "evidence_type": "manual"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn-g.nzxt.com/dl/1676420030-streaming_coke_signal_4k30_digital-manual_en_pdf_2211.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Raw UVC output in NV12 and YUY2 (YUY2 stated for up to 1440p) without per-mode mapping; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10 and 11 listed in tech specs; page text also describes Mac and PC compatibility; NZXT CAM software support"
+  "dimensions": "173 x 143 x 60 mm; 324 g (as listed)"
+  "uvc_uac": "UVC stated"
+"notes":
+  - "The live NZXT product pages were gone in 2026 (404); specs here come from January 2025 web.archive.org captures of the vendor pages, the vendor-hosted English manual and NZXT support articles."
+  - "The manual also lists lower rate variants (4K at 25 fps; 1440p, 1080p and 720p at 50, 30 and 25 fps; 576p and 480p rows), not recorded as separate modes here."
+  - "HDR evidence conflicts: a comparison table marks HDR10 capture as supported while the tech specs describe HDR10 passthrough with hardware conversion to SDR color, so HDR is left null for the capture modes."
+  - "A support sentence crediting the 4K30 with 1440p144 and 1080p240 recording matches the passthrough maxima and conflicts with the manual capture table, so it was not adopted as a capture mode."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "NZXT support guide says an HDCP-enabled source may not be detected properly and recommends disabling HDCP on the console."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://support.nzxt.com/hc/en-us/articles/6908367800219-Streaming-from-your-Console-Camera-or-Mobile-Device"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250113165928/https://nzxt.com/product/signal-4k30"
+    "title": "Signal 4K30 | Gaming/Streaming Capture Card | NZXT"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://cdn-g.nzxt.com/dl/1676420030-streaming_coke_signal_4k30_digital-manual_en_pdf_2211.pdf"
+    "title": "NZXT Signal 4K30 user's manual (English)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://support.nzxt.com/hc/en-us/articles/6908367800219-Streaming-from-your-Console-Camera-or-Mobile-Device"
+    "title": "Streaming from your Console, Camera, or Mobile Device"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

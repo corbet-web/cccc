@@ -1,0 +1,46 @@
+"id": "matrox-maevex-7112a"
+"brand": "Matrox Video"
+"model": "Maevex 7112A single-channel 4K60 H.264 encoder (MVX-E7112A-1)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/maevex-7112a/"
+"summary": "Single-HDMI 4K60 H.264 encoder appliance, fanless, with zero-latency pass-through and recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1x RJ45 Gigabit Ethernet; standalone fanless appliance, no host bus"
+  "hdmi_input": "1x HDMI 2.0 Type A with audio; up to 3840x2160 at 60 Hz"
+  "passthrough": "1x HDMI 2.0 zero-latency pass-through"
+  "capture_summary": "4K60 H.264 single-channel stream and record"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "4:2:0 8-bit encode of 1x 4K60 per datasheet table"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/03/Maevex-7100-Series-Datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC up to level 5.2; 64 Kbps to 60 Mbps per stream"
+  "standalone_recording": "Transport-stream files to shared network drive or NAS"
+  "os_support": "PowerStream Plus and WebUI management on Windows"
+  "audio": "HDMI LPCM stereo plus analog stereo in; AAC-LC, OPUS and LPCM audio"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/03/Maevex-7100-Series-Datasheet.pdf"
+    "title": "Maevex 7100 series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/maevex-7112a/"
+    "title": "Maevex 7112A product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

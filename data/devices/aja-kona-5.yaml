@@ -1,0 +1,81 @@
+"id": "aja-kona-5"
+"brand": "AJA Video Systems"
+"model": "KONA 5"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-5"
+"origin": "United States"
+"summary": "12G-SDI PCIe I/O card capturing 8K/4K/UHD/2K/HD/SD to 60p on HD-BNC; HDMI is output only."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "8-lane PCIe 3.0"
+  "sdi_input": "12G-SDI (SMPTE-2082) plus 6G/3G/1.5G-SDI and 270 Mbps SDI input on HD-BNC with dual-link support"
+  "passthrough": "SDI outputs plus HDMI v2.0 monitoring output; loop mode not established as capture"
+  "capture_summary": "8K/UltraHD2/4K/UHD/2K/HD/SD SDI ingest to 60p; 8K and HFR host-dependent"
+  "capture_modes":
+    - "width": 8192
+      "height": 4320
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; 8K to 60p per vendor table, host-dependent"
+      "source_url": "https://www.aja.com/products/kona-5"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 4K to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/kona-5"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; UHD to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/kona-5"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 2K to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/kona-5"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "hdr_capture": "HDR10, HLG, PQ and Dolby Vision over SDI and/or HDMI with metadata capture; application dependent with no per-mode pairing"
+  "audio": "SDI embedded audio"
+  "os_support": "macOS, Windows and Linux via AJA Desktop Software"
+"notes":
+  - "HDMI v2.0 is listed under video outputs only; it is not an input on this card."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-5"
+    "title": "KONA 5 product page (formats, 12G-SDI input, HDMI output scope, HDR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-5/spec-sheet.pdf"
+    "title": "KONA 5 spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,39 @@
+"id": "startech-st222hdbt"
+"brand": "StarTech.com"
+"model": "ST222HDBT"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st222hdbt"
+"summary": "Dual-HDMI HDBaseT kit carrying two independent 1080p60 sources to two displays over one CAT6 cable to 90 m, with bidirectional IR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter plus receiver pair; single shared CAT6 RJ45 link carrying two independent HDMI paths; two AC adapters"
+  "hdmi_input": "Two independent HDMI inputs (plus Toslink/3.5 mm audio) to 1080p60 (720p listed)"
+  "passthrough": "Two independent point-to-point extensions over one cable; bidirectional IR for control from either end"
+  "capture_summary": "No capture; dual HDBaseT HDMI extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; HDBaseT baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "Toslink plus 3.5 mm audio alongside HDMI"
+  "dimensions": "6.2 x 5.1 x 1.7 in [15.8 cm x 13.0 cm x 43.0 mm]; 5.4 lb [2.4 kg]"
+"chipset_claims":
+  - "statement": "Datasheet names VS2310TX and VS2310RX chips."
+    "source_url": "https://media.startech.com/cms/pdfs/st222hdbt_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st222hdbt"
+    "title": "StarTech.com ST222HDBT dual HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st222hdbt_datasheet.pdf"
+    "title": "StarTech.com ST222HDBT datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Not to be confused with a splitter: the two HDMI paths stay independent end to end over the shared cable."
+  - "Corrected 2026-10-11: the kit is one HDMI transmitter plus one HDMI receiver sharing one CAT6 cable, not two transmitter/receiver pairs; dimensions added from the datasheet."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

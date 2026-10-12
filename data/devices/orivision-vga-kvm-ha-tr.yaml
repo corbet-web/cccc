@@ -1,0 +1,31 @@
+"id": "orivision-vga-kvm-ha-tr"
+"brand": "Orivision"
+"model": "VGA-KVM-HA-TR"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/vga-ha-tr-uncompressed-1920x1200-60-vga-extender-with-fiber-optic"
+"origin": "China, Nantong"
+"summary": "Uncompressed 1920x1200 at 60 Hz VGA KVM fiber extender over single-mode fiber with remote keyboard/mouse control."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone TX/RX KVM kit over single-mode 1-core fiber with LC connector; plug-and-play"
+  "vga_input": "VGA input to 1920x1200 at 60 Hz, backward compatible"
+  "conversion": "All-digital uncompressed extension; VGA, audio and RS232 over 1-core single-mode fiber defaulting to 10 km in parameters (marketing text states up to 20 km) with 20/60/80 km OEM options, or 300 m over multimode dual-core fiber; local VGA output; bidirectional RS232; keyboard and mouse control at the receiver"
+  "audio": "Synchronous audio and video transmission"
+  "power": "DC 12 V / 1 A; under 4 W"
+  "dimensions": "175 x 115 x 30 mm; TX 0.4 kg, RX 0.4 kg"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/vga-ha-tr-uncompressed-1920x1200-60-vga-extender-with-fiber-optic"
+    "title": "Uncompressed 1920x1200@60 VGA Fiber Optic Extender (VGA-KVM-HA-TR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page header shows VGA-KVM-HA-TR while parameters show ZY-VGA-KVM-HA-T/R; single-mode default 10 km in parameters against up to 20 km in marketing text."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

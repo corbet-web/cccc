@@ -1,0 +1,30 @@
+"id": "unisheen-uct101b"
+"brand": "Unisheen"
+"model": "UCT101B"
+"category": "converter"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uct101b--professional-hdmi-to-dual-3g-sdi-mini-converter-with-edid-learning--battery-plate"
+"summary": "Mini HDMI to dual 3G-SDI converter with EDID learning, battery plate and up to 1080p60 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone mini converter; DC 5V or 9-12V or F550/F750/F970 battery"
+  "hdmi_input": "HDMI 1.4a with EDID learn function; 1080p50/60/30/24, 1080i50/60, 720p50/60 and SD timings with SD/HD/FHD auto detection; YUV 4:2:2"
+  "capture_summary": "No capture; HDMI-to-dual-SDI conversion to 1080p50/60/30/24, 720p and SD outputs"
+  "capture_modes": []
+  "conversion_output": "2x SD, HD and 3G-SDI Level-B outputs; HDMI embedded stereo to SDI embedded stereo"
+  "audio": "HDMI embedded stereo input to SDI embedded stereo output"
+  "dimensions": "93x57x23 mm (42 mm with battery socket)"
+"notes":
+  - "Converter with no capture path, so capture_modes is empty and conversion capability is described in specs."
+  - "Fiber HDMI cable support to 50 m and 75-ohm SDI cable support to 80 m are vendor cable claims, not capture modes."
+"sources":
+  - "url": "https://www.unisheen.cn/uct101b--professional-hdmi-to-dual-3g-sdi-mini-converter-with-edid-learning--battery-plate"
+    "title": "UCT101B official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

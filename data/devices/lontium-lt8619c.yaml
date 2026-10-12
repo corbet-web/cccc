@@ -1,0 +1,43 @@
+"id": "lontium-lt8619c"
+"brand": "Lontium"
+"model": "LT8619C HDMI to TTL and LVDS converter"
+"category": "reference_platform"
+"manufacturer_url": "https://www.lontiumsemi.com/MIPI_LVDS_TTL/677.html"
+"origin": "China, Hefei"
+"summary": "HDMI 1.4 and dual-mode DisplayPort receiver converting up to 4K30 input to TTL or dual-port LVDS for capture front ends."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "hdmi_input": "DVI 1.0 and HDMI 1.4 receiver with TMDS up to 3.4 Gbps for HDMI and 1.65 Gbps for DVI; up to 4Kx2K@30 with 8/10/12 bits per component and on-chip EDID"
+  "displayport_input": "Dual-mode DisplayPort input sharing the receiver front end"
+  "ttl_output": "Up to 24-bit RGB or BT656/BT1120 output in SDR and DDR modes with up to 150 MHz DDR or 300 MHz SDR clock, at 1.8 V or 3.3 V"
+  "lvds_output": "One or two LVDS ports up to 1.05 Gbps per lane with 6-bit and 8-bit output and up to 4Kx2K@30"
+  "capture_summary": "Bridge part with TTL/LVDS output toward a capture processor, so no USB capture modes are recorded"
+  "onboard_encoding": "No encoding; converter only"
+  "audio": "8-channel I2S or SPDIF audio output"
+  "dimensions": "QFN-76, 9 mm x 9 mm, including an AEC-Q100 Grade 3 automotive variant"
+"notes": []
+"research_status": "documented"
+"sources":
+  - "url": "https://www.lontiumsemi.com/MIPI_LVDS_TTL/"
+    "title": "Lontium HDMI to MIPI/LVDS/TTL selection page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lontiumsemi.com/uploadfile/202606/301ed507b2c541a2b24bf04926d468bb.pdf"
+    "title": "Lontium LT8619C product brief"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 decryption support on the receiver."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lontiumsemi.com/uploadfile/202606/301ed507b2c541a2b24bf04926d468bb.pdf"
+"chipset_claims":
+  - "chipset": "Lontium LT8619C"
+    "statement": "LT8619C HDMI and dual-mode DisplayPort receiver with TTL and LVDS output"
+    "source_url": "https://www.lontiumsemi.com/uploadfile/202606/301ed507b2c541a2b24bf04926d468bb.pdf"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

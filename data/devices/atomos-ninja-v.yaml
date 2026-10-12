@@ -1,0 +1,52 @@
+"id": "atomos-ninja-v"
+"brand": "Atomos"
+"model": "Ninja V"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "5-inch 4Kp60 HDMI 2.0 monitor-recorder with ProRes, DNxHR and ProRes RAW recording to SSDmini."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; AtomX SSDmini or 2.5-inch SSD/HDD; optional AtomX SDI module and Atomos Connect expansion"
+  "hdmi_input": "1 x HDMI 2.0 input and loop output"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60, 1080p up to 120 and 2160p up to 60"
+  "capture_summary": "4K DCI/UHD 24-60p ProRes/DNxHR; 4Kp60 ProRes RAW from compatible cameras; 1080p up to 120"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20201231031516/https://www.atomos.com/ninjav"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "conditions": "ProRes RAW from compatible cameras over HDMI; vendor cites Nikon Z6/Z7 support."
+      "source_url": "https://web.archive.org/web/20201231031516/https://www.atomos.com/ninjav"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "1080p high-frame-rate rows carry vendor footnote markers whose footnotes were not captured."
+      "source_url": "https://web.archive.org/web/20201231031516/https://www.atomos.com/ninjav"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT, ProRes RAW or Avid DNxHR to SSDmini/SSD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20201231031516/https://www.atomos.com/ninjav"
+    "title": "Atomos Ninja V product page (archived 2020)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page advertises HDR recording gamut support and 4K HDR gaming capture in marketing copy without tying HDR metadata to one record mode, so HDR is left unset."
+  - "SDI recording needs the optional AtomX SDI module; the recorded modes here use the built-in HDMI path."
+"research_status": "documented"
+"research_group": "professional_capture"

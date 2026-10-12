@@ -1,0 +1,31 @@
+"id": "avmatrix-sc1120"
+"brand": "AVMATRIX"
+"model": "SC1120"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/3g-sdi-to-hdmi-av-scaling-converter/"
+"summary": "SDI to HDMI and AV scaling converter with pass-through or up/down scaling, frame rate conversion, and audio embedding and de-embedding."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; USB for PC control"
+  "sdi_input": "SDI input converted to HDMI and AV signals simultaneously"
+  "passthrough": "Output can pass through or apply up/down scaling, frame rate conversion and de-interlacing stated"
+  "capture_summary": "No capture; one-way SDI to HDMI and AV scaling conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with AES/EBU or analog audio embedding and de-embedding stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/3g-sdi-to-hdmi-av-scaling-converter/"
+    "title": "AVMATRIX SC1120 SDI to HDMI scaling converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states control via built-in DIP switches or PC over USB."
+  - "Function/parameter tabs are spec images and were not transcribed; maximum transported resolution not stated in page text."
+  - "No HDCP statement found on the vendor page."
+"research_status": "partial"
+"research_group": "professional_capture"

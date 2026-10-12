@@ -3,26 +3,31 @@
 "model": "HSV321"
 "category": "usb_capture"
 "origin": "China"
-"manufacturer_url": ""
-"summary": "Market catalogue record;claim precision noted in fields."
+"manufacturer_url": "https://mirabox.net/products/mirabox-game-capture-hsv321-4k-in-1080p-60fps-yuy2-video-capture-card"
+"summary": "USB 3.0 HDMI box with 4K input, 1080p60 YUY2 capture and HDMI loop-out."
 "specs":
-  "host_interface": "USB3.0"
-  "hdmi_input": "HDMI;maximum not verified here"
-  "passthrough": "HDMI loop-out;4K60 not established"
-  "capture_summary": "1080p60"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; UVC and UAC stated, driver-free"
+  "hdmi_input": "HDMI input; vendor title states 4K input"
+  "passthrough": "HDMI loop-out; maximum loop-out rate differs between sources and is not established here"
+  "capture_summary": "1080p60 YUY2"
   "capture_modes":
     - "width": 1920
       "height": 1080
       "fps": 60
-      "format": "unspecified"
+      "format": "YUY2"
       "codec": null
-      "source_url": "https://images-na.ssl-images-amazon.com/images/I/91TynouyHEL.pdf"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://mirabox.net/products/mirabox-game-capture-hsv321-4k-in-1080p-60fps-yuy2-video-capture-card"
       "evidence_type": "manufacturer"
-  "os_support": "Linux/Windows/macOS marketed;2019test firmware caveat"
+  "os_support": "Linux, Windows and macOS marketed; 2019 test firmware caveat"
   "onboard_encoding": "Not documented"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "2019 hands-on reviewer reports HDCP capture after firmware update;HDCP version/source unspecified"
+  - "statement": "2019 hands-on reviewer reports HDCP capture after firmware update; HDCP version and source unspecified"
     "scope": "capture"
     "source_url": "https://www.reddit.com/r/linux_gaming/comments/c5m1at/i_tested_4_linuxcompatible_usb_30_hdmi_capture/"
     "evidence_type": "hands_on"
@@ -49,8 +54,13 @@
     "title": "2019 four capture card Linux test"
     "kind": "forum"
     "checked_at": "2026-10-10"
-    "notes": "Historic anecdote;firmware sensitive and videoquality instability reported."
+    "notes": "Historic anecdote; firmware sensitive and video quality instability reported."
+  - "url": "https://mirabox.net/products/mirabox-game-capture-hsv321-4k-in-1080p-60fps-yuy2-video-capture-card"
+    "title": "MiraBox Game Capture HSV321 4K In 1080P@60fps YuY2 vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
 "notes":
-  - "Firmware update needed for audio;Windows updater.2019review not evidence for current revisions."
-"research_status": "partial"
+  - "Firmware update needed for audio; Windows updater. 2019 review is not evidence for current revisions."
+  - "The pre-existing manual PDF also states 1080p60 capture; the mode now cites the vendor page title, which states the full 4K-input 1080p60 YUY2 combination."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

@@ -1,0 +1,38 @@
+"id": "startech-sdi2hd"
+"brand": "StarTech.com"
+"model": "SDI2HD"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/sdi2hd"
+"summary": "3G-SDI to HDMI converter with SDI daisy-chain loop-through; 1080p/1920x1200 conversion with SDI runs to 230 m and AES/EBU audio decoding."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; AC adapter included; pre-installed mounting brackets"
+  "sdi_input": "3G-SDI input at 2.97 Gbps received from runs to 230 m over coaxial cable"
+  "passthrough": "3G-SDI daisy-chain output extends the run a further 230 m; HDMI output to the display"
+  "capture_summary": "No capture; 3G-SDI to HDMI conversion to 1080p/1920x1200 (1080p24/25/30/50/60, 1080i50/60, 720p rates listed)"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "AES and EBU audio decoding to the HDMI output"
+  "dimensions": "11.2 x 6.5 x 2.5 cm; 207 g; steel"
+"chipset_claims":
+  - "statement": "Datasheet names a Gennum GV7600 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/sdi2hd_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/sdi2hd"
+    "title": "StarTech.com SDI2HD 3G-SDI to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/sdi2hd_datasheet.pdf"
+    "title": "StarTech.com SDI2HD datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Companion of the reverse-direction HD2SDI; referenced by the USB3HDCAP and PEXHDCAP2 capture products for SDI ingest."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

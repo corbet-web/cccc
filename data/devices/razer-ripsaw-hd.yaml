@@ -1,0 +1,90 @@
+"id": "razer-ripsaw-hd"
+"brand": "Razer"
+"model": "Ripsaw HD RZ20-02850"
+"category": "usb_capture"
+"manufacturer_url": "https://www.razer.com/mena-en/streaming-capture-cards/razer-ripsaw-hd"
+"origin": "Brand origin not verified"
+"summary": "Ripsaw HD box: 1080p60 or 2160p30 YUY2 capture over USB 3.0 from HDMI 2.0 with 4K60 pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 (Type-C device port, Type-C to Type-A cable included)"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "2160p60"
+  "capture_summary": "2160p30; 1440p30; 1080p60; 720p60 (all YUY2)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "source_url": "https://mysupport.razer.com/app/answers/detail/a_id/3600"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "source_url": "https://mysupport.razer.com/app/answers/detail/a_id/3600"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "source_url": "https://mysupport.razer.com/app/answers/detail/a_id/3600"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "source_url": "https://mysupport.razer.com/app/answers/detail/a_id/3600"
+      "evidence_type": "manufacturer"
+      "hdr": null
+  "onboard_encoding": "Uncompressed output stated; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 8 64-bit or higher"
+  "audio": "HDMI digital audio; 3.5 mm mic-in and aux-in mix-in inputs"
+"notes":
+  - "The vendor states bit depth as 16 bits, which is the packed bits per pixel of YUY2; bit depth is recorded as 8 per the pixel-format rule."
+  - "The supported 480p60 entry is not recorded as a mode because its width (720 versus 640) is not stated."
+  - "The 2019 launch announcement describes the maximum as uncompressed 1080p60 and lists 2160p without a frame rate; the 2160p30 rate comes from the later support specification."
+  - "No HDR statement was found, so hdr is null on all modes."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Razer's support troubleshooting for a black screen when capturing PS4 gameplay with the Ripsaw HD instructs users to disable HDCP on the console."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://mysupport.razer.com/app/answers/detail/a_id/578"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://mysupport.razer.com/app/answers/detail/a_id/3600"
+    "title": "Razer Ripsaw HD RZ20-02850 support FAQ with full specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.razer.com/newsroom/product-news/stream-every-detail-of-the-action-with-the-razer-ripsaw-hd"
+    "title": "Razer 2019 launch announcement for the Ripsaw HD with specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.razer.com/mena-en/streaming-capture-cards/razer-ripsaw-hd"
+    "title": "Razer Ripsaw HD product page with specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://mysupport.razer.com/app/answers/detail/a_id/578"
+    "title": "Razer support article on black-screen PS4 capture with the Ripsaw HD (HDCP alignment)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

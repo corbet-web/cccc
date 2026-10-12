@@ -1,0 +1,46 @@
+"id": "datapath-visionsd4-1"
+"brand": "Datapath"
+"model": "VisionSD4+1"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"summary": "Discontinued five-channel PCIe capture: one DVI-I/HDMI HD channel (modes to 1920x1200) plus four SD analogue channels."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "analog"
+  "host_interface": "PCIe x4 plug-in card, 110mm x 204mm (480 MB/s)"
+  "hdmi_input": "1x DVI-I connector with supplied DVI/HDMI adapter; DVI single-link modes to 1920x1200; plus 4x SD composite/S-Video inputs"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "HD channel via DVI/HDMI adapter (DVI modes to 1920x1200); 4x SD PAL/NTSC/SECAM channels to 720x576"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": null
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Highest DVI single-link mode listed; description states the HD channel up to 1920x1080 DVI; capture frame rate follows the source."
+      "source_url": "https://web.archive.org/web/20161216225031/http://datapath.co.uk/images/datasheets/past-datasheets/VisionSD41_capture_card_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP, Vista, Server 2003 and Server 2008, Windows 7"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet marks HD modes via the supplied DVI/component or DVI/HDMI adapter as HDCP not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://web.archive.org/web/20161216225031/http://datapath.co.uk/images/datasheets/past-datasheets/VisionSD41_capture_card_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20161216225031/http://datapath.co.uk/images/datasheets/past-datasheets/VisionSD41_capture_card_datasheet.pdf"
+    "title": "VisionSD4+1 archived vendor datasheet (December 2016 snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the VisionSD4+1S (650 MB/s); this variant runs at 480 MB/s. Sourced from the vendor datasheet via web.archive.org."
+  - "Only the HD channel is recorded as a mode; the four SD channels (PAL/NTSC/SECAM composite or S-Video) carry no HDMI-compatible signal."
+"research_status": "documented"
+"research_group": "professional_capture"

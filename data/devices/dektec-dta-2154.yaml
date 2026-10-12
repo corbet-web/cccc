@@ -1,0 +1,79 @@
+"id": "dektec-dta-2154"
+"brand": "DekTec"
+"model": "DTA-2154"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2154/"
+"summary": "Quad bidirectional HD-SDI/ASI PCIe card with digital and analogue genlock plus deck-control ports."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe3 x4; shipped with 5x 1.0/2.3 to BNC converter cables"
+  "sdi_input": "4 independent bidirectional ports, operable in ASI, SD-SDI or HD-SDI mode; digital genlock through port 1 or analogue genlock port; 2 RS-422 deck ports"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p to p30, 1080i, 720p to p60 and SD 525i/625i with explicit per-standard rate lists"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p(sf)23.98/24/25/29.97/30 explicitly listed per SMPTE 274M; 1080i50/59.94/60 interlaced input also listed."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2154/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p23.98 through 720p60 explicitly listed per SMPTE 296M."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2154/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 525i input explicitly listed per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2154/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 625i input explicitly listed per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2154/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame access via Matrix API with 1/4 and 1/16 hardware downscaling; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Embedding and de-embedding of up to 16 audio channels via Matrix API"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2154/"
+    "title": "DTA-2154 product page: quad HD-SDI/ASI ports with explicit format tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor obsolete table names the DTA-2174B as the replacement."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

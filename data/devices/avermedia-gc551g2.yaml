@@ -1,0 +1,57 @@
+"id": "avermedia-gc551g2"
+"brand": "AVerMedia"
+"model": "Live Gamer EXTREME 3 GC551G2"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC551G2"
+"summary": "Plug-and-play UVC box capturing 4K30, 1440p60 or 1080p60 with 4K60 HDR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 Type-C (UVC); USB 2.0 not supported; Intel chipset recommended"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "2160p60 HDR / 1440p120 / 1080p240; VRR 1440p120 / 1080p120"
+  "capture_summary": "2160p30 / 1440p60 / 1080p60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC551G2"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC551G2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC551G2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed capture; no H.264/H.265 host output documented"
+  "audio": "HDMI plus 3-pole 3.5 mm line in and line out"
+  "os_support": "Windows 10/11 x64; macOS 13/14 and later; iPadOS 17 and later"
+  "dimensions": "112.5 x 66.1 x 20.9 mm; 85 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/GC551G2"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC551G2"
+    "title": "Live Gamer EXTREME 3 GC551G2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor says HDR passthrough arrives via firmware update."
+"research_status": "documented"
+"research_group": "professional_capture"

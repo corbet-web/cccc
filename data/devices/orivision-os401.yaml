@@ -1,0 +1,29 @@
+"id": "orivision-os401"
+"brand": "Orivision"
+"model": "OS401"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/os401-uncompressed-1920x108060-sdi-optical-fiber-extender"
+"origin": "China, Nantong"
+"summary": "Uncompressed 1080p60 SDI fiber extender to 10 km for SD/HD/3G-SDI with optional audio and RS232/RS485."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone TX/RX kit over fiber with SFP (LC) optics at minus 3 dB; plug-and-play"
+  "sdi_input": "SDI input to 1920x1080 at 60 Hz; SD-SDI, HD-SDI and 3G-SDI protocols"
+  "conversion": "Full digital uncompressed extension; transmitter carries SD/HD/3G-SDI loop-out plus LC plus RS232/485 while receiver carries 2x SD/HD/3G-SDI; single-mode 1-core default at 10 km with multimode dual-core module at 300 m; 20/60/80 km OEM options; SFP (LC) optics at minus 3 dB; analog audio and RS232/RS485 optional with RS232 default"
+  "audio": "One channel analog audio (3.5 mm) optional"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/os401-uncompressed-1920x108060-sdi-optical-fiber-extender"
+    "title": "Uncompressed 1920x1080@60 SDI Optical Fiber Extender (OS401)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 1080p60 SDI extension to 10 km for SD/HD/3G-SDI with SFP LC."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

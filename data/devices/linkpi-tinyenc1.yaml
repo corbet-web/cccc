@@ -1,0 +1,53 @@
+"id": "linkpi-tinyenc1"
+"brand": "LinkPi"
+"model": "TinyENC1"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/1188"
+"origin": "China"
+"summary": "Palm-size single-input 1080P HDMI encoder for basic RTSP/RTMP/HTTP/HLS/UDP streaming; no SRT, NDI or recording stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 10/100M RJ45; web UI"
+  "hdmi_input": "HDMI 1.4 input up to 1080P@60fps"
+  "passthrough": "No loop or monitor output stated"
+  "capture_summary": "1080P30 plus 360P30 H.264/H.265 over IP (English model table)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "One 1080P30 plus one 360P30 encode channel per English model table"
+      "source_url": "https://linkpi.gitbook.io/encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 60 Mbps per product page, 20 Mbps per stream per official English model table; SmartP/DualP; CBR/VBR/AVBR/FIXQP/QPMAP; frame rate 1-30 adjustable"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, HTTP, HLS, UDP unicast/multicast; no SRT, NDI or ONVIF stated"
+  "audio": "HDMI plus 3.5 mm line in usable simultaneously; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "58x62x16 mm"
+  "power": "DC 12 V 1 A; under 4 W"
+"notes":
+  - "Page capability header states 1080P60 but the page frame-rate row caps at 1-30 and the English model table states 1080P30 plus 360P30; only 1080P30 is recorded."
+  - "Product page states 60 Mbps maximum bitrate while the official English model table lists 20 Mbps per stream for TinyENC1; both are preserved."
+  - "No file recording, loop output, or HDCP statement was found in the opened vendor page."
+"chipset_claims":
+  - "statement": "Vendor specs name the Hi3516EV300 main chip."
+    "source_url": "https://linkpi.cn/archives/1188"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/1188"
+    "title": "LinkPi TinyENC1 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://linkpi.gitbook.io/encoder"
+    "title": "LinkPi Encoder product introduction and model comparison (official English docs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

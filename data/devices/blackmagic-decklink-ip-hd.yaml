@@ -1,0 +1,60 @@
+"id": "blackmagic-decklink-ip-hd"
+"brand": "Blackmagic Design"
+"model": "DeckLink IP HD"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklinkip"
+"summary": "PCIe capture and playback card with 2 SMPTE 2110 IP channels up to 1080p60 over a single 10G BASE-T Ethernet port."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "PCI Express 4 lane generation 2"
+  "capture_summary": "1080p60 over SMPTE 2110-20 via 10G Ethernet; 2 capture channels"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "ip"
+      "conditions": "10G Ethernet carries 2 input channels, each up to 1080p60 with 16 audio channels."
+      "source_url": "https://www.blackmagicdesign.com/products/decklinkip/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "ip"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.blackmagicdesign.com/products/decklinkip/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "ip"
+      "source_url": "https://www.blackmagicdesign.com/products/decklinkip/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "hdr_capture": "SMPTE 2110-40 ancillary data carries HDR static metadata; no per-mode HDR capture statement."
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "16 audio channels per 10G Ethernet input channel"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklinkip/techspecs"
+    "title": "DeckLink IP technical specifications (IP HD section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklinkip"
+    "title": "DeckLink IP model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "IP video follows SMPTE 2110-20 video, 2110-21 timing, 2110-30 audio and 2110-40 ancillary data with NMOS discovery and connection management."
+  - "HDR fields stay null because the HDR metadata statement is stream-level and not tied to a capture mode."
+"research_status": "documented"
+"research_group": "professional_capture"

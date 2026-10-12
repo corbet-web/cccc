@@ -1,0 +1,54 @@
+"id": "osprey-talon-uhd-scr-rugged"
+"brand": "Osprey Video"
+"model": "Talon UHD-SCR Rugged"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/talon-rugged"
+"summary": "Rugged IP67 12G-SDI streaming encoder; UHD60 H.264/H.265 over minus 20 C to 60 C operation."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet; standalone appliance with web UI and REST API"
+  "sdi_input": "1 12G-SDI input; UHD formats to 60 fps; 16 embedded audio channels"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "UHD to 60 fps H.264/H.265 to 100 Mbps; 1080p to 60 fps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/talon-rugged"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/talon-rugged"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC) and H.265 (HEVC) to 100 Mbps, VBR and CBR"
+  "encoded_host_output": "H.264/H.265 over RTMP(S), UDP, RTP, RTSP, Zixi, SRT and WHIP; simultaneous MP4 file save to network storage"
+  "os_support": "Standalone appliance; browser-based control"
+  "audio": "Embedded SDI audio; AAC-LC and OPUS encoding; 44.1 and 48 kHz"
+  "dimensions": "5.5 x 5.5 x 1.5 in; IP67; operating temperature minus 20 C to 60 C (70 C short term); 9 to 36 VDC"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/talon-rugged"
+    "title": "Talon rugged encoders and decoders product page (UHD-SCR Rugged)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Interlaced video is encoded progressive on this model."
+"research_status": "documented"
+"research_group": "professional_capture"

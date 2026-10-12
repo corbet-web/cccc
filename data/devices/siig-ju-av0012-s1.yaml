@@ -1,0 +1,32 @@
+"id": "siig-ju-av0012-s1"
+"brand": "SIIG"
+"model": "USB 2.0 Video Capture Device JU-AV0012-S1"
+"category": "usb_capture"
+"origin": "US brand; TAA compliant advertised"
+"summary": "USB 2.0 analog capture dongle with A/V and S-Video inputs; MPEG-1/2 and MPEG-4 compression."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 plug and play"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "Analog capture with MPEG-1/2 and MPEG-4 (iPod/PSP) compression; numeric resolution not stated"
+  "capture_modes": []
+  "onboard_encoding": "MPEG-1/2 and MPEG-4 compression stated"
+  "encoded_host_output": "MPEG-1/2 and MPEG-4 (iPod/PSP) with VCD/DVD authoring"
+  "os_support": "Driver and software CD included; exact OS support not established"
+  "audio": "Analog audio input with external A/V input"
+  "analog_input": "External A/V and S-Video input; NTSC and PAL formats"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=siig&product=ju-av0012-s1&viewport=mobile"
+    "title": "SIIG JU-AV0012-S1 trade directory listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Trade listing states USB 2.0 host, A/V and S-Video inputs, MPEG-1/2 and MPEG-4 compression and NTSC/PAL support."
+"notes":
+  - "No numeric capture resolution is stated, so no structured mode is recorded."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,29 @@
+"id": "biaze-zh111"
+"brand": "Biaze"
+"model": "ZH111"
+"category": "distribution"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://www.biaze.cn/"
+"summary": "Two-in one-out HDMI 2.0 switch with 4K/60Hz and 2K120Hz video distribution stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Two-in one-out HDMI 2.0 switch for computers and TV boxes to TVs and projectors"
+  "passthrough": "4K/60Hz and 2K120Hz stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.biaze.cn/"
+    "title": "Biaze homepage listing ZH111 HDMI 2.0 switch"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 毕亚兹."
+  - "The vendor page links a JD item for ZH111, but the JD page blocks scraping, so no seller details are recorded."
+  - "No Biaze capture card is shown on the vendor site; marketplace leads for one could not be verified and are not recorded."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

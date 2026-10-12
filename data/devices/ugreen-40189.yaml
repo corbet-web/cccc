@@ -1,0 +1,52 @@
+"id": "ugreen-40189"
+"brand": "UGREEN"
+"model": "40189 / CM489"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Budget HDMI stick with 4K input and 1080p30 capture over USB-A/C."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A and USB-C, USB 2.0 480 Mbps"
+  "hdmi_input": "HDMI, up to 4K; reseller pages differ between 4K60 and 4K30 input"
+  "passthrough": "No HDMI loop-out described; preview via host software"
+  "capture_summary": "1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://ugreen.com.pk/product/ugreen-40189-usb-usb-c-to-4k-hdmi-video-capture-card"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Windows 8.1/10; macOS; Linux; Android; iOS 17+; below iOS 16.0 unsupported, iOS 16.x unaddressed"
+  "hdr_capture": "Not established"
+  "audio": "HDMI embedded audio with video; 24-bit/48 kHz sampling per reseller spec table"
+  "dimensions": "About 19.9 g per reseller page"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Reseller says the card is not compatible with HDCP-encrypted sources."
+    "scope": "capture"
+    "source_url": "https://ugreen.com.pk/product/ugreen-40189-usb-usb-c-to-4k-hdmi-video-capture-card"
+    "evidence_type": "seller"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://ugreen.com.pk/product/ugreen-40189-usb-usb-c-to-4k-hdmi-video-capture-card"
+    "title": "UGREEN 40189 reseller page: 4K60 input, 1080p30 output, no HDCP"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://ugreenonline.com/ugreen-40189-combo-usb-a-and-type-c-video-capture-card-single-hdmi-input-cm489-10040189.html"
+    "title": "UGREEN 40189 / CM489 reseller spec table: 4K30 input, 1080p30, USB 2.0"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Reseller pages conflict on the input maximum (4K60 on one, 4K30 on another); both agree on 1080p30 capture."
+  - "A third-party seller spec sheet for the 15389 mixes CM716 / 40189 / CM489 identifiers in one model row; kept separate per distributor numbering: https://greenapplecompunet.com/product/ugreen-4k-hdmi-video-capture-card-with-usb-a-usb-c-1080p/"
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

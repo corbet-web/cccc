@@ -1,0 +1,39 @@
+"id": "startech-vga2hdmm2m"
+"brand": "StarTech.com"
+"model": "VGA2HDMM2M"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/vga2hdmm2m"
+"summary": "2 m USB-powered VGA to HDMI male-to-male converter cable with USB audio; 1080p60 HDMI 1.4 output for legacy PCs on HDMI displays."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Cable-form active adapter; USB-powered with built-in USB cable"
+  "hdmi_output": "HDMI 1.4 output at 1920x1080/60 Hz with 2-channel audio; further resolutions and rates may be supported"
+  "passthrough": "Single HDMI output combining VGA video with USB audio; no loop-through"
+  "capture_summary": "No capture; VGA to HDMI conversion at 1920x1080/60 Hz"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; active conversion"
+  "os_support": "Driverless on Windows, Linux, Chrome OS and macOS; native USB audio on Windows"
+  "audio": "2-channel USB audio from the host embedded into HDMI"
+  "dimensions": "6.6 ft [2.0 m] cable; 1.5 in [37.0 mm] x 0.5 in [13.0 mm] connector body; 4.7 oz [134 g]"
+"chipset_claims":
+  - "statement": "Datasheet names a Micro Silicon MS9282 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/vga2hdmm2m_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/vga2hdmm2m"
+    "title": "StarTech.com VGA2HDMM2M VGA to HDMI converter cable product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vga2hdmm2m_datasheet.pdf"
+    "title": "StarTech.com VGA2HDMM2M datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "2 m cable sibling of the portable VGA2HDU; only the explicit 1080p60 timing is described."
+  - "This datasheet spells the MS9282 chip vendor Micro Silicon while the VGA2HDU datasheet spells it MacroSilicon; each record follows its own source."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

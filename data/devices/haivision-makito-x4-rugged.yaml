@@ -1,0 +1,87 @@
+"id": "haivision-makito-x4-rugged"
+"brand": "Haivision"
+"model": "Makito X4 Rugged Encoder"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x4-rugged-video-encoder/"
+"origin": "Canada"
+"summary": "Ruggedized all-weather HEVC/H.264 IP encoder for ISR: up to 4K UHD from 12G-SDI or four simultaneous HD inputs plus composite and KLV metadata."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Rugged standalone appliance; dual IP network interfaces with load balancing and hitless failover"
+  "sdi_input": "One 12G-SDI input for 4K plus 3G-SDI inputs for HD; only SDI 1 supports 6G/12G-SDI"
+  "analog_input": "Three or four composite CVBS inputs (NTSC/PAL/PAL-M) depending on carrier type, plus unbalanced stereo analog audio"
+  "capture_summary": "HEVC/H.265 and H.264/AVC encoding up to 3840x2160p60 or 4x 1080p60 from SDI; 8 encoding cores"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4K UHD encode from the 12G-SDI input"
+      "source_url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4K UHD encode from the 12G-SDI input"
+      "source_url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four simultaneous 1080p HD inputs"
+      "source_url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four simultaneous 1080p HD inputs"
+      "source_url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "HEVC/H.265 and H.264/AVC; 8 encoding cores; multi-bitrate streaming; 32 kbps to 120 Mbps"
+  "encoded_host_output": "IP streams via SRT with AES-128/256 encryption; KLV and CoT metadata ingest over SDI, serial or IP"
+  "streaming_protocols": "SRT, MPEG-TS over UDP/RTP; MISB/STANAG metadata compliance claimed"
+  "hdr_capture": "10-bit 4:2:2 and HDR transfer (HLG/PQ) listed for the X4 series; per-mode HDR not established"
+  "audio": "32 embedded audio channels; unbalanced stereo analog audio input"
+  "os_support": "Browser-based UI; no host capture driver"
+  "dimensions": "68 x 146.2 x 185.7 mm; 1.93 kg; 28 VDC nominal; minus 40 to 70 C operating"
+"notes":
+  - "Covers the HD (S-MX4E-R-SDI4-ISR, up to 1080p60) and 4K UHD (S-MX4E-R-SDI4-ISR-UHD, up to 2160p60) rugged variants."
+  - "Analog composite inputs are listed in input_interfaces but per-input analog encode rates were not established, so no analog mode is recorded."
+  - "MIL-STD-810G, DO-160 and MIL-STD-1275E compliance and DoDIN APL listing are claimed for defense deployments."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x4-rugged-video-encoder/"
+    "title": "Makito X4 Rugged Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+    "title": "Makito X4 Series datasheet HVS-DS-MX4S-230801 (vendor PDF hosted by reseller)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheet mirrored on a reseller site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

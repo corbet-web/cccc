@@ -1,0 +1,32 @@
+"id": "orivision-sc03"
+"brand": "Orivision"
+"model": "SC03"
+"category": "converter"
+"manufacturer_url": "https://www.orivisiontech.com/products/sc03-frequency-sdi-to-hdmi-video-converter"
+"origin": "China, Nantong"
+"summary": "SDI to HDMI converter with frequency conversion scaler; switchable outputs to 1080p60 with embedded audio."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; no host connection; DC 5 V at 2.5 W"
+  "sdi_input": "1x SDI input; SD-SDI 480i/576i, HD-SDI 720p/1080i/1080p25/30, 3G-SDI 1080p50/60"
+  "conversion": "Real-time SDI to HDMI plus SDI outputs per intro and parameters (header states 2x HDMI outputs instead) with switchable output format: 720p60, 1080i50, 1080p25/30/60; 3G to 100 m, HD to 160 m, SD to 260 m"
+  "audio": "SDI audio embedded into HDMI; input audio 32 to 192 kHz"
+  "os_support": "Standalone plug-and-play device with setting switch; no software"
+  "dimensions": "116 x 111 (98) x 25 mm; 0.4 kg"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/sc03-frequency-sdi-to-hdmi-video-converter"
+    "title": "Frequency SDI to HDMI Video Converter (SC03)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states SDI to HDMI/SDI conversion with switchable scaled outputs to 1080p60."
+"notes":
+  - "Converters have no capture modes; conversion capability is described in specs."
+  - "The header states 1x SDI input with 2x HDMI outputs while the intro and parameter table state one HDMI-plus-SDI output; both are preserved here."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

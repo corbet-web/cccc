@@ -12,6 +12,8 @@
   "onboard_encoding": "None; HDMI distribution only"
   "hdr_passthrough": "HDR advertised"
   "edid_controls": "Not established for this 4K120 model; the 4K60 model EDID/downscale limitations should not be transferred."
+  "input_interfaces":
+    - "hdmi"
 "notes":
   - "HTML contains a sold-out template, but public variant JSON says available=true."
   - "Exact PCB/firmware and a protected 4K capture chain have not been independently tested."

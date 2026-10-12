@@ -1,0 +1,57 @@
+"id": "dektec-dta-124"
+"brand": "DekTec"
+"model": "DTA-124"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCI/DTA-124/downloads/DTA-124%20Leaflet.pdf"
+"summary": "Legacy PCI card with four ASI inputs or up to three SD-SDI inputs for multi-stream monitoring."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI rev 2.2, 32 bit, 33 or 66 MHz"
+  "sdi_input": "4 BNC ports with status LEDs, each configurable as ASI or SDI input; up to 3 parallel SDI streams; SD-SDI per SMPTE 259M at 270 Mbps"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD-SDI 270 Mbps in 8 or 10 bit; ASI 0 to 214 Mbps; input-only card"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps; leaflet states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/PCI/DTA-124/downloads/DTA-124%20Leaflet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps; leaflet states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/PCI/DTA-124/downloads/DTA-124%20Leaflet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Lossless SDI Huffman encoding and decoding for bus bandwidth reduction; no onboard H.264/H.265 output documented"
+  "os_support": "Not established in the leaflet"
+  "audio": "Not established in the leaflet"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCI/DTA-124/downloads/DTA-124%20Leaflet.pdf"
+    "title": "DTA-124 product leaflet: quad ASI/SDI input adapter for PCI bus"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/products/obsolete/"
+    "title": "DekTec obsolete products table listing the DTA-124"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor obsolete table names the DTA-2174B as the recommended replacement."
+  - "No HDCP behaviour is stated in the leaflet, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

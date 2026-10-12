@@ -1,0 +1,47 @@
+"id": "blackmagic-hyperdeck-iso-recorder-100g"
+"brand": "Blackmagic Design"
+"model": "HyperDeck ISO Recorder 100G"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/hyperdeckisorecorder100g"
+"summary": "Rack network recorder with SMPTE-2110 IP video inputs only; records up to 8 ProRes channels to network storage."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone network recorder; records over 100G Ethernet to network storage; USB-C for setup and updates"
+  "capture_summary": "2160p60 ProRes recording of up to 8 simultaneous IP channels"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "ip"
+      "conditions": "Recording up to 8 SMPTE-2110 channels simultaneously to network storage; vendor lists ProRes HQ, 422, LT and Proxy for all formats up to 2160p60."
+      "source_url": "https://www.blackmagicdesign.com/products/hyperdeckisorecorder100g/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "ip"
+      "conditions": "Recording up to 8 SMPTE-2110 channels simultaneously to network storage; vendor lists ProRes HQ, 422, LT and Proxy for all formats up to 2160p60."
+      "source_url": "https://www.blackmagicdesign.com/products/hyperdeckisorecorder100g/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware ProRes encoding of up to 8 simultaneous Ultra HD channels to network storage"
+  "os_support": "Mac and Windows setup software"
+  "audio": "Up to 64 channels embedded audio on each 2110 IP video stream"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/hyperdeckisorecorder100g/techspecs"
+    "title": "HyperDeck ISO Recorder 100G technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDMI or SDI video inputs; the SDI and HDMI connectors are monitor outputs only, so no HDMI copy-protection statement applies."
+  - "An optional Blackmagic IP10 codec and an SDI Expander 8x12G accessory are mentioned for the 2110 workflow, not recorded as capture modes."
+"research_status": "documented"
+"research_group": "professional_capture"

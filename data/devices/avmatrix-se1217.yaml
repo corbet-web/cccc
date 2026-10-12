@@ -1,0 +1,51 @@
+"id": "avmatrix-se1217"
+"brand": "AVMATRIX"
+"model": "SE1217"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/se1217-h-265-264-streaming-encoder/"
+"summary": "Standalone HDMI streaming encoder with loop out; H.265/H.264 dual-stream IP encode to 1080p60 over common streaming protocols."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone; 100/1000 Mbps Ethernet; web UI control; 12 V DC"
+  "hdmi_input": "1x HDMI input; listed input timings to 1080p60, 1080i, 720p, 576p/i and 480p/i"
+  "passthrough": "HDMI loop out of the input signal"
+  "capture_summary": "H.265/H.264 dual-stream IP encode to 1920x1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Seller lists IP encode range 640x360 to 1920x1080 at 60p; vendor states encode up to 1080p60 with main and sub streams."
+      "source_url": "https://www.bhphotovideo.com/c/product/1610215-REG/avmatrix_se1217_h_265_264_hdmi_streaming.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.265/H.264 dual-stream encoding (main stream and sub stream); image and text overlay; mirror and flip"
+  "encoded_host_output": "H.265/H.264 over RTSP, RTP, RTMP, RTMPS, HTTP, UDP and SRT; unicast and multicast"
+  "audio": "HDMI embedded audio and 3.5 mm analog line input; AAC, G.711 and MPEG Layer 2 IP audio options; audio-only streaming option"
+  "os_support": "Standalone device; control through web UI"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/se1217-h-265-264-streaming-encoder/"
+    "title": "AVMATRIX SE1217 HDMI Streaming Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/2145231/Avmatrix-Se1217-H-265.html"
+    "title": "AVMATRIX SE1217 H.265 user manual (ManualsLib mirror)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1610215-REG/avmatrix_se1217_h_265_264_hdmi_streaming.html"
+    "title": "B&H AVMATRIX SE1217 specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page headline and manual confirm H.265/H.264 coding; encode ceiling 1080p60 with simultaneous main and sub streams."
+  - "HDR support is not specified by the manufacturer; HDR encode stays unknown."
+  - "HDMI loop out is passthrough, not an encoded output."
+"research_status": "documented"
+"research_group": "professional_capture"

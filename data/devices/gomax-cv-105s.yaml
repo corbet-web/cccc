@@ -1,0 +1,33 @@
+"id": "gomax-cv-105s"
+"brand": "GoMax"
+"model": "CV-105S"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/653"
+"origin": "Taiwan"
+"summary": "DVI to HDMI and audio scaler converter up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone converter"
+  "dvi_input": "DVI 1.0 input; 1080p60 conversion stated"
+  "conversion": "DVI scaled to HDMI with audio support"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/653"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/653"
+    "title": "GoMax CV-105S DVI scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No overview text survives on the page; facts come from the title and specification table."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

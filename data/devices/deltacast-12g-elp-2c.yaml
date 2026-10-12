@@ -1,0 +1,51 @@
+"id": "deltacast-12g-elp-2c"
+"brand": "Deltacast"
+"model": "DELTA-12G-elp 2C"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-2c/"
+"summary": "Dual-channel bidirectional 12G-SDI card with BNC connectors for up to 2x 4K60."
+"specs":
+  "host_interface": "PCIe Gen3 x4; low-profile, half-length"
+  "sdi_input": "2 bidirectional 12G-SDI channels, each for capture or playout; full-size BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to 2x 4K60 capture or playout"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "2160p60/59.94/50 and lower listed for 3840x2160 or 4096x2160 in 8 or 10-bit. HDR formats support stated at card level."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-2c/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed with 59.94/50, 1080i and psf variants."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-2c/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with proxy capture and colour converters; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Embedding or de-embedding per page"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-2c/"
+    "title": "DELTA-12G-elp 2C product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No 8K timing is listed on this page, so none is recorded."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

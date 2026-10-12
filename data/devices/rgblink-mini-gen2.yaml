@@ -1,0 +1,43 @@
+"id": "rgblink-mini-gen2"
+"brand": "RGBlink"
+"model": "mini 230-0001-03-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=229"
+"summary": "Discontinued second-generation mini switcher with 4 HDMI inputs, USB H.265 output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A 3.0 capture output; USB-C PD power at 12 V/1.5 A; 18 W max; LAN; 2.1-inch IPS screen"
+  "hdmi_input": "Four HDMI 1.3 inputs at 720p to 1080p60 (no 4K input row)"
+  "passthrough": "Two HDMI 1.3 outputs at 720p to 1080p60"
+  "capture_summary": "USB H.265 output at 1024x768p60, 1280x1024p60, 1360x768p60 and 1920x1080p30/50/60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB H.265 row lists 1920x1080 at 30, 50 and 60; the program feed mixes the HDMI inputs."
+      "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202408290837343227.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 (ITU-T H.265 / ISO/IEC 23008-2) USB output"
+  "encoded_host_output": "USB capture output; the intro also advertises YUY2 high-quality streaming without a YUY2 row in the spec table"
+  "audio": "Microphone and line audio inputs with multi-channel mix; 3.5 mm in and out"
+  "dimensions": "180 x 118 x 58 mm; 0.5 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202408290837343227.pdf"
+    "title": "Archived RGBlink mini Specification V1.4 vendor PDF (second generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; superseded by mini v3. The spec table names H.265 for USB while the intro advertises YUY2 streaming; both statements are preserved and the table value is used for the mode."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

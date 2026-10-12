@@ -1,0 +1,60 @@
+"id": "bzbgear-bg-stream-de"
+"brand": "BZBGEAR"
+"model": "BG-STREAM-DE"
+"category": "ip_encoder"
+"manufacturer_url": "https://bzbgear.com/product/bg-stream-de-full-hd-1080p60-1-channel-sdi-hdmi-encoder-decoder-with-audio/"
+"origin": "US brand; manufacturing country not established"
+"summary": "All-in-one SDI/HDMI encoder, decoder and USB-storage recorder; 1080p60 H.265/H.264 streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Gigabit Ethernet; USB 3.0 host port for storage plus USB 2.0 keyboard/mouse ports; web UI and local UI"
+  "hdmi_input": "HDMI 2.0 input; encode to 1080p60"
+  "sdi_input": "SDI input; encode to 1080p60"
+  "passthrough": "HDMI program output to 4K60; HDMI and SDI loop-through outputs"
+  "capture_summary": "1080p60 H.265/H.264 IP stream; MP4/TS/MOV recording to USB storage"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://bzbgear.com/product/bg-stream-de-full-hd-1080p60-1-channel-sdi-hdmi-encoder-decoder-with-audio/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://bzbgear.com/product/bg-stream-de-full-hd-1080p60-1-channel-sdi-hdmi-encoder-decoder-with-audio/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/AVC Baseline/Main/High profile hardware compression"
+  "encoded_host_output": "H.265/H.264 over RTSP, RTMP, HLS, TS, SRT; NDI HX and Dante AV-H on licensed variants; MP4/TS/MOV files to USB storage"
+  "os_support": "Standalone device; control through web UI or attached keyboard and mouse"
+  "audio": "3.5 mm analog input and output; AAC input streams"
+  "dimensions": "203 x 100 x 41 mm"
+"notes":
+  - "The unit also decodes network streams to its HDMI program output."
+  - "NDI HX and Dante AV-H support apply to specific licensed models."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP compliance described for licensed Dante AV-H operation; protected capture not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-stream-de-full-hd-1080p60-1-channel-sdi-hdmi-encoder-decoder-with-audio/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-stream-de-full-hd-1080p60-1-channel-sdi-hdmi-encoder-decoder-with-audio/"
+    "title": "BZBGEAR BG-STREAM-DE"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,35 @@
+"id": "rgblink-msp415"
+"brand": "RGBlink"
+"model": "MSP 415 HDMI 2.0 to HDBaseT Extender TX/RX 611-0415-00-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-415.html"
+"summary": "HDMI 2.0 HDBaseT extender set to 4096x2160p60 with HDCP 2.x, HDR, LAN, IR and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set; 24 V power; PoE to 125 mA; LAN on both ends"
+  "hdmi_input": "One HDMI 2.0 input on TX to 4096x2160p60 and 3840x2160p60 in 8-bit YUV 4:4:4"
+  "passthrough": "One HDMI 2.0 output on RX; HDBaseT over RJ45 between units with RS232 and IR both ends"
+  "capture_summary": "HDBaseT extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; HDBaseT extension with HDCP 2.x and HDR support per the intro"
+  "dimensions": "280 x 130 x 36 mm; 0.5 kg per unit"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Intro states support for HDCP 2.x and HDR technologies; capture behavior for protected inputs is not stated."
+    "scope": "passthrough"
+    "source_url": "https://www.rgblink.com/msp-signal-extenders/msp-415.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-415.html"
+    "title": "MSP 415 HDMI HDBaseT set product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR support describes extension passthrough, not HDR capture, so no HDR capture mode is recorded."
+  - "Transmission distance over Cat5/6 is not stated on the page."
+"research_status": "documented"
+"research_group": "professional_capture"

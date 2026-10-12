@@ -1,0 +1,27 @@
+"id": "clearclick-soundbeast-video-to-digital-converter"
+"brand": "ClearClick"
+"model": "SoundBeast Video to Digital Converter"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/soundbeast-video-to-digital-converter-record-video-audio-from-vcr-vhs-tapes-av-rca-hi8-camcorder-dvd-gaming-systems-saves-to-usb-flash-drive"
+"origin": "Brand origin not verified"
+"summary": "Simple standalone recorder for AV sources that saves MP4 to a USB flash drive with HDMI output for TV monitoring."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone recording to USB flash drive (64 GB included); no computer or drivers"
+  "passthrough": "HDMI Out port for watching the transfer on a TV, not an HDMI input loop"
+  "capture_summary": "Recording resolution unstated on the page"
+  "capture_modes": []
+  "onboard_encoding": "MP4 files; video codec unstated"
+"notes":
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/soundbeast-video-to-digital-converter-record-video-audio-from-vcr-vhs-tapes-av-rca-hi8-camcorder-dvd-gaming-systems-saves-to-usb-flash-drive"
+    "title": "SoundBeast Video to Digital Converter"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

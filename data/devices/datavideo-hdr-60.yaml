@@ -1,0 +1,65 @@
+"id": "datavideo-hdr-60"
+"brand": "Datavideo"
+"model": "HDR-60"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.datavideo.com/product/HDR-60"
+"summary": "Desktop SDI hard-drive recorder; MPEG-2 4:2:2 MXF/MOV files to removable SSD up to 125 Mbps."
+"specs":
+  "host_interface": "Standalone appliance; removable 2.5 inch HDD/SSD up to 1 TB connected to NLE via USB 2.0"
+  "sdi_input": "1x HD/SD-SDI with 8-channel embedded audio plus balanced mini-XLR analog audio"
+  "passthrough": "SDI input loopthrough plus HDMI and SDI playback outputs"
+  "capture_summary": "1080p24, 1080i, 720p and SD MPEG-2 recording in Long GOP or I-frame-only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 24
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "1080p23.97/24 progressive SDI input"
+      "source_url": "https://www.datavideo.com/product/HDR-60"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "1080i50/59.94/60 interlaced SDI input; 10 to 120 Mbps Long GOP or 80 to 125 Mbps I-frame-only"
+      "source_url": "https://www.datavideo.com/product/HDR-60"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "720p50/59.94/60 SDI input"
+      "source_url": "https://www.datavideo.com/product/HDR-60"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-2 Long GOP or I-frame-only, 4:2:0 or 4:2:2, 8 to 125 Mbps HD; uncompressed PCM 48 kHz 24-bit audio"
+  "standalone_recording": "MXF OP1A or MOV to removable HDD/SSD; NTFS file system"
+  "os_support": "Standalone operation; RS-232/422, GPI, timecode and genlock (black burst and tri-level)"
+  "audio": "8-channel SDI/HDMI embedded plus balanced analog stereo in and out"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datavideo.com/product/HDR-60"
+    "title": "Datavideo HDR-60 HD/SD Digital Video Recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Desktop sibling of the rackmount HDR-70 with identical recording specs."
+  - "SD 480i/576i inputs are also supported but no SD mode is recorded here."
+"research_status": "documented"
+"research_group": "professional_capture"

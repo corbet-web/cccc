@@ -1,0 +1,79 @@
+"id": "velocap-x-pro-3-0"
+"brand": "Velocap"
+"model": "X-Pro 3.0 (E300)"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone 4K30 H.264/H.265 recorder with simultaneous 1080p60 UVC PC capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.0 UVC to Windows, Linux or Mac; simultaneous USB/microSD and PC capture stated"
+  "hdmi_input": "HDMI 2.0 up to 4K60 with HDCP 2.2; RGB and YCbCr 4:4:4 to 12-bit"
+  "passthrough": "HDMI loopout up to 4K60"
+  "capture_summary": "4K30 H.264/H.265 local files; 1080p60 UVC PC stream"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": false
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-3-0/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": false
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-3-0/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": false
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture over USB-C in UVC mode; H.264/H.265 decoding format per the seller PC section"
+      "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-3-0/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 / H.265 hardware encoding; video bitrate 18/12/8/4 Mbps"
+  "encoded_host_output": "H.264/H.265 transfer over USB-C UVC up to 1080p60"
+  "standalone_recording": "USB storage / micro SD up to 512 GB card, 1 TB flash, 8 TB HDD"
+  "hdr_capture": "No HDR support stated; seller tech tab explicitly says the device does not support HDR"
+  "hdr_passthrough": "No HDR support stated; seller tech tab explicitly says the device does not support HDR"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; analog microphone/line mixing; AAC/MP2 48 kHz PCM audio at 128/192/320 kbps"
+  "os_support": "Windows, Linux and Mac UVC"
+  "uvc_uac": "UVC / UAC"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states 4K60 input with HDCP 2.2; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-3-0/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/akcesoria-i-uslugi/allegro/velocap-x-pro-3-0/"
+    "title": "C4i E300 Velocap X-Pro 3.0"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Seller features text also mentions MP3 audio-only recording, but the tech tab specifies AAC/MP2 48 kHz PCM at 128/192/320 kbps; the audio claim follows the tech tab."
+  - "Successor E350 raises local recording to 4K30 with more bitrate steps and 4K60 MJPEG PC capture; simultaneous PC plus local recording is stated for E300 but not for E350."
+  - "Tevii E300 is the OEM counterpart (see tevii-e300); firmware equivalence with this Velocap listing unverified."
+  - "1080p120 input is recorded as 1080p60; interlaced inputs halve the recorded frame rate per the seller table."
+"research_status": "documented"
+"research_group": "encoded_oem"

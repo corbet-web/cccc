@@ -1,0 +1,30 @@
+"id": "gomax-cv-503zk"
+"brand": "GoMax"
+"model": "CV-503ZK"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/178"
+"origin": "Taiwan"
+"summary": "HDMI 2.0 to 12G/6G/3G/HD/SD-SDI converter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 2.0 input; 4K UHD timings to 2160p60 stated"
+  "conversion": "HDMI 2.0 converted to 12G/6G/3G/HD/SD-SDI in real time with low-jitter output"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio support"
+  "formats": "4:2:2 video sampling stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/178"
+    "title": "GoMax CV-503ZK HDMI to 12G-SDI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

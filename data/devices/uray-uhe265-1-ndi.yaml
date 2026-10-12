@@ -1,0 +1,43 @@
+"id": "uray-uhe265-1-ndi"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-1-NDI"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-196.html"
+"summary": "HDMI to NDI and IP encoder with LCD display, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 x HDMI, HDCP supported without version stated"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.265/H.264 over IP including NDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.szuray.com/h-pd-196.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264; NDI output listed"
+  "encoded_host_output": "H.264/H.265 IP streams including NDI"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support without a version; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.szuray.com/h-pd-196.html"
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-196.html"
+    "title": "URayTech UHE265-1-NDI product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

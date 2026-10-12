@@ -1,0 +1,33 @@
+"id": "teradek-spark-4k"
+"brand": "Teradek"
+"model": "Spark 4K TX/RX"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/pages/spark-4k"
+"summary": "HDMI-only zero-delay wireless set for A/V workflows: 4Kp30 10-bit 4:2:2 video to 500 ft with a battery-powered lightweight transmitter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX pair; TX with internal battery (125 mins at 1080i59, 104 mins at 4Kp30 per vendor footnote) and horizontal mounting; no host capture driver"
+  "hdmi_input": "HDMI input on TX with HDMI output to the destination display on RX"
+  "passthrough": "Wireless transport only; 4Kp30 resolution with 10-bit 4:2:2 color"
+  "capture_summary": "No capture; zero-delay HDMI extension to 4Kp30"
+  "capture_modes": []
+  "onboard_encoding": "Zero-delay RF transmission; no H.264/H.265 output documented"
+  "audio": "Video and audio transported together per vendor page"
+  "os_support": "Standalone operation; switch-on-and-go pairing"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/pages/spark-4k"
+    "title": "Spark 4K page (HDMI 4Kp30 10-bit, 500 ft, zero-delay, battery)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Not related to BoxCast Spark or NewTek/NDI Spark products from other vendors; those are excluded from this record."
+  - "TX weighs 5.6 oz and is aimed at gimbals, tabletops and cameras."
+  - "The over-2-hours battery headline holds only at 1080i (125 mins); at 4Kp30 the footnote states 104 mins, under 2 hours."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

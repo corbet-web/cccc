@@ -1,0 +1,51 @@
+"id": "iodata-gv-huvc-4k"
+"brand": "I-O DATA"
+"model": "GV-HUVC/4K"
+"category": "usb_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-huvc4k"
+"origin": "Japan"
+"summary": "Discontinued 4K UVC HDMI-to-USB adapter with 4K30 NV12 output; predecessor of GV-HUVC/4KV."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 (USB 3.0); USB 2.0 fallback limited to SD sizes"
+  "hdmi_input": "HDMI x1; inputs up to 3840x2160 at maximum 30p"
+  "passthrough": "No HDMI loop output documented"
+  "capture_summary": "4K30 NV12 over USB 3.0"
+  "onboard_encoding": "Software encoding; UVC output"
+  "os_support": "Windows 11/10 (64-bit); macOS 10.13 to 13; bundled software Windows-only"
+  "hdr_capture": "HDR not supported"
+  "dimensions": "36 x 79 x 12 mm; 29 g"
+  "audio": "LPCM 48 kHz stereo"
+  "uvc_uac": "UVC stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "USB 3.0 connection; vendor states 3840x2160 output is NV12 only and 4K is limited to 30p"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-huvc4k/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Lower output resolutions use YUY2, NV12 or I420 depending on size, but per-resolution frame-rate pairings are not stated, so only the explicit 4K30 maximum is recorded as a mode."
+  - "Vendor states no support for CEC, HDCP, HDR or 3D video; QuickTime Player may drop frames at 4K."
+  - "This record covers the original GV-HUVC/4K; the later GV-HUVC/4KV adds 1440p support and a frame-rate adjustment app and is recorded separately."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the product does not support an HDCP function."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-huvc4k/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-huvc4k/spec.htm"
+    "title": "GV-HUVC/4K specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

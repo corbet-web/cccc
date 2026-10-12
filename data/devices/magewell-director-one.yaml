@@ -1,0 +1,52 @@
+"id": "magewell-director-one"
+"brand": "Magewell"
+"model": "Director One"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/director-one"
+"summary": "All-in-one switching, streaming and recording appliance with two HDMI 2.0 inputs and an HDMI monitor output; 1080p60 program stream and ISO recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Ethernet, Wi-Fi, 4G SIM and optional USB modem; standalone appliance with touchscreen, app and browser-based control"
+  "hdmi_input": "2x HDMI 2.0 Type-A; input to 4096x2160p60 with automatic down-conversion"
+  "other_inputs": "USB AV inputs: single USB-A to 1920x1080p60, dual USB-A at 1080p50 plus 1080p30, or USB-A plus USB-C at dual 1080p60; up to 3 simultaneous IP sources to 1080p60; phone camera, media files and web pages"
+  "hdmi_output": "HDMI 2.0 monitor output at 1920x1080p60 or 1080p50; program, preview, multi-view or input loop display"
+  "passthrough": "No passive loop-through output documented; outputs show switched program, preview or input images"
+  "capture_summary": "Program stream and recording to 1080p60; H.264/H.265 to 30 Mbps; 4 simultaneous streaming destinations"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Program stream or recording from switched scenes; show resolution 1080p."
+      "source_url": "https://www.magewell.com/tech-specs/director-one"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 program encoding; NDI HX3 output"
+  "encoded_host_output": "RTMP, RTMPS, SRT, RTSP and NDI HX3 to 4 destinations simultaneously"
+  "standalone_recording": "MP4 or MOV to 64 GB local storage or SD card; 2-channel ISO recording; files split by time or size"
+  "os_support": "Standalone appliance; control via touchscreen, mobile app, web UI, API and Control Hub"
+  "audio": "Mic/line in; 2-channel 48 kHz AAC program audio; audio output via HDMI"
+  "dimensions": "185.2 x 117.2 x 35.5 mm; about 709 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/director-one"
+    "title": "Director One specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/director-mini"
+    "title": "Director Mini product page with model comparison and SKUs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 552600000 from the vendor product comparison."
+  - "A live switcher, streamer and recorder in one box; categorized as an IP encoder as a streaming box."
+"research_status": "documented"
+"research_group": "professional_capture"

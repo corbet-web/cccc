@@ -1,0 +1,48 @@
+"id": "blackmagic-web-presenter-hd"
+"brand": "Blackmagic Design"
+"model": "Web Presenter HD"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+"summary": "HD streaming encoder with 12G-SDI input, H.264 RTMP/SRT streaming, USB webcam output and monitor outs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB-C webcam output; Ethernet for streaming, control and updates"
+  "sdi_input": "1 x SDI input with 1.5G, 3G, 6G and 12G rates; HD inputs to 1080p60 and Ultra HD inputs accepted"
+  "capture_summary": "1080p60 USB webcam output; 1080p60 H.264 RTMP and SRT streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "conditions": "USB webcam output up to 1080p60 for use with any webcam-compatible software."
+      "source_url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "sdi"
+      "conditions": "Direct live streaming over Ethernet via RTMP or SRT in H.264; vendor streaming table tops out at 1080p60."
+      "source_url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming engine for H.264 RTMP and SRT streaming"
+  "monitor_out": "SDI and HDMI monitor outputs at 1080p50, 1080p59.94 or 1080p60"
+  "os_support": "Mac, Windows, Linux and Chrome OS listed for compatible software; webcam output works with any webcam-compatible software"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+    "title": "Blackmagic Web Presenter technical specifications (Web Presenter HD section, archived 2024-01-19)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued: the live vendor URL now serves the Streaming Processors range, so this record rests on the archived vendor page."
+  - "No pixel format is stated for the webcam output, so format and codec stay null on that mode."
+"research_status": "documented"
+"research_group": "professional_capture"

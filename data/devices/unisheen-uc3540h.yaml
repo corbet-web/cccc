@@ -1,0 +1,51 @@
+"id": "unisheen-uc3540h"
+"brand": "Unisheen"
+"model": "UC3540H"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3540h-quad-hdmi-1080p-pcie-x4-video-capture-card--low-latency-multi-camera-input-for-live-production--conferencing"
+"summary": "Quad-channel HDMI PCIe x4 capture card; 1080p60 per channel with YUV2 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4; compatible with x8 and x16 slots"
+  "hdmi_input": "4x HDMI 1.4a; 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "1080p60 and 720p50/60 capture; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3540h-quad-hdmi-1080p-pcie-x4-video-capture-card--low-latency-multi-camera-input-for-live-production--conferencing"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3540h-quad-hdmi-1080p-pcie-x4-video-capture-card--low-latency-multi-camera-input-for-live-production--conferencing"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "HDMI embedded"
+  "dimensions": "98x87 mm; full-height bracket"
+"notes":
+  - "All four HDMI channels share the stated timing list."
+  - "1080i input is listed but does not establish a progressive capture mode, so no interlaced-derived mode is recorded."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3540h-quad-hdmi-1080p-pcie-x4-video-capture-card--low-latency-multi-camera-input-for-live-production--conferencing"
+    "title": "UC3540H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

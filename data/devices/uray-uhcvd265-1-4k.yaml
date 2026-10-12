@@ -1,0 +1,27 @@
+"id": "uray-uhcvd265-1-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHCVD265-1-4K"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-159.html"
+"summary": "4K IP decoder to simultaneous HDMI, CVBS and VGA outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI, CVBS and VGA outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes up to 4 IP streams to HDMI, CVBS and VGA, 4K30 and 1080p60"
+  "capture_modes": []
+  "decode_outputs": "HDMI plus CVBS plus VGA simultaneously"
+  "onboard_decoding": "H.265, H.264, MJPEG; 4K30 and 1080p60 decode stated"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-159.html"
+    "title": "URayTech UHCVD265-1-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

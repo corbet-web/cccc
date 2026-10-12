@@ -1,0 +1,47 @@
+"id": "kiloview-e1-ndi"
+"brand": "Kiloview"
+"model": "E1 NDI"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/ndi/ndi-wired/"
+"summary": "Legacy wired NDI|HX encoder: SDI input with loop, 1080p60 main stream, plus SRT/RTMP, SD/TF/USB/NAS recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Wired Ethernet; standalone appliance with web UI"
+  "sdi_input": "SDI input with loop for monitoring"
+  "passthrough": "SDI loop for monitoring"
+  "capture_summary": "1080p60 NDI|HX (H.264) over IP from SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI HX"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; page states main stream up to 1080p60 across NDI|HX, RTSP, RTMP, SRT, HLS and TS-UDP"
+      "source_url": "https://www.kiloview.com/en/ndi/ndi-wired/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 NDI|HX; main stream up to 1080p60, sub stream up to 720p60; bitrate 64 kbps to 40 Mbps"
+  "encoded_host_output": "NDI|HX plus RTSP/RTMP/SRT/HLS/TS-UDP/Onvif; up to 16 platforms via dual streams"
+  "streaming_protocols": "NDI|HX, RTSP, RTMP/RTMPS, SRT, HLS, TS-UDP, Onvif"
+  "standalone_recording": "SD/TF, USB or NAS; simultaneous with streaming"
+  "audio": "Embedded and analog audio encoding; voice intercom support"
+  "os_support": "Standalone operation with web UI; NDI webcam input tool on the host side"
+  "latency": "Encoding under 67 ms claimed; 1.5 Mbps at 1080p typical"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/ndi/ndi-wired/"
+    "title": "Kiloview HDMI/SDI to NDI Wired Encoder (E1/E2 NDI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "E1 NDI SDI in/loop, E2 NDI HDMI in/loop; NDI|HX plus others; main 1080p60/sub 720p60; SD/TF/USB/NAS recording."
+"notes":
+  - "Legacy product absent from the current product center; SDI sibling of the E2 NDI."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

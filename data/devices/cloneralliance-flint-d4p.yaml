@@ -1,0 +1,54 @@
+"id": "cloneralliance-flint-d4p"
+"brand": "ClonerAlliance"
+"model": "Flint D4P CA-1480FPP"
+"category": "usb_capture"
+"origin": "US marketed brand; manufacturing origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-flint-d4p/"
+"summary": "Discontinued dual-HDMI picture-in-picture capture device with 4K inputs and 1080p60 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C with UVC standard; plug and play"
+  "hdmi_input": "Dual HDMI inputs; HD1 up to 4K60, 1080p144 and 1080p120; HD2 up to 4K30, 1080p120 and 1080p60; NTSC, PAL"
+  "passthrough": "HDMI pass-through; HD1 up to 4K60, HD2 up to 4K30; input to output latency about 17 ms"
+  "capture_summary": "1080p60 MJPEG or YUY2 capture to PC with picture-in-picture overlay"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG / YUY2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Dual 4K inputs overlaid as picture-in-picture and captured as 1080p60"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-d4p/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG and YUY2 output; no H.264/H.265 output established"
+  "encoded_host_output": "MJPEG and YUY2 USB output; up to 140 Mbps supported by software"
+  "standalone_recording": "No"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Line in, mic in and external audio in; line out; PCM or auto setting"
+  "os_support": "Mac, Windows, Linux and Android"
+  "uvc_uac": "UVC standard, plug and play; UAC not independently specified"
+  "latency": "Input to output latency about 17 ms"
+  "dimensions": "5.7 x 4.3 x 0.9 inches; 7.8 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-flint-d4p/"
+    "title": "ClonerAlliance Flint D4P - Standalone Dual-4K Video Overlay Device and Audio Mixing Station."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Comparison table labels Flint D4P CA-1480FPP as discontinued; the product page shows no price or buy button."
+  - "The 4K60 and 4K30 input maxima must not be combined with 1080p60 capture into 4K capture modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

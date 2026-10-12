@@ -1,0 +1,38 @@
+"id": "aja-ha5-12g"
+"brand": "AJA Video Systems"
+"model": "HA5-12G"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/ha5-12g"
+"origin": "United States"
+"summary": "Mini-converter taking HDMI 2.0b to dual 12G-SDI outputs to 4096x2160p60; HDCP decryption not supported."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "hdmi_input": "1x HDMI Type A v2.0b input with HDR Infoframe decoding and VPID generation"
+  "passthrough": "2x 12G-SDI distribution outputs; conversion-only path, no capture"
+  "capture_summary": "No capture; HDMI-to-SDI conversion to 4096x2160p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "HDMI embedded audio to SDI embedded audio"
+"notes":
+  - "Fiber SFP variant (HA5-12G-T and ST version) shares the conversion path and is not a separate record."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec states HDCP decryption is not supported and SDI outputs are unencrypted by definition."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/ha5-12g"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ha5-12g"
+    "title": "HA5-12G product page (HDMI input, SDI outputs, HDCP)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ha5-12g/spec-sheet.pdf"
+    "title": "HA5-12G spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

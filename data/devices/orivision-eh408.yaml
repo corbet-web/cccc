@@ -1,0 +1,29 @@
+"id": "orivision-eh408"
+"brand": "Orivision"
+"model": "ZY-EH408"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20220501224051/https://orivision.cn/"
+"origin": "China, Nantong"
+"summary": "Discontinued 8-channel UHD 4K HDMI H.264 encoder; detail specs not archived."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance with network streaming; details not archived"
+  "hdmi_input": "8 HDMI inputs stated with UHD 4K support"
+  "capture_summary": "H.264 over IP from 8 HDMI channels; encode rates not archived"
+  "capture_modes": []
+  "onboard_encoding": "H.264 (MPEG-4 AVC) stated; rates not archived"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220501224051/https://orivision.cn/"
+    "title": "Orivision home page snapshot 2022-05-01, ZY-EH408 listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived home lists ZY-EH408 as an 8-channel UHD 4K H.264 HDMI encoder; absent from the current site."
+"notes":
+  - "The vendor detail page for this model has no archived capture, so modes and specs stay unknown."
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued."
+"research_status": "partial"
+"research_group": "encoded_oem"

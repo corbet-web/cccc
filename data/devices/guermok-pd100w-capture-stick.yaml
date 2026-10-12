@@ -1,0 +1,56 @@
+"id": "guermok-pd100w-capture-stick"
+"brand": "Guermok"
+"model": "4K USB3.0 HDMI Capture Card with PD 100W 2K@30FPS"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/GUERMOKForYourEletronics/page/F025D2FE-672A-40C0-9703-FAC2F1EFC07B"
+"origin": "Brand origin not verified"
+"summary": "1080p60/2K30 HDMI to USB capture stick with PD100W host charging; no loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C/A; plug and play, no drivers; PD 3.0 100W charging for the USB-C host side"
+  "hdmi_input": "4K@30Hz input stated"
+  "passthrough": "No HDMI loopout; capture use only, not for direct casting"
+  "capture_summary": "1080p60 or 2K30 output; YUY2 and MJPEG supported but not mapped per resolution"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows 7/8/10/11, Mac OS, Android 5.0 and above, Linux"
+  "audio": "HDMI embedded audio; no separate microphone port stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/dp/B0DQDBBXVX"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/dp/B0DQDBBXVX"
+      "evidence_type": "seller"
+"notes":
+  - "Same output class as guermok-usb-capture-stick-2k30 with added PD charging; the listing names no chipset, so no identity claim is made."
+  - "Charging applies to the USB-C host side only and needs a 100W charger, per the listing."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.amazon.com/dp/B0DQDBBXVX"
+    "title": "Guermok 4K USB3.0 HDMI Capture Card with PD 100W Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Listing says to disable HDCP if a PS5 shows a black screen."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "seller"
+    "source_url": "https://www.amazon.com/dp/B0DQDBBXVX"
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

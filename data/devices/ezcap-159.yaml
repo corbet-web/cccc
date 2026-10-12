@@ -1,0 +1,33 @@
+"id": "ezcap-159"
+"brand": "ezcap"
+"model": "159 Video Grabber WinMac"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap159"
+"summary": "Composite and S-Video USB digitizer with snapshot button and 64-bit driver."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 with driver installation"
+  "analog_input": "Composite plus S-Video"
+  "passthrough": "No passthrough documented"
+  "capture_summary": "Standard-definition PAL and NTSC class; no exact mode stated"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 7/8/10/11; Mac OS X 10.10 and above"
+  "dimensions": "73 x 30 x 22 mm; 67 g"
+  "audio": "Analog audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap159"
+    "title": "ezcap159 Video Grabber WinMac official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only 480-class PAL and NTSC support is stated, so no width, height, frame rate or codec mode is recorded."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

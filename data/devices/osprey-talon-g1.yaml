@@ -1,0 +1,58 @@
+"id": "osprey-talon-g1"
+"brand": "Osprey Video"
+"model": "Talon G1"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20191122020935/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-g1-g2"
+"summary": "Discontinued fanless H.264 streaming encoder with 3G-SDI, HDMI and composite inputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+    - "analog"
+  "host_interface": "Ethernet; standalone appliance with web UI"
+  "hdmi_input": "1 HDMI 1.4 input for 4K30 UHD signals; encoded input resolutions to 1920x1080p60; embedded HDMI audio"
+  "sdi_input": "1 3G-SDI input; encoded input resolutions to 1920x1080p60; embedded SDI audio"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p60 H.264 encoding to 50 Mbps on up to three simultaneous streams"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "http://web.archive.org/web/20191122020935/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-g1-g2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20191122020935/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-g1-g2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC) to 50 Mbps output; full, half, quarter and sixth frame-rate options"
+  "encoded_host_output": "H.264 over RTMP, UDP, RTP, RTSP, MPEG-2 TS and Zixi; up to three simultaneous encodes plus TS archive to USB or network drive"
+  "os_support": "Standalone appliance; browser-based control"
+  "audio": "Embedded SDI and HDMI plus analog unbalanced stereo; AAC-LC and AAC-HE encoding; 32, 44.1 and 48 kHz"
+  "dimensions": "Fanless; 9 to 17 VDC at 6 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191122020935/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-g1-g2"
+    "title": "Talon G1/G2 encoders page, archived vendor page (G1, 96-02010)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page lists a 4K30 UHD HDMI input but caps encoded HDMI input resolutions at 1920x1080p60; no 4K encode mode is recorded."
+  - "Composite PAL/NTSC ingest is stated without encode resolutions, so no analog mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

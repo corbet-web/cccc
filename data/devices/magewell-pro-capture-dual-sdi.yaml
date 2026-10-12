@@ -1,0 +1,46 @@
+"id": "magewell-pro-capture-dual-sdi"
+"brand": "Magewell"
+"model": "Pro Capture Dual SDI 11060"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-dual-sdi"
+"summary": "Two-channel SD/HD/3G-SDI PCIe capture card with loop through; inputs to 2048x1080 per channel."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe Gen2 x4"
+  "sdi_input": "2x SD/HD/3G SDI on BNC; input to 2048x1080"
+  "passthrough": "SDI loop through on 2x SMA (BNC adapter cables included)"
+  "capture_summary": "Capture resolutions up to 2048x2160 per channel; frame rates up to 144 fps with about 80 fps maximum at 1920x1080; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Per channel. Page gives only ceilings: capture up to 2048x2160, up to 144 fps (about 80 fps maximum at 1920x1080); SDI input to 2048x1080."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-dual-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "os_support": "Windows, Linux and macOS"
+  "audio": "Up to 8 mono channels at 48 kHz from SDI embedded audio"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-dual-sdi"
+    "title": "Pro Capture Dual SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/pro-capture/list"
+    "title": "Pro Capture list page with part numbers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11060 from the vendor Pro Capture list page."
+"research_status": "documented"
+"research_group": "professional_capture"

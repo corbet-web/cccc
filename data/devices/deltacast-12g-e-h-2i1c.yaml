@@ -1,0 +1,51 @@
+"id": "deltacast-12g-e-h-2i1c"
+"brand": "Deltacast"
+"model": "DELTA-12G-e-h 2i1c"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-2i1c/"
+"summary": "Twelve-port SDI card with 8 fixed inputs and 4 bidirectional channels; 3 ports reach 12G."
+"specs":
+  "host_interface": "PCIe Gen3 x8; standard height, shorter than half-length"
+  "sdi_input": "8 fixed inputs plus 4 bidirectional channels; 3 ports to 12G-SDI, rest to 3G-SDI; Micro BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K via single-link 6G/12G, 2SI or Square Division on the 12G-capable ports"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "2160p60/59.94/50 and lower listed for 3840x2160 or 4096x2160 in 8 or 10-bit. Only 3 of 12 ports reach 12G. HDR appears only as metadata in the ancillary list, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-2i1c/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed with 59.94/50, Level A and B variants, 1080i and psf variants."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-2i1c/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with scalers on each input; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Embedding or de-embedding per page"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-2i1c/"
+    "title": "DELTA-12G-e-h 2i1c product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No 8K timing is listed on this page, so none is recorded."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

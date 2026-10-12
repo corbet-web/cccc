@@ -1,0 +1,43 @@
+"id": "magewell-eco-capture-dual-sdi-m2"
+"brand": "Magewell"
+"model": "Eco Capture Dual SDI M.2"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/eco-capture-dual-sdi-m2"
+"summary": "Two-channel SD/HD/3G-SDI M.2 capture card; inputs to 2048x1080 with no loop-through stated."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 2280 Type M, PCIe Gen2 x2"
+  "sdi_input": "2x SD/HD/3G SDI on MMCX (BNC cables included); input to 2048x1080"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture resolutions up to 2048x1080; frame rates up to 144 fps with about 80 fps maximum at 1920x1080; NV12, YUY2 and BGR24"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Per channel. Page gives only ceilings: capture up to 2048x1080, up to 144 fps (about 80 fps maximum at 1920x1080)."
+      "source_url": "https://www.magewell.com/tech-specs/eco-capture-dual-sdi-m2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "os_support": "Windows and Linux; macOS not listed"
+  "audio": "Up to 8 mono channels at 48 kHz from SDI embedded audio"
+  "dimensions": "22 x 80 mm, M.2 2280"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/eco-capture-dual-sdi-m2"
+    "title": "Eco Capture Dual SDI M.2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No 10-bit capture formats are listed for this card."
+"research_status": "documented"
+"research_group": "professional_capture"

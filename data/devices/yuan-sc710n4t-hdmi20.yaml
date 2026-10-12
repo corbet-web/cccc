@@ -1,0 +1,43 @@
+"id": "yuan-sc710n4t-hdmi20"
+"brand": "YUAN"
+"model": "SC710N4T HDMI2.0"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/349"
+"summary": "Four-channel PCIe HDMI 2.0 raw capture card over a dual PCIe x4 link; 4K60 per channel with quad-link 8K60 input support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4 Gen2 plus PCIe x4 Gen2, full height 151.68x101.02 mm"
+  "hdmi_input": "4x HDMI 2.0; single, dual and quad-link modes"
+  "passthrough": "3840x2160p60/50 video output listed; loop semantics not stated"
+  "capture_summary": "4K60 raw capture per channel; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/349"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10 and Linux 2.6.14+ listed"
+  "audio": "4x HDMI embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/349"
+    "title": "YUAN SC710N4T HDMI2.0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists YV12, NV12, YUY2, RGB24, RGB32, V410, Y410, P010 and P210 capture formats, but per-format frame rates are not tabulated, so format and bit depth stay null."
+  - "Page lists a 3840x2160p60/50 video output alongside N/A video processing; whether it is a loop-through is not stated."
+"research_status": "partial"
+"research_group": "professional_capture"

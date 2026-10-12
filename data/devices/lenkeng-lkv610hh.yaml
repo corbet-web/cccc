@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv610hh"
+"brand": "Lenkeng"
+"model": "LKV610HH"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/241/type/types"
+"summary": "4K120-capable point-to-point HDMI extender kit: 60 m at 4K60 and 25 m at 4K120 over CAT6/6A/7."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone HDMI TX and RX kit on DC 5 V / 1 A"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4K120, 1440p144 and 1080p120"
+  "conversion": "Zero-latency one-to-one extension over CAT6/6A/7: 4K60 to 60 m, 1440p144 to 30 m, 4K120 to 25 m; IR passback; RS-232 passthrough; 3.5 mm audio output"
+  "audio": "PCM, Dolby Digital 5.1 and DTS 5.1 pass-through"
+  "power": "DC 5 V / 1 A; TX and RX 3 W or less each"
+  "dimensions": "85.0 (L) x 76.0 (W) x 20.6 (H) mm; TX 185 g, RX 185 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 2.2 and HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/241/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/241/type/types"
+    "title": "LKV610HH 4K120 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

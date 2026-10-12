@@ -1,0 +1,58 @@
+"id": "roland-v-4ex"
+"brand": "Roland"
+"model": "V-4EX"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/v-4ex/"
+"origin": "Japan"
+"summary": "Four-channel SD video mixer with HDMI input/output and Motion JPEG USB streaming output at 480p/576p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB Type-B for streaming and remote control"
+  "hdmi_input": "4 x HDMI type A; inputs 1-3 accept SD progressive, input 4 accepts up to 1080p and WUXGA RGB"
+  "capture_summary": "480p (NTSC) or 576p (PAL) Motion JPEG USB program output"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "NTSC system setting; internal processing is 480p and the frame rate is not stated."
+      "source_url": "https://proav.roland.com/global/products/v-4ex/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "PAL system setting; internal processing is 576p and the frame rate is not stated."
+      "source_url": "https://proav.roland.com/global/products/v-4ex/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Motion JPEG USB output; recording happens on the connected computer"
+  "os_support": "Video Capture for VR software for Windows and QuickTime on Mac; USB output works with webcam-compatible streaming software"
+  "audio": "Stereo RCA input embeddable into HDMI outputs and USB stream; audio mixer with delay; USB stereo 48 kHz 16-bit"
+  "dimensions": "225 x 296 x 105 mm; 2.6 kg"
+"notes":
+  - "Input 4 also takes RGB/component on HD DB-15 and S-video, and all inputs take composite; described here as hdmi, vga and analog interfaces."
+  - "Output can be scaled up to 1080p or 1920x1200 on HDMI, but the USB streaming path stays at SD resolution."
+"sources":
+  - "url": "https://proav.roland.com/global/products/v-4ex/specifications/"
+    "title": "Roland V-4EX specifications (inputs, USB video format)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP compliance and mixing of protected sources such as game consoles and Blu-ray players; USB-stream capture of protected content is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/v-4ex/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

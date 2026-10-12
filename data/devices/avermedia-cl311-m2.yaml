@@ -1,0 +1,42 @@
+"id": "avermedia-cl311-m2"
+"brand": "AVerMedia"
+"model": "CL311-M2"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CL311-M2"
+"summary": "Low-profile PCIe HDMI plus analog frame grabber capturing up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "PCIe Gen2 x1 (low profile)"
+  "hdmi_input": "HDMI 1.3a with HDCP 1.3 listed; also composite, S-Video and component via dongle"
+  "passthrough": "None documented"
+  "capture_summary": "1920x1080 at 60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "input": "hdmi"
+      "conditions": "HDMI input"
+      "source_url": "https://professional.avermedia.com/product-detail/CL311-M2"
+      "evidence_type": "manufacturer"
+  "video_format": "YUY2 / YVYU / UYVY at 8-bit"
+  "onboard_encoding": "Not established"
+  "audio": "Embedded HDMI plus analog L/R at 48/44.1/32 kHz"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux driver listed on the vendor download page"
+  "dimensions": "138 x 68.78 mm; 4.6 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CL311-M2"
+    "title": "CL311-M2 PCIe frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Input lists HDCP 1.3 support, but no statement says protected content can be captured, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,31 @@
+"id": "blackmagic-mini-converter-sdi-to-audio-4k"
+"brand": "Blackmagic Design"
+"model": "Mini Converter SDI to Audio 4K"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "SDI audio de-embedder to 4 channels analog or 8 channels AES/EBU with SDI loop output for SD, HD and 6G-SDI to 2160p30."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "SDI input de-embedded to analog and AES/EBU audio with re-clocked SDI loop output up to 2160p30"
+  "max_format": "2160p30"
+  "audio": "4 channels balanced analog and 8 channels AES/EBU outputs"
+  "host_interface": "Standalone converter; USB for configuration and updates; mini switches"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (SDI to Audio 4K section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists redundant SDI input with automatic switch over on loss of the main input."
+"research_status": "documented"
+"research_group": "professional_capture"

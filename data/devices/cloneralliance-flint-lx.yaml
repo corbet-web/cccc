@@ -1,0 +1,53 @@
+"id": "cloneralliance-flint-lx"
+"brand": "ClonerAlliance"
+"model": "Flint LX CA-1080FL"
+"category": "usb_capture"
+"origin": "US marketed brand; manufacturing origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-flint-lx/"
+"summary": "Portable USB 3.0 Type-A capture device with 1080p60 capture and HDMI pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-A output to host; UVC plug and play, no driver needed"
+  "hdmi_input": "HDMI input up to 3840x2160 at 30 Hz; NTSC, PAL"
+  "passthrough": "HDMI pass-through output; passthrough resolution not stated"
+  "capture_summary": "1080p60 MJPEG or YUY2 capture to PC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG / YUY2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Uncompressed 1080p60 capture with HDMI out"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-lx/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG and YUY2 output; no H.264/H.265 output established"
+  "encoded_host_output": "MJPEG and YUY2 USB output; up to 140 Mbps supported by software"
+  "standalone_recording": "No"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio"
+  "os_support": "Windows, Android, Mac and Linux"
+  "uvc_uac": "UVC standard, plug and play; UAC not independently specified"
+  "latency": "Ultra-low latency claimed; no numerical specification"
+  "dimensions": "3.7 x 1.5 x 0.8 inches; 1.4 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-flint-lx/"
+    "title": "ClonerAlliance Flint LX - USB 3.0 Game Capture Device at 1080p 60fps"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 4K input timing must not be combined with 1080p60 capture into a 4K capture mode."
+"research_status": "documented"
+"research_group": "encoded_oem"

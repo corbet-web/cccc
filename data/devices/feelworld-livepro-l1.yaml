@@ -1,0 +1,53 @@
+"id": "feelworld-livepro-l1"
+"brand": "FEELWORLD"
+"model": "LIVEPRO L1"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-livepro-l1-multi-format-video-mixer-switcher-4-x-hdmi-inputs-multi-camera-production-usb3.0-live-streaming-667"
+"summary": "Four-HDMI live switcher with USB 3.0 UVC streaming output to 1080p60 and HDMI program output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-A 3.0 for live streaming; UVC compliant"
+  "hdmi_input": "4 x HDMI inputs; SMPTE 720p50/60, 1080i50/60, 1080p23/24/30/50/60 plus VESA to 1920x1200 at 60"
+  "passthrough": "1 x HDMI output with 6-picture PVW or PGM; SMPTE 720p50/60, 1080p24/25/30/50/60 plus VESA rows"
+  "capture_summary": "USB 3.0 streaming at 1280x720p50/60, 1280x1024p60, 1360x768p60 and 1920x1080p24/25/30/50/60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 streaming row lists 1920x1080 at 24, 25, 30, 50 and 60; program feed mixes the four HDMI inputs."
+      "source_url": "https://www.feelworld.cn/feelworld-livepro-l1-multi-format-video-mixer-switcher-4-x-hdmi-inputs-multi-camera-production-usb3.0-live-streaming-667"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 streaming row lists 1280x720 at 50 and 60."
+      "source_url": "https://www.feelworld.cn/feelworld-livepro-l1-multi-format-video-mixer-switcher-4-x-hdmi-inputs-multi-camera-production-usb3.0-live-streaming-667"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; USB output stated as UVC capture"
+  "uvc_uac": "USB capture video complying with UVC stated"
+  "audio": "Audio line input and output; microphone needs an external audio interface or MIC-to-Line device"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-livepro-l1-multi-format-video-mixer-switcher-4-x-hdmi-inputs-multi-camera-production-usb3.0-live-streaming-667"
+    "title": "FEELWORLD LIVEPRO L1 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB streaming format and bit depth are unstated, so the modes carry null format."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

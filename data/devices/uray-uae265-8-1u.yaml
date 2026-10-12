@@ -1,0 +1,28 @@
+"id": "uray-uae265-8-1u"
+"brand": "URayTech/URayCoder"
+"model": "UAE265-8-1U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-286.html"
+"summary": "1U rack 8-channel analog AV/CVBS to IP encoder; specifications are image-only on the page."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "passthrough": "No loop-out established in text"
+  "capture_summary": "8-channel analog encoding over IP; no machine-readable resolution, frame-rate or codec combination"
+  "capture_modes": []
+  "onboard_encoding": "Codecs not stated in text"
+  "encoded_host_output": "IP streams; details not stated in text"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Page body is dashboard screenshots without machine-readable spec text, so no capture mode is recorded; research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-286.html"
+    "title": "URayTech UAE265-8-1U product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

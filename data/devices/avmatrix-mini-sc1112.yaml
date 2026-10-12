@@ -1,0 +1,31 @@
+"id": "avmatrix-mini-sc1112"
+"brand": "AVMATRIX"
+"model": "Mini SC1112"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/3g-sdi-to-hdmi-converter/"
+"summary": "Pocket-size SDI to HDMI mini converter with SDI loop-out and full-size connectors."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter"
+  "sdi_input": "SDI input converted to HDMI with SDI loop-out stated"
+  "passthrough": "SDI loop-out of the input stated"
+  "capture_summary": "No capture; one-way SDI to HDMI mini conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/3g-sdi-to-hdmi-converter/"
+    "title": "AVMATRIX Mini SC1112 SDI to HDMI mini converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states no maximum resolution; 3G-SDI naming alone is not recorded as a 1080p60 timing."
+  - "Function/parameter tabs are spec images and were not transcribed."
+  - "No HDCP statement found on the vendor page."
+"research_status": "partial"
+"research_group": "professional_capture"

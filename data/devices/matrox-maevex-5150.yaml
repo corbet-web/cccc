@@ -1,0 +1,47 @@
+"id": "matrox-maevex-5150"
+"brand": "Matrox Video"
+"model": "Maevex 5150 encoder (MVX-E5150F)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Single-HDMI Full HD H.264 AV-over-IP encoder appliance with local pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "10/100/1000 Base-T Ethernet; standalone appliance"
+  "hdmi_input": "1x HDMI with L-PCM audio; DVI sources via DVI-to-HDMI adapter; up to 1080p60 and 1920x1200"
+  "passthrough": "HDMI local pass-through plus VGA confidence preview"
+  "capture_summary": "1080p60 H.264 single-channel stream and record"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_maevex_5100_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC, Main profile up to level 4.2; 100 Kbps to 25 Mbps"
+  "standalone_recording": "Recording to shared network or NAS drive"
+  "os_support": "PowerStream management software on a Windows PC"
+  "audio": "HDMI digital L-PCM plus analog stereo line in/out; AAC-LC encoding"
+  "dimensions": "21.59 x 2.59 x 10.16 cm (8.50 x 1.02 x 4.00 in)"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_maevex_5100_datasheet.pdf"
+    "title": "Maevex 5100 series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.fullcompass.com/common/files/20121-MaevexUserGuide.pdf"
+    "title": "Maevex 5100 series user guide (Matrox-authored, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Decoder-only Maevex 5150 decoder (MVX-D5150F) and encoder/decoder bundle are related models, not separate capture records."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

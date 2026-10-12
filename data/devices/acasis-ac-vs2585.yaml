@@ -1,0 +1,39 @@
+"id": "acasis-ac-vs2585"
+"brand": "ACASIS"
+"model": "AC-VS2585"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/pages/acasis-product-drivers"
+"summary": "USB4 40 Gbps external capture card with one HDMI input at 4K60 per vendor driver listing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB4 40 Gbps external box; vendor driver filename states Thunderbolt HDMI-4K60"
+  "hdmi_input": "Single HDMI input stated in vendor driver listing"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "4K60 stated for the single HDMI channel card"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/pages/acasis-product-drivers"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Windows driver listed; macOS support not established"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/pages/acasis-product-drivers"
+    "title": "ACASIS capture card drivers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only evidence is the vendor driver listing AC-VS2585 (USB4 40Gbps HDMI-4K60) under Windows drivers; no product page or manual found."
+  - "Capture pixel format and loop-out not stated."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

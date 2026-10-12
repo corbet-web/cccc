@@ -13,6 +13,8 @@
   "hdr_passthrough": "HDR / Dolby Vision"
   "vrr": "VRR/ALLM"
   "edid_controls": "EDID presets and copy; scaler control per output"
+  "input_interfaces":
+    - "hdmi"
 "notes":
   - "Manufacturer-authored manual hosted on Amazon; the manual filename is Italian."
   - "HyperHDR threads report compatibility issues; no HDCP version test established."

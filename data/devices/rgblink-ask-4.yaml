@@ -1,0 +1,66 @@
+"id": "rgblink-ask-4"
+"brand": "RGBlink"
+"model": "ASK 4 450-4003-01-1"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/prostream/ask-4.html"
+"summary": "4K30 wireless video transmission system with HDMI loop, HDMI output and 1080p60 UVC output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX set; USB-C DC in with NP-F battery plates; RX UVC USB-C output; 1.47-inch LCD"
+  "hdmi_input": "One HDMI input on TX to 3840x2160p30 with HDMI loop output"
+  "passthrough": "One HDMI output on RX at 3840x2160p30 or 1920x1080p60; 5 GHz H.265 wireless at 60 Mbps with 0.1 s or less latency"
+  "capture_summary": "RX UVC output in YUY2 or MJPEG at 1080p60 over USB 3.0 or 1080p30 over USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC row lists YUY2/MJPEG 1920x1080p60 over USB 3.0 from the wireless HDMI source; plug-and-play UVC output per the intro."
+      "source_url": "https://www.rgblink.com/prostream/ask-4.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC row lists YUY2/MJPEG 1920x1080p60 over USB 3.0 from the wireless HDMI source."
+      "source_url": "https://www.rgblink.com/prostream/ask-4.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC row lists YUY2/MJPEG 1920x1080p30 over USB 2.0."
+      "source_url": "https://www.rgblink.com/prostream/ask-4.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 wireless video codec at 60 Mbps"
+  "encoded_host_output": "UVC output in YUY2 or MJPEG; no H.264/H.265 host output stated"
+  "audio": "3.5 mm audio out on TX and RX"
+  "dimensions": "108.5 x 69.7 x 27.2 mm per unit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/prostream/ask-4.html"
+    "title": "ASK 4 4K wireless video transmission system product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmission: 450 m for 1TX to 1RX, 300 m for 1TX to 3RX, 200 m for 1TX to 5RX; up to 5 receivers per transmitter."
+  - "Compatible sources named include PC, laptop, PS4, PS5, TV box and camera."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

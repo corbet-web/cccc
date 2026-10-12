@@ -1,0 +1,41 @@
+"id": "tbs-2602v2"
+"brand": "TBS"
+"model": "2602V2"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2602v2-h.264-or-h.265-3g-sdi-to-ip-video-encoder.html"
+"summary": "Single-input 3G-SDI streaming encoder with SDI loop out; dual-stream H.265/H.264 encode to 1080p60 over IP."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet with web GUI"
+  "sdi_input": "1x SDI BNC input, SD/HD/3G-SDI; 3G-SDI timings to 1920x1080p60 Level A and B; SDI loop out"
+  "capture_summary": "Single-channel 1080p60 H.265/H.264 dual-stream IP encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.tbsdtv.com/products/tbs2602v2-h.264-or-h.265-3g-sdi-to-ip-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC main and sub streams; 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTSP, SRT, RTP/UDP unicast and multicast, RTMP/RTMPS and ONVIF"
+  "os_support": "Standalone operation with web GUI"
+  "audio": "SDI embedded audio, up to 4 stereo tracks, plus 3.5 mm line in; MP2 encoding"
+  "dimensions": "114 x 96 x 27 mm; 330 g; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2602v2-h.264-or-h.265-3g-sdi-to-ip-video-encoder.html"
+    "title": "TBS2602V2 H.264/H.265 3G-SDI to IP video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Mode comes from the page's explicit video-output list, not from combined maxima."
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "encoded_oem"

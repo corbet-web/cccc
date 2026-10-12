@@ -1,0 +1,57 @@
+"id": "yuan-ub570g-pro-12g-sdi"
+"brand": "YUAN"
+"model": "UB570G PRO 12G-SDI"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/162"
+"summary": "USB 3.0 UVC capture box for single-link 12G-SDI or quad-link SDI; 4K inputs converted to 4K30 NV12 or 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0 Type-B SuperSpeed UVC"
+  "sdi_input": "Single-link 12G-SDI or quad-link SDI, with dual-link 6G-SDI option"
+  "passthrough": "Optional 12G-SDI loop-through for single-link input"
+  "capture_summary": "4K inputs transfer to 4K30 NV12/I420 or 1080p60 YUY2/P010 over USB 3.0 UVC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K60/50 input converted to 4K30 output over USB 3.0"
+      "source_url": "https://www.yuan.com.tw/product/162"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K60/50 input converted to 1080p60 output over USB 3.0"
+      "source_url": "https://www.yuan.com.tw/product/162"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 encoding listed"
+  "encoded_host_output": "YUY2, P010, NV12 and I420 UVC output"
+  "os_support": "Windows 7/8/8.1/10, Linux and macOS listed"
+  "audio": "SDI embedded audio and 3.5 mm analog stereo; 16-bit 48 kHz"
+  "dimensions": "114.8x77.6x27.6 mm"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/162"
+    "title": "YUAN UB570G PRO 12G-SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page mentions optional 422/420 10-bit HDR without stating which UVC mode captures HDR, so hdr stays null."
+  - "Sub-4K inputs are stated to output the same format as the input, but no explicit resolution and fps pair is tabulated for them."
+"research_status": "documented"
+"research_group": "professional_capture"

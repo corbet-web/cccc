@@ -1,0 +1,34 @@
+"id": "j5create-jvaw62"
+"brand": "j5create"
+"model": "JVAW62"
+"category": "extender"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jvaw62"
+"summary": "ScreenCast USB-C to HDMI wireless extender kit; dual-band 1080p extension to 15 m with HDCP 1.4 stated."
+"specs":
+  "input_interfaces": []
+  "host_interface": "USB-C transmitter needing a DisplayPort alt-mode port plus an HDMI receiver; dedicated link with no wireless network or software setup"
+  "transmitter_input": "USB-C transmitter input for laptop, tablet or phone video; 1080p extension stated"
+  "extension_output": "Receiver HDMI output to HDTV or larger display"
+  "wireless_link": "Dual-band 2.4 and 5 GHz wireless stated; features state range up to 50 ft (15 m) while the spec table states range up to 10-15 meters; AirPlay, Miracast and Chromecast casting without the USB-C transmitter stated"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "Wireless extension transport; no baseband capture or encode output"
+  "audio": "HDMI audio and video extension stated"
+"capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compliance for streaming-service playback."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://en.j5create.com/products/jvaw62"
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jvaw62"
+    "title": "j5create JVAW62 ScreenCast USB-C Wireless Display HDMI Extender - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Kit takes wired video through the USB-C transmitter and casts over AirPlay, Miracast and Chromecast; the page states neither as a video input interface, so no input is recorded."
+"research_status": "documented"
+"research_group": "root-benchmarks"

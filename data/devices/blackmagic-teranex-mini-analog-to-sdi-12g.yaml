@@ -1,0 +1,31 @@
+"id": "blackmagic-teranex-mini-analog-to-sdi-12g"
+"brand": "Blackmagic Design"
+"model": "Teranex Mini Analog to SDI 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranexmini"
+"summary": "Rack-mount analog to dual 12G-SDI converter for composite, S-Video and component sources with XLR audio embedding."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "conversion": "Composite, S-Video or component analog input to dual 12G-SDI outputs up to 2160p59.94"
+  "max_format": "2160p59.94; listed Ultra HD rates are 25, 29.97, 50 and 59.94 with no 2160p60, 24p or 30p"
+  "audio": "Audio embedded from 2 channels balanced analog or 4 channels AES/EBU via XLR with timecode input"
+  "host_interface": "Rack-mount converter; built-in AC supply with PoE+ alternate power; USB or Ethernet control; optional Smart Panel"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+    "title": "Teranex Mini technical specifications (Analog to SDI 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini"
+    "title": "Teranex Mini lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor SDI output list for this model covers selected SD, HD and Ultra HD rates rather than every Teranex Mini rate."
+"research_status": "documented"
+"research_group": "professional_capture"

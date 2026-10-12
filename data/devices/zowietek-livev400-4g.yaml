@@ -1,0 +1,64 @@
+"id": "zowietek-livev400-4g"
+"brand": "Zowietek"
+"model": "LiveV400 Portable 4G Bonded Video Encoder 30501-003"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://zowietek.com/product/portable-4g-bonded-video-streaming-encoder/"
+"summary": "Battery-powered dual-input 1080p30 H.264 bonded-streaming encoder with HDMI and SDI inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Bonded LAN, Wi-Fi 6 and cellular via internal 4G SIM slots and USB 4G sticks"
+  "hdmi_input": "HDMI 1.4a input"
+  "sdi_input": "SD/HD/3G SDI input with SDI loop out"
+  "passthrough": "SDI loop out; optional HDMI loop out"
+  "capture_summary": "1080p30 H.264 over bonded IP from HDMI or SDI with live collage switching"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/portable-4g-bonded-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://zowietek.com/product/portable-4g-bonded-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP/HP up to 20 Mbps; up to 10 Mbps over bonded links"
+  "encoded_host_output": "H.264 over RTMP/RTMPS/RTSP via bonded aggregation"
+  "standalone_recording": "Onboard recording to TF card for backup"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/SDI embedded audio with analog input and output"
+  "os_support": "Control via touch screen, mobile phone, PC web and remote management"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Bonded streaming latency stated below 200 ms; not a capture measurement"
+  "dimensions": "131 x 85 x 42 mm; 596 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://zowietek.com/product/portable-4g-bonded-video-streaming-encoder/"
+    "title": "Zowietek Portable 4G Bonded Video Encoder spec tab"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec lists 1080p25/30 encode at 25/30 fps, HDMI 1.4a plus SD/HD/3G SDI inputs, P/N 30501-003."
+"notes":
+  - "Encode frame rate is 25/30 fps, so 50/60 fps inputs are not 60 fps encode modes. The 5G sibling LiveV400 is a separate record. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

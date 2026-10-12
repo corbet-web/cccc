@@ -1,0 +1,47 @@
+"id": "bzbgear-bg-uhd-qvp-4x2"
+"brand": "BZBGEAR"
+"model": "BG-UHD-QVP-4X2"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-uhd-qvp-4x2-4x2-hdmi-2-0a-quad-view-video-processor-with-4k2k60-444-usb-3-0-fhd-video-capture-function/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4x2 4K60 multiviewer and presentation switcher with built-in USB 3.0 capture to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-A capture output; RS-232 and Ethernet control"
+  "hdmi_input": "4x HDMI 2.0a inputs to 4K60 4:4:4"
+  "passthrough": "2x HDMI outputs to 4K60 4:4:4"
+  "capture_summary": "1080p60 YUY2 over USB 3.0; MJPEG path also listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 capture output of the processed multiview/program signal"
+      "source_url": "https://bzbgear.com/product/bg-uhd-qvp-4x2-4x2-hdmi-2-0a-quad-view-video-processor-with-4k2k60-444-usb-3-0-fhd-video-capture-function/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software compression; MJPEG listed for USB 2.0/3.0 without a separately stated rate"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8.1/10, Mac, Linux"
+  "audio": "Uncompressed 7.1-channel HDMI audio bypass; analog extraction outputs"
+"notes":
+  - "USB capture carries the switched quad-view/PIP/PBP output, not an isolated input."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 1.4/2.2 compliance listed; protected capture not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-uhd-qvp-4x2-4x2-hdmi-2-0a-quad-view-video-processor-with-4k2k60-444-usb-3-0-fhd-video-capture-function/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-uhd-qvp-4x2-4x2-hdmi-2-0a-quad-view-video-processor-with-4k2k60-444-usb-3-0-fhd-video-capture-function/"
+    "title": "BZBGEAR BG-UHD-QVP-4X2"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

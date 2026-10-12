@@ -1,0 +1,43 @@
+"id": "bzbgear-bg-hdvs42u"
+"brand": "BZBGEAR"
+"model": "BG-HDVS42U"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-hdvs42u-4-channel-1080p-fhd-live-streaming-hdmi-mini-switcher-mixer-with-hdmi-usb-c-output/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Compact 4-channel 1080p HDMI production switcher with 1080p60 MJPEG USB-C capture output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 Type-C streaming output; LAN PC control"
+  "hdmi_input": "4x HDMI inputs to 1080p60"
+  "passthrough": "HDMI program and multiview outputs to 1080p60"
+  "capture_summary": "1080p60 MJPEG USB capture output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Switched USB program output"
+      "source_url": "https://bzbgear.com/product/bg-hdvs42u-4-channel-1080p-fhd-live-streaming-hdmi-mini-switcher-mixer-with-hdmi-usb-c-output/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG USB output; no H.264/H.265 output documented"
+  "encoded_host_output": "MJPEG over USB"
+  "os_support": "USB capture output; host OS details not established"
+  "audio": "4x HDMI embedded plus 2x 3.5 mm inputs mixed, with audio delay; embedded to program outputs"
+  "dimensions": "245 x 143 x 45 mm; 1030 g"
+"notes":
+  - "USB output carries the switched program output, not an isolated input."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-hdvs42u-4-channel-1080p-fhd-live-streaming-hdmi-mini-switcher-mixer-with-hdmi-usb-c-output/"
+    "title": "BZBGEAR BG-HDVS42U"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,66 @@
+"id": "inogeni-dviusb"
+"brand": "INOGENI"
+"model": "DVIUSB"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/dviusb/"
+"summary": "Discontinued DVI-D (HDMI via adapter) to USB 3.0 converter; uncompressed capture up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-B; bus-powered at 5 V / 525 mA"
+  "hdmi_input": "DVI-D input with HDMI adapter included; 1080p, 720p, 1080i, 480p, 576p and VESA modes to 60 Hz"
+  "capture_summary": "Up to 1080p at 60 fps over USB 3.0 as YUY2 4:2:2 8-bit"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "dvi"
+      "source_url": "https://inogeni.com/product/dviusb/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "HDMI source via the included HDMI to DVI adapter"
+      "source_url": "https://inogeni.com/product/dviusb/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2 4:2:2 8-bit output; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "2-channel 48 kHz LPCM embedded audio from HDMI"
+  "uvc_uac": "UVC stated"
+  "dimensions": "8.1 x 7.4 x 1.9 cm; 120 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/dviusb/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/dviusb/"
+    "title": "INOGENI DVIUSB product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/dviusb/?tpl=techspecs"
+    "title": "INOGENI DVIUSB technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/documents/pdf/INOGENI_quick_start_guide_v5.pdf"
+    "title": "INOGENI converter quick-start guide (DVI2USB3 model name)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists the product as discontinued with limited quantity still available."
+  - "The single input path is specified once for DVI-D or, alternatively, HDMI via the included adapter, so the one documented mode is recorded per connector."
+  - "An older vendor quick-start guide names the same generation DVI model DVI2USB3, suggesting DVIUSB is a rename; no separate specs were found, so no separate record was created."
+"research_status": "documented"
+"research_group": "professional_capture"

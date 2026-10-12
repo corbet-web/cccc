@@ -1,0 +1,81 @@
+"id": "clearclick-hd-video-capture-box-ultimate-3-0"
+"brand": "ClearClick"
+"model": "HD Video Capture Box Ultimate 3.0"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-3-0-record-and-stream-video-from-hdmi-dvi-sdi-rca-av-vga-ypbpr-video-sources-no-computer-required"
+"origin": "Brand origin not verified"
+"summary": "Multi-input standalone recorder for HDMI, DVI, SDI, AV, VGA and YPbPr sources with 1080p60 HD recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "sdi"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone recording to USB drive or SD card; PC streaming stated"
+  "hdmi_input": "HDMI input up to 4K30; 4K60 sources not supported"
+  "passthrough": "No passthrough port or resolution stated on the page"
+  "capture_summary": "Up to 1080p60 from HDMI, DVI and SDI; up to 720x480 from AV, YPbPr, VGA and S-Video"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-3-0-record-and-stream-video-from-hdmi-dvi-sdi-rca-av-vga-ypbpr-video-sources-no-computer-required"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-3-0-record-and-stream-video-from-hdmi-dvi-sdi-rca-av-vga-ypbpr-video-sources-no-computer-required"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-3-0-record-and-stream-video-from-hdmi-dvi-sdi-rca-av-vga-ypbpr-video-sources-no-computer-required"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "AV, RCA, YPbPr, VGA or S-Video SD source"
+      "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-3-0-record-and-stream-video-from-hdmi-dvi-sdi-rca-av-vga-ypbpr-video-sources-no-computer-required"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 files; video codec unstated"
+  "audio": "Microphone input for overlaying extra audio"
+  "os_support": "PC streaming with OBS only; Mac and XSplit not supported"
+"notes":
+  - "S-Video input is stated in the page body though missing from the product title."
+  - "Input maxima (4K30) are kept separate from the recording maxima (1080p60)."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor says the device does not record, live stream or pass through from HDMI sources with HDCP content protection enabled."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-3-0-record-and-stream-video-from-hdmi-dvi-sdi-rca-av-vga-ypbpr-video-sources-no-computer-required"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-3-0-record-and-stream-video-from-hdmi-dvi-sdi-rca-av-vga-ypbpr-video-sources-no-computer-required"
+    "title": "HD Video Capture Box Ultimate 3.0"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,33 @@
+"id": "aja-roi-dvi"
+"brand": "AJA Video Systems"
+"model": "ROI-DVI"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/roi-dvi"
+"origin": "United States"
+"summary": "Region-of-interest scan converter taking DVI (HDMI via adaptor, to 1920x1200) to 3G-SDI output at 1080p60."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "dvi_input": "1x DVI input (HDMI via adaptor); computer signals to WUXGA 1920x1200 60 Hz plus HD/SD video signals"
+  "passthrough": "1x DVI loop-through plus 1x 3G-SDI scaled ROI output; conversion-only path, no capture"
+  "capture_summary": "No capture; DVI-to-SDI ROI scaling conversion to 1920x1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "1x analog 3.5mm TRS plus DVI embedded audio (24-bit, 8-channel) in, 2-channel or 8-channel HDMI audio via adaptor; SDI embedded audio (24-bit, 2- or 8-channel) out"
+"notes":
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/roi-dvi"
+    "title": "ROI-DVI product page (DVI input, SDI output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/roi-dvi/spec-sheet.pdf"
+    "title": "ROI-DVI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

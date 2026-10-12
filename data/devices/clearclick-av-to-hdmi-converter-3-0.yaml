@@ -1,0 +1,28 @@
+"id": "clearclick-av-to-hdmi-converter-3-0"
+"brand": "ClearClick"
+"model": "AV to HDMI Converter 3.0 (Third Generation)"
+"category": "converter"
+"manufacturer_url": "https://www.clearclick.com/products/clearclick-av-to-hdmi-converter-3-0-third-generation-converts-rca-or-s-video-to-1080p-hdmi-upscaler-with-remote-control-for-image-adjustment-for-vhs-vcr-camcorder-dvd-tv-gaming-systems-works-with-pal-ntsc"
+"origin": "Brand origin not verified"
+"summary": "Pure analog to HDMI upscaler for RCA and S-Video sources with 1080p or 720p HDMI output and remote image adjustment."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "No host connection; direct converter with remote control"
+  "analog_input": "RCA composite and S-Video inputs; PAL and NTSC stated"
+  "hdmi_output": "HDMI output at 1080p or 720p with 16:9 or 4:3 aspect; brightness, contrast, saturation and hue adjustable"
+  "capture_summary": "Converter only; no file recording or USB capture"
+  "capture_modes": []
+  "onboard_encoding": "No recording path"
+"notes":
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/clearclick-av-to-hdmi-converter-3-0-third-generation-converts-rca-or-s-video-to-1080p-hdmi-upscaler-with-remote-control-for-image-adjustment-for-vhs-vcr-camcorder-dvd-tv-gaming-systems-works-with-pal-ntsc"
+    "title": "AV to HDMI Converter 3.0 (Third Generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

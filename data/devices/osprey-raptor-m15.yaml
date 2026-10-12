@@ -1,0 +1,47 @@
+"id": "osprey-raptor-m15"
+"brand": "Osprey Video"
+"model": "Raptor M15"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20191122034314/https://ospreyvideo.com/index.php/products/capture-cards/raptor-m2"
+"summary": "Discontinued single-channel 3G-SDI capture card in M.2 2280 form factor."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 2280, PCIe Gen2 x2"
+  "sdi_input": "1 MCX 3G-SDI input; SD, HD and 3G frame sizes to 1080p60; 16 embedded audio channels"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p to 60 fps; pixel format per mode not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "http://web.archive.org/web/20191122034314/https://ospreyvideo.com/index.php/products/capture-cards/raptor-m2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8/10/11 and Server 2008 R2/2012/2016/2019/2022; Raptor-series Linux drivers for x64 Ubuntu, RedHat and openSUSE"
+  "audio": "Embedded SDI, 16 channels; 48 kHz at 24-bit"
+  "dimensions": "M.2 2280; 28 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191122034314/https://ospreyvideo.com/index.php/products/capture-cards/raptor-m2"
+    "title": "Raptor M.2 product page, archived vendor page (M15, model 95-00510)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived page states all Mxx Raptor cards capture up to 60 fps and lists SD/HD/3G video standards without tying a pixel format to a rate row, so format is left null."
+  - "No current Raptor M.2 page exists on the vendor site; the card is treated as discontinued."
+"research_status": "documented"
+"research_group": "professional_capture"

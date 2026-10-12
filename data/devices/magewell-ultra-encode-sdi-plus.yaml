@@ -1,0 +1,44 @@
+"id": "magewell-ultra-encode-sdi-plus"
+"brand": "Magewell"
+"model": "Ultra Encode SDI Plus"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-encode-sdi-plus"
+"summary": "Standalone SDI streaming and recording encoder; H.264 and H.265 main stream to 1080p60 with a 4K30 encode list."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet with PoE, Wi-Fi and optional USB modem; standalone, browser-based control"
+  "sdi_input": "2x SD/HD/3G BNC (1 input, 1 loop-through); input to 2048x1080p60"
+  "passthrough": "SDI loop through via dedicated loop-through port"
+  "capture_summary": "Main stream to 2048x1080p60 plus sub stream; H.264/H.265 to 32 Mbps; NDI HX2/HX3"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input and loop-through top at 2048x1080p60; 4096x2160p/3840x2160p30 appears only in the main-stream encode list."
+      "source_url": "https://www.magewell.com/tech-specs/ultra-encode-sdi-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 dual-stream encoding; main stream to 32 Mbps"
+  "encoded_host_output": "H.264/H.265 over RTMP, RTMPS, SRT, RTSP, HLS, UDP/RTP, TVU ISSP, ZIXI and RIST; NDI HX2/HX3"
+  "standalone_recording": "Recording to 128 GB local storage, external USB drive or NAS as MP4, MOV or TS; upload to FTP, Google Drive and Dropbox"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "audio": "16-channel SDI embedded input at 24-bit 192 kHz; up to 8 encoded audio streams; 3.5 mm line in and line out"
+  "dimensions": "106.6 x 106.2 x 25 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-encode-sdi-plus"
+    "title": "Ultra Encode SDI Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Listed 4K main-stream encoding exceeds the 2048x1080 SDI input ceiling on the same page; no 4K SDI input is claimed, so no 4K mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

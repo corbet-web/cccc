@@ -1,0 +1,69 @@
+"id": "epiphan-vga2usb"
+"brand": "Epiphan Video"
+"model": "VGA2USB"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/vga2usb/"
+"summary": "Discontinued pocket-size USB 2.0 VGA frame grabber; up to 1920x1200 at low content-dependent update rates."
+"specs":
+  "host_interface": "USB 2.0; bus powered"
+  "input_interfaces":
+    - "vga"
+  "vga_input": "VGA D type connector; VESA-compatible VGA sources up to 1920x1200 including interlaced modes"
+  "capture_summary": "1920x1200 at 3.1 fps, 1024x768 at 10 fps or 1280x1024 at 5.6 fps in RGB16; rate varies with content"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 3.1
+      "format": "RGB16"
+      "codec": null
+      "bit_depth": 16
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Content-dependent update rate per vendor brochure table"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-vga2usb-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 1024
+      "fps": 5.6
+      "format": "RGB16"
+      "codec": null
+      "bit_depth": 16
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Content-dependent update rate per vendor brochure table"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-vga2usb-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": 10
+      "format": "RGB16"
+      "codec": null
+      "bit_depth": 16
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Content-dependent update rate per vendor brochure table"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-vga2usb-brochure.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP, Vista, 7, 8 (32-bit and 64-bit); Mac OS X 10.4 and up; Linux"
+  "dimensions": "90 mm x 66 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-vga2usb-brochure.pdf"
+    "title": "VGA2USB product brochure (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/products/vga2usb/"
+    "title": "VGA2USB product page (discontinued notice)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Brochure update-rate table states one rate per resolution (640x480 at 28 fps, 800x600 at 20.6 fps and the recorded rows); recorded modes keep the stated RGB16 color resolution."
+"research_status": "documented"
+"research_group": "professional_capture"

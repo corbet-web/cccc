@@ -1,0 +1,35 @@
+"id": "lenkeng-lkv593kvm-v3-0"
+"brand": "Lenkeng"
+"model": "LKV593KVM-V3.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/289/type/types"
+"summary": "4K60 HDMI KVM extender kit to 80 m over CAT6/6A/7 over ipcolor PIXEL with loop-out, ARC and CEC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 3 A"
+  "hdmi_input": "HDMI 2.0 input with deep color, 4K, HDR10, YUV 4:4:4 and Dolby Vision; ceilings 4K60 and 4096x2160 at 50 Hz and below"
+  "conversion": "Extension to 80 m over CAT6/6A/7 over ipcolor PIXEL; one-to-one, one-to-many and 10G switch cascading; EDID passback; bidirectional IR; RS-232; CEC and ARC with S/PDIF output"
+  "latency": "Vendor transmission latency 8 ms or less"
+  "audio": "Up to LPCM 7.1, DTS-HD, Dolby TrueHD 7.1 and Dolby Atmos over HDMI; LPCM 2.1, DTS Audio and Dolby Digital 5.1 over S/PDIF (ARC)"
+  "power": "DC 5 V / 3 A; TX under 7.5 W, RX under 12 W"
+  "dimensions": "125.00 (L) x 115.00 (W) x 25.00 (H) mm; TX 480 g, RX 477 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 1.4 and HDCP 2.2 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/289/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/289/type/types"
+    "title": "LKV593KVM-V3.0 KVM extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "KVM keyboard and mouse control rides on this extender; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

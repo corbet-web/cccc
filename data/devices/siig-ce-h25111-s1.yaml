@@ -6,6 +6,8 @@
 "origin": "US brand; TAA compliant advertised"
 "summary": "1080p60 capture with 4K60 HDMI input/loopout and a published chipset combination."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "PCIe 2.0 x1"
   "hdmi_input": "4K60 YUV444"
   "passthrough": "4K60 YUV444"
@@ -21,6 +23,7 @@
       "format": "MJPEG"
       "codec": "MJPEG"
       "hdr": null
+      "input": "hdmi"
       "source_url": "https://siig.com/products/live-game-hdmi-capture-pcie-card"
       "evidence_type": "manufacturer"
     - "width": 1920
@@ -29,6 +32,7 @@
       "format": "YUY2"
       "codec": null
       "hdr": null
+      "input": "hdmi"
       "source_url": "https://siig.com/products/live-game-hdmi-capture-pcie-card"
       "evidence_type": "manufacturer"
 "notes": []
@@ -43,7 +47,7 @@
     "title": "SIIG public product/variant data"
     "kind": "seller"
     "checked_at": "2026-10-10"
-    "notes": "SKU and USD 399.99 / available=true; USD confirmed in storefront Shopify.currency."
+    "notes": "SKU and USD 399.99 / available = true; USD confirmed in storefront Shopify currency."
 "offers":
   - "seller": "SIIG"
     "amount": 399.99

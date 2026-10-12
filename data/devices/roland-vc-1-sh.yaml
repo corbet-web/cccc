@@ -1,0 +1,33 @@
+"id": "roland-vc-1-sh"
+"brand": "Roland"
+"model": "VC-1-SH"
+"category": "converter"
+"manufacturer_url": "https://proav.roland.com/global/products/vc-1-sh/"
+"origin": "Japan"
+"summary": "SDI input to HDMI output converter up to 1080p60 with embedded audio handling."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB Type-B for settings; no USB video output"
+  "sdi_input": "SDI BNC per SMPTE 424M, 292M and 259M-C; formats up to 1080p60"
+  "conversion": "SDI to HDMI conversion of video and audio signals up to 1080p60"
+  "max_format": "1080p60"
+  "capture_modes": []
+  "audio": "Embedded SDI 16-channel audio to HDMI 8-channel with embedding and de-embedding options"
+"notes":
+  - "A converter with no capture path, so no capture modes are recorded."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vc-1-sh/specifications/"
+    "title": "Roland VC-1-SH specifications (SDI to HDMI conversion formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Series converts or passes HDCP signals except to any SDI output; this model outputs to HDMI."
+    "scope": "conversion"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vc-1-sh/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

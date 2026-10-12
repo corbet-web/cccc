@@ -1,0 +1,46 @@
+"id": "yuan-sdvoe-hdmi20-transceiver"
+"brand": "YUAN"
+"model": "HDMI2.0 and SDVoE Transceiver"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/276"
+"summary": "HDMI 2.0 and SDVoE cross-converter transceiver with dipswitch-selectable Tx, Rx and TRx modes over copper or fiber."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone SDVoE endpoint; RJ45 control port; PoE PD supported; 7.5-15 V DC input"
+  "hdmi_input": "1x HDMI 2.0 input to 4K60 in Tx mode with HDMI loop-through"
+  "passthrough": "HDMI 2.0 loop output in Tx mode; converted HDMI 2.0 output to 4K60 in Rx mode"
+  "capture_summary": "4K60 HDMI to SDVoE network video in Tx mode"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (SDVoE)"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Tx mode; dipswitch selects Tx, Rx or TRx operation"
+      "source_url": "https://www.yuan.com.tw/product/276"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SDVoE packetization; internal codec not stated"
+  "encoded_host_output": "SDVoE over RJ45 copper or SFP+ fiber"
+  "os_support": "Standalone operation; USB, IR and RS232 transfer listed"
+  "audio": "3.5 mm L/R analog audio plus RJ45 audio paths in both modes"
+  "dimensions": "190x107.1x40 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/276"
+    "title": "YUAN HDMI2.0 and SDVoE Transceiver specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "The same unit also decodes SDVoE to HDMI in Rx mode, but the record is categorized as an encoder with the decoder role described here."
+  - "A hybrid H.26X plus SDVoE transceiver sibling (product/305) and fixed-direction V2 transmitters and receivers are not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

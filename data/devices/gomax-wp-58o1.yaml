@@ -1,0 +1,35 @@
+"id": "gomax-wp-58o1"
+"brand": "GoMax"
+"model": "WP-58O1"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1066"
+"origin": "Taiwan"
+"summary": "HDMI 2.1 over IP multicast wall-plate system to 100 m at 4K120."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Wall-plate transmitter with remote receiver over copper Ethernet"
+  "hdmi_input": "HDMI 2.1 input up to FRL 5 (40G); 4K120 4:4:4 stated; USB-C Alt Mode DP 1.4 with simultaneous HDMI/DisplayPort input"
+  "extension": "Video and audio to 100 m over copper via managed Gigabit switch"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Multi-Encode and Decode proprietary codecs stated"
+  "control": "Bidirectional IR, USB 3.1 host/device modes for UVC webcam, VRR/ALLM, eARC/ARC and seamless switching with PiP/PbP/PoP; broadcast management software"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.1 and HDCP 2.3 support; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1066"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1066"
+    "title": "GoMax WP-58O1 HDMI 2.1 over IP wall-plate product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Wall-plate form factor in the O1stream HDMI 2.1 line."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

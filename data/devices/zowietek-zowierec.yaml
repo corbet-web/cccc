@@ -6,10 +6,14 @@
 "manufacturer_url": "https://enterprise.zowietek.com/product/4k-hdmi-video-recorder/"
 "summary": "H.264/H.265 local 4K30 files; 4K60 input downscales to 1080p60"
 "specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
   "host_interface": "Gigabit Ethernet"
-  "hdmi_input": "HDMI 2.0up to4K60"
-  "passthrough": "4K60 HDMI loop"
-  "capture_summary": "H.264/H.265 local 4K30 files; 4K60 input downscales to 1080p60"
+  "hdmi_input": "HDMI up to 4K60 input; 4K30 and below recorded natively"
+  "analog_input": "CVBS PAL/NTSC recorded as 1080p files via the included AV to HDMI adapter"
+  "passthrough": "4K60 and 1080p120 HDMI loop"
+  "capture_summary": "H.264/H.265 local files: 4K30, 1080p60 and 720p60; analog input recorded as 1080p"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -18,13 +22,36 @@
       "codec": "H.264/H.265"
       "bit_depth": null
       "hdr": null
+      "input": "hdmi"
       "os": null
       "source_url": "https://enterprise.zowietek.com/product/4k-hdmi-video-recorder/"
       "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV/TS recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/4k-hdmi-video-recorder/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Standalone MP4/MOV/TS recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/4k-hdmi-video-recorder/"
+      "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265 max 50 Mbps"
-  "encoded_host_output": "H26x localfiles; IPstreamavailability variantdependent"
-  "standalone_recording": "TF/USB/NASfiles"
-  "hdr_capture": "No permanufacturer FAQ"
+  "encoded_host_output": "H.264/H.265 local files; IP stream availability variant dependent"
+  "standalone_recording": "TF/USB/NAS files"
+  "hdr_capture": "No per manufacturer FAQ"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
   "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
@@ -32,10 +59,10 @@
   "uvc_uac": "unknown"
   "edid_controls": "unknown"
   "latency": "unknown"
-  "dimensions": "unknown"
+  "dimensions": "123 x 68 x 22 mm; 166 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer FAQ says HDCPinput giveserror/nothing"
+  - "statement": "Manufacturer FAQ says HDCP input gives error/nothing"
     "scope": "standalone"
     "source_url": "https://enterprise.zowietek.com/knowledge-base/does-it-support-hdcp/"
     "evidence_type": "manufacturer"
@@ -58,10 +85,10 @@
   - "url": "https://enterprise.zowietek.com/product/4k-hdmi-video-recorder/"
     "title": "Zowietek Zowie REC"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Re-opened 2026-10-11: same spec content as the zowietek.com page."
   - "url": "https://enterprise.zowietek.com/knowledge-base/does-it-support-hdcp/"
-    "title": "Zowie REC HDCPFAQ"
+    "title": "Zowie REC HDCP FAQ"
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
     "notes": ""
@@ -70,7 +97,13 @@
     "kind": "seller"
     "checked_at": "2026-10-10"
     "notes": ""
+  - "url": "https://zowietek.com/product/4k-hdmi-video-recorder/"
+    "title": "ZowieREC spec tab: resolution list, CVBS via adapter, SKUs 30621-203/204"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Same vendor spec content as the enterprise page, including CVBS via adapter detail; marketing headline mentions 1080p100/120 but the spec Frame Rate row caps encode at 50/60fps."
 "notes":
   - "4K60 input records 1080p60; native 4K30 input permits 4K30 recording. Do not infer 4K60 recording from the generic resolution list."
+  - "Re-verified 2026-10-11: page marketing headline claims 1080p100/120 high frame rate recording, but the spec-table Frame Rate row caps 1080/720p encode at 50/60fps and the body text says recording at up to 4Kp30 or 1080p60, so no 1080p120 recording mode is recorded; 1080p120 applies to loop-through only. SKU 30621-203 is HDMI only, 30621-204 bundles the AV to HDMI adapter; analog frame rate is not stated so no analog mode is recorded."
 "research_status": "documented"
 "research_group": "encoded_oem"

@@ -1,0 +1,52 @@
+"id": "deltacast-3g-elp-key-d-4k"
+"brand": "Deltacast"
+"model": "DELTA-3G-elp-key-d 4K"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-key-d-4k/"
+"summary": "4K 3G-SDI keyer card; one 4K60 keyer or four HD keyers."
+"specs":
+  "host_interface": "PCIe Gen2 x8; low-profile, half-length"
+  "sdi_input": "8-channel 3G-SDI card, SD to 3G-SDI; DIN 1.0/2.3; genlock; bypass relays"
+  "passthrough": "Bypass relays stated"
+  "capture_summary": "One 4K60 keyer in 2SI or Square Division, or four HD and 3G keyers"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "2160p60/59.94/50 and lower listed for 3840x2160 or 4096x2160 in 8 or 10-bit, 2SI or Square Division. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-key-d-4k/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-key-d-4k/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware keyer path with programmable colour converters; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 16 channels per HD link or 32 per 3G link per family spec"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-key-d-4k/"
+    "title": "DELTA-3G-elp-key-d 4K product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page URL uses a lower-case 4k slug; the product title uses upper-case 4K."
+  - "The page states an 8-channel card but no input and output split, so none is recorded."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

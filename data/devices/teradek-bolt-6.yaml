@@ -1,0 +1,48 @@
+"id": "teradek-bolt-6"
+"brand": "Teradek"
+"model": "Bolt 6 XT / LT"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/pages/bolt-6"
+"summary": "Current 6 GHz zero-delay wireless family: XT tier moves 12G-SDI 4Kp60 10-bit while the compact LT tier moves 1080p60 over 3G-SDI or 4Kp30 over HDMI, all under 0.001 s."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX sets; USB-C or micro-USB service ports and 5-pin CCU; Bolt app and manager; no host capture driver"
+  "hdmi_input": "XT: 1x HDMI 2.0 in with HDMI out; LT: 1x HDMI 1.4b in with HDMI out; LT-HDMI and monitor modules are HDMI-only at 4Kp30"
+  "sdi_input": "XT: 1x 12G-SDI in with 12G-SDI loopout and RX outputs; LT: 1x 3G-SDI in with 3G-SDI loopout and RX outputs"
+  "passthrough": "Wireless transport only; XT to 4Kp60, LT to 1080p60 over SDI and 4Kp30 over HDMI; XT color SDI 4:2:2 10-bit and HDMI RGB/YCbCr 4:4:4/4:2:2/4:2:0 8/10-bit, LT SDI 4:2:2 10-bit and HDMI RGB 4:4:4 8-bit"
+  "capture_summary": "No capture; visually lossless zero-delay extension with under 0.001 s TX-to-RX delay"
+  "capture_modes": []
+  "onboard_encoding": "Visually lossless RF transmission; no H.264/H.265 output documented"
+  "audio": "48 kHz 24-bit PCM embedded 2-channel audio"
+  "os_support": "Standalone operation with Bolt app and manager"
+  "latency": "Vendor states under 0.001 s TX to RX without format conversions"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1589936-bolt-6-xt-system"
+    "title": "Bolt 6 XT system specifications (12G-SDI 4Kp60, delay, bands, ranges, multicast)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1589937-bolt-6-lt-system"
+    "title": "Bolt 6 LT system specifications (3G-SDI 1080p60, HDMI 4Kp30, delay, bands, ranges)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1589938-bolt-6-monitor-module"
+    "title": "Bolt 6 monitor module specifications (HDMI 4Kp30, SmallHD integration)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/pages/zero-delay-wireless-video"
+    "title": "Zero-delay overview (10K RX 10000 ft option, tier ranges)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Ranges 750 ft, 1500 ft and MAX (3000 ft, 5000 ft with panel antenna; 10000 ft with XT 10K RX); 5 GHz plus 6 GHz U-NII-5 where regionally allowed; one TX to up to 6 RX, unlimited in MAX broadcast mode."
+  - "XT adds processing LT lacks (3D LUTs, scaling, frame-rate conversion, desqueeze); LT-HDMI and SmallHD Smart 7 monitor modules are HDMI-only LT-class variants."
+  - "Interoperable with Bolt 4K XT/LT receivers and transmitters within range limits."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

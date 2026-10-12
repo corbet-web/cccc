@@ -1,0 +1,45 @@
+"id": "atomos-connect-4k"
+"brand": "Atomos"
+"model": "Connect 4K"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Bus-powered HDMI-to-USB converter dongle; presents HDMI sources up to 1080p60 as a UVC webcam."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Video Class output to Windows, macOS or Android computer; no external power needed"
+  "hdmi_input": "HDMI input accepting up to 4Kp30, HD up to 60p or 720p up to 60p"
+  "capture_summary": "USB output up to 1080p60 from HDMI sources; 4K inputs downconverted"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV"
+      "codec": null
+      "conditions": "USB UVC output up to 1080p60 in YUV or JPEG; same resolution and rate as the source up to that maximum."
+      "source_url": "https://web.archive.org/web/20210726161431/https://downloads.atomos.com/connect-4k/CONNECT-4K-specsheet-web.pdf"
+      "evidence_type": "manual"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUV"
+      "codec": null
+      "conditions": "USB UVC output carries 720p sources at their native rate up to 60p."
+      "source_url": "https://web.archive.org/web/20210726161431/https://downloads.atomos.com/connect-4k/CONNECT-4K-specsheet-web.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Uncompressed UVC output (YUV/JPEG); 8/10/12-bit input color support stated"
+  "dimensions": "64 x 28 x 13 mm; 21.4 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20210726161431/https://downloads.atomos.com/connect-4k/CONNECT-4K-specsheet-web.pdf"
+    "title": "Atomos Connect 4K spec sheet (archived vendor PDF)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Also bundled in the Ninja V Pro Kit; the spec sheet positions it for streaming apps such as OBS, Teams and Zoom."
+  - "Bit depth is stated only as supported input deep color, so it is left unset on the capture modes."
+"research_status": "documented"
+"research_group": "professional_capture"

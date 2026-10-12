@@ -1,0 +1,65 @@
+"id": "bzbgear-bg-12gcsa"
+"brand": "BZBGEAR"
+"model": "BG-12GCSA"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/usb-c-12g-sdi-video-capture-box-with-scaler-hdmi-2-0-12g-sdi-loopout-audio/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "USB-C 12G-SDI capture box with scaler; 4K30 capture with 4K60 SDI and HDMI loopout."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.1 Gen 1 Type-C, 5 Gbps; USB 2.0 fallback"
+  "sdi_input": "12G/6G/3G/HD-SDI auto-detected; input and loopout to 4K60"
+  "passthrough": "12G-SDI loopout and HDMI 2.0 loopout to 4K60"
+  "capture_summary": "4K30 / 1080p120 over USB 3.1; 1080p15 over USB 2.0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "USB 3.1 Gen 1 host; RGB/YUY2/NV12 listed for that path"
+      "source_url": "https://bzbgear.com/product/usb-c-12g-sdi-video-capture-box-with-scaler-hdmi-2-0-12g-sdi-loopout-audio/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Via built-in deinterlacer and scaler upscaling"
+      "source_url": "https://bzbgear.com/product/usb-c-12g-sdi-video-capture-box-with-scaler-hdmi-2-0-12g-sdi-loopout-audio/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 15
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "USB 2.0 host; YUY2/NV12 listed for that path"
+      "source_url": "https://bzbgear.com/product/usb-c-12g-sdi-video-capture-box-with-scaler-hdmi-2-0-12g-sdi-loopout-audio/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software compression; raw RGB/YUY2/NV12"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8.1/10/11, Mac, Linux"
+  "uvc_uac": "UVC 1.0/1.1/1.5"
+  "audio": "SDI embedded and stereo analog input; HDMI output and SDI loopout audio"
+"notes":
+  - "SDI input and loopout accept up to 4K60; USB capture tops out at 4K30."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/usb-c-12g-sdi-video-capture-box-with-scaler-hdmi-2-0-12g-sdi-loopout-audio/"
+    "title": "BZBGEAR BG-12GCSA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

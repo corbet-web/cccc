@@ -1,0 +1,28 @@
+"id": "gomax-cv-105"
+"brand": "GoMax"
+"model": "CV-105"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/117"
+"origin": "Taiwan"
+"summary": "DVI and audio to HDMI converter."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone converter"
+  "dvi_input": "DVI-D input with S/PDIF or analog stereo audio"
+  "conversion": "DVI-D video up to 165 MHz plus S/PDIF or analog stereo audio converted to HDMI"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/117"
+    "title": "GoMax CV-105 DVI to HDMI converter legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No specification table survives on the legacy page."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

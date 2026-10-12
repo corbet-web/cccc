@@ -1,0 +1,29 @@
+"id": "clearclick-present-share-4k-usb-c"
+"brand": "ClearClick"
+"model": "Present+Share (4K USB-C Edition)"
+"category": "extender"
+"manufacturer_url": "https://www.clearclick.com/products/present-share-4k-usb-c-edition-wireless-presentation-video-broadcasting-system-for-laptops-smartphones-two-4k-usb-c-transmitters-one-4k-hdmi-receiver"
+"origin": "Brand origin not verified"
+"summary": "Wireless presentation system with two 4K USB-C transmitters and one 4K HDMI receiver for laptops and smartphones."
+"specs":
+  "input_interfaces": []
+  "host_interface": "No host connection; wireless transmitter to receiver system"
+  "typec_input": "USB-C video from laptops, netbooks and phones (2018 model year or newer); receiver plugs into a TV, monitor or projector HDMI port with USB power"
+  "wireless": "Secure wireless broadcast up to 4K30 to a 4K HDMI receiver, backward compatible with 1080p; range up to 160 feet; two USB-C transmitters included"
+  "capture_summary": "Extender only; no recording or file encoding"
+  "capture_modes": []
+  "onboard_encoding": "No recording path"
+"notes":
+  - "Transmitters take USB-C video from laptops and smartphones; the receiver outputs HDMI."
+  - "There is no HDMI input, so hdmi is not listed; the page states only a USB-C port requirement with no named video interface, so no input is recorded."
+  - "No HDCP statement was found on the page checked."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/present-share-4k-usb-c-edition-wireless-presentation-video-broadcasting-system-for-laptops-smartphones-two-4k-usb-c-transmitters-one-4k-hdmi-receiver"
+    "title": "Present+Share (4K USB-C Edition)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

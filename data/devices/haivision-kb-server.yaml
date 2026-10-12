@@ -1,0 +1,66 @@
+"id": "haivision-kb-server"
+"brand": "Haivision"
+"model": "KB Encoder/Transcoder Server (S-KB-1/2/4)"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20171110212043/https://www.haivision.com/products/kb-series/"
+"origin": "Canada"
+"summary": "Discontinued 1RU enterprise internet streaming server: up to four 3G-SDI or IP inputs to 1080p60 with per-input HEVC/H.264 encodes and 400 GB recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "1RU server with redundant power and RAID hot-swap drives; two NICs; capture card for baseband inputs"
+  "sdi_input": "Up to four 3G-SDI inputs supporting up to 1080p60 per input; 8 audio channels per input"
+  "capture_summary": "Per-input HEVC to 1080p30 and H.264 to 1080p60 or ABR cascade for enterprise internet streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four 1080p60 inputs; H.264 up to one 1080p60 encode or ABR cascade per input"
+      "source_url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HEVC up to one 1080p30 encode per input"
+      "source_url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (High/Main/Baseline) and HEVC Main; ABR cascades; CBR to 50 Mbps"
+  "encoded_host_output": "SRT/M2TS, RTMP, HLS and DASH to major CDNs; 608/708 captions"
+  "streaming_protocols": "SRT, RTMP, HLS, DASH"
+  "audio": "8 audio channels per input; AAC-LC/HE to 512 kbps"
+  "standalone_recording": "400 GB or more recording storage; H.264/HEVC MP4 file output"
+  "os_support": "Linux-based server with web UI; no host capture driver"
+  "dimensions": "1RU server; 16.73 kg; dual 550 W power"
+"notes":
+  - "Enterprise KB series member between the portable KB Mini and the 4K KB 4K appliance."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+    "title": "KB Series datasheet HDS16.1.5.0 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2016 Haivision Network Video datasheet mirrored on a dealer site; doc number printed in the file."
+  - "url": "https://web.archive.org/web/20171110212043/https://www.haivision.com/products/kb-series/"
+    "title": "KB Series product page (archived 2017-11-10; Mini/Server/4K lineup)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://doc.haivision.com/KB/5.9/"
+    "title": "KB Encoder/Transcoder InfoCenter documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

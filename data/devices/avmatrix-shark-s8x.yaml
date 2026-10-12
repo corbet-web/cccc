@@ -1,0 +1,36 @@
+"id": "avmatrix-shark-s8x"
+"brand": "AVMATRIX"
+"model": "SHARK S8X"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/shark-s8x-8ch-sdi-hdmi-video-switcher/"
+"summary": "8-channel SDI/HDMI switcher with USB-C UVC output, RTMP/SRT/RTSP streaming and USB/SD/SATA recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB-C port for UVC lossless capture to a host computer"
+  "hdmi_input": "2 x SDI/4K HDMI inputs"
+  "sdi_input": "6 x 3G-SDI inputs"
+  "video_outputs": "2 x HDMI PGM (configurable), 4 x SDI PGM (configurable), 1 x HDMI multiview, 1 x REF output"
+  "streaming": "RTMP(S)/SRT/RTSP; NDI optional on NDI variants"
+  "recording": "Program recording and playback to USB flash drive, SD card and 2.5-inch SATA media (rate unstated on base-model page)"
+  "capture_summary": "USB-C UVC capture output, streaming and onboard recording documented without stated rates"
+  "capture_modes": []
+  "onboard_encoding": "Hardware streaming engine; program recording to USB/SD/SATA media"
+  "audio": "8 x embedded input audio plus 2 x XLR/TRS balanced and 3.5 mm stereo inputs; 3.5 mm stereo and XLR balanced outputs; 48 V phantom power"
+  "uvc_uac": "UVC lossless capture stated on USB-C port"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/shark-s8x-8ch-sdi-hdmi-video-switcher/"
+    "title": "AVMATRIX SHARK S8X official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture, streaming or recording rate is stated on the base-model vendor page, so no capture mode is recorded."
+  - "Related-model lead preserved, not mixed in: seller specs for the SHARK S8X NDI variant list 1080p up to 60 fps H.264 recording and the SHARK S8X PLUS-N lists 1080p at 60 fps recording; these apply to NDI variants, not the base S8X."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,53 @@
+"id": "yuan-sc720n4-12g-sdi"
+"brand": "YUAN"
+"model": "SC720N4 12G-SDI"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/9"
+"summary": "Four-channel PCIe 12G-SDI raw capture card; 4K60 per channel with quad-link 8K60 input support."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe x8 Gen2, full height 140.97x101.01 mm"
+  "sdi_input": "4x 12G-SDI; single, dual and quad-link modes"
+  "passthrough": "Video output N/A"
+  "capture_summary": "DCI 4K60 and UHD 4K60 raw capture per channel; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.yuan.com.tw/product/9"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.yuan.com.tw/product/9"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "4x stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/9"
+    "title": "YUAN SC720N4 12G-SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists 12G-SDI DCI and UHD 4K60, 6G-SDI 4K30, 3G-SDI 1080p60 and HD/SD-SDI timings; only the DCI and UHD 4K60 maxima are recorded as modes."
+  - "Page lists RGB24/RGB32/YUY2/YV12/NV12/P010 capture and preview formats, but per-format frame rates are not tabulated, so format and bit depth stay null."
+"research_status": "partial"
+"research_group": "professional_capture"

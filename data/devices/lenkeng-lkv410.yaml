@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv410"
+"brand": "Lenkeng"
+"model": "LKV410"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/242/type/types"
+"summary": "Zero-latency 4K60 point-to-point HDMI extender kit to 60 m over CAT6/6A/7."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit; TX and RX each on DC 5 V / 0.5 A"
+  "hdmi_input": "HDMI 2.0 input with deep color, 4K, HDR and YUV 4:4:4; ceilings 4K60 and 4096x2160 at 24/25 Hz"
+  "conversion": "Zero-latency point-to-point extension to 60 m over CAT6/6A/7; EDID passthrough"
+  "audio": "LPCM, DTS 5.1 and Dolby Digital 5.1 pass-through"
+  "power": "DC 5 V / 0.5 A per side; TX/RX under 2 W"
+  "dimensions": "67.0 (L) x 40.0 (W) x 23.0 (H) mm; TX 85 g, RX 72 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 2.2 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/242/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/242/type/types"
+    "title": "LKV410 4K60 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

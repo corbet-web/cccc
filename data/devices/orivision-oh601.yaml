@@ -1,0 +1,34 @@
+"id": "orivision-oh601"
+"brand": "Orivision"
+"model": "OH601"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/hdmi-h-tr-uncompressed-4k30-hdmi-optical-fiber-extender"
+"origin": "China, Nantong"
+"summary": "Uncompressed 4K30 HDMI fiber extender to 10 km over single-mode fiber (300 m multimode) with RS232 and EDID."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over fiber; plug-and-play"
+  "hdmi_input": "HDMI input to 4096x2160 at 30 fps with 3D support; HDMI 1.4"
+  "conversion": "Uncompressed zero-delay extension to 10 km over single-mode 1-core fiber or 300 m over multimode dual-core fiber; 30/60 km customizable; EDID and backward RS232 control"
+  "audio": "Synchronous audio and video transmission"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compatibility for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/hdmi-h-tr-uncompressed-4k30-hdmi-optical-fiber-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/hdmi-h-tr-uncompressed-4k30-hdmi-optical-fiber-extender"
+    "title": "Uncompressed 4K@30 HDMI Fiber Optic Extender (OH601)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 4K30 extension to 10 km single-mode, RS232, EDID, HDCP 1.4."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

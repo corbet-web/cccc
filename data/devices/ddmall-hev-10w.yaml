@@ -1,0 +1,45 @@
+"id": "ddmall-hev-10w"
+"brand": "DDMALL"
+"model": "HEV-10W"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://web.archive.org/web/2023/https://www.ddmalltech.com/products/wifi-4k-hdmi-encoder"
+"summary": "Discontinued wireless HDMI encoder; 4K60 input with 4K60 loopout, 1080p30 H.265/H.264 output over Ethernet or Wi-Fi."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; wired Ethernet plus 5 and 2.4 GHz Wi-Fi; USB-powered; web UI control"
+  "hdmi_input": "HDMI 2.0; input to 4096x2160p60 and 3840x2160p60, 1080p60 and 1080i"
+  "passthrough": "Local HDMI loopout to 4K60 with zero latency stated"
+  "capture_summary": "Encoding output to 1080p30 at up to 64 Mbps; H.265/HEVC and H.264/AVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/2023/https://www.ddmalltech.com/products/wifi-4k-hdmi-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; 128 Kbps to 64 Mbps; Baseline, Main and High profiles"
+  "encoded_host_output": "RTMP, RTMPS, RTSP, RTP, UDP; multicast and unicast; one-click start and OSD"
+  "os_support": "Standalone operation; web UI control"
+  "audio": "HDMI audio input; G.711u and AAC encoding at 32 to 256 Kbps"
+  "dimensions": "110 x 60 x 22 mm; 114 g"
+  "power": "USB-powered 5V/1A; 3 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2023/https://www.ddmalltech.com/products/wifi-4k-hdmi-encoder"
+    "title": "Archived DDMALL HEV-10W wireless encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor page as archived in 2023; the product is absent from the current vendor catalogue."
+"notes":
+  - "Discontinued: present in archived vendor pages (also under a real-time-loop-output handle) but absent from the current vendor product list."
+  - "4K60 applies to input and loopout only; the encoding output ceiling is 1080p30 and is recorded as the single mode."
+"research_status": "documented"
+"research_group": "encoded_oem"

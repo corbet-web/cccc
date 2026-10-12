@@ -1,0 +1,115 @@
+"id": "guermok-gm-73f-4k144"
+"brand": "Guermok"
+"model": "4K144 HDMI 2.1 USB Capture Card GM-73F"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/GUERMOKForYourEletronics/page/F025D2FE-672A-40C0-9703-FAC2F1EFC07B"
+"origin": "Brand origin not verified"
+"summary": "HDMI 2.1 USB capture box with per-format 4K144 MJPEG modes and 4K144 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C USB 3.2 Gen 2; UVC/UAC plug and play, no drivers; PD100W charging while capturing"
+  "hdmi_input": "HDMI 2.1 input stated"
+  "passthrough": "4K144, 3440x1440@120, 1440p240, 1080p360; HDR10 and VRR stated for passthrough only"
+  "capture_summary": "Windows per-format maxima: MJPEG 4K144; NV12 2K144/1080p240; YUY2 4K50; RGB24 4K30; P010 2K120; macOS up to 4K60"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "hdr_passthrough": "HDR10"
+  "vrr": "Passthrough VRR stated"
+  "os_support": "Windows 10/11; macOS 13/14/15 or later; OBS Studio, Streamlabs"
+  "audio": "HDMI audio with Mic In, Line In, Line Out and speaker/headphone monitoring"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Windows only"
+      "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Windows only"
+      "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Windows only"
+      "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Windows only"
+      "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Windows only"
+      "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Windows only"
+      "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "macOS maximum"
+      "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+      "evidence_type": "seller"
+"notes":
+  - "HDR10 and VRR are stated for HDMI passthrough only; no HDR capture mode is stated, so capture HDR stays null."
+  - "The listing names no capture chipset, so no chipset claim is made."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.amazon.com/dp/B0H7BRBXPX"
+    "title": "Guermok 4K144 HDMI 2.1 USB Capture Card GM-73F Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Listing mentions an HDCP mode switch without explaining its behaviour."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "seller"
+    "source_url": "https://www.amazon.com/dp/B0H7BRBXPX"
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

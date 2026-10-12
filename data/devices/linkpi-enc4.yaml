@@ -1,0 +1,53 @@
+"id": "linkpi-enc4"
+"brand": "LinkPi"
+"model": "ENC4"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/1448"
+"origin": "China"
+"summary": "Four-input HDMI 1.4 rack encoder up to 4K30 per input; encodes 4K30x4 H.264/H.265 for multi-platform streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone rack appliance; dual 10/100/1000M RJ45; web UI"
+  "hdmi_input": "4x HDMI 1.4 up to 4K30"
+  "passthrough": "No loop or monitor output stated"
+  "capture_summary": "4K30x4 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Four HDMI inputs; 4K30x4 encode per vendor capability header"
+      "source_url": "https://linkpi.cn/archives/1448"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps; SmartP/DualP; CBR/VBR/AVBR; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/RTMPS/HTTP/HLS/UDP/SRT/NDI unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, RTMPS, HTTP, HLS, UDP, SRT, NDI (licence notes apply), unicast/multicast, ONVIF"
+  "audio": "HDMI and line input; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "445x255x40 mm"
+  "power": "AC 220 V 50 Hz; under 20 W"
+"notes":
+  - "No local video output and no file recording are stated on the vendor page."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims":
+  - "statement": "Vendor specs name the HI3531DV200 main chip."
+    "source_url": "https://linkpi.cn/archives/1448"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/1448"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/1448"
+    "title": "LinkPi ENC4 encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

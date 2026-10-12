@@ -1,0 +1,41 @@
+"id": "datapath-visionsd8"
+"brand": "Datapath"
+"model": "VisionSD8"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionsd8/"
+"summary": "Eight-channel SD composite and S-Video PCIe capture; PAL/NTSC/SECAM with de-interlaced capture at 25/30 fps."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCIe x4 plug-in card, 110mm x 170mm (480 MB/s transfer bus bandwidth)"
+  "analog_input": "Eight composite or S-Video inputs supporting PAL, NTSC and SECAM with onboard mode and sync detection"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "8x 720x576 with de-interlaced capture and display at 25 fps (PAL/SECAM); 30 fps also stated for the NTSC family without a resolution"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "input": "analog"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "De-interlaced capture and display rate for PAL/SECAM composite or S-Video inputs; up to eight channels."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionsd8/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "OS support not separately stated on the page"
+  "audio": "Audio handling not separately stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionsd8/"
+    "title": "VisionSD8 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Composite and S-Video only with no HDMI-compatible input; the stated 720x576 ceiling pairs with the 25 fps PAL/SECAM rate, while the also-stated 30 fps NTSC rate has no stated resolution, so no NTSC mode is recorded."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

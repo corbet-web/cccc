@@ -1,0 +1,54 @@
+"id": "bzbgear-bg-4kch"
+"brand": "BZBGEAR"
+"model": "BG-4KCH"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-4kch-usb-c-4k-uhd-hdmi-video-capture-card-with-scaler/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Compact USB-C HDMI capture stick; 4K30 capture over USB 3.1 with scaler and deinterlacer."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1 Type-C; USB 2.0 fallback"
+  "hdmi_input": "HDMI input to 4K30"
+  "passthrough": "No loopout documented"
+  "capture_summary": "4K30 over USB 3.1; 720p30 over USB 2.0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen 1 host; RGB/YUY2/NV12 listed for that path"
+      "source_url": "https://bzbgear.com/product/bg-4kch-usb-c-4k-uhd-hdmi-video-capture-card-with-scaler/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 2.0 host; YUY2/NV12 listed for that path"
+      "source_url": "https://bzbgear.com/product/bg-4kch-usb-c-4k-uhd-hdmi-video-capture-card-with-scaler/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software compression; raw RGB/YUY2/NV12"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "os_support": "Windows 7 and up, Mac OS, Linux"
+  "uvc_uac": "UVC 1.0/1.1/1.5"
+  "audio": "HDMI 2-channel 16-bit PCM"
+"notes":
+  - "Built-in scaler upscales lower-resolution inputs to 1080p60; the upscaled output rate over USB is not separately stated."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-4kch-usb-c-4k-uhd-hdmi-video-capture-card-with-scaler/"
+    "title": "BZBGEAR BG-4KCH"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

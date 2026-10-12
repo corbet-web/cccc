@@ -1,0 +1,31 @@
+"id": "blackmagic-mini-converter-sdi-distribution-4k"
+"brand": "Blackmagic Design"
+"model": "Mini Converter SDI Distribution 4K"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "1 to 8 re-clocked SDI distribution amplifier with automatic switching between SD, HD, 3G and 6G-SDI to 2160p30."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "Single SDI input distributed to 8 re-clocked SDI outputs matching the input up to 2160p30"
+  "max_format": "2160p30"
+  "audio": "Passes ASI, ancillary and embedded audio formats"
+  "host_interface": "Standalone distribution converter; 12V universal power supply"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (SDI Distribution 4K section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor states ASI support on this distribution model."
+"research_status": "documented"
+"research_group": "professional_capture"

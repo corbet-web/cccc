@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exh-70wp-w"
+"brand": "BZBGEAR"
+"model": "BG-EXH-70WP-W"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdmi-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDMI wall-plate transmitter and receiver kit over Cat6/6a/7 (1080p to 70 m, 4K to 40 m)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wall-plate TX plus RX; Cat6/6a/7 to 70 m at 1080p and 40 m at 4K"
+  "hdmi_input": "HDMI input to 4K60 4:4:4, 4K30 and 1080p120"
+  "passthrough": "Receiver HDMI output; 1080p to 70 m and 4K to 40 m"
+  "capture_summary": "No capture; 4K60 wall-plate extension appliance"
+  "capture_modes": []
+  "audio": "HDMI LPCM 2/5.1/7.1CH, Dolby Digital, DTS 5.1, Dolby Digital Plus, Dolby TrueHD, DTS-HD Master Audio, Dolby Atmos and DTS-X; optical LPCM 2CH/5.1, Dolby Digital 2/5.1CH and DTS 2/5.1CH; to 7.1 channels HD audio"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 with HDCP 1.4 compatibility listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdmi-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/4k-uhd-18gbps-hdmi-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+    "title": "BZBGEAR BG-EXH-70WP-W"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

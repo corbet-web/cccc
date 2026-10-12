@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exh-70c3"
+"brand": "BZBGEAR"
+"model": "BG-EXH-70C3"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-70c3-4k-uhd-hdmi-extender-with-bi-directional-ir-poc-arc-and-audio-de-embedding-up-to-230ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 4:4:4 HDR HDMI extender over Cat6/6a to 70 m with bi-directional IR, PoC, ARC and loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single Cat6/6a to 70 m; power over cable"
+  "hdmi_input": "HDMI 2.0b input to 4K60 4:4:4 with HDR10, HDR10+, Dolby Vision and HLG"
+  "passthrough": "HDMI receiver output to 4K60; loopout on the transmitter; zero-delay transmission stated"
+  "capture_summary": "No capture; 4K60 HDMI extension appliance"
+  "capture_modes": []
+  "audio": "ARC audio extraction to TOSLINK; LPCM 5.1, Dolby TrueHD and DTS-HD Master listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.0b and HDCP 2.2 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-70c3-4k-uhd-hdmi-extender-with-bi-directional-ir-poc-arc-and-audio-de-embedding-up-to-230ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-70c3-4k-uhd-hdmi-extender-with-bi-directional-ir-poc-arc-and-audio-de-embedding-up-to-230ft/"
+    "title": "BZBGEAR BG-EXH-70C3"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

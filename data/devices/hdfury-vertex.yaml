@@ -1,0 +1,39 @@
+"id": "hdfury-vertex"
+"brand": "HDFury"
+"model": "Vertex 4K60 4:4:4 600MHz"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/vertex-4k60-444-600mhz/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "2x2 HDMI 2.0b matrix, splitter, switcher and scaler with HDR metadata editing and audio de-embedding; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 HDMI inputs; HDMI 2.0b Level A, 600 MHz / 18 Gbps"
+  "passthrough": "18 Gbps; vendor lists 4K60 444 8-bit, 4K60 422 12-bit, 4K120 420 8-bit and 8K30 420 8-bit pairings"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "Per-channel upscale 1080p to UHD/4K-DCI and downscale UHD/4K-DCI to 1080p; two 4K HDR signals processed simultaneously"
+  "hdr_passthrough": "HDR10+ / HLG / Dolby Vision including LLDV advertised"
+  "hdr_conversion": "HDR infoframe capture, edit, block and replace advertised; HDR-to-SDR conversion not built in"
+  "vrr": "VRR named only for EDID signaling and source detection; no VRR passthrough claimed"
+  "edid_controls": "Full EDID management with 10 flags and 100 banks (10 custom)"
+  "audio_extraction": "HDMI audio de-embedded to stereo analog and optical outputs; any HDMI format including Atmos"
+"notes":
+  - "Stated input lag below 1 ms."
+  - "Do not combine the separately listed maximum pairings into one mode."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/vertex-4k60-444-600mhz/"
+    "title": "HDFury Vertex 4K60 4:4:4 600MHz"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Any-to-any HDCP conversion advertised with per-channel keep or convert of HDCP 2.2; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/vertex-4k60-444-600mhz/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

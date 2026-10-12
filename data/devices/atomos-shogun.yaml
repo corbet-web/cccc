@@ -1,0 +1,57 @@
+"id": "atomos-shogun"
+"brand": "Atomos"
+"model": "Shogun (original, 2014)"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "7-inch 4K monitor-recorder; records up to 4K30 and 1080p120 over HDMI to ProRes/DNxHR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; CFast 2.0, 2.5-inch SSD/HDD"
+  "hdmi_input": "1 x HDMI 1.4b input and loop output"
+  "sdi_input": "12G/6G/3G/1.5G SDI input alongside HDMI"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60, 1080p up to 120 and 2160p24/25/30"
+  "capture_summary": "4K UHD 24/25/30 and 1080p up to 120 over HDMI; RAW recording from listed cameras"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "conditions": "Vendor states the Shogun accepts and records up to 4K30 over HDMI."
+      "source_url": "https://web.archive.org/web/20170108051121/https://www.atomos.com/shogun/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "conditions": "Vendor states HD recording up to 120p over HDMI; page marks the rate with an asterisk whose footnote was not captured."
+      "source_url": "https://web.archive.org/web/20170108051121/https://www.atomos.com/shogun/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20170108051121/https://www.atomos.com/shogun/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ, DNxHD/DNxHR or RAW from listed Sony/Canon cameras"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170108051121/https://www.atomos.com/shogun/"
+    "title": "Atomos Shogun product page (archived 2017)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording is described as 10-bit 4:2:2 quality without attaching the figure to one mode, so bit depth is left unset."
+  - "RAW recording rows name Sony FS-series and Canon C500 sources and need camera RAW output, so they are not plain HDMI video modes."
+"research_status": "documented"
+"research_group": "professional_capture"

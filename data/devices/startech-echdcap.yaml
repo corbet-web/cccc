@@ -1,0 +1,55 @@
+"id": "startech-echdcap"
+"brand": "StarTech.com"
+"model": "ECHDCAP"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/echdcap"
+"summary": "ExpressCard/34 laptop capture card for unencrypted HDMI sources at 1080p with MPEG-4/H.264 software encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "ExpressCard/34 slot; flush-mount design for laptops"
+  "hdmi_input": "Mini-HDMI input (cable to full-size HDMI included) for unencrypted sources with HDMI audio"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p HDMI capture; MPEG-4/H.264 software encoding"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Source must be unencrypted; MPEG-4/H.264 software suite with still capture"
+      "source_url": "https://media.startech.com/cms/pdfs/echdcap_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4/H.264 via included software suite"
+  "os_support": "Windows per system requirements (Core 2 Duo for 720p, Core i5 for 1080p; DirectX 9.0c graphics)"
+  "audio": "HDMI audio"
+  "dimensions": "75 x 35 x 5 mm; 16 g"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3367CMK chip."
+    "source_url": "https://media.startech.com/cms/pdfs/echdcap_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states the product will not record HDCP protected content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/echdcap_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/echdcap"
+    "title": "StarTech.com ECHDCAP ExpressCard HDMI capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/echdcap_datasheet.pdf"
+    "title": "StarTech.com ECHDCAP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Maximum resolution is stated as 1080p without a frame rate, so fps is left null; the 1080i/p and 720p support list has no rates either."
+  - "Categorised as other because ExpressCard is neither a USB nor a PCIe-slot host interface."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

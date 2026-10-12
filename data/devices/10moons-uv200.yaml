@@ -1,0 +1,39 @@
+"id": "10moons-uv200"
+"brand": "10Moons"
+"model": "UV200"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://www.10moons.com/2012/UV200_Drive.rar"
+"summary": "USB video capture stick with composite and S-Video input, NTSC and PAL systems and software AVI and MPEG recording."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 with hot-plug stated"
+  "analog_input": "Composite AV and S-Video input for set-top boxes, V8, DV and DVD devices; NTSC and PAL systems"
+  "passthrough": null
+  "capture_summary": "No explicit capture resolution or frame rate found in opened sources; software compresses to AVI, MPEG-1, MPEG-2 and MPEG-4"
+  "capture_modes": []
+  "onboard_encoding": "Software compression to AVI, MPEG-1, MPEG-2 and MPEG-4 stated; 10-bit video and 16-bit audio decoding stated; BMP and JPG stills"
+  "os_support": "Windows XP SP2 and Vista per encyclopedia; vendor 2012 driver adds Windows 7 and states WHQL certification"
+  "audio": "Built-in stereo Audio ADC; recording without a sound card stated"
+  "dimensions": "About 92 x 30 x 14 mm; about 30 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://baike.baidu.com/item/%E5%A4%A9%E6%95%8FUV200%E8%A7%86%E9%A2%91%E9%87%87%E9%9B%86%E6%A3%92"
+    "title": "Baidu Baike UV200 entry compiling vendor-style specifications"
+    "kind": "forum"
+    "checked_at": "2026-10-11"
+    "notes": "Community encyclopedia entry quoting vendor-style specifications for inputs, systems, formats and dimensions; used as a forum source."
+  - "url": "http://web.archive.org/web/20121013085515/http://www.10moons.com/2012/UV200_Drive.rar"
+    "title": "UV200 vendor driver package, archived; readme extracted"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Downloaded and extracted; readme covers 2012.7 and later hardware on Windows XP, Vista and 7 with a WHQL driver."
+"notes":
+  - "Chinese brand name is 天敏; also marketed as the U-box U盒 UV200."
+  - "The vendor site keeps only the driver and app downloads for this discontinued 2007 to 2011 product, so interface and format claims rest on the encyclopedia entry."
+  - "No capture mode is recorded because no opened source states an explicit resolution and frame rate combination."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

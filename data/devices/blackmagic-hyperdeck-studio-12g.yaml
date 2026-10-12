@@ -1,0 +1,72 @@
+"id": "blackmagic-hyperdeck-studio-12g"
+"brand": "Blackmagic Design"
+"model": "HyperDeck Studio 12G"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/hyperdeckstudio"
+"summary": "Discontinued 1RU deck with HDMI 2.0 and 12G-SDI inputs; recorded ProRes and DNx to dual SSDs in formats up to 2160p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; USB 2.0 Mini-B for software updates and utility control"
+  "hdmi_input": "1 x HDMI 2.0 type A video input with Ultra HD 4K 10-bit 60p 4:2:2 support"
+  "capture_summary": "2160p60 ProRes recording to SSD"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "hdmi"
+      "conditions": "Recording to SSD; archived vendor page describes all SD, HD and Ultra HD formats up to 2160p60 with compressed and uncompressed 10-bit 4:2:2 recording and lists ProRes 422 HQ, 422, LT and Proxy."
+      "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "sdi"
+      "conditions": "Recording to SSD; archived vendor page describes all SD, HD and Ultra HD formats up to 2160p60 with compressed and uncompressed 10-bit 4:2:2 recording and lists ProRes 422 HQ, 422, LT and Proxy."
+      "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "hdmi"
+      "conditions": "Recording to SSD; archived vendor page lists 1080p up to 60fps among the supported HD formats with ProRes recording."
+      "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "sdi"
+      "conditions": "Recording to SSD; archived vendor page lists 1080p up to 60fps among the supported HD formats with ProRes recording."
+      "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed, ProRes and Avid DNxHD/HR recording to dual SSDs"
+  "os_support": "Mac and Windows software (2019 driver revisions)"
+  "audio": "16 channels embedded SDI audio; 8 channels embedded HDMI audio"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+    "title": "Archived HyperDeck Studio technical specifications, 2019 capture (Studio 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued model absent from the current lineup; all claims come from the 2019 archived vendor page."
+  - "The archive also lists Uncompressed and Avid DNxHD/HR codecs without per-format caps, not recorded here as separate modes."
+"research_status": "documented"
+"research_group": "professional_capture"

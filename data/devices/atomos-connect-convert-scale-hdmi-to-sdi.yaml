@@ -1,0 +1,26 @@
+"id": "atomos-connect-convert-scale-hdmi-to-sdi"
+"brand": "Atomos"
+"model": "Connect Convert Scale HDMI to SDI"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/converters"
+"summary": "HDMI-to-SDI converter with frame rate and resolution scaling up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; locking DC power with AC adapter or USB power; removable mounting ears"
+  "hdmi_input": "HDMI input"
+  "conversion": "HDMI input to 3G/HD/SD-SDI output with conversion and frame rate and resolution scaling up to 1080p60"
+  "power": "Locking DC power; AC adapter or USB power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20181230074548/https://www.atomos.com/converters"
+    "title": "Atomos Connect Converters overview listing all 15 models (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor overview gives per-model function text but no per-model format table; input rates below the scaling ceiling are not individually established."
+"research_status": "documented"
+"research_group": "professional_capture"

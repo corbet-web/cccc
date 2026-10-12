@@ -1,0 +1,30 @@
+"id": "gomax-ex-36krs"
+"brand": "GoMax"
+"model": "EX-36KRS"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1009"
+"origin": "Taiwan"
+"summary": "12G/6G/3G/HD/SD-SDI fiber extender with bidirectional RS-232/422/485."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone transmitter/receiver pair over single-mode fiber with SFP optics"
+  "sdi_input": "Multi-rate SDI electrical input converted from SMPTE 292M/259M/424M/2082 or DVB-ASI to optical"
+  "extension": "Single-mode fiber to 10 km for 3G-SDI; maximum reach depends on the optics module"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; fiber baseband transport"
+  "passthrough": "SDI loop-through stated"
+  "control": "Bidirectional RS-232/422/485 pass-through"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1009"
+    "title": "GoMax EX-36KRS SDI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Serial variant with 422/485 support on top of the EX-36KRM feature set."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

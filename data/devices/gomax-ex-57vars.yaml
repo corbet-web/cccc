@@ -1,0 +1,34 @@
+"id": "gomax-ex-57vars"
+"brand": "GoMax"
+"model": "EX-57VARS"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/84"
+"origin": "Taiwan"
+"summary": "Enhanced HDBaseT-Lite HDMI extender to 60 m at 1080p with high HDMI 2.0a/HDCP 2.2 tolerance."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over single Cat5/5e/6; PoC single-supply"
+  "hdmi_input": "HDMI 1.4 input; 4K60 4:2:0 10-bit extension stated"
+  "extension": "1080p to 60 m with 48-bit color; 4K60 to 40 m on Cat5e/6 and 70 m on Cat6a; 4K30 to 35 m per headline bullets"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; HDBaseT-Lite baseband transport"
+  "control": "RS-232 and bidirectional IR pass-through"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/84"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/84"
+    "title": "GoMax EX-57VARS enhanced HDBaseT-Lite extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Marketed as an enhanced-tolerance Lite extender for HDMI 2.0a/HDCP 2.2 sources and displays."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

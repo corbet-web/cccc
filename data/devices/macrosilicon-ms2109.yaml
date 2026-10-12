@@ -1,0 +1,57 @@
+"id": "macrosilicon-ms2109"
+"brand": "MacroSilicon"
+"model": "MS2109 USB 2.0 HDMI capture chip"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=50"
+"origin": "China, Hefei"
+"summary": "USB 2.0 HDMI capture chip with 4K30 input tolerance and 1080p30 YUV and JPEG output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "High-speed USB Device with USB 1.1 compatibility; UVC video and UAC audio"
+  "hdmi_input": "HDMI receiver with RGB444, YCbCr 422/444/420 color spaces and 24/30/36-bit deep color; maximum input 3840x2160@30"
+  "capture_summary": "1080p30 maximum USB output in YUV and JPEG modes"
+  "onboard_encoding": "JPEG output mode; H.264/H.265 not documented"
+  "os_support": "Windows XP/7/8/10, Android 5.0 or higher, macOS"
+  "audio": "Digital audio I2S input; SPDIF output; USB audio 96 kHz mono output"
+  "dimensions": "QFN-48, 7 mm x 7 mm"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUV"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor maximum USB output; input accepts up to 3840x2160@30"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=50"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "JPEG"
+      "codec": "JPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor maximum USB output; input accepts up to 3840x2160@30; vendor names the mode YUV and JPEG"
+      "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=50"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The 4K figure is an input tolerance, not a capture mode: USB output tops out at 1080p30."
+  - "No HDCP statement was found on the MS2109 vendor page, so no HDCP claim is recorded."
+"research_status": "documented"
+"sources":
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=50"
+    "title": "MacroSilicon MS2109 chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2109"
+    "statement": "MS2109 USB 2.0 HDMI video acquisition chip"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=50"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,62 @@
+"id": "haivision-makito-x-hevc-encoder"
+"brand": "Haivision"
+"model": "Makito X HEVC Encoder"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x-hevc-video-encoder/"
+"origin": "Canada"
+"summary": "Single/dual SDI HEVC plus H.264 IP encoder appliance or blade for low-bitrate links, up to 1080p60 with SRT and KLV metadata."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Compact appliance or mini-blade for MB6/MB21 chassis; 10/100/1000 Ethernet for control and streaming"
+  "sdi_input": "Single (S/B-292E-SDI1-HEVC) or dual (S/B-292E-SDI2-HEVC) channel 3G/HD/SD-SDI"
+  "analog_input": "Composite input; per-input analog encode rates not established"
+  "capture_summary": "HEVC/H.265 plus H.264/AVC encoding up to 1080p60 for bandwidth-constrained broadcast and ISR links"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel HEVC encode up to 1080p60 (Level 4); HEVC bitrates up to 15 Mbps"
+      "source_url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Also encodes HD in H.264 for existing workflows; H.264 bitrates 32 kbps to 25 Mbps"
+      "source_url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Dedicated HEVC engine plus four-engine H.264 architecture; HEVC claimed to halve bandwidth versus H.264"
+  "encoded_host_output": "IP streams via SRT; KLV/CoT metadata aggregation for full-motion video"
+  "streaming_protocols": "SRT with AES-128/256, MPEG-TS over UDP/RTP, RTMP"
+  "audio": "Embedded SDI audio plus balanced/unbalanced stereo analog audio and talkback; AAC-LC"
+  "os_support": "Web UI, CLI over SSH/Telnet, SNMP; no host capture driver"
+  "dimensions": "Appliance 42 x 129 x 196 mm; 1.36 kg; 12 VDC, 25 W"
+"notes":
+  - "Covers the single and dual SDI models, which share the HEVC encode specs."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x-hevc-video-encoder/"
+    "title": "Makito X HEVC High Performance Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+    "title": "Makito X Series brochure HDS18.2.MXE.2.2_MXD2.1 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2018 vendor brochure mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

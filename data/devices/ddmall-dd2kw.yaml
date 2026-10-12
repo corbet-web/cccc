@@ -1,0 +1,32 @@
+"id": "ddmall-dd2kw"
+"brand": "DDMALL"
+"model": "DD2KW"
+"category": "ip_decoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/ddmall-hdd-10w-2k60hz-wireless-hdmi-decoder-decode-ip-streams"
+"summary": "Mini USB-powered wireless IP to HDMI decoder; H.265/H.264 SRT decoding to 1080p60 over Wi-Fi."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; 5 and 2.4 GHz Wi-Fi; USB-powered; web UI control"
+  "capture_modes": []
+  "video_output": "HDMI 2.0 output to 1920x1080p60, 1080i and 720p"
+  "decode_summary": "Stream decoding to 1080p60; H.265/HEVC and H.264/AVC"
+  "stream_input": "SRT, RTSP, ONVIF, UDP, TCP"
+  "audio": "HDMI embedded audio output; 3.5 mm analog; G.711u and AAC"
+  "os_support": "Standalone operation; web UI control"
+  "dimensions": "75 x 32 x 15 mm; 25 g"
+  "power": "USB-powered 5V/1A; 2.0 to 2.6 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/ddmall-hdd-10w-2k60hz-wireless-hdmi-decoder-decode-ip-streams"
+    "title": "DDMALL DD2KW wireless decoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "The stream input list includes a 2160p60 entry but decoding and HDMI output top out at 1080p60, so no 4K output is recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

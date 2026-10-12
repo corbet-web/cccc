@@ -1,0 +1,46 @@
+"id": "rgblink-tao-1mini"
+"brand": "RGBlink"
+"model": "TAO 1mini 410-5513-05-1"
+"category": "ip_encoder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/capture-nodes/tao-mini.html"
+"summary": "Puck-shaped 4K streaming node; works as an NDI encoder or decoder with RTMP/RTSP/SRT streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone; LAN with PoE; USB-C PD power; USB-A 2.0 port"
+  "hdmi_input": "HDMI 2.0 input to 3840x2160p60 in YUV 4:2:2 at 8 or 10 bit"
+  "passthrough": "HDMI 2.0 output to 3840x2160p60"
+  "capture_summary": "NDI encode and decode to 4K60; RTMP/RTMPS/RTSP/SRT and MJPEG/YUV/H.264 coding"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "input": "hdmi"
+      "format": "NDI High Bandwidth"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Spec states NDI coding FULL NDI at 4K60 and NDI decoding FULL NDI at 4K60; per-codec fps pairing not stated."
+      "source_url": "https://www.rgblink.com/capture-nodes/tao-mini.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG/YUV and H.264 coding stated; H.265 named for UVC-input decoding; maximum output speed 125 Mbps"
+  "encoded_host_output": "RTMP/RTMPS/RTSP/SRT streaming and FULL NDI encode; simultaneous streaming to at least 4 platforms per the intro"
+  "standalone_recording": "Recording to disk is not stated for this model"
+  "audio": "3.5 mm TRRS audio jack with 0-160 ms delay setting; embedded HDMI audio output"
+  "dimensions": "91 mm diameter x 40.8 mm high; 180 g; 10 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/capture-nodes/tao-mini.html"
+    "title": "TAO mini 4K streaming node product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The USB-C port is a UVC source input (to 1920x1080p60 with MJPEG/YUV, H.264 or H.265 decoding), not a host capture output; USB is outside the input_interfaces vocabulary and is described here."
+  - "A TAO 1mini-HN variant appears in older vendor documents; its differences are not established and it has no separate record."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

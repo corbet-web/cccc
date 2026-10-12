@@ -1,0 +1,37 @@
+"id": "hdfury-dr-hdmi"
+"brand": "HDFury"
+"model": "Dr HDMI"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/dr-hdmi/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Inline Full HD HDMI and DVI-D EDID manager, emulator and repeater; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Inline HDMI path; 2.25 Gbps / 225 MHz single link"
+  "passthrough": "Up to 1080p60 with 12-bit deep color; 1920x1200 maintained"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "No scaling; resolution limiting via EDID banks only"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "8 banks: full 3D, full no-3D, 1080i, 720p, 480/576p, 2 user programmable and 1 sink copy; on-the-fly HPD reset"
+  "audio_extraction": "Dolby TrueHD and DTS Master Audio passed through; no separate audio outputs"
+"notes":
+  - "Cable-loss compensation up to 50 m and a 5 V injector for active cables are stated."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/dr-hdmi/"
+    "title": "HDFury Dr HDMI"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDCP compliant with HDCP pass-through; HDCP handshakes pass while EDID requests are filtered."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/dr-hdmi/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

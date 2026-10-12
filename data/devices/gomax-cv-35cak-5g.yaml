@@ -1,0 +1,55 @@
+"id": "gomax-cv-35cak-5g"
+"brand": "GoMax"
+"model": "CV-35CAK-5G"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1055"
+"origin": "Taiwan"
+"summary": "12G-SDI to HDMI 2.0 converter with 5 Gbps USB-C video capture to 4K60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.2 Gen 1 Type-C (5 Gbps) video capture output"
+  "sdi_input": "12G/6G/3G/HD-SDI input with auto switching; up to 2160p60"
+  "conversion": "SDI to HDMI 2.0 conversion up to 4K60 with low-jitter SDI local loop-out"
+  "passthrough": "SDI local loop-out stated"
+  "capture_summary": "4K60 / 1080p120 USB-C video capture; recording format not stated"
+  "onboard_encoding": "Recording pixel format not stated; 4:2:2 video sampling stated"
+  "audio": "SDI embedded audio; HDMI/SDI output up to 7.1 channels; analog stereo output"
+  "dimensions": "175 g; metal wall-mountable housing"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "USB-C video capture path; recording pixel format not stated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1055"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "USB-C video capture path; recording pixel format not stated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1055"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1055"
+    "title": "GoMax CV-35CAK-5G SDI to HDMI converter with USB-C capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Conversion output reaches 2160p60 over HDMI while the USB-C path independently supports up to 4K60 capture."
+  - "SDI cable reach and SMPTE rate tables are on the vendor page and not fully transcribed here."
+  - "Unlike the CV-35CAK, this page publishes no per-format USB matrix, so capture formats are left unknown."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

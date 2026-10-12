@@ -1,0 +1,58 @@
+"id": "blackmagic-atem-mini-extreme-iso-g2"
+"brand": "Blackmagic Design"
+"model": "ATEM Mini Extreme ISO G2"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemmini"
+"summary": "Flagship 8-input HDMI live switcher with CFexpress ISO recording of all inputs, Thunderbolt capture and playback, hardware streaming, and USB webcam output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Thunderbolt for live capture and playback plus CFexpress access; USB-C for USB disk recording, webcam and phone tethering; 1G and 10G Ethernet"
+  "hdmi_input": "8 x HDMI type A, 10-bit HD switchable, with tally and camera control"
+  "capture_summary": "1080p H.264 ISO recording of 8 inputs plus program to CFexpress at the switcher video standard; Thunderbolt live capture with unstated rate; 1080p USB webcam output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "conditions": "ISO recording of 8 HDMI inputs plus program to CFexpress as .mp4 with AAC audio at the switcher video standard; ISO inputs at up to 70Mb/s, program at the streaming quality setting."
+      "source_url": "https://www.blackmagicdesign.com/products/atemmini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "Thunderbolt live video capture and playback path for fill, key and program; resolution, rate and format not stated on the vendor spec page."
+      "source_url": "https://www.blackmagicdesign.com/products/atemmini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "USB webcam output of the program feed; supports 720p or 1080p at the program frame rate."
+      "source_url": "https://www.blackmagicdesign.com/products/atemmini"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in streaming engine for RTMP and SRT; H.264 ISO and program recording to CFexpress or USB disks"
+  "os_support": "ATEM Software Control on Mac and Windows; Thunderbolt replay via DaVinci Resolve on Mac"
+  "audio": "Balanced XLR and MADI inputs plus embedded HDMI audio; Fairlight audio mixer; 26 x 2 channel inputs recorded as separate 24-bit 48kHz WAV files"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemmini/techspecs"
+    "title": "ATEM Mini technical specifications (ATEM Mini Extreme ISO G2 section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemmini"
+    "title": "ATEM Mini Thunderbolt replay and webcam output details"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "Video path is HD only; program, streaming and recording standards top out at 1080p60."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,46 @@
+"id": "atomos-sumo-pro-19"
+"brand": "Atomos"
+"model": "Sumo Pro 19"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/sumo-pro-19-19-4k-monitor-recorder-switcher/"
+"summary": "19-inch 4K monitor-recorder-switcher; records 4Kp60 video with NDI HX3 and cloud upload."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder-switcher; CFexpress Type B and USB-C storage; Wi-Fi 6E"
+  "hdmi_input": "1 x HDMI 2.0 input and output, up to 4K60p"
+  "sdi_input": "SDI input alongside HDMI; vendor headline claims 8K recording over SDI and HDMI together"
+  "capture_summary": "4K DCI/UHD up to 60p; 1080p up to 120p; four-input ISO plus program; RAW rows need faster inputs"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 4K up to 60p with no per-input split."
+      "source_url": "https://web.archive.org/web/20260715222944/https://www.atomos.com/product/sumo-pro-19-19-4k-monitor-recorder-switcher/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 1080p up to 120p with no per-input split."
+      "source_url": "https://web.archive.org/web/20260715222944/https://www.atomos.com/product/sumo-pro-19-19-4k-monitor-recorder-switcher/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes, Avid DNx or H.265; NDI HX3 transmit and receive; cloud upload"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260715222944/https://www.atomos.com/product/sumo-pro-19-19-4k-monitor-recorder-switcher/"
+    "title": "Atomos Sumo Pro 19 product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor headline claims 8K recording over SDI and HDMI together while the spec table caps HDMI input at 4K60, so no HDMI mode above 4K60 is recorded."
+  - "Four isolated camera feeds plus program output can be recorded with quad-view monitoring."
+"research_status": "documented"
+"research_group": "professional_capture"

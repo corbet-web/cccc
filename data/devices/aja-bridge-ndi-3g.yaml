@@ -1,0 +1,36 @@
+"id": "aja-bridge-ndi-3g"
+"brand": "AJA Video Systems"
+"model": "BRIDGE NDI 3G"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/bridge-ndi-3g"
+"origin": "United States"
+"summary": "High-density gateway converting between 16x bidirectional 3G-SDI and NDI over dual 10GigE."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Standalone gateway appliance with dual 10GigE NDI I/O"
+  "sdi_input": "16x bidirectional 3G-SDI inputs and outputs (SMPTE-424/292M, 10-bit)"
+  "passthrough": "Not applicable; simultaneous SDI-to-NDI encode plus NDI-to-SDI decode"
+  "capture_summary": "No host capture; SDI/NDI gateway to 16x HD or 4x 4K/UHD conversions"
+  "capture_modes": []
+  "onboard_encoding": "Full NDI output (approx. 100-250 Mbps); NDI HX (approx. 8-20 Mbps) is input only"
+  "encoded_host_output": "NDI output over dual 10GigE; external discovery server may be used; HX decode only"
+  "audio": "Up to 16-channel uncompressed float audio, 48 kHz"
+"notes":
+  - "Page feature bullet says Redundant Discovery Server Compatible; the detail text describes using an external discovery server, and dual, redundant in the specs covers the power supplies."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/bridge-ndi-3g"
+    "title": "BRIDGE NDI 3G product page (SDI/NDI gateway)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/bridge-ndi-3g/spec-sheet.pdf"
+    "title": "BRIDGE NDI 3G spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

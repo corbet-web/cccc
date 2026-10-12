@@ -1,0 +1,35 @@
+"id": "tevii-g220"
+"brand": "Tevii"
+"model": "G220"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g220.html"
+"summary": "Wireless HDMI extender with 4K60 HDR pass-through on the transmitter and Full HD wireless transmission."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI 2.0 input; 1080i, 1080p, 720p, 576p and 480p timings with up to 4K60 HDR pass-through on the transmitter"
+  "extension_output": "HDMI output on the transmitter for pass-through and HDMI output on the receiver"
+  "wireless_link": "5 GHz 802.11ac 2T2R; Full HD wireless transmission up to 200 m in clear line of sight; about 100 ms latency; automatic pairing"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "H.264 video compression stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 2.0 with HDCP 2.2 compliance on video input and output."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/g220.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g220.html"
+    "title": "Tevii G220 Wireless HDMI Extender"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "The receiver side resolution is stated only as Full HD wireless transmission, not as an explicit output timing."
+"research_status": "documented"
+"research_group": "encoded_oem"

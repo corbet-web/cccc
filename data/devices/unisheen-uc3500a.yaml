@@ -1,0 +1,82 @@
+"id": "unisheen-uc3500a"
+"brand": "Unisheen"
+"model": "UC3500A"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3500a-multi-format-av-capture-box--6-inputs-sdi-hdmi-dvi-vga-component--composite-plug-and-play-for-pro-av-systems"
+"summary": "Multi-format USB 3.0 capture box with SDI, HDMI, DVI, VGA, component and composite inputs; 1080p60 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 3.0 SuperSpeed; USB 2.0 compatible"
+  "hdmi_input": "HDMI 1.4a; 2160p30 input timing on HDMI, plus shared 1080p60/50, 1080i, 720p and SD timings; headline capture claim is 1080p60"
+  "sdi_input": "SD/HD/3G-SDI per SMPTE 259/274/296/372/424/425/292; shared timing list"
+  "capture_summary": "1080p60 shared across inputs; YUV output; UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs; headline capture claim is 1080p60"
+      "source_url": "https://www.unisheen.cn/uc3500a-multi-format-av-capture-box--6-inputs-sdi-hdmi-dvi-vga-component--composite-plug-and-play-for-pro-av-systems"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs"
+      "source_url": "https://www.unisheen.cn/uc3500a-multi-format-av-capture-box--6-inputs-sdi-hdmi-dvi-vga-component--composite-plug-and-play-for-pro-av-systems"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs"
+      "source_url": "https://www.unisheen.cn/uc3500a-multi-format-av-capture-box--6-inputs-sdi-hdmi-dvi-vga-component--composite-plug-and-play-for-pro-av-systems"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs"
+      "source_url": "https://www.unisheen.cn/uc3500a-multi-format-av-capture-box--6-inputs-sdi-hdmi-dvi-vga-component--composite-plug-and-play-for-pro-av-systems"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Windows Server 2008 R2, Linux and OS X 10.8 and above"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI and SDI embedded; microphone and phone audio inputs"
+  "dimensions": "81x108x24 mm"
+"notes":
+  - "2160p30 on HDMI is an input timing only; the headline capture claim is 1080p60, so no 4K capture mode is recorded."
+  - "Analog YPbPr and CVBS inputs are listed without separate timings, so they have no capture mode here."
+  - "The stated output color space is only YUV, so format and bit depth stay null."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3500a-multi-format-av-capture-box--6-inputs-sdi-hdmi-dvi-vga-component--composite-plug-and-play-for-pro-av-systems"
+    "title": "UC3500A official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,51 @@
+"id": "datapath-visionio-xd2"
+"brand": "Datapath"
+"model": "VisionIO-XD2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-xd2/"
+"summary": "HDMI 2.0 plus DisplayPort 1.2 PCIe capture with zero-latency loop-through and overlay; up to 4096x2160p at 60 Hz per input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "PCIe Gen 3 x8 plug-in card, 110mm x 177mm (incl heat sink)"
+  "hdmi_input": "1x HDMI 2.0 Type A input and 1x locking DisplayPort 1.2 input; 616 Mpixel/s capture bandwidth per channel"
+  "passthrough": "1x HDMI and 1x DisplayPort zero-latency loop-through outputs with alpha-blended overlay capability"
+  "capture_summary": "Up to 4096x2160p at 60 Hz per input; captured frame rate otherwise matches the source"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "HDMI 2.0 input up to 4096x2160p at 60 Hz; RGB/YUV capture and transfer formats listed without per-timing binding."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-xd2/"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "input": "displayport"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "DisplayPort 1.2 input up to 4096x2160p at 60 Hz; RGB/YUV capture and transfer formats listed without per-timing binding."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-xd2/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Windows up to 10 per spec table"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-xd2/"
+    "title": "VisionIO-XD2 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The loop-through outputs are passthrough, not capture; only the capture timing is recorded as a mode."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

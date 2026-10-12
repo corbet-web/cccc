@@ -1,0 +1,30 @@
+"id": "osprey-shc-2"
+"brand": "Osprey Video"
+"model": "SHC-2"
+"category": "converter"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/converters"
+"summary": "End-of-life USB-powered 3G-SDI to HDMI micro converter with SDI loopout."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; USB powered"
+  "sdi_input": "1 3G-SDI input with loopout; 1 HDMI output"
+  "passthrough": "SDI loopout of the input"
+  "capture_summary": "No capture; SDI-to-HDMI conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/converters"
+    "title": "Video converters product page (SHC-2, SKU 97-21202, EOL)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Converters record no capture modes; conversion direction is described in specs."
+  - "The vendor marks this model EOL on the converters page."
+"research_status": "documented"
+"research_group": "professional_capture"

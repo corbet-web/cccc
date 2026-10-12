@@ -1,0 +1,36 @@
+"id": "orivision-od401"
+"brand": "Orivision"
+"model": "OD401"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/od401-uncompressed-1920x120060-dvi-optical-fiber-extender"
+"origin": "China, Nantong"
+"summary": "Uncompressed 1920x1200 at 60 Hz DVI fiber extender to 20 km with SFP LC optics and ESD protection."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone TX/RX kit over fiber with SFP (LC) optics at minus 3 dB; plug-and-play"
+  "dvi_input": "DVI input to 1920x1200 at 60 Hz"
+  "conversion": "Full digital uncompressed extension; single-mode 1-core default at 10 km with multimode dual-core module at 300 m; 20/40/60/80 km OEM options; SFP (LC) optics"
+  "audio": "Synchronous audio and video transmission"
+  "power": "DC 12 V / 1 A; 4 W per unit"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states DVI 1.0 with HDCP 1.2 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/od401-uncompressed-1920x120060-dvi-optical-fiber-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/od401-uncompressed-1920x120060-dvi-optical-fiber-extender"
+    "title": "Uncompressed 1920x1200@60 DVI Optical Fiber Extender (OD401)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 1920x1200 at 60 Hz DVI extension to 20 km with SFP LC."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "The header states a 20 km standard distance while the parameter table defaults to 10 km single-mode; both statements are preserved here."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

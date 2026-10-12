@@ -1,0 +1,30 @@
+"id": "lenkeng-lkv3061"
+"brand": "Lenkeng"
+"model": "LKV3061"
+"category": "converter"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/105/type/types"
+"summary": "HDMI audio extractor converting one HDMI input to HDMI video plus SPDIF, coaxial and 3.5 mm audio with ARC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter for conference, education and home entertainment installs"
+  "hdmi_input": "HDMI 2.0 input in YUV 4:2:0, 4:2:2 and 4:4:4 or RGB 4:4:4; ceiling 4Kx2K at 60 Hz; 3D support"
+  "conversion": "One HDMI input split into one HDMI video output plus SPDIF, coaxial and 3.5 mm stereo audio for an amplifier; ARC return audio from the TV extracted the same way"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the converter changes HDCP 1.4 to HDCP 2.2 and HDCP 2.2 to HDCP 1.4."
+    "scope": "conversion"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/105/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/105/type/types"
+    "title": "LKV3061 HDMI audio converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

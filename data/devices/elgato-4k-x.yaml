@@ -6,6 +6,8 @@
 "origin": "Germany brand"
 "summary": "Western market benchmark: 4K144 MJPEG or 4K60 NV12 with matching HDMI loopout."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.2 Gen 2 Type-C, 10 Gbps; reduced raw modes on 5 Gbps"
   "hdmi_input": "HDMI 2.1, unencrypted"
   "passthrough": "4K144; DSC-dependent monitors limited to 4K120"
@@ -22,6 +24,7 @@
       "fps": 144
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": 8
       "source_url": "https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates"
       "evidence_type": "manufacturer"
       "hdr": false
@@ -30,6 +33,7 @@
       "fps": 120
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": 8
       "source_url": "https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates"
       "evidence_type": "manufacturer"
       "hdr": false
@@ -38,14 +42,26 @@
       "fps": 60
       "format": "NV12"
       "codec": null
+      "bit_depth": 8
       "source_url": "https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates"
       "evidence_type": "manufacturer"
       "hdr": false
     - "width": 3840
       "height": 2160
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "conditions": "USB 3.2 Gen 2 10 Gbps connection"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
       "fps": 30
       "format": "P010"
       "codec": null
+      "bit_depth": 10
       "source_url": "https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates"
       "evidence_type": "manufacturer"
       "hdr": true
@@ -60,7 +76,7 @@
   - "url": "https://help.elgato.com/hc/en-us/articles/23479175821069-Elgato-Game-Capture-4K-X-Supported-Resolutions-and-Frame-Rates"
     "title": "Elgato 4K X capture format matrix"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "offers":
   - "url": "https://www.elgato.com/us/en/p/game-capture-4k-x"
     "seller": "Elgato direct US"

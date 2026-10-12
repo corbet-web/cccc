@@ -1,0 +1,37 @@
+"id": "hdfury-dr-hdmi-4k"
+"brand": "HDFury"
+"model": "Dr HDMI 4K"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/dr-hdmi-4k/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Inline 18 Gbps HDMI 2.0b EDID manager, emulator and repeater with 40 banks; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Inline HDMI path; HDMI 2.0b, 18 Gbps / 600 MHz with stated 0 ms latency"
+  "passthrough": "18 Gbps; bank names pair 4K60 444, 4K60 420 and 4K30 444 with HDR and BT.2020"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "No scaling; resolution limiting via EDID banks only"
+  "hdr_passthrough": "HDR, HDR10+, HLG and Dolby Vision with LLDV advertised"
+  "vrr": "Not established"
+  "edid_controls": "40 banks: 8 FHD presets, 24 UHD presets in stereo/5.1/full-audio variants, 7 user and 1 sink copy"
+  "audio_extraction": "Atmos, DTS:X, Dolby TrueHD and DTS Master Audio passed through; no separate audio outputs"
+"notes":
+  - "Do not combine the separately named bank pairings into capture modes."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/dr-hdmi-4k/"
+    "title": "HDFury Dr HDMI 4K"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDCP compliant with HDCP pass-through; HDCP handshakes pass while EDID requests are filtered."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/dr-hdmi-4k/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

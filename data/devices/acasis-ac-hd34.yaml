@@ -1,0 +1,41 @@
+"id": "acasis-ac-hd34"
+"brand": "ACASIS"
+"model": "AC-HD34"
+"category": "hdmi_processor"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-dual-4k-hdmi-output-3-5mm-audio-hdmi-audio-extractor"
+"summary": "HDMI audio extractor splitting one input to two outputs with 3.5 mm audio; 4K30 stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Single HDMI input; HDMI 1.4B stated"
+  "passthrough": "Two HDMI outputs; 4K30 and 1080p60 stated; one-in-two-out and one-in-one-out use stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "audio_extraction": "3.5 mm audio output stated"
+  "hdr_passthrough": "HDR not stated"
+  "dimensions": "60 x 60 x 13 mm"
+  "power": "DC 5 V over USB-C stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual lists HDMI 1.4B with HDCP 1.0 and 1.1 for the video path."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/HD34_Manual.pdf?v=1721021818"
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-dual-4k-hdmi-output-3-5mm-audio-hdmi-audio-extractor"
+    "title": "ACASIS Dual 4K HDMI Output 3.5mm Audio HDMI Audio Extractor"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/HD34_Manual.pdf?v=1721021818"
+    "title": "ACASIS HD34 user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor shop tags list this product under Converter; recorded as hdmi_processor since it splits HDMI and extracts audio without capture."
+  - "Manual model name is HD34 while the shop variant SKU is AC-HD34; both point at the same product."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

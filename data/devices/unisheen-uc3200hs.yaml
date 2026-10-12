@@ -1,0 +1,57 @@
+"id": "unisheen-uc3200hs"
+"brand": "Unisheen"
+"model": "UC3200HS"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3200hs-sdi-or-hdmi-video-capture-box--single-channel-1080p60-usb-30-one-device-for-either-professional-or-consumer-cameras"
+"summary": "Single-channel USB 3.0 capture box that takes either SDI or HDMI at 1080p60; UVC host capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB 3.0, 360 MB/s bandwidth; USB 2.0 compatible"
+  "hdmi_input": "HDMI 1.4a; shared 1080p50/60, 1080i50/60, 720p50/60 and SD input list"
+  "sdi_input": "SD/HD/3G-SDI per SMPTE 259/274/296/372/424/425/292; same shared input list"
+  "capture_summary": "1080p60 per input; YUV2 output; single-channel UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single-channel device; one input at a time"
+      "source_url": "https://www.unisheen.cn/uc3200hs-sdi-or-hdmi-video-capture-box--single-channel-1080p60-usb-30-one-device-for-either-professional-or-consumer-cameras"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel device; one input at a time"
+      "source_url": "https://www.unisheen.cn/uc3200hs-sdi-or-hdmi-video-capture-box--single-channel-1080p60-usb-30-one-device-for-either-professional-or-consumer-cameras"
+      "evidence_type": "manufacturer"
+  "passthrough": "One HDMI loop output; vendor notes it does not carry the SDI input"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8.1 and 10 x86/x64 and Windows Server 2008 R2"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI and SDI embedded"
+  "dimensions": "70x100x24 mm"
+"notes":
+  - "Vendor gives one shared input-timing list for both inputs; each mode records the top progressive timing for one input."
+  - "Lower shared timings (1080i, 720p, SD) are described in specs rather than repeated per input."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3200hs-sdi-or-hdmi-video-capture-box--single-channel-1080p60-usb-30-one-device-for-either-professional-or-consumer-cameras"
+    "title": "UC3200HS official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,36 @@
+"id": "startech-st12mhdlan2k"
+"brand": "StarTech.com"
+"model": "ST12MHDLAN2K"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st12mhdlan2k"
+"summary": "1080p60 HDMI-over-IP kit with video-wall support, RS232/IR extension and app control; point-to-point to 100 m or switched distribution with additional receivers."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; Cat5e/6 RJ45 ports; Gigabit LAN with IGMP snooping for distribution"
+  "hdmi_input": "HDMI source input on the transmitter to 1080p60; digital and analog audio to the receiver, analog audio return; RS232 and IR extension"
+  "passthrough": "No baseband loop-through; point-to-multipoint and multipoint-to-multipoint distribution with ST12MHDLAN2R units"
+  "capture_summary": "No capture; 1080p60 HDMI-over-IP extension, distribution and video-wall appliance"
+  "capture_modes": []
+  "onboard_encoding": "IP distribution encoding for LAN transport; codec not stated"
+  "os_support": "Standalone operation; iOS/Android control app"
+  "audio": "Digital and analog audio TX to RX with analog audio return"
+  "dimensions": "13.1 x 11.8 x 3.1 cm per unit; 1.2 kg kit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st12mhdlan2k"
+    "title": "StarTech.com ST12MHDLAN2K HDMI over IP extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st12mhdlan2k_datasheet.pdf"
+    "title": "StarTech.com ST12MHDLAN2K datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Newer 1080p generation of the ST12MHDLAN line with longer 100 m reach and video-wall support."
+  - "Lower resolutions and refresh rates may also be supported per the datasheet; only the explicit 1080p60 ceiling is described."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

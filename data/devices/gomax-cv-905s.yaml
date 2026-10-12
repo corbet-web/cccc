@@ -1,0 +1,33 @@
+"id": "gomax-cv-905s"
+"brand": "GoMax"
+"model": "CV-905S"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/657"
+"origin": "Taiwan"
+"summary": "VGA and audio to HDMI scaler converter up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter"
+  "vga_input": "Analog VGA input"
+  "conversion": "Analog VGA with S/PDIF or analog stereo audio converted to digital HDMI"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/657"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/657"
+    "title": "GoMax CV-905S VGA to HDMI scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Analog-to-digital counterpart of the CV-500S."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

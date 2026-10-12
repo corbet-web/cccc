@@ -1,0 +1,41 @@
+"id": "hagibis-thb05"
+"brand": "Hagibis"
+"model": "THB05"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/4k-video-capture-card-303"
+"summary": "Box-style capture card with 4K60 acquisition and recording, HDMI loop-out, VRR and mixer audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4K@60Hz acquisition"
+  "passthrough": "HDMI loop-out stated; rate unspecified"
+  "capture_summary": "4K60 acquisition and recording; format matrix absent"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "hdr": null
+      "source_url": "https://en.hagibis.com/products/4k-video-capture-card-303"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "vrr": "Yes"
+  "audio": "Microphone, earphone, mixing console and live sound-card connections"
+  "power": "PD100W charging while capturing"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/4k-video-capture-card-303"
+    "title": "Hagibis THB05 4K Video Capture Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Feature set closely resembles the CH10 (4K60 recording, loop-out, VRR, RGB, mixing console), but no source states they are identical hardware, so they stay separate records."
+  - "RGB format and loop-out rates are advertised without per-mode detail, so format stays unspecified."
+  - "Retrievable vendor text states no host/USB connection detail, so none is recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

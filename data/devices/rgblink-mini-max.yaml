@@ -1,0 +1,60 @@
+"id": "rgblink-mini-max"
+"brand": "RGBlink"
+"model": "mini-max 230-0012-01-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/most-popular/mini-max.html"
+"summary": "4K all-in-one switcher with 4 HDMI, 2 12G-SDI, UVC and NDI; 4K webcam program output over USB 3.1."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "ip"
+  "host_interface": "USB-C 3.1 capture port plus a USB-C 3.0 H.264 record port; USB-C PD power at 20 V/2.5 A; 65 W max; LAN; 5.5-inch touchscreen"
+  "hdmi_input": "Four HDMI 2.0 inputs to 3840x2160p60 and 4096x2160p60; one USB-C UVC H.264 4K webcam input; NDI decode input"
+  "sdi_input": "Two 12G-SDI inputs to 2160p60"
+  "passthrough": "HDMI 2.0 program output to 2160p60 and HDMI 1.3 multi-view output at 1080p60"
+  "capture_summary": "Program output over HDMI 2.0 or USB webcam to 2160p60 and 1080p60; webcam codec not stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Program-out row lists HDMI 2.0/USB webcam 1080p at 50/60 and 2160p at 30/50/60; the program feed mixes inputs; codec not stated."
+      "source_url": "https://www.rgblink.com/most-popular/mini-max.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Program-out row lists HDMI 2.0/USB webcam 1080p at 50/60; codec not stated."
+      "source_url": "https://www.rgblink.com/most-popular/mini-max.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 record port with YUV420 8-bit sampling; RTMPS and NDI HX2 IP streaming"
+  "encoded_host_output": "USB capture program output; codec not stated"
+  "standalone_recording": "MP4 recording on FAT32 (to 32 GB) or exFAT (64 GB to 2 TB); record resolution and rate not separately stated"
+  "audio": "Two combo microphone inputs (phantom power on MIC IN 1 only), 6.35 mm line in, 6.35 mm and 3.5 mm line outs"
+  "dimensions": "291 x 222.7 x 69.5 mm; 1.48 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/most-popular/mini-max.html"
+    "title": "mini-max 4K all-in-one video switcher product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The intro claims 4K output, recording and streaming together, but the record resolution and rate are not separately stated, so no 4K record mode is recorded."
+  - "The UVC input is a USB source input, not a host capture output; USB is outside the input_interfaces vocabulary and is described here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "The USB program feed mixes all inputs and the spec rows are not split per input, so capture modes use the HDMI input and no SDI-paired modes are claimed."
+"research_status": "documented"
+"research_group": "professional_capture"

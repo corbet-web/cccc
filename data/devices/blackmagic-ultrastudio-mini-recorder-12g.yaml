@@ -1,0 +1,70 @@
+"id": "blackmagic-ultrastudio-mini-recorder-12g"
+"brand": "Blackmagic Design"
+"model": "UltraStudio Mini Recorder 12G"
+"category": "thunderbolt_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/ultrastudiomini"
+"summary": "Compact Thunderbolt 4 capture device with HDMI 2.0 and 12G-SDI inputs for SD, HD, Ultra HD and 4K up to 2160p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Thunderbolt 4 over USB-C; Apple Silicon Macs, Windows and Linux"
+  "hdmi_input": "1 x HDMI 2.0 video input; SD, HD, Ultra HD and 4K switchable"
+  "capture_summary": "2160p60 and 1080p60 via Desktop Video codecs over HDMI and SDI"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Vendor lists 2160p60 in the SDI video standards table."
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Vendor lists 1080p60 in the SDI video standards table."
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "os_support": "Apple Silicon Macs, Windows and Linux per Desktop Video driver"
+  "audio": "16 channels embedded SDI audio; 8 channels embedded HDMI audio"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+    "title": "UltraStudio Mini technical specifications (Mini Recorder 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Category is other because the host link is Thunderbolt 4, not USB video class or PCIe."
+  - "Vendor lists HDR static metadata packing with HLG and PQ transfer characteristics, but HDR capture per mode is not explicit, so HDR stays null."
+"research_status": "documented"
+"research_group": "professional_capture"

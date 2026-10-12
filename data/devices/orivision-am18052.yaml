@@ -1,0 +1,29 @@
+"id": "orivision-am18052"
+"brand": "Orivision"
+"model": "AM18052"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/ORIVISION-100M-328FT-HDMI-Wireless-Extender-pd545134048.html"
+"origin": "China, Nantong"
+"summary": "U-disk style wireless HDMI transmitter/receiver to 100 m for 4K-decode/1080p-output conferencing over 2.4/5.8 GHz."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone U-disk style wireless TX/RX kit; USB powered; plug-and-play without app or Wi-Fi"
+  "hdmi_input": "HDMI transmitter and receiver interfaces; 4K decode with 1080p output"
+  "conversion": "Wireless extension to 328 ft (100 m) over dual-band 2.4/5.8 GHz"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/ORIVISION-100M-328FT-HDMI-Wireless-Extender-pd545134048.html"
+    "title": "ORIVISION 100M/328FT HDMI Wireless Extender (AM18052)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K-decode/1080p-output wireless extension to 100 m over 2.4/5.8 GHz."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "The page carries no audio statement, so no audio is recorded."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

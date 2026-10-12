@@ -1,0 +1,33 @@
+"id": "gomax-cv-57h"
+"brand": "GoMax"
+"model": "CV-57H"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/67"
+"origin": "Taiwan"
+"summary": "HDMI extender over single CatX to 25 m at 1080i with direct plug-in receiver."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair with direct plug-in receiver; no receiver supply needed"
+  "hdmi_input": "HDMI input; 1080i extension stated"
+  "extension": "1080i/720p to 25 m and 1080p to 15 m over LAN cable"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; single-Cat baseband transport"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.1 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/67"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/67"
+    "title": "GoMax CV-57H HDMI extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No specification table survives on the legacy page; headline bullets state HDCP 1.1 compliance."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

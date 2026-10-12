@@ -1,0 +1,44 @@
+"id": "startech-st121hd20fxa2"
+"brand": "StarTech.com"
+"model": "ST121HD20FXA2"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hd20fxa2"
+"summary": "4K60 HDMI-over-fiber kit with pre-installed single-strand LC SFPs: 1 km single-mode or 300 m multimode, HDR10, 7.1 audio with 3.5 mm extraction, IR/serial and local loop-out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single-strand LC/UPC fiber (OM3 or OS1 recommended); pre-installed SFPs only"
+  "hdmi_input": "HDMI input to 4096x2160 at 60 Hz (1 km single-mode, 300 m multimode) with HDR10 and 4:4:4 at 18 Gbps"
+  "passthrough": "Local HDMI output on the transmitter; IR/serial extension; EDID copy; 3.5 mm audio extraction with simultaneous HDMI audio"
+  "capture_summary": "No capture; 4K60 HDMI fiber extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; full-bandwidth fiber extension; no CEC support"
+  "os_support": "Standalone operation; no IP configuration, drivers or network equipment"
+  "audio": "7.1-channel HDMI audio including LPCM, Dolby TrueHD and DTS-HD Master formats listed"
+  "dimensions": "13.4 x 6.8 x 1.8 cm; 562 g"
+"chipset_claims":
+  - "statement": "Datasheet names SiFotonics SD1503/SD1513 chips."
+    "source_url": "https://media.startech.com/cms/pdfs/st121hd20fxa2_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor lists the kit as HDMI 2.1 TMDS, HDCP 2.2 and DVI 1.0 compliant."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121hd20fxa2_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hd20fxa2"
+    "title": "StarTech.com ST121HD20FXA2 HDMI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hd20fxa2_datasheet.pdf"
+    "title": "StarTech.com ST121HD20FXA2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Corrected 2026-10-11: the datasheet Supported Resolutions table resolves the 4K60 timing as 4096x2160 at 1 km single-mode / 300 m multimode."
+  - "Fixed-transceiver successor of the ST121HD20FXA with audio extraction and a local loop-out added."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,46 @@
+"id": "tbs-2630v2"
+"brand": "TBS"
+"model": "2630V2"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2630v2-1u-8-channels-h.265-or-h.264-hdmi-video-encoder.html"
+"summary": "Discontinued eight-input HDMI 1.4 streaming encoder with NDI HX2; H.265/H.264 encode to 1080p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1U appliance; Gigabit Ethernet with web UI"
+  "hdmi_input": "8x HDMI 1.4 inputs; timings to 1920x1080p60"
+  "capture_summary": "Eight-channel H.265/H.264 IP encode to 1920x1080; per-size fps not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20220924232229/https://www.tbsdtv.com/products/tbs2630v2-1u-8-channels-h.265-or-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 baseline/main/high Level 4.2 and H.265 main Level 4.1 encoding; 0.5 to 20 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTSP, RTP/UDP unicast and multicast, RTMP/RTMPS, SRT and NDI HX"
+  "os_support": "Standalone operation with web UI"
+  "audio": "HDMI embedded and line-in audio; AAC, MP3 and G.711 encoding"
+  "dimensions": "1U rack; under 40 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states support for HDCP and HD Blu-ray."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20220924232229/https://www.tbsdtv.com/products/tbs2630v2-1u-8-channels-h.265-or-h.264-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220924232229/https://www.tbsdtv.com/products/tbs2630v2-1u-8-channels-h.265-or-h.264-hdmi-video-encoder.html"
+    "title": "Archived TBS2630V2 1U 8-channel H.265/H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2022 archived vendor page."
+  - "Page gives a 5 to 60 fps range and a 1920x1080 output size without pairing them, so fps stays null."
+"research_status": "partial"
+"research_group": "encoded_oem"

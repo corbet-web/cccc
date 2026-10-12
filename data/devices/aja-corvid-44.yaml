@@ -1,0 +1,92 @@
+"id": "aja-corvid-44"
+"brand": "AJA Video Systems"
+"model": "Corvid 44"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/corvid-44"
+"origin": "United States"
+"summary": "Developer PCIe card with 4x bidirectional 3G-SDI for multi-channel HD/SD or linked 4K ingest via SDK."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "4-lane PCIe 3.0 with reference, LTC and RS-422"
+  "sdi_input": "4x bidirectional 3G-SDI inputs (SMPTE 425/292M/259M-C) on DIN 1.0/2.3; linkable for 4K ingest including HFR 48/50/60p"
+  "passthrough": "Programmable inputs and outputs; loop mode not established as capture"
+  "capture_summary": "Up to 4x HD/SD simultaneous or linked single 4K ingest; exact raster depends on SDK application"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Developer card; linked 4K ingest, 4K to 60p per vendor format table, application dependent"
+      "source_url": "https://www.aja.com/products/corvid-44"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Developer card; linked UltraHD ingest, UltraHD to 60p per vendor format table, application dependent"
+      "source_url": "https://www.aja.com/products/corvid-44"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Developer card; 2K to 60p per vendor format table, application dependent"
+      "source_url": "https://www.aja.com/products/corvid-44"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p tier per vendor shorthand to 60, pixel dimensions not stated; application dependent"
+      "source_url": "https://www.aja.com/products/corvid-44"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.aja.com/products/corvid-44"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to SDK application; pixel format and encoding not stated"
+  "hdr_capture": "VPID signaling for SDR/HDR characteristics plus PQ, HLG and Dolby Vision support with HDR metadata capture; application dependent with no per-mode pairing"
+  "audio": "SDI embedded audio (channel counts per developer documentation)"
+  "os_support": "AJA Developer SDK platforms (exact OS support per AJA developer documentation)"
+"notes":
+  - "Corvid 44 BNC is a full-size BNC variant of the same 4x bidirectional 3G-SDI design and is covered by this record, not a separate one."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/corvid-44"
+    "title": "Corvid 44 product page (formats, bidirectional SDI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/corvid-44-bnc/spec-sheet.pdf"
+    "title": "Corvid 44 BNC spec sheet (shared 4x 3G-SDI design)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

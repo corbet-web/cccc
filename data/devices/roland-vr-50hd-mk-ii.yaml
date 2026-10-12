@@ -1,0 +1,64 @@
+"id": "roland-vr-50hd-mk-ii"
+"brand": "Roland"
+"model": "VR-50HD MK II"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vr-50hd_mk_ii/"
+"origin": "Japan"
+"summary": "Discontinued multi-format AV mixer with uncompressed USB 3.0 streaming output up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB Type-B device port for USB video/audio streaming"
+  "hdmi_input": "4 x HDMI type A, inputs 1-4 shared with SDI; HDCP supported; up to 1080p plus PC timings"
+  "sdi_input": "4 x SDI BNC per SMPTE 424M, 292M and 259M-C, inputs 1-4 shared with HDMI"
+  "capture_summary": "1080p60 and 720p60 uncompressed USB program output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB video lists 1080/59.94p and 1080/50p; vendor describes uncompressed streaming output without naming a pixel format."
+      "source_url": "https://proav.roland.com/global/products/vr-50hd_mk_ii/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB video lists 720/59.94p and 720/50p; vendor describes uncompressed streaming output without naming a pixel format."
+      "source_url": "https://proav.roland.com/global/products/vr-50hd_mk_ii/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed USB output; recording happens on the connected computer with VR Capture software"
+  "os_support": "VR Capture recording software for Windows and Mac; USB output works with webcam-compatible streaming software"
+  "audio": "Embedded SDI/HDMI audio plus analog inputs; USB stereo 48 kHz 16-bit audio"
+"notes":
+  - "Discontinued; the vendor spec page remains live under discontinued products."
+  - "Inputs 1-2 also take RGB/component on HD DB-15 and composite; described here as hdmi, sdi, vga and analog interfaces."
+  - "The comparison chart confirms USB 3.0 streaming up to 1080/60p with no direct LAN streaming or SD recording."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vr-50hd_mk_ii/specifications/"
+    "title": "Roland VR-50HD MK II specifications (inputs, USB video formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/vr-series_streaming_switcher_comparison/"
+    "title": "Roland VR-series comparison (VR-50HD MK II USB streaming column)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vr-50hd_mk_ii/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

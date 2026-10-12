@@ -1,0 +1,38 @@
+"id": "accsoon-cineeye-2-pro"
+"brand": "Accsoon"
+"model": "CineEye 2 Pro"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineeye-2-pro/"
+"summary": "Dual-band HDMI wireless TX/RX set; 1080p60 with loop out to 1200 ft at under 60 ms."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set with swappable RP-SMA antennas; monitoring on receivers and iOS/Android devices; power source not stated on the product page"
+  "hdmi_input": "TX HDMI input with HDMI loop out, 1080p up to 60fps, 1080i, 720p and 480p; RX HDMI output 1080p/1080i/720p/480p"
+  "passthrough": "Wireless transport only; dual-band 2.4/5.8 GHz, 1200 ft line of sight, under 0.06 s latency, up to 4 receivers or devices, 20 auto-selected channels"
+  "capture_summary": "No capture; wireless extension of HDMI up to 1080p60"
+  "capture_modes": []
+  "onboard_encoding": "Dual-band Wi-Fi transmission with low-compression audio; app-side monitoring and recording; no file output on the units"
+  "audio": "44.1/48 kHz 16/24-bit PCM embedded audio transported with video"
+  "os_support": "Monitoring via Accsoon GO app on iOS 8.0+ and Android 7.0+"
+  "latency": "Under 0.06 s TX to RX and on the app, camera latency not included"
+  "dimensions": "125 x 77 x 31 mm per unit, antennas excluded; TX 225 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineeye-2-pro/"
+    "title": "CineEye 2 Pro product page with transmitter/receiver specification tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://accsoon.com/download-center/"
+    "title": "Accsoon download center describing CineEye 2 Pro dual-band range and resolution"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page remains live and points to CineView models as current recommendations; no discontinuation statement was found."
+  - "The product page states power consumption but no battery or DC input, so no power source is recorded."
+  - "No HDCP statement was found in the opened vendor sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,26 @@
+"id": "seetec-sdi-124"
+"brand": "SEETEC"
+"model": "SDI-124"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "http://www.seetec.cn/3g-hd-sd-sdi-distribution-1x4-sdi-124"
+"summary": "1x4 3G/HD/SD-SDI distribution amplifier with loop-through input and four outputs to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "1 x SDI input with loop-through connection; multi-rate SD-SDI, HD-SDI and 3G-SDI per SMPTE 259M, 292M and 424M"
+  "passthrough": "4 x 3G-SDI outputs; rows 1080p60/59.94/50/30/29.97/25/24, 1080i60/59.94/50, 1080PsF24, 720p60/59.94/50/30/25/24"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.seetec.cn/3g-hd-sd-sdi-distribution-1x4-sdi-124"
+    "title": "SEETEC SDI-124 SDI distribution official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture, encode, record or network streaming function is stated; capture_modes is empty by design."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

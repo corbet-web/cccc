@@ -1,0 +1,49 @@
+"id": "yuan-pd5a0-hdv"
+"brand": "YUAN"
+"model": "PD5A0 HDV"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/178"
+"summary": "USB 2.0 dongle with onboard H.264 encoding; 1080p60 HDMI input recorded at 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": "HDMI input; DVI-I, VGA, YPbPr, CVBS and S-Video also listed"
+  "passthrough": "Video output N/A"
+  "capture_summary": "1080p60 input to 1080p30 H.264 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p60 input recorded at 1080p30 over USB 2.0"
+      "source_url": "https://www.yuan.com.tw/product/178"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware encoding"
+  "encoded_host_output": "H.264 over USB 2.0"
+  "os_support": "Windows 7/8/8.1/10, Linux 2.6.14+ and Linux ARM including Jetson listed"
+  "audio": "HDMI embedded audio plus RCA audio pair through optional AV cable; 16-bit 32-48 kHz"
+  "dimensions": "29.4x65.7x14 mm"
+  "uvc_uac": "UVC not established on the page"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/178"
+    "title": "YUAN PD5A0 HDV specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists analog CVBS/S-Video and YPbPr timings, but the USB output pairing is only stated for the 1080p input, so only the HDMI mode is recorded."
+  - "A sibling PD5A0 SDI variant (product/179) is not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

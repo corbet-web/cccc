@@ -1,0 +1,150 @@
+"id": "aja-ki-pro-ultra-12g"
+"brand": "AJA Video Systems"
+"model": "Ki Pro Ultra 12G"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+"origin": "United States"
+"summary": "Current 12G-SDI 4K/UHD/HD recorder and player with HDMI 2.0 input; ProRes to 4K60 and DNxHR to 4K/29.97 with HDR recording support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder and player; Ethernet for control"
+  "hdmi_input": "1x HDMI Type A v2.0 input (RGB 4:4:4 8/10/12-bit; YCbCr 4:2:2 8/10/12-bit; 4:2:0 8-bit) with HDR support for recording and playback"
+  "sdi_input": "1x 12G-SDI plus 3x 3G-SDI inputs plus fiber/HD-BNC 12G and 3G via optional SFP"
+  "passthrough": "SDI and HDMI outputs for monitoring and playback; loop semantics not established as capture"
+  "capture_summary": "Single-channel 4K/UHD/2K/HD to 60p plus multi-channel HD; ProRes 4444 to 30 fps, 4444 XQ to 2K/60"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": "Apple ProRes 4444 (.MOV)"
+      "codec": "Apple ProRes 4444"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel mode; ProRes 4444 to 30 fps in 4K per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Apple ProRes 4444 (.MOV)"
+      "codec": "Apple ProRes 4444"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel mode; ProRes 4444 to 30 fps in UHD per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; 1080p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 1080p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input (25, 29.97, 30 per spec)"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; interlaced 1080i input (25, 29.97, 30 per spec)"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 29.97
+      "format": "Avid DNxHR HQX (.MXF)"
+      "codec": "Avid DNxHR HQX"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel mode; DNxHR HQX/SQ/LB to 4K/29.97 per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 29.97
+      "format": "Avid DNxHR HQX (.MXF)"
+      "codec": "Avid DNxHR HQX"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel mode; DNxHR HQX/SQ/LB to 4K/29.97 per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 29.97
+      "format": "Avid DNxHR HQX (.MXF)"
+      "codec": "Avid DNxHR HQX"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; single-channel mode; DNxHR HQX/SQ/LB to 4K/29.97 per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 29.97
+      "format": "Avid DNxHR HQX (.MXF)"
+      "codec": "Avid DNxHR HQX"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; single-channel mode; DNxHR HQX/SQ/LB to 4K/29.97 per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra-12g"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes 4444 XQ/4444/422 family plus Avid DNxHR and DNxHD; no H.264/H.265 stated"
+  "encoded_host_output": "File recording and playback; no host streaming output"
+  "standalone_recording": "Pak recording media"
+  "hdr_capture": "HDMI 2.0 connectivity with HDR support for recording and playback; no per-mode HDR pairing stated"
+  "audio": "Embedded SDI and HDMI audio plus analog audio inputs"
+  "os_support": "Front panel plus web UI for control; no host capture driver"
+"notes":
+  - "Current model in the Digital Recorders family; do not confuse with the discontinued Ki Pro Ultra or Ki Pro Ultra Plus."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ki-pro-ultra-12g"
+    "title": "Ki Pro Ultra 12G product page (formats, inputs, codecs, HDR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ki-pro-ultra-12g/spec-sheet.pdf"
+    "title": "Ki Pro Ultra 12G spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,45 @@
+"id": "smtav-pvs0615"
+"brand": "SMTAV"
+"model": "PVS0615"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/portable-6-channel-multi-format-streaming-video-switcher-1"
+"summary": "Portable 6-channel SDI/HDMI streaming switcher with 15.6-inch display, USB-C capture and 1080p60 SD-card recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+  "host_interface": "USB-C output for capturing and streaming; USB media-player input"
+  "hdmi_input": "2 x DVI-I/HDMI/VGA/USB-player inputs in 6-channel combinations"
+  "sdi_input": "4 x SDI inputs"
+  "video_outputs": "3 x SDI PGM outputs including 1 AUX, 2 x HDMI PGM outputs, 1 x HDMI multiview output"
+  "recording": "Program recording to SD card, up to 1080p60"
+  "capture_summary": "USB-C capture and streaming output with unstated rate; SD-card program recording up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Program recording to SD card."
+      "source_url": "https://www.smtav.com/products/portable-6-channel-multi-format-streaming-video-switcher-1"
+      "evidence_type": "manufacturer"
+  "audio": "TRS audio plus SDI, HDMI and USB embedded audio mixing"
+  "other_features": "15.6-inch FHD LCD in portable all-in-one case; input auto-detect with selectable PGM and AUX formats; T-bar, Auto and Cut with MIX, FADE and WIPE; luma and chroma key; PIP/POP with adjustable size and position; GPIO tally"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/portable-6-channel-multi-format-streaming-video-switcher-1"
+    "title": "SMTAV PVS0615 15.6-inch portable switcher official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB capture output is documented without a rate, so only the SD-card recording is recorded as a mode."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

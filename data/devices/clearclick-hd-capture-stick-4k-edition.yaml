@@ -1,0 +1,44 @@
+"id": "clearclick-hd-capture-stick-4k-edition"
+"brand": "ClearClick"
+"model": "HD Capture Stick 4K Edition"
+"category": "usb_capture"
+"manufacturer_url": "https://www.clearclick.com/products/hd-capture-stick-4k-edition-record-live-stream-from-4k-hdmi-sources-camcorders-dslrs-gaming-systems-and-more"
+"origin": "Brand origin not verified"
+"summary": "Discontinued USB 3.0 HDMI capture stick with 1080p60 recording and streaming from 4K60 HDR sources."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 plug-and-play host capture and live streaming with ultra low latency"
+  "hdmi_input": "HDMI sources up to 4K60 with HDR support accepted and passed through"
+  "passthrough": "Pass-through of sources up to 4K60 with HDR support"
+  "capture_summary": "Up to 1080p60 recording or live streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/hd-capture-stick-4k-edition-record-live-stream-from-4k-hdmi-sources-camcorders-dslrs-gaming-systems-and-more"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Host-dependent recording via included PC software or Mac QuickTime; onboard codec unstated"
+  "os_support": "Windows 10/8/7, Mac OS X 10.10 and above, Linux Ubuntu 14.04 and above; OBS and XSplit stated"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "HDR is stated for input and passthrough only, so HDR is left null for the capture mode."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes the device does not record or live stream from HDMI sources with HDCP content protection enabled."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/hd-capture-stick-4k-edition-record-live-stream-from-4k-hdmi-sources-camcorders-dslrs-gaming-systems-and-more"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/hd-capture-stick-4k-edition-record-live-stream-from-4k-hdmi-sources-camcorders-dslrs-gaming-systems-and-more"
+    "title": "HD Capture Stick 4K Edition"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

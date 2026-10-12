@@ -1,0 +1,32 @@
+"id": "roxio-easy-vhs-to-dvd-mac"
+"brand": "Roxio"
+"model": "Easy VHS to DVD for Mac"
+"category": "usb_capture"
+"manufacturer_url": "https://www.roxio.com/en/products/easy-vhs-to-dvd/mac/"
+"origin": "Brand origin not verified"
+"summary": "Mac bundle of the USB analog converter for VHS, Hi8 and Video8 sources; no numeric capture resolution published."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 or better via Roxio Video Capture USB hardware"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "Analog capture to digital files or DVD; numeric resolution not stated"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "os_support": "macOS 10.11 to 13 on Apple M1 or Intel"
+  "audio": "Analog audio input via included hardware"
+  "analog_input": "RCA connection from VCR or camcorder; RCA cable not included"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.roxio.com/en/products/easy-vhs-to-dvd/mac/"
+    "title": "Roxio Easy VHS to DVD for Mac product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States the USB capture hardware, RCA connection, USB 2.0 host and Mac system requirements with no numeric capture resolution."
+"notes":
+  - "Recorded separately from the Windows bundle because the software, bundle contents and OS support differ."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

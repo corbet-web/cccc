@@ -1,0 +1,61 @@
+"id": "inogeni-share2u"
+"brand": "INOGENI"
+"model": "SHARE2U"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/share2u/"
+"summary": "Dual-input (USB cameras and/or one HDMI) mixer capturing one mixed 1080p60 stream to USB 3.0."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; externally powered at 12 V / 1.2 A"
+  "hdmi_input": "1x HDMI at 1080p60, 1080p30, 720p60 or 480p60, plus 2x USB 2.0 camera inputs (MJPEG or H.264)"
+  "hdmi_output": "1x HDMI mixed program output up to 1080p60"
+  "capture_summary": "One mixed stream up to 1080p60 uncompressed over USB 3.0; MJPEG over USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://inogeni.com/product/share2u/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://inogeni.com/product/share2u/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+      "conditions": "USB 2.0 connection"
+  "onboard_encoding": "Uncompressed YUY2 4:2:2 8-bit output over USB 3.0; MJPEG over USB 2.0; H.264 from input cameras is decoded for mixing, not passed through as capture output"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "Mixed embedded audio from inputs over USB"
+  "uvc_uac": "UVC stated"
+  "dimensions": "18.5 x 11.0 x 3.0 cm; 560 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/share2u/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/share2u/"
+    "title": "INOGENI SHARE2U product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/share2u/?tpl=techspecs"
+    "title": "INOGENI SHARE2U technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI 1080p60 input only on units with serial number greater than SU2111xxx or SUM111xxx."
+  - "Simultaneous USB-camera capture is limited by hardware to one 1080p30 plus one 720p30 MJPEG stream; 1080p60 is the mixed USB output maximum, not a per-input guarantee."
+  - "Inputs are mixed (picture-in-picture) into a single USB stream; individual inputs are not captured separately."
+  - "The capture modes describe the single mixed USB output and are not attributed to one input: it may combine the HDMI input with USB-camera inputs, which the input list cannot express."
+  - "MJPEG frame rate over USB 2.0 is not stated, so fps is left unknown."
+"research_status": "documented"
+"research_group": "professional_capture"

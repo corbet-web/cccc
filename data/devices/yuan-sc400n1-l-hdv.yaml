@@ -1,0 +1,56 @@
+"id": "yuan-sc400n1-l-hdv"
+"brand": "YUAN"
+"model": "SC400N1-L HDV"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/296"
+"summary": "Single-channel low-profile PCIe analog/HDMI combo capture card with DVI-I, YPbPr, CVBS and S-Video inputs; 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "analog"
+  "host_interface": "PCIe x1 Gen2, low profile 122.29x68.9 mm"
+  "hdmi_input": "HDMI timings via DVI-I input; YPbPr, CVBS and S-Video also listed"
+  "passthrough": "Optional DVI-I, YPbPr, S-Video and CVBS loop-through"
+  "capture_summary": "1080p60 raw capture on HDMI timings; SD capture on CVBS/S-Video"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/296"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 480i CVBS/S-Video input"
+      "source_url": "https://www.yuan.com.tw/product/296"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10/11, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "Stereo embedded audio plus RCA audio pair and PCB line-in; format details not confirmed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/296"
+    "title": "YUAN SC400N1-L HDV specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Other SC400 channel-count and interface variants (HDMI, SDI, AIO, HDAV) share the same capture architecture and are not separately recorded yet."
+  - "Page lists P010 among capture formats without per-format frame rates, so format and bit depth stay null."
+"research_status": "partial"
+"research_group": "professional_capture"

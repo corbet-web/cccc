@@ -1,0 +1,39 @@
+"id": "clearclick-video2digital-converter-2-0"
+"brand": "ClearClick"
+"model": "Video2Digital Converter 2.0 (Second Generation)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/video2digital-converter-2-0-second-generation-capture-video-from-vcrs-vhs-tapes-hi8-camcorder-dvd-gaming-systems-no-computer-required"
+"origin": "Brand origin not verified"
+"summary": "Button-operated standalone converter for RCA and AV tape sources with SD MP4 recording and a preview LCD."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone recording to USB flash drive or SD card; no computer required"
+  "passthrough": "No passthrough; 3.5-inch preview LCD only"
+  "capture_summary": "SD 720x480 recording; not intended for modern HD video sources"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/video2digital-converter-2-0-second-generation-capture-video-from-vcrs-vhs-tapes-hi8-camcorder-dvd-gaming-systems-no-computer-required"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Smartphone and tablet friendly MP4 files; video codec unstated"
+"notes":
+  - "The bundle edition is the same hardware with extra accessories, so it gets no separate record."
+  - "The Mini edition is distinct hardware with its own record."
+  - "Recording frame rate is unstated, so fps is left null."
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/video2digital-converter-2-0-second-generation-capture-video-from-vcrs-vhs-tapes-hi8-camcorder-dvd-gaming-systems-no-computer-required"
+    "title": "Video2Digital Converter 2.0 (Second Generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

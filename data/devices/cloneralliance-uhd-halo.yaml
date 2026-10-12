@@ -6,10 +6,14 @@
 "manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
 "summary": "4K60 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
 "specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
   "host_interface": "USB 3.0 UVC"
-  "hdmi_input": "HDMI 2.0, 3840x2160p60; additional USB-C DP Alt Mode input with 65 W charging"
+  "hdmi_input": "HDMI 2.0, 3840x2160p60"
+  "displayport_input": "USB-C input with DP protocol and 65 W charging for phones, tablets and laptops"
   "passthrough": "3840x2160p60"
-  "capture_summary": "4K60 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
+  "capture_summary": "4K60 onboard H.264/H.265 recording; 4K60 MJPEG UVC to PC advertised separately"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -17,8 +21,22 @@
       "format": "MP4 standalone storage"
       "codec": "H.264/H.265"
       "bit_depth": null
-      "hdr": null
+      "hdr": false
       "os": null
+      "input": "hdmi"
+      "conditions": "True 4K60 standalone recording; HDR content not supported"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": false
+      "os": null
+      "input": "displayport"
+      "conditions": "USB-C DP input; true 4K60 standalone recording; HDR content not supported"
       "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -27,14 +45,15 @@
       "format": "USB UVC"
       "codec": "MJPEG"
       "bit_depth": null
-      "hdr": null
+      "hdr": false
       "os": null
+      "conditions": "To PC via UVC USB 3.0; page lists MJPEG only for this path and does not state which input feeds it"
       "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps with selectable 8/16/24/32/50 Mbps"
   "encoded_host_output": "USB output explicitly MJPEG at up to 4K60; H26x is for standalone files"
   "standalone_recording": "USB storage / micro SD"
-  "hdr_capture": "No HDR input support stated"
+  "hdr_capture": "No HDR content support; vendor says to turn off HDR on the source"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
   "audio": "HDMI embedded audio; analog microphone/line mixing"
@@ -42,11 +61,11 @@
   "uvc_uac": "UVC; UAC not independently specified"
   "edid_controls": "unknown"
   "latency": "Passthrough <50 ms"
-  "dimensions": "118 x 118 x 28 mm"
+  "dimensions": "118 x 118 x 28 mm; 268 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer says protected sources are unsupported"
-    "scope": "unspecified"
+  - "statement": "Manufacturer says protected sources are unsupported; page states any HDCP protected sources are not supported."
+    "scope": "capture"
     "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
     "evidence_type": "manufacturer"
     "status": "claimed_blocked"
@@ -68,8 +87,9 @@
   - "url": "https://www.cloner-alliance.com/cloneralliance-uhd-halo/"
     "title": "Cloner Alliance UHD Halo CA-989UH"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
-"notes": []
+    "checked_at": "2026-10-11"
+    "notes": "Re-verified 2026-10-11: dual HDMI and USB-C DP inputs, true 4K60 standalone, 4K60 MJPEG to PC, 4K60 passthrough under 50 ms."
+"notes":
+  - "The To-PC MJPEG mode carries no input because the page does not state which input feeds that path; the device has HDMI and USB-C DP inputs."
 "research_status": "documented"
 "research_group": "encoded_oem"

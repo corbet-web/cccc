@@ -1,0 +1,49 @@
+"id": "inogeni-ip2usb"
+"brand": "INOGENI"
+"model": "IP2USB"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/ip2usb/"
+"summary": "Network AV to USB bridge switcher; converts NDI HX/RTSP IP cameras plus one USB camera to USB 2.0 as 1080p30 MJPEG, with HDMI monitoring output."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "USB 2.0 Type-B; externally powered at 12 V / 1.2 A"
+  "ip_input": "1x RJ45 10/100 Mbps; NDI HX/HX2/HX3 (H.264/H.265) and RTSP camera sources at up to 1080p60, plus one UVC USB camera input"
+  "hdmi_output": "1x HDMI 2.0 monitoring output at up to 4K60; carries the selected source with embedded audio"
+  "capture_summary": "Selected source up to 1080p30 MJPEG over USB 2.0 UVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "hdr": null
+      "input": "ip"
+      "conditions": "Switched single-source USB output"
+      "source_url": "https://inogeni.com/product/ip2usb/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG output over USB 2.0; NDI HX/H.264/H.265 inputs are decoded for bridging, not passed through as capture output"
+  "os_support": "Windows 10 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "Dante 2-in/2-out at 48 kHz; UAC audio input/output over USB with no rate stated"
+  "uvc_uac": "UVC stated"
+  "dimensions": "7.0 x 8.3 x 2.3 cm; 140 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/ip2usb/"
+    "title": "INOGENI IP2USB product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/ip2usb/?tpl=techspecs"
+    "title": "INOGENI IP2USB technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only one switched source is output at a time; up to 10 IP cameras can be connected for switching but are not captured simultaneously."
+  - "Full NDI HQ support is stated as a future firmware update, so no NDI HQ mode is recorded."
+  - "The HDMI connector is a monitoring output, not a video input, so it is not listed as an input interface."
+  - "The vendor page states no HDCP or decryption claim, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

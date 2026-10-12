@@ -1,0 +1,107 @@
+"id": "velocap-d751"
+"brand": "Velocap"
+"model": "D751 4K Video Recorder"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Battery portable recording 4K30 H.264/H.265 from HDMI or composite AV to USB, SD or PC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Micro USB UVC capture to Windows 7/8/10/11; USB/microSD standalone recording"
+  "hdmi_input": "HDMI input up to 4K60; records up to 4K30 with 1080p60/720p60 options"
+  "passthrough": "HDMI loop output up to 4K60"
+  "capture_summary": "4K30, 1080p60 and 720p60 H.264/H.265 local files; 1080p30 PC stream"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocpap-d751-4k-video-recorder-grabber-streamer-hdmi-av-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocpap-d751-4k-video-recorder-grabber-streamer-hdmi-av-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC streaming over micro USB in UVC mode; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocpap-d751-4k-video-recorder-grabber-streamer-hdmi-av-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocpap-d751-4k-video-recorder-grabber-streamer-hdmi-av-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Composite AV auto-detect resolution per seller; no per-mode rate stated, rate follows the PAL source"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocpap-d751-4k-video-recorder-grabber-streamer-hdmi-av-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "NTSC composite AV input; auto-detect resolution per seller, which also lists a 640x480 (4:3) option; no per-mode rate stated"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocpap-d751-4k-video-recorder-grabber-streamer-hdmi-av-z-ekranem-lcd/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 / H.265 with bitrate steps; 30 Mbps at 4K and 20 Mbps at 1080p stated"
+  "encoded_host_output": "UVC PC stream at 1080p30 per the seller resolution table; transfer codec not stated"
+  "standalone_recording": "USB flash to 512 GB / HDD to 2 TB / micro SD; 4 GB FAT32 and 32 GB NTFS/exFAT file splits; recording scheduler"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/AV audio with microphone mixing for commentary; built-in speaker; 3.5-inch preview"
+  "os_support": "Windows 7/8/10/11 UVC for PC capture"
+  "uvc_uac": "UVC stated for PC port"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocpap-d751-4k-video-recorder-grabber-streamer-hdmi-av-z-ekranem-lcd/"
+    "title": "C4i Velocap D751 4K Video Recorder"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Product title carries Velocap; seller brand field lists HDR. URL slug contains a velocpap typo."
+"notes":
+  - "4096x2160p60 input maps to 1080p60 loop and 4K30/1080p60/720p60 recording choices with 1080p30 PC streaming per the seller table."
+"research_status": "documented"
+"research_group": "encoded_oem"

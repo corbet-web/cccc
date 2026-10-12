@@ -1,0 +1,48 @@
+"id": "datapath-visionav"
+"brand": "Datapath"
+"model": "VisionAV"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav/"
+"summary": "Single HD DVI-I/HDMI capture channel plus composite SD channel, with synchronised audio capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCIe x4 half size plug-in card, 110mm x 170mm (800 MB/s capture engine)"
+  "hdmi_input": "HD channel via DVI-I connector supporting HDMI, DVI, RGB and analogue component; HDMI 1.3 to 225 MHz including deep colour modes"
+  "passthrough": "Analogue stereo line-out passthrough of selected input; no video loop-through documented"
+  "capture_summary": "HD channel up to 4096x4096 with 1080p at 60 fps; SD channel composite PAL/NTSC/SECAM up to 720x576"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "HD channel via DVI-I (HDMI, DVI, RGB or component); 4096x4096 ceiling; pixel format for this timing not bound."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Up to Windows 10 and Linux (vendor notes to check Linux-specific features with sales)"
+  "audio": "HDMI audio capture and streaming from DVI channel; balanced and unbalanced analogue audio"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP is supported when the card is used with Datapath graphics cards."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionav/"
+    "title": "VisionAV product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Both video channels (HD and composite SD) capture simultaneously with triple buffering; only the HD timing is recorded as a mode."
+"research_status": "documented"
+"research_group": "professional_capture"

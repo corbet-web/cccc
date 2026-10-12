@@ -1,0 +1,51 @@
+"id": "orivision-eh1211"
+"brand": "Orivision"
+"model": "ZY-EH1211"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/mini-h265-1080p30-hdmi-video-encoder-with-loopout"
+"origin": "China, Nantong"
+"summary": "Mini single-channel H.265/H.264 HDMI encoder with loop-out; encodes up to 1080p30 with SRT/RTMP and USB/TF recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 100M Ethernet with web UI"
+  "hdmi_input": "1x HDMI 1.4 input up to 1920x1080; frame rate up to 30 Hz"
+  "passthrough": "1x HDMI loop-out for local monitoring"
+  "capture_summary": "H.265/H.264/MJPEG to 1080p30 over IP; dual streams"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; page states encoding up to 1080p30 in H.265 or H.264"
+      "source_url": "https://www.orivisiontech.com/products/mini-h265-1080p30-hdmi-video-encoder-with-loopout"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/MJPEG; up to 20 Mbps; CBR/VBR"
+  "encoded_host_output": "Dual IP streams to two destinations"
+  "streaming_protocols": "HTTP, UTP, RTSP, RTMP/RTMPS, SRT, RTP, HLS, FLV, ONVIF; multicast UDP/RTP"
+  "standalone_recording": "Records to USB disk or TF card while streaming"
+  "audio": "HDMI embedded plus external audio input; MP3/AAC/G.711 and AAC-LC/EAAC variants; audio-only encoding supported"
+  "os_support": "Standalone operation with web UI; open API"
+  "dimensions": "125 x 72 x 25 mm; 0.2 kg; 5 W on DC 12 V / 1 A"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 support on this HDMI encoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/mini-h265-1080p30-hdmi-video-encoder-with-loopout"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/mini-h265-1080p30-hdmi-video-encoder-with-loopout"
+    "title": "Mini H265 1080P30 HDMI Video Encoder With Loopout (ZY-EH1211)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p30 H.265/H.264 encode, HDMI loop-out, SRT/RTMP, USB/TF recording, HDCP 1.4."
+"notes":
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

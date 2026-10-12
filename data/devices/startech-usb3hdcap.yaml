@@ -1,0 +1,69 @@
+"id": "startech-usb3hdcap"
+"brand": "StarTech.com"
+"model": "USB3HDCAP"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/usb3hdcap"
+"summary": "USB 3.0 multi-input capture box for HDMI, DVI, VGA and analog sources at 1080p60 digital with H.264 software encoding and raw DirectShow output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 3.0 (USB-B host port, 5 Gbps); requires USB 3.0 or higher, not USB 2.0/1.1"
+  "hdmi_input": "HDMI input alongside DVI-I, VGA (via adapter), component RCA, composite RCA and S-Video"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p60 capture (digital input to 1080p/30/50/60, output 1080p60); analog path to 1080p/30/50/60; H.264 software encode or raw DirectShow"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "H.264 encode via included software, or raw video via DirectShow software such as OBS"
+      "source_url": "https://media.startech.com/cms/pdfs/usb3hdcap_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Analog HD path (VGA, component); single analog ceiling stated as 1080p/30/50/60 across all analog inputs"
+      "source_url": "https://media.startech.com/cms/pdfs/usb3hdcap_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 via included software; raw/lossless output to DirectShow software"
+  "os_support": "Windows (Windows 11/10/8.1 per product page); incompatible with ASmedia and Etron USB 3.0 host controllers"
+  "audio": "Stereo audio; RCA stereo inputs alongside HDMI audio"
+  "dimensions": "11.4 x 7.55 x 2.45 cm; 104 g"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/usb3hdcap_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states the device will not record digitally encrypted content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/usb3hdcap_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/usb3hdcap"
+    "title": "StarTech.com USB3HDCAP USB 3.0 Video Capture Device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/usb3hdcap_datasheet.pdf"
+    "title": "StarTech.com USB3HDCAP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page notes the product is being discontinued and points buyers to a newer HDMI-to-USB capture device."
+  - "DVI, VGA and analog inputs share the same stated 1080p ceilings; only HDMI and a representative analog HD mode are recorded, and 1080p60 is only plausible over VGA/component, not composite/S-Video."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

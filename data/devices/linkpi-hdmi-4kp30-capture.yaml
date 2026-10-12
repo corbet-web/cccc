@@ -1,0 +1,52 @@
+"id": "linkpi-hdmi-4kp30-capture"
+"brand": "LinkPi"
+"model": "HDMI 4Kp30 USB capture card"
+"category": "usb_capture"
+"manufacturer_url": "https://linkpi.cn/archives/2202"
+"origin": "China"
+"summary": "HDMI 1.4 to USB 3.0 capture card with HDMI loop and line audio mixing; input up to 4Kp30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 device output; USB powered, typical 0.5 W"
+  "hdmi_input": "HDMI 1.4 input up to 4Kp30"
+  "passthrough": "HDMI loop stated; loop resolution not stated"
+  "capture_summary": "Up to 4Kp30; listed timings 1080P60/50/30/25/24, 1080i60/50 and 720P60/50"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.4 input up to 4Kp30; USB 3.0 host output; output pixel format not stated"
+      "source_url": "https://linkpi.cn/archives/2202"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Timing list includes 1080P60; output pixel format not stated"
+      "source_url": "https://linkpi.cn/archives/2202"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encode block stated; host-side capture"
+  "audio": "3.5 mm line in and out with mixing"
+"notes":
+  - "No output pixel format, OS support, or dimensions are stated on the vendor page."
+  - "No HDCP statement was found in the opened vendor page."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2202"
+    "title": "LinkPi HDMI 4Kp30 USB capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,55 @@
+"id": "startech-pexhdcap"
+"brand": "StarTech.com"
+"model": "PEXHDCAP"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/pexhdcap"
+"summary": "PCI Express x1 capture card for HDMI, DVI, component and VGA (via adapter) at 1080p30 with MPEG-4/H.264 software encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCI Express x1; full-profile card"
+  "hdmi_input": "HDMI input alongside DVI-I (VGA via included adapter) and component RCA; DisplayPort sources via a separate active adapter"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p30 capture; MPEG-4/H.264 software encoding"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Maximum digital resolution stated as 1080p30; MPEG-4/H.264 software encoding"
+      "source_url": "https://media.startech.com/cms/pdfs/pexhdcap_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4/H.264 via included software suite"
+  "os_support": "Windows per system requirements (Core 2 Duo for 720p, Core i5 for 1080p; DirectX 9.0c graphics)"
+  "audio": "HDMI audio or 2-channel RCA stereo audio"
+  "dimensions": "12 x 12 x 2.0 cm; 86 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the product will not record HDCP protected content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/pexhdcap_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/pexhdcap"
+    "title": "StarTech.com PEXHDCAP PCI Express HD video capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/pexhdcap_datasheet.pdf"
+    "title": "StarTech.com PEXHDCAP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Supported-resolution list (1080i/p, 720p, 576i/p, 480i/p and PC timings) has no per-mode frame rates, so only the stated 1080p30 maximum is recorded."
+  - "DVI, VGA and component inputs share the card; only the headline HDMI mode is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

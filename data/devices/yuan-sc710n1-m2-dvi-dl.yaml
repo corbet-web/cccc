@@ -1,0 +1,42 @@
+"id": "yuan-sc710n1-m2-dvi-dl"
+"brand": "YUAN"
+"model": "SC710N1 M2 DVI-DL"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/106"
+"summary": "Single-channel M.2 dual-link DVI-D raw capture card; DCI 4K25 capture."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "M.2 Type M 22x80 mm with 92x60 mm input board, PCIe x4"
+  "passthrough": "Video output N/A"
+  "capture_summary": "DCI 4K25 raw capture on dual-link DVI-D; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Dual-link DVI-D input"
+      "source_url": "https://www.yuan.com.tw/product/106"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "Stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/106"
+    "title": "YUAN SC710N1 M2 DVI-DL specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists 4096x2160 at 25/24fps and 3840x2160 at 25/24fps plus 1440p144 and 1080p120 timings; only the DCI 4K25 maximum is recorded as a mode."
+"research_status": "partial"
+"research_group": "professional_capture"

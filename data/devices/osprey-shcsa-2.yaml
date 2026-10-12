@@ -1,0 +1,31 @@
+"id": "osprey-shcsa-2"
+"brand": "Osprey Video"
+"model": "SHCSA-2"
+"category": "converter"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/converters"
+"summary": "End-of-life 3G-SDI to HDMI scaling converter with audio embedding and de-embedding."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; USB control software from the vendor"
+  "sdi_input": "1 3G-SDI input; HDMI output with scaling and de-interlacing"
+  "passthrough": "Not applicable; format converter"
+  "capture_summary": "No capture; SDI-to-HDMI conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with scaling and de-interlacing"
+  "os_support": "Standalone operation; USB control software"
+  "audio": "Audio embedding and de-embedding"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/converters"
+    "title": "Video converters product page (SHCSA-2, SKU 97-41211, EOL)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Converters record no capture modes; conversion direction is described in specs."
+  - "The vendor marks this model EOL on the converters page."
+"research_status": "documented"
+"research_group": "professional_capture"

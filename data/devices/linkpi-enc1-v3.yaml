@@ -1,0 +1,50 @@
+"id": "linkpi-enc1-v3"
+"brand": "LinkPi"
+"model": "ENC1-V3"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/2021"
+"origin": "China"
+"summary": "Single-input HDMI 1.4 encoder/decoder box up to 4K30 with HDMI output and USB-drive recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 10/100M RJ45; web UI"
+  "hdmi_input": "HDMI 1.4 input up to 4K@30fps (page spells the label HDNI)"
+  "passthrough": "HDMI output up to 4K30 stated; loop not stated"
+  "capture_summary": "4K/1080P/720P/360P H.264/H.265 encode (tier counts not stated)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.4 input up to 4K@30fps; 4K encode resolution stated; encode fps at 4K not explicitly stated"
+      "source_url": "https://linkpi.cn/archives/2021"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps; SmartP/DualP; CBR/VBR/AVBR/FIXQP/QPMAP; frame rate 1-60 adjustable"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, HTTP, HLS, UDP unicast/multicast, SRT, NDI (30-minute trial per power-on without licence), ONVIF, GB28181"
+  "standalone_recording": "USB flash drive; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "HDMI plus 3.5 mm line in/out usable simultaneously; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "170x110x30 mm"
+  "power": "DC 12 V 2 A; under 8 W"
+"notes":
+  - "No per-resolution encode fps is stated, so fps is null rather than inferred from the 4K30 input."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2021"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2021"
+    "title": "LinkPi ENC1-V3 codec product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

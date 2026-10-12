@@ -1,0 +1,53 @@
+"id": "fomako-m5"
+"brand": "FoMaKo"
+"model": "M5"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.fomako.net/product/fomako-m5-4k-hdmi-video-mixer-switcher.html"
+"summary": "Five-channel 4K HDMI switcher with 10.1-inch screen, 1080p60 UVC program output and H.264 streaming/recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Type-C UVC output for capture on a host PC; RJ45 LAN for network streaming and control"
+  "hdmi_input": "4 x HDMI 2.0 inputs to 2160p60; rows 2160p, 1080p and 1080i"
+  "other_inputs": "1 x USB input for video encoding storage, cameras and media"
+  "passthrough": "HDMI PGM output at 1080p rates to 60; HDMI AUX output (rate unstated); intro bullet also claims an SDI PGM output that the spec table does not list"
+  "capture_summary": "USB 3.1 lossless UVC output at up to YUV2 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC output stated as lossless with maximum YUV2 1080p60; program feed switches the HDMI and USB inputs."
+      "source_url": "https://www.fomako.net/product/fomako-m5-4k-hdmi-video-mixer-switcher.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 encoding with separate recording and streaming bitrates"
+  "encoded_host_output": "Network streaming over RJ45; vendor data-stream row lists 1080p rates to 60"
+  "standalone_recording": "Program recording to SD card and USB storage"
+  "os_support": "USB program output; host OS details not established"
+  "audio": "4 x HDMI embedded audio plus 2-way microphone/analog input; mixing with 0-1 s delay"
+  "other_features": "10.1-inch LCD; T-bar and AUTO/CUT transitions; chroma key; PIP; DSK; VISCA IP PTZ control"
+  "dimensions": "244x133x50 mm or 244x141x50 mm; 805 g or 890 g (page lists two values)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.fomako.net/product/fomako-m5-4k-hdmi-video-mixer-switcher.html"
+    "title": "FoMaKo M5 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.fomako.net/uploads/20250611/c4a3053c0b14f20a407343a311090aee.pdf"
+    "title": "FoMaKo M5 M6 10.1 inch video switcher user manual V1.0 (English)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor labels the UVC format YUV2, recorded here as YUY2 at 8-bit."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "The page intro bullet claims SDI PGM, HDMI PGM and HDMI AUX outputs while the spec table lists only HDMI PGM, HDMI AUX, USB 3.1 and RJ45 outputs; the manual describes an HDMI and SDI version with 4 SDI inputs and an SDI PGM output, so the SDI claim appears scoped to that version."
+  - "The manual V1.0 config table gives 250x206x63 mm, 2.1 kg and power consumption up to 18.5 W with no per-model scoping, conflicting with the page values of 244x133x50 or 244x141x50 mm, 805 or 890 g and up to 15 W; both figures are preserved here."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,37 @@
+"id": "kiloview-mg300v2"
+"brand": "Kiloview"
+"model": "MG300v2"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/gateway/mg300v2/"
+"summary": "IP media gateway: 9-stream protocol conversion and H.264/H.265 transcoding with 4K HDMI plus 3G-SDI decode outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Dual Gigabit Ethernet; standalone appliance with web UI; streaming media server function"
+  "capture_modes": []
+  "video_output": "2x HDMI up to 3840x2160p60 plus 1x 3G-SDI up to 1920x1080p60; same or different content"
+  "decode_summary": "H.264/H.265 decode per spec tab: 16x 720p25, 9x 1080p60, 4x 4Kp30 or 2x 4Kp60 streams"
+  "protocol_conversion": "Stream distribution per spec tab: 36x SRT/RTMP (9 destinations x 4 streams each) plus 50x NDI HX/RTSP concurrent; body describes 9 inputs each to 4 same/different-protocol outputs (36 conversions total)"
+  "stream_input": "NDI HX2/HX3, SRT, RTMP/RTMPS, HLS, TS over UDP, RTP, RTSP, Zixi"
+  "transcoding": "H.264/H.265 cross transcoding noted as upcoming firmware on the page; multiview combination streaming"
+  "audio": "4-channel SDI embedded, 2-channel HDMI embedded, 3.5 mm line out; AAC, MPEG-4/2, G.711, Opus, LPCM"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "multiview": "Custom 1 to 9 and 16-screen layouts"
+  "dimensions": "162 x 104 x 25 mm; 340 g"
+  "power": "DC 12V/1A; 7 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/gateway/mg300v2/"
+    "title": "Kiloview MG300v2 IP Media Gateway"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec tab: 9x1080p60 decode, HDMI 4Kp60 plus SDI outputs, 9x4 conversion, H.264/H.265, HX2/HX3 plus Zixi."
+"notes":
+  - "Gateway/decoder with only IP inputs, so capture_modes is empty and conversion plus output capability is described in specs."
+  - "The body gives two conflicting 1080p channel-count variants (9x1080p60 vs 8x1080p60/9x1080p30); the spec-tab numbers are used here and the conflict is retained."
+  - "No local recording media and no HDR or HDCP statement were found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

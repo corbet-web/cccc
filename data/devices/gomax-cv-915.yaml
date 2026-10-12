@@ -1,0 +1,28 @@
+"id": "gomax-cv-915"
+"brand": "GoMax"
+"model": "CV-915"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/233"
+"origin": "Taiwan"
+"summary": "VGA and audio to HDMI converter."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter"
+  "vga_input": "Analog VGA PC video up to UXGA 1600x1200 or WUXGA 1920x1200"
+  "conversion": "Analog VGA with S/PDIF or analog stereo audio converted to digital HDMI"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/233"
+    "title": "GoMax CV-915 VGA to HDMI converter legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No specification table survives on the legacy page."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

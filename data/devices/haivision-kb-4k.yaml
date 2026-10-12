@@ -1,0 +1,75 @@
+"id": "haivision-kb-4k"
+"brand": "Haivision"
+"model": "KB 4K Encoder/Transcoder (S-KB-4K)"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20171110212043/https://www.haivision.com/products/kb-series/"
+"origin": "Canada"
+"summary": "Discontinued enterprise 4K internet streaming appliance: four 3G-SDI or IP inputs with one 2160p60 HEVC channel or up to four 1080p60 channels."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Enterprise appliance, 37 lbs; dual 495 W power"
+  "sdi_input": "Four 3G-SDI inputs supporting one 2160p60 channel or up to four 1080p60 channels; 16 audio channels per input"
+  "capture_summary": "Hardware-accelerated HEVC and H.264 ABR encoding: one 2160p60 HEVC channel, or per-input 1080p60 encodes"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4K UHD channel from the four 3G-SDI inputs"
+      "source_url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4K UHD channel; H.264 up to 2160p30"
+      "source_url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four 1080p60 inputs; HEVC up to one 1080p60 encode per input"
+      "source_url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and HEVC with hardware acceleration; H.264 ABR cascade to 1080p30 per input"
+  "encoded_host_output": "SRT/M2TS, RTMP, HLS and DASH to major CDNs; 608/708 captions"
+  "streaming_protocols": "SRT, RTMP, HLS, DASH"
+  "audio": "16 audio channels per input; AAC-LC/HE to 512 kbps"
+  "os_support": "Linux-based appliance with web UI; no host capture driver"
+"notes":
+  - "Top KB series model above the KB Mini and KB Server; the 4K input is assembled from the four 3G-SDI inputs."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+    "title": "KB Series datasheet HDS16.1.5.0 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2016 Haivision Network Video datasheet mirrored on a dealer site; doc number printed in the file."
+  - "url": "https://web.archive.org/web/20171110212043/https://www.haivision.com/products/kb-series/"
+    "title": "KB Series product page (archived 2017-11-10; Mini/Server/4K lineup)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://doc.haivision.com/KB/5.9/"
+    "title": "KB Encoder/Transcoder InfoCenter documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,58 @@
+"id": "teradek-vidiu-x"
+"brand": "Teradek"
+"model": "VidiU X 10-0235"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/vidiu-x"
+"summary": "Discontinued compact HDMI streaming recorder: H.264 Main encoding to 1080p60 at up to 15 Mbps with HDMI loop output and SD/USB recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet, Wi-Fi 6 MIMO and powered USB host with 3G/4G/5G modem support"
+  "hdmi_input": "1x HDMI Type-A receptacle with HDMI loop output for monitoring"
+  "passthrough": "1x HDMI loop output for monitoring; loop semantics not established as capture"
+  "capture_summary": "H.264 Main stream to 1080p60 at 250 Kbps to 15 Mbps with scaler; top preset 12 Mbps plus audio at 1920x1080"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://teradek.com/products/vidiu-x"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://d1xl95ab8ijfds.cloudfront.net/Public/VidiuX/Docs/Teradek_VidiU_X_Reference_Guide_v1_0521.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Main only, 250 Kbps to 15 Mbps with scaler; HEVC not offered (unlike VidiU Go)"
+  "encoded_host_output": "RTMP/S and RTSP streaming with Sharelink bonding over Wi-Fi, Ethernet, USB modem or phone hotspot"
+  "standalone_recording": "Full-size SD/SDXC exFAT and USB exFAT; records the H.264 stream"
+  "streaming_protocols": "RTMP/S and RTSP"
+  "audio": "AAC-LC; 2-channel embedded HDMI plus analog line/mic in"
+  "os_support": "Standalone operation with OLED display, web UI and VidiU app"
+  "dimensions": "4.1 x 2.9 x 1.1 in (105 x 75 x 28 mm); 5.6 oz (160 g)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/vidiu-x"
+    "title": "VidiU X product page (1080p60, AVC, HDMI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://d1xl95ab8ijfds.cloudfront.net/Public/VidiuX/Docs/Teradek_VidiU_X_Reference_Guide_v1_0521.pdf"
+    "title": "VidiU X reference guide (spec table, presets, recording)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found in the opened vendor sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

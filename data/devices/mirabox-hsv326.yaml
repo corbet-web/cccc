@@ -1,0 +1,41 @@
+"id": "mirabox-hsv326"
+"brand": "Mirabox"
+"model": "HSV326"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://web.archive.org/web/20230930064443/https://miraboxbuy.com/collections/capture-card/products/hsv326-1080p-hdmi-to-usb-video-capture"
+"summary": "PC-free HDMI screen recorder saving 1080p30 MP4 files to USB storage with 1080p60 loop-out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; records to USB storage without a computer; 12V1A DC adapter"
+  "hdmi_input": "HDMI input up to 1080p60"
+  "passthrough": "HDMI loop output up to 1080p60"
+  "capture_summary": "1080p30 MP4 recording to USB storage"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MP4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "PC-free one-click recording to USB storage; maximum recording resolution stated as 1080p30"
+      "source_url": "https://web.archive.org/web/20230930064443/https://miraboxbuy.com/collections/capture-card/products/hsv326-1080p-hdmi-to-usb-video-capture"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 files recorded; encoder chip not documented"
+  "standalone_recording": "USB flash drive up to 64 GB or mobile hard disk up to 2 TB; one-click recording with touch button; instant playback from stored files"
+  "audio": "Microphone mix recording; 3.5 mm headphone output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20230930064443/https://miraboxbuy.com/collections/capture-card/products/hsv326-1080p-hdmi-to-usb-video-capture"
+    "title": "Mirabox HSV326 screen capture recorder vendor page (archived 2023)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor distinguishes HSV326 from HSV321, HSV3211, HSV323 and HSV325, which need OBS or other software on a computer."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

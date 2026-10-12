@@ -1,0 +1,93 @@
+"id": "asus-tuf-capture-box-4kpro"
+"brand": "ASUS"
+"model": "TUF Gaming Capture Box 4KPRO"
+"category": "usb_capture"
+"manufacturer_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro"
+"origin": "Brand origin not verified"
+"summary": "USB Gen 2 capture box with 4K60 capture, HDR recording modes and 4K144 HDMI 2.1 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 2x1 Type-C"
+  "hdmi_input": "HDMI 2.1 input; 4K144 HDR, 2K144 HDR, 1080p240 HDR and 1080i60 HDR input timing"
+  "passthrough": "4K up to 144 Hz HDR (4K120 max on DSC monitors), 2K up to 144 Hz, Full HD up to 240 Hz; VRR passthrough"
+  "capture_summary": "4K60; 4K30 HDR; 2K120; 2K60 HDR; 1080p120 HDR; 720p120 HDR"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "source_url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro/techspec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NV12, YUY2, MJPEG and P010 outputs listed without per-mode mapping; no onboard H.264/H.265 output documented"
+  "audio": "Two 3.5 mm jacks for headset and controller party-chat audio"
+  "dimensions": "10.5 x 8 x 2.1 cm; 161 g"
+  "uvc_uac": "UVC stated; OBS Studio certified"
+"notes":
+  - "2K is read as 2560x1440 (QHD), following the same brand lineup where 2K bypass maps to 1440p timing."
+  - "Modes without an HDR suffix keep HDR null because only the HDR-suffixed rows explicitly state HDR."
+  - "1080i60 is listed as input and passthrough timing only, not as a capture mode."
+  - "The box has an onboard scaler with automatic scaling up to 4K."
+  - "No HDCP statement was found on the vendor pages checked."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro"
+    "title": "TUF GAMING CAPTURE BOX-4KPRO"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.asus.com/us/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-4kpro/techspec"
+    "title": "TUF GAMING CAPTURE BOX-4KPRO - Tech Specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

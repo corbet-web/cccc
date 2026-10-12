@@ -1,0 +1,68 @@
+"id": "fomako-kc800"
+"brand": "FoMaKo"
+"model": "KC800"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.fomako.net/product/fomako-kc800%204k-hdmi-multi-camera-video-mixer-switcher-recorder.html"
+"summary": "Four-channel 4K HDMI switcher with 5.5-inch screen, RGB24/YUY2 UVC capture, RTMP streaming and USB/SD recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C UVC streaming output with locking screw; RJ45 LAN for IP streaming and control"
+  "hdmi_input": "4 x HDMI inputs to 2160p60; rows 2160p, 1080p, 1080i and 720p; HDCP supported"
+  "passthrough": "HDMI PGM output (row notes optional PST for AUX output) and multiview output with a single unscoped output resolution of up to 1920x1080p60; IN1 4K loop-through output (input and loop rows to 2160p60)"
+  "capture_summary": "UVC capture in RGB24/YUY2 at an unstated rate; 1080p60 output and recording stated separately"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page names RGB24/YUY2 as the UVC color spaces but states no UVC rate; the 1080p60 figures belong to the HDMI output resolution, recording and lumped USB/IP streaming rows."
+      "source_url": "https://www.fomako.net/product/fomako-kc800%204k-hdmi-multi-camera-video-mixer-switcher-recorder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page names RGB24/YUY2 as the UVC color spaces but states no UVC rate; the 1080p60 figures belong to the HDMI output resolution, recording and lumped USB/IP streaming rows."
+      "source_url": "https://www.fomako.net/product/fomako-kc800%204k-hdmi-multi-camera-video-mixer-switcher-recorder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/HEVC streaming engine; MP4/TS program recording at up to 16 Mbps"
+  "encoded_host_output": "RTMP/RTMPS streaming over RJ45 to up to 3 platforms at 2-12 Mbps plus one UVC stream"
+  "standalone_recording": "Program recording to USB 2.0 disk or SD card (FAT32 to 32 GB, exFAT 64 GB to 2 TB) as MP4 or TS"
+  "uvc_uac": "UVC 1.5 and UAC 1.5 stated; RGB24 and YUY2"
+  "os_support": "UVC plug and play stated; host OS list not established"
+  "audio": "2 x balanced XLR/TRS inputs with 48 V phantom power plus 2 x 3.5 mm mic/line inputs; line and headphone outputs"
+  "other_features": "5.5-inch LCD; integrated 4D joystick for VISCA/VISCA-over-IP PTZ control; chroma key; XLR audio mixing"
+  "dimensions": "Panel 230 x 144 mm; 1.19 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table marks the four HDMI inputs as HDCP supported and lists HDCP 1.4/2.2 video formats."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.fomako.net/product/fomako-kc800%204k-hdmi-multi-camera-video-mixer-switcher-recorder.html"
+"offers": []
+"sources":
+  - "url": "https://www.fomako.net/product/fomako-kc800%204k-hdmi-multi-camera-video-mixer-switcher-recorder.html"
+    "title": "FoMaKo KC800 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.fomako.net/uploads/20251212/6afe650eed16bb8d1820870ddc1047c0.pdf"
+    "title": "FoMaKo KC800 user manual (English)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The manual states USB/IP streaming at 1080P60 alongside 1080P60 output and recording."
+  - "That manual USB/IP streaming row lumps both paths in one rate without naming the UVC format, so it does not establish an RGB24/YUY2 UVC rate and both modes record fps null."
+  - "The HDCP rows describe the HDMI input ports; they do not state whether protected content is captured or streamed, so no capture blocking is inferred."
+"research_status": "documented"
+"research_group": "professional_capture"

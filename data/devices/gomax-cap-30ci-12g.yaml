@@ -1,0 +1,77 @@
+"id": "gomax-cap-30ci-12g"
+"brand": "GoMax"
+"model": "CAP-30CI-12G"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1014"
+"origin": "Taiwan"
+"summary": "USB-C 12G-SDI capture box; 4K30 capture with 4K60 SDI input and HDMI/SDI loopouts."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.1 Gen 1 Type-C; UVC 1.0/1.1/1.5 stated"
+  "sdi_input": "12G/6G/3G/HD-SDI input up to 4K60 with auto detection"
+  "passthrough": "12G-SDI loopout and HDMI 2.0 loopout up to 4K60"
+  "capture_summary": "4K30 RGB/YUY2/NV12; 1080p120 with unstated format"
+  "onboard_encoding": "Software compression stated; USB format matrix as recorded in modes"
+  "latency": "3-4 ms at 1080p vendor claim"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "SDI embedded audio with microphone mixing and volume knobs"
+  "dimensions": "216 g; aluminum housing"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "USB 3.1 Gen 1 matrix (RGB/YUY2/NV12) captures up to 4K30"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1014"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "sdi"
+      "conditions": "USB 3.1 Gen 1 matrix captures up to 4K30"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1014"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "input": "sdi"
+      "conditions": "USB 3.1 Gen 1 matrix captures up to 4K30"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1014"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "Per-format rate table not published for this rate"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1014"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1014"
+    "title": "GoMax CAP-30CI-12G USB-C 12G-SDI capture box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 4K60 headline describes input and loopout, not capture."
+  - "Headline bullets give the per-format USB matrix used for the 4K30 modes; 1080p120 has no stated pixel format."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

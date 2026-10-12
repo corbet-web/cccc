@@ -1,0 +1,27 @@
+"id": "hagibis-wd1402a"
+"brand": "Hagibis"
+"model": "WD1402A"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/4k-hdmi-wireless-transmitter-and-receiver-kit-253"
+"summary": "4K wireless HDMI transmitter and receiver kit with 50 m range and magnetic storage."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI input on transmitter; Type-C transmitter versions also offered"
+  "conversion": "Wireless HDMI extension up to 3840x2160 over 5G with low latency and up to 50 m range; mirror and extended modes; one-key switching among multiple transmitters"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/4k-hdmi-wireless-transmitter-and-receiver-kit-253"
+    "title": "Hagibis WD1402A 4K HDMI Wireless Transmitter and Receiver Kit"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "A WD1402 Enterprise 4K extender kit manual exists on manuals.plus but could not be opened, so it is treated as a related model rather than a separate record."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

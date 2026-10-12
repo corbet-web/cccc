@@ -1,0 +1,49 @@
+"id": "kiloview-cube-r1"
+"brand": "Kiloview"
+"model": "CUBE R1"
+"category": "standalone_recorder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/ndi-sys/cube-r1/"
+"summary": "Turnkey NDI hardware recorder: up to 4x 4K or 9x 1080p NDI streams to dual hot-swap SSD or NAS in MOV/MP4 with 4Kp60 record-playback."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Dual 10GbE SFP+ plus 1x GbE; half-2U hardware appliance with 5.5-inch touchscreen, knob and buttons"
+  "capture_summary": "4Kp60 NDI record and playback (single channel); up to 4x 4K or 9x 1080p multi-channel recording"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MOV/MP4"
+      "codec": "SpeedHQ/H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "ip"
+      "conditions": "Single-channel simultaneous record and playback up to 4Kp60; file encoding SpeedHQ, H.264/AVC or H.265/HEVC"
+      "source_url": "https://www.kiloview.com/en/products/ndi-sys/cube-r1/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ SHQ0/SHQ2/SHQ7 native plus H.264/H.265 transcode while recording"
+  "encoded_host_output": "Recorded MOV/MP4 files; live streaming of a selected NDI source from preview"
+  "stream_input": "NDI High Bandwidth, NDI HX2/HX3; automatic discovery plus Discovery Server"
+  "standalone_recording": "Dual hot-swap Kiloview Storage Stick SSD (1 TB/2 TB NVMe) with NAS backup; fixed time or file size; growing-file NAS editing via NDI HB"
+  "multi_channel": "Recording only: 4Kp60 4ch NDI HB or 9ch NDI HX; 1080p60 9ch; counts drop with transcode, NAS, dual-drive or playback combinations"
+  "video_output": "1x HDMI 2.0 mirroring the main display for monitoring; 1/4/9 multiview preview with slow/fast and frame-step playback"
+  "audio": "3.5 mm line in for real-time audio embedding during recording; FLT32 or AAC audio in files"
+  "os_support": "Linux-based turnkey appliance; 8-core CPU, 12 GB RAM"
+  "dimensions": "220 x 231.45 x 88 mm; half-width 2U rackmount chassis; 1.88 kg"
+  "power": "Redundant 100-230V AC; consumption 20 W or less"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/ndi-sys/cube-r1/"
+    "title": "Kiloview CUBE R1 NDI Recording System"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: 4x4K/9x1080p NDI recording, 4Kp60 record-playback, MOV/MP4 SpeedHQ/H.264/H.265, dual SSD plus NAS, HDMI mirror."
+"notes":
+  - "IP-only NDI inputs, so the input interface is ip and the HDMI port is a monitoring mirror, not a capture input."
+  - "No HDR or HDCP statement was found in the opened vendor page."
+  - "Spec table lists 220*231.45*88 mm half-width 2U, 1.88 kg, redundant 100-230V AC power with consumption of 20 W or less."
+"research_status": "documented"
+"research_group": "encoded_oem"

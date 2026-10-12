@@ -1,0 +1,54 @@
+"id": "matrox-mura-ipx-e2"
+"brand": "Matrox Video"
+"model": "Mura IPX 4K DisplayPort Capture and IP Encode/Decode (MURAIPXI-E2MF/E2MHF)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/video-walls/mura-ipx-e2mf-with-fan/"
+"summary": "Dual-DisplayPort 4K PCIe capture card with onboard H.264 encode, stream, record and decode."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "PCIe x16 Gen 2 mechanical (x8 electrical); 1x RJ45 Ethernet for IP streams"
+  "displayport_input": "2x DisplayPort 1.2; up to 4096x2160 at 60 Hz"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K60 H.264 encode in 2-input combo; raw pixel transfer to host"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "displayport"
+      "conditions": "Encode-or-decode combo of up to 2x 4K60 per datasheet; 2x DisplayPort 1.2 inputs"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/04/Mura-IPX-4K-Capture-and-IP-EncodeDecode-Cards-Datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC up to level 5.2 with matching H.264 decode engine; the datasheet footnotes SRT, RTP, RTSP and MPEG2-TS as not supported for encoding"
+  "standalone_recording": "Stream and record an entire video wall or regions of interest over the network"
+  "os_support": "Linux 5 and Windows 10/11/LTSC (per datasheet)"
+  "audio": "AAC, PCM, stereo and mono; 32 to 96 kHz sampling (per datasheet)"
+  "dimensions": "9.02 x 4.38 in; 304 g fan sink, 268 g fanless"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page states HDCP capture and display when paired with LUMA Pro graphics, but the capture series datasheet footnotes HDCP support as available on the HDMI card version only."
+    "scope": "capture"
+    "status": "mixed"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/en/product/video-walls/mura-ipx-e2mf-with-fan/"
+"sources":
+  - "url": "https://video.matrox.com/en/product/video-walls/mura-ipx-e2mf-with-fan/"
+    "title": "Mura IPX E2MF product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/04/Mura-IPX-4K-Capture-and-IP-EncodeDecode-Cards-Datasheet.pdf"
+    "title": "Mura IPX capture series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Covers the fan (E2MF) and fanless (E2MHF) variants of the same DisplayPort card; HDMI and SDI Mura IPX variants are separate hardware and not covered here."
+  - "The capture series datasheet footnotes HDCP support as available on the HDMI card version, conflicting with the shared product-page HDCP wording; the claim above follows the E2MF page text."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,78 @@
+"id": "gospell-gn-1898"
+"brand": "Gospell"
+"model": "GN-1898 series"
+"category": "ip_encoder"
+"manufacturer_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=383&FId=t3:85:3"
+"origin": "China"
+"summary": "8-channel MPEG-2/AVC SD headend encoder; analog CVBS (A/C variants) or SD-SDI (D variant) inputs with IP output."
+"specs":
+  "input_interfaces":
+    - "analog"
+    - "sdi"
+  "host_interface": "Standalone 1RU appliance; MPEG TS-over-IP streaming plus web and SNMP management over Ethernet"
+  "analog_input": "8 CVBS inputs (BNC) with 8 unbalanced stereo audio pairs; analog and digital input options not available simultaneously"
+  "sdi_input": "8 SD-SDI inputs with embedded stereo audio (D variant; SMPTE 259M)"
+  "capture_summary": "MPEG-2/AVC SD encode at 576i25 and 480i29.97; MPEG-2 0.5 to 5.5 Mbps and AVC 0.25 to 5.5 Mbps per program"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 576i input"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=383&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 29.97
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 480i input"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=383&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 576i input; D variant SD-SDI input option"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=383&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 29.97
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 480i input; D variant SD-SDI input option"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=383&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-2 MP@ML and MPEG-4 AVC MP@L3; CBR/VBR; 8-channel PNG watermark overlay on the C variant"
+  "encoded_host_output": "MPEG TS-over-UDP (MPTS/SPTS) over 10/100Base-T; ASI input with loop-out and 2 ASI outputs on A/D variants, with ASI outputs available in MPTS mode per the page notes"
+  "audio": "MPEG-1 Layer II encoding; stereo or mono"
+  "os_support": "Standalone operation; web browser and SNMP management; front-panel LCD control"
+  "dimensions": "483 x 44.5 x 400 mm; 5 kg"
+"notes":
+  - "The vendor listing headlines the GN-1898C watermark variant; this record also covers the analog A and SD-SDI D ordering variants specified on the same page."
+  - "No HDCP statement was found on the opened vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=383&FId=t3:85:3"
+    "title": "Gospell GN-1898C 8-Ch MPEG-2/MPEG-4 AVC SD Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

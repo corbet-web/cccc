@@ -1,0 +1,63 @@
+"id": "cloneralliance-box-evolve"
+"brand": "ClonerAlliance"
+"model": "Box Evolve CA-1180E"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-box-evolve/"
+"summary": "Standalone recorder with two HDMI inputs plus composite AV, capturing up to 1080p30 H.264."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "PC recording via helper software on Windows Vista or later; not a plug-and-play UVC device"
+  "hdmi_input": "Two HDMI inputs; input list up to 3840 x 2160 at 30p and 1080p variants including 50i and 60i"
+  "analog_input": "AV composite input; NTSC, PAL"
+  "passthrough": "HDMI pass-through output; output resolutions up to 1920 x 1080 at 60p; latency not stated"
+  "capture_summary": "1080p30 or 720p60 MP4 H.264 standalone recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Two HDMI inputs switchable in real time"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-box-evolve/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Two HDMI inputs switchable in real time"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-box-evolve/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4/H.264, up to 16 Mbps with selectable limited and unlimited bitrate options"
+  "encoded_host_output": "PC recording via helper software; host codec not established"
+  "standalone_recording": "USB storage up to 2 TB or TF card up to 32 GB; FAT32, NTFS"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "3.5 mm mic jack for live commentary"
+  "os_support": "Windows Vista or later for helper software"
+  "uvc_uac": "Not UVC; Skype and Zoom not supported, OBS and XSplit via helper driver"
+  "schedule_recording": "Supported"
+  "dimensions": "5.12 x 3.35 x 0.63 inches; 3.5 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-box-evolve/"
+    "title": "ClonerAlliance Box Evolve - Record videos/games to your USB flash drive/TF card/PC."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording resolution for the composite AV input is not stated per input; only HDMI-path modes are recorded."
+  - "Must not be recorded as 1080p60: the spec table caps recording at 1920x1080 (30p); 60p recording exists only at 720p."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,97 @@
+"id": "haivision-rack"
+"brand": "Haivision"
+"model": "Haivision Rack Encoder (Rack400 / Rack300 / Rack200)"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/rack-video-encoder/"
+"origin": "Canada"
+"summary": "Half-rack remote-production encoder series: Rack400 with 4K UHD or 4x HD HEVC/H.264 up to 2160p60, Rack300 HD HEVC/H.264, Rack200 HD H.264."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Compact half-1RU appliance with touchscreen; Ethernet, Wi-Fi, satellite and optional Quad CellLink cellular; one or two units per 1RU"
+  "sdi_input": "Rack400: 1x 12G/3G-SDI plus 3x 3G-SDI inputs; Rack300/200: 1x 3G-SDI input with loop output"
+  "hdmi_input": "Rack300/200: 1x HDMI 1.4 input with loop output; the Rack400 HDMI port is an output for return feeds"
+  "capture_summary": "Rack400: single 4K UHD or 4x HD HEVC up to 2160p60, H.264 for HD; Rack300: HD HEVC/H.264; Rack200: HD H.264"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Rack400; single UHD encode; 2 to 80 Mbps for UHD"
+      "source_url": "https://www.foccusdigital.com/wp-content/uploads/2023/01/haivision-rack-datasheet-1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Rack400 and Rack300 (HD HEVC on both per vendor page and datasheets)"
+      "source_url": "https://www.foccusdigital.com/wp-content/uploads/2023/01/haivision-rack-datasheet-1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Rack400, Rack300 and Rack200 (HD H.264 on all three)"
+      "source_url": "https://www.foccusdigital.com/wp-content/uploads/2023/01/haivision-rack-datasheet-1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Rack300 only; HDMI 1.4 input (the Rack200 is H.264-only and the Rack400 HDMI port is output-only)"
+      "source_url": "https://www.foccusdigital.com/wp-content/uploads/2023/01/haivision-rack-datasheet-1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Rack300 and Rack200; HDMI 1.4 input"
+      "source_url": "https://www.foccusdigital.com/wp-content/uploads/2023/01/haivision-rack-datasheet-1.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Rack400/300: H.265/HEVC 4:2:0/4:2:2 8/10-bit and H.264/AVC; Rack200: H.264/AVC; HDR (HLG/PQ) on Rack400"
+  "encoded_host_output": "SRT over Ethernet and SST over bonded networks from 200 ms claimed; HDMI output shows return feeds on an external display"
+  "streaming_protocols": "SRT, SST bonding"
+  "audio": "Rack400: 8 audio channels; Rack300/200: 4 audio channels; AAC-LC embedded over SDI/HDMI plus analog XLR on Rack300/200"
+  "standalone_recording": "Simultaneous recording on SD card with progressive file forwarding; dual encode for live and record in single HD mode"
+  "os_support": "Touchscreen, web UI, StreamHub control; no host capture driver"
+  "dimensions": "Rack400: 22.2 x 4.4 x 11.5 cm, 1.4 kg; Rack300: 1.32 kg; Rack200: 1.22 kg; dual DC 18 V"
+"notes":
+  - "One record for the three Rack models with model conditions on each mode; the cited PDF contains both the Rack400 and the Rack200/300 vendor datasheets."
+  - "Haivision Network Video heritage (Aviwest); origin recorded as Canada per task instruction."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/rack-video-encoder/"
+    "title": "Haivision Rack 4K UHD and Multi-HD Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.foccusdigital.com/wp-content/uploads/2023/01/haivision-rack-datasheet-1.pdf"
+    "title": "Rack400 (HVS-DS-RACK400-220901) and Rack200/300 (HVS-DS-RACK2-3-230105) datasheets (vendor PDFs hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheets mirrored on a dealer site; doc numbers printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

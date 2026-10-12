@@ -1,0 +1,34 @@
+"id": "gomax-cv-57ip"
+"brand": "GoMax"
+"model": "CV-57IP"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/81"
+"origin": "Taiwan"
+"summary": "Legacy HDMI extender over IP to 100 m at 1080p with USB and serial control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over Cat5/5e/6 via Gigabit Ethernet network"
+  "hdmi_input": "HDMI input; 1080p extension stated"
+  "extension": "1080p to 100 m"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "IP transport codec not named"
+  "control": "Bidirectional IR, RS-232 and USB pass-through"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes the unit as HDCP compliant without naming a version; protected-content policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/81"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/81"
+    "title": "GoMax CV-57IP HDMI extender over IP legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Early over-IP design that works with a plain Gigabit Ethernet network."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

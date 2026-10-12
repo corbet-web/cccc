@@ -1,0 +1,103 @@
+"id": "aja-kona-4"
+"brand": "AJA Video Systems"
+"model": "KONA 4"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-4"
+"origin": "United States"
+"summary": "Quad-3G-SDI PCIe I/O card capturing 4K/UHD/2K/HD/SD to 60p; HDMI is output only."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "8-lane PCIe 2.0"
+  "sdi_input": "3G-SDI (SMPTE 425) plus 1.5G-SDI (SMPTE 292M) and 270 Mbps SDI (SMPTE 259M-C) input with dual-link support"
+  "passthrough": "SDI outputs plus HDMI v1.4b monitoring output; loop mode not established as capture"
+  "capture_summary": "4K/UHD/2K/HD/SD SDI ingest to 60p"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 4K to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/kona-4"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; UHD to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/kona-4"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 2K to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/kona-4"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 1080p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/kona-4"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input (50, 59.94, 60 per spec)"
+      "source_url": "https://www.aja.com/products/kona-4"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 720p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/kona-4"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "hdr_capture": "HDR10, HLG, PQ and Dolby Vision over SDI and/or HDMI with VPID signaling and metadata capture; application dependent with no per-mode pairing"
+  "audio": "SDI embedded audio"
+  "os_support": "macOS, Windows and Linux via AJA Desktop Software"
+"notes":
+  - "HDMI v1.4b is listed under video outputs only; it is not an input on this card."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-4"
+    "title": "KONA 4 product page (formats, SDI input, HDMI output scope, HDR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-4/spec-sheet.pdf"
+    "title": "KONA 4 spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

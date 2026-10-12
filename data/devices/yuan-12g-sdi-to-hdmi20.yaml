@@ -1,0 +1,33 @@
+"id": "yuan-12g-sdi-to-hdmi20"
+"brand": "YUAN"
+"model": "12G-SDI to HDMI2.0"
+"category": "converter"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/226"
+"summary": "12G-SDI to HDMI 2.0 converter with amplified SDI loop out; 4K60 conversion requires 422 10-bit input."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; 7.5-15 V DC input"
+  "sdi_input": "1x multi-standard 12G/6G/3G/HD-SDI input with auto source format detection"
+  "passthrough": "Dual 12G-SDI loop outputs mirror the input format; converted HDMI output follows the input"
+  "capture_summary": "No capture; 4K60 SDI to HDMI conversion"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "SDI up to 8 channels 24-bit 48 kHz in; HDMI and SDI up to 8 channels 48 kHz out"
+  "dimensions": "173x63.6x34 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/226"
+    "title": "YUAN 12G-SDI to HDMI2.0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page states SDI to HDMI conversion requires 422 10-bit color format; the listed conversion rates describe converter throughput, not capture modes."
+  - "The reverse-direction HDMI2.0 to 12G-SDI sibling (product/227) is not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

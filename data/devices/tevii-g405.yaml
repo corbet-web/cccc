@@ -1,0 +1,36 @@
+"id": "tevii-g405"
+"brand": "Tevii"
+"model": "G405"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g405.html"
+"summary": "4K ClickCast dongle pair with HDMI and Type-C transmitter variants and up to 4K60 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI 1.4b input with HDCP 1.4 on the G405 transmitter; video input up to 4K30"
+  "transmitter_input": "Type-C video input on the G405C transmitter variant with USB PD 3.0 charging support"
+  "extension_output": "HDMI 2.0 output with HDCP 2.2 on the receiver up to 4K60; multiple transmitters to one receiver"
+  "wireless_link": "IEEE 802.11ac 5 GHz 2T2R; up to 50 m in clear line of sight; 90 to 120 ms latency; automatic pairing and channel selection"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 1.4 on the HDMI input and HDCP 2.2 on the receiver output."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/g405.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g405.html"
+    "title": "Tevii G405 and G405C 4K ClickCast Dongle"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "The G405C Type-C input is recorded as displayport following the catalogue convention for USB-C video transmitter inputs."
+"research_status": "documented"
+"research_group": "encoded_oem"

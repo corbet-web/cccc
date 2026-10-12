@@ -1,0 +1,53 @@
+"id": "deltacast-hmi-e-40"
+"brand": "Deltacast"
+"model": "DELTA-hmi-e 40"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-hmi-e-40/"
+"summary": "Quad-channel HDMI 2.1 PCIe capture card with 4K and 8K ingest and HDR format support."
+"specs":
+  "host_interface": "PCIe Gen3 x8; standard height, half-length"
+  "hdmi_input": "4 independent HDMI 2.1b inputs (Type A); TMDS plus FRL-3 to FRL-6; DisplayPort only via third-party active converter"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K UHD and 8K UHD ingest stated; per-timing frame rates not enumerated"
+  "capture_modes":
+    - "width": 7680
+      "height": 4320
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "8K UHD ingest stated; vendor gives only a 23.98-240Hz range depending on format, so no combined 8K timing is recorded. HDR capability and HDR InfoFrame de-embedding stated at card level."
+      "source_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-hmi-e-40/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "4K UHD ingest stated; per-timing frame rates not enumerated. HDR capability and HDR InfoFrame de-embedding stated at card level."
+      "source_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-hmi-e-40/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no onboard H.264/H.265 output documented"
+  "hdr_capture": "Vendor states ingest of HDMI 2.1 formats with HDR capabilities and HDR InfoFrame de-embedding."
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 8 digital audio channels per HDMI port"
+  "input_interfaces":
+    - "hdmi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-hmi-e-40/"
+    "title": "DELTA-hmi-e 40 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP or copy-protection behaviour is stated on the vendor page, so none is recorded."
+  - "Signal-mode bit depths (up to 16-bit) are listed separately from resolutions, so no bit depth is recorded per mode."
+  - "The page also lists 5K, 10K and VESA graphic formats without dimensions or rates, so no modes are recorded for them."
+"research_status": "documented"
+"research_group": "professional_capture"

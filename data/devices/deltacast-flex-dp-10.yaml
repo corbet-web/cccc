@@ -1,0 +1,46 @@
+"id": "deltacast-flex-dp-10"
+"brand": "Deltacast"
+"model": "FLEX-DP 10"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/hdmidp-modules/flex-dp-10/"
+"summary": "Single-channel DisplayPort 1.2 capture module for the DELTA-GWY gateway, to 4K60."
+"specs":
+  "host_interface": "Proprietary FLEX link to a DELTA-GWY PCIe gateway card; module size 49x116x21 mm"
+  "displayport_input": "1 DisplayPort 1.2 input"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K capture to 4K60 with programmable colour converter"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YCbCr 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor states signal modes to 4K60 including 4:2:2 in 8, 10 or 12-bit, so bit depth is left null. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/hdmidp-modules/flex-dp-10/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with programmable colour converter; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the module page"
+  "audio": "Up to 8 audio channels per page"
+  "input_interfaces":
+    - "displayport"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/hdmidp-modules/flex-dp-10/"
+    "title": "FLEX-DP 10 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.deltacast.tv/products/flex-solution/"
+    "title": "Deltacast FLEX solution overview (gateway hosting and module combinations)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Not a PCIe card itself; requires a DELTA-GWY host gateway, shared with up to 7 other modules."
+  - "Output-only sibling FLEX-DP 01 is out of scope and not recorded."
+  - "No HDCP or copy-protection behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

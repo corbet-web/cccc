@@ -1,0 +1,60 @@
+"id": "rgblink-mini-edge-sdi"
+"brand": "RGBlink"
+"model": "mini-edge SDI 230-0008-01-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-edge-sdi.html"
+"summary": "10-channel mixer with 4 HDMI, 4 3G-SDI, UVC and NDI; USB webcam program output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "ip"
+  "host_interface": "USB-C 3.0 stream and record ports; USB-C PD power at 12 V/3.3 A; 40 W max; LAN"
+  "hdmi_input": "Four HDMI 4K (2.0) inputs to 3840x2160p60 and 4096x2160p60; one USB-C UVC webcam input"
+  "sdi_input": "Four 3G-SDI inputs; SDI input timing rows not stated"
+  "passthrough": "Two HDMI 2K outputs"
+  "capture_summary": "HDMI/USB webcam program output to 1920x1080p60 and 1280x720p60; capture pixel format not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI/USB webcam row lists 1920x1080 at 24/25/30/50/60; the program feed mixes inputs; format not stated."
+      "source_url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-edge-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI/USB webcam row lists 1280x720 at 50/60; format not stated."
+      "source_url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-edge-sdi.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 recording; USB stream port plus one NDI output"
+  "encoded_host_output": "USB stream program output; codec not stated"
+  "standalone_recording": "MP4 recording on FAT32 (to 32 GB) or exFAT (64 GB to 2 TB); record resolution and rate not stated"
+  "audio": "6.35 mm XLR/TS microphone input with 48 V phantom, 6.35 mm line in, 6.35 mm and 3.5 mm outs; Bluetooth audio"
+  "dimensions": "291 x 222.6 x 71.3 mm; 1.48 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/video-switchers-mixers-for-streaming/mini-edge-sdi.html"
+    "title": "mini-edge SDI all-in-one switcher product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The UVC webcam input is a USB source input, not a host capture output; USB is outside the input_interfaces vocabulary and is described here."
+  - "The pre-SDI mini-edge is a separate record; its specs were not copied here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "The USB program feed mixes all inputs and the spec rows are not split per input, so capture modes use the HDMI input and no SDI-paired modes are claimed."
+"research_status": "documented"
+"research_group": "professional_capture"

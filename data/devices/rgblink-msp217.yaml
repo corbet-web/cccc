@@ -1,0 +1,29 @@
+"id": "rgblink-msp217"
+"brand": "RGBlink"
+"model": "MSP 217 610-0217-01-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-217.html"
+"summary": "3G-SDI to fiber transceiver to 1080p60; one unit works as transmitter or receiver."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone single-unit transceiver; DC 12 V/1.5 A"
+  "sdi_input": "One BNC SDI port (480i to 1080p60; SMPTE 425M Level A and B, 424M, 292M, 259M-C, DVB-ASI) plus SFP fiber port"
+  "passthrough": "SDI over fiber in either direction; SFP module not included with 2-20 km single-mode or 300 m multi-mode options"
+  "capture_summary": "Fiber extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; fiber extension at 10.3 Gbps"
+  "dimensions": "115 x 93 x 24 mm; 0.18 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-217.html"
+    "title": "MSP 217 3G SDI to fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

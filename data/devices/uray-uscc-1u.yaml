@@ -1,0 +1,29 @@
+"id": "uray-uscc-1u"
+"brand": "URayTech/URayCoder"
+"model": "USCC-1U"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-90.html"
+"summary": "Discontinued driver-free USB 3.0 SDI host capture dongle without captured specs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0"
+  "sdi_input": "SDI input per title"
+  "passthrough": "No loop-out established in text"
+  "capture_summary": "SDI host capture; resolution, fps and pixel format not stated in captured text"
+  "capture_modes": []
+  "os_support": "Driver-free per title; host application details not established"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "No spec table is captured in text, so no capture mode is recorded and research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20201028092715/https://www.szuray.com/h-pd-90.html"
+    "title": "URayTech USCC-1U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

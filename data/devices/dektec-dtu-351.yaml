@@ -1,0 +1,79 @@
+"id": "dektec-dtu-351"
+"brand": "DekTec"
+"model": "DTU-351"
+"category": "usb_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/USB/DTU-351/"
+"summary": "Bus-powered USB-3 HD-SDI input adapter with 10-bit full-frame access for analysis and recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.2 Gen 1 Type-B; USB-2 operation not supported"
+  "sdi_input": "HD-SDI input on 75-ohm BNC per SMPTE 292M with SD-SDI per SMPTE 259M; all 10-bit words of the full frame available"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "HD-SDI per SMPTE 292M and SD-SDI per SMPTE 259M at unstated raster rates, with hardware 1/4 and 1/16 downscaling"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced HD-SDI input class per SMPTE 292M; page lists no explicit raster rates, so the rate is left null; 10-bit full-frame access noted separately."
+      "source_url": "https://www.dektec.com/products/USB/DTU-351/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Progressive HD-SDI input class per SMPTE 292M; page lists no explicit raster rates, so the rate is left null."
+      "source_url": "https://www.dektec.com/products/USB/DTU-351/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/USB/DTU-351/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/USB/DTU-351/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame access via Matrix API with 1/4 and 1/16 hardware scaling; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Audio extraction via Matrix API"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/USB/DTU-351/"
+    "title": "DTU-351 product page: HD-SDI input for USB-3"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page states input standards only, so raster rates are recorded as standard HD/SD classes with explicit conditions."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

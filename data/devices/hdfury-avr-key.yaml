@@ -1,0 +1,38 @@
+"id": "hdfury-avr-key"
+"brand": "HDFury"
+"model": "AVR Key 18Gbps"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/avr-key/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Discontinued 18 Gbps HDMI splitter feeding unrestricted video to the display and full audio to an older AVR; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 HDMI input; HDMI 2.0b Level A, 600 MHz / 18 Gbps"
+  "passthrough": "18 Gbps including HLG, Dolby Vision and HDR10+; vendor lists 4K60 444 8-bit, 4K60 422 12-bit, 4K120 420 8-bit and 8K30 420 8-bit pairings"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "No resolution scaling; selectable 720p or 1080p full-HDMI-audio carrier channel"
+  "hdr_passthrough": "HDR10+ / HLG / Dolby Vision and LLDV advertised"
+  "vrr": "Not established"
+  "edid_controls": "SDR BT.2020 or HDR BT.2020 selection for UHD Blu-ray players; video, audio and EDID rules via GUI"
+  "audio_extraction": "Any sound format up to Dolby Atmos extracted as full HDMI audio at 720p or 1080p"
+"notes":
+  - "Discontinued and not available anymore."
+  - "Do not combine the separately listed maximum pairings into one mode."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/avr-key/"
+    "title": "HDFury AVR Key 18Gbps"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 handling and any-to-any HDCP conversion advertised; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/avr-key/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

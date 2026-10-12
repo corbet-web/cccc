@@ -1,0 +1,32 @@
+"id": "roxio-game-capture"
+"brand": "Roxio"
+"model": "Game Capture (Standard)"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "Standard-definition USB console capture box with component passthrough; captures 480p-class SD in H.264."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0; no power adapter required"
+  "hdmi_input": null
+  "passthrough": "Component video and stereo RCA audio loopthrough to TV for HD play while capturing"
+  "capture_summary": "SD capture in 480i/480p/576p class in H.264; numeric frame sizes not stated"
+  "capture_modes": []
+  "onboard_encoding": "H.264 recording stated"
+  "os_support": "Windows (console-era requirements); exact current OS support not established"
+  "audio": "Stereo RCA audio input and output"
+  "analog_input": "Component video input for Xbox 360, PS3 and Wii era consoles"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20201222030053/https://www.roxio.com/en/products/game-capture/hd-pro/"
+    "title": "Archived Roxio game capture comparison table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page comparison states Standard-tier SD capture class, H.264 recording, component-era console support and shared snapshot/hotkey features."
+"notes":
+  - "The vendor comparison prints 408i/480p/576p (SD), an apparent typo for 480i; no frame sizes are stated, so no structured mode is recorded."
+  - "The Standard box plays console output in HD on the TV while capturing SD on the PC; passthrough is not capture."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,51 @@
+"id": "unisheen-uc3520s-m"
+"brand": "Unisheen"
+"model": "UC3520S-M"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3520s-m--professional-dual-channel-3g-sdi-m2-capture-card-1080p60"
+"summary": "Dual-channel 3G-SDI M.2 2280 capture card; 1080p60 per channel with YUV2 output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 2280 Type M; PCIe 2.0 x4"
+  "sdi_input": "2x SDI Level B; 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "1080p60 and 720p50/60 capture; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc3520s-m--professional-dual-channel-3g-sdi-m2-capture-card-1080p60"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc3520s-m--professional-dual-channel-3g-sdi-m2-capture-card-1080p60"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "SDI embedded"
+  "dimensions": "80x22x12 mm; M.2 2280 Type M"
+"notes":
+  - "M.2 form factor of the dual-SDI 1080p60 capture design; its own page states the timings above."
+  - "1080i input is listed but does not establish a progressive capture mode, so no interlaced-derived mode is recorded."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3520s-m--professional-dual-channel-3g-sdi-m2-capture-card-1080p60"
+    "title": "UC3520S-M official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

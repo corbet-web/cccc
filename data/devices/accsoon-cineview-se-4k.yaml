@@ -1,0 +1,37 @@
+"id": "accsoon-cineview-se-4k"
+"brand": "Accsoon"
+"model": "CineView SE 4K"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineview-se-4k/"
+"summary": "Dual-band end-to-end 4K30 wireless TX/RX set with H.265 link, USB video out on both units and camera control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX set; NP-F battery or 7.4-16.8 V DC powered; USB video out to mobile devices on both TX and RX; USB-C camera control on TX"
+  "hdmi_input": "TX HDMI input UHD 4K up to 30p and 1080p up to 60p; RX HDMI output UHD 4K up to 30p and 1080p up to 60p"
+  "sdi_input": "TX 3G SDI input 1080p60 Level A/B; RX SDI output 1080p up to 60fps Level A"
+  "passthrough": "End-to-end wireless transport up to 4K30; dual-band 2.4/5 GHz with DFS on RTMS 4.0, 400 m line of sight, 1 wired plus 4 wireless connections"
+  "capture_summary": "No capture; wireless extension up to UHD 4K30 over HDMI and 1080p over SDI"
+  "capture_modes": []
+  "onboard_encoding": "H.265 wireless link with 12-level adjustable bitrate; C2C cloud upload via Frame.io from the phone app"
+  "audio": "44.1/48 kHz 16/24-bit embedded HDMI and SDI audio transported with video"
+  "os_support": "Monitoring via Accsoon SEE app on iOS and Android; camera control for listed Sony and Canon models over transmitter Wi-Fi"
+  "latency": "TX to RX or iOS: 1080p under 50 ms, 4K30 under 100 ms, camera latency not included; 1080p figure measured shooting 1080p60 under low bitrate; range measured with FCC compliance in an unobstructed, interference-free environment"
+  "dimensions": "110 x 32.7 x 74 mm per unit, antennas excluded; 245 g per unit, antennas excluded"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineview-se-4k/"
+    "title": "CineView SE 4K product page with transmitter/receiver specification tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No 4K50/4K60 input or output is listed; the 4K path tops out at 30p."
+  - "Vendor notes the transmitter accepts and loops interlaced signals but displays them as progressive, the receiver outputs progressive only, and receiver SDI output is unavailable with 4K HDMI input."
+  - "No USB video capture mode is recorded because the vendor states no resolution, frame rate or format for the wired mobile-device output."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

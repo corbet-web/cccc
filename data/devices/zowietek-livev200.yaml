@@ -1,0 +1,64 @@
+"id": "zowietek-livev200"
+"brand": "Zowietek"
+"model": "LiveV200 Portable Bonded Encoder 30411-010"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20190717222858/http://www.zowietek.com/product/portable-bonded-dual-video-streaming-encoder/"
+"summary": "Discontinued dual-input 1080p30 H.264 bonded encoder with HDMI, SDI and live collage."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Bonded LAN, Wi-Fi and 4G via internal modem plus USB 4G dongles, up to 5 links"
+  "hdmi_input": "HDMI 1.4a input"
+  "sdi_input": "SD/HD/3G SDI input with SDI loop out"
+  "passthrough": "SDI loop out; optional HDMI loop out"
+  "capture_summary": "1080p30 H.264 over bonded IP from HDMI or SDI with live collage"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20190717222858/http://www.zowietek.com/product/portable-bonded-dual-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20190717222858/http://www.zowietek.com/product/portable-bonded-dual-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP/HP, 256 kbps to 10 Mbps, frame rate 25/30"
+  "encoded_host_output": "RTMP/RTSP via bonded aggregation, up to 9 CDN forwards via server"
+  "standalone_recording": "Live video saved as MP4 on TF while streaming"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "SDI/HDMI embedded audio with analog input and output; AAC 128 kbps"
+  "os_support": "Configured via mobile phone app, web, touch LCD menu"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Bonded latency stated below 200 ms; not a capture measurement"
+  "dimensions": "104 x 82 x 37 mm aluminum; 431 g with battery"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20190717222858/http://www.zowietek.com/product/portable-bonded-dual-video-streaming-encoder/"
+    "title": "Archived Zowietek Portable Bonded Dual Video Streaming Encoder page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-07-17 snapshot; lists LiveV200, 1080p25/30 encode, dual HDMI/SDI inputs, P/N 30411-010/011/012."
+"notes":
+  - "Discontinued; predecessor of the LiveV210/V300/V400 bonded line with fewer aggregated links. Encode frame rate is 25/30 fps only."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,36 @@
+"id": "roland-vc-1-sc"
+"brand": "Roland"
+"model": "VC-1-SC"
+"category": "converter"
+"manufacturer_url": "https://proav.roland.com/global/products/vc-1-sc/"
+"origin": "Japan"
+"summary": "SDI/HDMI up, down and cross scan converter with frame sync; HDCP passes except to SDI output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-B for settings; no USB video output"
+  "hdmi_input": "HDMI with HDCP support; HDCP-applied input stops the SDI output"
+  "sdi_input": "3G/HD/SD-SDI BNC per SMPTE 424M, 292M and 259M-C"
+  "conversion": "Up, down and cross conversion with frame-rate, interlace and aspect-ratio conversion; frame synchronizer; audio embed and de-embed"
+  "max_format": "1080p60"
+  "capture_modes": []
+  "audio": "Embedded audio with selectable embedding and de-embedding"
+"notes":
+  - "A converter with no capture path, so no capture modes are recorded."
+  - "Shares the VC-1 series HDCP behavior statement with its sibling models; only this model's own input and output facts are recorded here."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vc-1-sc/specifications/"
+    "title": "Roland VC-1-SC specifications (converter functions, HDCP note)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Series converts or passes HDCP signals except to any SDI output, and an HDCP-applied input stops this model's SDI output."
+    "scope": "conversion"
+    "status": "mixed"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vc-1-sc/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

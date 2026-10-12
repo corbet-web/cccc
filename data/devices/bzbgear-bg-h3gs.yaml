@@ -1,0 +1,29 @@
+"id": "bzbgear-bg-h3gs"
+"brand": "BZBGEAR"
+"model": "BG-H3GS"
+"category": "converter"
+"manufacturer_url": "https://bzbgear.com/product/bg-h3gs-1080p-fhd-hdmi-to-3g-sdi-long-distance-converter-amplifier/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Compact HDMI to 3G-SDI converter and amplifier to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; 5 to 12 V DC power"
+  "hdmi_input": "HDMI input; 1080p60, 1080i60, 720p60 and SD rates listed"
+  "passthrough": "3G/HD-SDI BNC output; conversion-only path, no capture"
+  "capture_summary": "No capture; HDMI-to-SDI conversion to 1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "Audio details not established for this model"
+  "dimensions": "80 x 41 x 25 mm; 150 g"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-h3gs-1080p-fhd-hdmi-to-3g-sdi-long-distance-converter-amplifier/"
+    "title": "BZBGEAR BG-H3GS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,80 @@
+"id": "aja-helo"
+"brand": "AJA Video Systems"
+"model": "HELO"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/helo"
+"origin": "United States"
+"summary": "First-generation H.264 streaming/recording appliance replaced by HELO Plus, with HDMI 1.4a and SDI inputs to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; 10/100/1000 Ethernet for control and streaming"
+  "hdmi_input": "1x HDMI Type A v1.4a input (RGB or YCbCr) plus 1x 3G-SDI input; matching monitor outputs"
+  "passthrough": "SDI/HDMI monitor outputs; loop semantics not established as capture"
+  "capture_summary": "H.264 stream plus record simultaneously to 1080p60; 2K SDI input is center-cut to 1080p and SDI-only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/MPEG-4 (Baseline/Main/High)"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; stream plus record simultaneously; 100 kbps to 20 Mbps each path"
+      "source_url": "https://www.aja.com/products/helo/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/MPEG-4 (Baseline/Main/High)"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; stream plus record simultaneously; 100 kbps to 20 Mbps each path"
+      "source_url": "https://www.aja.com/products/helo/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/MPEG-4 (Baseline/Main/High)"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; stream plus record simultaneously; 100 kbps to 20 Mbps each path"
+      "source_url": "https://www.aja.com/products/helo/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/MPEG-4 (Baseline/Main/High)"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; stream plus record simultaneously; 100 kbps to 20 Mbps each path"
+      "source_url": "https://www.aja.com/products/helo/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 encoder, 100 kbps to 20 Mbps streamed and recorded"
+  "encoded_host_output": "CDN stream outputs plus local/network file recording"
+  "standalone_recording": "USB media plus SD/SDHC/SDXC plus mounted CIFS/NFS share"
+  "streaming_protocols": "RTMP, RTMPE, RTMPS, RTSP (10 clients), HTTPS, RTP/UDP unicast and multi-unicast"
+  "audio": "AAC-LC 2-channel stereo 48 kHz, 32-256 kbps"
+  "os_support": "Web UI plus eMini-Setup on macOS/Windows; no host capture driver"
+  "dimensions": "7.00 x 4.66 x 1.02 in (177.8 x 118.37 x 25.91 mm); 0.8 lb (0.4 kg)"
+"notes":
+  - "Page marked replaced by HELO Plus."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/helo"
+    "title": "HELO product page (replaced by HELO Plus)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/helo/spec-sheet.pdf"
+    "title": "HELO spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

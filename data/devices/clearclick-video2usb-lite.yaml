@@ -1,0 +1,38 @@
+"id": "clearclick-video2usb-lite"
+"brand": "ClearClick"
+"model": "Video2USB (Lite Edition)"
+"category": "usb_capture"
+"manufacturer_url": "https://www.clearclick.com/products/video2usb-lite-edition-audio-video-capture-live-streaming-device-input-av-rca-s-video-vcr-vhs-camcorder-video8-hi8-dvd-gaming-systems-usb-c-plug-play"
+"origin": "Brand origin not verified"
+"summary": "Analog-only USB-C capture device for AV, RCA and S-Video sources without HDMI support or HD upscaling."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB-C plug-and-play host capture and live streaming"
+  "passthrough": "No passthrough stated on the page"
+  "capture_summary": "720x576 recording without HD upscaling and without HDMI support; frame rate unstated"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/video2usb-lite-edition-audio-video-capture-live-streaming-device-input-av-rca-s-video-vcr-vhs-camcorder-video8-hi8-dvd-gaming-systems-usb-c-plug-play"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Host-dependent capture; onboard codec unstated"
+  "os_support": "Windows 10, 11 and 12; Mac OS X 11.0 and above; Linux Ubuntu 14.04 and above"
+"notes":
+  - "Capture frame rate is unstated, so fps is left null."
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/video2usb-lite-edition-audio-video-capture-live-streaming-device-input-av-rca-s-video-vcr-vhs-camcorder-video8-hi8-dvd-gaming-systems-usb-c-plug-play"
+    "title": "Video2USB (Lite Edition)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

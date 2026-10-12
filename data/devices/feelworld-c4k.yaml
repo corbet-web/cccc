@@ -1,0 +1,203 @@
+"id": "feelworld-c4k"
+"brand": "FEELWORLD"
+"model": "C4K"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+"summary": "USB-C HDMI 2.0 capture card with 4K60 MJPEG, 4K30 NV12/I420 and 1440p raw-format capture plus 4K60 loop-out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C capture port, USB 3.0 plug and play, driver free; UVC protocol"
+  "hdmi_input": "HDMI 2.0 input; HDMI input and output rows 720p, 1080i, 1080p, 3840x2160p and 4096x2160p to 60 Hz"
+  "passthrough": "HDMI 2.0 loop-out to 4K60 and 1080p240 with HDR10 effect; VRR variable refresh rate"
+  "capture_summary": "MJPEG to 4K60, 1440p144 and 1080p240; NV12/I420 to 4K30, 1440p60 and 1080p120; YUY2 to 1440p50 and 1080p60; RGB24 and P010 to 1440p60 and 1080p60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "MJPEG per-format row peaks at 3840x2160 at 60."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "MJPEG per-format row lists 1920x1080 at 240."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "MJPEG per-format row lists 2560x1440 at 144."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NV12 per-format row peaks at 3840x2160 at 30."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NV12 per-format row lists 1920x1080 at 120."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NV12 per-format row lists 2560x1440 at 60."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "I420 per-format row peaks at 3840x2160 at 30."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "I420 per-format row lists 1920x1080 at 120."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "I420 per-format row lists 2560x1440 at 60."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "YUY2 per-format row peaks at 2560x1440 at 50."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "YUY2 per-format row lists 1920x1080 at 60."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "RGB24 per-format row peaks at 2560x1440 at 60."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "RGB24 per-format row lists 1920x1080 at 60."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "P010 per-format row peaks at 2560x1440 at 60; HDR capture is not stated for this mode."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "P010 per-format row lists 1920x1080 at 60; HDR capture is not stated for this mode."
+      "source_url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows with UVC protocol, macOS 10.12 and above, Linux; OBS, XSplit, Potplayer and QuickTime"
+  "hdr_passthrough": "HDR10 effect on the HDMI loop-out"
+  "vrr": "Yes"
+  "audio": "Dual microphone audio inputs and 3.5 mm headphone jack"
+  "dimensions": "85 x 45 x 10 mm; 52 g; CNC aluminium"
+  "uvc_uac": "UVC plug and play stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feeworld-c4k-video-capture-4k-hdmi-60hz-in-and-out-usb-c-plug-and-play-for-streaming-gaming-video-conference"
+    "title": "FEEWORLD C4K video capture official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor page URL spells the brand FEEWORLD; the product branding is FEELWORLD C4K."
+  - "HDR is stated only for the HDMI loop-out, so no capture mode carries hdr true; the 10-bit P010 format alone is not treated as HDR."
+  - "The per-format table also lists lower rows (640x480, 720x576, 720p, 2560x1080) that are not recorded here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

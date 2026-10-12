@@ -1,0 +1,55 @@
+"id": "magewell-pro-capture-dvi"
+"brand": "Magewell"
+"model": "Pro Capture DVI 11030"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-dvi"
+"summary": "Single-channel HD PCIe capture from DVI-I, including HDMI signals via breakout, plus VGA and component; raw formats to 1080p."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 x1"
+  "hdmi_input": "DVI-I (DVI 1.0); HDMI 1.4a signals via breakout, VGA via adapter, component via breakout; 225 MHz receiver; input resolutions up to 2048x2160"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture resolutions up to 2048x2160; up to 144 fps with about 80 fps maximum at 1920x1080; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "HDMI signals via the breakout cable."
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-dvi"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows, Linux and macOS"
+  "edid_controls": "Custom EDID"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-dvi"
+    "title": "Pro Capture DVI 11030 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11030 from the vendor Pro Capture comparison list."
+"research_status": "documented"
+"research_group": "professional_capture"

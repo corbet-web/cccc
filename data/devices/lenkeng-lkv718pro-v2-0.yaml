@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv718pro-v2-0"
+"brand": "Lenkeng"
+"model": "LKV718PRO-V2.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/245/type/types"
+"summary": "1-in-8-out 4K60 HDMI splitter extender kit to 30 m over CAT6 with IR passback and EDID setup."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter TX working with eight CAT6 RX units; TX on DC 24 V / 3 A"
+  "hdmi_input": "HDMI 2.0 input compatible with HDCP 2.2; ceilings 4K60 and 3840x2140 at 30/60 Hz"
+  "conversion": "One HDMI source split and extended to eight displays to 30 m over single CAT6/6A/7; IR passback; EDID configuration"
+  "power": "TX on DC 24 V / 3 A; TX under 50 W, RX under 6 W"
+  "dimensions": "TX 348.00 (L) x 124.65 (W) x 44.00 (H) mm 1240 g; RX 101.1 (L) x 81.6 (W) x 20.6 (H) mm 230 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 output compatible with HDCP 2.2."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/245/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/245/type/types"
+    "title": "LKV718PRO-V2.0 splitter extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This kit both splits and extends; it is recorded as an extender because the extension leg is in scope."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

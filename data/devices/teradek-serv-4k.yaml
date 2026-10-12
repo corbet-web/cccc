@@ -1,0 +1,187 @@
+"id": "teradek-serv-4k"
+"brand": "Teradek"
+"model": "Serv 4K 10-2870"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/serv-4k"
+"summary": "Current camera-back production-streaming recorder: 12G-SDI and HDMI 2.0 inputs, HEVC encoding to 4KDCI p60 10-bit HDR (H.264 to 4KP60 with extent, depth and HDR unstated) with SD/USB/NFS recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet, Wi-Fi 6 MIMO, 2x powered USB-C host ports with modem support"
+  "hdmi_input": "1x HDMI 2.0 Type-A receptacle"
+  "sdi_input": "1x 12G/6G/3G/HD/SD-SDI BNC with 12G-SDI loop output"
+  "passthrough": "1x 12G-SDI loop output; loop semantics not established as capture"
+  "capture_summary": "One HEVC stream to 4KDCI p60 4:2:2 10-bit HDR at 250 Kbps to 85 Mbps; H.264 encoding to 4KP60 with extent, depth and HDR unstated; 1080p120 over HDMI; native 1080i50/59.94 encoding"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": 10
+      "hdr": true
+      "input": "sdi"
+      "conditions": "Up to one 4KDCI p60 4:2:2 10-bit stream; codec table states HEVC Main (an 8-bit profile) while streams row states 10-bit, conflict preserved; HDR Rec. 2100"
+      "source_url": "https://guide.teradek.com/a/1636205-serv-4k"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": 10
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Up to one 4KDCI p60 4:2:2 10-bit stream; codec table states HEVC Main (an 8-bit profile) while streams row states 10-bit, conflict preserved; HDR Rec. 2100"
+      "source_url": "https://guide.teradek.com/a/1636205-serv-4k"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Encoding up to 4KP60 in H.264 per encoder guide; DCI vs UHD extent, bit depth and HDR not stated for the H.264 path"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Encoding up to 4KP60 in H.264 per encoder guide; DCI vs UHD extent, bit depth and HDR not stated for the H.264 path"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p120 over HDMI inputs per encoder guide; codec not stated for this rate"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input; native interlaced field encoding per guide (not progressive)"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input; native interlaced field encoding per guide (not progressive); video input selectable SDI, HDMI or Auto"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input; native interlaced field encoding per guide (not progressive)"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input; native interlaced field encoding per guide (not progressive); video input selectable SDI, HDMI or Auto"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input; H.264 interlaced path described as beta; field encoding, not progressive"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input; H.264 interlaced path described as beta; field encoding, not progressive; video input selectable SDI, HDMI or Auto"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input; H.264 interlaced path described as beta; field encoding, not progressive"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input; H.264 interlaced path described as beta; field encoding, not progressive; video input selectable SDI, HDMI or Auto"
+      "source_url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High and H.265 Main, 250 Kbps to 85 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "SRT, AirMix and Teradek bonding outputs to Core, Frame.io, Sony Ci and PIX"
+  "standalone_recording": "Full-size SD/SDXC exFAT, USB FAT32 and NFS; recordings keep the configured resolution and bitrate"
+  "streaming_protocols": "SRT, AirMix and Teradek bonding"
+  "audio": "Stereo and 5.1 surround; AAC-LC; analog TRRS line/microphone input and headphone output"
+  "os_support": "Standalone operation with web UI, OLED display and Serv iOS/Android app; Core cloud management"
+  "dimensions": "6.25 x 3.6 x 1.4 in (150 x 107 x 36 mm); 1 lb (476 g); milled aluminum"
+  "power": "6 to 28V DC on 2-pin locking connector; 18 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1636205-serv-4k"
+    "title": "Serv 4K technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/2001456-encoder-configuration"
+    "title": "Serv encoder configuration (4KP60 codecs, 1080i and 1080p120 statements)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Codec conflict preserved: the codec row states HEVC Main (an 8-bit profile) while the streams row states 10-bit 4:2:2."
+  - "The encoder guide recommends 45 Mbps or less for recording alongside the 85 Mbps spec-table maximum; both statements are preserved."
+  - "Lower input resolutions (1080p, 720p, 576i, 480i) are listed as supported inputs without explicit per-resolution encode combinations, so only the stated peak, high-frame-rate and interlaced combinations are recorded as modes."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

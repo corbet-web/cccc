@@ -1,0 +1,37 @@
+"id": "avermedia-er130"
+"brand": "AVerMedia"
+"model": "EzRecorder 130 ER130"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/ER130"
+"summary": "Standalone HDMI recorder capturing 1080p30 to external USB storage with HDMI loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone (no PC connection)"
+  "hdmi_input": "HDMI"
+  "passthrough": "HDMI output documented; pass-through rate not stated"
+  "capture_summary": "1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "source_url": "https://www.avermedia.com/product-detail/ER130"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware encoding; MPEG-4 (H.264+AAC)"
+  "standalone_storage": "USB external hard drive or flash drive (NTFS in MBR table; no hubs, FAT, NAS or drives over 2 TB)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/ER130"
+    "title": "EzRecorder 130 ER130 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Scheduled TV recording was a headline feature; remote control included."
+  - "Product page shows an HDCP notice rendered as image text; not transcribed as a claim."
+"research_status": "documented"
+"research_group": "professional_capture"

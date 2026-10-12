@@ -1,0 +1,48 @@
+"id": "siig-ce-sd0k11-s1"
+"brand": "SIIG"
+"model": "USB 3.0 3G-SDI Capture Device with Loopout CE-SD0K11-S1"
+"category": "usb_capture"
+"manufacturer_url": "https://siig.com/products/usb-3-0-3g-sdi-capture-device-with-loopout"
+"origin": "US brand; TAA compliant advertised"
+"summary": "USB 3.0 SDI capture box with 3G/HD/SD-SDI input and loopout; up to 1080p60 capture; EJ511 chipset."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB-A 3.0, up to 350 Mbps output bandwidth; bus-powered"
+  "hdmi_input": null
+  "sdi_input": "3G/HD/SD-SDI input at 2.970 Gbps; uncompressed signal capture stated"
+  "passthrough": "SDI loopout; simultaneous 1080p60 viewing while capturing"
+  "capture_summary": "Up to 1080p60; recording pixel format not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": null
+      "source_url": "https://siig.com/products/usb-3-0-3g-sdi-capture-device-with-loopout"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows 11/10/8.1/7 (32/64-bit) and macOS 10.15/11/12; OBS, AMCap and Potplayer"
+  "audio": "SDI embedded audio plus stereo 3.5 mm input with mode switch; 2-channel 44.1/48 kHz up to 16-bit PCM"
+"chipset_claims":
+  - "chipset": "EJ511"
+    "statement": "Chipset EJ511 per vendor spec table."
+    "source_url": "https://siig.com/products/usb-3-0-3g-sdi-capture-device-with-loopout"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://siig.com/products/usb-3-0-3g-sdi-capture-device-with-loopout"
+    "title": "SIIG USB 3.0 3G-SDI Capture Device CE-SD0K11-S1"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States SDI input and loopout, up to 1080p60 capture, USB-A host, EJ511 chipset and audio support."
+"notes":
+  - "The vendor Recording Video Format field is blank, so the mode format stays null."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

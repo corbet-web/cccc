@@ -1,0 +1,84 @@
+"id": "tevii-k990"
+"brand": "Tevii"
+"model": "K990 V2"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/k990.html"
+"summary": "All-in-one HDMI, SDI, DVI, S-Video and analog recorder with 1080p60 H.264 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB-C to Windows PC for live streaming through OBS"
+  "hdmi_input": "HDMI 1.4 input; listed inputs include 4K30, 1080p60 and lower timings"
+  "sdi_input": "SDI input with the same listed input timings"
+  "dvi_input": "DVI input with the same listed input timings"
+  "vga_input": "VGA input through the MMI cable"
+  "analog_input": "S-Video input plus composite and YPbPr component input through the MMI cable"
+  "passthrough": "HDMI pass-through output up to 1080p60"
+  "capture_summary": "H.264 MP4 recording at 1080p60, 720p60, 1024x768p60 and 1280x800p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone H.264 recording"
+      "source_url": "https://www.tevii.com/k990.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone H.264 recording"
+      "source_url": "https://www.tevii.com/k990.html"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone H.264 recording"
+      "source_url": "https://www.tevii.com/k990.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 800
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone H.264 recording"
+      "source_url": "https://www.tevii.com/k990.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4 hardware recording up to 1080p60"
+  "standalone_recording": "SD card up to 512 GB, USB flash drive up to 512 GB, USB hard disk up to 8 TB and internal SSD or 2.5 in HDD bay up to 8 TB"
+  "os_support": "Windows 7 SP1, 8.1 and 10 for computer recording through OBS"
+  "audio": "Microphone input, line input with audio overlap and line output; 48 kHz PCM sampling"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/k990.html"
+    "title": "Tevii K990 V2 All-in-One Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording resolutions are stated globally, so the modes use the HDMI input while the device also records from SDI, DVI, S-Video, VGA, component and composite inputs."
+  - "A foot pedal input supports recorder and snapshot control for medical use; the device has no built-in battery and takes Sony NP-F series or CR2032 cells."
+"research_status": "documented"
+"research_group": "encoded_oem"

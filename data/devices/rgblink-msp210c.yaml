@@ -1,0 +1,30 @@
+"id": "rgblink-msp210c"
+"brand": "RGBlink"
+"model": "MSP 210C"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=122"
+"summary": "Discontinued composite-to-SDI scan converter with analog or AES/EBU audio embedding."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter configured by on-board DIP switch"
+  "hdmi_input": "No HDMI input; converts composite CVBS signals to SDI output"
+  "passthrough": "SDI output to 3G-SDI per the spec PDF fragments"
+  "capture_summary": "Scan conversion only; no capture, recording or streaming stated"
+  "capture_modes": []
+  "onboard_encoding": "No encoding stated"
+  "audio": "Either L/R analog signals or AES/EBU digital audio can be inserted and embedded to the output per the spec PDF fragments"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202108250656543837.pdf"
+    "title": "Archived RGBlink MSP 210C Specification V1.1 vendor PDF (image-only, partial extraction)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; the archived spec PDF is image-only and only fragments were recoverable, so this record stays an unverified lead."
+  - "Sibling scan converters MSP 210D (DisplayPort), MSP 210V (VGA) and MSP 210H (HDMI) appear in the vendor series listing but their archived pages were not recovered."
+"research_status": "unverified_lead"
+"research_group": "professional_capture"

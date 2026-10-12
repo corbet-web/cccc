@@ -1,0 +1,30 @@
+"id": "bzbgear-bg-4kbhs"
+"brand": "BZBGEAR"
+"model": "BG-4KBHS"
+"category": "converter"
+"manufacturer_url": "https://bzbgear.com/product/bg-4kbhs-12g-6g-3g-hd-sdi-hdmi-2-0-bi-directional-converter-with-audio-embedding-and-extraction/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Bi-directional 12G-SDI and HDMI 2.0 converter to 4K60 with audio embedding and extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; auto SDI detection"
+  "hdmi_input": "HDMI 2.0 input to 4K60; 18 Gbps"
+  "sdi_input": "12G/6G/3G/HD-SDI input; 12G to 4K60, 6G to 4K30, 3G to 1080p60"
+  "passthrough": "2x HDMI outputs plus SDI output; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI/HDMI conversion to 4K60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "Analog audio embedding and extraction; HDMI surround to 7.1 channels"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-4kbhs-12g-6g-3g-hd-sdi-hdmi-2-0-bi-directional-converter-with-audio-embedding-and-extraction/"
+    "title": "BZBGEAR BG-4KBHS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

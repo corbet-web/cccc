@@ -1,0 +1,61 @@
+"id": "gomax-rec-505m"
+"brand": "GoMax"
+"model": "REC-505M"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1005"
+"origin": "Taiwan"
+"summary": "4K UHD recorder/player with simultaneous H.264/H.265 streaming and recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet streaming; USB flash, microSD and HDD/SSD recording"
+  "hdmi_input": "HDMI 2.0 input; 4K60 codec support stated"
+  "passthrough": "No HDMI loop-through stated on the product page"
+  "capture_summary": "H.265 4K60; H.264 4K30"
+  "onboard_encoding": "HEVC up to 120 Mbps / AVC up to 100 Mbps; main 4:2:0 8-bit"
+  "encoded_host_output": "TCP, RTP, RTSP, SRT, UDP, RTMP, RTMPS and NDI HX (optional); MP4 or TS recording files"
+  "standalone_recording": "USB flash drive, microSD card and HDD/SSD recording"
+  "os_support": "Remote control from Windows, Mac and mobile via web browser"
+  "audio": "Stereo audio; AAC 192 kbps"
+  "dimensions": "480 g; portable aluminum housing"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.265"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1005"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1005"
+      "evidence_type": "manufacturer"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and 1.4 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1005"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1005"
+    "title": "GoMax REC-505M 4K UHD recorder/player product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Overview mentions 4K60 4:4:4 recording while the codec specification says 4:2:0 8-bit; preserve the input/output distinction."
+  - "NDI HX support is optional per customer request with a unique NDI ID."
+  - "Streaming protocols: TCP, RTP, RTSP, SRT, UDP, RTMP, RTMPS and NDI HX; recording to MP4 or TS on FAT32/exFAT media."
+  - "The category listing shows two HDMI outputs, but output details are not on the product page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

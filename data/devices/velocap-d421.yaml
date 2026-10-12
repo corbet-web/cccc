@@ -1,0 +1,64 @@
+"id": "velocap-d421"
+"brand": "Velocap"
+"model": "D421 UVC PCIe PRO II"
+"category": "pcie_capture"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "PCIe card capturing 1080p60 MJPEG or YUV2 from HDMI 4K30 sources on Windows and Linux."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI Express card with standard and low-profile brackets"
+  "hdmi_input": "HDMI input up to 4K30; HDCP 1.4 supported, HDCP 2.0/2.2 sources excluded"
+  "passthrough": "No loop output documented"
+  "capture_summary": "1080p60 MJPEG or YUV2 host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/grabber-pcie-velocap-hdr-d421-grabber-karta-przechwytujaca-pcie-hdmi-4k/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/grabber-pcie-velocap-hdr-d421-grabber-karta-przechwytujaca-pcie-hdmi-4k/"
+      "evidence_type": "seller"
+  "onboard_encoding": "Host transfer in MJPEG, H.264 or YUV2 per seller; local encoding not applicable"
+  "encoded_host_output": "MJPEG or YUV2 at 1080p60; H.264 named only for bundled-software recording rates"
+  "os_support": "Windows 7/8.1/10, OS X 10.10+ and Linux Ubuntu 14.04; OBS including Mac, QuickTime, VLC Mac and DirectShow named"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "48 kHz PCM stereo; AAC/MP3/AC3 recording formats with bundled software"
+  "dimensions": "89 x 68 mm card; 88 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP 1.4 support and excludes HDCP 2.0/2.2 sources; protected-capture behavior not established"
+    "scope": "input"
+    "source_url": "https://c4i.com.pl/produkt/archiwum/grabber-pcie-velocap-hdr-d421-grabber-karta-przechwytujaca-pcie-hdmi-4k/"
+    "evidence_type": "seller"
+    "status": "mixed"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/archiwum/grabber-pcie-velocap-hdr-d421-grabber-karta-przechwytujaca-pcie-hdmi-4k/"
+    "title": "C4i Velocap D421 UVC PCIe PRO II"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Archived listing; seller brand field lists HDR and Velocap."
+"notes":
+  - "Seller presents this card as the functional equivalent of the external U1m grabber for desktop PCs."
+  - "16-bit color depth is stated only for 1080p50 RGB/YCbCr paths, so no bit depth is recorded on the 1080p60 modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

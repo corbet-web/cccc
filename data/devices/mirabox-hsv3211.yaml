@@ -1,0 +1,49 @@
+"id": "mirabox-hsv3211"
+"brand": "Mirabox"
+"model": "HSV3211"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "USB 3.0 HDMI box with 1080p60 input and loop-out; manual setup example shows 1080p30 YUY2."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0, 300-350 MB/s throughput; UVC and UAC stated, driver-free"
+  "hdmi_input": "HDMI input; listed formats from 480i to 1080p60"
+  "passthrough": "HDMI loop-out stated to reach 1080p60"
+  "capture_summary": "1080p30 YUY2 shown in manual OBS setup example; maximum capture rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Manual OBS walkthrough uses 1920x1080 at 30 fps in YUY2 as the example; maximum capture rate not stated"
+      "source_url": "https://www.manualslib.com/manual/2601118/Mirabox-Hsv3211.html"
+      "evidence_type": "manual"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows, Linux and Mac OS X claimed"
+  "audio": "48 kHz and 44.1 kHz audio input claimed; 3.5 mm headphone output and microphone input"
+  "uvc_uac": "UVC and UAC stated; YUV 4:2:2 output stated"
+  "dimensions": "105 x 68 x 25 mm per spec table; features paragraph states 95 x 63 x 22 mm; 2.5 W working power"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual lists HDCP compatibility without describing protected-content capture behavior."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manual"
+    "source_url": "https://www.manualslib.com/manual/2601118/Mirabox-Hsv3211.html"
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/2601118/Mirabox-Hsv3211.html"
+    "title": "Mirabox HSV3211 video capture box user manual (14 pages)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Manual states 1080p60 input and output signals; that is not a 1080p60 capture claim, so no 1080p60 capture mode is recorded."
+  - "Manual contradicts itself on size: the spec table gives 105 x 68 x 25 mm while the features paragraph gives 95 x 63 x 22 mm; both figures are preserved above."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

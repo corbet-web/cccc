@@ -1,0 +1,33 @@
+"id": "gospell-g3-asi"
+"brand": "Gospell"
+"model": "G3-ASI"
+"category": "hdmi_processor"
+"manufacturer_url": "http://en.gospell.com/prod_view.aspx?TypeId=99&Id=212&FId=t3:99:3"
+"origin": "China"
+"summary": "ASI multi-picture monitoring appliance; 16 ASI inputs decoded to an HDMI mosaic output with up to 30 monitored screens."
+"specs":
+  "host_interface": "Standalone appliance; web interface in English and Chinese; USB upgrade"
+  "asi_input": "16 ASI inputs (BNC, 75 ohm, 800 mV); 270 Mbps physical bandwidth stated"
+  "ip_data_interface": "16 RJ-45 ports stated at 1000 Mbps with at least 20 m reach over Cat 5e/6; use for video-over-IP input not established"
+  "video_output": "1 HDMI mosaic output; multi-screen selection with 4, 12, 24 and 30 screen layouts"
+  "capture_summary": "No capture; multiview monitoring appliance"
+  "capture_modes": []
+  "decode_summary": "MPEG-2, MPEG-4 ASP/AVC and AVS SD/HD to 720p, 1080i and 1080p; SD and HD program decoding display"
+  "multiview": "4, 12, 24 and 30 screen layouts; video and audio loss, still frame and black-field monitoring with log, mail, SMS and WeChat alarms"
+  "audio": "MPEG-1/2/3 decoding with optional AC-3 and HE-AAC; volume display with colour VU table"
+  "os_support": "Standalone operation; web interface management"
+  "dimensions": "430 x 427 x 133 mm; 19.5 kg"
+"notes":
+  - "Multiviewers record no capture modes; I/O is described in specs."
+  - "ASI inputs fall outside the input_interfaces vocabulary, so the list is omitted rather than mislabelled; inputs are described in specs text. The page IP Data Interface section is preserved verbatim in specs because its role as a video input is not established."
+  - "No HDCP statement was found on the opened vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "http://en.gospell.com/prod_view.aspx?TypeId=99&Id=212&FId=t3:99:3"
+    "title": "Gospell G3-ASI Next Generation Monitoring System product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

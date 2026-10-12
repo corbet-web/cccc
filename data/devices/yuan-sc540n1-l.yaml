@@ -1,0 +1,70 @@
+"id": "yuan-sc540n1-l"
+"brand": "YUAN"
+"model": "SC540N1-L"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/85"
+"summary": "Legacy single-channel PCIe combo capture card with SDI plus DVI-I/HDMI/analog inputs; 1080p30 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "sdi"
+    - "analog"
+  "host_interface": "PCIe x1 Gen1, 104.91x68.9 mm"
+  "hdmi_input": "HDMI/DVI timings carried by the DVI-I port; analog CVBS, S-Video and YPbPr also listed"
+  "sdi_input": "1x SDI (3G/HD/SD)"
+  "passthrough": "Video output N/A"
+  "capture_summary": "1080p60 inputs captured at 1080p30; analog SD timings listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "DVI-I port carrying HDMI/DVI timings; 1080p60 input captured at 1080p30 per the page in-to-out statement"
+      "source_url": "https://www.yuan.com.tw/product/85"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p60 input captured at 1080p30 per the page in-to-out statement"
+      "source_url": "https://www.yuan.com.tw/product/85"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 480i input"
+      "source_url": "https://www.yuan.com.tw/product/85"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 2.6.14+ and Linux ARM including Jetson listed"
+  "audio": "Stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/85"
+    "title": "YUAN SC540N1-L specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page header lists 1x SDI and 1x DVI-I video inputs while the input detail enumerates HDMI, CVBS, S-Video and YPbPr; interfaces are recorded as stated without resolving the discrepancy."
+  - "PAL 576i analog timings are listed on the page but not recorded as a separate mode yet."
+"research_status": "partial"
+"research_group": "professional_capture"

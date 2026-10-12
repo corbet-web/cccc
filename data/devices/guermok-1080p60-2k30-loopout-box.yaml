@@ -1,0 +1,50 @@
+"id": "guermok-1080p60-2k30-loopout-box"
+"brand": "Guermok"
+"model": "USB 3.0 HDMI Capture Card 1080P 60FPS and 2K30 with 4K Pass-Through"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/GUERMOKForYourEletronics/page/F025D2FE-672A-40C0-9703-FAC2F1EFC07B"
+"origin": "Brand origin not verified"
+"summary": "1080p60/2K30 USB capture box with 4K60 loopout and microphone audio ports."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; plug and play, no drivers"
+  "hdmi_input": "4K@60Hz and 1080p120 input stated"
+  "passthrough": "4K@60Hz loopout under YUV420; 4K@30Hz loopout under RGB/YUV444"
+  "capture_summary": "1080p60 and 1440p30; per-format rate limits depend on software and USB bandwidth"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows, macOS; OBS Studio, Streamlabs, VLC, XSplit, Zoom, Teams"
+  "audio": "Mic In, Audio In, headphone monitoring and speaker output; mic input supports standard 3.5mm TRS only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/Guermok-Capture-Streaming-Devices/dp/B0FLPXL21H"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/Guermok-Capture-Streaming-Devices/dp/B0FLPXL21H"
+      "evidence_type": "seller"
+"notes":
+  - "No capture format, chipset or HDCP statement was found on the opened listing, so none is recorded."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.amazon.com/Guermok-Capture-Streaming-Devices/dp/B0FLPXL21H"
+    "title": "Guermok USB 3.0 HDMI Capture Card 1080P 60FPS and 2K30 Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,35 @@
+"id": "startech-st12mhdlanrx"
+"brand": "StarTech.com"
+"model": "ST12MHDLANRX"
+"category": "ip_decoder"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st12mhdlanrx"
+"summary": "Add-on 1080p HDMI-over-IP receiver for the ST12MHDLAN kit; decodes networked HDMI to one display, including video-wall layouts."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver; RJ45 LAN port for Gigabit network or direct Cat5/6 link to the transmitter"
+  "ip_input": "HDMI-over-IP network receiver to 100 m point-to-point; scales to 100-plus displays over switched LAN with IGMP"
+  "passthrough": "HDMI output to the attached display; no loop-through"
+  "capture_summary": "Decode-only: 1080p HDMI-over-IP reception for the ST12MHDLAN system"
+  "capture_modes": []
+  "onboard_encoding": "IP decode for display output; codec not stated"
+  "os_support": "Standalone operation; managed via the kit transmitter and iOS/Android app"
+  "audio": "Stereo audio to the display; EDID emulation"
+  "dimensions": "13.1 x 9.7 x 2.8 cm; 465 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st12mhdlanrx"
+    "title": "StarTech.com ST12MHDLANRX HDMI over IP receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st12mhdlanrx_datasheet.pdf"
+    "title": "StarTech.com ST12MHDLANRX datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only endpoint of the ST12MHDLAN system; maximum output stated as 1920x1200 at 60 Hz."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

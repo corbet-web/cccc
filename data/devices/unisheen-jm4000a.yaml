@@ -1,0 +1,31 @@
+"id": "unisheen-jm4000a"
+"brand": "Unisheen"
+"model": "JM4000A"
+"category": "ip_decoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/jm4000a--professional-dual-hdmi-4k60-h265/h264-high-density-video-decoder-with-srt"
+"summary": "Dual-HDMI 4K60 high-density video decoder; H.265/H.264 decoding to 2160p60 over dual Gigabit Ethernet."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "2x 1000M Ethernet; standalone website and CGI management"
+  "capture_summary": "No capture; high-density IP stream decoding to dual local HDMI outputs"
+  "capture_modes": []
+  "video_output": "2x HDMI in mirror or independent mode; output resolutions to 3840x2160p60 with 1, 4 and 9-field multi-view"
+  "stream_input": "SRT, UTP, HTTP, RTSP, RTMP, RTMPS, M3U8, SAP and UDP unicast/multicast"
+  "decoding": "H.265/HEVC and H.264/AVC; decode to 3840x2160p60; up to 18 1080p or 8 2160p streams"
+  "audio": "HDMI and 3.5 mm audio"
+  "dimensions": "170x104x38 mm"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "Top decoding ceiling in the vendor decoder line at 2160p60 with multi-stream density figures kept as stated."
+"sources":
+  - "url": "https://www.unisheen.cn/jm4000a--professional-dual-hdmi-4k60-h265/h264-high-density-video-decoder-with-srt"
+    "title": "JM4000A official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

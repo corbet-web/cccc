@@ -1,0 +1,54 @@
+"id": "gomax-cap-502mjh"
+"brand": "GoMax"
+"model": "CAP-502MJH"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/207"
+"origin": "Taiwan"
+"summary": "USB 3.0 1080p60 capture device with 4K60 loopout and HDR10 to SDR conversion."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 host connection; micro USB-B power input"
+  "hdmi_input": "HDMI 2.0a input up to 4K60"
+  "passthrough": "HDMI loopout up to 4K60"
+  "capture_summary": "1080p60 with SDR quality from HDR10 input"
+  "onboard_encoding": "H.264 software compression stated alongside MJPEG/YUY2 output"
+  "hdr_capture": "HDR10 to SDR conversion; 1080p recorded with SDR quality"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "HDMI embedded audio and 3.5 mm analog stereo input"
+  "dimensions": "216 g; aluminum housing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.0 host; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/207"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 2.0/3.0 host; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/207"
+      "evidence_type": "manufacturer"
+      "hdr": false
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/207"
+    "title": "GoMax CAP-502MJH USB Full HD capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K60 describes input and loopout; capture is 1080p60 with SDR quality."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

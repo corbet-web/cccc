@@ -1,0 +1,34 @@
+"id": "bluefish444-synapse-sdi110"
+"brand": "Bluefish444"
+"model": "Synapse SDI110"
+"category": "converter"
+"manufacturer_url": "https://www.bluefish444.com/products/converters/range/5-synapse-converter-range/16-synapse-sdi110.html"
+"origin": "Australia"
+"summary": "SDI-to-HDMI converter for SD/HD/3G-SDI with loop out, downscaling, deinterlacing and embedded audio outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; firmware upgrade through USB"
+  "sdi_input": "SD-SDI, HD-SDI 1.5G and 3G-SDI Level A input with auto 3G/HD/SD adaption plus SDI loop out"
+  "passthrough": "SDI loop out; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI to HDMI conversion with 1080p, 1080i, 720p and SD output modes"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "SDI embedded audio to 8-channel HDMI plus stereo AES/EBU and analogue audio outputs"
+"notes":
+  - "Conversion features stated include downscaling, progressive-to-PsF, deinterlacing, test pattern generator, status LEDs and on-screen display."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/converters/range/5-synapse-converter-range/16-synapse-sdi110.html"
+    "title": "Synapse SDI110 intro page (SDI to HDMI conversion)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/converters/specifications/5-synapse-converter-range/16-synapse-sdi110.html"
+    "title": "Synapse SDI110 specifications table (video I/O, audio, formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,51 @@
+"id": "osprey-4k-sve"
+"brand": "Osprey Video"
+"model": "4K-SVE"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/4k-sve"
+"summary": "Sports video encoder and recorder for 12G-SDI and HDMI 2.0; UHD60 H.264/H.265 with MP4 recording to USB and internal SSD."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Ethernet for streaming control; standalone appliance with trigger inputs"
+  "hdmi_input": "HDMI 2.0 input; per-input ceilings not stated"
+  "sdi_input": "12G-SDI input; per-input ceilings not stated"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Encoding and recording to UHD60 in H.264/H.265 10-bit 4:2:2"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": null
+      "conditions": "Page states UHD60 encoding and recording with SDI and HDMI inputs without per-input ceilings"
+      "source_url": "https://www.ospreyvideo.com/4k-sve"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 to 3840x2160p in 10-bit 4:2:2"
+  "encoded_host_output": "Live streaming plus live capture; streaming transports not detailed on the product page"
+  "standalone_recording": "MP4 recording to USB plus backup recording to internal SSD; embedded SDI or button trigger"
+  "os_support": "Standalone appliance"
+  "audio": "8 audio channels per the spec-sheet PDF header; audio encoding details not established"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/4k-sve"
+    "title": "4K-SVE sports video encoder and recorder product page (SKU 96-02075)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/_files/ugd/2c643c_8e61e31042c54e98823581d78dd940f3.pdf"
+    "title": "4K-SVE spec sheet header: H.265/H.264, 12G-SDI and HDMI 2.0, 3840x2160p 10-bit 4:2:2, 8 audio channels (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The product page is brief and most of the spec-sheet PDF body embeds text as images; the PDF header line is the source of the 10-bit 4:2:2 and 8-channel details."
+  - "Mode input is left null because the page does not split the UHD60 ceiling per input; both inputs are preserved in specs."
+"research_status": "partial"
+"research_group": "professional_capture"

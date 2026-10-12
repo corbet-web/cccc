@@ -1,0 +1,79 @@
+"id": "unisheen-uc3600a"
+"brand": "Unisheen"
+"model": "UC3600A"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3600a-1080p60-all-in-one-pcie-video-capture-card"
+"summary": "All-in-one PCIe x1 capture card with SDI, HDMI, DVI, VGA, component and composite inputs at 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCIe 2.0 x1; compatible with x8 and x16 slots"
+  "hdmi_input": "HDMI 1.4a; shared 1080p50/60, 1080i50/60, 720p50/60 and SD input list"
+  "sdi_input": "SDI Level-A and Level-B; same shared input list"
+  "capture_summary": "1080p60 shared across inputs; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs"
+      "source_url": "https://www.unisheen.cn/uc3600a-1080p60-all-in-one-pcie-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs"
+      "source_url": "https://www.unisheen.cn/uc3600a-1080p60-all-in-one-pcie-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs"
+      "source_url": "https://www.unisheen.cn/uc3600a-1080p60-all-in-one-pcie-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "vga"
+      "conditions": "Vendor gives one shared 1080p60 timing list for the inputs"
+      "source_url": "https://www.unisheen.cn/uc3600a-1080p60-all-in-one-pcie-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "HDMI and SDI embedded"
+  "dimensions": "100x65 mm; full and half-height brackets"
+"notes":
+  - "DVI-I/D, VGA, YPbPr and CVBS connectors share the same stated timing list; analog YPbPr/CVBS have no separate timings and get no mode here."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3600a-1080p60-all-in-one-pcie-video-capture-card"
+    "title": "UC3600A official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

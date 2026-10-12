@@ -6,13 +6,24 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card"
 "summary": "Acasis 4 HDMI PCIe Video Capture Card 1080P 60FPS with Built-in Fan"
 "specs":
-  "host_interface": "PCIe (generation/lane count not extracted)"
-  "hdmi_input": "Not yet separately verified"
-  "passthrough": "Not yet separately verified"
-  "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction"
-  "capture_modes": []
-  "onboard_encoding": "Not yet extracted"
-  "encoded_host_output": "Not yet extracted"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4 with 20 Gbps transfer stated; fits x4/x8/x16 slots, not x1"
+  "hdmi_input": "Four HDMI inputs; up to four 1080p60 channels stated"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "1080p60 video input and storage stated; YUY2 raw plus H.264 Main hardware compression"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Main profile hardware compression stated"
+  "encoded_host_output": "YUY2 raw plus H.264 stated; per-mode path not tabulated"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -32,8 +43,8 @@
   - "url": "https://www.acasis.com/products/acasis-pro-capture-quad-hdmi-video-capture-card"
     "title": "Acasis 4 HDMI PCIe Video Capture Card 1080P 60FPS with Built-in Fan"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+    "checked_at": "2026-10-11"
+    "notes": "Product page opened 2026-10-11; capture, format, interface and FAQ details extracted."
   - "url": "https://www.acasis.com/products.json?limit=250"
     "title": "ACASIS live retail catalogue"
     "kind": "manufacturer"
@@ -45,6 +56,8 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-"research_status": "unverified_lead"
+  - "Product page reviewed 2026-10-11; fan-cooled edition of the quad-HDMI card."
+  - "Related model acasis-ac-4hdmi (AC-4HDMI) is the edition without a fan; kept as a separate record."
+  - "OS version list on the page is blank, so no OS support is recorded."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

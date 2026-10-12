@@ -1,0 +1,47 @@
+"id": "bzbgear-bg-cha"
+"brand": "BZBGEAR"
+"model": "BG-CHA"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-cha-usb-3-1-gen-1-full-hd-video-capture-device-with-scaler-and-audio/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Bus-powered USB HDMI capture dongle with scaler; 1080p60 capture with H.264 support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1; bus powered"
+  "hdmi_input": "HDMI input; capture to 1080p60"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 YUY2 over USB 3.1; MJPEG path also listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen 1 host"
+      "source_url": "https://bzbgear.com/product/bg-cha-usb-3-1-gen-1-full-hd-video-capture-device-with-scaler-and-audio/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 compression listed without a separately stated rate; MJPEG listed for USB 2.0/3.1 Gen 1"
+  "encoded_host_output": "H.264 output stated but rate not tied to a mode"
+  "os_support": "Windows 7/8/10, Mac OS X 10.9 and up, Linux"
+  "audio": "HDMI embedded and 3.5 mm analog stereo input"
+"notes":
+  - "H.264 and MJPEG are listed as recording formats but the page does not tie either to a resolution or frame rate, so only the YUY2 mode is recorded."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the unit is HDCP compliant and will not record protected content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-cha-usb-3-1-gen-1-full-hd-video-capture-device-with-scaler-and-audio/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-cha-usb-3-1-gen-1-full-hd-video-capture-device-with-scaler-and-audio/"
+    "title": "BZBGEAR BG-CHA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

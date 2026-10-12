@@ -1,0 +1,58 @@
+"id": "cloneralliance-box-pro"
+"brand": "ClonerAlliance"
+"model": "Box Pro CA-998P"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-box-pro/"
+"summary": "Standalone 1080p60 H.264 recorder with HDMI, VGA, AV and YPbPr inputs; PC capture via helper software, not UVC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "To-PC recording and streaming via ClonerAlliance Helper on Windows; not a plug-and-play UVC device"
+  "hdmi_input": "HDMI input up to 3840 x 2160 at 30 fps"
+  "vga_input": "VGA input up to 1080p60 via MMI connector"
+  "analog_input": "Composite RCA input 480i NTSC / 576i PAL; component YPbPr input up to 1080p60; NTSC, PAL and PAL-60"
+  "passthrough": "HDMI output to TV; passthrough resolution not stated; latency less than 90 ms"
+  "capture_summary": "1080p60 MP4 H.264 standalone recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input up to 4K30 recorded as 1080p60"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-box-pro/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4/H.264, up to 22 Mbps"
+  "encoded_host_output": "PC recording via ClonerAlliance Helper; host codec not established"
+  "standalone_recording": "USB flash drive up to 512 GB or external hard drive up to 8 TB; FAT32, NTFS, exFAT; MBR, GPT"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "PCM or stereo source required; 3.5 mm mic jack for commentary"
+  "os_support": "Windows required for PC mode; Mac and Linux not supported with PC mode"
+  "uvc_uac": "Not UVC; Skype and Zoom not supported, OBS and XSplit via helper driver"
+  "schedule_recording": "Supported"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-box-pro/"
+    "title": "ClonerAlliance Box Pro CA-998P"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording resolution for the VGA, AV and YPbPr inputs is not stated per input; only the HDMI path is recorded as an explicit 1080p60 mode."
+  - "Comparison table lists recorded resolution 1080p60/720p and bitrate up to 22 Mbps."
+"research_status": "documented"
+"research_group": "encoded_oem"

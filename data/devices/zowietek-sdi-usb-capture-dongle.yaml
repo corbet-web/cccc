@@ -1,0 +1,84 @@
+"id": "zowietek-sdi-usb-capture-dongle"
+"brand": "Zowietek"
+"model": "SDI USB 3.0 Video Capture Dongle 90481-011"
+"category": "usb_capture"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20191208191543/https://www.zowietek.com/product/sdi-usb-3-0-video-capture-dongle/"
+"summary": "Discontinued UVC SD/HD/3G-SDI dongle with up to 1080p60 YUY2/RGB24 output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0 with USB 2.0 fallback; UVC/UAC, driver-free"
+  "sdi_input": "SD/HD/3G SDI on MCX with MCX to BNC cable; SMPTE 259M/274M/292M/372M/424M/425M"
+  "passthrough": "No loop output documented"
+  "capture_summary": "1920x1200p60, 1080p60/30 and 720p60 YUY2/RGB24 via UVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208191543/https://www.zowietek.com/product/sdi-usb-3-0-video-capture-dongle/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208191543/https://www.zowietek.com/product/sdi-usb-3-0-video-capture-dongle/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208191543/https://www.zowietek.com/product/sdi-usb-3-0-video-capture-dongle/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208191543/https://www.zowietek.com/product/sdi-usb-3-0-video-capture-dongle/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2/RGB24 output; no onboard H.264/H.265 documented"
+  "encoded_host_output": "Uncompressed output over USB"
+  "standalone_recording": "No standalone recording; host software records"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "SDI embedded audio converted to 48 kHz PCM stereo"
+  "os_support": "Windows 7/8/8.1, Linux kernel 2.6.38 and above, OS X 10.8 and above; DirectShow/V4L2"
+  "uvc_uac": "UVC and UAC stated"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "93.5 x 42 x 13 mm metal housing; 76 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191208191543/https://www.zowietek.com/product/sdi-usb-3-0-video-capture-dongle/"
+    "title": "Archived Zowietek SDI USB 3.0 Video Capture Dongle page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; lists SD/HD/3G SDI input, 1080p60 output, YUY2/RGB24, P/N 90481-011."
+"notes":
+  - "Discontinued; documented from the vendor page via web archive. An HDMI sibling dongle is a separate record."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,31 @@
+"id": "blackmagic-teranex-mini-quad-sdi-to-12g-sdi"
+"brand": "Blackmagic Design"
+"model": "Teranex Mini Quad SDI to 12G-SDI"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranexmini"
+"summary": "Rack-mount quad link SDI to single link 12G-SDI converter consolidating four BNC cables onto one."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "Quad link SDI inputs to dual 12G-SDI outputs up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded audio support"
+  "host_interface": "Rack-mount converter; built-in AC supply with PoE+ alternate power; USB or Ethernet control; optional Smart Panel"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+    "title": "Teranex Mini technical specifications (Quad SDI to 12G-SDI section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini"
+    "title": "Teranex Mini lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor supports Level A and Level B 3G-SDI equipment."
+"research_status": "documented"
+"research_group": "professional_capture"

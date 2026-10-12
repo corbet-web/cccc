@@ -1,0 +1,41 @@
+"id": "lontium-lt6911uxb"
+"brand": "Lontium"
+"model": "LT6911UXB HDMI 2.0 to quad-port MIPI bridge"
+"category": "reference_platform"
+"manufacturer_url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+"origin": "China, Hefei"
+"summary": "HDMI 2.0 receiver bridging 4K60 input to quad-port MIPI CSI/DSI with HDCP 2.2 and 1.4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI 2.0b, HDMI 1.4 and DVI 1.0 receiver with data rates up to 6 Gbps and 4K@60 support"
+  "mipi_output": "Single, dual or quad-port MIPI DSI/CSI transmitter, 1 clock lane with 1 to 4 data lanes per port at 80 Mbps to 2 Gbps per lane, with DSC 1.2 encoder"
+  "capture_summary": "Bridge part with MIPI/CSI output toward a host processor, so no USB capture modes are recorded"
+  "onboard_encoding": "DSC 1.2 encoder; no H.264/H.265"
+  "audio": "8-channel I2S audio output at 32 to 192 kHz; SPDIF audio output at up to 192 kHz"
+  "dimensions": "BGA-144, 7 mm x 7 mm; pin compatible with LT6911B"
+"notes":
+  - "The vendor site currently lists the dual-port UXC and newer GX parts instead, so this record rests on a distributor-hosted copy of the Lontium brief plus the vendor catalog and needs vendor confirmation."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.zhuoxunweihong.com/wp-content/uploads/2023/06/LT6911UXB_Brief_R1.3.pdf"
+    "title": "Lontium LT6911UXB product brief via distributor"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+    "title": "Lontium product catalog 2021 via distributor"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Brief states HDCP 2.2 and HDCP 1.4 support with decryption on the HDMI receiver."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "seller"
+    "source_url": "https://www.zhuoxunweihong.com/wp-content/uploads/2023/06/LT6911UXB_Brief_R1.3.pdf"
+"chipset_claims":
+  - "chipset": "Lontium LT6911UXB"
+    "statement": "LT6911UXB HDMI 2.0 receiver with quad-port MIPI DSI/CSI output"
+    "source_url": "https://www.zhuoxunweihong.com/wp-content/uploads/2023/06/LT6911UXB_Brief_R1.3.pdf"
+    "evidence_type": "seller"
+"research_group": "root-oem-frontends"

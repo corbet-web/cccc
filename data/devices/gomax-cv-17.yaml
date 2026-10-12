@@ -1,0 +1,28 @@
+"id": "gomax-cv-17"
+"brand": "GoMax"
+"model": "CV-17"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/186"
+"origin": "Taiwan"
+"summary": "DVI extender over single CatX to 60 m."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone extender pair over single Cat5/5e"
+  "dvi_input": "DVI 1.0 input; 1024x768 at 60 Hz extension stated"
+  "extension": "DVI transmission to 60 m at XGA 1024x768@60Hz and 30 m at WUXGA 1920x1200@60Hz per bullets versus UXGA 1600x1200@60Hz per overview, with embedded EDID; 1080i/1080p HDTV stated"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; single-Cat baseband transport"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/186"
+    "title": "GoMax CV-17 DVI extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiving unit learns EDID information for DVI/HDMI displays."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

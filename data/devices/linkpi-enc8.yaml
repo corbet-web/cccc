@@ -1,0 +1,56 @@
+"id": "linkpi-enc8"
+"brand": "LinkPi"
+"model": "ENC8"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/2094"
+"origin": "China"
+"summary": "Eight-input HDMI 1.3 encoder in small or large chassis; per-channel 1080P-class H.264/H.265 encode for IP streaming and local recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; dual 10/100/1000M RJ45 (both chassis pages state two ports); web UI"
+  "hdmi_input": "8x HDMI 1.3 up to 1080P60 each"
+  "passthrough": "HDMI output up to 4K60 stated; loop not stated (all 8 inputs are 1080P60 HDMI 1.3, so this is a monitor output, not a loop)"
+  "capture_summary": "Per-channel 1080P-class H.264/H.265 encode (Main: 4K/1080P/720P/360P, Sub: 720P/360P; tier counts not stated)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Eight HDMI 1080P60 inputs; 1080P encode resolution stated; encode fps not explicitly stated"
+      "source_url": "https://linkpi.cn/archives/2094"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps; SmartP/DualP; CBR/VBR/AVBR/FIXQP/QPMAP; frame rate 1-60 adjustable"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, HTTP, HLS, UDP unicast/multicast, SRT, NDI (licence notes apply), ONVIF, GB28181"
+  "standalone_recording": "Small chassis: USB plus about 6 GB built-in; large chassis: USB plus 2.5/3.5 in drive bay; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "HDMI plus 3.5 mm line in/out usable simultaneously; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "Small chassis 260x130x40 mm, 1.27 kg (19 in rack accessories optional); large chassis 442x243x45 mm"
+  "power": "AC 220 V; under 20 W"
+"notes":
+  - "Small-chassis and large-chassis pages state identical inputs and encode specs and differ only in chassis, storage options and price; they share this record."
+  - "Capability header 8x1080P60 sits under the input section (eight 1080P60 HDMI inputs); the encode section lists 1080P resolution with 1-60 fps adjustable and no explicit 1080P60x8 encode tier, so fps is null rather than inferred."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Pages carry a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2094"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2094"
+    "title": "LinkPi ENC8 encoder small-chassis product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://linkpi.cn/archives/2064"
+    "title": "LinkPi ENC8 encoder large-chassis product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,53 @@
+"id": "gomax-cap-502mjz"
+"brand": "GoMax"
+"model": "CAP-502MJZ"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/171"
+"origin": "Taiwan"
+"summary": "USB 3.0 1080p60 capture device with 4K60 HDMI 2.0a loopout and audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 host connection; micro USB-B power input; UVC 1.0 stated"
+  "hdmi_input": "HDMI input and loopout from 640x480 to 4K60 with downscaling to 1080p"
+  "passthrough": "HDMI 2.0a loopout up to 4K60"
+  "capture_summary": "1080p60 YUY2 / MJPEG"
+  "onboard_encoding": "H.264 software compression stated alongside MJPEG/YUY2 output"
+  "os_support": "Windows 7/8.1/10, Mac and Linux OS stated"
+  "audio": "Stereo line-in mixing with HDMI audio; HDMI audio extraction"
+  "dimensions": "135 g; metal housing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.0 host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/171"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 host; vendor also lists USB 2.0 MJPEG output without a stated frame rate"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/171"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/171"
+    "title": "GoMax CAP-502MJZ USB Full HD capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Headline bullets state USB 3.0 MJPEG/YUY2 plus USB 2.0 MJPEG output with H.264 software compression."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

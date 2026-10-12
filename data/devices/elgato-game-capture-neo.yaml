@@ -1,0 +1,57 @@
+"id": "elgato-game-capture-neo"
+"brand": "Elgato"
+"model": "Game Capture Neo"
+"category": "usb_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/26022609172749-Elgato-Game-Capture-Neo-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "Simplified USB-C capture device; plays through 4K60 HDR but captures at most 1080p60 SDR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 (5 Gbps) Type-C"
+  "hdmi_input": "HDMI 2.0 input, unencrypted"
+  "passthrough": "Lag-free pass-through up to 2160p60, 1440p60, 1080p60 with HDR10"
+  "capture_summary": "1080p60; 1080p30; 1080i; 720p60; 576p; 480p"
+  "onboard_encoding": "YUY2/NV12 output; no onboard H.264/H.265 output documented"
+  "hdr_capture": "HDR inputs are tone-mapped to SDR on capture"
+  "hdr_passthrough": "HDR10 pass-through up to 4K60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://help.elgato.com/hc/en-us/articles/26438781217933-Elgato-Game-Capture-Neo-Supported-passthrough-and-capture-resolution"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/26022609172749-Elgato-Game-Capture-Neo-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "HDR10 capture is listed as Windows-only in the technical specifications, while the resolution matrix says HDR inputs are converted to SDR; both statements are preserved here."
+  - "Display Stream Compression signals and ultrawide resolutions are explicitly unsupported."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/26022609172749-Elgato-Game-Capture-Neo-Technical-Specifications"
+    "title": "Elgato Game Capture Neo technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/26438781217933-Elgato-Game-Capture-Neo-Supported-passthrough-and-capture-resolution"
+    "title": "Elgato Game Capture Neo supported pass-through and capture resolutions with codec table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists unencrypted HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/26022609172749-Elgato-Game-Capture-Neo-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

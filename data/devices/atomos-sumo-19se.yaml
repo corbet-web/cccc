@@ -1,0 +1,46 @@
+"id": "atomos-sumo-19se"
+"brand": "Atomos"
+"model": "Sumo 19SE"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/sumo-19se/"
+"summary": "19-inch production monitor-recorder; records 4Kp60 video with SDI-scoped RAW modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; SSD media; dual XLR audio and built-in speakers"
+  "hdmi_input": "1 x HDMI 2.0 input and loop output"
+  "sdi_input": "2 x 12G SDI plus 2 x 3G SDI alongside HDMI"
+  "capture_summary": "4K DCI/UHD up to 60p; 1080p up to 120p; 4-channel ISO to 1080p60; RAW rows SDI-scoped"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 4K DCI/UHD up to 60p with no per-input split."
+      "source_url": "https://web.archive.org/web/20260715223000/https://www.atomos.com/product/sumo-19se/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists FHD progressive up to 1080p120 with no per-input split."
+      "source_url": "https://web.archive.org/web/20260715223000/https://www.atomos.com/product/sumo-19se/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes HQ/422/LT, Avid DNxHD/HR or CDNG; ISO recording on SDI inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260715223000/https://www.atomos.com/product/sumo-19se/"
+    "title": "Atomos Sumo 19SE product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "All RAW rows are scoped to SDI on the vendor table, so no HDMI RAW mode is recorded."
+  - "The Sumo 19M variant removes recording functions and is a monitor only, so it has no record."
+"research_status": "documented"
+"research_group": "professional_capture"

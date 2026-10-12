@@ -1,0 +1,59 @@
+"id": "bzbgear-bg-uhm"
+"brand": "BZBGEAR"
+"model": "BG-UHM"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-uhm-usb-hdmi-video-selector-and-mixer/"
+"origin": "US brand; manufacturing country not established"
+"summary": "3-source HDMI/USB camera selector and mixer with 1080p30 UVC output and 4K60 HDMI output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C UVC/UAC output; LAN and RS-232 control; PoE powered option"
+  "hdmi_input": "1x HDMI 1.4 input to 1080p60; plus USB 3.0/2.0 camera inputs mixed internally"
+  "passthrough": "HDMI 2.0 output to 4K60"
+  "capture_summary": "1080p30 / 720p30 UVC output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB-C UVC program output of the mixed signal"
+      "source_url": "https://bzbgear.com/product/bg-uhm-usb-hdmi-video-selector-and-mixer/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB-C UVC program output of the mixed signal"
+      "source_url": "https://bzbgear.com/product/bg-uhm-usb-hdmi-video-selector-and-mixer/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "os_support": "UVC/UAC output; host OS details not established"
+  "audio": "HDMI, USB and analog jack inputs mixed internally"
+  "dimensions": "180 x 95 x 18 mm; 1 kg"
+"notes":
+  - "UVC output carries the mixed program of HDMI and USB camera sources; USB camera inputs have no cccc input-interface value so only HDMI is listed."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI input lists HDCP 1.4 only; HDCP 1.4/2.2 applies to the HDMI output compliance; protected capture not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-uhm-usb-hdmi-video-selector-and-mixer/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-uhm-usb-hdmi-video-selector-and-mixer/"
+    "title": "BZBGEAR BG-UHM"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

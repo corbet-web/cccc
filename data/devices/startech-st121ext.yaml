@@ -1,0 +1,34 @@
+"id": "startech-st121ext"
+"brand": "StarTech.com"
+"model": "ST121EXT"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121ext"
+"summary": "VGA-over-CAT5 repeater for the ST121 series adding 150 m legs (to 300 m total, three repeaters cascadable) with a mid-point VGA display output."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Repeater only; CAT5 RJ45 in and out; AC adapter included; aluminum"
+  "passthrough": "VGA output for a mid-point display plus onward CAT5 feed; to three repeaters between transmitter and receiver"
+  "capture_summary": "No capture; VGA extension repeater appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "No audio path"
+  "dimensions": "10.3 x 6.39 x 2.06 cm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121ext"
+    "title": "StarTech.com ST121EXT VGA repeater product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121ext_datasheet.pdf"
+    "title": "StarTech.com ST121EXT datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Mid-span unit for ST121UTP/ST1214T/ST1218T transmitters and ST121R receivers; each repeater also serves as a display drop point."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

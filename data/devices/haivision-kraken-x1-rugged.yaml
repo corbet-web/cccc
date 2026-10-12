@@ -1,0 +1,87 @@
+"id": "haivision-kraken-x1-rugged"
+"brand": "Haivision"
+"model": "Kraken X1 Rugged Video Transcoder"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/kraken-x1-rugged-video-transcoder"
+"origin": "Canada"
+"summary": "Fanless rugged ISR video processing appliance with SDI ingest: encodes or transcodes up to four 1080p60 or one 4Kp60 HEVC/H.264 streams with KLV and edge AI."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Rugged fanless appliance with NVIDIA Jetson Orin NX; 1x GigE; 28 VDC MIL-STD power"
+  "sdi_input": "SDI input up to 12G per InfoCenter physical specifications"
+  "capture_summary": "Real-time encode or transcode at the source: up to four 1080p60 streams or one 4Kp60 stream in HEVC/H.265 or H.264"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4Kp60 encode or transcode at the source"
+      "source_url": "https://www.haivision.com/about/press-releases/kraken-x1-rugged-isr-video-processing"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single 4Kp60 encode or transcode at the source"
+      "source_url": "https://www.haivision.com/about/press-releases/kraken-x1-rugged-isr-video-processing"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four simultaneous 1080p60 encode or transcode streams"
+      "source_url": "https://www.haivision.com/about/press-releases/kraken-x1-rugged-isr-video-processing"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four simultaneous 1080p60 encode or transcode streams"
+      "source_url": "https://www.haivision.com/about/press-releases/kraken-x1-rugged-isr-video-processing"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "HEVC/H.265 and H.264 encode and transcode with NVIDIA GPU acceleration for third-party AI models (detection, classification, tracking)"
+  "encoded_host_output": "Routes encoded or transcoded streams to multiple destinations; converts between MPEG-TS, SRT, RTMP, RTSP and RTP"
+  "streaming_protocols": "MPEG-TS, SRT, RTMP, RTSP, RTP"
+  "klv_metadata": "Synchronous and asynchronous KLV metadata, filtered or preserved per mission (MISB/STANAG)"
+  "os_support": "Kraken software appliance with web UI; no host capture driver"
+  "dimensions": "44 x 120 x 140 mm; 1.4 kg; 30 W at 28 VDC (9 to 50 VDC nominal); minus 20 to 50 C operating"
+"notes":
+  - "Primarily a transcoder, but the confirmed up-to-12G SDI input makes it a wired-video encoder too; categorized as ip_encoder."
+  - "Related Kraken server, Edge and CR variants are software or IP-focused platforms without separately confirmed SDI specs here."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/kraken-x1-rugged-video-transcoder"
+    "title": "Kraken X1 Rugged Video Transcoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.haivision.com/about/press-releases/kraken-x1-rugged-isr-video-processing"
+    "title": "Haivision press release: Kraken X1 Rugged ISR video processing (4x1080p60 or 1x4Kp60)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://doc.haivision.com/Kraken/4.3/kraken-x1-rugged-s-kr-kx1r"
+    "title": "Kraken InfoCenter: Kraken X1 Rugged physical specifications (SDI in up to 12G)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

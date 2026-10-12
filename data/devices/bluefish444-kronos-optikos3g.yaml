@@ -1,0 +1,128 @@
+"id": "bluefish444-kronos-optikos3g"
+"brand": "Bluefish444"
+"model": "KRONOS Optikos3G"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/products/professional-cards/range/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+"origin": "Australia"
+"summary": "Hybrid PCIe card with 2x SDI plus 3 interchangeable SFP+ cages for SDI coax/fibre, HDMI or SMPTE 2110/2022 IP."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+    - "ip"
+  "host_interface": "8-lane PCI Express Gen3 (16-lane compatible); full-height single slot"
+  "sdi_input": "2x 3G/HD/SD SDI plus 3 interchangeable SFP+ cages for reclocked SDI coax or singlemode fibre modules; dual-link 1.5G/3G; dedicated reference in/out"
+  "hdmi_input": "HD/SD HDMI 1.4a Type D via interchangeable SFP+ modules; per-timing HDMI capture table not stated"
+  "passthrough": "High-performance 3G bypass relay stated; loopout timing not established as capture"
+  "capture_summary": "Multi-channel HD 60p over SDI and IP from one shared timing table; 4K/UHD to 30p with asterisk-marked 48-60p rows; SD PAL/NTSC also listed"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K DCI 23.98/24/25/29.97/30 per shared YUV SDI and IP table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K DCI 48/50/59.94/60 row is asterisk-marked in the shared table; module configuration applies"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "UHD 23.98/24/25/29.97/30 per shared YUV SDI and IP table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "UHD 48/50/59.94/60 row is asterisk-marked in the shared table; module configuration applies"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2K 23.98 to 60 per shared YUV SDI and IP table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p/PsF 23.98 to 60 per shared YUV SDI and IP table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p 23.98 to 60 per shared YUV SDI and IP table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; uncompressed pixel formats listed"
+  "encoded_host_output": "Frames delivered to host application; pixel formats listed include 2VUY, V210, ARGB and RGB48"
+  "hdr_capture": "Vendor markets multi-channel HD with HDR and 4K/UHD HDR HFR modes; no per-mode HDR capture pairing stated"
+  "audio": "16 channels of embedded audio per SDI input and output"
+"notes":
+  - "Modes use input sdi because the vendor groups SDI and IP timings in one shared table; HDMI SFP+ modules are HD/SD only with no per-timing capture table, so no HDMI modes are recorded."
+  - "IP-side claims (ST 2110-20/30/40 and ST 2022-6/-7 streams, NMOS, EMBER+, REST API, clean switch and frame sync) describe the card family SFP+ options; stream counts for this base variant are marked per-module in the vendor table."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/professional-cards/range/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+    "title": "KRONOS Optikos3G intro page (hybrid SFP+ interfaces)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/60-kronos-optikos3g.html"
+    "title": "KRONOS Optikos3G specifications table (video I/O, SFP+ modules, formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

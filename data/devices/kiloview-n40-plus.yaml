@@ -1,0 +1,59 @@
+"id": "kiloview-n40-plus"
+"brand": "Kiloview"
+"model": "N40 Plus"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/ndi/n40-n40plus/"
+"summary": "4K HDMI NDI bi-directional converter: HDMI up to 4Kp60 to NDI High Bandwidth with loop through, decode back to HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone appliance with web UI"
+  "hdmi_input": "1x 4Kp60 HDMI input; 1x HDMI output for decoding or loop out for encoding"
+  "passthrough": "HDMI loop through for monitoring during encoding"
+  "capture_summary": "4Kp60 HDMI to NDI High Bandwidth"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NDI High Bandwidth encode path; page states HDMI up to 4Kp60 converts to NDI HB"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n40-n40plus/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input with 1080i output encoding stated on the spec tab; fps is the catalogue representation for interlaced input, not a progressive mode"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n40-n40plus/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ SHQ0/SHQ2 (NDI High Bandwidth only; no HX or SRT path stated)"
+  "encoded_host_output": "NDI High Bandwidth only"
+  "streaming_protocols": "NDI HB"
+  "decode_output": "Decodes NDI High Bandwidth to HDMI up to 4Kp60"
+  "audio": "3.5 mm line in/out; 2-channel encode and decode selectable from up to 16 channels"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "dimensions": "100 x 95 x 23 mm; 260 g"
+  "power": "USB PD 5 to 18V or PoE; 6 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/ndi/n40-n40plus/"
+    "title": "Kiloview N40/N40 Plus 4K HDMI NDI Bi-directional Converter"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec tab covers the N40 Plus: 3840x2160p60 HDMI in/out, SpeedHQ SHQ0/SHQ2, NDI HB only, 8-bit, 1080i in/out encoding."
+"notes":
+  - "The shared page names both N40 and N40 Plus but the spec tab lists the N40 Plus only; the original N40 is recorded separately as legacy."
+  - "No recording function and no HDR or HDCP statement were found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

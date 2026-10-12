@@ -1,0 +1,48 @@
+"id": "blackmagic-hyperdeck-shuttle-hd"
+"brand": "Blackmagic Design"
+"model": "HyperDeck Shuttle HD"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/hyperdeckshuttle"
+"summary": "Desktop SD and HD recorder and player with HDMI input; records ProRes, DNxHD and H.264 to SD cards or USB disks."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; USB Type-C 3.0 for external drive recording, configuration and updates"
+  "hdmi_input": "1 x HDMI video input; SD and HD auto detection"
+  "capture_summary": "1080p60 ProRes and H.264 recording to SD card or USB disk"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "conditions": "Recording to SD card or external USB disk; vendor lists ProRes HQ, 422, LT and Proxy for all formats up to 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/hyperdeckshuttle/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": 8
+      "conditions": "Recording to SD card or external USB disk; vendor lists H.264 High, Medium and Low 4:2:0 8-bit for all formats up to 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/hyperdeckshuttle/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ProRes, DNxHD and H.264 recording to SD card or external USB disk"
+  "os_support": "Mac and Windows setup software"
+  "audio": "8 channels embedded HDMI audio"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/hyperdeckshuttle/techspecs"
+    "title": "HyperDeck Shuttle technical specifications (Shuttle HD section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This model has HDMI input only; it has no SDI connections."
+  - "No copy-protection statement appears in this model's section of the vendor spec page (it appears under Shuttle 4K Pro), so no HDCP claim is recorded."
+  - "2K DCI external recording is mentioned without an explicit recording codec, so no 2K capture mode is recorded here."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,40 @@
+"id": "gomax-cv-305p"
+"brand": "GoMax"
+"model": "CV-305P"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/293"
+"origin": "Taiwan"
+"summary": "Multi-format SDI/analog/DVI/VGA/HDMI to HDMI/DVI scaler-converter with de-interlacer."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI input among SDI, composite, component, DVI, VGA, HDMI and S-Video sources"
+  "sdi_input": "SDI input with up to 8 embedded digital audio channels"
+  "conversion": "Analog and digital sources converted and scaled to HDMI or DVI without quality loss claimed; interlaced inputs de-interlaced"
+  "passthrough": "Local duplicated outputs stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Stereo analog and S/PDIF insertion into HDMI output"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.1 and DVI 1.0 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/293"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/293"
+    "title": "GoMax CV-305P multi-format scaler converter legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Doubles as an SDI installation and monitoring aid with local duplicated outputs."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

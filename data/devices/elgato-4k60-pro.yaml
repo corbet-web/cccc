@@ -1,0 +1,64 @@
+"id": "elgato-4k60-pro"
+"brand": "Elgato"
+"model": "Game Capture 4K60 Pro (MK.1)"
+"category": "pcie_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/360028240751-Elgato-Game-Capture-4K60-Pro-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "First-revision internal 4K60 PCIe card; same resolutions as MK.2 but without HDR recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4"
+  "hdmi_input": "HDMI 2.0 input, unencrypted, up to 2160p60 HDR10"
+  "passthrough": "HDMI 2.0 lag-free output (rate not stated)"
+  "capture_summary": "2160p60 SDR; 1440p60; 1080p60; 720p60; 480p"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "hdr_capture": "HDR recording not supported on this revision"
+  "os_support": "Windows 10 (64-bit) listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "conditions": "SDR only; HDR recording is unsupported on the MK.1 revision"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360028240751-Elgato-Game-Capture-4K60-Pro-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360028240751-Elgato-Game-Capture-4K60-Pro-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360028240751-Elgato-Game-Capture-4K60-Pro-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": false
+"notes":
+  - "MK.1 and MK.2 support the same resolutions, frame rates and refresh rates; MK.2 adds HDR recording and on-device HDR to SDR tone mapping."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/360028240751-Elgato-Game-Capture-4K60-Pro-Technical-Specifications"
+    "title": "Elgato Game Capture 4K60 Pro technical specifications (MK.1, HDR unsupported)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360032739771-Elgato-Game-Capture-4K60-Pro-MK-2-What-are-the-differences-between-it-and-the-older-model"
+    "title": "Elgato 4K60 Pro MK.2 differences from the original model"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists unencrypted HDMI 2.0 input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/360028240751-Elgato-Game-Capture-4K60-Pro-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,46 @@
+"id": "tbs-6314"
+"brand": "TBS"
+"model": "6314"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6314-quad-hd-hdmi-raw-data-video-capture-card.html"
+"summary": "Discontinued PCIe raw-data capture card with four HDMI 1.4 inputs; uncompressed UYVY capture to 1080p60 per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4; raw data output"
+  "hdmi_input": "4x HDMI 1.4 inputs; 1080p input each"
+  "capture_summary": "Four-channel simultaneous 1080p60 UYVY raw capture; host software compression"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "UYVY"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input; four channels captured simultaneously"
+      "source_url": "https://web.archive.org/web/20190318002524/https://www.tbsdtv.com/products/tbs6314-quad-hd-hdmi-raw-data-video-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows XP through 10; Linux CentOS and Ubuntu with kernel 4.4.0 and above"
+  "audio": "4x HDMI embedded audio at 16 bit, 44.1/48 kHz"
+  "dimensions": "144 x 104.5 mm; 104 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states compliance with HDCP 1.4, without stating protected-input capture behavior."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20190318002524/https://www.tbsdtv.com/products/tbs6314-quad-hd-hdmi-raw-data-video-capture-card.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20190318002524/https://www.tbsdtv.com/products/tbs6314-quad-hd-hdmi-raw-data-video-capture-card.html"
+    "title": "Archived TBS6314 quad HD HDMI raw data video capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2019 archived vendor page."
+  - "UYVY is the YUY2-family 8-bit packing; bit depth 8 follows that packing."
+"research_status": "documented"
+"research_group": "encoded_oem"

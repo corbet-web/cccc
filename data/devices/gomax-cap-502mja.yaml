@@ -1,0 +1,53 @@
+"id": "gomax-cap-502mja"
+"brand": "GoMax"
+"model": "CAP-502MJA"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/926"
+"origin": "Taiwan"
+"summary": "USB 3.0 1080p60 HDMI capture device with analog audio input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 host connection; micro USB-B power input"
+  "hdmi_input": "HDMI input; 1080p60 capture stated"
+  "passthrough": "HDMI loopout from 640x480 to 4K60 with downscaling to 1080p"
+  "capture_summary": "1080p60 YUY2 / MJPEG"
+  "onboard_encoding": "H.264 software compression stated alongside MJPEG/YUY2 output"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "HDMI embedded audio and 3.5 mm analog stereo input"
+  "dimensions": "102 g; aluminum housing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.0 host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/926"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 2.0/3.0 host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/926"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/926"
+    "title": "GoMax CAP-502MJA USB Full HD capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Analog stereo input is mixed alongside HDMI embedded audio per the vendor description."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,55 @@
+"id": "bzbgear-bg-quadfusion-4k"
+"brand": "BZBGEAR"
+"model": "BG-QuadFusion-4K"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-quadfusion-4k-4-channel-4k-uhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4-channel 4K60 HDMI/DP production switcher with 1080p60 USB 3.0 program output and H.26x streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "USB 3.0 streaming output; RJ45 LAN control"
+  "hdmi_input": "4-channel HDMI/DP inputs to 4K60; input 1 accepts HDMI or DisplayPort"
+  "passthrough": "4 video output channels total: 2x HDMI program outputs to 4K60 plus multiview output and HD program output with downscaling to 1080p60"
+  "capture_summary": "1080p60 USB 3.0 program output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Switched USB 3.0 program output"
+      "source_url": "https://bzbgear.com/product/bg-quadfusion-4k-4-channel-4k-uhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Switched USB 3.0 program output"
+      "source_url": "https://bzbgear.com/product/bg-quadfusion-4k-4-channel-4k-uhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.26x encoding for video streaming stated without a separately stated rate"
+  "encoded_host_output": "H.26x streaming stated without a separately stated rate"
+  "os_support": "USB program output; host OS details not established"
+  "audio": "2-channel microphone inputs and line output; audio embedding and mixing"
+  "dimensions": "284 x 175 x 60 mm"
+"notes":
+  - "USB output carries the switched program; an SD card slot is also listed but recording specs are not detailed."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-quadfusion-4k-4-channel-4k-uhd-live-streaming-hdmi-dp-switcher-mixer-with-pip-and-usb-3-0-capture-card/"
+    "title": "BZBGEAR BG-QuadFusion-4K"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

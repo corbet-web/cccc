@@ -1,0 +1,40 @@
+"id": "clearclick-hd-video-capture-box-silver"
+"brand": "ClearClick"
+"model": "HD Video Capture Box Silver"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/hd-video-capture-box-silver-capture-hd-video-from-gaming-systems-hdmi-video-sources"
+"origin": "Brand origin not verified"
+"summary": "Discontinued microSD-based standalone HDMI recorder with up to 1080p60 capture and a preview LCD."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recording to microSD card (Class 10 or higher, up to 128 GB, FAT32 only); longer recordings split into 4 GB files"
+  "hdmi_input": "HDMI gaming and video sources up to 1080p60"
+  "passthrough": "No passthrough stated on the page"
+  "capture_summary": "Up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/hd-video-capture-box-silver-capture-hd-video-from-gaming-systems-hdmi-video-sources"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 files; video codec unstated"
+  "audio": "Microphone input stated"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "No HDCP statement was found on the page checked."
+  - "No USB-host streaming is stated; the device records to microSD only."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/hd-video-capture-box-silver-capture-hd-video-from-gaming-systems-hdmi-video-sources"
+    "title": "HD Video Capture Box Silver"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,43 @@
+"id": "ddmall-hem-2k"
+"brand": "DDMALL"
+"model": "HEM-2K"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/oem-ready-hdmi-encoding-module-starter-kit"
+"summary": "OEM-ready HDMI encoding module; 1080p60 input, 1080p30 H.264/H.265 output with SRT for system integration."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "OEM module with docking interfaces; wired Ethernet; UART and web UI control"
+  "hdmi_input": "HDMI input 1080p60/59/30/25/24/23 and 720p60/50"
+  "capture_summary": "Encoding output 1920x1080p30 plus 1280x720p30 at up to 16 Mbps; H.264/H.265"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/oem-ready-hdmi-encoding-module-starter-kit"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265; 128 Kbps to 16 Mbps; VBR, CBR, FixQP and AVBR"
+  "encoded_host_output": "SRT, HLS, RTMP, RTMPS, RTSP, ONVIF, RTP, TCP, UDP; unicast and multicast; online firmware update"
+  "os_support": "Linux module; UART and web UI control"
+  "audio": "Analog audio input; AAC and G.711u encoding at 32 to 256 Kbps"
+  "dimensions": "60 x 25 mm module"
+  "power": "DC 5V/1A; 2.5 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/oem-ready-hdmi-encoding-module-starter-kit"
+    "title": "DDMALL HEM-2K encoding module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "OEM module with a circuit debugging I/O board that loads up to 4 modules; hardware and software customization offered."
+  - "The overview lists ONVIF among the streaming protocols while the parameters table and advantages list omit it; both statements are preserved here."
+"research_status": "documented"
+"research_group": "encoded_oem"

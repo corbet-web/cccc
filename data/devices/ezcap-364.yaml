@@ -2,20 +2,25 @@
 "brand": "ezcap"
 "model": "364"
 "category": "usb_capture"
-"origin": "China"
+"origin": "Shenzhen, China"
 "manufacturer_url": "https://www.ezcap.com/ezcap364"
-"summary": "Manufacturer claims pending hands-on verification."
+"summary": "USB-C game capture box with HDMI 2.1 input and 4K60 MJPEG recording."
 "specs":
-  "host_interface": "USB-C3.2 Gen1 5Gbps"
-  "hdmi_input": "HDMI2.1"
-  "passthrough": "8K60;4K144 HDR;VRR4K48–120"
-  "capture_summary": "4K60 MJPEG;4K30 NV12/I420;1440p144 MJPEG;1080p240 MJPEG"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen1 5 Gbps; UVC stated"
+  "hdmi_input": "HDMI 2.1; 8K60 input specification, 4K144 recording class"
+  "passthrough": "8K60 and 4K144 HDR input and passthrough; VRR 4K48 to 120"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12/I420; 1440p144 MJPEG; 1080p240 MJPEG; 1080p60 P010"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap364"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -23,6 +28,9 @@
       "fps": 30
       "format": "NV12"
       "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap364"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -30,6 +38,9 @@
       "fps": 30
       "format": "I420"
       "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap364"
       "evidence_type": "manufacturer"
     - "width": 2560
@@ -37,6 +48,9 @@
       "fps": 144
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap364"
       "evidence_type": "manufacturer"
     - "width": 1920
@@ -44,16 +58,42 @@
       "fps": 240
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page lists 240fps and 120fps for MJPEG"
       "source_url": "https://www.ezcap.com/ezcap364"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "MJPEG;H.264/H.265 not listed"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap364"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap364"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG; H.264/H.265 not listed"
   "encoded_host_output": "MJPEG"
-  "os_support": "Windows10/11;macOS11/12"
-  "hdr_passthrough": "Yes"
-  "hdr_capture": "360: not established;364:1080p60 P010 listed"
-  "vrr": "Yes;YCbCr420 VRR unsupported"
-  "audio": "HDMI LPCM5.1/7.1;line-in;headset microphone/headphone"
-  "dimensions": "128x92x28mm"
+  "os_support": "Windows 10/11 x64; macOS 11/12"
+  "hdr_passthrough": "HDR and VRR input and passthrough; HDR capture not stated"
+  "hdr_capture": "1080p60 and 720p60 P010 listed without an HDR capture statement"
+  "vrr": "Yes; YCbCr 420 VRR unsupported"
+  "audio": "HDMI LPCM 5.1/7.1; line input; headset microphone and headphone"
+  "dimensions": "128 x 92 x 28 mm; 228 g"
+  "latency": "Claimed below 50 ms"
+  "uvc_uac": "UVC stated"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -73,12 +113,12 @@
   - "url": "https://www.ezcap.com/ezcap364"
     "title": "ezcap 364"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://iotball.com/en/products/multimedia/av-converters/hdmi-systems/hdmi-grabbers/hdmi-8k60-4k144-ezcap364-video-audio-capture-card-19359.html"
     "kind": "seller"
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes": []
-"research_status": "partial"
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

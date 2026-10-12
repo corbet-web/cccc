@@ -6,6 +6,8 @@
 "origin": "Germany brand"
 "summary": "4K60 USB capture benchmark; support and store pages give different lower-resolution frame rates."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.0 Type-C"
   "hdmi_input": "HDMI 2.0, unencrypted"
   "passthrough": "4K60 / 1440p120 / 1080p240, HDR / VRR"
@@ -24,7 +26,7 @@
       "codec": null
       "source_url": "https://help.elgato.com/hc/en-us/articles/37196014096017-Elgato-Game-Capture-4K-S-Technical-Specifications"
       "evidence_type": "manufacturer"
-      "hdr": false
+      "hdr": null
     - "width": 1920
       "height": 1080
       "fps": 120
@@ -51,7 +53,7 @@
   - "url": "https://help.elgato.com/hc/en-us/articles/37196014096017-Elgato-Game-Capture-4K-S-Technical-Specifications"
     "title": "Elgato 4K S support specification"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "offers":
   - "url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
     "seller": "Elgato direct US"

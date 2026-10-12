@@ -1,0 +1,64 @@
+"id": "unisheen-uc3300h"
+"brand": "Unisheen"
+"model": "UC3300H"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3300h-dual-hdmi-video-capture-box--2-channel-1080p60-usb-30-plug-and-play-for-dual-camera-streaming--conferencing"
+"summary": "Dual-channel HDMI USB 3.0 capture box; 1080p60 single-input or 1080p30 simultaneous dual-input capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0, 360 MB/s bandwidth; USB 2.0 compatible"
+  "hdmi_input": "2x HDMI 1.4a; 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "1080p60 and 720p50/60 per channel; YUV2/NV12 output; UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single-input capture; simultaneous dual-input capture is capped at 1080p30 per vendor note"
+      "source_url": "https://www.unisheen.cn/uc3300h-dual-hdmi-video-capture-box--2-channel-1080p60-usb-30-plug-and-play-for-dual-camera-streaming--conferencing"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3300h-dual-hdmi-video-capture-box--2-channel-1080p60-usb-30-plug-and-play-for-dual-camera-streaming--conferencing"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Simultaneous dual-input capture capped at 1080p30 by USB 3.0 bandwidth per vendor note"
+      "source_url": "https://www.unisheen.cn/uc3300h-dual-hdmi-video-capture-box--2-channel-1080p60-usb-30-plug-and-play-for-dual-camera-streaming--conferencing"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8.1 and 10 x86/x64, Windows Server 2008 R2 and Linux"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI embedded"
+  "dimensions": "69x90x24 mm"
+"notes":
+  - "Vendor lists input timings plus YUV2/NV12 output; modes use YUY2 with the listed progressive timings and NV12 is described in specs."
+  - "Both HDMI channels share the stated timing list; 1080i input does not establish a progressive mode."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3300h-dual-hdmi-video-capture-box--2-channel-1080p60-usb-30-plug-and-play-for-dual-camera-streaming--conferencing"
+    "title": "UC3300H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

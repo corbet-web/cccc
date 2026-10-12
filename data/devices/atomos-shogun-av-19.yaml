@@ -1,0 +1,46 @@
+"id": "atomos-shogun-av-19"
+"brand": "Atomos"
+"model": "Shogun AV-19"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/shogun-av-19/"
+"summary": "19-inch 4K rackmount monitor-recorder-switcher; records 4Kp60 video with SDI-scoped RAW up to 8Kp30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone rack recorder; CFexpress Type B and USB storage"
+  "hdmi_input": "1 x HDMI 2.0 input and output, up to 4K60p"
+  "sdi_input": "SDI inputs alongside HDMI; vendor scopes RAW rows up to 8Kp30 to SDI"
+  "capture_summary": "4K DCI/UHD up to 60p; 1080p up to 120p; RAW rows SDI-scoped up to 8Kp30"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 4K up to 60p with no per-input split."
+      "source_url": "https://web.archive.org/web/20260617135401/https://www.atomos.com/product/shogun-av-19/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 1080p up to 120p with no per-input split."
+      "source_url": "https://web.archive.org/web/20260617135401/https://www.atomos.com/product/shogun-av-19/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes, Avid DNx or H.265; ISO and program recording with switching"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260617135401/https://www.atomos.com/product/shogun-av-19/"
+    "title": "Atomos Shogun AV-19 product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "All RAW rows are scoped to SDI on the vendor table and the HDMI input is capped at 4K60, so no HDMI RAW mode is recorded."
+  - "The sibling AV-19M is a monitor without recording and is not given a record."
+"research_status": "documented"
+"research_group": "professional_capture"

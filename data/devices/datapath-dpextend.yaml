@@ -1,0 +1,46 @@
+"id": "datapath-dpextend"
+"brand": "Datapath"
+"model": "DPextend"
+"category": "extender"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/components-accessories/components-accessories-overview/displayport-accessories/"
+"summary": "DisplayPort 1.1a signal extender module; drives up to 2560x1600 at 60 Hz over 40 m, cable-powered."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Inline module, 50mm x 56mm; 0.4 W powered from the DisplayPort cable, no external supply"
+  "displayport_input": "DisplayPort 1.1a over 4 lanes; up to 2x 20 m DisplayPort cable runs (40 m total)"
+  "passthrough": "Extends the DisplayPort signal toward a native DisplayPort monitor; can forward power to a DPadapt module"
+  "capture_summary": "Transports up to 2560x1600 at 60 Hz over 40 m"
+  "capture_modes":
+    - "width": 2560
+      "height": 1600
+      "fps": 60
+      "input": "displayport"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Transported display ceiling over up to 40 m of DisplayPort cable; powered from the graphics card output via Datapath cables."
+      "source_url": "https://www.datapath.co.uk/datapath-products/components-accessories/components-accessories-overview/displayport-accessories/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No encoding; transparent signal extension with cable-loss compensation"
+  "os_support": "Passive to the host; designed for Datapath ImageDP4 graphics card outputs"
+  "audio": "Audio handling not separately stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP support for the DPextend module."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/components-accessories/components-accessories-overview/displayport-accessories/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/components-accessories/components-accessories-overview/displayport-accessories/"
+    "title": "DisplayPort Accessories (DPextend and DPadapt) product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold as DPextend10/15/20 bundles differing only in included cable length (10, 15 or 20 m); this record covers the module itself."
+  - "Combined with a DPadapt module, cable runs to 45 m are stated; that combination is described here, not recorded as a further mode."
+"research_status": "documented"
+"research_group": "professional_capture"

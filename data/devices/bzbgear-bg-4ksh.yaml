@@ -1,0 +1,28 @@
+"id": "bzbgear-bg-4ksh"
+"brand": "BZBGEAR"
+"model": "BG-4KSH"
+"category": "converter"
+"manufacturer_url": "https://bzbgear.com/product/bg-4ksh-4k-uhd-12g-sdi-to-hdmi-converter-with-audio-extraction-supports-hd-uhd-12g-6g-3g-hd-sdi/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "12G-SDI to HDMI 2.0 converter to 4K60 with audio extraction and SDI cable reach to 70 m."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; auto SD/HD/3G/6G/12G-SDI switching"
+  "sdi_input": "12G/6G/3G/HD/SD-SDI input; 12G to 4K60, 6G to 4K30, 3G to 1080p60"
+  "passthrough": "HDMI 2.0 output to 4K60; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI-to-HDMI conversion to 4K60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "Audio extraction to 48 kHz 24-bit; 4:2:2 video sampling"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-4ksh-4k-uhd-12g-sdi-to-hdmi-converter-with-audio-extraction-supports-hd-uhd-12g-6g-3g-hd-sdi/"
+    "title": "BZBGEAR BG-4KSH"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

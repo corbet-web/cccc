@@ -1,0 +1,39 @@
+"id": "gomax-ndi-505c"
+"brand": "GoMax"
+"model": "NDI-505C"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1003"
+"origin": "Taiwan"
+"summary": "HDMI 2.0 to NDI transceiver with 4K60 loop; NDI encode rate not stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Gigabit Ethernet NDI streaming with PoE; web, IP and slide-switch control"
+  "hdmi_input": "HDMI 2.0a input and loop up to 4K60 4:4:4 8-bit"
+  "sdi_input": "3G-SDI inputs with HDMI and SDI loopback mentioned in bullets"
+  "passthrough": "HDMI loop-out up to 4K60"
+  "capture_summary": "NDI encode rate not stated; decode output to 1080p60 HDMI"
+  "onboard_encoding": "NDI encode/decode stated without a rate for the encode direction"
+  "encoded_host_output": "NDI over Ethernet"
+  "audio": "Stereo in/out with HDMI embedded audio"
+  "dimensions": "480 g; wall-mountable metal housing"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1003"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1003"
+    "title": "GoMax NDI-505C HDMI to NDI transceiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Encode-direction rate is not stated, so no capture mode is recorded; decoder output reaches 1080p60."
+  - "Bullets mention 3G-SDI inputs and HDMI/SDI loopback while the category listing names HDMI input only; NDI 1080p core stated."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -6,16 +6,20 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-4k60-hdr10-usb-c-professional-camera-video-capture-card"
 "summary": "Manufacturer claims pending hands-on verification."
 "specs":
-  "host_interface": "USB-C;USB3"
-  "hdmi_input": "4K60"
-  "passthrough": "4K60 HDR/VRR"
-  "capture_summary": "4K60 MJPEG;4K30 NV12;1440p144 MJPEG;1080p240 MJPEG"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C; USB 3"
+  "hdmi_input": "Single HDMI input; 4K60 capture stated"
+  "passthrough": "4K60 pass-through stated; HDR and VRR on pass-through stated"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12; 1440p144 MJPEG; 1080p240 MJPEG"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
       "source_url": "https://device.report/m/b7504bb99b3946119b8170ea907c59274ba4e5f46beddb676be03e702132bdf1.pdf"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -23,15 +27,26 @@
       "fps": 30
       "format": "NV12"
       "codec": null
+      "bit_depth": 8
+      "hdr": null
       "source_url": "https://device.report/m/b7504bb99b3946119b8170ea907c59274ba4e5f46beddb676be03e702132bdf1.pdf"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "MJPEG; manual tells OBS to use hostNVENC for H.264"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k60-hdr10-usb-c-professional-camera-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG; manual tells OBS to use host NVENC for H.264"
   "encoded_host_output": "Not documented"
-  "hdr_capture": "HDR10 advertised;scope unclear"
+  "hdr_capture": "HDR10 advertised; per-mode HDR capture scope unclear"
   "hdr_passthrough": "Yes"
   "vrr": "Yes"
-  "audio": "Headset on007Pro;mic/line input/output on009Air"
-  "os_support": "Windows7/8/10/11,Vista,Linux,macOS10.3+ permanual"
+  "audio": "Headset on 007Pro; mic/line input/output on 009Air"
+  "os_support": "Windows 7/8/10/11, Vista, Linux, macOS 10.3+ per manual"
   "dimensions": "99x79x20mm;152.9g"
 "chipset_claims": []
 "hdcp_claims":
@@ -57,11 +72,12 @@
   - "url": "https://www.acasis.com/products/acasis-4k60-hdr10-usb-c-professional-camera-video-capture-card"
     "title": "ACASIS VC-007Pro"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://device.report/m/b7504bb99b3946119b8170ea907c59274ba4e5f46beddb676be03e702132bdf1.pdf"
     "title": "OriginalVC007Pro manual"
     "kind": "manual"
     "checked_at": "2026-10-10"
-"notes": []
-"research_status": "partial"
+"notes":
+  - "Product page re-opened 2026-10-11; 4K60 capture and 4K60 pass-through confirmed as separate claims."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

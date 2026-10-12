@@ -1,0 +1,39 @@
+"id": "gomax-cv-c05q"
+"brand": "GoMax"
+"model": "CV-C05Q"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1045"
+"origin": "Taiwan"
+"summary": "HDMI/12G-SDI/DP/VGA/CVBS/YPbPr to HDMI 2.0 scaler converter up to 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "displayport"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 2.0 and VGA inputs among digital and analog sources; DisplayPort input stated as DP 1.2 in bullets and DP 1.4 in specifications"
+  "sdi_input": "12G-SDI input among the convertible formats"
+  "conversion": "HDMI, SDI, DP, VGA, CVBS and YPbPr scaled and converted to HDMI 2.0 output up to 4K60 4:4:4 8-bit"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Audio support for combined HDMI output"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1045"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1045"
+    "title": "GoMax CV-C05Q multi-format scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Flagship multi-format scaler covering 12G-SDI through analog composite."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

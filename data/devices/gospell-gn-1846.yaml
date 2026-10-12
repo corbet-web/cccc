@@ -1,0 +1,62 @@
+"id": "gospell-gn-1846"
+"brand": "Gospell"
+"model": "GN-1846"
+"category": "ip_encoder"
+"manufacturer_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=384&FId=t3:85:3"
+"origin": "China"
+"summary": "Modular 1RU H.264 HD headend encoder; HDMI 1.3 or 3G-SDI input modules with IP streaming to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone 1RU appliance; MPEG TS-over-IP streaming and web management over Ethernet"
+  "hdmi_input": "4 HDMI 1.3 inputs per encoding module (Type A) with S/PDIF audio; alternative to the SDI option"
+  "sdi_input": "4 3G-SDI inputs per encoding module (BNC); SMPTE 425M, 424M, 292 and 259M-C; alternative to the HDMI option"
+  "capture_summary": "H.264 encode to 1080p60/30/25 and 720p60/30/25; 1 to 10 Mbps per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=384&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input module option"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=384&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4 AVC HP/MP/BASE; CBR/VBR; 1 to 10 Mbps per program; PNG watermark overlay"
+  "encoded_host_output": "MPEG TS-over-UDP/RTP (SPTS) over 100/1000Base-T; unicast and multicast"
+  "audio": "MPEG-1 Layer II encoding; S/PDIF on the HDMI input option"
+  "os_support": "Standalone operation; web management for local and remote maintenance"
+  "dimensions": "483 x 44.5 x 450 mm; about 6 kg"
+"notes":
+  - "Marketing text claims up to six modules and 24 channels, but the specification table lists 3 module slots of 4 channels; both statements are preserved without merging."
+  - "No HDCP statement was found on the opened vendor page, so none is recorded."
+"chipset_claims":
+  - "statement": "The GN-1854 product page describes the GN-1846 as built on the HiSilicon Hi3531A HD encoding chip."
+    "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3"
+    "evidence_type": "manufacturer"
+"sources":
+  - "url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=384&FId=t3:85:3"
+    "title": "Gospell GN-1846 High-Density H.264 HD Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3"
+    "title": "Gospell GN-1854 product page (names the GN-1846 chipset in its overview text)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

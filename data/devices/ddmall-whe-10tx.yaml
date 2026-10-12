@@ -1,0 +1,37 @@
+"id": "ddmall-whe-10tx"
+"brand": "DDMALL"
+"model": "WHE-10TX"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-transmitter"
+"summary": "Wireless HDMI transmitter only; 1080p60 H.265 source endpoint for WHE-10 distribution systems."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX unit; pairs with WHE-10RX; dual 2.4 and 5 GHz antennas; USB-powered"
+  "hdmi_input": "HDMI 1.4; input 1080p/1080i at 60/50/30/24 Hz and 720p at 60/50/30/24 Hz; output to 1080p60 on paired receiver"
+  "capture_summary": "No capture; transmitter-only endpoint for wireless HDMI extension"
+  "capture_modes": []
+  "onboard_encoding": "H.265/HEVC codec for wireless transport"
+  "os_support": "Standalone operation; web UI, device button and iOS app control"
+  "audio": "HDMI LPCM audio plus 3.5 mm audio"
+  "power": "USB-powered; transmitter 2.4 W consumption stated"
+  "latency": "Marketing claims 80 ms; specifications table states 90 to 120 ms (1080p: 110 to 140 ms)"
+  "extension_range": "To 40 m line of sight in direct connection mode; longer range in router relay mode"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists the standard as HDCP 1.2 with HDMI 1.4; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-transmitter"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-transmitter"
+    "title": "DDMALL WHE-10TX wireless transmitter specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter-only unit; pairs with the WHE-10RX receiver for 1-to-1, 1-to-many, many-to-1 and many-to-many layouts."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,51 @@
+"id": "yololiv-yolobox-pro"
+"brand": "YoloLiv"
+"model": "YoloBox Pro"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.yololiv.com/yoloboxPro-spec"
+"summary": "All-in-one multi-cam streaming switcher with 3 HDMI inputs, H.264 streaming, MP4 recording and USB webcam output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Wi-Fi, Ethernet and 4G; USB webcam output to a computer"
+  "hdmi_input": "3 HDMI inputs; accepted input formats 1080i/720p/1080p"
+  "capture_summary": "Live broadcast 540p/720p/1080p; H.264 stream with MP4 recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Spec page states 1080p live broadcast without fps; accepted input formats 1080i/720p/1080p"
+      "source_url": "https://www.yololiv.com/yoloboxPro-spec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 video; AAC audio; MP4 record files"
+  "encoded_host_output": "RTMP(S) streaming; USB webcam output for conferencing apps"
+  "standalone_recording": "SD card recording in MP4; card expanded to 128 GB in FAT32 format"
+  "usb_input": "USB webcam input (video only on some webcams) plus a full-featured USB-C input; the two USB ports cannot be used at the same time"
+  "soc": "Qualcomm 660 per vendor overview comparison"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Mic and line inputs plus 3.5 mm headphone output; 32/44.1/48/16 kHz 16-bit input, AAC encoded"
+  "dimensions": "218 x 129 x 27 mm; 750 g"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.yololiv.com/yoloboxPro-spec"
+    "title": "YoloBox Pro tech specs (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.yololiv.com/yoloboxPro"
+    "title": "YoloBox Pro overview (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "No fps is stated for the 1080p broadcast/record path, so fps is left null rather than carried over from the nav 1080P60 input label."
+  - "SD card also loads video and PDF material as switchable sources."
+"research_status": "partial"
+"research_group": "professional_capture"

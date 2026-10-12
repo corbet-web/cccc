@@ -1,0 +1,40 @@
+"id": "startech-st121hdbte"
+"brand": "StarTech.com"
+"model": "ST121HDBTE"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdbte"
+"summary": "HDBaseT HDMI kit over single CAT5e/6: 4K30 to 35 m, 1080p60 to 70 m, with PoC single-adapter power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link; one adapter powers both units via Power Over Cable (PoC)"
+  "hdmi_input": "HDMI input; 4096x2160 at 30 Hz to 35 m (3840x2160 listed as supported without a stated distance), 1080p60/720p to 70 m"
+  "passthrough": "Point-to-point extension, daisy-chainable with ST121HDBTRP repeaters (this kit's datasheet states no repeater count)"
+  "capture_summary": "No capture; HDBaseT HDMI extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; HDBaseT baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio extension stated; no channel count given"
+  "dimensions": "8.0 x 6.7 x 2.5 cm per unit; 428 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdbte"
+    "title": "StarTech.com ST121HDBTE HDBaseT extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbte_datasheet.pdf"
+    "title": "StarTech.com ST121HDBTE datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbtrp_datasheet.pdf"
+    "title": "StarTech.com ST121HDBTRP repeater datasheet (repeater-count scope)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found in the datasheet transcription, so no HDCP claim is recorded."
+  - "Corrected 2026-10-11: the 35 m 4K timing is 4096x2160 at 30 Hz; 3840x2160 is listed as supported without a distance. The repeater count (up to three per install) comes from the repeater's own datasheet, not this kit's."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,31 @@
+"id": "avedio-links-1x2-hdmi-splitter-1573"
+"brand": "Avedio Links"
+"model": "1 in 2 Out HDMI Splitter 1573"
+"category": "distribution"
+"manufacturer_url": "https://avediolinks.com/products/avedio-links-1-in-2-out-hdmi-splitter"
+"origin": "Brand origin not verified"
+"summary": "1x2 HDMI splitter for mirrored displays up to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; USB powered, adapter not included"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "other_features": "1 HDMI input, 2 mirrored HDMI outputs; up to 3840x2160@30; HDMI v1.3/1.4; deep color 30/36-bit; DTS-HD, Dolby TrueHD, LPCM 7.1 audio listed"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page claims HDCP 1.4 compliance but says the splitter is not compatible with HDCP 2.2."
+    "scope": "passthrough"
+    "status": "mixed"
+    "evidence_type": "manufacturer"
+    "source_url": "https://avediolinks.com/products/avedio-links-1-in-2-out-hdmi-splitter"
+"offers": []
+"sources":
+  - "url": "https://avediolinks.com/products/avedio-links-1-in-2-out-hdmi-splitter"
+    "title": "Avedio Links 1 in 2 Out HDMI Splitter 1573 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Mirror/duplicate output only; extended desktop display is not supported."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

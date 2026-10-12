@@ -1,0 +1,44 @@
+"id": "atomos-ninja"
+"brand": "Atomos"
+"model": "Ninja (original, 2010)"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Original HDMI monitor-recorder; captures HDMI to Apple ProRes on 2.5-inch HDD/SSD caddies."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; removable 2.5-inch HDD/SSD in Master Caddy; dock over FireWire 800 or USB for editing"
+  "hdmi_input": "HDMI input for cameras with clean HDMI output"
+  "capture_summary": "1080p24/25/30 ProRes HQ/422/LT; full format table not stated on archived pages"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Native progressive sensor output; vendor names Nikon D4/D800 with AtomOS 2.2"
+      "source_url": "https://web.archive.org/web/20120815230830/http://www.atomos.com/ninja/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Native progressive sensor output; vendor names Nikon D4/D800 with AtomOS 2.2"
+      "source_url": "https://web.archive.org/web/20120815230830/http://www.atomos.com/ninja/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware Apple ProRes HQ, 422 or LT to 2.5-inch HDD/SSD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20120815230830/http://www.atomos.com/ninja/"
+    "title": "Atomos Ninja product page (archived 2012)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor describes a 10-bit recorder encoding uncompressed HDMI to ProRes HQ, 422 or LT; bit depth is not attached to a single mode here so it is left unset."
+  - "The archived pages state native 24p, 25p and 30p recording from listed cameras but give no full supported-format table, so interlaced and 720p support remain unestablished."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,69 @@
+"id": "genki-shadowcast-3-pro"
+"brand": "Genki"
+"model": "ShadowCast 3 Pro"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.genkithings.com/products/shadowcast-3-pro"
+"summary": "Current compact HDMI capture dongle with 4K60 capture, 1440p120 and 1080p240 modes and a modular zero-latency loop output on the Pro."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C host link; model HTGSC3P-YLW per brand-store listing"
+  "hdmi_input": "HDMI input (console or camera); capture stated up to 4K60"
+  "passthrough": "Modular zero-latency HDMI passthrough on the Pro edition for a second screen"
+  "capture_summary": "4K60; 1440p120; 1080p240"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://www.genkithings.com/products/shadowcast-3-pro"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://www.amazon.com/GENKI-ShadowCast-Capture-Passthrough-USB-C/dp/B0GKM1CTJH"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://www.amazon.com/GENKI-ShadowCast-Capture-Passthrough-USB-C/dp/B0GKM1CTJH"
+      "evidence_type": "seller"
+  "onboard_encoding": "No onboard encoding documented"
+  "os_support": "Works with Switch 2, PS5 and Xbox sources; Genki Studio app for iPad and laptop; OBS, Streamlabs, Zoom and Discord compatible"
+  "uvc_uac": "Driverless; recognized as a camera feed"
+"sources":
+  - "url": "https://www.genkithings.com/products/shadowcast-3-pro"
+    "title": "ShadowCast 3 Pro, 4K60 Capture Card for Switch 2, PS5"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.amazon.com/GENKI-ShadowCast-Capture-Passthrough-USB-C/dp/B0GKM1CTJH"
+    "title": "GENKI ShadowCast 3 Pro brand-store listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor page sells a standard ShadowCast 3 alongside the 3 Pro; the brand-store listing says the integrated HDMI passthrough module is what sets the Pro apart, while capture rates are shared, so one record covers both variants."
+  - "Pixel formats and bit depth are not stated for any mode, so they stay null; HDR capture is not confirmed on the vendor page even though retailer copy mentions HDR10, so HDR stays null."
+  - "HDCP behaviour for the ShadowCast 3 generation is not stated in any opened source, so no HDCP claim is recorded."
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

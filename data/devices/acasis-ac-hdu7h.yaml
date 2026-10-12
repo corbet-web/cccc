@@ -1,0 +1,48 @@
+"id": "acasis-ac-hdu7h"
+"brand": "ACASIS"
+"model": "AC-HDU7H"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/pages/acasis-product-manuals"
+"summary": "Discontinued USB 3.0 HDMI capture box with 1080p60 UVC capture and 4K60 loop-out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C output; UVC and UAC stated"
+  "hdmi_input": "Single HDMI 2.0 input; any resolution within 4K stated"
+  "passthrough": "HDMI loop-out at 4K60 or 1080p60 stated; pass-through is not capture"
+  "capture_summary": "1080p60 over Type-C stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-HDU7H_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 7, Windows Server 2008 R2 and Windows 10; Linux kernel 2.6.38 and above; OS X 10.8 and above"
+  "audio": "3.5 mm stereo-mix audio output; 3.5 mm Line IN and Mic IN inputs"
+  "uvc_uac": "UVC and UAC stated"
+  "power": "1.0 W or less stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-HDU7H_User_Manual.pdf?v=1646214449"
+    "title": "ACASIS AC-HDU7H user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.acasis.com/pages/acasis-product-manuals"
+    "title": "ACASIS product manuals index"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No live acasis.com product page found; model confirmed by the vendor manuals index and manual cover."
+  - "Manual table gives 1920x1080 at 60 fps as the Type-C output resolution; capture pixel format not stated."
+  - "An OBS screenshot in the manual selects YUY2 on the host side; that host setting is not recorded as a device claim."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,37 @@
+"id": "osprey-530"
+"brand": "Osprey Video"
+"model": "530"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20141016201704/http://www.ospreyvideo.com/products/osprey-cards/osprey-530"
+"summary": "Discontinued PCI-X capture card with one switchable SDI, S-Video or composite input and versatile audio options."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "PCI-X 64-bit/66 MHz, PCI 32-bit/33 MHz compatible"
+  "sdi_input": "One switchable SDI input on BNC with 4 selectable embedded audio channel pairs"
+  "passthrough": "Composite and S-Video A/V outputs on the breakout cable; SDI loop behavior not established"
+  "capture_summary": "NTSC/PAL SD capture; numeric resolution and frame rate not stated for this model"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "DirectShow on Windows 7/8 and Server 2008 R2/2012; supported by LinuxTV.org"
+  "audio": "Unbalanced stereo, balanced stereo and AES/EBU inputs plus embedded SDI audio"
+  "dimensions": "Full-height, half-length; 16.7 cm x 11.12 cm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20141016201704/http://www.ospreyvideo.com/products/osprey-cards/osprey-530"
+    "title": "Osprey 530 product page, archived vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived page states NTSC/PAL video format without a numeric raster or rate, so no capture mode is recorded."
+  - "Category other reflects the legacy PCI-X host bus rather than PCIe."
+"research_status": "partial"
+"research_group": "professional_capture"

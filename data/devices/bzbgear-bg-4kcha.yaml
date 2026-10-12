@@ -6,6 +6,8 @@
 "origin": "US brand; TAA compliant advertised; manufacturing country not established"
 "summary": "Raw 4K30 USB capture with higher-rate HDMI loopout."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.1 Gen 1 Type-C, 5 Gbps"
   "hdmi_input": "HDMI 2.0, up to 4K60"
   "passthrough": "4K60"
@@ -41,8 +43,8 @@
   - "url": "https://bzbgear.com/product/usb-c-4k-video-capture-box-with-scaler-hdmi-2-0-loopout-audio-hdr10-to-sdr-conversion/"
     "title": "BZBGEAR BG-4KCHA"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Re-verified 2026-10-11: USB-C capture to 4K30/1080p120, RGB/YUY2/NV12; loopout to 4K60."
   - "url": "https://bzbgear.com/products/capture-cards-converters/capture-cards/?line=ProGear"
     "title": "BZBGEAR capture catalogue prices"
     "kind": "seller"

@@ -1,0 +1,31 @@
+"id": "avmatrix-sc1112-12g"
+"brand": "AVMATRIX"
+"model": "SC1112-12G"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sc1112-12g-12g-sdi-to-hdmi2-0-broadcast-converter/"
+"summary": "12G-SDI to HDMI2.0 broadcast converter stated up to 4K60 with SDI loop-out and equalization plus re-clocking."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; USB Type-C power"
+  "sdi_input": "12G-SDI input with loop-out; conversion to HDMI2.0 up to 4K60 stated"
+  "passthrough": "12G-SDI loop-out of the input stated"
+  "capture_summary": "No capture; one-way 12G-SDI to HDMI2.0 conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sc1112-12g-12g-sdi-to-hdmi2-0-broadcast-converter/"
+    "title": "AVMATRIX SC1112-12G 12G-SDI to HDMI2.0 converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states SDI equalization and re-clocking, LED indicators, and optional detachable bracket."
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

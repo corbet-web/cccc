@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-uda-e14"
+"brand": "BZBGEAR"
+"model": "BG-UDA-E14"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/1x4-hdmi-splitter-extender-over-category-cable/"
+"origin": "US brand; manufacturing country not established"
+"summary": "1x4 4K60 HDBaseT splitter and extender kit with 4 receivers, IR, RS-232 and audio extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Splitter TX plus 4 HDBaseT RX; Cat6 to 120 m at 4K60 and 150 m at 1080p60; PoE receivers"
+  "hdmi_input": "HDMI 2.0b input to 4K60 4:4:4 at 18 Gbps; HDR, HDR10+, HLG and Dolby Vision listed"
+  "passthrough": "Local HDMI loopout plus 4 remote HDBaseT outputs; 1-to-5 distribution"
+  "capture_summary": "No capture; 4K60 splitting and extension appliance"
+  "capture_modes": []
+  "audio": "Digital coax and analog phoenix audio extraction; LPCM 7.1, Dolby TrueHD and DTS-HD listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 and 1.x compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/1x4-hdmi-splitter-extender-over-category-cable/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/1x4-hdmi-splitter-extender-over-category-cable/"
+    "title": "BZBGEAR BG-UDA-E14"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "macrosilicon-ms2106"
+"brand": "MacroSilicon"
+"model": "MS2106 AV to USB capture chip"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=41"
+"origin": "China, Hefei"
+"summary": "Early analog AV to USB capture solution for vehicle rear-vision use; chip-level output rates not published."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB; exact controller class and version not stated on the surviving page"
+  "analog_input": "AV input in NTSC and PAL variants; MJPEG output mode stated"
+  "video_processing": "Picture-in-picture with simultaneous VGA and AV input"
+  "capture_summary": "NTSC/PAL AV input with MJPEG mode; no explicit output resolution or frame rate stated"
+  "onboard_encoding": "MJPEG mode stated; H.264/H.265 not documented"
+  "os_support": "Not established"
+"notes":
+  - "The dedicated MS2106 chip page (www.macrosilicon.com/info.asp?base_id=2&third_id=15) no longer serves chip content, so this record rests on the single vendor application page that names MS2106."
+  - "Do not confuse MS2106 with the separately listed MS2100E, MS2106E or MS2107 analog capture chips."
+"research_status": "partial"
+"sources":
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=41"
+    "title": "MacroSilicon MS2106 AV to USB vehicle solution page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2106"
+    "statement": "MS2106 AV to USB capture solution with NTSC/PAL input and MJPEG mode"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=41"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,53 @@
+"id": "avmatrix-pvs0615u"
+"brand": "AVMATRIX"
+"model": "PVS0615U"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/pvs0615u-portable-6ch-sdi-hdmi-multi-format-streaming-switcher/"
+"summary": "Portable 6-channel SDI/HDMI switcher with 15.6-inch display, USB-C UVC streaming output and 1080p60 H.264 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+  "host_interface": "USB Type-C output for uncompressed UVC/UAC live-streaming capture to a host computer"
+  "hdmi_input": "2 x HDMI inputs (up to UHD 4K60 per seller), plus 2 x DVI-I/VGA and 2 x USB inputs in mixed combinations"
+  "sdi_input": "4 x SDI inputs (1080p60 or lower per seller)"
+  "video_outputs": "2 x HDMI PGM plus 3 x SDI PGM/AUX outputs, 1 x HDMI multiview output; PGM/AUX format selectable up to 1080p60"
+  "recording": "SD card program recording up to 1080p60 H.264 (seller specs)"
+  "capture_summary": "USB-C UVC streaming output (rate unstated); SD card program recording up to 1080p60 H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Program recording to SD card."
+      "source_url": "https://www.bhphotovideo.com/c/product/1607546-REG/avmatrix_pvs0615u_15_6_portable_6_channel.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 program recording to SD card"
+  "os_support": "Windows 7 or later, macOS 10.8 or later, Linux 2.6 or later (seller specs)"
+  "audio": "TRS audio plus SDI, HDMI and USB embedded audio"
+  "uvc_uac": "Uncompressed capture for live streaming, UVC and UAC compliant"
+  "display": "15.6-inch FHD LCD multiview display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/pvs0615u-portable-6ch-sdi-hdmi-multi-format-streaming-switcher/"
+    "title": "AVMATRIX PVS0615U official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1607546-REG/avmatrix_pvs0615u_15_6_portable_6_channel.html"
+    "title": "B&H PVS0615U specifications (recording rate, formats, OS support)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-C UVC output is documented by the vendor but no capture rate is stated for it, so no USB capture mode is recorded."
+  - "Seller USB-C output format list (including 1080p) carries no frame rate, so it was not converted into a capture mode."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,70 @@
+"id": "aja-kona-1"
+"brand": "AJA Video Systems"
+"model": "KONA 1"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-1"
+"origin": "United States"
+"summary": "Single-channel 3G-SDI PCIe I/O card capturing 2K/HD/SD to 60p with VPID HDR signaling."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express 2.0 (2-lane per spec)"
+  "sdi_input": "3G-SDI (SMPTE 425) plus 1.5G-SDI (SMPTE 292M) and 270 Mbps SDI (SMPTE 259M-C) input"
+  "passthrough": "Matching SDI output; loop mode not established as capture"
+  "capture_summary": "2K/HD/SD SDI ingest to 60p"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; 2K to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/kona-1"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/kona-1"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.aja.com/products/kona-1"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "hdr_capture": "VPID signaling for SDR/HDR characteristics plus PQ, HLG and Dolby Vision support with metadata capture; application dependent with no per-mode pairing"
+  "audio": "16-channel 24-bit SDI embedded audio, 48 kHz"
+  "os_support": "macOS, Windows and Linux via AJA Desktop Software"
+"notes":
+  - "SDI-only card; no HDMI or analog video input is listed."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-1"
+    "title": "KONA 1 product page (formats, SDI input, HDR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-1/spec-sheet.pdf"
+    "title": "KONA 1 spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

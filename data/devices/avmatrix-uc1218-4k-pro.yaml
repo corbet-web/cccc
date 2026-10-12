@@ -2,16 +2,18 @@
 "brand": "AVMATRIX"
 "model": "UC1218-4K PRO"
 "category": "usb_capture"
-"origin": "China,Zhangzhou"
-"manufacturer_url": "https://www.avmatrix.com/"
-"summary": "Distributor claims4K60P010/MJPEG/YUY2/NV12/I420;RGB24 max1440p60"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/uc1218-4ks-pro-hdmi-to-usb3-0-4k30-capture-box/"
+"summary": "Distributor claims 4K60 P010/MJPEG/YUY2/NV12/I420; RGB24 max 1440p60"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 host output documented"
   "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "USB3.1 Gen2 Type-C10Gbit/s"
-  "hdmi_input": "HDMI2.0"
-  "passthrough": "4K60;1440p144;1080p240;HDR10/VRR"
-  "capture_summary": "Distributor claims4K60P010/MJPEG/YUY2/NV12/I420;RGB24 max1440p60"
+  "host_interface": "USB 3.1 Gen2 Type-C 10 Gbit/s"
+  "hdmi_input": "HDMI 2.0, up to 4K60"
+  "passthrough": "4K60; 1440p144; 1080p240; HDR10/VRR"
+  "capture_summary": "Distributor claims 4K60 P010/MJPEG/YUY2/NV12/I420; RGB24 max 1440p60"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -27,16 +29,36 @@
       "codec": "MJPEG"
       "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
       "evidence_type": "seller"
-  "hdr_capture": "P0104K60 listed; measured verification needed"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
+      "evidence_type": "seller"
+  "hdr_capture": "P010 4K60 listed; HDR10 stated as passthrough feature, capture HDR not established"
   "hdr_passthrough": "HDR10"
   "vrr": "Passthrough"
-  "os_support": "Windows7+/Linux/macOS10.8+"
+  "os_support": "Windows 7+/Linux/macOS 10.8+"
   "uvc_uac": "UVC/UAC"
   "audio": "Mic/line/headphone"
-  "dimensions": "104×75.5×19mm"
+  "dimensions": "104 x 75.5 x 19 mm; 274 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "B&H table says HDCP Support:No;scope not explained."
+  - "statement": "B&H table says HDCP Support: No; scope not explained."
     "scope": "unspecified"
     "source_url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview"
     "evidence_type": "seller"
@@ -58,14 +80,20 @@
   - "url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
     "title": "UC1218-4K PRO specifications"
     "kind": "seller"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
   - "url": "https://www.bhphotovideo.com/c/product/1910425-REG/avmatrix_uc1218_4k_pro_hdmi_to.html/overview"
     "kind": "seller"
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.avmatrix.com/products/uc1218-4ks-pro-hdmi-to-usb3-0-4k30-capture-box/"
+    "title": "UC1218-4KS/PRO HDMI2.0 to USB 4K capture box series vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor confirms up to 4K60 capture, RGB24/P010/YUY2/NV12/I420/MJPG formats, UVC driver-free, Windows/Linux/macOS."
 "notes":
-  - "Regional distributor specs;main AVMATRIX domains inaccessible;exact revision required."
-"research_status": "partial"
+  - "Regional distributor specs; main AVMATRIX domains inaccessible; exact revision required."
+  - "Re-verified 2026-10-11: vendor series page confirms the format list and 4K60 ceiling; per-format rate ceilings come from the distributor comparison table."
+"research_status": "documented"
 "research_group": "professional_capture"

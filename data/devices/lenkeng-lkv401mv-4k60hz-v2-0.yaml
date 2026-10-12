@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv401mv-4k60hz-v2-0"
+"brand": "Lenkeng"
+"model": "LKV401MV-4K60Hz-V2.0"
+"category": "hdmi_processor"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/292/type/types"
+"summary": "4-in-1-out 4K60 quad multiviewer switcher with quad, dual and full-screen modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone multiviewer on DC 12 V / 2 A with IR and button control"
+  "hdmi_input": "Four HDMI 2.0 inputs; ceiling 4096x2160 at 60 Hz"
+  "conversion": "Four inputs shown on one HDMI output in full-screen, dual or quad modes"
+  "audio": "Dolby Digital 5.1, DTS 5.1 and LPCM 2.0 output"
+  "power": "DC 12 V / 2 A; under 14 W"
+  "dimensions": "178.50 x 104.74 x 21.20 mm; 498 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 1.4 and HDCP 2.2 compatibility."
+    "scope": "processing"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/292/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/292/type/types"
+    "title": "LKV401MV-4K60Hz-V2.0 multiviewer product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A multiviewer scales and routes rather than capturing; it is recorded as a processor with no capture modes."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

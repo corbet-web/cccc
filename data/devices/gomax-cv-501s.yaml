@@ -1,0 +1,33 @@
+"id": "gomax-cv-501s"
+"brand": "GoMax"
+"model": "CV-501S"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/91"
+"origin": "Taiwan"
+"summary": "HDMI to DVI and audio scaler converter up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 1.2 input; 1080p60 conversion stated"
+  "conversion": "HDMI scaled to DVI-D video with S/PDIF or analog stereo audio; DVI 1.0 per bullets versus DVI 1.1 per spec table"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compliance per spec table but notes conversion from HDCP-protected signals is not supported."
+    "scope": "unspecified"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/91"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/91"
+    "title": "GoMax CV-501S HDMI to DVI scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Targets DVI PC monitors and S/PDIF receivers."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

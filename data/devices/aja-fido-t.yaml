@@ -1,0 +1,33 @@
+"id": "aja-fido-t"
+"brand": "AJA Video Systems"
+"model": "FiDO-T"
+"category": "extender"
+"manufacturer_url": "https://www.aja.com/products/fido-t"
+"origin": "United States"
+"summary": "Single-channel 3G-SDI to LC single-mode fiber transmitter with SDI loop output to 10 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; no host connection"
+  "sdi_input": "1x 3G-SDI BNC input (SMPTE-259/292/424) with reclocked SDI loop output"
+  "passthrough": "1x LC single-mode fiber output (SMPTE-297, 1310 nm) to 10 km; extension-only path, no capture"
+  "capture_summary": "No capture; 3G-SDI fiber extension, format-agnostic 150 Mbps to 3G"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+"notes":
+  - "ST, SC and multi-mode siblings (FiDO-T-ST, FiDO-T-SC, FiDO-T-MM) share the transmit design with different connectors and are not separate records."
+  - "Pairs with FiDO-R receivers, which are recorded separately."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/fido-t"
+    "title": "FiDO-T product page (SDI input, fiber output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/fido-t/spec-sheet.pdf"
+    "title": "FiDO-T spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

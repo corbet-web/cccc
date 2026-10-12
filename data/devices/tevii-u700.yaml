@@ -1,0 +1,108 @@
+"id": "tevii-u700"
+"brand": "Tevii"
+"model": "U700"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/u700.html"
+"summary": "All-in-one HDMI and analog recorder with 4K60 H.264 and H.265 recording and 4K60 UVC output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB-C 3.0 to PC with UVC support at 4K60"
+  "hdmi_input": "HDMI 2.0 input and output at 4K60"
+  "vga_input": "VGA input through the MMI cable"
+  "analog_input": "Composite and YPbPr component input through the MMI cable"
+  "passthrough": "HDMI 2.0 4K60 pass-through"
+  "capture_summary": "Standalone H.264 and H.265 recording at up to 4K60; UVC output to PC at 4K60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Standalone MP4 / TS files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 50 Mbps"
+      "source_url": "https://www.tevii.com/u700.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Standalone MP4 / TS files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 50 Mbps"
+      "source_url": "https://www.tevii.com/u700.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 / TS files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording"
+      "source_url": "https://www.tevii.com/u700.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone MP4 / TS files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording; progressive 1080p30 timing as listed"
+      "source_url": "https://www.tevii.com/u700.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Standalone MP4 / TS files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording"
+      "source_url": "https://www.tevii.com/u700.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC output to PC over USB 3.0; stream format not stated"
+      "source_url": "https://www.tevii.com/u700.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 hardware recording at up to 50 Mbps with 4K60 maximum"
+  "standalone_recording": "SD card, USB storage and hard disk (TF 512 GB, USB 1 TB, hard disk 4 TB or more)"
+  "os_support": "Windows, Linux and Mac through UVC"
+  "audio": "Line input and output, microphone input and MP3 recording from line input"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 pass-through compliance with HDCP 2.2; protected capture not established."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/u700.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/u700.html"
+    "title": "Tevii U700 4K60 All-in-One Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Unlike the E350 and U600 pages, the U700 page is self-consistent: the capture list, the 50 Mbps bitrate rows and the UVC statement all top out at 4K60."
+  - "Recording resolutions are stated globally, so the modes use the HDMI input while the device also takes VGA, composite and component inputs."
+  - "Interlaced 1080i60, 1080i50, 576i and 480i timings are listed as inputs without a stated recording mapping, so only the explicitly listed progressive timings are recorded as modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,28 @@
+"id": "gomax-cv-910s"
+"brand": "GoMax"
+"model": "CV-910S"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/654"
+"origin": "Taiwan"
+"summary": "VGA to component and CVBS scaler converter."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter"
+  "vga_input": "Analog VGA input at 640x480 or XGA 1024x768"
+  "conversion": "Analog VGA input at 640x480 or XGA 1024x768 converted to component (YPbPr) output at 480p/720p and CVBS in real time"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/654"
+    "title": "GoMax CV-910S VGA scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Analog-to-analog scaler for legacy TVs from PC sources."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

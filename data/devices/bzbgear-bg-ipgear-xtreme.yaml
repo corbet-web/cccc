@@ -1,0 +1,36 @@
+"id": "bzbgear-bg-ipgear-xtreme"
+"brand": "BZBGEAR"
+"model": "BG-IPGEAR-XTREME"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-ipgear-xtreme-4k-uhd-hdmi-over-ip-multicast-system-with-seamless-matrix-switching-multiview-kvm-usb-3-1-poe/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4K120 HDMI 2.1-over-IP multicast transceiver with multiview, video wall and KVM over Cat cable (overview states 182 m; tech specs 170 m at 4K120)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1 GbE endpoint over Cat5e/6/6a/7; overview states to 182 m while tech specs list 4K120 4:4:4 to 170 m and single-cable PoE installation to 100 m; PoE powered; managed 1GbE switch with IGMP snooping for multicast"
+  "hdmi_input": "HDMI 2.1 input to 4K120 4:4:4 with HDR10, HDR10+, Dolby Vision, VRR and ALLM"
+  "passthrough": "HDMI decoder output; seamless matrix switching, multiview PiP/PbP/PoP/quad-view and video wall"
+  "capture_summary": "No capture; 4K120 AV-over-IP extension and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Vendor-described uncompressed transport; sub-frame latency listed; transport is not a capture mode"
+  "os_support": "Standalone operation; central management"
+  "audio": "eARC/ARC with Dolby TrueHD, DTS-HD Master Audio and LPCM 7.1; USB KVM, IR and RS-232 extension"
+"notes":
+  - "Transport resolution is not a capture mode."
+  - "Each unit switches between transmitter and receiver roles and interoperates with other XTREME series models."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.3 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-ipgear-xtreme-4k-uhd-hdmi-over-ip-multicast-system-with-seamless-matrix-switching-multiview-kvm-usb-3-1-poe/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-ipgear-xtreme-4k-uhd-hdmi-over-ip-multicast-system-with-seamless-matrix-switching-multiview-kvm-usb-3-1-poe/"
+    "title": "BZBGEAR BG-IPGEAR-XTREME"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

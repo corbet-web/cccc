@@ -1,0 +1,39 @@
+"id": "blackmagic-teranex-av"
+"brand": "Blackmagic Design"
+"model": "Teranex AV"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranex"
+"summary": "1RU AV standards converter adding HDMI in/loop/out, analog audio, low latency, still store and freeze frame to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "conversion": "Real-time up, down, cross and standards conversion between SD, HD and Ultra HD over SDI, quad SDI and HDMI 2.0 up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels SDI and 8 channels HDMI audio plus XLR balanced analog or AES/EBU and RCA HiFi inputs"
+  "av_features": "Low latency processing from 2 frames on select conversions, still store, live freeze frame and internal reference generator output"
+  "fiber": "Optional SMPTE optical fiber SFP socket for SDI over fiber input and output"
+  "host_interface": "1RU converter; front panel LCD and pushbuttons; USB-C and Ethernet control via Teranex Setup"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "conversion"
+    "source_url": "https://www.blackmagicdesign.com/products/teranex/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranex/techspecs"
+    "title": "Teranex technical specifications (Teranex AV section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranex"
+    "title": "Teranex Standards Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI loop input passes the input through to projectors while conversion runs simultaneously."
+"research_status": "documented"
+"research_group": "professional_capture"

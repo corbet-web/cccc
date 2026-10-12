@@ -1,0 +1,32 @@
+"id": "aja-v2digital"
+"brand": "AJA Video Systems"
+"model": "V2Digital"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/v2digital"
+"origin": "United States"
+"summary": "Analog-to-SDI mini-converter taking component, composite or YC input to HD/SD-SDI output."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone Mini-Converter; DIP-switch plus USB Mini-Config setup"
+  "analog_input": "HD component YPbPr/RGB (SMPTE-274) plus SD component (Betacam/EBU-N10), composite and YC inputs"
+  "passthrough": "1x HD/SD-SDI output (SMPTE-259/292/296M); conversion-only path, no capture"
+  "capture_summary": "No capture; analog-to-SDI conversion"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+"notes":
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/v2digital"
+    "title": "V2Digital product page (analog inputs, SDI output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/v2digital/spec-sheet.pdf"
+    "title": "V2Digital spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

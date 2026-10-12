@@ -1,0 +1,57 @@
+"id": "tbs-2614"
+"brand": "TBS"
+"model": "2614"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2614-2-channels-4k-or-4-channels-1080p-hdmi-video-encoder.html"
+"summary": "Four-input HDMI streaming encoder; per-input H.265/H.264 encode to 4K30 or 1080p60 over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; dual Ethernet with web UI"
+  "hdmi_input": "4x HDMI inputs; timings to 3840x2160p30"
+  "capture_summary": "2 channels of 4K30 or 4 channels of 1080p60 H.265/H.264 IP encode"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "4K encodes at most 30 fps per page; two 4K channels"
+      "source_url": "https://www.tbsdtv.com/products/tbs2614-2-channels-4k-or-4-channels-1080p-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p and lower encode at 5 to 60 fps per page; four 1080p channels"
+      "source_url": "https://www.tbsdtv.com/products/tbs2614-2-channels-4k-or-4-channels-1080p-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 main and sub streams; 16 Kbps to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "H.265/H.264 TS streams over HTTP, HLS, RTSP, RTMP/RTMPS, RTP/UDP and SRT, ONVIF"
+  "os_support": "Standalone operation with web UI"
+  "audio": "HDMI embedded and 3.5 mm line-in audio; MP3 and G.711 encoding"
+  "dimensions": "100 x 250 x 35 mm; 0.8 kg; 12 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Input row states HDCP supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs2614-2-channels-4k-or-4-channels-1080p-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2614-2-channels-4k-or-4-channels-1080p-hdmi-video-encoder.html"
+    "title": "TBS2614 2-channel 4K or 4-channel 1080p HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Frame-rate pairings are stated explicitly per size class on the page."
+  - "Bit depth is not stated, so it stays null."
+"research_status": "documented"
+"research_group": "encoded_oem"

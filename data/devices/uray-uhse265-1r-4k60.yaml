@@ -1,0 +1,54 @@
+"id": "uray-uhse265-1r-4k60"
+"brand": "URayTech/URayCoder"
+"model": "UHSE265-1R-4K60"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-262.html"
+"summary": "Selectable 12G-SDI or 4K60 HDMI input to IP streaming encoder with TF/USB recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "hdmi_input": "4K60 HDMI input, switchable with SDI"
+  "sdi_input": "12G-SDI input, switchable with HDMI"
+  "passthrough": "No loop-out listed; page describes switching HDMI or SDI as the stream source"
+  "capture_summary": "4096x2160 at 60fps H.265/H.264 over IP from HDMI or SDI"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI or SDI source switchable; page maximum applies to the selected input"
+      "source_url": "https://www.szuray.com/h-pd-262.html"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HDMI or SDI source switchable; page maximum applies to the selected input"
+      "source_url": "https://www.szuray.com/h-pd-262.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264; dual switchable streams"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "standalone_recording": "Records streams to TF-card or USB flash drive in TS/MP4"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Page states 10-bit input/output; encoding bit depth is not separately stated, so bit depth is null."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-262.html"
+    "title": "URayTech UHSE265-1R-4K60 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

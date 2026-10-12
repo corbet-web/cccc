@@ -1,0 +1,61 @@
+"id": "umagicap-yk981"
+"brand": "UMAGICAP"
+"model": "YK981"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/yk981"
+"summary": "7-inch portable recorder with HDMI, VGA and analog inputs; records 1080p60 H.264 MP4, no HDCP support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB to PC; storage via USB and SD"
+  "hdmi_input": "HDMI input up to 4K30 (3840x2160); recording tops out at 1080p60"
+  "vga_input": "VGA input up to 1080p60"
+  "analog_input": "RCA composite 480i NTSC / 576i PAL, YPbPr component up to 1080p60; NTSC, PAL and PAL-60"
+  "passthrough": "Passthrough stated; rate not established; latency below 90 ms"
+  "capture_summary": "Maximum recording 1920x1080p60, MP4 H.264, up to 18 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor states overall maximum recording of 1080p60; no per-input recording rate stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4 up to 18 Mbps"
+  "encoded_host_output": "Not established"
+  "standalone_recording": "USB flash / SD card up to 512 GB, external hard drive up to 8 TB; 16:9 or 4:3"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "7-inch LCD with built-in speaker; line / mic in and line out"
+  "os_support": "unknown"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Passthrough below 90 ms"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes this device does not support HDCP protected content."
+    "scope": "unspecified"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.umagicap.com/js/umagicap.js"
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "VGA up to 1080p60 and YPbPr up to 1080p60 are stated as analog input timings, not per-input recording rates; the recording rate is a device-level statement, so the single mode carries no input."
+  - "Doubles as an analog-to-digital converter for legacy sources such as VHS, VCR and Hi8 camcorders."
+  - "Smart TV and TV antenna use as a video source is explicitly excluded by the vendor."
+"research_status": "documented"
+"research_group": "encoded_oem"

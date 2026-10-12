@@ -1,0 +1,34 @@
+"id": "gomax-mt-503a"
+"brand": "GoMax"
+"model": "MT-503A"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/976"
+"origin": "Taiwan"
+"summary": "HDMI and 3G/HD/SD-SDI bidirectional scaler converter with 3.5-inch monitor."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter and monitor with three-button OSD control"
+  "hdmi_input": "HDMI 1.3 input; converts toward SDI up to 1080p60"
+  "sdi_input": "3G/HD/SD-SDI input up to 1080p60 4:2:2; converts toward HDMI"
+  "conversion": "Bidirectional HDMI and SDI cross-conversion with scaling and OSD image adjustment"
+  "passthrough": "HDMI or SDI inputs extended through SDI loop-out stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Audio embedder and extractor"
+  "formats": "4:2:2 per specification table; headline bullets state 3G 1080p 4:4:4"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/976"
+    "title": "GoMax MT-503A cross converter with monitor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Doubles as an SDI cable-quality eye-diagram tool."
+  - "Cross-conversion monitor covering both directions in one box."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

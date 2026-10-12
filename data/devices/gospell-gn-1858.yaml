@@ -1,0 +1,130 @@
+"id": "gospell-gn-1858"
+"brand": "Gospell"
+"model": "GN-1858"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+"origin": "China"
+"summary": "Discontinued MPEG-2/AVC SD/HD headend encoder; HDMI/HD-SDI HD options or 2 to 8 CVBS/SD-SDI channels with IP output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Standalone 1RU appliance; MPEG TS-over-IP streaming plus web and SNMP management over Ethernet"
+  "hdmi_input": "4 HDMI 1.3 inputs (Type A) with S/PDIF audio; one interface per channel selectable against SDI"
+  "sdi_input": "HD-SDI (SMPTE 292M) and SD-SDI (SMPTE 259M) inputs with embedded audio; 2 to 8 SD-SDI channels on D variants"
+  "analog_input": "2 to 8 CVBS inputs (BNC) with unbalanced stereo pairs on A variants"
+  "capture_summary": "MPEG-2/AVC encode to 720p50/59.94, 1080i and SD 576i/480i; MPEG-2 SD 0.5 to 7 and HD 4 to 20 Mbps, AVC SD 0.25 to 7 and HD 2 to 20 Mbps"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 59.94
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HD input option; 50 fps also listed"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 59.94
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD-SDI input option; 50 fps also listed"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i input; 25 fps variant also listed"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input on the HD-SDI option; 25 fps variant also listed"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 576i input; A variant CVBS inputs"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 29.97
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 480i input; A variant CVBS inputs"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 576i input; D variant SD-SDI inputs"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 29.97
+      "format": "IP stream"
+      "codec": "MPEG-2/MPEG-4 AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 480i input; D variant SD-SDI inputs"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-2 (SD MP@ML, HD MP@HL) and MPEG-4 AVC (SD MP@L3, HD HP@L3); CBR/VBR"
+  "encoded_host_output": "MPEG TS-over-UDP/RTP (MPTS/SPTS) over 100/1000Base-T plus mirrored DVB-ASI outputs; multiplexing and re-multiplexing"
+  "audio": "MPEG-1 Layer II encoding with AAC-LC license option; embedded AC-3 passthrough"
+  "os_support": "Standalone operation; web browser and SNMP management"
+  "dimensions": "483 x 44.5 x 450 mm; about 6 kg"
+"notes":
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued."
+  - "The page overview reuses GN-1854 wording; the HDMI/HD-SDI HD options, A/D SD ordering variants and encoding tables tabulated on the page are recorded as stated."
+  - "No HDCP statement was found in the archived vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=170&FId=t3:85:3"
+    "title": "Archived Gospell GN-1858 Universal MPEG-2 and MPEG-4 AVC SD/HD Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Redirect-form archived URL; page content verified as the GN-1858 product page on 2026-10-11."
+  - "url": "https://web.archive.org/web/20191122101819/http://en.gospell.com/products.aspx?id=69&typeid=69&fid=t3:69:3"
+    "title": "2019-11-22 headend listing snapshot showing GN-1858 among Encoder and Transcoder products"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

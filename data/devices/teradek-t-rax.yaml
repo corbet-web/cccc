@@ -1,0 +1,27 @@
+"id": "teradek-t-rax"
+"brand": "Teradek"
+"model": "T-Rax blade system"
+"category": "ip_encoder"
+"origin": "United States"
+"summary": "Discontinued high-density rack blade system taking hot-swappable Cube-class encoder/decoder cards, stated to offer the same performance as the new Cube models (700 series to 1080p60)."
+"specs":
+  "host_interface": "Rack blade chassis; card-dependent Ethernet and modem connectivity"
+  "capture_summary": "Per-card encoding stated to match Cube performance (700-series 1080p60 HEVC/AVC class); per-card encode combinations and card connectors unconfirmed in opened sources"
+  "capture_modes": []
+  "onboard_encoding": "Card-dependent H.264 and HEVC/H.264 matching Cube-class performance per vendor announcement quoted by seller; per-card codec splits unconfirmed in opened sources"
+  "os_support": "Standalone rack operation with web UI"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.markertek.com/product/ter-slice-756/teradek-slice-756-hevc-video-encoder"
+    "title": "Slice 756 seller page quoting vendor NAB 2017 announcement (T-Rax cards match Cube performance)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No per-card encode combination is stated in opened sources, so capture_modes stays empty rather than copying Cube values."
+  - "Card-level video connectors and streaming protocols are unconfirmed in opened sources, so input_interfaces and streaming_protocols are omitted rather than inferred from the shared card platform."
+  - "The former firmware-tracker URL now redirects to a firmware changelog with no chassis, card, connector or encode specs, so it is not cited."
+  - "No HDCP statement was found in the opened sources."
+"research_status": "partial"
+"research_group": "encoded_oem"

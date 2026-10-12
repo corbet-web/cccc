@@ -1,0 +1,44 @@
+"id": "rgblink-ic4"
+"brand": "RGBlink"
+"model": "IC4 660-0004-02-0"
+"category": "ip_encoder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/ic4.html"
+"summary": "Distributed 4K60 KVM codec node with H.264/H.265 encode and decode over LAN or fiber."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone; LAN plus LC fiber with photoelectric backup; USB pass-through; RS232/RS485, IR and I/O; DC 12 V/2 A with 802.3af PoE"
+  "hdmi_input": "One HDMI 2.0 input to 3840x2160p60 with 3.5 mm stereo and embedded audio in"
+  "passthrough": "Two HDMI outputs (one in, one loop) to 3840x2160p60 with 3.5 mm stereo and embedded audio out"
+  "capture_summary": "H.264/H.265 encode and decode with input and output to 3840x2160p60; per-codec fps and bitrate not stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Spec states input and output to 3840x2160p60 with H.264/H.265 encode and decode listed separately; per-codec fps and bitrate pairings are not stated, so no frame rate is claimed."
+      "source_url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/ic4.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 encode and decode stated; bitrates not stated"
+  "encoded_host_output": "Codec with IP network integration; streaming protocols not stated by name"
+  "standalone_recording": "Recording is not stated for this model"
+  "audio": "3.5 mm stereo and HDMI embedded audio in and out; KVM over 1 USB 2.0 in and 4 USB 2.0 out"
+  "dimensions": "212 x 145 x 44 mm; 1.05 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/ic4.html"
+    "title": "IC4 KVM solution codec product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

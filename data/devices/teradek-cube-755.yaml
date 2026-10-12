@@ -1,0 +1,85 @@
+"id": "teradek-cube-755"
+"brand": "Teradek"
+"model": "Cube 755 10-0755"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/cube-755"
+"summary": "Discontinued camera-top HEVC/AVC encoder with HDMI and 3G-SDI inputs, streaming to 1080p60 at up to 30 Mbps with on-board SD card recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet, dual-band 2.4/5.8 GHz 802.11ac Wi-Fi and USB"
+  "hdmi_input": "HDMI input alongside 3G-SDI (dual-input design)"
+  "sdi_input": "3G-SDI input alongside HDMI (dual-input design)"
+  "capture_summary": "HEVC or H.264 High Profile stream up to 1080p60 at bitrates to 30 Mbps; point-to-point latency as low as 80 ms"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (High Profile)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://teradek.com/products/cube-755"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (High Profile)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://teradek.com/products/cube-755"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (High Profile)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://teradek.com/products/cube-755"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (High Profile)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://teradek.com/products/cube-755"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time HEVC or H.264 High Profile at bitrates to 30 Mbps"
+  "encoded_host_output": "Streams to online platforms and point-to-point to decoders over internet or local networks"
+  "standalone_recording": "On-board SD card recording"
+  "streaming_protocols": "MPEG-TS, RTSP, RTMP, HLS, TDS and SRT; NDI HX available under paid license"
+  "audio": "Audio detail not stated in opened vendor sources"
+  "os_support": "Standalone operation; iOS monitoring and Live:Air switcher app support"
+  "power": "Two-pin connector-type power input; 6 W class device"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/cube-755"
+    "title": "Cube 755 product page (discontinued)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://d1xl95ab8ijfds.cloudfront.net/Public/Cube600/Docs/Teradek_Cube_Reference_Guide_v5_0718.pdf"
+    "title": "Cube 600/700 reference guide (700-series encoder table: inputs, codecs, 30 Mbps, SD recording)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/products/cube-705-h-265-hevc-and-h-264avc-camera-top-encoder"
+    "title": "Cube 705 product page (Ethernet-only 700-series sibling, dual HDMI/3G-SDI input)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The Ethernet-only Cube 705 (SKU 10-0715) shares the same video specs and differs only in networking (no Wi-Fi); it is covered by this record rather than a separate file."
+  - "Bit depth and HDR are not stated for the 700 series, so both stay null; 10-bit or HDR must not be inferred."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

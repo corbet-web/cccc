@@ -1,0 +1,77 @@
+"id": "startech-4k30-hdmi-capture"
+"brand": "StarTech.com"
+"model": "4K30-HDMI-CAPTURE"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/4k30-hdmi-capture"
+"summary": "Bus-powered UVC HDMI capture dongle for USB-A/USB-C hosts; records 2160p30, 1440p60 or 1080p120 with third-party DirectShow/QuickTime software."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 (5 Gbps, Micro-B device port) with included USB-A and USB-C cables; Thunderbolt 3/4 hosts run at Gen 1 speed; not USB 2.0/1.1"
+  "hdmi_input": "HDMI input with 2-channel 16-bit PCM audio to 48 kHz"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "2160p30, 1440p60 or 1080p120 HDMI capture; UVC with software encoding"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC with third-party DirectShow/QuickTime software; H.264/H.265 software encoding"
+      "source_url": "https://media.startech.com/cms/pdfs/4k30-hdmi-capture_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC with third-party DirectShow/QuickTime software"
+      "source_url": "https://media.startech.com/cms/pdfs/4k30-hdmi-capture_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC with third-party DirectShow/QuickTime software"
+      "source_url": "https://media.startech.com/cms/pdfs/4k30-hdmi-capture_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder documented; H.264/H.265 software encoding (MPEG-4/MJPEG/YUY2 listed)"
+  "os_support": "Windows 7 and up, macOS 10.14 and up, Ubuntu 20.04 and up via UVC"
+  "uvc_uac": "UVC stated"
+  "audio": "2-channel 16-bit PCM HDMI audio at 32, 44.1 or 48 kHz"
+  "dimensions": "73.0 x 44.0 x 12.0 mm; 41 g; aluminum; 40 cm host cables"
+"chipset_claims":
+  - "statement": "Datasheet names ITE IT66021 and IT9323 chips."
+    "source_url": "https://media.startech.com/cms/pdfs/4k30-hdmi-capture_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states the device is HDCP 1.4 compliant and will not capture copy protected video such as Blu-rays or Mac video output."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/4k30-hdmi-capture_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/4k30-hdmi-capture"
+    "title": "StarTech.com 4K30-HDMI-CAPTURE USB 3.0 HDMI video capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/4k30-hdmi-capture_datasheet.pdf"
+    "title": "StarTech.com 4K30-HDMI-CAPTURE datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Codec list is not tied to individual timings, so format and codec are left null; HDR is not stated for any mode."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

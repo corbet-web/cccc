@@ -1,0 +1,56 @@
+"id": "epiphan-av-io-sdi"
+"brand": "Epiphan Video"
+"model": "AV.io SDI"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/avio-sdi/tech-specs"
+"summary": "Discontinued UVC grabber for SDI sources; 1080p60 output in YUV 4:2:2."
+"specs":
+  "host_interface": "USB 3.0, USB 2.0"
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "3G-SDI, HD-SDI and SD-SDI with embedded audio on 3G-SDI and HD-SDI; input up to 1920x1080"
+  "capture_summary": "1080p60 and 720p60 output in YUV 4:2:2"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.epiphan.com/products/avio-sdi/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.epiphan.com/products/avio-sdi/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "YUV 4:2:2 output to host over USB"
+  "os_support": "Windows 7, Windows 8.1, Windows 10; Mac OS X 10.10 and up; Linux distribution with kernel 3.5.0 or higher"
+  "uvc_uac": "UVC and UAC device"
+  "audio": "16-bit and 24-bit PCM input at 48 kHz on 3G-SDI and HD-SDI; audio capture not supported on SD-SDI; 16-bit 48 kHz stereo output"
+  "latency": "Near zero claimed; third-party applications may add delay"
+  "dimensions": "90 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/products/avio-sdi/tech-specs"
+    "title": "AV.io SDI tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Spec table lists each output resolution at 15 to 60 fps; recorded modes use the 60 fps end of that stated range."
+  - "Absent from the current vendor capture-card lineup, which lists only AV.io HD+ and AV.io SDI+."
+"research_status": "documented"
+"research_group": "professional_capture"

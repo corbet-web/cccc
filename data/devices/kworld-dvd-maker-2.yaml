@@ -1,0 +1,51 @@
+"id": "kworld-dvd-maker-2"
+"brand": "KWorld"
+"model": "DVD Maker 2"
+"category": "usb_capture"
+"origin": "Taiwan"
+"summary": "USB 2.0 analog capture device with one-button recording and MPEG-4, MPEG-2 and MPEG-1 editing."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "analog_input": "Composite and S-Video inputs with automatic NTSC and PAL detection"
+  "passthrough": "No video output (capture-only device)"
+  "capture_summary": "NTSC 720x480 at 30 fps; PAL 720x576 at 25 fps; MPEG-4, MPEG-2 and MPEG-1 edit formats"
+  "onboard_encoding": "Hardware one-button recording with PowerDirector capture mode; edit formats MPEG-4, MPEG-2 and MPEG-1"
+  "os_support": "Mac supported per the quoted vendor text; Windows versions not stated in the quoted text"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC input; vendor text lists MPEG-4, MPEG-2 and MPEG-1 as edit formats"
+      "source_url": "https://www.videohelp.com/capturecards/kworld-dvd-maker-2/840"
+      "evidence_type": "forum"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MPEG"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL input; vendor text lists MPEG-4, MPEG-2 and MPEG-1 as edit formats"
+      "source_url": "https://www.videohelp.com/capturecards/kworld-dvd-maker-2/840"
+      "evidence_type": "forum"
+"notes":
+  - "KWorld's own site is offline; the VideoHelp capture-card entry quotes the manufacturer description verbatim and is labelled as a forum source for that reason."
+"sources":
+  - "url": "https://www.videohelp.com/capturecards/kworld-dvd-maker-2/840"
+    "title": "VideoHelp KWorld DVD Maker 2 entry quoting the manufacturer description"
+    "kind": "forum"
+    "checked_at": "2026-10-11"
+    "notes": "Community database page quoting the vendor text for resolutions, inputs and formats."
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "partial"
+"research_group": "root-oem-frontends"

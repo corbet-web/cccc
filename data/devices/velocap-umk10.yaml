@@ -1,0 +1,76 @@
+"id": "velocap-umk10"
+"brand": "Velocap"
+"model": "UMK10"
+"category": "pcie_capture"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "PCIe x2 card capturing up to 4K60, 1440p144 or 1080p240 over UVC on Windows and Linux."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI Express x2 card with standard and low-profile brackets; UVC plug and play"
+  "hdmi_input": "HDMI 2.0 input up to 3840x2160p60; HDCP 1.4/2.2 support stated"
+  "passthrough": "No loop output documented"
+  "capture_summary": "4K60, 1440p144 and 1080p240 host capture; RGB24, NV12 and YUV2 transfer formats listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/umk10-karta-przechwytujaca-pcie-hdmi-4k-60hz/"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/umk10-karta-przechwytujaca-pcie-hdmi-4k-60hz/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/umk10-karta-przechwytujaca-pcie-hdmi-4k-60hz/"
+      "evidence_type": "seller"
+  "onboard_encoding": "Uncompressed-style transfer up to 140 Mbps; onboard H.264/H.265 not documented"
+  "encoded_host_output": "RGB24, NV12 and YUV2 listed without per-resolution mapping"
+  "os_support": "Windows 7/8.1/10 and Linux Ubuntu 14.04+; OBS Studio, XSplit and DirectShow named"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "44.1/48 kHz PCM capture with live commentary mixing"
+  "uvc_uac": "UVC stated"
+  "dimensions": "89 x 60 mm card; 150 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP 1.4/2.2 support; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/umk10-karta-przechwytujaca-pcie-hdmi-4k-60hz/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/umk10-karta-przechwytujaca-pcie-hdmi-4k-60hz/"
+    "title": "C4i Velocap UMK10"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Product title carries Velocap; seller brand field lists HDR."
+"notes":
+  - "Transfer formats are listed at device level only, so no format is tied to a single mode here."
+  - "Instant Gameview low-latency preview is a seller marketing claim, not a measured value."
+"research_status": "documented"
+"research_group": "encoded_oem"

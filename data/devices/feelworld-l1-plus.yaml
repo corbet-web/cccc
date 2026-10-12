@@ -1,0 +1,58 @@
+"id": "feelworld-l1-plus"
+"brand": "FEELWORLD"
+"model": "L1 PLUS"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-l1-plus-multi-camera-video-mixer-switcher-touch-screen-ptz-control-usb3.0-fast-streaming"
+"summary": "Four-input 4K60 HDMI switcher with touch screen, PTZ control and USB 3.0 H.265 streaming output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-A 3.0 for live streaming"
+  "hdmi_input": "4 x HDMI 2.0 inputs; SMPTE to 2160p60 (720p, 1080i, 1080p, 2160p) plus VESA to 4096x2160 at 60"
+  "passthrough": "1 x HDMI 1.3 output; SMPTE 720p50/60, 1080p24/25/30/50/60 plus VESA rows; output supports to 1080p60"
+  "capture_summary": "USB 3.0 streaming at 1024x768p60, 1280x720p50/60, 1280x1024p60, 1360x768p60 and 1920x1080p24/25/30/50/60; spec table names ITU-T H.265 streaming format"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB row lists 1920x1080 at 24, 25, 30, 50 and 60; spec table names ITU-T H.265 streaming format; program feed mixes the four HDMI inputs."
+      "source_url": "https://www.feelworld.cn/feelworld-l1-plus-multi-camera-video-mixer-switcher-touch-screen-ptz-control-usb3.0-fast-streaming"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB row lists 1280x720 at 50 and 60; spec table names ITU-T H.265 streaming format."
+      "source_url": "https://www.feelworld.cn/feelworld-l1-plus-multi-camera-video-mixer-switcher-touch-screen-ptz-control-usb3.0-fast-streaming"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ITU-T H.265 (ISO/IEC 23008-2) streaming format in the spec table"
+  "audio": "3.5 mm headphone port with passive microphone input plus audio output; LINE IN for mixers; multi-channel mixed output"
+  "other_features": "2-inch touch screen; joystick PTZ control of up to 8 cameras; chroma key, logo overlay, PIP with 8 layouts; 8 saved views"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 2.2 alongside the HDMI 2.0 video format."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.feelworld.cn/feelworld-l1-plus-multi-camera-video-mixer-switcher-touch-screen-ptz-control-usb3.0-fast-streaming"
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-l1-plus-multi-camera-video-mixer-switcher-touch-screen-ptz-control-usb3.0-fast-streaming"
+    "title": "FEELWORLD L1 PLUS official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The HDCP 2.2 row describes the HDMI input port; it does not state whether protected content is captured, so no capture blocking is inferred."
+  - "USB audio format and capture bit depth are unstated."
+"research_status": "documented"
+"research_group": "professional_capture"

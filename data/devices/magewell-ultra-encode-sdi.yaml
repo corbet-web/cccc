@@ -1,0 +1,42 @@
+"id": "magewell-ultra-encode-sdi"
+"brand": "Magewell"
+"model": "Ultra Encode SDI"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-encode-sdi"
+"summary": "Standalone SDI streaming encoder; H.264 and H.265 main stream to 2048x1080p60 over RTMP, SRT, NDI HX2 and related protocols."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Ethernet, Wi-Fi and optional USB modem; standalone, browser-based control"
+  "sdi_input": "2x SD/HD/3G BNC (1 input, 1 loop-through); input to 2048x1080p60"
+  "passthrough": "SDI loop through via dedicated loop-through port"
+  "capture_summary": "Main stream to 2048x1080p60 plus sub stream; H.264/H.265 to 16 Mbps; NDI HX2"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.magewell.com/tech-specs/ultra-encode-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 dual-stream encoding; main stream to 16 Mbps"
+  "encoded_host_output": "H.264/H.265 over RTMP, RTMPS, SRT, RTSP, HLS, UDP/RTP and TVU ISSP; NDI HX2"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "audio": "16-channel SDI embedded input at 24-bit 192 kHz; 2-channel AAC encoding; 3.5 mm line in and line out"
+  "dimensions": "106.6 x 106.2 x 25 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-encode-sdi"
+    "title": "Ultra Encode SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No recording capability is stated on the vendor page; recording is documented only for the Plus model."
+"research_status": "documented"
+"research_group": "professional_capture"

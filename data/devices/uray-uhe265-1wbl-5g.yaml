@@ -1,0 +1,42 @@
+"id": "uray-uhe265-1wbl-5g"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-1WBL-5G"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-228.html"
+"summary": "Discontinued portable 5G HDMI H.265 and H.264 to IP encoder with battery and display, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "5G cellular"
+  "hdmi_input": "HDMI input per title"
+  "passthrough": "No loop-out established in captured text"
+  "capture_summary": "1080p60 H.265/H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20230610111748/https://www.szuray.com/h-pd-228.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams over 5G"
+  "power": "Battery powered with OLED display per title"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Spec capture is thin without a full table; 5G and battery detail comes from the title."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20230610111748/https://www.szuray.com/h-pd-228.html"
+    "title": "URayTech UHE265-1WBL-5G product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

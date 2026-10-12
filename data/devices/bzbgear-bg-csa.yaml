@@ -1,0 +1,42 @@
+"id": "bzbgear-bg-csa"
+"brand": "BZBGEAR"
+"model": "BG-CSA"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-csa-usb-3-1-gen-1-3g-sdi-capture-device-with-scaler-and-audio/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Bus-powered USB 3G/HD/SD-SDI capture dongle with scaler; 1080p60 capture with reclocked loopout."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.1 Gen 1; bus powered"
+  "sdi_input": "3G/HD/SD-SDI to 1080p60"
+  "passthrough": "Reclocked SDI loopout mirroring the input"
+  "capture_summary": "1080p60 YUY2 over USB 3.1; MJPEG path also listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "USB 3.1 Gen 1 host"
+      "source_url": "https://bzbgear.com/product/bg-csa-usb-3-1-gen-1-3g-sdi-capture-device-with-scaler-and-audio/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG listed for USB 2.0/3.1 Gen 1 without a separately stated rate"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8/10, Mac OS X 10.9 and up, Linux"
+  "audio": "SDI embedded and 3.5 mm analog stereo input, switchable"
+"notes":
+  - "MJPEG is listed as a recording format but the page does not tie it to a resolution or frame rate, so only the YUY2 mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-csa-usb-3-1-gen-1-3g-sdi-capture-device-with-scaler-and-audio/"
+    "title": "BZBGEAR BG-CSA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

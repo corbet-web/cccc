@@ -1,0 +1,54 @@
+"id": "magewell-pro-convert-hdmi-4k-plus"
+"brand": "Magewell"
+"model": "Pro Convert HDMI 4K Plus"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-4k-plus"
+"summary": "Standalone 4K60 HDMI to NDI High Bandwidth encoder with loop through; 4K60 4:2:2 NDI output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone, browser-based control"
+  "hdmi_input": "HDMI 1.4/2.0 and DVI-D; input and loop through 4096x2160p60 4:4:4 8-bit"
+  "passthrough": "HDMI loop through of the 4K input signal"
+  "capture_summary": "NDI High Bandwidth at 4096x2160p60 and 3840x2160p60 4:2:2 8-bit, or 1080p240; 8-channel embedded audio"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-4k-plus"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "Stated as an encoding maximum; the typical-output list tops 1080p at 120 fps."
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-4k-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth real-time encoding, NDI 6.3"
+  "encoded_host_output": "NDI High Bandwidth over Ethernet; control via WebUI, Control Hub and HTTP APIs"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "edid_controls": "Custom EDID on the input port"
+  "audio": "HDMI embedded 8-channel input and NDI-embedded output"
+  "dimensions": "117.5 x 66.7 x 23.4 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-4k-plus"
+    "title": "Pro Convert HDMI 4K Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 640100000 from the vendor encoder list."
+"research_status": "documented"
+"research_group": "professional_capture"

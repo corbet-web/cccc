@@ -1,0 +1,35 @@
+"id": "lenkeng-imms-im02-kvm"
+"brand": "Lenkeng"
+"model": "iMMS-IM02-KVM"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/327/type/types"
+"summary": "4K60 HDMI KVM matrix over IP with TX and RX nodes switched through a gigabit switch and multi-screen splicing to 5x5."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX nodes on DC 5 V / 2 A or PoE, switched through a gigabit switch with RS-232 and I/O control"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4K60, 1440p60 and 1080p60"
+  "conversion": "One-to-one and many-to-many extension over CAT5/5e/6 to 120 m on CAT6 over ipcolor STREAM; multi-screen splicing to 5x5; matrix scales to 256 inputs and 256 outputs with app control; HDMI loop-out on TX; KVM control"
+  "latency": "Vendor latency ranges 70 to 130 ms at 1080p and 130 to 200 ms at 4K60"
+  "audio": "LPCM 2.0 output"
+  "power": "TX and RX on DC 5 V / 2 A or PoE; TX 5.5 W or less, RX 3.5 W or less"
+  "dimensions": "191.0 (L) x 96.0 (W) x 25.0 (H) mm; TX 523 g, RX 514 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 1.4 and HDCP 2.2 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/327/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/327/type/types"
+    "title": "iMMS-IM02-KVM matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This system both switches and extends; it is recorded as an extender because the over-IP extension leg is in scope. KVM control rides on it; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

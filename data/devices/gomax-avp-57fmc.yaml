@@ -1,0 +1,34 @@
+"id": "gomax-avp-57fmc"
+"brand": "GoMax"
+"model": "AVP-57FMC"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1028"
+"origin": "Taiwan"
+"summary": "HDMI 2.0 over IP multicast system with fiber reach to 400 m at 4K60 and video wall."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transceiver system over 10 Gigabit Ethernet fiber"
+  "hdmi_input": "HDMI 2.0 input; up to 4K60 4:4:4 with Max 4K60 4:4:4 8-bit and 4:2:0 10-bit stated"
+  "extension": "4K60 4:4:4 over fiber to 300 m on OM3 and 400 m on OM4 with HDR 4K HDR10 at 24 Hz 4:2:0 10-bit stated; video wall support"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "IP transport codec not named"
+  "control": "RS-232 pass-through; broadcast management software"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1028"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1028"
+    "title": "GoMax AVP-57FMC HDMI over IP multicast system product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Fiber-reach system without a stated copper distance."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

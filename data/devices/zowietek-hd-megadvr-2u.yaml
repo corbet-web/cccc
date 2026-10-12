@@ -1,0 +1,90 @@
+"id": "zowietek-hd-megadvr-2u"
+"brand": "Zowietek"
+"model": "HD MegaDVR 2U 30371-020"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20191208175418/https://www.zowietek.com/product/hd-megadvr-2u/"
+"summary": "Discontinued desktop 1080p60 H.264 recorder with universal HDMI, SDI, DVI, VGA and analog inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "10/100 Ethernet for RTSP/RTMP streaming"
+  "hdmi_input": "HDMI input; DVI-D preview output; VGA via DVI/VGA adapter; YPbPr component input"
+  "sdi_input": "HD/3G SDI input with SDI loop out"
+  "analog_input": "CVBS and S-Video inputs"
+  "passthrough": "SDI loop out and local DVI preview output"
+  "capture_summary": "1080p60 and 1080p30 H.264/MPEG4 local files from HDMI or SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone AVI recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175418/https://www.zowietek.com/product/hd-megadvr-2u/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone AVI recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175418/https://www.zowietek.com/product/hd-megadvr-2u/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone AVI recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175418/https://www.zowietek.com/product/hd-megadvr-2u/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone AVI recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175418/https://www.zowietek.com/product/hd-megadvr-2u/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 HP and MPEG-4 SP; three quality levels"
+  "encoded_host_output": "RTSP and RTMP streaming over Ethernet"
+  "standalone_recording": "Internal removable SATA HDD plus USB flash, USB HDD and SD card"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Onboard and external microphones; AAC stereo"
+  "os_support": "Preview on LCD and DVI monitor; LANC remote and foot pedal control"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "298 x 146 x 73 mm metal case; 2.26 kg without HDD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191208175418/https://www.zowietek.com/product/hd-megadvr-2u/"
+    "title": "Archived Zowietek HD MegaDVR 2U page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; lists 1080p25/30/50/60 recording, universal inputs, P/N 30371-020/021/022/025."
+"notes":
+  - "Discontinued desktop sibling of the first-generation MediDVR with near-identical specs. DVI, VGA and analog inputs are stated but their recording frame rates are not, so modes are recorded for HDMI and SDI only. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

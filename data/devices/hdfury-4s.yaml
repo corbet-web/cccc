@@ -1,0 +1,43 @@
+"id": "hdfury-4s"
+"brand": "HDFury"
+"model": "HDFURY IV S (HDfury4S)"
+"category": "converter"
+"manufacturer_url": "http://old.hdfury.com/shop1/allproducts/videoprocessors/hdfury-ivs-basic-kit/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Discontinued HDMI scaler and converter with simultaneous digital and analog RGB/component outputs; sold in Basic and Advanced kits."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 HDMI v1.4 input, DVI 1.0 compatible, 12-bit deep color native"
+  "passthrough": "Digital HDMI/DVI-D output alongside analog"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "VGA female 10-bit analog, RGB or YPbPr selectable; all HD/SDTV 1080p down to 480i including 1080p72 RGB-only and 1080p24; 11-bit 225 MHz DAC"
+  "scaling": "Embedded scaler upscales and downscales to the display native resolution up to 1080p96 with aspect-ratio modes; dedicated 1080i firmware"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "Two internal EEPROMs with CEA-861 blocks, dip-switch selectable; all-formats or 1080i-only defaults, both reprogrammable"
+  "audio_extraction": "HDMI audio passthrough with 7.1 TrueHD and DTS-MA; SPDIF 5.1 plus 2-channel stereo"
+"notes":
+  - "The live vendor page is gone; this record uses the vendor's archived Basic Kit page from 2024."
+  - "The Advanced Kit bundles the same converter with a Gamma-X box, a Dr HDMI and cables; no separate record was created for the kits."
+"research_status": "documented"
+"sources":
+  - "url": "https://web.archive.org/web/20240422165006/http://old.hdfury.com/shop1/allproducts/videoprocessors/hdfury-ivs-basic-kit/"
+    "title": "Archived HDFURY IV S Basic Kit page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20190825045241/http://old.hdfury.com/shop1/allproducts/videoprocessors/hdfury-ivs-advanced-kit/"
+    "title": "Archived HDFURY IV S Advanced Kit page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Integrated HDCP decipher engine with pre-programmed key stated."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20240422165006/http://old.hdfury.com/shop1/allproducts/videoprocessors/hdfury-ivs-basic-kit/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

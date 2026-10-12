@@ -1,0 +1,34 @@
+"id": "aja-fido-r-12g"
+"brand": "AJA Video Systems"
+"model": "FiDO-R-12G"
+"category": "extender"
+"manufacturer_url": "https://www.aja.com/products/fido-r-12g"
+"origin": "United States"
+"summary": "Single-channel LC single-mode fiber to 12G-SDI receiver with mirrored dual outputs from 10 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; no host connection"
+  "sdi_input": "SDI essence arriving on 1x LC single-mode fiber input (SMPTE-297, 1260-1620 nm); dual matching 12G-SDI BNC outputs with auto reclocking"
+  "passthrough": "Mirrored 12G-SDI outputs from the fiber feed; extension-only path, no capture"
+  "capture_summary": "No capture; fiber-to-12G-SDI extension, format-agnostic 270 Mbps to 12G"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+"notes":
+  - "The fiber input carries SDI essence, so the input is listed as SDI with the fiber transport described here."
+  - "ST sibling (FiDO-R-12G-ST) shares the receive design and is not a separate record."
+  - "Pairs with FiDO-T-12G transmitters, which are recorded separately."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/fido-r-12g"
+    "title": "FiDO-R-12G product page (fiber input, 12G-SDI outputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/fido-r-12g/spec-sheet.pdf"
+    "title": "FiDO-R-12G spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

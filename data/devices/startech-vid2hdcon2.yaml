@@ -1,0 +1,34 @@
+"id": "startech-vid2hdcon2"
+"brand": "StarTech.com"
+"model": "VID2HDCON2"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vid2hdcon2"
+"summary": "Composite/S-Video plus RCA audio to HDMI upscaler box; NTSC/PAL input with 720p60 output and selector switch."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter; AC adapter included"
+  "passthrough": "Single HDMI output combining video with RCA stereo audio"
+  "capture_summary": "No capture; composite/S-Video to HDMI upscaling conversion at 1280x720/60 Hz"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; hardware upscaler, no software"
+  "os_support": "Standalone operation; NTSC 3.58 and PAL 4.43 input"
+  "audio": "RCA stereo inputs embedded into the HDMI output"
+  "dimensions": "15.4 x 7.5 x 2.3 cm; 258 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vid2hdcon2"
+    "title": "StarTech.com VID2HDCON2 S-Video/composite to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vid2hdcon2_datasheet.pdf"
+    "title": "StarTech.com VID2HDCON2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Pure-hardware upscaler with input selector switch and status LEDs; no software installation."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

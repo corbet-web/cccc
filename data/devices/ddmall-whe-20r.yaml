@@ -1,0 +1,33 @@
+"id": "ddmall-whe-20r"
+"brand": "DDMALL"
+"model": "WHE-20R"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/whe-20r-4k-wireless-hdmi-receiver"
+"summary": "4K wireless HDMI receiver only; 4K60 H.265 decoding display endpoint for WHE-20 distribution systems."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone RX unit; pairs with WHE-20T; direct Wi-Fi connection or router relay; USB-powered"
+  "hdmi_input": "HDMI 2.0; transmitter input 2160p30, 1080p/1080i at 60/50/30/24 Hz and 720p at 60/50/30/24 Hz; 4K HEVC decoding with receiver HDMI output to 2160p60/30 and 1080p60 only, 2K downscale stated"
+  "capture_summary": "No capture; receiver-only endpoint for 4K wireless HDMI extension"
+  "capture_modes": []
+  "onboard_encoding": "4K HEVC decoding of the paired transmitter stream"
+  "os_support": "Standalone operation; iOS app control"
+  "audio": "HDMI or 3.5 mm analog audio on the receiver"
+  "dimensions": "75 x 32 x 15 mm; 25 g"
+  "power": "USB-powered; 2.6 W consumption stated"
+  "latency": "Vendor claims 80 ms transmission latency"
+  "extension_range": "To 40 m in direct connection mode in 2160p; router relay for wider Wi-Fi coverage"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/whe-20r-4k-wireless-hdmi-receiver"
+    "title": "DDMALL WHE-20R wireless receiver specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only unit; pairs with the WHE-20T transmitter for many-to-many, many-to-1 and 1-to-many layouts."
+"research_status": "documented"
+"research_group": "encoded_oem"

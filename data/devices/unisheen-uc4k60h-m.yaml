@@ -1,0 +1,51 @@
+"id": "unisheen-uc4k60h-m"
+"brand": "Unisheen"
+"model": "UC4K60H-M"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc4k60h-m--professional-m2-4k60-uhd-hdmi-capture-card-with-zero-latency-loop-out"
+"summary": "Single-channel 4K60 HDMI 2.0 M.2 2280 capture card with loopout and YUV2 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "M.2 2280 Type M; PCIe 2.0 x4"
+  "hdmi_input": "HDMI 2.0 up to 20 Gb/s with loopout; 2160p60/30/24, 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "2160p60 and 1080p50/60 capture; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc4k60h-m--professional-m2-4k60-uhd-hdmi-capture-card-with-zero-latency-loop-out"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc4k60h-m--professional-m2-4k60-uhd-hdmi-capture-card-with-zero-latency-loop-out"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loopout"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "HDMI embedded"
+  "dimensions": "80x22x12 mm; M.2 2280 Type M"
+"notes":
+  - "M.2 form factor of the single-channel 4K60 HDMI capture design; its own page states the timings above."
+"sources":
+  - "url": "https://www.unisheen.cn/uc4k60h-m--professional-m2-4k60-uhd-hdmi-capture-card-with-zero-latency-loop-out"
+    "title": "UC4K60H-M official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

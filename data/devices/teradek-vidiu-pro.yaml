@@ -1,0 +1,53 @@
+"id": "teradek-vidiu-pro"
+"brand": "Teradek"
+"model": "VidiU Pro"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+"summary": "Discontinued HDMI streaming recorder with Sharelink bonding: H.264 encoding to 1080p30 at up to 5 Mbps with SD/USB recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Ethernet, dual-band MIMO Wi-Fi and USB modem support with Sharelink bonding"
+  "hdmi_input": "HDMI 1.4a full-size input"
+  "capture_summary": "H.264 Baseline/Main stream to 1080p30 at 250 Kbps to 5 Mbps; Full HD preset 5.2 Mbps at 1920x1080"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main only, 250 Kbps to 5 Mbps; HEVC not offered"
+  "encoded_host_output": "RTMP and Live:Air streaming with Sharelink multi-destination and bonding (subscription)"
+  "standalone_recording": "SD card or USB drive; recordings keep the configured resolution and bitrate"
+  "streaming_protocols": "RTMP and Live:Air"
+  "audio": "AAC-LC and MPEG Layer 2; embedded input plus analog line/mic in and headphone output"
+  "os_support": "Standalone operation with VidiU app"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+    "title": "VidiU and VidiU Pro reference guide (spec table, recording, Sharelink)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The same manual covers the base VidiU, which shares the video specs but lacks Sharelink bonding and SD/USB recording; it is recorded separately."
+  - "No HDCP statement was found in the opened vendor manual."
+"research_status": "documented"
+"research_group": "encoded_oem"

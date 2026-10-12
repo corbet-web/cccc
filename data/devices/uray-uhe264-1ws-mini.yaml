@@ -1,0 +1,46 @@
+"id": "uray-uhe264-1ws-mini"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-1WS-Mini"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-132.html"
+"summary": "Discontinued mini wireless single-HDMI H.264 to IP encoder, 1080p60 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wi-Fi or LAN"
+  "hdmi_input": "HDMI with HDCP support"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.264/MJPEG output over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20211130100622/https://www.szuray.com/h-pd-132.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, MJPEG"
+  "encoded_host_output": "H.264 IP streams over Wi-Fi or LAN"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "1080i input is allowed without equating it to 1080p60 capture."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDMI HDCP support with HD Blu-ray wording; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20211130100622/https://www.szuray.com/h-pd-132.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20211130100622/https://www.szuray.com/h-pd-132.html"
+    "title": "URayTech UHE264-1WS-Mini product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

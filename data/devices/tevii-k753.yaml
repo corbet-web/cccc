@@ -1,0 +1,52 @@
+"id": "tevii-k753"
+"brand": "Tevii"
+"model": "K753"
+"category": "usb_capture"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/k753.html"
+"summary": "HDMI UVC dongle with 4K30 NV12 and YUY2 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Micro-B; UVC and UAC plug and play"
+  "hdmi_input": "HDMI 1.4 input at 4K30; listed inputs include 1080p60 and lower timings"
+  "capture_summary": "Capture up to 4K30 in NV12 and YUY2"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/k753.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/k753.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw UVC output; H.264/H.265 not documented"
+  "encoded_host_output": "NV12 and YUY2 over USB"
+  "os_support": "Windows 7 SP1, 8, 8.1 and 10 or later; Mac OS and Linux; OBS and XSplit support"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "44.1 and 48 kHz PCM sampling"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/k753.html"
+    "title": "Tevii K753 UVC Dongle Live-Streamer"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only the 4K30 capture combination is stated explicitly, so lower input timings are not recorded as capture modes."
+  - "The page also advertises LAN video broadcast sharing without technical detail."
+"research_status": "documented"
+"research_group": "encoded_oem"

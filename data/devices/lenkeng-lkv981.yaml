@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv981"
+"brand": "Lenkeng"
+"model": "LKV981"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/235/type/types"
+"summary": "4K60 HDMI optical extender kit to 40 km over LC single-mode fiber using ipcolor STREAM."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 2 A"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4K60, 1440p60 and 1080p60"
+  "conversion": "Extension to 40 km over single-mode fiber with 80 to 140 ms latency; one-to-one or switch cascading; HDMI loop-out; IR passback; RS-232 passthrough; 3.5 mm audio output"
+  "audio": "LPCM 2.0 over HDMI and PCM stereo over 3.5 mm"
+  "power": "DC 5 V / 2 A; TX and RX 7.5 W or less each"
+  "dimensions": "106.0 (L) x 103.0 (W) x 20.6 (H) mm; TX 290 g, RX 286 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 1.4 and HDCP 2.2 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/235/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/235/type/types"
+    "title": "LKV981 4K60 optical extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

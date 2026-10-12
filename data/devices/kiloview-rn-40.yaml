@@ -1,0 +1,47 @@
+"id": "kiloview-rn-40"
+"brand": "Kiloview"
+"model": "RN-40"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/rack/rn-40/"
+"summary": "Rack NDI card for RU01/RU03: 4Kp60 HDMI encoding to NDI High Bandwidth with loop through, decode back to HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; card powered by RU01/RU03 chassis; web UI"
+  "hdmi_input": "1x 4Kp60 HDMI input; 1x HDMI output for decoding or loop out for encoding"
+  "passthrough": "HDMI loop through for local monitoring"
+  "capture_summary": "4Kp60 HDMI to NDI High Bandwidth"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NDI High Bandwidth encode path; page states 4Kp60 HDMI encoding to NDI HB"
+      "source_url": "https://www.kiloview.com/en/products/rack/rn-40/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ SHQ0/SHQ2 (NDI High Bandwidth)"
+  "encoded_host_output": "NDI High Bandwidth"
+  "streaming_protocols": "NDI HB"
+  "decode_output": "Decodes NDI High Bandwidth back to HDMI; encode and decode switch modes"
+  "audio": "HDMI embedding and de-embedding; 2-channel encode/decode with mapping up to 16 channels"
+  "os_support": "Web UI; chassis-level management"
+  "chassis": "Kiloview RU01 or RU03 rackmount chassis"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/rack/rn-40/"
+    "title": "Kiloview RN-40 4K HDMI NDI Encoding/Decoding Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4Kp60 HDMI encoding to NDI HB with loop, decode back to HDMI, RU01/RU03 chassis."
+"notes":
+  - "The page carries a joint RN-3/RN-40 spec table; only the RN-40 HDMI statements are used here, the RN-3 SDI side is recorded separately."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

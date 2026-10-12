@@ -1,0 +1,27 @@
+"id": "uray-usd265-2"
+"brand": "URayTech/URayCoder"
+"model": "USD265-2"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-174.html"
+"summary": "IP decoder with dual identical SDI outputs, 1080p60, up to 9-picture layouts."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "2 x mirrored SDI outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes up to 9 IP streams to dual SDI outputs, 1080p60"
+  "capture_modes": []
+  "decode_outputs": "2 x identical SD/HD/3G-SDI; 1, 4 and 9-picture layouts"
+  "onboard_decoding": "H.265, H.264; up to 1080p60 decode"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-174.html"
+    "title": "URayTech USD265-2 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

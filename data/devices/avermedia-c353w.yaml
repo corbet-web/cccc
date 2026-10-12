@@ -1,0 +1,56 @@
+"id": "avermedia-c353w"
+"brand": "AVerMedia"
+"model": "C353W"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/C353W"
+"summary": "Mini-PCIe HDMI/VGA/DVI frame grabber with hardware H.264 encoding; input up to 1080p60, capture up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "dvi"
+  "host_interface": "PCI Express Minicard (Mini PCIe)"
+  "hdmi_input": "HDMI plus VGA (D-Sub) and DVI via HDMI adapter (optional)"
+  "passthrough": "None documented"
+  "capture_summary": "1920x1080 at 30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; VGA and DVI per-path capture rates not broken out"
+      "source_url": "https://professional.avermedia.com/product-detail/C353W"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input, raw video output; VGA and DVI per-path capture rates not broken out"
+      "source_url": "https://professional.avermedia.com/product-detail/C353W"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.264 encoder; H.264 transport stream plus raw YV12 output"
+  "audio": "Not established; vendor lists a sound card as a system requirement"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux (32/64-bit)"
+  "dimensions": "50.95 x 30 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/C353W"
+    "title": "C353W 1080p30 HDMI H.264 Mini PCIe frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Maximum input is 1080p60 but maximum capture is 1080p30, so no 1080p60 capture mode is recorded."
+  - "Vendor overview states 1.5 W while the spec table states 1.98 W; power stays out of specs until resolved."
+  - "Extended-temperature design rated minus 40 to plus 85 degrees Celsius."
+"research_status": "documented"
+"research_group": "professional_capture"

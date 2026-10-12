@@ -1,0 +1,30 @@
+"id": "avmatrix-sc1221-12g"
+"brand": "AVMATRIX"
+"model": "SC1221-12G"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sc1221-12g-hdmi2-0-to-12g-sdi-converter/"
+"summary": "HDMI2.0 to 12G-SDI broadcast converter stated up to 4K60 with HDMI loop-out and USB Type-C power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; USB Type-C power"
+  "hdmi_input": "4K HDMI input with HDMI loop-out; conversion and split to 12G-SDI up to 4K60 stated"
+  "passthrough": "4K HDMI loop-out of the input stated"
+  "capture_summary": "No capture; one-way HDMI to 12G-SDI conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sc1221-12g-hdmi2-0-to-12g-sdi-converter/"
+    "title": "AVMATRIX SC1221-12G HDMI2.0 to 12G-SDI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables and SDI output count not established from page text."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

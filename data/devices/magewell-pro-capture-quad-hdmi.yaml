@@ -1,0 +1,51 @@
+"id": "magewell-pro-capture-quad-hdmi"
+"brand": "Magewell"
+"model": "Pro Capture Quad HDMI 11100"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-quad-hdmi"
+"summary": "Four-channel HD PCIe capture from four HDMI inputs; raw formats to 1080p per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 x4"
+  "hdmi_input": "4x HDMI type A (HDMI 1.4a, DVI 1.0 signals); 225 MHz receiver; input resolutions up to 2048x2160 per channel"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture resolutions up to 2048x2160 per channel; up to 144 fps with about 80 fps maximum at 1920x1080; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "Per channel, within stated limits: resolution up to 2048x2160; about 80 fps maximum at 1080p."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-quad-hdmi"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows, Linux and macOS"
+  "edid_controls": "Custom EDID"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-quad-hdmi"
+    "title": "Pro Capture Quad HDMI 11100 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11100 from the vendor Pro Capture comparison list."
+"research_status": "documented"
+"research_group": "professional_capture"

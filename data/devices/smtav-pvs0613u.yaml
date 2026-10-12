@@ -1,0 +1,32 @@
+"id": "smtav-pvs0613u"
+"brand": "SMTAV"
+"model": "PVS0613U"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/portable-6-channel-multi-format-streaming-video-switcher"
+"summary": "Portable 6-channel SDI/HDMI streaming switcher with 13.3-inch monitor and USB-C capture output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB-C output for capturing and streaming"
+  "hdmi_input": "2 x HDMI inputs"
+  "sdi_input": "4 x SDI inputs"
+  "video_outputs": "2 x SDI plus 1 x HDMI PGM outputs, 1 x SDI AUX output, 1 x SDI plus 1 x HDMI multiview outputs"
+  "capture_summary": "USB-C capture and streaming output; capture rate unstated"
+  "capture_modes": []
+  "audio": "3.5 mm stereo and RCA audio plus SDI and HDMI embedded audio mixing"
+  "other_features": "13.3-inch LCD monitor in portable metal case; T-bar, Auto and Cut with MIX, FADE and WIPE effects; PIP with adjustable size and position; GPIO tally; FTB"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/portable-6-channel-multi-format-streaming-video-switcher"
+    "title": "SMTAV PVS0613U 13.3-inch portable switcher official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture rate is stated for the USB-C output, so no capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

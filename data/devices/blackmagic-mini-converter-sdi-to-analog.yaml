@@ -1,0 +1,31 @@
+"id": "blackmagic-mini-converter-sdi-to-analog"
+"brand": "Blackmagic Design"
+"model": "Mini Converter SDI to Analog"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "SD/HD-SDI to analog converter with component, S-Video and NTSC/PAL composite outputs and HD to SD down conversion."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "SD or HD-SDI input to analog component, S-Video or NTSC/PAL composite with HD to SD down converter and SDI loop output"
+  "max_format": "1080p30 SDI input"
+  "audio": "Audio de-embedded to 2 channels balanced analog and 2 channels AES/EBU"
+  "host_interface": "Standalone converter; USB for configuration and updates; mini switches"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (SDI to Analog section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists SDI inputs to 1080p30 with 1080p50 and above reserved to the 6G-SDI 4K model."
+"research_status": "documented"
+"research_group": "professional_capture"

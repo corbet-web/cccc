@@ -1,0 +1,36 @@
+"id": "acasis-sw-2201pro"
+"brand": "ACASIS"
+"model": "SW-2201Pro"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-4k-60hz-bidirectional-hdmi-2-0-switch-splitter-2-in-1-out"
+"summary": "Bidirectional HDMI 2.1 switch and splitter with 8K60, HDR and HDCP 2.2 stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Two HDMI inputs in switch mode; one HDMI input in splitter mode; HDMI 2.1 cable stated"
+  "passthrough": "8K60 stated with backward compatibility to 4K120, 4K60, 4K30 and 1080p60; total cable length over 2 m not recommended for 8K"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "hdr_passthrough": "HDR stated"
+  "audio": "Uncompressed 7.1, 5.1 and 2 channel audio including Dolby Atmos and DTS pass-through stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor page states HDCP 2.2 support for the switcher and splitter."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.acasis.com/products/acasis-4k-60hz-bidirectional-hdmi-2-0-switch-splitter-2-in-1-out"
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-4k-60hz-bidirectional-hdmi-2-0-switch-splitter-2-in-1-out"
+    "title": "Acasis 4k 60hz Bidirectional HDMI 2.1 KVM Switch/Splitter 2 in 1 Out"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Shared product page sells two variants; this record covers the SW-2201Pro 8K 60Hz HDMI 2.1 Switch variant only."
+  - "Only one display shows at a time in splitter mode per the vendor page."
+  - "3D support also stated on the vendor page."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

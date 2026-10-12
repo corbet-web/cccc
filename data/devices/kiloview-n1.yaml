@@ -1,0 +1,47 @@
+"id": "kiloview-n1"
+"brand": "Kiloview"
+"model": "N1"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20210725200821/https://www.kiloview.com/en/ndi/ndi-wifi/"
+"summary": "Legacy wireless NDI|HX encoder: SDI input, up to 1080p60 H.264 over Wi-Fi/Ethernet, SD/TF and NAS recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Enhanced Wi-Fi plus Ethernet via USB expansion, 4G LTE dongle support; battery powered appliance with app/web management"
+  "sdi_input": "1x SDI input (N1 variant; N2 is the HDMI sibling); resolutions up to 1080p60"
+  "capture_summary": "1080p60 NDI|HX (H.264) over IP from SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI HX"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; archived page states up to 1080p60 with H.264/AVC encoding to NDI-HX"
+      "source_url": "https://web.archive.org/web/20210725200821/https://www.kiloview.com/en/ndi/ndi-wifi/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC and Motion-JPEG; bitrate 64 kbps to 40 Mbps"
+  "encoded_host_output": "NDI|HX plus RTSP, RTMP, SRT, HLS, TS over UDP; dual-stream main plus sub output"
+  "streaming_protocols": "NDI-HX, RTSP, RTMP/RTMPS, RTP, SRT, HLS, TS over UDP, Onvif 1.1/2.0"
+  "standalone_recording": "Micro SD/TF local recording and NAS network storage"
+  "audio": "AAC/G.711 audio encoding; audio intercom supported"
+  "os_support": "App and web management"
+  "power": "Built-in battery over 3 hours streaming; V-mount charging"
+  "latency": "About 150 ms end-to-end over Ethernet with NDI claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20210725200821/https://www.kiloview.com/en/ndi/ndi-wifi/"
+    "title": "Kiloview N1/N2 Wireless NDI|HX Encoder (archived 2021-07-25)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: N1 SDI, N2 HDMI; up to 1080p60, H264/AVC, NDI-HX plus others, SD/TF and NAS recording."
+"notes":
+  - "Legacy product; 1080i timings appear in the input list but no interlaced encode behavior is stated, so no interlaced mode is recorded."
+  - "No HDCP statement was found in the opened archived source; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

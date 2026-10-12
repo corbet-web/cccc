@@ -1,0 +1,116 @@
+"id": "tevii-x700"
+"brand": "Tevii"
+"model": "X700"
+"category": "usb_capture"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/x700.html"
+"summary": "HDMI UVC box with 4K60 MJPEG, 4K30 NV12 and I420, 1440p60 and 1080p120 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Type-C; UVC and UAC plug and play"
+  "hdmi_input": "HDMI input with loop output; input and loop resolutions up to 2160p60"
+  "passthrough": "Loop up to 2160p60 HDR, 1440p120 and 1080p240; VRR 2160p 48-60 Hz and 1080p 48-120 Hz"
+  "capture_summary": "2160p60 MJPEG and 2160p30 NV12 and I420; 1440p60 NV12, I420 and MJPEG and 1440p50 YUY2; 1080p120 NV12 and 1080p60 raw; 720p60 raw"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tevii.com/x700.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG output where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; otherwise raw MJPEG, YUY2, NV12, I420 and RGB24 UVC output"
+  "os_support": "Windows 10 and 11 x64; macOS 11 and 12; OBS and XSplit support"
+  "uvc_uac": "UVC and UAC stated"
+  "hdr_capture": "HDR capture not established; HDR stated for pass-through only"
+  "hdr_passthrough": "2160p60 HDR pass-through stated"
+  "vrr": "VRR pass-through stated; VRR capture not established"
+  "audio": "48 kHz PCM sampling; line input and microphone input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/x700.html"
+    "title": "Tevii X700 UVC Capture HDR and VRR and SDR"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only one format is recorded per resolution tier even where the page lists several equivalents (for example 1440p60 also in I420 and MJPEG, 1080p60 also in I420, RGB24 and MJPEG)."
+  - "The 2560x1080p60 row and the 1.47 in status panel are stated without being recorded as modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

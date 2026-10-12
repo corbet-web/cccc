@@ -1,0 +1,44 @@
+"id": "uray-uhe265-8x-1u"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-8X-1U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-154.html"
+"summary": "1U rack 8-channel HDMI to IP encoder, 1080p60 per input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "8 x HDMI, HDCP supported without version stated"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.265/H.264 over IP per input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.szuray.com/h-pd-154.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264; dual streams per input"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Header and spec-table dimensions differ (483x300x44.5 against 490x300x45 mm); neither is recorded."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support without a version; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.szuray.com/h-pd-154.html"
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-154.html"
+    "title": "URayTech UHE265-8X-1U product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,79 @@
+"id": "roland-v-1-4k"
+"brand": "Roland"
+"model": "V-1-4K"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/v-1-4k/"
+"origin": "Japan"
+"summary": "Compact five-HDMI 4K switcher with USB-C program output up to 2160p60 in YUY2 or Motion JPEG."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C for streaming output and remote control (USB 2.0/3.2 Gen 1); USB-A host for flash drive"
+  "hdmi_input": "5 x HDMI 2.0 type A with scalers; HDCP 1.4 and 2.2 supported; up to 2160p60 input"
+  "capture_summary": "2160p60 and 1080p60 USB program output in YUY2 or Motion JPEG; HDR behavior of the USB output is not stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 2160/60p uncompressed; HDR behavior of the USB output is not stated."
+      "source_url": "https://proav.roland.com/global/products/v-1-4k/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 2160/60p compressed; HDR behavior of the USB output is not stated."
+      "source_url": "https://proav.roland.com/global/products/v-1-4k/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p uncompressed; HDR behavior of the USB output is not stated."
+      "source_url": "https://proav.roland.com/global/products/v-1-4k/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p compressed; HDR behavior of the USB output is not stated."
+      "source_url": "https://proav.roland.com/global/products/v-1-4k/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed or Motion JPEG USB output; no hardware streaming engine or disk recording on this model"
+  "os_support": "Remote control from PC and iPad; USB output works with webcam-compatible streaming software"
+  "audio": "14-channel mixer; XLR inputs plus embedded HDMI stereo; USB stereo audio"
+"notes":
+  - "The vendor USB list also names lower frame-rate variants from 59.94p to 25p; only the 60p rows are recorded as modes."
+  - "The comparison chart confirms USB-C streaming up to 2160/60p and no direct LAN streaming or SD recording on this model."
+"sources":
+  - "url": "https://proav.roland.com/global/products/v-1-4k/specifications/"
+    "title": "Roland V-1-4K specifications (HDMI inputs, USB stream formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/v-series_video_switcher_comparison/"
+    "title": "Roland V-series switcher comparison (USB streaming column)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP 1.4 and 2.2 support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/v-1-4k/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

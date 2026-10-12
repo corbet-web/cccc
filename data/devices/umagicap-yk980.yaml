@@ -1,0 +1,86 @@
+"id": "umagicap-yk980"
+"brand": "UMAGICAP"
+"model": "YK980"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/yk980"
+"summary": "3-inch portable recorder with HDMI, VGA, YPbPr and composite inputs; records 1080p60 H.264 MP4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB to PC (UVC preview); storage via USB and SD"
+  "hdmi_input": "HDMI input supporting up to 4K30 input timing; recording tops out at 1080p60"
+  "vga_input": "VGA input"
+  "analog_input": "YPbPr component and composite AV inputs"
+  "passthrough": "HDMI pass-through up to 1080p60"
+  "capture_summary": "Maximum recording 1920x1080p60, H.264 MP4; also 720p60, 1024x768p60 and 1280x800p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Device-level record resolution; no per-input recording rate stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Device-level record resolution; no per-input recording rate stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Device-level record resolution; no per-input recording rate stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 800
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Device-level record resolution; no per-input recording rate stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4"
+  "encoded_host_output": "Not established"
+  "standalone_recording": "USB flash up to 1 TB, TF card up to 1 TB, HDD up to 8 TB"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Line in / line out / mic via 3.5 mm ports"
+  "os_support": "Not established; UVC preview with OBS / VLC stated"
+  "uvc_uac": "UVC stated; encoded UVC format unspecified"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "Record resolutions are device-level vendor statements covering 1920x1080, 1280x720, 1024x768 and 1280x800 at 60p, so the modes carry no input."
+  - "Feature text also mentions SDI, DVI, S-VIDEO and MMI input timings, conflicting with the connector list (HDMI, VGA, YPBPR, AV); only connector-listed inputs are recorded in input_interfaces."
+  - "Supports external battery; adapter output 12 V / 1 A."
+"research_status": "documented"
+"research_group": "encoded_oem"

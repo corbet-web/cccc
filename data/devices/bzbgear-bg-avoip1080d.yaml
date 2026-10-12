@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-avoip1080d"
+"brand": "BZBGEAR"
+"model": "BG-AVOIP1080D"
+"category": "ip_decoder"
+"manufacturer_url": "https://bzbgear.com/product/bg-avoip1080e-bg-avoip1080e-1080p-ip-streaming-encoder-decoder/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Discontinued 1080p H.264 IP streaming decoder with matrix, recording preview and audio de-embedding."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "100 Mbps Ethernet; PoE powered; PC control software"
+  "hdmi_input": "Not applicable; decoder outputs on HDMI with scaling to 720p or 1080p"
+  "passthrough": "Not applicable; decoding appliance"
+  "capture_summary": "Decodes H.264 network streams to 1080p HDMI"
+  "capture_modes": []
+  "onboard_encoding": "Decoding only; H.264 input"
+  "encoded_host_output": "Decoded baseband output on HDMI to 1080p; live preview in control software"
+  "os_support": "Standalone device; PC control software with Wake on LAN"
+  "audio": "Audio breakout and switching"
+"notes":
+  - "Decoders record no capture modes; decode ceilings are described in specs."
+  - "The surviving vendor page is a thin discontinued stub shared with the matching BG-AVOIP1080E encoder."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-avoip1080e-bg-avoip1080e-1080p-ip-streaming-encoder-decoder/"
+    "title": "BZBGEAR BG-AVOIP1080D (discontinued stub on encoder URL)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-oem-frontends"

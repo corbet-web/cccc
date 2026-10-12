@@ -1,0 +1,44 @@
+"id": "orivision-uch701"
+"brand": "Orivision"
+"model": "UCH701"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/products/usb3.0-4k-30-hdmi-video-capture-card"
+"origin": "China, Nantong"
+"summary": "HDMI to USB3.0 capture dongle; takes 4K30 input and captures 1080p60 over UVC with an HDMI output port."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB3.0; UVC video and UAC audio; driver-free"
+  "hdmi_input": "HDMI input up to 3840x2160 at 30 Hz; AWG26 cable to 15 m"
+  "passthrough": "1x HDMI output stated in the parameter table alongside the input; its listed YUV/JPEG formats belong to that HDMI port"
+  "capture_summary": "1080p60 USB capture from up to 4K30 HDMI input; USB pixel format not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output up to 1080p60 from up to 4K30 HDMI input; USB pixel format not stated"
+      "source_url": "https://www.orivisiontech.com/products/usb3.0-4k-30-hdmi-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output; capture format not stated"
+  "os_support": "Windows, Linux and macOS"
+  "dimensions": "52 x 25 x 14 mm; 15.6 g; bus-powered"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/usb3.0-4k-30-hdmi-video-capture-card"
+    "title": "USB3.0 4K@30 HDMI Video Capture Card (UCH701)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page header shows ZY-UCH701 while the parameter table shows UCH701; 4K30 HDMI input with 1080p60 USB output and UVC/UAC conformance."
+"notes":
+  - "The YUV/JPEG formats are listed under the HDMI output port, not the USB capture path, so the USB mode carries no format."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

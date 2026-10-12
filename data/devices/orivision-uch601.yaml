@@ -1,0 +1,44 @@
+"id": "orivision-uch601"
+"brand": "Orivision"
+"model": "UCH601"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/products/uch601-4k60-usb20-hdmi-video-capture-card"
+"origin": "China, Nantong"
+"summary": "Dongle HDMI to USB2.0 capture card; takes 4K60 input and captures 1080p30 over UVC without external power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB2.0; UVC video and UAC audio; driver-free"
+  "hdmi_input": "HDMI input up to 4K at 60 Hz; AWG26 cable to 15 m at 1080p and below"
+  "passthrough": "No loop-out on this model"
+  "capture_summary": "1080p30 capture from up to 4K60 HDMI input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output up to 1080p30 from up to 4K60 HDMI input"
+      "source_url": "https://www.orivisiontech.com/products/uch601-4k60-usb20-hdmi-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed host output; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output; capture format not stated"
+  "os_support": "Windows, Android and macOS"
+  "dimensions": "64 x 28 x 13 mm; 21.4 g; bus-powered"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/uch601-4k60-usb20-hdmi-video-capture-card"
+    "title": "4K@60 USB2.0 HDMI Video Capture Card (UCH601)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K60 HDMI input with 1080p30 USB output, UVC/UAC, shared UCH601/602/603 table."
+"notes":
+  - "The capture pixel format is not stated, so format and bit depth stay null; 8/10/12-bit deep color refers to input support."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

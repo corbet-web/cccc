@@ -1,0 +1,40 @@
+"id": "zowietek-av-to-hdmi-converter"
+"brand": "Zowietek"
+"model": "AV to HDMI Converter 34011-001"
+"category": "converter"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://zowietek.com/product/4k-hdmi-video-recorder/"
+"summary": "Analog CVBS to HDMI adapter bundled with the ZowieREC recorder."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "analog_input": "RCA composite/CVBS analog input for VHS, VCR, camcorder and console sources"
+  "hdmi_output": "HDMI output feeding the ZowieREC recorder, which files it as 1080p"
+  "converter": "Analog to HDMI conversion only; no capture, encoding or recording of its own"
+  "capture_summary": "Converter only; no capture modes"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; conversion only"
+  "encoded_host_output": "No encoded output"
+  "standalone_recording": "No recording; ZowieREC records the converted signal"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Audio path not detailed"
+  "os_support": "No configuration documented"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://zowietek.com/product/4k-hdmi-video-recorder/"
+    "title": "ZowieREC page with AV to HDMI adapter order info"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists the adapter as P/N 34011-001 bundled with SKU 30621-204; no standalone spec page found."
+"notes":
+  - "Partial record: no standalone product page or technical specs exist; everything comes from the ZowieREC page. The page states CVBS is recorded into 1080p MP4/MOV/TS video via the AV to HDMI converter; the converter's own output resolutions and power requirements are not stated."
+"research_status": "partial"
+"research_group": "encoded_oem"

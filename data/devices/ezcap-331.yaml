@@ -1,0 +1,74 @@
+"id": "ezcap-331"
+"brand": "ezcap"
+"model": "331 Cam Link 4K"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap331"
+"summary": "Single-HDMI 4K30 USB capture stick without MJPEG output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; UVC stated"
+  "hdmi_input": "HDMI 1.4"
+  "passthrough": "No passthrough documented"
+  "capture_summary": "4K30 NV12; 1440p60 NV12; 1080p120 NV12; 1080p30 XRGB"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap331"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap331"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap331"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "XRGB"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap331"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No MJPEG or H.264/H.265 output listed"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 10 x64; macOS 10.15 and above"
+  "dimensions": "87 x 32 x 13 mm"
+  "audio": "HDMI audio stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap331"
+    "title": "ezcap331 Cam Link 4K official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A 331P variant with RGB24 recording up to 1080p60 is mentioned but not covered as a separate record."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

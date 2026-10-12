@@ -1,0 +1,47 @@
+"id": "magewell-pro-capture-mini-sdi"
+"brand": "Magewell"
+"model": "Pro Capture Mini SDI 11130"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-mini-sdi"
+"summary": "Single-channel SD/HD/3G-SDI mini-PCIe capture card with loop through; input to 2048x1080."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe Gen2 x1"
+  "sdi_input": "SD/HD/3G SDI on MMCX; input to 2048x1080"
+  "passthrough": "SDI loop through on MMCX (BNC adapter cables included)"
+  "capture_summary": "Capture resolutions up to 2048x2160; frame rates up to 144 fps with about 80 fps maximum at 1920x1080; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Page gives only ceilings: capture up to 2048x2160, up to 144 fps (about 80 fps maximum at 1920x1080); SDI input to 2048x1080."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-mini-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "os_support": "Windows, Linux and macOS"
+  "audio": "Up to 8 mono channels at 48 kHz from SDI embedded audio"
+  "dimensions": "30 x 51 mm; mini-PCIe card"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-mini-sdi"
+    "title": "Pro Capture Mini SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/pro-capture/list"
+    "title": "Pro Capture list page with part numbers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11130 from the vendor Pro Capture list page."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,36 @@
+"id": "accsoon-cineview-2-sdi"
+"brand": "Accsoon"
+"model": "CineView 2 SDI"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineview-2-sdi/"
+"summary": "Dual-band SDI/HDMI wireless TX/RX set; 1080p60 link to 1500 ft with HDMI 4K input support and receiver UVC out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX set; NP-F battery, 7.4-16.8 V DC or 5 V USB-C powered; receiver adds UVC output; cross-compatible with CineView SE, HE and Quad"
+  "hdmi_input": "TX HDMI input up to 4096x2160 60p and 3840x2160 60p, 1080p60, 1080i and 720p; HDMI loop out mirrors the video input; RX HDMI output 1080p/1080i/720p"
+  "sdi_input": "TX 3G SDI input 1080p60 Level A/B, 1080i and 720p; RX 3G SDI output 1080p/1080i/720p"
+  "passthrough": "Wireless link carries up to 1080p60; dual-band 2.4/5 GHz, 1500 ft line of sight, under 50 ms latency, up to 4 receivers or apps"
+  "capture_summary": "No capture; wireless extension up to 1080p60 with 4K-capable HDMI input and loop-through"
+  "capture_modes": []
+  "onboard_encoding": "Dual-band wireless transmission; receiver UVC live-streaming output whose resolution is not stated"
+  "audio": "44.1/48 kHz 16/20/24-bit embedded audio transported with video"
+  "os_support": "Standalone operation with Accsoon apps on iOS and Android; full-colour LCD on each unit"
+  "latency": "Under 50 ms, camera latency not included"
+  "dimensions": "60 x 27.5 x 106.5 mm per unit, antennas excluded; 210 g per unit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineview-2-sdi/"
+    "title": "CineView 2 SDI product page with transmitter/receiver specification tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 4K HDMI input is accepted and looped through but the wireless link itself is described as 1080p60; no 4K wireless mode is claimed."
+  - "No UVC capture mode is recorded because the vendor states no resolution, frame rate or format for the receiver USB output."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

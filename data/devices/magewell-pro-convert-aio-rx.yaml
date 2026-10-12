@@ -1,0 +1,37 @@
+"id": "magewell-pro-convert-aio-rx"
+"brand": "Magewell"
+"model": "Pro Convert AIO RX"
+"category": "ip_decoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://web.archive.org/web/20210420222444/http://magewell.com/products/pro-convert-aio-rx"
+"summary": "Standalone NDI decoder with HDMI and 3G-SDI outputs to 1080p60; live vendor pages are gone."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Gigabit Ethernet with PoE; USB 2.0 Type B"
+  "hdmi_output": "HDMI 1.4 output; FHD to 1080p50/59.94/60; output follows the NDI source resolution automatically"
+  "sdi_output": "3G-SDI output; FHD to 1080p50/59.94/60; output follows the NDI source resolution automatically"
+  "decode_summary": "Converts an NDI stream to HD HDMI and/or 3G-SDI"
+  "capture_modes": []
+  "passthrough": "No loop-through output documented"
+  "os_support": "Standalone device; control through web UI"
+  "audio": "8-channel audio output at 48 kHz 16-bit"
+  "dimensions": "100.9 x 60.2 x 23.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20210420222444/http://magewell.com/products/pro-convert-aio-rx"
+    "title": "Pro Convert AIO RX product page, archived 2021-04-20, SKU 640700000"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20200623114542/http://www.magewell.com/tech-specs/pro-convert-aio-rx"
+    "title": "Pro Convert AIO RX specifications, archived 2020-06-23"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The live vendor pages return 404; both sources are Wayback Machine captures of the vendor's own pages, which state no discontinued status."
+  - "The Pro Convert for NDI to AIO is the later model with HDMI and SDI outputs."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

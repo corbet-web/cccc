@@ -1,0 +1,127 @@
+"id": "bluefish444-kronos-optikos3g-cx-sdi"
+"brand": "Bluefish444"
+"model": "KRONOS Optikos3G CX SDI"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/products/professional-cards/range/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+"origin": "Australia"
+"summary": "Coaxial SDI variant with 2x bidirectional HD-BNC plus 3 dual-channel SDI SFP+ modules for up to 8 HD or 2 UHD channels."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+    - "ip"
+  "host_interface": "8-lane PCI Express Gen3 (16-lane compatible)"
+  "sdi_input": "2x bidirectional 3G SDI HD-BNC plus 3 dual-channel reclocked SDI SFP+ modules (fixed coax direction); 8x HD/3G channels; dual/quad-link 1.5G/3G; dedicated reference in/out"
+  "hdmi_input": "HD/SD HDMI 1.4a Type D via interchangeable SFP+ modules; per-timing HDMI capture table not stated"
+  "passthrough": "High-performance 3G bypass relay stated; loopout timing not established as capture"
+  "capture_summary": "Up to 8 HD channels or 2 UHD channels; 4K DCI and UHD to 60p; 2K/HD 1080p to 60p; SD PAL/NTSC also listed"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K DCI 23.98/24/25/29.97/30 per YUV and RGB SDI tables"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K DCI 48/50/59.94/60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "UHD 23.98/24/25/29.97/30 per YUV and RGB SDI tables"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "UHD 48/50/59.94/60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2K 23.98 to 60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p/PsF 23.98 to 60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p 23.98 to 60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; uncompressed pixel formats listed"
+  "encoded_host_output": "Frames delivered to host application; pixel formats listed include 2VUY, V210, ARGB and RGB48"
+  "hdr_capture": "Vendor markets multi-channel UHD 60p and HD 60p HDR workflows; no per-mode HDR capture pairing stated"
+  "audio": "16 channels of embedded audio per SDI input and output"
+"notes":
+  - "SFP+ cages ship with dual-channel SDI coax modules and can be hot-swapped to fibre, HDMI or SMPTE IP modules per the vendor table; only SDI timings are recorded as modes."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/professional-cards/range/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+    "title": "KRONOS Optikos3G CX SDI intro page (coaxial SDI variant)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/professional-cards/specifications/170018-kronos-optikos3g-range/62-kronos-optikos3g-cx-sdi.html"
+    "title": "KRONOS Optikos3G CX SDI specifications table (video I/O, modules, formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,37 @@
+"id": "magewell-pro-convert-h26x-to-sdi"
+"brand": "Magewell"
+"model": "Pro Convert H.26x to SDI"
+"category": "ip_decoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-h26x-to-sdi"
+"summary": "Discontinued standalone H.264/H.265 to SDI decoder; decodes up to 1440p60 streams to 1920x1080p60 output."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Gigabit Ethernet with PoE; standalone, browser-based control"
+  "sdi_output": "SD/HD/3G-SDI BNC output; max 1920x1080p60; 3G signals transmitted over 100 m"
+  "decode_summary": "Decodes up to 2Kp60 streams of RTSP, HTTP, HLS, RTMP and MPEG-TS over UDP/SRT/RTP; H.264/H.265"
+  "capture_modes": []
+  "passthrough": "No loop-through output documented"
+  "onboard_decoding": "H.264/H.265 video decoding"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "audio": "8-channel audio output at 48 kHz 16-bit"
+  "dimensions": "100.9 x 60.2 x 23.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-h26x-to-sdi"
+    "title": "Pro Convert H.26x to SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/pro-convert-h26x-to-sdi"
+    "title": "Pro Convert H.26x to SDI product page, discontinued"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page marks this model discontinued and names Pro Convert for NDI to SDI as the alternative."
+  - "Decode ceiling conflicts: the product page states 2560x1440p60 while the specs page states 2Kp60; both are preserved."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

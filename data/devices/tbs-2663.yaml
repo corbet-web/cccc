@@ -1,0 +1,31 @@
+"id": "tbs-2663"
+"brand": "TBS"
+"model": "2663"
+"category": "ip_decoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2663-h265-or-h.264-sdi-usb-video-or-audio-rs485-decoder.html"
+"summary": "Standalone IP video decoder with SDI, USB and RS485 outputs; decodes H.265/H.264 and other codecs to 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; 100/1000M Ethernet stream input with browser configuration"
+  "stream_input": "H.264/H.265 and other codecs over RTMP/RTMPS, RTSP, RTP, HTTP, HLS, UDP, SRT and P2P"
+  "video_output": "1x SDI to HD/3G plus USB2.0 output; decode resolution to 1080p60"
+  "capture_modes": []
+  "decode_capability": "H.264/H.265 plus MPEG-1/2/4, VP8/VP9 and AVS/AVS+ decode to 1080p60; up to 4 screens"
+  "os_support": "Standalone operation with browser configuration and remote upgrade"
+  "audio": "SDI embedded, 3.5 mm and USB audio out; MP3, MP2 and G.711"
+  "dimensions": "119 x 102 x 42 mm; 0.3 kg; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2663-h265-or-h.264-sdi-usb-video-or-audio-rs485-decoder.html"
+    "title": "TBS2663 H.265/H.264 SDI USB video decoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,38 @@
+"id": "matrox-extio-2"
+"brand": "Matrox Video"
+"model": "Extio 2 series fiber KVM extender (F2208/F2408)"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Point-to-point fiber bus-extension KVM driving up to 4 DisplayPort displays per link at distances to 1 km."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "capture_modes": []
+  "display_support": "F2408 remote unit drives 4 DisplayPort displays, expandable to 8 with the F2408E expander over the same fiber; F2208 drives 2; up to 2560x1600 over DisplayPort or 1920x1200 over DVI digital and analog per display over an uncompressed link"
+  "host_interface": "PCIe host interface card joined to the remote appliance by fiber; multi-mode transceivers included with cables sold separately and a single-mode upgrade kit for full reach"
+  "extension": "Up to 1 km on single-mode fiber with the kit; 400 m on OM4, 380 m on OM3, 150 m on OM2 and 70 m on OM1 multi-mode"
+  "usb": "Up to 5 USB 2.0 HID ports on the F2408 and F2208 remote units with BIOS-level keyboard support on both models"
+  "audio": "Analog audio output, input and microphone on the remote units"
+  "management": "PowerDesk desktop management; fanless remote appliances"
+  "os_support": "Windows 7, Vista, XP and Server 2008/2003 plus Linux per specification table with WHQL marks as listed"
+  "dimensions": "30 x 2.8 x 14.6 cm remote appliances"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Legacy products index (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_extio2_series_datasheet.pdf"
+    "title": "Extio 2 series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Vendor legacy index files this datasheet under Extio 2 though its header reads Extio Series; F2208 and F2408 values are kept per-model in the specs text, not merged."
+  - "F2408E expander adds 4 displays to an F2408 and is a related model, not a separate record."
+  - "Recorded as an extender with empty capture modes because it extends the host bus over fiber instead of capturing to a host."
+  - "HDCP behaviour for this series is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

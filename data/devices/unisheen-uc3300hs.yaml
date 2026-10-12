@@ -1,0 +1,80 @@
+"id": "unisheen-uc3300hs"
+"brand": "Unisheen"
+"model": "UC3300HS"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3300hs-sdi--hdmi-combo-capture-box--1080p60-dual-input-no-converter-needed-for-professional--consumer-cameras"
+"summary": "Dual-input SDI plus HDMI USB 3.0 capture box; 1080p60 per input with UVC host capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB 3.0, 360 MB/s bandwidth; USB 2.0 compatible"
+  "hdmi_input": "HDMI 1.4a; shared 1080p50/60, 1080i50/60, 720p50/60 and SD input list"
+  "sdi_input": "SD/HD/3G-SDI per SMPTE 259/274/296/372/424/425/292; same shared input list"
+  "capture_summary": "1080p60 per input; YUV2/NV12 output; UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single-input capture; simultaneous dual-input capture is capped at 1080p30 per vendor note"
+      "source_url": "https://www.unisheen.cn/uc3300hs-sdi--hdmi-combo-capture-box--1080p60-dual-input-no-converter-needed-for-professional--consumer-cameras"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-input capture; simultaneous dual-input capture is capped at 1080p30 per vendor note"
+      "source_url": "https://www.unisheen.cn/uc3300hs-sdi--hdmi-combo-capture-box--1080p60-dual-input-no-converter-needed-for-professional--consumer-cameras"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Simultaneous dual-input capture capped at 1080p30 by USB 3.0 bandwidth per vendor note"
+      "source_url": "https://www.unisheen.cn/uc3300hs-sdi--hdmi-combo-capture-box--1080p60-dual-input-no-converter-needed-for-professional--consumer-cameras"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Simultaneous dual-input capture capped at 1080p30 by USB 3.0 bandwidth per vendor note"
+      "source_url": "https://www.unisheen.cn/uc3300hs-sdi--hdmi-combo-capture-box--1080p60-dual-input-no-converter-needed-for-professional--consumer-cameras"
+      "evidence_type": "manufacturer"
+  "passthrough": "One HDMI loop output; vendor notes it does not carry the SDI input"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8.1 and 10 x86/x64, Windows Server 2008 R2 and Linux"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI and SDI embedded"
+  "dimensions": "69x90x24 mm"
+"notes":
+  - "Vendor gives one shared input-timing list for both inputs; each pair of modes records single-input 1080p60 and simultaneous dual-input 1080p30 per the vendor bandwidth note."
+  - "The vendor note speaks of two HDMI inputs although this box is SDI plus HDMI; the wording is kept as stated."
+  - "Lower shared timings and the NV12 output variant are described in specs rather than repeated per input."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3300hs-sdi--hdmi-combo-capture-box--1080p60-dual-input-no-converter-needed-for-professional--consumer-cameras"
+    "title": "UC3300HS official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

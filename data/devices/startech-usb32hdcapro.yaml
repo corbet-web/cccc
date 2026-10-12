@@ -1,0 +1,50 @@
+"id": "startech-usb32hdcapro"
+"brand": "StarTech.com"
+"model": "USB32HDCAPRO"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/usb32hdcapro"
+"summary": "USB 3.0 HDMI capture box with HDMI pass-through and 3.5 mm audio input; records 1080p60 with H.264 software encoding or raw DirectShow output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 (USB-B host port, 5 Gbps); requires USB 3.0 or higher"
+  "hdmi_input": "HDMI input with 3.5 mm stereo line input for voice-over audio"
+  "passthrough": "HDMI pass-through port for monitoring while capturing"
+  "capture_summary": "1080p60 capture; H.264 software encode or raw DirectShow"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "H.264 encode via included StreamCatcher software, or raw video via DirectShow software such as OBS"
+      "source_url": "https://media.startech.com/cms/pdfs/usb32hdcapro_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 via included software; raw/lossless output to DirectShow software on Windows"
+  "os_support": "Windows; live streaming via included software and DirectShow support stated for Windows, other OSes not mentioned"
+  "audio": "HDMI audio plus separate 3.5 mm stereo input"
+  "dimensions": "92 x 58 x 28 mm; 88 g; aluminum enclosure"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/usb32hdcapro_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/usb32hdcapro"
+    "title": "StarTech.com USB32HDCAPRO USB 3.0 HDMI capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/usb32hdcapro_datasheet.pdf"
+    "title": "StarTech.com USB32HDCAPRO datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found in the datasheet, so no HDCP claim is recorded."
+  - "Related DVI (USB32DVCAPRO) and VGA (USB32VGCAPRO) siblings share the chipset and 1080p60 ceiling; each has its own record."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

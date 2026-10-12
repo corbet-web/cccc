@@ -1,0 +1,34 @@
+"id": "epiphan-vgadvi-recorder-pro"
+"brand": "Epiphan Video"
+"model": "VGADVI Recorder Pro"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/wp-content/uploads/2014/07/epiphan-vgadvi-recorder-pro-userguide.pdf"
+"summary": "Discontinued 2U rackmount multi-source streamer/recorder; DVI/HDMI/VGA and SDI inputs, H.264 default."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "sdi"
+    - "analog"
+  "host_interface": "Standalone 2U rackmount appliance; Ethernet"
+  "hdmi_input": "DVI/HDMI/VGA HD inputs (2 on older revisions, 2 of 4 on the latest revision alongside SDI) plus S-Video"
+  "capture_summary": "Resolutions up to 2048x2048 on the DL model and rates up to 80 fps stated as separate maxima; no combined mode established"
+  "onboard_encoding": "H.264 default codec with default frame-rate limit of 30"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "HDMI and SDI audio capture on the latest hardware revision only; 3.5 mm analog inputs on all revisions"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/wp-content/uploads/2014/07/epiphan-vgadvi-recorder-pro-userguide.pdf"
+    "title": "VGADVI Recorder Pro user guide (also covers VGADVI Broadcaster Pro)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Manual states maxima independently, so no capture mode is recorded rather than combining them."
+  - "Previous hardware revisions have two HD inputs and no HDMI audio capture; compact versions cannot take the latest firmware."
+  - "The manual also covers VGADVI Broadcaster Pro; whether that is a distinct product or a bundle revision is not established."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,67 @@
+"id": "haivision-barracuda"
+"brand": "Haivision"
+"model": "Barracuda SD H.264 Encoder (x-280E-SDI)"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20090719182604/http://www.haivision.com/products/barracuda/"
+"origin": "Canada"
+"summary": "Discontinued compact standard-definition H.264 IP encoder: SD-SDI, composite and S-Video inputs at 720x480/576i with sub-70 ms latency."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Ultra-compact appliance or mini-blade for 6-slot 1RU or 21-slot 4RU chassis; 10/100/1000 Ethernet"
+  "sdi_input": "SD-SDI (SMPTE 259M-C) standard-definition input"
+  "analog_input": "Composite and S-Video (NTSC/PAL) inputs; per-input analog encode rates not separated"
+  "capture_summary": "H.264 Main Profile encoding of SD inputs at full resolution and frame rate, 150 kbps to 8 Mbps, under 70 ms encode latency"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD input (480i NTSC timing, shown 60/59.94 Hz fields)"
+      "source_url": "http://www.solutions-catalogue.com/waroot/images/datasheets/bd8036_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD input (576i PAL timing, shown 50 Hz fields)"
+      "source_url": "http://www.solutions-catalogue.com/waroot/images/datasheets/bd8036_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Main Profile Level 3.0, I/IP framing; HiLo dual-setting streaming; up to 8 streams from one source"
+  "encoded_host_output": "MPEG-TS over UDP/RTP, direct RTP, RTSP and SAP; unicast and multicast with FEC and AES encryption"
+  "streaming_protocols": "MPEG-TS over UDP/RTP, RTP/RTCP, RTSP, SAP"
+  "audio": "Balanced/unbalanced stereo analog plus SD-SDI embedded audio; AAC-LC, 2 channels, 32 to 448 kbps"
+  "os_support": "Web UI, CLI over Telnet/RS-232, FTP/TFTP, Furnace Portal Server; no host capture driver"
+  "dimensions": "Single-blade appliance 24 x 149 x 202 mm; 2.5 lbs; 5 VDC, 13 W per blade"
+"notes":
+  - "Discontinued SD predecessor in the Makito/Barracuda blade family; covers appliance (S-280E-SDI) and blade (B-280E-SDI) forms."
+  - "Analog composite and S-Video inputs are listed in input_interfaces but per-input analog encode rates were not established, so modes use the SDI input."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.solutions-catalogue.com/waroot/images/datasheets/bd8036_datasheet.pdf"
+    "title": "Barracuda SD H.264 Encoder datasheet 2010 (vendor PDF hosted by catalogue site)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2010 Haivision Network Video datasheet mirrored on a catalogue site."
+  - "url": "https://web.archive.org/web/20090719182604/http://www.haivision.com/products/barracuda/"
+    "title": "Barracuda product page (archived 2009-07-19; SD H.264, Composite/S-Video/SDI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.conference.co.th/products/haivision/Barracuda.html"
+    "title": "Barracuda encoder reseller page (SDI/Composite/S-Video, 70 ms latency)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

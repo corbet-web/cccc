@@ -1,0 +1,57 @@
+"id": "blackmagic-web-presenter-4k"
+"brand": "Blackmagic Design"
+"model": "Web Presenter 4K"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+"summary": "Ultra HD streaming encoder with 12G-SDI input, H.264 over RTMP/SRT and H.265 over SRT streaming, and USB webcam output to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB-C webcam output up to 2160p60; Ethernet for streaming, control and updates"
+  "sdi_input": "1 x SDI input with 1.5G, 3G, 6G and 12G rates; HD inputs to 1080p60 and Ultra HD inputs to 2160p60"
+  "capture_summary": "2160p60 USB webcam output; 2160p60 H.264 streaming over RTMP or SRT and H.265 over SRT"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "conditions": "USB webcam output up to 2160p60 for use with any webcam-compatible software."
+      "source_url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "sdi"
+      "conditions": "Direct live streaming over Ethernet via RTMP in H.264 or SRT in H.264; vendor streaming table tops out at 2160p60."
+      "source_url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "input": "sdi"
+      "conditions": "Direct live streaming over Ethernet via SRT in H.265; vendor streaming table tops out at 2160p60."
+      "source_url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming engine for H.264 over RTMP or SRT and H.265 over SRT"
+  "monitor_out": "SDI and HDMI monitor outputs at 1080p50, 1080p59.94 or 1080p60"
+  "os_support": "Mac, Windows, Linux and Chrome OS listed for compatible software; webcam output works with any webcam-compatible software"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20240119200742/https://www.blackmagicdesign.com/products/blackmagicwebpresenter/techspecs"
+    "title": "Blackmagic Web Presenter technical specifications (Web Presenter 4K section, archived 2024-01-19)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued: the live vendor URL now serves the Streaming Processors range, so this record rests on the archived vendor page."
+  - "No pixel format is stated for the webcam output, so format and codec stay null on that mode."
+"research_status": "documented"
+"research_group": "professional_capture"

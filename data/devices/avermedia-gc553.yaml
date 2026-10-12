@@ -4,14 +4,16 @@
 "category": "usb_capture"
 "origin": "Taiwan"
 "manufacturer_url": "https://www.avermedia.com/product-detail/GC553"
-"summary": "4K30;1440p60;1080p120;HDR1080p60"
+"summary": "4K30; 1440p60; 1080p120; HDR 1080p60"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 host output documented"
   "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "USB3.1 Gen1 Type-C5Gbit/s"
-  "hdmi_input": "HDMI2.0"
-  "passthrough": "4K60HDR;1440p144;1080p240;VRR4K60/1440p120/1080p120 after firmware"
-  "capture_summary": "4K30;1440p60;1080p120;HDR1080p60"
+  "host_interface": "USB 3.1 Gen 1 Type-C, 5 Gbit/s"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "4K60 HDR; 1440p144; 1080p240; VRR 4K60/1440p120/1080p120 after firmware"
+  "capture_summary": "4K30; 1440p60; 1080p120; HDR 1080p60"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -20,12 +22,34 @@
       "codec": null
       "source_url": "https://www.avermedia.com/product-detail/GC553"
       "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC553"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC553"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": true
+      "source_url": "https://www.avermedia.com/product-detail/GC553"
+      "evidence_type": "manufacturer"
   "hdr_capture": "1080p60 HDR"
   "hdr_passthrough": "4K60 HDR"
-  "vrr": "Firmware support; RECentral4 needed for Windows VRR capture; no4KVRRcapture"
-  "os_support": "Windows10x64/macOS10.13+"
+  "vrr": "VRR pass-through 2160p60/1440p120/1080p120; VRR record 1440p60/1080p120; no 4K VRR capture listed"
+  "os_support": "Windows 10 x64 / macOS 10.13+"
   "uvc_uac": "UVC"
-  "dimensions": "112.6×66.2×26mm"
+  "dimensions": "112.6 x 66.2 x 26 mm"
 "chipset_claims": []
 "hdcp_claims":
   - "statement": "Product page excludes protected HDCP recording/viewing/streaming."
@@ -38,9 +62,15 @@
   - "url": "https://www.avermedia.com/product-detail/GC553"
     "title": "Live GamerULTRA GC553 specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
+    "notes": ""
+  - "url": "https://www.avermedia.co.jp/en/eol"
+    "title": "AVerMedia Japan EOL list"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
     "notes": ""
 "notes":
-  - "Legacy4K30capture benchmark. Datasheet H.264/H.265 record format is computer application output,not established onboard encoder."
-"research_status": "partial"
+  - "Legacy 4K30 capture benchmark. Datasheet H.264/H.265 record format is computer application output, not established onboard encoder."
+  - "Japan EOL list marks GC553 discontinued in December 2024."
+"research_status": "documented"
 "research_group": "professional_capture"

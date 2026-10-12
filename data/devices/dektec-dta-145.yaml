@@ -1,0 +1,57 @@
+"id": "dektec-dta-145"
+"brand": "DekTec"
+"model": "DTA-145"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCI/DTA-145/downloads/DTA-145%20Leaflet.pdf"
+"summary": "Legacy PCI card with dual ASI/SD-SDI ports and a watchdog relay for redundant configurations."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI rev 2.2, 32 bit, 33 or 66 MHz; low- and standard-profile brackets"
+  "sdi_input": "2 BNC ports: 1 dedicated ASI/SDI output and 1 software-selectable ASI/SDI input or second output; SD-SDI per SMPTE 259M at 270 Mbps"
+  "passthrough": "Watchdog-controlled input-to-output relay for redundant configurations; not a capture loop-through"
+  "capture_summary": "SD-SDI 270 Mbps in 8 or 10 bit; ASI 0 to 214 Mbps"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps; leaflet states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/PCI/DTA-145/downloads/DTA-145%20Leaflet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps; leaflet states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/PCI/DTA-145/downloads/DTA-145%20Leaflet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Lossless SDI Huffman encoding and decoding; no onboard H.264/H.265 output documented"
+  "os_support": "Linux and Windows XP/2003/Vista per the leaflet; modern OS support not established"
+  "audio": "Not established in the leaflet"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCI/DTA-145/downloads/DTA-145%20Leaflet.pdf"
+    "title": "DTA-145 product leaflet: dual ASI/SDI adapter for PCI bus"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/products/obsolete/"
+    "title": "DekTec obsolete products table listing the DTA-145"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor obsolete table names the DTA-2172 and DTA-2175 as recommended replacements."
+  - "No HDCP behaviour is stated in the leaflet, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

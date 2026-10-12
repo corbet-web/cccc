@@ -1,0 +1,40 @@
+"id": "hdfury-gamma-x"
+"brand": "HDFury"
+"model": "HDMI/DVI-D to RGBHV/VGA with Gamma X"
+"category": "converter"
+"manufacturer_url": "http://www.hdfury.com/product/hdmidvi-d-to-rgbhv-vga-gamma-x/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Legacy HDMI to VGA converter with integrated adjustable gamma boost; design sold as IP after discontinuation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI female; DVI-D sources via cable; RGB 4:4:4 8-bit input required"
+  "passthrough": "No HDMI passthrough output; conversion only"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "D-SUB15 VGA RGB output up to 1920x1080 or 1920x1200 at 60 Hz, or 1280x1024 at 85 Hz; 10-bit 175 MHz triple DAC"
+  "scaling": "No scaling stated; Gamma-X feature integrated with no adjustment mechanism stated"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "EEPROM reprogrammable via graphics card for professionals"
+  "audio_extraction": "Analog stereo on mini jack; no component, SPDIF or HDMI passthrough stated"
+"notes":
+  - "The live vendor page is gone; this record uses the vendor's archived product page, which now sells the design as a virtual package rather than hardware."
+  - "Not the standalone GAMMA-X VGA accessory box, which only boosts an existing analog signal and is out of scope."
+  - "Specs closely match the rev.1 and Nano GX converters, which are recorded separately."
+"research_status": "documented"
+"sources":
+  - "url": "https://web.archive.org/web/20260413212226/https://hdfury.com/product/hdmidvi-d-to-rgbhv-vga-gamma-x/"
+    "title": "Archived Gamma-X converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "No explicit HDCP statement found in the archived text; DVI1.0 compliant and HDMI interoperable only."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20260413212226/https://hdfury.com/product/hdmidvi-d-to-rgbhv-vga-gamma-x/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

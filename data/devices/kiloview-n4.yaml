@@ -1,0 +1,48 @@
+"id": "kiloview-n4"
+"brand": "Kiloview"
+"model": "N4"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20221124160846/https://www.kiloview.com/en/ndi/1080p-hdmi/"
+"summary": "Legacy 1080p60 HDMI NDI bi-directional converter: HDMI to FULL NDI with loop through, decode back to HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Ethernet with PoE; standalone appliance with web UI"
+  "hdmi_input": "HDMI input up to 1080p60 with loop through for monitoring"
+  "passthrough": "HDMI loop through for monitoring"
+  "capture_summary": "1080p60 HDMI to FULL NDI (High Bandwidth)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "FULL NDI encode path; archived page states HDMI up to 1080p60 converts to full NDI with no codec named"
+      "source_url": "https://web.archive.org/web/20221124160846/https://www.kiloview.com/en/ndi/1080p-hdmi/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "FULL NDI (High Bandwidth)"
+  "encoded_host_output": "FULL NDI"
+  "decode_output": "Decodes FULL NDI to 1080p60 HDMI output; encode and decode switch via working mode"
+  "audio": "3.5 mm analog audio mic in/out or embedded audio; voice intercom support"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "100 x 80 x 24 mm per parameter table (body text says 100*80*28 mm)"
+  "power": "PoE or wide DC input, 5 to 18V; 6 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221124160846/https://www.kiloview.com/en/ndi/1080p-hdmi/"
+    "title": "Kiloview N4 HD HDMI/NDI Bi-Directional Converter (archived 2022-11-24)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: encode 1080p60 HDMI to full NDI with loop, decode back to HDMI, PoE, tally, PTZ."
+"notes":
+  - "Legacy product; the NDI lineup later moved to the N5/N6 with USB inputs and HX support."
+  - "No HDCP statement was found in the opened archived source; protected-input behavior is unknown."
+  - "Archived page says FULL NDI HD encoding with no codec named, so codec is null rather than SpeedHQ."
+"research_status": "documented"
+"research_group": "encoded_oem"

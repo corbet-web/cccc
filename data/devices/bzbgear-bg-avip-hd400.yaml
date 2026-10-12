@@ -1,0 +1,30 @@
+"id": "bzbgear-bg-avip-hd400"
+"brand": "BZBGEAR"
+"model": "BG-AVIP-HD400"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-avip-hd400-bzbgear-video-over-ip-system-with-live-view-recording-matrix-and-video-wall-function/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Discontinued 1080p H.264 HDMI-over-IP distribution system with matrix, recording and PoE."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "100 Mbps Ethernet endpoints; PoE powered; PC control software"
+  "hdmi_input": "HDMI encoder input; 1080p video over IP"
+  "passthrough": "HDMI loopout on the encoder; switched HDMI decoder outputs with scaling to 720p or 1080p"
+  "capture_summary": "No capture; 1080p H.264 AV-over-IP extension and distribution with recording"
+  "capture_modes": []
+  "onboard_encoding": "H.264 encode and decode; transport resolution is not a capture mode"
+  "os_support": "Standalone system; PC control software with Wake on LAN"
+  "audio": "Audio de-embedding and switching"
+"notes":
+  - "The surviving vendor page is a thin discontinued stub; encoder frame rate and bitrate are not stated."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-avip-hd400-bzbgear-video-over-ip-system-with-live-view-recording-matrix-and-video-wall-function/"
+    "title": "BZBGEAR BG-AVIP-HD400 (discontinued stub)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-oem-frontends"

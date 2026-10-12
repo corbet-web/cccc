@@ -1,0 +1,39 @@
+"id": "benfei-000408-usb-c-capture-card"
+"brand": "BENFEI"
+"model": "USB C Video/Audio Capture Card 000408grey"
+"category": "usb_capture"
+"manufacturer_url": "https://www.benfei.com/products/benfei-usb-c-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+"origin": "China"
+"summary": "1080p60 capture dongle for USB-C video sources with PD100W input charging."
+"specs":
+  "host_interface": "USB Type-A/Type-C host; PD100W fast charging for the USB-C input device (PD3.0)"
+  "hdmi_input": "No HDMI input; captures USB-C video signals up to 4K@30Hz"
+  "passthrough": "No HDMI loopout listed"
+  "capture_summary": "1080p60 recording from up to 4K30 USB-C input"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows, Mac OS per product title; full OS list not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB-C video source input (consoles, phones, handhelds)"
+      "source_url": "https://www.benfei.com/products/benfei-usb-c-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+      "evidence_type": "manufacturer"
+"notes":
+  - "This device captures USB-C video, not HDMI, so no specs input_interfaces value applies; the key is omitted by design."
+  - "The charging port only charges the USB-C input device, not the USB host, per the brand page."
+  - "No capture format, chipset or HDCP statement was found on the opened brand page, so none is recorded."
+"research_status": "documented"
+"sources":
+  - "url": "https://www.benfei.com/products/benfei-usb-c-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+    "title": "BENFEI USB C Video/Audio Capture Card 1080P 60FPS product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

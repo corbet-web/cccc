@@ -1,0 +1,31 @@
+"id": "rgblink-msp204"
+"brand": "RGBlink"
+"model": "MSP 204 600-0204-01-0"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-converter/msp-204.html"
+"summary": "HDMI to SDI converter to 1080p60 with analog audio embedding to 3G-SDI output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; 12 V DC plug pack; 1.5 A max"
+  "hdmi_input": "One HDMI 1.3 input at 480i to 1080p60; 2 balanced analog audio inputs for embedding"
+  "passthrough": "One BNC SDI output to 3G-SDI carrying 480i to 1080p60"
+  "capture_summary": "Protocol conversion only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; protocol conversion"
+  "audio": "Two 3.5 mm jacks for balanced analog audio embedding to SDI"
+  "dimensions": "98 x 92.9 x 23.5 mm; 0.19 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-converter/msp-204.html"
+    "title": "MSP 204 HDMI to SDI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No scaling claim is stated; input and output resolution lists match at 1080p60 maximum."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

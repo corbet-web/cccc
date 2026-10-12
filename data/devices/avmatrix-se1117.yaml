@@ -1,0 +1,46 @@
+"id": "avmatrix-se1117"
+"brand": "AVMATRIX"
+"model": "SE1117"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/se1117-h-265-264-sdi-streaming-encoder/"
+"summary": "Standalone SDI streaming encoder with loop out; H.264/H.265 dual-stream IP encode to 1080p60 over common streaming protocols."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone; Ethernet interface; web UI control; 12 V DC"
+  "sdi_input": "1x 3G-SDI input; listed input timings 1080p to 60 fps, 1080i, 720p, 576p/i and 480p/i"
+  "passthrough": "SDI loop out of the input signal"
+  "capture_summary": "H.264/H.265 dual-stream IP encode to 1920x1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": false
+      "conditions": "Seller overview states encode up to 1080p60 and lists H.264/H.265 IP encode range 640x360 to 1920x1080; HDR Support listed as No."
+      "source_url": "https://www.bhphotovideo.com/c/product/1646788-REG/avmatrix_se1117_h_264_h_265_sdi_streaming.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/H.265 dual-stream encoding (main stream and sub stream); image and text overlay; mirror and flip"
+  "encoded_host_output": "H.264/H.265 over HTTP, RTMP, RTMPS, RTP, RTSP, UDP and SRT; unicast and multicast"
+  "audio": "SDI embedded audio and 3.5 mm analog input; AAC, G.711, MP3 and MPEG Layer 2 IP audio; audio-only streaming option"
+  "os_support": "Standalone device; control through web UI"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/se1117-h-265-264-sdi-streaming-encoder/"
+    "title": "AVMATRIX SE1117 SDI Streaming Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1646788-REG/avmatrix_se1117_h_264_h_265_sdi_streaming.html"
+    "title": "B&H AVMATRIX SE1117 specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SDI-only variant of the SE1217 encoder family; vendor states encode up to 1080p60 with simultaneous main and sub streams."
+  - "SDI loop out is passthrough, not an encoded output."
+"research_status": "documented"
+"research_group": "professional_capture"

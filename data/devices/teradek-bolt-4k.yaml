@@ -1,0 +1,48 @@
+"id": "teradek-bolt-4k"
+"brand": "Teradek"
+"model": "Bolt 4K"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/bolt-4k-750-kit"
+"summary": "Prior-generation zero-delay wireless family: 12G-SDI XT tier to 4K60 and HDMI-only LT tier to 4Kp30, all under 0.001 s; 5 GHz by default with regional 6 GHz U-NII-5 support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX sets; micro-USB service and CCU; Bolt app and manager; no host capture driver"
+  "hdmi_input": "XT: 1x HDMI 2.0 in with HDMI out; LT-HDMI: 1x HDMI 1.4b in and out"
+  "sdi_input": "XT: 12G-SDI in with 12G-SDI loopout and dual 12G-SDI RX outputs"
+  "passthrough": "Wireless transport only; XT 4K to 60 fps with SDI 4:2:2 10-bit and HDMI RGB 4:4:4 8-bit; LT-HDMI 4Kp to 30 fps"
+  "capture_summary": "No capture; visually lossless zero-delay extension with under 0.001 s TX-to-RX delay"
+  "capture_modes": []
+  "onboard_encoding": "Visually lossless RF transmission; no H.264/H.265 output documented"
+  "audio": "48 kHz 24-bit PCM embedded 2-channel audio"
+  "os_support": "Standalone operation with Bolt app and manager"
+  "latency": "Vendor states under 0.001 s TX to RX without format conversions"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1385396-bolt-4k-system"
+    "title": "Bolt 4K system specifications (12G-SDI 4K60, delay, 5 GHz bands, ranges, multicast)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1549630-bolt-4k-lt-hdmi-system"
+    "title": "Bolt 4K LT-HDMI specifications (HDMI-only 4Kp30, 750 ft)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1625408-bolt-4k-u-nii-5-6ghz-support-by-region"
+    "title": "Bolt 4K U-NII-5 6 GHz support by region (5 GHz default, 6 GHz firmware/region-dependent)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1624369-how-to-upgrade-your-bolt-4k-lt-hdmi-to-include-the-new-6ghz-mode"
+    "title": "Bolt 4K LT HDMI 6 GHz upgrade (antennas plus firmware, US/Canada)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Ranges 750 ft, 1500 ft and MAX (3000 ft, 5000 ft with panel antenna); 5 GHz by default with 6 GHz U-NII-5 operation where regionally cleared (LT HDMI needs replacement antennas plus firmware); one TX to up to 6 RX, unlimited in MAX broadcast mode."
+  - "Additional 3G-SDI LT configurations exist in the guide index but were not opened; their per-interface limits stay out of this record."
+  - "Superseded by Bolt 6/7 but interoperable with them on 5 GHz per the opened Bolt 6 and Bolt 7 pages."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

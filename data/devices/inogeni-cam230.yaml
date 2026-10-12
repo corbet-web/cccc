@@ -1,0 +1,52 @@
+"id": "inogeni-cam230"
+"brand": "INOGENI"
+"model": "CAM230"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/cam230/"
+"summary": "Three-input (2x USB cameras plus 1x HDMI to 1080p60) switcher capturing the selected source to USB 2.0 as 1080p30 MJPEG."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 Type-B; externally powered at 12 V / 1.2 A or PoE 802.3af"
+  "hdmi_input": "1x HDMI to 1080p50/60, plus 2x USB 3.0/2.0 camera inputs (uncompressed to 1080p30 or MJPEG to 1080p30)"
+  "hdmi_output": "1x HDMI switched output; technical specs state HDMI 2.0 up to 4K60 while the overview states HDMI 1.4 up to 4K30"
+  "capture_summary": "Selected source up to 1080p30 MJPEG over USB 2.0 UVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://inogeni.com/product/cam230/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+      "conditions": "USB 2.0 host connection; switched single-source output"
+  "onboard_encoding": "MJPEG output over USB 2.0; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "UAC audio input/output over USB"
+  "uvc_uac": "UVC stated"
+  "dimensions": "17.3 x 11.6 x 4.1 cm; 570 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/cam230/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/cam230/"
+    "title": "INOGENI CAM230 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/cam230/?tpl=techspecs"
+    "title": "INOGENI CAM230 technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "YUYV/NV12/I420 timings on the page describe USB camera input formats, not the USB output; only MJPEG 1080p30 is claimed for the USB output."
+  - "HDMI output specification conflicts between pages (HDMI 2.0 up to 4K60 vs HDMI 1.4 up to 4K30), so no HDMI output rate is recorded as a capture mode."
+  - "Only one switched source is output at a time; inputs are not captured simultaneously."
+  - "The capture mode describes the shared switched USB output and is not attributed to one input: it holds for the HDMI input and for the USB-camera inputs, which the input list cannot express."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,35 @@
+"id": "startech-st121hdbt5"
+"brand": "StarTech.com"
+"model": "ST121HDBT5"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/st121hdbt5"
+"summary": "Full-feature HDBaseT HDMI kit to 100 m (4K30 to 35 m) carrying IR, RS232, 10/100 Ethernet and PoC power on one CAT5e/6 cable."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link with 6-port 10/100 Ethernet hub (3 remote, 2 local)"
+  "hdmi_input": "HDMI input; 4K (4096x2160) at 30 Hz to 35 m, 1080p at 60 Hz to 100 m"
+  "passthrough": "Point-to-point extension with IR, RS232 serial and Ethernet device networking alongside video"
+  "capture_summary": "No capture; converged HDBaseT extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; uncompressed HDBaseT extension stated"
+  "os_support": "Standalone operation"
+  "audio": "7.1 digital audio stated"
+  "dimensions": "13.9 x 8.9 x 3.7 cm per unit; 859 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/st121hdbt5"
+    "title": "StarTech.com ST121HDBT5 HDBaseT extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbt5_datasheet.pdf"
+    "title": "StarTech.com ST121HDBT5 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Converged variant adding Ethernet hub, serial and IR to the HDBaseT video path."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

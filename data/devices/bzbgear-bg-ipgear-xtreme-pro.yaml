@@ -1,0 +1,36 @@
+"id": "bzbgear-bg-ipgear-xtreme-pro"
+"brand": "BZBGEAR"
+"model": "BG-IPGEAR-XTREME-PRO"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/8k-uhd-av-over-ip-multicast-transceiver-with-seamless-matrix-switching-video-wall-multiview-kvm-usb-3-0-poe-support/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "8K60/4K144 HDMI 2.1-over-IP multicast transceiver with multiview, video wall and KVM to 170 m."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1 GbE endpoint over Cat5e/6/6a/7 to 170 m; PoE powered"
+  "hdmi_input": "HDMI 2.1 input to 8K60 4:2:2 DSC and 4K144 4:4:4 with VRR and ALLM; USB-C alt-mode DP input also listed"
+  "passthrough": "HDMI decoder output; seamless switching, multiview PiP/PbP/PoP, video wall with rotation and flip"
+  "capture_summary": "No capture; 8K AV-over-IP extension and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Multi-encode and decode with proprietary codecs stated; sub-frame latency listed; transport is not a capture mode"
+  "os_support": "Standalone operation; central management"
+  "audio": "eARC/ARC with DTS-HD Master Audio, Dolby TrueHD and 7.1 surround; USB KVM, IR and RS-232 extension"
+"notes":
+  - "Transport resolution is not a capture mode."
+  - "Each unit switches between transmitter and receiver roles and interoperates with other XTREME series models."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.3 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/8k-uhd-av-over-ip-multicast-transceiver-with-seamless-matrix-switching-video-wall-multiview-kvm-usb-3-0-poe-support/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/8k-uhd-av-over-ip-multicast-transceiver-with-seamless-matrix-switching-video-wall-multiview-kvm-usb-3-0-poe-support/"
+    "title": "BZBGEAR BG-IPGEAR-XTREME-PRO"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

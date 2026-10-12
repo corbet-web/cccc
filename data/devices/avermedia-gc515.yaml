@@ -1,0 +1,66 @@
+"id": "avermedia-gc515"
+"brand": "AVerMedia"
+"model": "X'TRA GO GC515"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/capture-dock-GC515"
+"summary": "Capture dock for handhelds and mobile devices: PC-free one-click microSD recording up to 4K30 or 1080p120 with 4K60 HDMI output."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "USB-C to PC for capture and streaming; standalone one-click recording without a PC"
+  "video_source": "USB-C DisplayPort alt-mode input from handheld console, phone, tablet or laptop"
+  "passthrough": "2160p60 and 1080p120 over HDMI 2.0"
+  "capture_summary": "2160p30 / 1440p60 / 1080p120"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "displayport"
+      "source_url": "https://www.avermedia.com/product-detail/capture-dock-GC515"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "displayport"
+      "source_url": "https://www.avermedia.com/product-detail/capture-dock-GC515"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "displayport"
+      "source_url": "https://www.avermedia.com/product-detail/capture-dock-GC515"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware encoding; MPEG-4 (H.264/H.265), fMP4 container"
+  "standalone_storage": "microSD up to 1 TB exFAT (card not included; U3/V30 recommended); record/card-reader mode switch"
+  "audio": "HDMI 2.0 and 3-pole 3.5 mm headphone output"
+  "os_support": "Windows 10 x64/11 x64 and later; macOS 13/14 and later; iPadOS 17 and later (Type-C)"
+  "dimensions": "141 x 99.4 x 37.7 mm; 176 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes display, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/capture-dock-GC515"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/capture-dock-GC515"
+    "title": "X'TRA GO GC515 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Record format pairs H.264/H.265 with no per-resolution codec split, so mode codecs stay unknown."
+  - "At 2160p60 passthrough the maximum recording rate is limited to 1080p60 per vendor note."
+  - "DisplayPort 1.4 sources pass up to 4K60 while DisplayPort 1.2 sources pass up to 4K30."
+"research_status": "documented"
+"research_group": "professional_capture"

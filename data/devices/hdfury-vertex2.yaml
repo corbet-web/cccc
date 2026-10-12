@@ -1,0 +1,40 @@
+"id": "hdfury-vertex2"
+"brand": "HDFury"
+"model": "4K Vertex 2 18Gbps"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/4k-vertex2-18gbps/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "4-in HDMI 2.0b matrix, scaler and splitter with HDR metadata tools and full-audio extraction; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 HDMI inputs; HDMI 2.0b Level A, 600 MHz / 18 Gbps"
+  "passthrough": "18 Gbps; vendor lists 4K60 444 8-bit, 4K60 422 12-bit, 4K120 420 8-bit and 8K30 420 8-bit pairings"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "Upscale 1080p/2K to UHD/4K-DCI; downscale UHD/4K-DCI to 1080p/2K; per-output chroma, colorspace and color-depth conversion"
+  "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision and LLDV advertised"
+  "hdr_conversion": "Live HDR/AVI infoframe inject, extract, replace and boost; HLG to HDR translation advertised"
+  "vrr": "Not established"
+  "edid_controls": "13 EDID flags, 5 algorithms and 100 banks; copy, fixed, custom and Automix modes"
+  "audio_extraction": "Full HDMI/ARC/eARC audio via self-generated 720p/1080p stream to any AVR input; analog stereo and optical 5.1 outputs"
+"notes":
+  - "A downscaled output can feed an external capture card; the unit itself does not capture."
+  - "The HDCP section of the vendor page names the Diva model; the HDCP feature text is otherwise identical on both pages."
+  - "Do not combine the separately listed maximum pairings into one mode."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/4k-vertex2-18gbps/"
+    "title": "HDFury 4K Vertex 2 18Gbps"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Any-to-any HDCP conversion advertised with 15 HDCP 1.4 and 2.2 engines and per-output encryption choice; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/4k-vertex2-18gbps/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

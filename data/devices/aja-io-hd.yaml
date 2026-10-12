@@ -1,0 +1,90 @@
+"id": "aja-io-hd"
+"brand": "AJA Video Systems"
+"model": "Io HD"
+"category": "thunderbolt_capture"
+"manufacturer_url": "https://www.aja.com/products/io-hd"
+"origin": "United States"
+"summary": "Legacy FireWire 800 desktop I/O with SDI, HDMI and analog inputs recording hardware ProRes to 1080i/720p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "FireWire 800 (IEEE 1394b) to Mac"
+  "hdmi_input": "HDMI video with 8-channel audio I/O; input carries 525i, 625i, 720p 50/59.94/60 and 1080i 50/59.94/60 (1080p23.98-30 output only)"
+  "sdi_input": "SD-SDI and HD-SDI I/O"
+  "analog_input": "Component YPbPr SD/HD I/O plus composite NTSC/PAL and S-video I/O"
+  "passthrough": "Looping reference video plus monitoring outputs; HDMI loop mode not established as capture"
+  "capture_summary": "Hardware ProRes recording of SD and HD 720/1080 in 10-bit 4:2:2; HDMI input to 720p60 and 1080i"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422"
+      "codec": "Apple ProRes 422"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p tier per manual hardware-codec shorthand, pixel dimensions not stated; 10-bit 4:2:2 hardware ProRes"
+      "source_url": "https://www.aja.com/support/item-download/1080/AJA_IoHD_manual_v9.0.1.pdf"
+      "evidence_type": "manual"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422"
+      "codec": "Apple ProRes 422"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input carries 720p 50/59.94/60 on input and output per manual"
+      "source_url": "https://www.aja.com/support/item-download/1080/AJA_IoHD_manual_v9.0.1.pdf"
+      "evidence_type": "manual"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "Apple ProRes 422"
+      "codec": "Apple ProRes 422"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.aja.com/support/item-download/1080/AJA_IoHD_manual_v9.0.1.pdf"
+      "evidence_type": "manual"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "Apple ProRes 422"
+      "codec": "Apple ProRes 422"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input carries 1080i 50/59.94/60 on input and output per manual"
+      "source_url": "https://www.aja.com/support/item-download/1080/AJA_IoHD_manual_v9.0.1.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Apple ProRes 422, HQ, LT and Proxy in hardware; no H.264/H.265 stated"
+  "encoded_host_output": "ProRes stream to Mac over FireWire 800"
+  "audio": "HDMI 8-channel embedded plus SDI embedded and AES/EBU plus 4-channel balanced analog"
+  "os_support": "Mac OS X era driver and control panel (2012 driver listed)"
+"notes":
+  - "Vendor page offers only the brochure and a 2012 Mac driver; the v9.0.1 manual establishes the inputs and formats above."
+  - "Manual states 1080p23.98-30 for output only, so no 1080p input mode is recorded."
+  - "Predates HDR; no HDR statement exists for this model."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP is not supported on either input or output, and input sources having HDCP are not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://www.aja.com/support/item-download/1080/AJA_IoHD_manual_v9.0.1.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/io-hd"
+    "title": "Io HD product page (brochure and legacy driver only)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/support/item-download/1080/AJA_IoHD_manual_v9.0.1.pdf"
+    "title": "Io HD manual v9.0.1 (inputs and HDMI format support)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

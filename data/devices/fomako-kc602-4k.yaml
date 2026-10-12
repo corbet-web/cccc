@@ -1,0 +1,57 @@
+"id": "fomako-kc602-4k"
+"brand": "FoMaKo"
+"model": "KC602 4K"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.fomako.net/product/fomako-kc602-4k-hdmi-video-mixer-switcher-recorder.html"
+"summary": "Four-channel 4K HDMI switcher with 5.5-inch screen, YUY2 UVC capture, H.264/HEVC streaming and 1080p60 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C UVC streaming output with locking screw; RJ45 LAN for IP streaming and control"
+  "hdmi_input": "4 x HDMI inputs to 2160p60; rows 2160p, 1080p, 1080i and 720p; HDCP supported"
+  "passthrough": "HDMI PGM and multiview outputs with a single unscoped output resolution of up to 1920x1080p60; IN3 4K loop-through output (input and loop rows to 2160p60)"
+  "capture_summary": "YUY2 UVC capture at an unstated rate; 1080p60 output and USB high bit rate H.264 recording stated separately"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page names YUY2 as the USB 3.0 color space with image optimization but states no UVC rate; the 1080p60 figures belong to the HDMI output resolution, USB H.264 recording and lumped USB/IP streaming rows."
+      "source_url": "https://www.fomako.net/product/fomako-kc602-4k-hdmi-video-mixer-switcher-recorder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/HEVC network streaming with VENC hard-encoding record"
+  "encoded_host_output": "Three simultaneous RTMP streams at up to 12 Mbps; 1080p60 USB high bit rate H.264 recording"
+  "standalone_recording": "Program recording to USB 2.0 disk (FAT32 to 32 GB, exFAT 64 GB to 2 TB) as MP4"
+  "uvc_uac": "UVC 1.0 and UAC 1.0 stated; YUY2 with image optimization"
+  "os_support": "Lossless UVC streaming stated; host OS list not established"
+  "audio": "2 x balanced XLR/TRS inputs with 48 V phantom power plus 2 x 3.5 mm mic/line inputs; line and headphone outputs"
+  "other_features": "5.5-inch LCD; T-bar switching; chroma and luma keys; AOI close-up; VISCA/VISCA-over-IP PTZ control of 4 cameras"
+  "dimensions": "Panel 230 x 144 mm; 1.19 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table marks the four HDMI inputs as HDCP supported and lists HDMI 1.3 with HDCP 1.4."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.fomako.net/product/fomako-kc602-4k-hdmi-video-mixer-switcher-recorder.html"
+"offers": []
+"sources":
+  - "url": "https://www.fomako.net/product/fomako-kc602-4k-hdmi-video-mixer-switcher-recorder.html"
+    "title": "FoMaKo KC602 4K official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.fomako.net/uploads/20250529/30afefe5b124e2fdf18d826fe8311126.pdf"
+    "title": "FoMaKo KC602 4K user manual V2.0 (English)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The manual states USB/IP streaming at 1080P60 alongside 1080P60 output and recording."
+  - "That manual USB/IP streaming row lumps both paths in one rate without naming the UVC format, so it does not establish a YUY2 UVC rate and the mode records fps null."
+  - "The HDCP rows describe the HDMI input ports; they do not state whether protected content is captured or streamed, so no capture blocking is inferred."
+"research_status": "documented"
+"research_group": "professional_capture"

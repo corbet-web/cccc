@@ -1,0 +1,86 @@
+"id": "datavideo-hdr-90"
+"brand": "Datavideo"
+"model": "HDR-90"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/product/HDR-90"
+"summary": "Rackmount 4K ProRes recorder; 2160p60 over HDMI 2.0 or 12G-SDI, plus up to four simultaneous 1080p channels."
+"specs":
+  "host_interface": "Standalone 1U rackmount appliance for OB vans and integrated systems; records to 2x removable 2.5 inch SSD"
+  "hdmi_input": "1x HDMI 2.0 (4K) plus 1x HDMI 1.4 with 8-channel embedded audio"
+  "sdi_input": "1x 3G/12G-SDI plus 3x 3G-SDI with 8-channel embedded audio"
+  "passthrough": "1x 3G/12G-SDI, 1x HDMI 2.0 and 3x HDMI 1.4 outputs with embedded audio"
+  "capture_summary": "2160p60 ProRes single-channel or up to four simultaneous 1080p60 ProRes channels"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes"
+      "codec": "ProRes 422"
+      "bit_depth": 10
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Via the HDMI 2.0 input; Proxy, LT, 422 and HQ flavors"
+      "source_url": "https://datavideo.com/product/HDR-90"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes"
+      "codec": "ProRes 422"
+      "bit_depth": 10
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Via the 12G-SDI input; Proxy, LT, 422 and HQ flavors"
+      "source_url": "https://datavideo.com/product/HDR-90"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes"
+      "codec": "ProRes 422"
+      "bit_depth": 10
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Up to four 1080p channels recorded simultaneously to separate synced files"
+      "source_url": "https://datavideo.com/product/HDR-90"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes"
+      "codec": "ProRes 422"
+      "bit_depth": 10
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Up to four 1080p channels recorded simultaneously to separate synced files"
+      "source_url": "https://datavideo.com/product/HDR-90"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "10-bit ProRes 422 in Proxy, LT, 422 and HQ flavors"
+  "standalone_recording": "QuickTime MOV to 2x removable SSD"
+  "os_support": "Standalone operation with 5 inch touch LCD; timecode and genlock"
+  "audio": "8-channel SDI/HDMI embedded plus 2x balanced XLR in and out; PCM 48 kHz 24-bit recording"
+  "preview_display": "5 inch touch LCD"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://datavideo.com/product/HDR-90"
+    "title": "Datavideo HDR-90 ProRes 4K Video Recorder rackmount product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://datavideoacademy.com/en/lesson/220"
+    "title": "Datavideo Academy HDR-80 and HDR-90 lesson (functional equivalence)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Functionally identical to the desktop HDR-80; the HDR-90 is the 1U rackmount form factor."
+"research_status": "documented"
+"research_group": "professional_capture"

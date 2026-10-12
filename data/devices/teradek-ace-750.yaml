@@ -1,0 +1,38 @@
+"id": "teradek-ace-750"
+"brand": "Teradek"
+"model": "Ace 750"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/pages/ace"
+"summary": "Current budget HDMI-only zero-delay wireless set: uncompressed 4Kp30 HDR video to 750 ft over selectable 5 or 6 GHz with internal antennas."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set with internal antennas; Bolt app and manager pairing; no host capture driver"
+  "hdmi_input": "HDMI input on TX with HDMI output on RX"
+  "passthrough": "Wireless transport only; uncompressed zero-delay 4Kp30 HDR video and audio"
+  "capture_summary": "No capture; uncompressed zero-delay HDMI extension to 4Kp30"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed RF transmission; no H.264/H.265 output documented"
+  "audio": "Embedded HDMI audio transported with video"
+  "os_support": "Standalone operation with Bolt app and manager"
+  "latency": "Vendor quick-start states uncompressed zero-delay 4Kp30 HDR transport"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1800473-ace-750-quick-start-guide"
+    "title": "Ace 750 quick-start guide (HDMI 4Kp30 HDR, 750 ft, selectable 5/6 GHz, Bolt cross-compatibility)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1777167-ace-750-tx-and-rx-system"
+    "title": "Ace 750 TX and RX system specifications (HDMI 4Kp30, up to 6 receivers, 5/6 GHz bands, Bolt 4K/6 interoperability)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Cross-compatible with Bolt 4K and Bolt 6 in 5 GHz and 6 GHz modes."
+  - "One TX to up to 6 RX per the system specifications table; the quick-start page states only pairing with multiple receivers."
+  - "The wireless band is user-selected (5 GHz or 6 GHz), not automatic switching."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

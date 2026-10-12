@@ -1,0 +1,37 @@
+"id": "startech-st12mhdlnhk"
+"brand": "StarTech.com"
+"model": "ST12MHDLNHK"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st12mhdlnhk"
+"summary": "1080p60 HDMI-over-IP kit with advanced compression (6-12 Mbps per kit); transmitter plus receiver with IR, serial control and browser/app management."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; Cat5e/6 RJ45 network ports; 10/100/GbE LAN with multicast and unicast"
+  "hdmi_input": "HDMI source input on the transmitter with audio; IR and serial control extension"
+  "passthrough": "No baseband loop-through; distribution to additional ST12MHDLNHR receivers in point-to-multipoint and multipoint-to-multipoint setups"
+  "capture_summary": "No capture; compressed 1080p60 HDMI-over-IP extension and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Advanced compression stated at 6-12 Mbps per kit; codec not named"
+  "os_support": "Standalone operation; control via DIP switches, serial, browser on the LAN, or IR remote"
+  "audio": "HDMI audio distribution to the displays"
+  "dimensions": "30.9 x 17.9 x 2.8 cm; 7.1 lb [3.2 kg] (datasheet figures)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st12mhdlnhk"
+    "title": "StarTech.com ST12MHDLNHK HDMI over IP extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st12mhdlnhk_datasheet.pdf"
+    "title": "StarTech.com ST12MHDLNHK datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Replacement for the ST12MHDLAN; the datasheet points onward to the longer-range ST12MHDLAN2K for 100 m reach and video walls."
+  - "Weight of 7.1 lb [3.2 kg] is quoted verbatim; it is an outlier against the sibling kits (around 1 kg) and likely covers the whole kit, so it is not split per unit."
+  - "Point-to-point reach over structured cabling is stated as 15 m; LAN distribution requires IGMP snooping."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

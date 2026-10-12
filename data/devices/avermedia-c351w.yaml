@@ -1,0 +1,52 @@
+"id": "avermedia-c351w"
+"brand": "AVerMedia"
+"model": "C351W"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/C351W"
+"summary": "Mini-PCIe quad-channel SD composite frame grabber for NTSC and PAL analog sources."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCI Express Minicard (Mini PCIe)"
+  "analog_input": "4-channel composite with analog L/R audio"
+  "passthrough": "None documented"
+  "capture_summary": "NTSC 720x480; PAL 720x576"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite input at 29.97 Hz"
+      "source_url": "https://professional.avermedia.com/product-detail/C351W"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL composite input at 25 Hz"
+      "source_url": "https://professional.avermedia.com/product-detail/C351W"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not established"
+  "audio": "Analog L/R"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux (32/64-bit)"
+  "dimensions": "50.95 x 30 mm; 1.13 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/C351W"
+    "title": "C351W SD quad-channel Mini PCIe frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists further lower NTSC/PAL capture sizes without pairing each to a rate, so only the two maxima are recorded."
+  - "Extended-temperature design rated minus 40 to plus 85 degrees Celsius."
+"research_status": "documented"
+"research_group": "professional_capture"

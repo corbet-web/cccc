@@ -1,0 +1,32 @@
+"id": "teradek-rf-x"
+"brand": "Teradek"
+"model": "RF-X 10-2350"
+"category": "distribution"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/pages/rf-x"
+"summary": "Current redundant wireless-video auto-switcher: monitors hardwired Bolt/Ranger receivers and holds one uninterrupted 12G-SDI HDR feed with dual SDI plus SFP fiber outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone switcher with optional web UI over Ethernet; no radio inside; no host capture driver"
+  "sdi_input": "Hardwired SDI inputs from redundant Bolt or Ranger receivers (all-Bolt or all-Ranger sets only)"
+  "passthrough": "Clean uninterrupted 12G-SDI HDR output with 2x 12G-SDI outputs, configurable multi-view and SFP fiber output"
+  "capture_summary": "No capture; automatic best-signal SDI switching for wireless receiver banks"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented; baseband switching with no added latency"
+  "os_support": "Standalone operation with optional web UI"
+  "latency": "Vendor positions it as no-added-latency switching"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/pages/rf-x"
+    "title": "RF-X page (auto-switcher without radio, 12G-SDI outputs, SFP fiber, compatibility)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Compatible with Bolt 7, Bolt 6, Bolt 4K and Ranger receivers, but sets cannot mix Bolt and Ranger units."
+  - "Falls back to any other viable video signal when no wireless feed qualifies."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

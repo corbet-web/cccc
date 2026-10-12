@@ -1,0 +1,46 @@
+"id": "tbs-6302t"
+"brand": "TBS"
+"model": "6302T"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6302t-4k@60fps-dual-hdmi-input-encoding-pcie-card.html"
+"summary": "PCIe hardware-encoding card with two HDMI 2.0 inputs; independent per-input H.265/H.264 encode to 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x1; two independent H.264/H.265 transport streams, DVB software compatible"
+  "hdmi_input": "2x HDMI 2.0 inputs; each to 3840x2160p60"
+  "capture_summary": "Dual-channel 4K60 H.265/H.264 hardware encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MPEG-TS"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input; two independent encoded streams"
+      "source_url": "https://www.tbsdtv.com/products/tbs6302t-4k@60fps-dual-hdmi-input-encoding-pcie-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 1 to 70 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264/H.265 transport streams over PCIe for DVB software such as Tvheadend, DVBlast and Astra"
+  "os_support": "Windows and Linux, 64-bit and 32-bit drivers"
+  "audio": "HDMI embedded audio at fixed 192 Kbps, resampled to 48 kHz"
+  "dimensions": "155 x 68.9 mm; 150 g; 9 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec row states HDCP 2.2 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs6302t-4k@60fps-dual-hdmi-input-encoding-pcie-card.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6302t-4k@60fps-dual-hdmi-input-encoding-pcie-card.html"
+    "title": "TBS6302T 4K60 dual HDMI input encoding PCIe card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "1080i input timings are listed with forced de-interlacing and are not recorded as progressive modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

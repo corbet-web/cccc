@@ -1,0 +1,51 @@
+"id": "orivision-eh1301"
+"brand": "Orivision"
+"model": "ZY-EH1301"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/h.265-4k-30-hdmi-video-encoder"
+"origin": "China, Nantong"
+"summary": "Single-channel H.265/H.264 4K30 HDMI encoder with HDMI loop-out and SRT/RTMP protocol stack."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 1000M Ethernet with web panel"
+  "hdmi_input": "1x HDMI 1.4 input; listed inputs to 3840x2160; frame rate up to 60 Hz"
+  "passthrough": "1x HDMI 1.4 loop-out"
+  "capture_summary": "H.265/H.264/MJPEG to 4K30 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; page headline states 4K@30 encode; up to 20 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/h.265-4k-30-hdmi-video-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/MJPEG; 16 kbps to 20 Mbps; CBR/VBR"
+  "encoded_host_output": "IP stream output over Ethernet"
+  "streaming_protocols": "HTTP, RTSP, RTMP/RTMPS, SRT, HLS, FLV; multicast UDP/RTP"
+  "audio": "HDMI embedded plus external audio input; MP3/MP2/AAC/G711/AC3/EAAC variants at 64 to 384 kbps"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "167 x 132 x 28 mm; 0.3 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 on this HDMI encoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/h.265-4k-30-hdmi-video-encoder"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/h.265-4k-30-hdmi-video-encoder"
+    "title": "H.265/H.264 4K@30 HDMI Video Encoder (ZY-EH1301)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page headline states 4K@30 encode; spec lists HDMI input resolutions, HDCP 1.4, up to 20 Mbps."
+"notes":
+  - "Only the headline 4K30 combination is recorded as a mode; lower-rate encode combinations are not explicitly stated."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

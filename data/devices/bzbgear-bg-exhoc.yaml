@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exhoc"
+"brand": "BZBGEAR"
+"model": "BG-EXHOC"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exhoc-4k-uhd-hdmi-2-0-extender-over-single-coax-with-bi-directional-ir/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4K60 4:4:4 HDMI extender over a single coax cable to 110 m with bi-directional IR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single coax (Belden 1694A recommended) to 110 m"
+  "hdmi_input": "HDMI 2.0 input to 4K60 4:4:4 at 18 Gbps; uncompressed transmission stated"
+  "passthrough": "Coax receiver HDMI output to 4K60 with automatic equalization"
+  "capture_summary": "No capture; 4K HDMI-over-coax extension appliance"
+  "capture_modes": []
+  "audio": "Dolby TrueHD, DTS-HD Master, Dolby Digital Plus and LPCM 7.1 listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2/1.4 input and output compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exhoc-4k-uhd-hdmi-2-0-extender-over-single-coax-with-bi-directional-ir/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exhoc-4k-uhd-hdmi-2-0-extender-over-single-coax-with-bi-directional-ir/"
+    "title": "BZBGEAR BG-EXHOC"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -6,6 +6,9 @@
 "manufacturer_url": ""
 "summary": "4K60 H26x local files; 4K60 MJPEG USB host output"
 "specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
   "host_interface": "USB 3.0 UVC"
   "hdmi_input": "HDMI 2.0, 3840x2160p60; DP Alt Mode source input"
   "passthrough": "3840x2160p60"
@@ -17,8 +20,21 @@
       "format": "standalone storage"
       "codec": "H.264/H.265"
       "bit_depth": null
-      "hdr": null
+      "hdr": false
       "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-u600-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": false
+      "os": null
+      "input": "displayport"
+      "conditions": "DP Alt Mode source over USB-C; seller states the same recording limits for both inputs"
       "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-u600-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
       "evidence_type": "seller"
     - "width": 3840
@@ -27,16 +43,29 @@
       "format": "USB UVC"
       "codec": "MJPEG"
       "bit_depth": null
-      "hdr": null
+      "hdr": false
       "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-u600-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "USB UVC"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": false
+      "os": null
+      "input": "displayport"
+      "conditions": "DP Alt Mode source over USB-C; seller states the same capture limits for both inputs"
       "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-u600-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
       "evidence_type": "seller"
   "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
   "encoded_host_output": "MJPEG 4K60 USB; H.264/H.265 documented for local recording, not USB stream"
   "standalone_recording": "USB storage / micro SD"
-  "hdr_capture": "unknown"
-  "hdr_passthrough": "unknown"
-  "vrr": "unknown"
+  "hdr_capture": "No HDR support stated; seller tech tab explicitly says the device does not support HDR or VRR"
+  "hdr_passthrough": "No HDR support stated; seller tech tab explicitly says the device does not support HDR or VRR"
+  "vrr": "No"
   "audio": "HDMI embedded audio; analog microphone/line mixing"
   "os_support": "Windows / mac OS / Linux UVC"
   "uvc_uac": "UVC / UAC"
@@ -68,7 +97,7 @@
   - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-u600-grabber-hdmi-dp-alt-mode-h-264-h-265-4k-60hz-na-usb-lub-pc/"
     "title": "C4i U600 / UMS600"
     "kind": "seller"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
   - "url": "https://c4i.com.pl/artykuly/nagraj-swoje-ulubione-mecze-w-4k/"
     "title": "C4i market article with local HDCP removal statement"
@@ -78,5 +107,6 @@
 "notes":
   - "Cannot record to PC and local USB/micro SD simultaneously, per seller."
   - "C4i says U600/UMS600 and X-Super Pro are compatible; equivalence to UMAGICAP UMS600 firmware unverified and public OEM site explicitly blocks protected content."
+  - "Re-verified 2026-10-11: seller tech tab rules out HDR and VRR and rates above 60 Hz; DP Alt Mode input shares the stated 4K60 limits."
 "research_status": "documented"
 "research_group": "encoded_oem"

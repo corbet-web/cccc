@@ -1,0 +1,46 @@
+"id": "tbs-6314r"
+"brand": "TBS"
+"model": "6314R"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6314r-quad-hdmi-raw-data-video-capture-card.html"
+"summary": "PCIe raw-data capture card with four HDMI 1.4a inputs; uncompressed capture to 1080p60 on every channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen2 x4; raw data output"
+  "hdmi_input": "4x HDMI 1.4a inputs; timings to 1920x1080p60 per input"
+  "capture_summary": "Four-channel simultaneous raw capture to 1080p60; host software compression"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Per HDMI input; four channels captured simultaneously"
+      "source_url": "https://www.tbsdtv.com/products/tbs6314r-quad-hdmi-raw-data-video-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7/8/10/11 and Linux"
+  "audio": "HDMI embedded audio; 32/44.1/48 kHz at 16 bit"
+  "dimensions": "120 x 104.5 mm; 90 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states support for HDCP 1.4."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs6314r-quad-hdmi-raw-data-video-capture-card.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6314r-quad-hdmi-raw-data-video-capture-card.html"
+    "title": "TBS6314R quad HDMI raw data video capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page lists NV12, YV12, YUY2 and 4:2:0 capture formats without per-format fps pairing, so the mode carries no format."
+  - "1080i and SD timings are inputs only and are not recorded as progressive modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,71 @@
+"id": "cloneralliance-recdual-dongle"
+"brand": "ClonerAlliance"
+"model": "RecDual Dongle CA-1290"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/recdual-dongle/"
+"summary": "Pocket dual-input recorder capturing 1080p60 H.264 from HDMI or USB-C DP to microSD with 4K60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "USB Type-C to PC with bundled RecDual Link software; Windows and macOS supported"
+  "hdmi_input": "HDMI input; maximum input resolution 3840 x 2160 at 60 fps"
+  "displayport_input": "USB-C DP input requiring DisplayPort Alt Mode support on the source device"
+  "passthrough": "HDMI output with 4K60 passthrough; play in full 4K60 on TV while recording 1080p60"
+  "capture_summary": "1080p60 MP4 H.264 standalone recording to microSD from HDMI or USB-C DP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264/AVC"
+      "bit_depth": 8
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "YUV 4:2:0 8-bit capture to microSD; no PC required"
+      "source_url": "https://www.cloner-alliance.com/recdual-dongle/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264/AVC"
+      "bit_depth": 8
+      "hdr": false
+      "input": "displayport"
+      "conditions": "USB-C DP Alt Mode input; YUV 4:2:0 8-bit capture to microSD; no PC required"
+      "source_url": "https://www.cloner-alliance.com/recdual-dongle/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC up to 30 Mbps (16 Mbps default, 4 Mbps minimum); AAC 48 kHz audio"
+  "encoded_host_output": "Recording via RecDual Link app on Android, iOS, Windows and macOS; host codec not established"
+  "standalone_recording": "MicroSD (TF) card; FAT32, exFAT, NTFS; loop recording supported; maximum capacity not stated"
+  "hdr_capture": "No HDR content support; vendor says to turn off HDR on the source"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "3.5 mm AUX port for microphone input or audio output; PCM up to 2-channel capture"
+  "os_support": "Windows and macOS to PC; RecDual Link app on Android, iOS, Windows and macOS"
+  "uvc_uac": "No UVC claim on product page"
+  "power": "USB-C power with 65 W pass-through charging; consumption up to 100 W"
+  "dimensions": "10.7 x 6.0 x 1.8 cm; 69 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states that any HDCP protected sources are not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cloner-alliance.com/recdual-dongle/"
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/recdual-dongle/"
+    "title": "ClonerAlliance RecDual Dongle - Portable HDMI and USB-C Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-C input is a DisplayPort Alt Mode video input; the bundled RecDual Link software path is distinct from a UVC webcam interface."
+"research_status": "documented"
+"research_group": "encoded_oem"

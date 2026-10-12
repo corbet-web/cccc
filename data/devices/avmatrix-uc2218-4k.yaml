@@ -2,26 +2,44 @@
 "brand": "AVMATRIX"
 "model": "UC2218-4K"
 "category": "usb_capture"
-"origin": "China, Zhangzhou"
-"manufacturer_url": "https://lilliputweb.com/uc2218-4k/"
-"summary": "Two channels:primary1080p60 YUY2,secondary1080p30 MJPEG;4K in name is input/loopout"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/uc2218-4k/"
+"summary": "Two channels: primary 1080p60 YUY2, secondary 1080p30 MJPEG; 4K in name is input/loopout"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 output documented"
   "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established"
-  "host_interface": "USB3.1 Gen1 5Gbit/s"
-  "hdmi_input": "HDMI2.0 primary up to4K60 plus second1080p HDMI"
-  "passthrough": "HDMI2.0 loopout4K60"
-  "capture_summary": "Two channels:primary1080p60 YUY2,secondary1080p30 MJPEG;4K in name is input/loopout"
+  "host_interface": "USB 3.1 Gen1 5 Gbit/s"
+  "hdmi_input": "HDMI 2.0 primary up to 4K60 plus second 1080p HDMI"
+  "passthrough": "HDMI 2.0 loopout 4K60"
+  "capture_summary": "Two channels: primary 1080p60 YUY2, secondary 1080p30 MJPEG; 4K in name is input/loopout"
   "capture_modes":
     - "width": 1920
       "height": 1080
       "fps": 60
       "format": "YUY2"
-      "source_url": "https://lilliputweb.com/uc2218-4k/"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Primary HDMI 2.0 path; both channels capture simultaneously"
+      "source_url": "https://www.lilliputuk.com/product/UC2218-4K/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Second HDMI input; both channels capture simultaneously"
+      "source_url": "https://www.lilliputuk.com/product/UC2218-4K/"
       "evidence_type": "seller"
   "uvc_uac": "UVC/UAC"
   "os_support": "Windows/Linux/macOS"
-  "audio": "HDMI,mic,line in,out"
+  "audio": "HDMI, mic, line in, out"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -42,6 +60,17 @@
     "title": "UC2218-4K specifications"
     "kind": "seller"
     "checked_at": "2026-10-10"
-"notes": []
-"research_status": "partial"
+  - "url": "https://www.avmatrix.com/products/uc2218-4k/"
+    "title": "UC2218-4K dual HDMI to USB 3.1 Gen1 capture vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor confirms simultaneous two-channel HDMI capture, 4K60 input detection, UVC/UAC, Windows/Linux/macOS."
+  - "url": "https://www.lilliputuk.com/product/UC2218-4K/"
+    "title": "UC2218-4K distributor specifications with per-channel USB rates"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Primary path up to 1080p60 YUY2; second HDMI up to 1080p30 MJPEG; 1080i hardware deinterlacing."
+"notes":
+  - "Re-verified 2026-10-11: secondary 1080p30 MJPEG channel added from distributor specs; vendor page confirms simultaneous dual capture."
+"research_status": "documented"
 "research_group": "professional_capture"

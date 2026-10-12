@@ -1,0 +1,69 @@
+"id": "kiloview-re-3"
+"brand": "Kiloview"
+"model": "RE-3"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/rack/re-3/"
+"summary": "Rack encoding card for RU01/RU03: 4K HDMI, 3G-SDI and USB inputs, up to 4Kp30 or 1080p60 H.264/H.265 with PIP/PBP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "1x RJ45 Ethernet on card; powered by RU01/RU03 chassis; web UI"
+  "hdmi_input": "HDMI 1.4b input up to 3840x2160p30"
+  "sdi_input": "3G-SDI input up to 1920x1080p60"
+  "usb_input": "USB-A or USB-C video input up to 1920x1080p60 listed"
+  "capture_summary": "4Kp30 H.264/H.265 over IP (HDMI); 1080p60 H.264/H.265 over IP (SDI or USB); PIP/PBP dual input"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; page states up to 4Kp30 or 1080p60 in H.264/H.265 with 4K HDMI input"
+      "source_url": "https://www.kiloview.com/en/products/rack/re-3/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; page states up to 1080p60 in H.264/H.265 with 3G-SDI input"
+      "source_url": "https://www.kiloview.com/en/products/rack/re-3/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB video input with timings to 1080p60 per product page; no USB value exists in the input enum so input is omitted"
+      "source_url": "https://www.kiloview.com/en/products/rack/re-3/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; single input or HDMI plus SDI simultaneously with PIP/PBP"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "streaming_protocols": "NDI HX2/HX3, SRT, RTMP/RTMPS, HLS, TS over UDP, RTSP, WHIP"
+  "audio": "4-channel embedded audio from SDI, HDMI and USB; 3.5 mm line in"
+  "os_support": "Web UI; chassis-level management"
+  "chassis": "Kiloview RU01 or RU03 rackmount chassis; encode-only card, no baseband decode output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/rack/re-3/"
+    "title": "Kiloview RE-3 4K Multi-interface Encoding Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K HDMI, 3G-SDI and USB inputs with up to 4Kp30 or 1080p60 H.264/H.265, PIP/PBP, RU01/RU03 chassis."
+"notes":
+  - "The page heading says up to 8 destinations while the body says up to four platforms simultaneously; both statements are retained without merging."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

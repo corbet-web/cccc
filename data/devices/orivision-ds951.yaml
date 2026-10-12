@@ -1,0 +1,33 @@
+"id": "orivision-ds951"
+"brand": "Orivision"
+"model": "ZY-DS951"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/ds901-h265-1080p-60-ip-to-sdi-video-decoder-with-loop-out"
+"origin": "China, Nantong"
+"summary": "H.265/H.264 IP decoder to dual SDI with loop-out; decodes 1080p60 with OLED status display and PoE support."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "RJ45 1000M Ethernet; standalone with web UI and OLED display; DC 12 V / 1 A"
+  "capture_modes": []
+  "video_output": "2x SDI outputs; outputs 1080p60/50/30/25, 720p and interlaced timings"
+  "decode_summary": "H.265/H.264 decode of 1 or 4 channels of 1080p or 9 channels of 720p"
+  "stream_input": "HTTP, HTTPS, RTSP, RTMP, SRT, UDP/RTP; embedded RTMP server; protocol conversion"
+  "audio": "AAC/MP3 decode with stereo output and adjustable volume; intro text also mentions AAC/G711"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "163 x 111 x 32 mm; 0.35 kg; 12 V DC / 1 A"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ds901-h265-1080p-60-ip-to-sdi-video-decoder-with-loop-out"
+    "title": "H.265 1080P@60 IP To SDI Video Decoder With Loop Out (ZY-DS951)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states dual SDI outputs, 1080p60, H.265/H.264 decode counts, PoE, OLED, RTMP server."
+"notes":
+  - "The page attributes PoE power to the sibling DS931, so no PoE is recorded for the ZY-DS951, whose header states DC 12 V / 1 A."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

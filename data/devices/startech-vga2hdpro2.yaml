@@ -1,0 +1,39 @@
+"id": "startech-vga2hdpro2"
+"brand": "StarTech.com"
+"model": "VGA2HDPRO2"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/vga2hdpro2"
+"summary": "Current VGA to HDMI scaler replacing the VGA2HDMIPRO; 3.5 mm plus S/PDIF audio, OSD and auto-resolution detection, to 1920x1200/1080p."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter/scaler; AC adapter included"
+  "passthrough": "HDMI output with scaled resolution selected via OSD; separate 3.5 mm and Toslink audio outputs"
+  "capture_summary": "No capture; VGA to HDMI scaling conversion, 1080p HD or 1920x1200 PC"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; scaler-based conversion with audio embedding"
+  "os_support": "Standalone operation; automatic display native-resolution detection"
+  "audio": "3.5 mm analog plus S/PDIF digital inputs combined into HDMI or passed to separate audio outputs"
+  "dimensions": "14.7 x 10.2 x 2.5 cm; 326 g; steel"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the converter does not output digitally-encrypted content."
+    "scope": "passthrough"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/vga2hdpro2_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/vga2hdpro2"
+    "title": "StarTech.com VGA2HDPRO2 VGA to HDMI scaler product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vga2hdpro2_datasheet.pdf"
+    "title": "StarTech.com VGA2HDPRO2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Stated as the direct replacement for the VGA2HDMIPRO; scales legacy low-resolution VGA for HDMI displays that dropped those timings."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

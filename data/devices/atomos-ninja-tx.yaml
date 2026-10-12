@@ -1,0 +1,65 @@
+"id": "atomos-ninja-tx"
+"brand": "Atomos"
+"model": "Ninja TX"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/ninja-tx-5-monitor-recorder/"
+"summary": "5-inch HDMI, 12G-SDI and Wi-Fi monitor-recorder; records up to 8Kp30 RAW and 4Kp60 video with NDI streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; CFexpress Type B and USB-C storage; built-in Wi-Fi 6E"
+  "hdmi_input": "1 x HDMI 2.0 input (rate unstated in spec table) and HDMI output up to 4K60p"
+  "sdi_input": "12G-SDI input/output"
+  "capture_summary": "RAW up to 6Kp60/8Kp30; 4K DCI/UHD up to 60p; 1080p up to 120p; NDI HX3 transmit and receive"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "conditions": "Vendor record table lists RAW up to 8Kp30; marketing ties up to 8Kp30 ProRes/RAW recording to SDI and HDMI inputs jointly without per-input scoping; spec table caps HDMI output at 4K60p."
+      "source_url": "https://web.archive.org/web/20260715222852/https://www.atomos.com/product/ninja-tx-5-monitor-recorder/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "input": "hdmi"
+      "conditions": "4K RAW from compatible cameras over HDMI."
+      "source_url": "https://web.archive.org/web/20260715222852/https://www.atomos.com/product/ninja-tx-5-monitor-recorder/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "conditions": "HDMI I/O section states 4Kp60; no SDI-side rate established."
+      "source_url": "https://web.archive.org/web/20260715222852/https://www.atomos.com/product/ninja-tx-5-monitor-recorder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "conditions": "HDMI I/O section states 1080p120; no SDI-side rate established."
+      "source_url": "https://web.archive.org/web/20260715222852/https://www.atomos.com/product/ninja-tx-5-monitor-recorder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes/RAW, Avid DNxHD/HR, H.265; NDI HX3 TX and RX included"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260715222852/https://www.atomos.com/product/ninja-tx-5-monitor-recorder/"
+    "title": "Atomos Ninja TX product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor headline claims up to 8Kp30 recording across SDI and HDMI inputs jointly while the spec table caps HDMI output at 4K60p; the input-side HDMI rate is unstated, so the 8K mode keeps null dimensions."
+  - "Built-in AirGlu timecode sync over RF/Bluetooth distinguishes this model from the TX GO."
+"research_status": "documented"
+"research_group": "professional_capture"

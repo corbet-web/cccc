@@ -1,0 +1,41 @@
+"id": "tbs-6322"
+"brand": "TBS"
+"model": "6322"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6322-dual-3g-sdi-pcie-encoder.html"
+"summary": "PCIe hardware-encoding card with two 3G/HD/SD-SDI inputs; per-input H.265/H.264 encode to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe x1; H.264/H.265 transport stream output, DVB software compatible"
+  "sdi_input": "2x SDI BNC inputs, 3G/HD/SD-SDI; 3G-SDI timings to 1920x1080p60 Level A and B"
+  "capture_summary": "Dual-channel 1080p60 H.265/H.264 hardware encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MPEG-TS"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per SDI input; two independent encoded streams"
+      "source_url": "https://www.tbsdtv.com/products/tbs6322-dual-3g-sdi-pcie-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 transport stream over PCIe for DVB software such as Tvheadend and DVBlast"
+  "os_support": "Windows and Linux, 64-bit and 32-bit drivers"
+  "audio": "SDI embedded audio, up to 4 stereo tracks, plus optional line in; MP2 encoding"
+  "dimensions": "142.5 x 68.9 mm; 200 g; 6 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6322-dual-3g-sdi-pcie-encoder.html"
+    "title": "TBS6322 dual 3G-SDI PCIe encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "encoded_oem"

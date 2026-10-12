@@ -1,0 +1,30 @@
+"id": "lenkeng-lkv372a"
+"brand": "Lenkeng"
+"model": "LKV372A"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20160929051718/http://www.lenkeng.com:80/ProductDetails_LKV372A_93.html"
+"summary": "Discontinued 1080p HDMI extender pair to 50 m over CAT6 with adaptive cable tuning and IR passback."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX pair in aluminium housings with wall-mount design"
+  "hdmi_input": "HDMI input; ceiling 1080p"
+  "conversion": "Extension to 50 m over CAT6 or better; uncompressed signal with uncompressed audio output such as LPCM; adaptive cable tuning; IR passback; plug and play"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20160929051718/http://www.lenkeng.com:80/ProductDetails_LKV372A_93.html"
+    "title": "LKV372A HDMI extender (vendor page, archived 2016-09-29)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/stop"
+    "title": "Lenkeng discontinued products listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists this model among discontinued products; the specifications come from an archived vendor page snapshot of 2016-09-29, which exposes less detail than a full parameter table, and no HDCP statement is established from the consulted text."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

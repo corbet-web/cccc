@@ -1,0 +1,44 @@
+"id": "pinnacle-video-transfer"
+"brand": "Pinnacle"
+"model": "Video Transfer 8230-10022-11"
+"category": "standalone_recorder"
+"origin": "Brand origin not verified"
+"summary": "Standalone one-touch H.264 recorder from composite or S-Video direct to iPod, PSP or USB storage."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "No PC required; records to USB storage, iPod or PSP"
+  "hdmi_input": null
+  "passthrough": "No loopout documented; a splitter is needed to monitor while recording"
+  "capture_summary": "H.264 with Good/Better/Best ladders at 320x240; Best reaches full resolution at high bitrate per conflicting retail text"
+  "capture_modes":
+    - "width": 320
+      "height": 240
+      "fps": null
+      "format": "MPEG-4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Good/Better/Best quality ladder from 512 kbps to 1.5 Mbps video; frame rate not stated"
+      "source_url": "https://www.bhphotovideo.com/c/product/560749-REG/Pinnacle_8230_10022_11_Video_Transfer_Direct_to_Device_Capture.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 hardware encoding"
+  "standalone_recording": "USB 2.0 hard drive or flash drive (FAT16/32), iPod or PSP"
+  "os_support": "Standalone; no PC required"
+  "audio": "Stereo audio RCA input; 64 to 128 kbps stereo audio at 48 kHz across the ladder"
+  "analog_input": "Composite RCA and S-Video in; NTSC, PAL and SECAM video systems"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/560749-REG/Pinnacle_8230_10022_11_Video_Transfer_Direct_to_Device_Capture.html"
+    "title": "Pinnacle Video Transfer retail spec page"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "States standalone H.264 capture from S-Video/composite to iPod, PSP or USB storage with a 320x240 quality ladder."
+"notes":
+  - "The same page says Best is captured at full resolution and high bitrate while tabulating Best as 320x240 at 1.5 Mbps; both statements are preserved and only the tabulated figure is a structured mode."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

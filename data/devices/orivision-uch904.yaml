@@ -1,0 +1,78 @@
+"id": "orivision-uch904"
+"brand": "Orivision"
+"model": "UCH904"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/4-in-1-hdmi-4k60hz-capture-card-with-loopout"
+"origin": "China, Nantong"
+"summary": "4-channel HDMI capture box over USB 3.2 Gen 2; 4K60 MJPEG or 4K30 YUV with per-channel loop-out and 100 W PD charging."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Type-C USB 3.2 Gen 2x1 at 10 Gbps; UVC 1.0 presenting four video devices; PD fast charging to 100 W"
+  "hdmi_input": "4x HDMI inputs at 4096x2160 at 60 Hz YUV420 or 30 Hz YUV444 plus stereo line audio input"
+  "passthrough": "4x HDMI loop-outs at 4096x2160 at 60 Hz YUV420 or 30 Hz YUV444"
+  "capture_summary": "4096x2160 at 60 Hz MJPEG, 3840x2160 at 30 Hz YUV420, 1080p60 YUV422 and 1080p120 MJPEG"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC MJPEG output mode"
+      "source_url": "https://www.orivisiontech.com/4-in-1-hdmi-4k60hz-capture-card-with-loopout"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC YUV420/NV12 output mode"
+      "source_url": "https://www.orivisiontech.com/4-in-1-hdmi-4k60hz-capture-card-with-loopout"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC YUV422 output mode; all 4 channels captured simultaneously"
+      "source_url": "https://www.orivisiontech.com/4-in-1-hdmi-4k60hz-capture-card-with-loopout"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC MJPEG output mode"
+      "source_url": "https://www.orivisiontech.com/4-in-1-hdmi-4k60hz-capture-card-with-loopout"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG output modes; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output in YUV422, MJPEG, RGB24 and NV12 with wide per-format rate tables"
+  "audio": "Stereo line audio input on channel 1; 48 kHz/24-bit stereo with 5.1 support"
+  "os_support": "Windows XP/7/8/10/11, Android 5.0 and above, macOS"
+  "dimensions": "165 x 82 x 13 mm; 220 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/4-in-1-hdmi-4k60hz-capture-card-with-loopout"
+    "title": "4 Channels HDMI To UVC/USB3.0 4K60hz Capture Card with Loopout (UCH904)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4x 4K60 HDMI in/loop, UVC modes to 4096x2160 at 60 MJPEG and 4K30 YUV, 10 Gbps Type-C."
+"notes":
+  - "Only headline per-format combinations are recorded; the full per-format rate tables are wider than listed here."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

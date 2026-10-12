@@ -1,0 +1,87 @@
+"id": "aja-io-xt"
+"brand": "AJA Video Systems"
+"model": "Io XT"
+"category": "thunderbolt_capture"
+"manufacturer_url": "https://www.aja.com/products/io-xt"
+"origin": "United States"
+"summary": "Discontinued Thunderbolt 1 desktop I/O with HDMI 1.3 input for HD/SD ingest to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "2x Thunderbolt 1"
+  "hdmi_input": "1x HDMI 1.3 input (30-bit RGB/YUV) plus 1x HDMI 1.4 output; HD/SD ingest"
+  "sdi_input": "3G-SDI (SMPTE 425) plus 1.5G-SDI (SMPTE 292M) and 270 Mbps SDI (SMPTE 259M-C) input"
+  "passthrough": "HDMI output for monitoring; HDMI loop mode not established"
+  "capture_summary": "HD/SD HDMI or SDI ingest to 1080p60; 2K 1080p limited to 23.98-25"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.3 input"
+      "source_url": "https://www.aja.com/products/io-xt/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; shared SDI/HDMI format table, no HDMI-only pairing"
+      "source_url": "https://www.aja.com/products/io-xt/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.3 input"
+      "source_url": "https://www.aja.com/products/io-xt/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; shared SDI/HDMI format table, no HDMI-only pairing"
+      "source_url": "https://www.aja.com/products/io-xt/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "audio": "8-channel HDMI embedded audio, 16/24-bit 48 kHz"
+  "os_support": "Mac/PC era Desktop Software (modern-OS support not established)"
+"notes":
+  - "Page marked no-longer-available and replaced by Io X3."
+  - "Predates HDR; no HDR statement exists for this model."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP is not supported on either input or output, and HDCP-bearing input sources are not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://www.aja.com/support/item-download/6703/AJA_Manual_Io-4K-XT_Manual_v15.5.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/io-xt"
+    "title": "Io XT product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/io-xt/spec-sheet.pdf"
+    "title": "Io XT spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/support/item-download/6703/AJA_Manual_Io-4K-XT_Manual_v15.5.pdf"
+    "title": "Io 4K/XT manual v15.5"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

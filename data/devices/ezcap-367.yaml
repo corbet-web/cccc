@@ -1,0 +1,66 @@
+"id": "ezcap-367"
+"brand": "ezcap"
+"model": "367 Live Stream Mixer"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap367"
+"summary": "Two-HDMI live mixer presenting program output as a USB camera with preview output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen1 webcam output"
+  "hdmi_input": "2x HDMI 1.4; up to 2160p30, 1440p60, 1080p60"
+  "passthrough": "HDMI program and preview outputs; up to 2160p30"
+  "capture_summary": "2160p30, 1440p60, 1080p60 and 720p60 USB output in MJPEG/NV12/I420/YUY2/RGB24 classes"
+  "capture_modes":
+    - "width": null
+      "height": 2160
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution stated as 2160p only; maximum USB output"
+      "source_url": "https://www.ezcap.com/ezcap367"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution stated as 2160p only; maximum USB output"
+      "source_url": "https://www.ezcap.com/ezcap367"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution stated as 1080p only; maximum USB output"
+      "source_url": "https://www.ezcap.com/ezcap367"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64; macOS 11/12"
+  "dimensions": "159 x 107 x 54 mm; 560 g"
+  "audio": "Audio mixing knobs stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap367"
+    "title": "ezcap367 Live Stream Mixer official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Resolutions are stated in shorthand form, so widths are left null rather than assumed."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

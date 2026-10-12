@@ -1,0 +1,44 @@
+"id": "ezcap-312"
+"brand": "ezcap"
+"model": "312 Game Link Pro"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap312"
+"summary": "Older game capture box with physical audio mixing knobs; 4K60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB; page mentions USB 2.0 compatibility and requires a powered USB 3.0 port"
+  "hdmi_input": "HDMI version unstated; up to 2160p60 claimed"
+  "passthrough": "HDMI out; 4K60 input and passthrough claimed"
+  "capture_summary": "Recording up to 1080p60 claimed without a format breakdown"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Peak recording claim; no format or per-mode table stated"
+      "source_url": "https://www.ezcap.com/ezcap312"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 7/8/10, OS X 10.9 and above, Linux"
+  "dimensions": "87 x 65 x 22 mm; 148 g"
+  "audio": "HDMI plus microphone and line mixing with volume knobs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap312"
+    "title": "ezcap312 Game Link Pro official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The listed 480p through 2160p resolutions read as supported input and passthrough timings, not capture modes."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

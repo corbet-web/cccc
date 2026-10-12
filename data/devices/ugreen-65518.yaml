@@ -1,0 +1,46 @@
+"id": "ugreen-65518"
+"brand": "UGREEN"
+"model": "65518"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "FPGA-based HDMI box with 4K60 loop-out and 4K30 capture over USB 3.2 Gen 1."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C/A, USB 3.2 Gen 1 5 Gbps"
+  "hdmi_input": "HDMI 2.0, up to 4K@60Hz"
+  "passthrough": "HDMI loop-out up to 4K@60Hz"
+  "capture_summary": "4K30; YUY2/NV12/RGB24 record formats listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/UGREEN-HDMI-Video-Capture-Card/dp/B0DPW538R2"
+      "evidence_type": "seller"
+  "onboard_encoding": "FPGA processing advertised; H.264/H.265 output not documented"
+  "os_support": "Windows XP/8.1/10/11; macOS; Linux; iPadOS 17; Android"
+  "hdr_capture": "Not established; listing imagery mentions HDR without tying it to capture"
+  "audio": "HDMI embedded audio plus 3.5 mm microphone in, line in and audio out; up to 24-bit/48 kHz"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Listing says PS4/PS5 need HDCP disabled for streaming through the card."
+    "scope": "capture"
+    "source_url": "https://www.amazon.com/UGREEN-HDMI-Video-Capture-Card/dp/B0DPW538R2"
+    "evidence_type": "seller"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/UGREEN-HDMI-Video-Capture-Card/dp/B0DPW538R2"
+    "title": "UGREEN 65518 brand-store listing: FPGA 4K30 capture, 4K60 loop-out"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No vendor-hosted product page was found; the brand-store marketplace listing is the best available source."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

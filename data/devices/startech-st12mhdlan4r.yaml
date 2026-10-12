@@ -1,0 +1,35 @@
+"id": "startech-st12mhdlan4r"
+"brand": "StarTech.com"
+"model": "ST12MHDLAN4R"
+"category": "ip_decoder"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st12mhdlan4r"
+"summary": "Add-on 4K30 AV-over-IP receiver for the ST12MHDLAN4K kit; decodes networked HDMI to one display with RS232 passthrough."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver; RJ45 LAN port for Cat5e/6 network or direct 100 m link"
+  "ip_input": "4K30 AV-over-IP network receiver at 480-850 Mbps per pair with 200 ms latency; scales to 16 transmitters and 256 receivers"
+  "passthrough": "HDMI output to the attached display; no loop-through"
+  "capture_summary": "Decode-only: 4K30 AV-over-IP reception for the ST12MHDLAN4K system"
+  "capture_modes": []
+  "onboard_encoding": "AVoIP decode for display output; codec not named"
+  "os_support": "Standalone operation; iOS/Android video-control app for routing and video walls"
+  "audio": "HDMI audio to the display"
+  "dimensions": "13.1 x 11.7 x 3.0 cm; 594 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st12mhdlan4r"
+    "title": "StarTech.com ST12MHDLAN4R 4K HDMI over IP receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st12mhdlan4r_datasheet.pdf"
+    "title": "StarTech.com ST12MHDLAN4R datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only endpoint that works only with ST12MHDLAN4K transmitters per the datasheet."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

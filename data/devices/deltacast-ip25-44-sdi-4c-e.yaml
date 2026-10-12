@@ -1,0 +1,77 @@
+"id": "deltacast-ip25-44-sdi-4c-e"
+"brand": "Deltacast"
+"model": "DELTA-IP25-44-SDI-4c-e"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-ip25-44-sdi-4c-e/"
+"summary": "Full-height 25GbE ST 2110 plus quad 12G-SDI bidirectional I/O board with genlock and LTC."
+"specs":
+  "host_interface": "PCIe Gen3 x8; half-length, full-height"
+  "sdi_input": "4 bidirectional 12G-SDI ports, independently inputs or outputs; HD-BNC"
+  "ip_input": "Redundant 25GbE port with ST 2110 transmit and receive; SFP cages; PTP ST2059-2 sync; in-band and out-of-band NMOS support"
+  "sync": "Analog genlock in and out plus LTC in, in addition to PTP"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to 4K60 in SDI and in IP; up to 4 simultaneous 1080p SDI channels"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Vendor states up to 4K60 handling in SDI."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-ip25-44-sdi-4c-e/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "ip"
+      "conditions": "Vendor states up to 4K60 handling in IP."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-ip25-44-sdi-4c-e/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Vendor states up to 4 simultaneous 1080p SDI channels."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-ip25-44-sdi-4c-e/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "ip"
+      "conditions": "Vendor states up to four 1080p inputs and four 1080p outputs in IP."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-ip25-44-sdi-4c-e/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ST 2110-22 JPEG-XS encode and decode stated; no H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-ip25-44-sdi-4c-e/"
+    "title": "DELTA-IP25-44-SDI-4c-e product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Same channel and format scope as the low-profile DELTA-IP25-44-SDI-4c-elp; differs in form factor and dedicated sync."
+  - "No HDR or HDCP behaviour is stated on the vendor page, so neither is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

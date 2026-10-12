@@ -1,0 +1,31 @@
+"id": "unisheen-jm3200"
+"brand": "Unisheen"
+"model": "JM3200"
+"category": "ip_decoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/jm3200--professional-4k-h265-hardware-video-decoder-with-srt--ultra-low-latency"
+"summary": "4K H.265/H.264 hardware video decoder with HDMI and composite outputs, SRT input and ultra-low latency."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "100M Ethernet; standalone website and CGI management"
+  "capture_summary": "No capture; IP stream decoding to local video outputs"
+  "capture_modes": []
+  "video_output": "HDMI 1.4 and CVBS; output resolutions to 3840x2160p60"
+  "stream_input": "SRT, UTP, HTTP, RTSP, RTMP, HLS, FLV and UDP multicast/unicast; ONVIF scan"
+  "decoding": "H.265/H.264 baseline/main/high profile level 5.0; decode resolutions to 3840x2160p30; single-stream transcode"
+  "audio": "HDMI and RCA stereo"
+  "dimensions": "115(138)x95x30 mm"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "Output timing list reaches 2160p60 while the stated decoding resolution ceiling is 2160p30; no capture mode is invented from either."
+"sources":
+  - "url": "https://www.unisheen.cn/jm3200--professional-4k-h265-hardware-video-decoder-with-srt--ultra-low-latency"
+    "title": "JM3200 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

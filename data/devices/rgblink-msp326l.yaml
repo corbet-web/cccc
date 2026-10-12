@@ -1,0 +1,40 @@
+"id": "rgblink-msp326l"
+"brand": "RGBlink"
+"model": "MSP 326L 601-1326-01-0"
+"category": "ip_decoder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/msp-326l.html"
+"summary": "4K60 H.265/H.264 decoder and transcoder with HDMI and CVBS outputs and multi-protocol streaming."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone; RJ45 H.265 IP input; web management with ONVIF check; DC 12 V/1.5 A; 4 W"
+  "hdmi_input": "No baseband video input; decodes H.264/H.265 IP streams with input listings to 4096x2160"
+  "passthrough": "HDMI output to 4096x2160p60 and 3840x2160p60; BNC CVBS output at 480i/576i"
+  "capture_summary": "Decodes IP streams to HDMI/CVBS; no host capture output"
+  "capture_modes": []
+  "onboard_encoding": "Transcodes H.264/H.26x with AAC audio; transcode resolution, fps and bitrate pairings not stated"
+  "encoded_host_output": "Decodes H.265, H.264, MJPEG, MPEG2, MPEG4, AVS and AVS2 from RTMP, RTMPS, RTSP, HTTP TS, HTTP FLV, HLS, UDP and RTP multicast, and SRT"
+  "standalone_recording": "Recording is not stated for this model"
+  "audio": "3.5 mm audio output with 2-channel output; decode and transcode sampling at 44.1 and 48 kHz"
+  "dimensions": "155 x 93 x 32 mm; 0.28 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-h-264-h.265-encoder-decoder/msp-326l.html"
+    "title": "MSP 326L H.265 decoder and transcoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://omo-oss-file110.thefastfile.com/portal-saas/pg2025090214252856546/cms/file/msp326l_specification_en_v1.0_20200826.pdf"
+    "title": "MSP 326L Specification V1.0 vendor PDF (linked from the product page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Direct fetch without browser headers returns 403; the PDF text was verified by download with standard browser headers on 2026-10-11."
+"notes":
+  - "The product page spec tab renders empty; the decode, transcode, protocol and output details above were verified in the linked vendor specification PDF."
+  - "The PDF prints the transcode video line as H.264/H.26, truncated; quoted as printed."
+  - "Decode-only devices carry no capture modes by convention; decode ceilings are described here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

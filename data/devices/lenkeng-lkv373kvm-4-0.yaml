@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv373kvm-4-0"
+"brand": "Lenkeng"
+"model": "LKV373KVM-4.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/198/type/types"
+"summary": "1080p60 HDMI KVM extender kit to 120 m over network cable with remote USB console access."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit"
+  "hdmi_input": "HDMI 1.3 input; ceiling 1080p60 within a 640x480 to 1920x1080 at 60 Hz list"
+  "conversion": "Extension to 120 m over network cable; remote console access to a computer system over USB keyboard and mouse; 20 Mbps video bandwidth"
+  "audio": "PCM audio at 44.1 and 48 kHz"
+  "power": "Supply voltage not stated; TX under 3.5 W, RX under 3.5 W"
+  "dimensions": "109.6 (L) x 89.5 (W) x 26.3 (H) mm per unit; TX 240 g, RX 240 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 1.3 with HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/198/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/198/type/types"
+    "title": "LKV373KVM-4.0 KVM extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "KVM keyboard and mouse control rides on this extender; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,54 @@
+"id": "linkpi-enc2-pro"
+"brand": "LinkPi"
+"model": "ENC2 PRO"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/788"
+"origin": "China"
+"summary": "Dual-input HDMI 2.0 encoder up to 4K60 per input with H.265 Main10 support; encodes 4K30x2 with TF-card recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45; web UI"
+  "hdmi_input": "2x HDMI 2.0 up to 4K60 each"
+  "passthrough": "No loop or monitor output stated"
+  "capture_summary": "4K30x2 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Two HDMI inputs; 4K30x2 encode per vendor capability header"
+      "source_url": "https://linkpi.cn/archives/788"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main and Main10, MJPEG/JPEG Baseline; up to 200 Mbps; SmartP/DualP; CBR/VBR/AVBR; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, HTTP, HLS, UDP unicast/multicast, NDI (licence notes apply), ONVIF"
+  "standalone_recording": "TF card multi-format synchronous recording; container formats not stated"
+  "audio": "HDMI input; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "250x130x30 mm"
+  "power": "DC 12 V 2 A; under 15 W"
+"notes":
+  - "No loop output, recording container list, SRT row, or decode spec were found in the opened vendor page."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims":
+  - "statement": "Vendor specs name the Hi3559AV100 main chip."
+    "source_url": "https://linkpi.cn/archives/788"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/788"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/788"
+    "title": "LinkPi ENC2 PRO encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

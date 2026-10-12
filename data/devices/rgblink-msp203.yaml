@@ -1,0 +1,32 @@
+"id": "rgblink-msp203"
+"brand": "RGBlink"
+"model": "MSP 203 600-0203-01-0"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-converter/msp-203.html"
+"summary": "SDI to HDMI mini converter to 1080p60 with SDI loop and analog or AES/EBU audio inputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; 12 V DC plug pack; 1.5 A max"
+  "hdmi_input": "No HDMI input; converts one SDI input with loop to one HDMI 1.3 output"
+  "sdi_input": "SDI input to 1080p60 (SMPTE 259M, 292, 297; BT.601/656); 2 balanced analog audio or 1 AES/EBU digital audio inputs"
+  "passthrough": "SDI loop output plus HDMI output carrying 480i to 1080p60"
+  "capture_summary": "Protocol conversion only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; FPGA-style protocol conversion"
+  "audio": "2 balanced analog audio inputs or 1 digital AES/EBU input per the intro"
+  "dimensions": "98 x 92.9 x 23.5 mm; 0.2 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-converter/msp-203.html"
+    "title": "MSP 203 SDI to HDMI mini converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No scaling claim is stated; input and output resolution lists match at 1080p60 maximum."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

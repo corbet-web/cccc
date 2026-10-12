@@ -1,0 +1,65 @@
+"id": "blackmagic-decklink-mini-recorder-hd"
+"brand": "Blackmagic Design"
+"model": "DeckLink Mini Recorder HD"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "PCIe capture card with HDMI 2.0 and 3G-SDI inputs for SD and HD formats up to 1080p60 (2Kp60 DCI on the SDI path only)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCI Express 1 lane generation 2"
+  "hdmi_input": "1 x HDMI 2.0 type A connector; SD and HD switchable"
+  "capture_summary": "1080p60 uncompressed or compressed via Desktop Video over HDMI and SDI; 2Kp60 DCI on the SDI path only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "SDI video standards list 2K DCI to 2Kp60; HDMI is switchable between SD and HD only."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "8 channels embedded HDMI audio in SD and HD"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (Mini Recorder HD section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "2Kp60 DCI standards are listed in the SDI section only; HDMI section lists SD and HD, so no 2K HDMI capture mode is recorded."
+  - "HDMI outputs on related DeckLink monitor models are playback outputs, not loop-through; this recorder model has inputs only."
+"research_status": "documented"
+"research_group": "professional_capture"

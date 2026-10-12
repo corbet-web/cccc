@@ -1,0 +1,35 @@
+"id": "lenkeng-lkv473kvm"
+"brand": "Lenkeng"
+"model": "LKV473KVM"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/249/type/types"
+"summary": "4K60 HDMI KVM extender kit to 120 m over CAT6 with one-to-many switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 1 A each"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4096x2160 at 60 Hz and 1080p60"
+  "conversion": "Extension over CAT5/5e/6 to 120 m on CAT6 via gigabit switch with one-to-one and one-to-many topologies; KVM control passback"
+  "latency": "Vendor latency ranges 80 to 110 ms at 1080p and 120 to 170 ms at 4K60"
+  "audio": "LPCM 2.0 output"
+  "power": "TX and RX on DC 5 V / 1 A; TX 3.5 W or less, RX 2.5 W or less"
+  "dimensions": "TX/RX 109.6 (L) x 89.5 (W) x 26.3 (H) mm; TX 240 g, RX 243 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 1.4 and HDCP 2.2 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/249/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/249/type/types"
+    "title": "LKV473KVM KVM extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "KVM keyboard and mouse control rides on this extender; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

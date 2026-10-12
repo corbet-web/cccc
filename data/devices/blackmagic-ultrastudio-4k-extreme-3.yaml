@@ -1,0 +1,76 @@
+"id": "blackmagic-ultrastudio-4k-extreme-3"
+"brand": "Blackmagic Design"
+"model": "UltraStudio 4K Extreme 3"
+"category": "thunderbolt_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/ultrastudio"
+"summary": "2 rack unit Thunderbolt 3 capture and playback box with HDMI 2.0 input, 12G-SDI, analog video and audio, and hardware H.265 encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Thunderbolt 3 for Mac and Windows, or PCI Express 4 lane generation 2 via cable kit"
+  "hdmi_input": "HDMI 2.0 type A connector with support for 2160p60"
+  "capture_summary": "2160p60 and 1080p60 via Desktop Video codecs over HDMI and SDI; hardware H.265 encoder present with no stated capture resolution"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Vendor lists 2160p60 in the SDI video standards table."
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Vendor lists 1080p60 in the SDI video standards table."
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware based real-time H.265 encoder stated; vendor does not tie it to a capture resolution, so no H.265 mode is recorded"
+  "os_support": "Mac and Windows over Thunderbolt; Linux over PCI Express path"
+  "audio": "Embedded HDMI audio; XLR analog and AES digital audio on the box"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "title": "UltraStudio technical specifications (4K Extreme 3 section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudio"
+    "title": "UltraStudio model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Category is other because the primary host link is Thunderbolt 3, not USB video class."
+  - "The H.265 hardware encoder is stated without a capture resolution, so coupling it with the 2160p60 HDMI timing would invent a mode; it is kept as a device-level claim only."
+  - "Vendor lists HDR metadata packing with HLG and PQ transfer characteristics, but HDR capture per mode is not explicit, so HDR stays null."
+"research_status": "documented"
+"research_group": "professional_capture"

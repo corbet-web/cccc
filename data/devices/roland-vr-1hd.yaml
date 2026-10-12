@@ -1,0 +1,59 @@
+"id": "roland-vr-1hd"
+"brand": "Roland"
+"model": "VR-1HD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vr-1hd/"
+"origin": "Japan"
+"summary": "Three-HDMI streaming mixer with USB program output up to 1080p30; pixel format not stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-B device port for USB video/audio streaming and remote control; USB-A host for flash drive stills"
+  "hdmi_input": "3 x HDMI type A with scalers; HDCP supported; multi-format up to 1080p and WUXGA PC timings"
+  "capture_summary": "1080p30 and 720p60 USB program output; pixel format not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 1080/29.97p and 1080/25p by system frame-rate setting; pixel format not stated."
+      "source_url": "https://proav.roland.com/global/products/vr-1hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 720/59.94p and 720/50p by system frame-rate setting; pixel format not stated."
+      "source_url": "https://proav.roland.com/global/products/vr-1hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "USB output encoding not named; no hardware streaming engine or disk recording on this model"
+  "os_support": "Remote control from PC; USB output works with webcam-compatible streaming software"
+  "audio": "20-channel mixer per comparison chart; headset and embedded HDMI audio; USB stereo 48 kHz 16-bit"
+"notes":
+  - "The vendor USB list also names 854x480 rows; only the 1080p and 720p rows are recorded as modes."
+  - "The comparison chart confirms USB 3.0 streaming up to 1080/30p with no direct LAN streaming or SD recording."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vr-1hd/specifications/"
+    "title": "Roland VR-1HD specifications (HDMI inputs, USB stream formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/vr-series_streaming_switcher_comparison/"
+    "title": "Roland VR-series comparison (USB streaming column)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vr-1hd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

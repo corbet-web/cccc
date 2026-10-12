@@ -4,14 +4,16 @@
 "category": "pcie_capture"
 "origin": "Taiwan"
 "manufacturer_url": "https://www.yuan.com.tw/product/105"
-"summary": "4K60raw capture;higherinput abilitymaydiffer"
+"summary": "4K60 raw capture; higher input timings may differ"
 "specs":
-  "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A"
+  "input_interfaces":
+    - "hdmi"
+  "onboard_encoding": "Manufacturer built-in hardware encode N/A"
   "encoded_host_output": "Raw pixel data"
-  "host_interface": "M.2TypeM PCIe×4"
-  "hdmi_input": "HDMI2.0 up to4096×2160p60"
-  "passthrough": "HDMI2.0loopthrough4K60"
-  "capture_summary": "4K60raw capture;higherinput abilitymaydiffer"
+  "host_interface": "M.2 Type M PCIe x4"
+  "hdmi_input": "HDMI 2.0 up to 4096x2160p60"
+  "passthrough": "HDMI 2.0 loop-through 4K60"
+  "capture_summary": "4K60 raw capture; higher input timings may differ"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -20,10 +22,10 @@
       "codec": null
       "source_url": "https://www.yuan.com.tw/product/105"
       "evidence_type": "manufacturer"
-  "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels"
-  "audio": "Stereo16bit32–48kHz"
-  "dimensions": "22×80mm plus85×23mmconnectorboard"
-  "hdr_capture": "HDR10/HLG;10bitP010 listed"
+  "os_support": "Windows / Linux 4.8+; ARM / Jetson selected models"
+  "audio": "Stereo 16-bit 32-48 kHz"
+  "dimensions": "22x80 mm plus 85x23 mm connector board"
+  "hdr_capture": "HDR10 / HLG; 10-bit P010 listed"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -43,9 +45,10 @@
   - "url": "https://www.yuan.com.tw/product/105"
     "title": "SC710N1 M2 HDMI2.0 with Loop specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "notes":
-  - "8K60does not establish4K120;4K120 absent from listed modes."
+  - "8K60 does not establish 4K120; 4K120 absent from listed modes."
+  - "Spec tab re-checked 2026-10-11: single HDMI 2.0 input, 4096x2160 and 3840x2160 at up to 60fps, P010 capture / preview format listed, HDR10 / HLG listed as a feature."
 "research_status": "partial"
 "research_group": "professional_capture"

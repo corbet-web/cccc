@@ -1,0 +1,42 @@
+"id": "accsoon-seemo"
+"brand": "Accsoon"
+"model": "SeeMo"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/accsoon-seemo/"
+"summary": "HDMI-to-iPhone/iPad adapter; turns iOS devices into monitors with app-side H.264 recording and RTMP streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C output to iPhone/iPad via USB-C cable; NP-F battery powered and powers the attached iOS device"
+  "hdmi_input": "HDMI-A input; 1080p up to 60fps and 720p up to 60fps"
+  "capture_summary": "1080p60 H.264 recording in the Accsoon SEE app; output 1080p 60/50/30/25/24 and 720p 60/50"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Recording by the Accsoon SEE app on the attached iPhone/iPad"
+      "source_url": "https://accsoon.com/accsoon-seemo/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard file encoder; H.264 recording with AAC 48 kHz 16-bit audio happens in the phone app"
+  "audio": "AAC 48 kHz 16-bit audio in app recordings"
+  "os_support": "iOS 12.0 or later; iPhone 8 and later plus listed iPad models"
+  "dimensions": "50 x 39 x 80 mm; 75 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/accsoon-seemo/"
+    "title": "Accsoon SeeMo product page with video input/output format tables and model comparison"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This is an interface accessory, not a standalone recorder: without a compatible iPhone/iPad and the SEE app it captures nothing."
+  - "The page lists further output rates (1080p 50/30/25/24, 720p 60/50) recorded in the capture summary; only the peak 1080p60 mode is recorded structurally."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

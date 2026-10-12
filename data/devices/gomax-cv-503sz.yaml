@@ -1,0 +1,35 @@
+"id": "gomax-cv-503sz"
+"brand": "GoMax"
+"model": "CV-503SZ"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/8"
+"origin": "Taiwan"
+"summary": "HDMI 2.0a to 3G/HD/SD-SDI scaler converter with clock cleaning."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 2.0 input; 4K UHD timings accepted, SDI output to 1080p60"
+  "conversion": "HDMI scaled and converted to 3G/HD/SD-SDI with source-independent low-jitter output"
+  "passthrough": "Two SDI outputs and one HDMI loopout stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Audio and video conversion between HDMI and SDI"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/8"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/8"
+    "title": "GoMax CV-503SZ HDMI to SDI scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Clock-cleaning output distinguishes this unit from non-scaler converters."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,40 @@
+"id": "atomos-zato-connect"
+"brand": "Atomos"
+"model": "Zato Connect"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "5-inch connected monitor that streams over Wi-Fi/Ethernet and records H.264 backups to SD card."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone streamer-recorder; SD/SDHC/SDXC UHS-I slot up to 128 GB; USB UVC webcam output to conferencing apps"
+  "hdmi_input": "1 x HDMI 1.4 input and loop output plus USB-C video input"
+  "capture_summary": "1080p up to 60 H.264 recording from HDMI; 1080p30 from USB; livestreaming with overlays"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "conditions": "Recording from the HDMI input to SD card; 1080p60 figure from the seller specification table, vendor describes H.264 backup recording of the input or livestream."
+      "source_url": "https://www.bhphotovideo.com/c/product/1710450-REG/atomos_atomzatc01_zato_connect_5_network_connected.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 recording to SD card; streaming through Atomos Cloud Studio"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240627092750/https://www.atomos.com/explore/zato-connect/"
+    "title": "Atomos Zato Connect page (archived 2024)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1710450-REG/atomos_atomzatc01_zato_connect_5_network_connected.html"
+    "title": "Seller specification listing for Zato Connect"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor page states H.264 recording without a resolution; the 1080p60 HDMI figure comes from the seller specification table, which also lists 1080p30 for USB sources."
+  - "The seller table gives HDMI/USB formats of 1080p up to 59.94 and 720p rates with AAC/PCM audio."
+"research_status": "documented"
+"research_group": "professional_capture"

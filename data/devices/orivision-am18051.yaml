@@ -1,0 +1,29 @@
+"id": "orivision-am18051"
+"brand": "Orivision"
+"model": "AM18051"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/ORIVISION-50M-164FT-HDMI-Wireless-Extender-pd577644148.html"
+"origin": "China, Nantong"
+"summary": "White-cable wireless HDMI transmitter/receiver to 50 m open space with 80 ms latency and mini/micro HDMI plus Type-C adapters."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX/RX kit with standard HDMI and USB ports; plug-and-play without app or Wi-Fi"
+  "hdmi_input": "HDMI transmitter and receiver interfaces with automatic display-mode detection; transmitter decoding to 1080p60 with 1080p60 receiver output"
+  "conversion": "Wireless extension to 50 m open space over Wi-Fi with automatic equalization; 80 ms latency claimed"
+  "audio": "HDMI audio with video"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/ORIVISION-50M-164FT-HDMI-Wireless-Extender-pd577644148.html"
+    "title": "ORIVISION 50M/164FT HDMI Wireless Extender (AM18051)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 50 m wireless extension with 80 ms latency and adapter set."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

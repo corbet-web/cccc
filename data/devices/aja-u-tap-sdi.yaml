@@ -1,0 +1,61 @@
+"id": "aja-u-tap-sdi"
+"brand": "AJA Video Systems"
+"model": "U-TAP SDI"
+"category": "usb_capture"
+"manufacturer_url": "https://www.aja.com/products/u-tap-sdi"
+"origin": "United States"
+"summary": "Bus-powered UVC/UAC 3G-SDI capture dongle to 1080p60 with loop output and driverless Mac/Windows/Linux ingest."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0 (USB 3.2 Gen 1) UVC/UAC, bus-powered; USB 2.0 compatible at reduced capability"
+  "sdi_input": "1x 3G-SDI input (SMPTE-259/292/424, YCbCr 4:2:2 10-bit) with 2-channel 24-bit 48 kHz embedded audio"
+  "passthrough": "1x 3G-SDI loop output; loop semantics not established as capture"
+  "capture_summary": "HD/SD SDI ingest to 1080p60 plus scaled USB rasters down to 176x144; host governs achievable formats"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV (UVC)"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; capture is 16-bit/pixel YUV with input truncated as required"
+      "source_url": "https://www.aja.com/products/u-tap-sdi"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUV (UVC)"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input or scaled USB raster; host-dependent"
+      "source_url": "https://www.aja.com/products/u-tap-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw UVC frames; encoded output depends on software"
+  "uvc_uac": "UVC/UAC stated; no driver install needed"
+  "audio": "2-channel SDI embedded in (24-bit) captured as 2-channel 16-bit 48 kHz"
+  "os_support": "macOS, Windows, Linux (UVC/UAC)"
+  "dimensions": "4.1 x 2.4 x 1.0 in (104.14 x 60.96 x 25.4 mm); 0.3 lb (0.2 kg)"
+"notes":
+  - "SDI counterpart of U-TAP HDMI; one shared v1.5.7 firmware line covers both models."
+  - "1080i and SD timings are listed in the specs but not recorded as modes."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/u-tap-sdi"
+    "title": "U-TAP SDI product page (formats, SDI input, UVC)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/u-tap-sdi/spec-sheet.pdf"
+    "title": "U-TAP SDI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,41 @@
+"id": "deltacast-3g-elp-key-11"
+"brand": "Deltacast"
+"model": "DELTA-3G-elp-key 11"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-key-11/"
+"summary": "Single-input single-output 3G-SDI keyer card with BNC connectors and bypass relay."
+"specs":
+  "host_interface": "PCIe Gen2 x4; low-profile, half-length"
+  "sdi_input": "1 input plus 1 output, SD to 3G-SDI; full-size BNC; genlock in; passive bypass relay"
+  "passthrough": "Passive bypass relay from input to output"
+  "capture_summary": "HD input with single hardware keyer for overlay mixing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed. No per-mode HDR statement on this page, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-key-11/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware keyer path with programmable colour converters; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 16 channels per HD link or 32 per 3G link per family spec"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-key-11/"
+    "title": "DELTA-3G-elp-key 11 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Also listed under low-cost cards with identical scope; one record covers both listings."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

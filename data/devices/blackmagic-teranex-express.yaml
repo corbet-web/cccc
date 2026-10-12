@@ -1,0 +1,32 @@
+"id": "blackmagic-teranex-express"
+"brand": "Blackmagic Design"
+"model": "Teranex Express"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranex"
+"summary": "1RU real-time SD, HD and Ultra HD standards converter with 1089 up, down, cross and standards conversions to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "Real-time up, down, cross and standards conversion between SD, HD, 2K and Ultra HD SDI formats up to 2160p60 with 10-bit processing"
+  "max_format": "2160p60"
+  "audio": "16 channels SDI audio with Dolby AC-3 and Dolby E pass through except during frame rate conversions"
+  "fiber": "Optional SMPTE optical fiber SFP socket for SDI over fiber input and output"
+  "host_interface": "1RU converter; front panel LCD and pushbuttons; USB and Ethernet control via Teranex Setup"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranex/techspecs"
+    "title": "Teranex technical specifications (Teranex Express section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranex"
+    "title": "Teranex Standards Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Quad link output reuses the loop connectors per SMPTE 435-1 square division; see vendor section for connector mapping."
+"research_status": "documented"
+"research_group": "professional_capture"

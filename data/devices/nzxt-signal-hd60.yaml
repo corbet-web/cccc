@@ -1,0 +1,64 @@
+"id": "nzxt-signal-hd60"
+"brand": "NZXT"
+"model": "Signal HD60 ST-EESC1-WW"
+"category": "usb_capture"
+"manufacturer_url": "https://nzxt.com/product/signal-hd60"
+"origin": "Brand origin not verified"
+"summary": "USB external capture card that records up to 1080p60 with 4K60 zero-lag passthrough and no HDR support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 Type-C for power and data; USB-C to USB-A cable included"
+  "hdmi_input": "HDMI 2.0 input, DVI 1.0 compatible; 2-channel 16-bit 48 kHz audio"
+  "passthrough": "Zero-lag passthrough up to 4K60; 1440p60 and 1080p60 also listed"
+  "capture_summary": "1080p up to 60 fps; 720p up to 60 fps; 576p and 480p rows also listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "source_url": "https://web.archive.org/web/20250126082417/https://nzxt.com/product/signal-hd60"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "source_url": "https://cdn-g.nzxt.com/dl/1676419258-streaming_sprite_signal_hd60_digital-manual_v2_en_2211.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Raw UVC output in YUY2 and NV12 without per-mode mapping stated; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10 and 11 listed in tech specs; page text also describes Mac and PC compatibility; NZXT CAM software support"
+  "dimensions": "173 x 143 x 60 mm; 281 g (as listed)"
+  "uvc_uac": "UVC stated"
+"notes":
+  - "The live NZXT product pages were gone in 2026 (404); specs here come from January 2025 web.archive.org captures of the vendor pages, the vendor-hosted English manual and NZXT support articles."
+  - "The manual also lists 1080p and 720p at 50, 30 and 25 fps plus 576p and 480p rows, not recorded as separate modes here."
+  - "Reading a 4K input signal does not mean 4K capture: the vendor states the HD60 cannot record or stream 4K, only pass it through."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "NZXT support guide says an HDCP-enabled source may not be detected properly and recommends disabling HDCP on the console."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://support.nzxt.com/hc/en-us/articles/6908367800219-Streaming-from-your-Console-Camera-or-Mobile-Device"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250126082417/https://nzxt.com/product/signal-hd60"
+    "title": "Signal HD60 | Gaming/Streaming Capture Card | NZXT"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://cdn-g.nzxt.com/dl/1676419258-streaming_sprite_signal_hd60_digital-manual_v2_en_2211.pdf"
+    "title": "NZXT Signal HD60 user's manual (English)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://support.nzxt.com/hc/en-us/articles/6908367800219-Streaming-from-your-Console-Camera-or-Mobile-Device"
+    "title": "Streaming from your Console, Camera, or Mobile Device"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

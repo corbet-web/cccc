@@ -1,0 +1,35 @@
+"id": "matrox-mura-ipx-decode-display"
+"brand": "Matrox Video"
+"model": "Mura IPX 4K IP Decode and Display (MURAIPXO-D4LF/D4LHF)"
+"category": "ip_decoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/#mura-ipx-decode-display"
+"summary": "Quad-mini-DisplayPort IP decode and display card driving four 4K30 monitors from H.264 network streams."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "PCIe x16 Gen 2 slot for power only; 1x RJ45 Ethernet for IP streams"
+  "video_output": "4x mini-DisplayPort outputs; up to 4096x2160 at 30 Hz per display"
+  "stream_input": "H.264 Level 5.2 decode up to 2x 4K60, 4x 4K30, 8x 1080p60 or 16x 1080p30; SRT, RTP, RTSP, MPEG2-TS and RTMP listed but footnoted as feature-not-yet-supported"
+  "capture_summary": "No capture; IP decode to local DisplayPort displays for multiviewers and personal video walls"
+  "capture_modes": []
+  "os_support": "Managed via MuraControl for Windows or iPad (per datasheet)"
+  "audio": "AAC, PCM, stereo and mono; 32 to 96 kHz sampling (per datasheet)"
+  "dimensions": "9.02 x 4.38 in; 314 g fan, 278 g fanless"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mura_ipx_4k_ip_decode_display_datasheet.pdf"
+    "title": "Mura IPX 4K IP decode and display datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Matrox legacy products support page listing Mura IPX decode and display series"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Covers the fan (D4LF) and fanless (D4LHF) variants; decode-only card with no baseband inputs, distinct from the Mura IPX capture series."
+  - "No HDCP statement found in the decode and display datasheet."
+"research_status": "documented"
+"research_group": "professional_capture"

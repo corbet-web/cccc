@@ -1,0 +1,80 @@
+"id": "ezcap-327"
+"brand": "ezcap"
+"model": "327 USB Cam Live"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap327"
+"summary": "SDI plus HDMI to USB capture box with HDMI loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB 3.1; UVC stated"
+  "hdmi_input": "HDMI; up to 2160p30, 1440p60, 1080p120"
+  "sdi_input": "SDI input; up to 1080p60 capture"
+  "passthrough": "HDMI output only; 1080p60 for SDI input, up to 2160p30 and 1080p120 for HDMI input"
+  "capture_summary": "HDMI 4K30 NV12 and 1080p120 NV12; SDI 1080p60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input only"
+      "source_url": "https://www.ezcap.com/ezcap327"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input only"
+      "source_url": "https://www.ezcap.com/ezcap327"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input only"
+      "source_url": "https://www.ezcap.com/ezcap327"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; output format unstated"
+      "source_url": "https://www.ezcap.com/ezcap327"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 10 x64; macOS 10.15 and above"
+  "dimensions": "105 x 66 x 27 mm"
+  "audio": "HDMI and SDI audio stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap327"
+    "title": "ezcap327 USB Cam Live official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "P010 is listed as an output format but absent from the per-resolution table, so no P010 mode is recorded."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

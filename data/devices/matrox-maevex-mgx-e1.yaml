@@ -1,0 +1,52 @@
+"id": "matrox-maevex-mgx-e1"
+"brand": "Matrox Video"
+"model": "Maevex MGX E1 single-channel 4K60 encoder (MVX-MGXE1Y)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/maevex-mgx-e1/"
+"summary": "Single-HDMI 4K60 AV-over-IP encoder appliance with H.265 4:4:4 and H.264 streaming over IPMX, IQ Mode, SRT, RTSP and MPEG-TS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2x RJ45 LAN (1000/2500Base-T); standalone appliance, no host bus"
+  "hdmi_input": "1x HDMI Type A with retention screw; baseband inputs up to 3840x2160@60 progressive"
+  "passthrough": "HDMI loop output up to 3840x2160@60 progressive; passthrough is not capture"
+  "capture_summary": "H.265/H.264 encode up to 1x 4Kp60; default 50 Mbps bitrate for lossless-quality 4K60, user tunable"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Single-channel 4Kp60 H.265 (4:2:0 or 4:4:4) encode per datasheet table; input rated to 3840x2160@60 progressive"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/10/en-maevex-mgx-datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC 4:2:0 or 4:4:4 and H.264/AVC 4:2:0 to 100 Mbps; per-stream range 50 Kbps to 400 Mbps"
+  "encoded_host_output": "IPMX and Matrox IQ Mode with NMOS, plus RTP/RTSP, SRT and MPEG2-TS; simultaneous multi-stream and multi-protocol output"
+  "os_support": "Web UI and Matrox Central Manager; NMOS IS-04/IS-05 discovery and routing"
+  "audio": "HDMI LPCM stereo in; AAC-LC encoding up to 1152 Kbps"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet lists HDCP 1.4 and 2.3 support without stating protected-input capture scope."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/10/en-maevex-mgx-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/maevex-mgx-e1/"
+    "title": "Maevex MGX E1 product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/10/en-maevex-mgx-datasheet.pdf"
+    "title": "Maevex MGX series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Local recording is listed as a future firmware release, so no standalone-recording claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

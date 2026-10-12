@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exh-100c6"
+"brand": "BZBGEAR"
+"model": "BG-EXH-100C6"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-100c6-4k-uhd-hdmi-hdbaset-3-0-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-and-audio-embedding-de-embedding-up-to-330ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 4:4:4 HDR HDBaseT 3.0 extender over Cat6A/7 to 100 m with eARC, USB 2.0 KVM, Ethernet and loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single Cat6A/7 to 100 m; power over cable with USB 2.0 host/device"
+  "hdmi_input": "HDMI input to 4K60 4:4:4 with HDR10, HDR10+, Dolby Vision and HLG"
+  "passthrough": "HDBaseT HDMI receiver output to 4K60; uncompressed transmission stated; loopout on the transmitter"
+  "capture_summary": "No capture; 4K60 HDBaseT extension appliance"
+  "capture_modes": []
+  "audio": "eARC/ARC with transmitter embedding and receiver de-embedding; S/PDIF ports"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 support listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-100c6-4k-uhd-hdmi-hdbaset-3-0-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-and-audio-embedding-de-embedding-up-to-330ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-100c6-4k-uhd-hdmi-hdbaset-3-0-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-and-audio-embedding-de-embedding-up-to-330ft/"
+    "title": "BZBGEAR BG-EXH-100C6"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

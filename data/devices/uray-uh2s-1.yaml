@@ -1,0 +1,28 @@
+"id": "uray-uh2s-1"
+"brand": "URayTech/URayCoder"
+"model": "UH2S-1"
+"category": "converter"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-89.html"
+"summary": "Discontinued HDMI to SDI embedded-audio signal converter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 x HDMI with embedded audio"
+  "passthrough": "1 x SDI with embedded audio converted output; no IP encoding"
+  "capture_summary": "No capture; converts HDMI to SDI without stated resolution"
+  "capture_modes": []
+  "conversion_outputs": "SDI with embedded audio"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "No resolution, frame-rate or codec text is captured, so research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20211130094800/https://www.szuray.com/h-pd-89.html"
+    "title": "URayTech UH2S-1 product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

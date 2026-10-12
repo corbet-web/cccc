@@ -1,0 +1,33 @@
+"id": "aja-hi5-4k-plus"
+"brand": "AJA Video Systems"
+"model": "Hi5-4K-Plus"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/hi5-4k-plus"
+"origin": "United States"
+"summary": "Mini-converter taking quad 3G-SDI to HDMI 2.0b monitoring output to 4096x2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "sdi_input": "4x 3G-SDI BNC inputs (quad 3G/quad 1.5G/dual 3G, 2SI or quadrant mapping)"
+  "passthrough": "1x HDMI 2.0b monitoring output; conversion-only path, no capture"
+  "capture_summary": "No capture; quad-SDI-to-HDMI conversion to 4096x2160p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "SDI embedded audio to HDMI embedded audio"
+"notes":
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/hi5-4k-plus"
+    "title": "Hi5-4K-Plus product page (quad SDI input, HDMI output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/hi5-4k-plus/spec-sheet.pdf"
+    "title": "Hi5-4K-Plus spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

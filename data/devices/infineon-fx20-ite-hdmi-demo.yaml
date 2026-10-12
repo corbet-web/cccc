@@ -31,6 +31,8 @@
       "hdr": null
       "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/HDMI-2-1-ITE-to-USB-3-2-Gen-2x2-Card/ta-p/1208258"
       "evidence_type": "manufacturer"
+  "input_interfaces":
+    - "hdmi"
 "notes":
   - "The HDMI adapter is explicitly not for sale; design files are provided."
   - "The article identifies IT6626 firmware. The separate ITE IT66651 demo is a different record."

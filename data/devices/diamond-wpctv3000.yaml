@@ -1,0 +1,32 @@
+"id": "diamond-wpctv3000"
+"brand": "Diamond"
+"model": "WPCTV3000 Stream2TV Wireless Display Receiver"
+"category": "extender"
+"origin": "US brand"
+"summary": "WiFi display receiver that mirrors or extends phone and PC screens to an HDTV in 1080p."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "No PC required at the TV side; receiver plugs into the display"
+  "hdmi_input": null
+  "passthrough": "Display receiver; no loopthrough"
+  "capture_summary": "Display receiver only; no capture modes"
+  "capture_modes": []
+  "onboard_encoding": null
+  "os_support": "Streams from Windows, macOS, iOS and Android via Miracast, DLNA, I-Play or PC screen-share software"
+  "audio": "5.1 channel surround sound stated"
+  "wireless": "WiFi streaming with under 200 ms latency stated; mirroring and extended-display support"
+  "max_resolution": "1080p stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240806072309/https://www.diamondmm.com/product/diamond-multimedia-wpctv3000-1080p-hd-stream2tv-wireless-hdmi-display-receiver/"
+    "title": "Archived Diamond WPCTV3000 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states WiFi mirroring and extended display to HDTV in 1080p with low-latency claim."
+"notes":
+  - "A wireless display receiver rather than a classic extender; recorded here so the Diamond wireless line is complete."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

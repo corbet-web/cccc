@@ -1,0 +1,59 @@
+"id": "haivision-mcs-alpha-fx-elite"
+"brand": "Haivision"
+"model": "MCS Alpha FX Elite Video Wall Processor"
+"category": "ip_encoder"
+"manufacturer_url": "https://haivisionmcs.com/"
+"origin": "Canada"
+"summary": "Flagship 5RU IP-enabled video wall processor: captures up to 48 4K HDMI sources and H.264-encodes streams with up to 24 concurrent 4K60 encodes/decodes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+    - "dvi"
+    - "sdi"
+  "host_interface": "17-slot 5RU processor chassis, Windows 10 IoT; managed by Command 360 or CineNet software"
+  "hdmi_input": "Standard Mini HDMI; up to 48x 4096x2160 at 60 Hz (YUV 4:2:0 12-bit per pixel) or 48x 3840x2160 at 60 Hz; up to 48x 1920x1080 at 60 Hz"
+  "sdi_input": "3G-SDI listed as an additional input format; per-input SDI rates not separated"
+  "capture_summary": "Native H.264 encoding of sources or the whole wall for streaming across the network; concurrent encode/decode budget up to 24x 4K60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Shared concurrent H.264 encode/decode budget of up to 24x 4K60; expansion chassis available"
+      "source_url": "https://haivisionmcs.com/pdf/HaivisionMCS-Alpha-FX-Elite-Video-Wall-Processor.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Shared concurrent H.264 encode/decode budget of up to 96x HD60"
+      "source_url": "https://haivisionmcs.com/pdf/HaivisionMCS-Alpha-FX-Elite-Video-Wall-Processor.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 encodes and decodes; up to 48x 4K30 or 192x HD30 concurrent within the shared budget"
+  "encoded_host_output": "Encoded H.264 IP video streams for remote users and display systems over the LAN"
+  "video_output": "Up to 20x 4K60 or 80x HD60 outputs; DisplayPort and Mini-DisplayPort standard, DVI and HDMI additional"
+  "os_support": "Windows 10 IoT Enterprise; Command 360 browser-based management; no host capture driver"
+  "dimensions": "19 x 8.8 x 26.4 inches (5RU); 1780 W max redundant hot-swap power"
+"notes":
+  - "Haivision MCS (formerly CineMassive) video wall division; origin recorded as Canada per task instruction."
+  - "Encode and decode share one concurrent budget, so per-encode counts are bounded by simultaneous decodes."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://haivisionmcs.com/pdf/HaivisionMCS-Alpha-FX-Elite-Video-Wall-Processor.pdf"
+    "title": "Alpha FX Elite Video Wall Processor datasheet HMCS-DS-AlphaFXElite-220606"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

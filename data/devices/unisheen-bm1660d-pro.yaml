@@ -1,0 +1,48 @@
+"id": "unisheen-bm1660d-pro"
+"brand": "Unisheen"
+"model": "BM1660D-Pro"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm1660d-pro--professional-4k-dvi/hdmi-h265-hardware-encoder-with-gigabit-ethernet-srt--loop-out"
+"summary": "4K DVI/HDMI hardware encoder; H.265/H.264 IP streaming to 2160p30 over Gigabit Ethernet with SRT."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+  "host_interface": "1000M Base-T Ethernet; standalone, web and CGI management"
+  "hdmi_input": "Single DVI-D/HDMI 1.4 input; 3840x2160p30/25/24, 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming to 2160p30; H.265/H.264/MJPEG at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single DVI-D/HDMI combo input"
+      "source_url": "https://www.unisheen.cn/bm1660d-pro--professional-4k-dvi/hdmi-h265-hardware-encoder-with-gigabit-ethernet-srt--loop-out"
+      "evidence_type": "manufacturer"
+  "passthrough": "Loop out"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC and MJPEG; CBR/VBR; GOP 5-300; 100 ms latency; switchable EDID"
+  "encoded_host_output": "WebRTC, UTP, SRT, HTTP, RTSP, RTMP(S), HLS, FLV and UDP unicast/multicast; ONVIF"
+  "audio": "HDMI/DVI embedded plus 3.5 mm analog audio; AAC, MP3, MP2, AC3, G711 and Opus encoding"
+  "dimensions": "166x102x28 mm"
+"notes":
+  - "Encoding output ceiling (2160p30) is stated separately from the input list and is the only encode mode recorded."
+"sources":
+  - "url": "https://www.unisheen.cn/bm1660d-pro--professional-4k-dvi/hdmi-h265-hardware-encoder-with-gigabit-ethernet-srt--loop-out"
+    "title": "BM1660D-Pro official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Product page states HDCP support on the DVI-D/HDMI input."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.unisheen.cn/bm1660d-pro--professional-4k-dvi/hdmi-h265-hardware-encoder-with-gigabit-ethernet-srt--loop-out"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

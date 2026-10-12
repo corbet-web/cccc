@@ -1,0 +1,41 @@
+"id": "bzbgear-bg-avoip1080e"
+"brand": "BZBGEAR"
+"model": "BG-AVOIP1080E"
+"category": "ip_encoder"
+"manufacturer_url": "https://bzbgear.com/product/bg-avoip1080e-bg-avoip1080e-1080p-ip-streaming-encoder-decoder/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Discontinued 1080p H.264 HDMI-over-IP encoder; the surviving vendor page headline names the matching BG-AVOIP1080D decoder and lists this unit only as its matching encoder."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "100 Mbps Ethernet; PoE powered; PC control software"
+  "hdmi_input": "HDMI input; 1080p video over IP"
+  "passthrough": "HDMI loopout on the encoder"
+  "capture_summary": "1080p H.264 network stream; frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://bzbgear.com/product/bg-avoip1080e-bg-avoip1080e-1080p-ip-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 encoding; scaling to 720p or 1080p"
+  "encoded_host_output": "H.264 over RTSP, RTP, HTTP-FLV, UDP, TCP; unicast and multicast"
+  "os_support": "Standalone device; PC control software with Wake on LAN"
+  "audio": "Encoder audio handling not stated; de-embedding and switching described on the page are decoder-side features"
+"notes":
+  - "The surviving vendor page headline names the BG-AVOIP1080D decoder; this encoder record covers only the Matching Encoder BG-AVOIP1080E cross-reference, so encoder frame rate and bitrate are not stated."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-avoip1080e-bg-avoip1080e-1080p-ip-streaming-encoder-decoder/"
+    "title": "BZBGEAR BG-AVOIP1080E (discontinued stub, decoder text)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-oem-frontends"

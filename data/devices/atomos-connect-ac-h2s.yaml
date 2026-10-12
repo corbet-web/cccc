@@ -1,0 +1,28 @@
+"id": "atomos-connect-ac-h2s"
+"brand": "Atomos"
+"model": "Connect-AC H2S"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "AC-powered HDMI-to-SDI converter; converts one HDMI input to two 3G/HD/SD-SDI outputs up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; AC mains power; rack-mount kit holds up to 4 units"
+  "hdmi_input": "1 x HDMI input with embedded audio"
+  "conversion": "1 x HDMI input to 2 x 3G/HD/SD-SDI outputs with timecode and trigger pass-through"
+  "formats": "1080p60/59.94/50/30/29.97/25/24/23.98, 1080psF, 1080i60/59.94/50, 720p60/59.94/50, 486i/480i/576i"
+  "power": "100-240 VAC mains; 2 W while converting"
+  "dimensions": "85.0 x 90.0 x 25.0 mm; 115 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20171125112824/https://www.atomos.com/connect-ac/"
+    "title": "Atomos Connect-AC converter page with specs (archived 2017)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This is the AC-powered H2S variant, distinct from the battery-powered Connect H2S."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,33 @@
+"id": "blackmagic-2110-ip-converter-3x3g"
+"brand": "Blackmagic Design"
+"model": "2110 IP Converter 3x3G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "3-channel HD-only rack converter linking 3G-SDI devices to SMPTE-2110 over 10G Ethernet with PTP-timed reference output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "conversion": "3 independent 3G-SDI inputs and outputs converted to and from SMPTE-2110 IP video over a single 10G Ethernet connection up to 1080p60"
+  "max_format": "1080p60"
+  "audio": "Up to 16 channels embedded audio plus ancillary data per channel"
+  "reference": "Reference video output timed to the 2110 PTP clock in tri-sync or black burst"
+  "host_interface": "Front panel LCD with menus and diagnostics; USB-C and Ethernet control; NMOS discovery and connection management"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (Converter 3x3G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Each 3G-SDI input has a loop output for in-line installation in existing SDI systems."
+"research_status": "documented"
+"research_group": "professional_capture"

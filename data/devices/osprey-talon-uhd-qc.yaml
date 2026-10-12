@@ -1,0 +1,58 @@
+"id": "osprey-talon-uhd-qc"
+"brand": "Osprey Video"
+"model": "Talon UHD-QC"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/talon-encoders"
+"summary": "Quad-channel 3G-SDI or single-channel 12G-SDI streaming encoder; UHD60 H.264/H.265 in single-channel mode."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet; standalone appliance with web UI and REST API"
+  "sdi_input": "4x 3G-SDI or 1x 12G-SDI inputs; UHD formats to 60 fps in UHD mode; 1080p to 60 fps in quad mode"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "UHD to 60 fps single-channel or 1080p60 quad-channel H.264/H.265 to 100 Mbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "UHD mode with a single concurrent input channel"
+      "source_url": "https://www.ospreyvideo.com/talon-encoders"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Quad 3G-SDI mode with four concurrent input channels"
+      "source_url": "https://www.ospreyvideo.com/talon-encoders"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC) and H.265 (HEVC) to 100 Mbps, VBR and CBR"
+  "encoded_host_output": "H.264/H.265 over RTMP(S), UDP, RTP, RTSP, Zixi, SRT and WHIP; simultaneous MP4 file save"
+  "os_support": "Standalone appliance; browser-based control"
+  "audio": "Embedded SDI audio; AAC-LC and OPUS encoding; 44.1 and 48 kHz"
+  "hdr_capture": "HDR (HLG) listed under color with REC 2020 and REC 709; not tied to a specific encode mode, so mode HDR is left null"
+  "dimensions": "4.1 x 13.5 x 1.25 in"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/talon-encoders"
+    "title": "Talon desktop encoders product page (UHD-QC, SKU 96-02046)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Interlaced encoding is supported only HEVC point-to-point between Talon encoders/decoders and validated third-party decoders or CDNs."
+  - "NVME archiving drive not included."
+"research_status": "documented"
+"research_group": "professional_capture"

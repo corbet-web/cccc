@@ -1,0 +1,30 @@
+"id": "unisheen-uct100b"
+"brand": "Unisheen"
+"model": "UCT100B"
+"category": "converter"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uct100b--professional-3g-sdi-to-hdmi-mini-converter-with-battery-plate--sdi-loop-out"
+"summary": "Mini 3G-SDI to HDMI converter with SDI loopout, battery plate and up to 1080p60 output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone mini converter; DC 5V or 9-12V or F550/F750/F970 battery"
+  "sdi_input": "SD, HD and 3G-SDI Level-B with auto detection; 1080p50/60/30/24, 1080i50/60, 720p50/60 and SD timings; interlace support; YUV 4:2:2"
+  "capture_summary": "No capture; SDI-to-HDMI conversion to 1080p50/60/30/24, 720p and SD outputs"
+  "capture_modes": []
+  "conversion_output": "HDMI 1.4a output; SDI loop output; SDI embedded stereo to HDMI embedded stereo"
+  "audio": "SDI embedded stereo input to HDMI embedded stereo output"
+  "dimensions": "93x57x23 mm (42 mm with battery socket)"
+"notes":
+  - "Converter with no capture path, so capture_modes is empty and conversion capability is described in specs."
+  - "75-ohm SDI cable support to 80 m and fiber HDMI cable support to 50 m are vendor cable claims, not capture modes."
+"sources":
+  - "url": "https://www.unisheen.cn/uct100b--professional-3g-sdi-to-hdmi-mini-converter-with-battery-plate--sdi-loop-out"
+    "title": "UCT100B official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

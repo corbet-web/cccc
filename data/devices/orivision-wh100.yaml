@@ -1,0 +1,37 @@
+"id": "orivision-wh100"
+"brand": "Orivision"
+"model": "WH100"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/wh100-100m-1080-60-wireless-extender-with-ir"
+"origin": "China, Nantong"
+"summary": "Wireless HDMI extender to 100 m at 1080p60 with IR return control over dual-band 2.4/5.8 GHz."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX/RX kit; DC 5 V / 1 A; plug-and-play"
+  "hdmi_input": "HDMI 1.4b input to 1080p60 with 3D; 8-bit RGB/YCbCr; 6.75 Gbps video bandwidth"
+  "conversion": "Wireless extension to 100 m (330 ft) with adaptive frequency hopping on 5/2.4 GHz; IR return control; HDMI loop output on transmitter"
+  "audio": "LPCM 2-channel audio"
+  "power": "DC 5 V / 1 A; maximum 3 W"
+  "dimensions": "100 x 100 x 25 mm; TX 120 g, RX 120 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDCP 1.4 compliance for the wireless extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/wh100-100m-1080-60-wireless-extender-with-ir"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/wh100-100m-1080-60-wireless-extender-with-ir"
+    "title": "ORIVISION 100m 1080@60 Wireless Extender with IR (WH100)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p60 wireless extension to 100 m, HDMI 1.4b, HDCP 1.4, IR return."
+"notes":
+  - "The header text mentions a 200 m range while the spec and 100 m title state 100 m; the 100 m figure is followed here."
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,60 @@
+"id": "deltacast-12g-elp-h-4c"
+"brand": "Deltacast"
+"model": "DELTA-12G-elp-h 4c"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-4c/"
+"summary": "Compact versatile 8-port 12G-SDI card with ports usable as inputs or outputs; up to 8K60 teamed."
+"specs":
+  "host_interface": "PCIe Gen3 x8; low-profile, half-length"
+  "sdi_input": "8 independent ports usable as inputs or outputs in 3G-SDI; 4 ports to 12G-SDI; Micro BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to 8x HD or 4x UHD to 60p; 4 teamed channels for 8K to 60p"
+  "capture_modes":
+    - "width": 7680
+      "height": 4320
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "4320p60/59.94/50 and lower listed for 7680x4320 or 8192x4320 via 4 teamed channels, 2SI or Square Division. HDR formats support stated at card level."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-4c/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "2160p60/59.94/50 and lower listed for 3840x2160 or 4096x2160 in 8 or 10-bit. Only 4 of 8 ports reach 12G. HDR formats support stated at card level."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-4c/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed with 59.94/50, Level A and B variants, 1080i and psf variants."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-4c/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with proxy capture; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Embedding or de-embedding per page"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-4c/"
+    "title": "DELTA-12G-elp-h 4c product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

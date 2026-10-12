@@ -1,0 +1,47 @@
+"id": "uray-uhe264-8l-3u"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-8L-3U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-147.html"
+"summary": "Discontinued 3U rack 8-channel HDMI encoder with per-channel loop-out, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "8 x HDMI, HDCP supported"
+  "passthrough": "HDMI local loop-out for each channel"
+  "capture_summary": "1080p60 H.264 over IP per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Header codec scope; body and table also claim H.265 and MJPEG"
+      "source_url": "https://web.archive.org/web/20211028171126/https://www.szuray.com/h-pd-147.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and MJPEG per header; body and table add H.265"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Codec contradiction is preserved: header model is H.264-only while body and table claim H.265 and MJPEG as well."
+  - "Spec table shows the model string as UHE265-8L-3U against the header UHE264-8L-3U."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP support for the HDMI inputs with HD Blu-ray wording; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20211028171126/https://www.szuray.com/h-pd-147.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20211028171126/https://www.szuray.com/h-pd-147.html"
+    "title": "URayTech UHE264-8L-3U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,27 @@
+"id": "uray-uscc-4"
+"brand": "URayTech/URayCoder"
+"model": "USCC-4"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-225.html"
+"summary": "4-channel SDI PCIe host capture card, stated up to 1080p without fps or format detail."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "4 x SD/HD/3G SDI"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4-channel SDI host capture up to 1080p; fps and pixel format not stated"
+  "capture_modes": []
+  "os_support": "Host application details not established"
+"notes":
+  - "Page states maximum 1080p input and output only, with no frame-rate or pixel-format combination, so no capture mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-225.html"
+    "title": "URayTech USCC-4 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

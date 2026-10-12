@@ -1,0 +1,43 @@
+"id": "ddmall-hec-20"
+"brand": "DDMALL"
+"model": "HEC-20"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/ddmall-dual-wifi-6-4k-wireless-hdmi-live-streaming-encoder"
+"summary": "Wi-Fi 6 HDMI to IP encoder; 2160p30 input with 4K loopout and 2160p30 H.264/H.265 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; dual 5 and 2.4 GHz Wi-Fi 6; USB-powered; web UI control"
+  "hdmi_input": "HDMI 1.4A; input 2160p30/25/24, 1080p60 and 720p"
+  "passthrough": "Local HDMI loopout to 2160p30"
+  "capture_summary": "Primary stream to 2160p30 plus 1080p60 secondary at up to 64 Mbps; H.265/HEVC and H.264/AVC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/ddmall-dual-wifi-6-4k-wireless-hdmi-live-streaming-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; 128 Kbps to 64 Mbps; Baseline, Main and High profiles"
+  "encoded_host_output": "SRT, HLS, RTMP, RTMPS, RTSP, ONVIF, RTP, UDP, TCP; multicast and unicast; 4-stream output in 1080p60"
+  "os_support": "Standalone operation; web UI control"
+  "audio": "HDMI audio input; G.711u and AAC encoding at 32 to 256 Kbps"
+  "dimensions": "108 x 35 x 12 mm; 46 g"
+  "power": "USB-powered 5V/1A; 3.4 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/ddmall-dual-wifi-6-4k-wireless-hdmi-live-streaming-encoder"
+    "title": "DDMALL HEC-20 Wi-Fi 6 encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Fast Wi-Fi roaming between access points without interrupting transmission is a stated feature, not a capture mode."
+"research_status": "documented"
+"research_group": "encoded_oem"

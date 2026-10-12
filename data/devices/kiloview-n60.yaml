@@ -4,13 +4,26 @@
 "category": "ip_encoder"
 "origin": "Changsha, China"
 "manufacturer_url": "https://www.kiloview.com/en/products/ndi/n60/"
-"summary": "60fps at 4K onboard H26x; distinguish IP from USB"
+"summary": "4K HDMI bi-directional converter: 4Kp60 HDMI to NDI HB/HX or SRT/RTMP with loop out, decode back to HDMI, TF/USB/NAS recording."
 "specs":
-  "host_interface": "Dual Gigabit Ethernet; USB hostfunctions"
-  "hdmi_input": "HDMI 2.0 UHD 4K60"
-  "passthrough": "HDMI UHD 4K60 loop"
-  "capture_summary": "4K60 H.264/H.265 over IP"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Dual Gigabit Ethernet, one with PoE; standalone appliance with web UI"
+  "hdmi_input": "1x HDMI 4Kp60 input; 1x HDMI output for decoding or loop out for encoding"
+  "passthrough": "HDMI loop out for monitoring during encoding"
+  "capture_summary": "4Kp60 HDMI to NDI High Bandwidth, NDI HX2/HX3, SRT or RTMP"
   "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "NDI High Bandwidth encode path; page states 4K HDMI converts to NDI HB and claims 4K HDR 4:2:2 10-bit image quality"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n60/"
+      "evidence_type": "manufacturer"
     - "width": 3840
       "height": 2160
       "fps": 60
@@ -18,21 +31,31 @@
       "codec": "H.264/H.265"
       "bit_depth": null
       "hdr": null
-      "os": null
+      "input": "hdmi"
+      "conditions": "NDI HX2/HX3, SRT or RTMP encode path; page states 4K HDMI converts to those streams with AVC/HEVC codecs"
       "source_url": "https://www.kiloview.com/en/products/ndi/n60/"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264/H.265/Speed HQ; H26x 1–200Mbps per manual"
-  "encoded_host_output": "H26x IP; USB output not established"
-  "standalone_recording": "TF/USB/NAS, MP4/MOV currentfirmware"
-  "hdr_capture": "HDR8/10-bit supported"
-  "hdr_passthrough": "unknown"
-  "vrr": "unknown"
-  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
-  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
-  "uvc_uac": "unknown"
-  "edid_controls": "unknown"
-  "latency": "Manufacturer manual:encode-to-decode aslow as80ms"
-  "dimensions": "135x105x35mm"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i50/i60 input; native 1080i output (NDI HB or H.265 only, never H.264) or deinterlaced progressive output; page blocks conflict on deinterlace output (1080p50/p60 vs 1080p30/p25)"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n60/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ (NDI), H.265/HEVC, H.264/AVC"
+  "encoded_host_output": "NDI HB, NDI HX2/HX3, SRT, RTMP and other IP protocols; no raw USB capture output established"
+  "streaming_protocols": "NDI HB, NDI HX2/HX3, SRT, RTSP, RTMP, HLS, UDP, RTP, WHIP"
+  "standalone_recording": "TF card, USB drives or NAS; MOV/MP4"
+  "decode_output": "Decodes NDI HB, NDI HX2/HX3, SRT or RTMP to HDMI; output timings up to 4096x2160p60"
+  "audio": "HDMI embedding and de-embedding; 3.5 mm line in and line out; up to 8-channel encode, 16-channel decode with mapping"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "dimensions": "135 x 105 x 35 mm; 480 g"
+  "power": "DC 12V or PoE; 16 W max"
+  "latency": "Manufacturer manual: encode-to-decode as low as 80 ms"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -64,10 +87,10 @@
     "notes": "CHF 929 was only in an older search result; retained as historical."
 "sources":
   - "url": "https://www.kiloview.com/en/products/ndi/n60/"
-    "title": "Kiloview N60"
+    "title": "Kiloview N60 4K HDMI All-in-One Encoder/Decoder"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Spec tab: 3840x2160p60 HDMI input, SpeedHQ/H.265/H.264, HDR support row, recording via USB/TF/NAS."
   - "url": "https://teltec.de/kiloview-n60.html?c=800"
     "title": "Teltec N60"
     "kind": "seller"
@@ -79,6 +102,8 @@
     "checked_at": "2026-10-10"
     "notes": ""
 "notes":
-  - "UHD 4K60 is established. DCI 4K input timing list differs from output timing list. USB ports do not establish H.264/H.265 output over USB."
+  - "Verified 2026-10-11 against the current vendor page; added input_interfaces and per-path 4K60 modes plus an interlaced-input mode. USB ports are for storage, headsets and serial control, not video capture output."
+  - "The page repeats the interlaced handling in two blocks with different deinterlace outputs (1080p50/p60 vs 1080p30/p25); both agree native 1080i output is NDI HB or H.265 only, never H.264."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
 "research_status": "documented"
 "research_group": "encoded_oem"

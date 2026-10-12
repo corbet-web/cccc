@@ -3,12 +3,14 @@
 "model": "HSV3202"
 "category": "usb_capture"
 "origin": "China"
-"manufacturer_url": ""
-"summary": "Market catalogue record;claim precision noted in fields."
+"manufacturer_url": "https://web.archive.org/web/20231208053004/https://miraboxbuy.com/collections/capture-card/products/mirabox-usb3-0-4k-hdmi-video-capture-card-1"
+"summary": "USB 3.0 HDMI box with up-to-4K input and loop-out and 1080p60 capture."
 "specs":
-  "host_interface": "USB3.0"
-  "hdmi_input": "Seller table4K60"
-  "passthrough": "Seller says4K withoutfps;4K60notestablished"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0"
+  "hdmi_input": "HDMI input claimed up to 4K; input frame rate unstated"
+  "passthrough": "HDMI loop-out claimed up to 4K; 4K60 passthrough not established"
   "capture_summary": "1080p60"
   "capture_modes":
     - "width": 1920
@@ -16,11 +18,14 @@
       "fps": 60
       "format": "unspecified"
       "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://crowcrowcrow.com/p/mirabox-usb3-0-hdmi-video-capture-card-1080p-60fps-game-device-cam-link-passthrough-work/qgm6962"
       "evidence_type": "seller"
   "onboard_encoding": "Not documented"
   "dimensions": "94x63.5x21.8mm;105g"
-  "os_support": "Windows7/8/10;Mac;Unix claimed"
+  "os_support": "Windows 7/8/10; Mac; Unix claimed"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -41,6 +46,11 @@
     "title": "Mirabox HSV3202"
     "kind": "seller"
     "checked_at": "2026-10-10"
-"notes": []
+  - "url": "https://web.archive.org/web/20231208053004/https://miraboxbuy.com/collections/capture-card/products/mirabox-usb3-0-4k-hdmi-video-capture-card-1"
+    "title": "Mirabox HSV3202 USB3.0 4K HDMI Video Capture Card vendor page (archived 2023)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page corroborates 1080p60 capture with input and loop-out up to 4K; pixel format and input frame rate remain unstated."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

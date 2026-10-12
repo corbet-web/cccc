@@ -1,0 +1,33 @@
+"id": "blackmagic-mini-converter-updowncross-hd"
+"brand": "Blackmagic Design"
+"model": "Mini Converter UpDownCross HD"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "SD/HD standards converter translating any SD or HD format to any other with SDI and HDMI inputs and outputs to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "conversion": "Any SD or HD SDI or HDMI input converted to any SD or HD SDI and HDMI output up to 1080p60 using Teranex algorithms, with reference input for re-sync"
+  "max_format": "1080p60"
+  "audio": "Automatic audio delay stated for AV sync; timecode conversion stated"
+  "computer_scaling": "DVI computer resolutions 640x480, 800x600 and 1024x768 scaled via HDMI input to broadcast SD/HD outputs"
+  "host_interface": "Standalone converter; USB for configuration; mini switches"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (UpDownCross HD section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The model's own section states no HDCP handling, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

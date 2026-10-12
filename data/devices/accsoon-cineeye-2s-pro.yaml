@@ -1,0 +1,39 @@
+"id": "accsoon-cineeye-2s-pro"
+"brand": "Accsoon"
+"model": "CineEye 2S Pro"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineeye-2s-pro/"
+"summary": "Dual-band SDI/HDMI wireless TX/RX set; 1080p60 to 1200 ft at under 60 ms with pairing knob."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX set with swappable RP-SMA antennas and pairing knob; NP-F battery or 7.4-16.8 V DC powered"
+  "hdmi_input": "TX and RX HDMI ports; 1080p up to 60fps, 1080i, 720p and 480p"
+  "sdi_input": "TX and RX SDI ports; 1080p up to 60fps, 1080i, 720p and 480p"
+  "passthrough": "Wireless transport only; dual-band 2.4/5 GHz, 1200 ft line of sight, under 0.06 s latency, up to 4 receivers or devices, 20 auto-selected channels"
+  "capture_summary": "No capture; wireless extension of SDI/HDMI up to 1080p60"
+  "capture_modes": []
+  "onboard_encoding": "Dual-band Wi-Fi transmission; app-side audio and video recording with LUT support; no file output on the units"
+  "audio": "44.1/48 kHz 16/24-bit PCM embedded audio transported with video"
+  "os_support": "Monitoring via Accsoon GO app on iOS 8.0+ and Android 7.0+"
+  "latency": "Under 0.06 s TX to RX, camera latency not included"
+  "dimensions": "125 x 77 x 31 mm per unit, antennas excluded; 225 g per unit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineeye-2s-pro/"
+    "title": "CineEye 2S Pro product page with transmitter/receiver specification tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://accsoon.com/download-center/"
+    "title": "Accsoon download center describing CineEye 2S Pro SDI/HDMI dual-band system"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page remains live and points to CineView models as current recommendations; no discontinuation statement was found."
+  - "No HDCP statement was found in the opened vendor sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,28 @@
+"id": "orivision-uch201"
+"brand": "Orivision"
+"model": "ZY-UCH201"
+"category": "usb_capture"
+"manufacturer_url": "https://web.archive.org/web/20220501224051/https://orivision.cn/"
+"origin": "China, Nantong"
+"summary": "Discontinued 1080p HDMI to USB3.0 capture card; detail specs not archived."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB3.0 host connection stated without detail"
+  "hdmi_input": "HDMI input stated with 1080p support"
+  "capture_summary": "Capture from 1080p HDMI input; capture rates not archived"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220501224051/https://orivision.cn/"
+    "title": "Orivision home page snapshot 2022-05-01, ZY-UCH201 listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived home lists ZY-UCH201 as a 1080p HDMI to USB3.0 capture card; absent from the current site."
+"notes":
+  - "The vendor detail page for this model has no archived capture, so modes and specs stay unknown."
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued."
+"research_status": "partial"
+"research_group": "encoded_oem"

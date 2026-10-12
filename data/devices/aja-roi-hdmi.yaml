@@ -1,0 +1,37 @@
+"id": "aja-roi-hdmi"
+"brand": "AJA Video Systems"
+"model": "ROI-HDMI"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/roi-hdmi"
+"origin": "United States"
+"summary": "Region-of-interest scan converter taking HDMI (to 1920x1200) to 3G-SDI output at 1080p60; HDCP input not accepted."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "hdmi_input": "1x HDMI input with 8-channel embedded audio; computer signals to WUXGA 1920x1200 60 Hz plus HD/SD video signals"
+  "passthrough": "1x HDMI loop-through plus 1x 3G-SDI scaled ROI output; conversion-only path, no capture"
+  "capture_summary": "No capture; HDMI-to-SDI ROI scaling conversion to 1920x1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "HDMI embedded audio to SDI embedded audio plus analog TRS input"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec states the HDMI output is not HDCP-encrypted and HDCP input is not accepted."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/roi-hdmi"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/roi-hdmi"
+    "title": "ROI-HDMI product page (HDMI input, SDI output, HDCP)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/roi-hdmi/spec-sheet.pdf"
+    "title": "ROI-HDMI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

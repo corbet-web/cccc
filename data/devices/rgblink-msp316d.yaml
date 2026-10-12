@@ -1,0 +1,30 @@
+"id": "rgblink-msp316d"
+"brand": "RGBlink"
+"model": "MSP 316D 621-0316-02-0"
+"category": "distribution"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=132"
+"summary": "Discontinued HDMI inline switcher: 1-in-2-out or 2-in-1-out operation to 4K60 without external power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone; active operation with no external power supply; button-press mode switching"
+  "hdmi_input": "One or two HDMI 2.0 inputs to 3840x2160p60 and 4096x2160p60"
+  "passthrough": "Two or one HDMI outputs carrying the signal to 3840x2160p60 and 4096x2160p60 over up to 5 m"
+  "capture_summary": "Switching and splitting only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; inline switching and distribution"
+  "dimensions": "60 x 55 x 18 mm; 0.1 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202108241118224762.pdf"
+    "title": "Archived RGBlink MSP 316D Specification V1.0 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; dual operation modes are 1-in-2-out splitting or 2-in-1-out switching per the key features."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

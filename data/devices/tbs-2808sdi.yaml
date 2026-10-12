@@ -1,0 +1,41 @@
+"id": "tbs-2808sdi"
+"brand": "TBS"
+"model": "2808SDI"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2808sdi-1080p@60fps-8-channels-sdi-video-encoder.html"
+"summary": "Eight-input SDI streaming encoder; per-input H.265/H.264 encode to 1080p60 over a single LAN port."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; single Gigabit Ethernet with web Kylone GUI"
+  "sdi_input": "8x SDI BNC inputs, SD/HD/3G-SDI; 3G-SDI timings to 1920x1080p60 Level A and B"
+  "capture_summary": "Eight-channel 1080p60 H.265/H.264 IP encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per SDI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2808sdi-1080p@60fps-8-channels-sdi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 and MP2 over HTTP, HLS, UDP multicast, SRT and RTMP/RTMPS"
+  "os_support": "Standalone operation with web GUI"
+  "audio": "SDI embedded audio, up to 4 stereo tracks; MP2 encoding"
+  "dimensions": "313 x 220 x 48 mm; 2.73 kg; under 30 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2808sdi-1080p@60fps-8-channels-sdi-video-encoder.html"
+    "title": "TBS2808SDI 8-channel 1080p60 SDI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "encoded_oem"

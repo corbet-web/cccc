@@ -1,0 +1,36 @@
+"id": "aja-bridge-live-ip"
+"brand": "AJA Video Systems"
+"model": "BRIDGE LIVE IP"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/bridge-live-ip"
+"origin": "United States"
+"summary": "Multichannel ST 2110 streaming gateway with bidirectional encode/decode/transcode; one unit handles up to 4x UHD or 16x HD ST 2110 streams, with an optional NDI licence to 4x UHD or 8x HD."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; SMPTE ST 2110 IP network I/O"
+  "passthrough": "Not applicable; bidirectional ST 2110 encode/decode/transcode gateway"
+  "capture_summary": "No host capture; per-unit ST 2110 conversion to 4x UHD or 16x HD streams; NDI option to 4x UHD or 8x HD"
+  "capture_modes": []
+  "onboard_encoding": "H.265 (HEVC), H.264 (AVC/MPEG-4) and H.262 (MPEG-2) plus optional NDI, JPEG 2000 and JPEG XS"
+  "encoded_host_output": "SRT, UDP, HLS, RTP, RTMP/S and MPEG-TS transport for backhaul and cloud delivery"
+  "streaming_protocols": "SRT, UDP, HLS, RTP, RTMP/S, MPTS input; MPEG-TS, NDI, AVC-TS and fragmented MP4 transport"
+  "audio": "Multi-channel audio per stream configuration"
+"notes":
+  - "Single-unit NDI capacity is up to 8x 60p HD or 4x 60p UHD encodes/decodes; the page's up to 4x UHD or 16x HD end-to-end synchronicity example uses multiple Tx plus Rx units."
+  - "ST 2110 sibling of BRIDGE LIVE, which is recorded separately; SDI connectors were not established for this model in the opened specs."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/bridge-live-ip"
+    "title": "BRIDGE LIVE IP product page (ST 2110 streaming gateway)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/bridge-live-ip/spec-sheet.pdf"
+    "title": "BRIDGE LIVE IP spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

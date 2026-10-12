@@ -1,0 +1,35 @@
+"id": "gomax-ex-57clz"
+"brand": "GoMax"
+"model": "EX-57CLZ"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1018"
+"origin": "Taiwan"
+"summary": "4K-HDR HDMI 2.0 extender over single Cat6 to 70 m at 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over single Cat6; PoC single-supply"
+  "hdmi_input": "HDMI 2.0 input; 4K60 extension stated"
+  "passthrough": "HDMI input loopback stated"
+  "extension": "4K60 to 70 m on Cat6 and 60 m on Cat5e; 1080p60 to 90 m on Cat6 and 70 m on Cat5e"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; single-Cat baseband transport"
+  "control": "Bidirectional IR pass-through"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and 1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1018"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1018"
+    "title": "GoMax EX-57CLZ HDMI extender over Cat6 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The specification table lists 1080p60 as maximum resolution while the overview claims 4K60 extension; both are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,63 @@
+"id": "rgblink-mini-pro-gen2"
+"brand": "RGBlink"
+"model": "mini-pro 230-0003-02-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2023id_/https://www.rgblink.com/productsinfo.aspx?id=168"
+"summary": "Discontinued pre-v3 mini-pro switcher with 4K HDMI inputs, USB streaming to 1080p60 and MP4/WAV recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A streaming and recording ports; USB 3.0 and USB PD 3.0; DC 12 V/1.5 A plug pack; 20 W max; LAN"
+  "hdmi_input": "Four HDMI 4K inputs to 3840x2160p60 and 4096x2160p60"
+  "passthrough": "One HDMI 2K output to 1080p60"
+  "capture_summary": "USB streaming output at 1024x768p60 to 1920x1080p50/60; H.265 streaming formats"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB row lists 1920x1080 at 24/25/30/50/60 with H.265 streaming formats; the program feed mixes the HDMI inputs."
+      "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202304250618474300.xlsx"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB row lists 1280x720 at 50/60."
+      "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202304250618474300.xlsx"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 streaming formats (ITU-T H.265 / ISO/IEC 23008-2); MP4 and WAV recording formats"
+  "encoded_host_output": "USB streaming output; codec pairing for the USB feed beyond H.265 streaming formats not stated"
+  "standalone_recording": "MP4 and WAV recording on FAT32 (to 32 GB) or exFAT (64 GB to 2 TB); record resolution and rate not stated"
+  "audio": "Two 3.5 mm stereo inputs and one 3.5 mm output; LPCM 2-channel 24-bit/16-bit 48 kHz"
+  "dimensions": "180 x 118.3 x 58.4 mm; 0.42 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec lists HDMI 2.0 with HDCP 2.2 under video formats; capture behavior for protected inputs is not stated."
+    "scope": "unspecified"
+    "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202304250618474300.xlsx"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202304250618474300.xlsx"
+    "title": "Archived RGBlink mini-pro Specification V1.1 vendor spreadsheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/2023id_/https://www.rgblink.com/productsinfo.aspx?id=168"
+    "title": "Archived RGBlink mini-pro product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; superseded by mini-pro v3. A 2021 mini-pro preceded this 230-0003-02-0 revision; the earliest revision boundary is not established."
+"research_status": "documented"
+"research_group": "professional_capture"

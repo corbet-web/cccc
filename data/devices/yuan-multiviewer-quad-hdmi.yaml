@@ -1,0 +1,33 @@
+"id": "yuan-multiviewer-quad-hdmi"
+"brand": "YUAN"
+"model": "Multiviewer QUAD HDMI"
+"category": "hdmi_processor"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/189"
+"summary": "Four-input HDMI multiviewer with quad, PIP, PBP and switching modes to HDMI, SDI and VGA outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone multiviewer; panel buttons and OSD control; 7.5-15 V DC input"
+  "hdmi_input": "4x HDMI inputs to 1080p60 with independent input and output formats"
+  "passthrough": "Up/down-converted HDMI, dual SDI and D-Sub outputs; not a same-format loop"
+  "capture_summary": "No capture; 1080p multiview compositing"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband multiview processing"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "HDMI 2 channels 24-bit 192 kHz in; SDI 2 channels 48 kHz and HDMI 2 channels 192 kHz out"
+  "dimensions": "250x120x40.2 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/189"
+    "title": "YUAN Multiviewer QUAD HDMI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "The listed input and output rates describe multiview throughput, not capture modes."
+  - "A sibling QUAD SDI variant (product/190) is not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

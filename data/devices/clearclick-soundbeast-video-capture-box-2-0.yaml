@@ -1,0 +1,39 @@
+"id": "clearclick-soundbeast-video-capture-box-2-0"
+"brand": "ClearClick"
+"model": "SoundBeast Video Capture Box 2.0"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/soundbeast-video-capture-box-2-0-record-video-audio-from-vcr-vhs-av-rca-s-video-hi8-camcorder-dvd-cassette-tape-players-stereos-turntables"
+"origin": "Brand origin not verified"
+"summary": "Standalone recorder for AV, S-Video and 3.5 mm audio sources with HD upscaling, MP3 audio recording and PC streaming."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone recording to USB drive or microSD card; PC live streaming and recording also stated"
+  "passthrough": "No passthrough stated; preview LCD with built-in speaker"
+  "capture_summary": "SD video upscaled to 1080p HD; base SD resolution unstated; audio-only MP3 recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Upscaled HD output from an SD source"
+      "source_url": "https://www.clearclick.com/products/soundbeast-video-capture-box-2-0-record-video-audio-from-vcr-vhs-av-rca-s-video-hi8-camcorder-dvd-cassette-tape-players-stereos-turntables"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 video and MP3 audio files; video codec unstated"
+  "audio": "Audio-only recording from 3.5 mm music sources"
+"notes":
+  - "No HDMI input is stated, so this record stays separate from the SoundBeast 4K HD box."
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/soundbeast-video-capture-box-2-0-record-video-audio-from-vcr-vhs-av-rca-s-video-hi8-camcorder-dvd-cassette-tape-players-stereos-turntables"
+    "title": "SoundBeast Video Capture Box 2.0"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

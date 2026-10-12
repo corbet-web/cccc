@@ -1,0 +1,27 @@
+"id": "bzbgear-bg-fes12g"
+"brand": "BZBGEAR"
+"model": "BG-FES12G"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-fes12g-12g-6g-3g-hd-sd-sdi-over-single-mode-sfp-type-fiber-optic-extender/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "12G/6G/3G/HD/SD-SDI fiber extender to 10 km single-mode with SDI loopout and reclocking."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "TX plus RX kit; single-mode SFP fiber to 10 km at 11.88 Gbps"
+  "sdi_input": "12G/6G/3G/HD/SD-SDI input with embedded audio; 4K60 4:4:4 support stated"
+  "passthrough": "Fiber receiver SDI output; loopout on the transmitter; equalizing and reclocking on both units"
+  "capture_summary": "No capture; SDI fiber extension appliance"
+  "capture_modes": []
+  "audio": "Embedded SDI audio extended"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-fes12g-12g-6g-3g-hd-sd-sdi-over-single-mode-sfp-type-fiber-optic-extender/"
+    "title": "BZBGEAR BG-FES12G"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

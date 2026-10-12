@@ -1,0 +1,66 @@
+"id": "deltacast-12g11-hmi11-e-key"
+"brand": "Deltacast"
+"model": "DELTA-12G11-hmi11-e-key"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g11-hmi11-e-key/"
+"summary": "Mixed SDI and HDMI keyer card with hardware keyer and active plus passive bypass."
+"specs":
+  "host_interface": "PCIe Gen3 x8; low-profile, half-length"
+  "hdmi_input": "HDMI 2.1 (Type A); interface max 4K60 4:4:4 10-bit per Video Interfaces, while Signal Modes list 4K60 4:4:4 8-bit and 4K30 4:4:4 10/12/16-bit"
+  "sdi_input": "12G-SDI and below; BNC and HDMI connectors per page (SDI/HDMI channel split not stated)"
+  "passthrough": "Active and passive bypass stated for the keyer path; not a general loop-through"
+  "capture_summary": "2160p60 listed in the formats table; host supplies overlay graphics while background stays onboard per the keyer technology description"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K 2160p60 in 8 or 10-bit listed. SDI/HDMI per-channel split not stated on the page."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g11-hmi11-e-key/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.1 interface max 4K60 per Video Interfaces; Signal Modes list 4K60 in 4:4:4 8-bit, 4:2:2 12-bit and 4:2:0 8/10/12/16-bit, so no combined HDMI pixel-format timing beyond 4K60 is recorded."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g11-hmi11-e-key/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p60 listed in the video formats table."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g11-hmi11-e-key/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware keyer path; no onboard H.264/H.265 output documented"
+  "os_support": "Windows, Linux or Mac per the product page"
+  "audio": "SDI embed/de-embed and HDMI audio per page"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g11-hmi11-e-key/"
+    "title": "DELTA-12G11-hmi11-e-key product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor keyer technology page attributes 2 inputs, 2 outputs, 1 keyer and 4K60 max to this model, but that page was not opened first-hand here, so counts are not recorded in the summary."
+  - "No HDR or HDCP behaviour is stated on the vendor page, so neither is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

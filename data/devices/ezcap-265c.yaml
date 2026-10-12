@@ -1,0 +1,44 @@
+"id": "ezcap-265c"
+"brand": "ezcap"
+"model": "265C Type-C HDMI Capture"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap265c"
+"summary": "Compact 1080p60 HDMI USB-C capture dongle with timing-only specification."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.0; UVC stated"
+  "hdmi_input": "HDMI input stated"
+  "passthrough": "No passthrough documented"
+  "capture_summary": "Up to 1080p60 claimed; timing list without format or codec statement"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Timing list only; format and codec unstated"
+      "source_url": "https://www.ezcap.com/ezcap265c"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 7/8/10, OS X 10.9 and above, Linux; Android also claimed in features"
+  "dimensions": "88 x 40 x 11 mm; 50 g"
+  "audio": "HDMI audio stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap265c"
+    "title": "ezcap265C Type-C HDMI Capture official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

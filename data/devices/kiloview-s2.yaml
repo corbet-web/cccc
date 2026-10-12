@@ -4,12 +4,14 @@
 "category": "ip_encoder"
 "origin": "Changsha, China"
 "manufacturer_url": "https://www.kiloview.com/en/new-release-kiloview-s2-h-265-h-264-4k-hdmi-video-encoder/"
-"summary": "30fps at 4K onboard H26x; distinguish IP from USB"
+"summary": "Legacy 4K HDMI H.265/H.264 encoder: 4Kp60 HDMI input and loop, encodes up to 4Kp30, USB or NAS recording."
 "specs":
-  "host_interface": "Gigabit Ethernet"
-  "hdmi_input": "HDMI 2.0 UHD 4K60"
-  "passthrough": "HDMI 4K60 loop"
-  "capture_summary": "4K30 H.264/H.265 over IP"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone appliance with web UI"
+  "hdmi_input": "HDMI 2.0; input up to 4Kp60; 1-channel HDMI loop"
+  "passthrough": "HDMI loop up to 4Kp60"
+  "capture_summary": "4Kp30 H.264/H.265 over IP from 4Kp60 HDMI input"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -18,31 +20,34 @@
       "codec": "H.264/H.265"
       "bit_depth": null
       "hdr": null
-      "os": null
-      "source_url": "https://www.kiloview.com/en/new-release-kiloview-s2-h-265-h-264-4k-hdmi-video-encoder/"
-      "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264/H.265"
-  "encoded_host_output": "H26x IP; USB output not established"
-  "standalone_recording": "USB storage/NAS"
-  "hdr_capture": "unknown"
-  "hdr_passthrough": "unknown"
-  "vrr": "unknown"
-  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
-  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
-  "uvc_uac": "unknown"
-  "edid_controls": "unknown"
-  "latency": "Encoding<34ms claimed"
-  "dimensions": "unknown"
+      "input": "hdmi"
+      "conditions": "4Kp60 HDMI input and loop; encodes up to 4Kp30 per vendor news post and user manual"
+      "source_url": "https://www.kiloview.com/en/wp-content/uploads/2023/03/S2-USER-MANUAL.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "H.265/HEVC and H.264; typical 4Mbps at 4Kp30 H.265, 8Mbps at 4Kp30 H.264"
+  "encoded_host_output": "H.264/H.265 IP streams; no raw USB capture output established"
+  "streaming_protocols": "NDI|HX2, SRT, RTMP/RTMPS, RTSP, TS-UDP, HLS"
+  "standalone_recording": "USB local or NAS recording"
+  "audio": "Embedded and 3.5 mm analog line-in audio"
+  "os_support": "Standalone operation with web UI"
+  "power": "PoE or 12V DC"
+  "latency": "Encoding latency under 34 ms claimed in manual"
 "chipset_claims": []
 "hdcp_claims": []
 "offers": []
 "sources":
   - "url": "https://www.kiloview.com/en/new-release-kiloview-s2-h-265-h-264-4k-hdmi-video-encoder/"
-    "title": "Kiloview S2"
+    "title": "New Release Kiloview S2 H.265/H.264 4K HDMI Video Encoder"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "2021 launch post: 4Kp60 HDMI input and loop, encodes up to 4Kp30, 16 platforms, USB/NAS recording."
+  - "url": "https://www.kiloview.com/en/wp-content/uploads/2023/03/S2-USER-MANUAL.pdf"
+    "title": "Kiloview S2 User Manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Manual parameters: HDMI2.0, 1-channel input plus loop, input up to 4KP60, encoding H.264/H.265, encoding resolution 4KP30."
 "notes":
-  - "The 2021 launch explicitly states 4K60 input/passthrough and 4K30 encoding. Older S-series pages contradict input timing."
+  - "Verified 2026-10-11 against the launch post and the vendor user manual; added input_interfaces and the documented 4Kp30 mode. The S2 is absent from the current product center and download family, so treat it as legacy."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
 "research_status": "documented"
 "research_group": "encoded_oem"

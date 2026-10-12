@@ -1,0 +1,46 @@
+"id": "uray-uhe265-1r-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-1R-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-118.html"
+"summary": "Discontinued small single-HDMI 4K H.265 and H.264 encoder with disputed output maximum."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI with embedded audio, HDCP supported without version stated"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "2160p30 input; output maximum disputed between 2160p30 and 1080p60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Input maximum per spec table; output maximum disputed between header 2160p30 and table 1080p60"
+      "source_url": "http://web.archive.org/web/20231209050527/https://www.szuray.com/h-pd-118.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Output maximum contradiction is preserved: header states 2160p30 input and output while the spec table states 1080p60 output; research_status is partial."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDMI HDCP support without a version; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20231209050527/https://www.szuray.com/h-pd-118.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20231209050527/https://www.szuray.com/h-pd-118.html"
+    "title": "URayTech UHE265-1R-4K product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

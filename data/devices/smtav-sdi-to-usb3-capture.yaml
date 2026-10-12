@@ -1,0 +1,43 @@
+"id": "smtav-sdi-to-usb3-capture"
+"brand": "SMTAV"
+"model": "SDI to USB3.0 Capture 1080p60"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/capture-card-sdi-to-usb3-0-capture-usb3-0-sdi-capture-with-1080p60"
+"summary": "SDI USB 3.0 capture dongle with SDI pass-through; captures up to 1080p60 over UVC."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0; UVC standard, no driver installation"
+  "sdi_input": "SDI input with SDI pass-through output"
+  "passthrough": "SDI pass-through to a display stated"
+  "capture_summary": "Maximum capture 1080p60; capture format unstated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Vendor states maximum capture 1080p60; page also lists 720p, 1080i and 1080p24/25/30 input and output timings."
+      "source_url": "https://www.smtav.com/products/capture-card-sdi-to-usb3-0-capture-usb3-0-sdi-capture-with-1080p60"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows 7/8/10, OS X 10.9 or later and Linux stated; OBS Studio, vMix, VLC, Wirecast and PotPlayer named"
+  "dimensions": "107 x 55 x 21 mm; 80 g"
+  "audio": "SDI audio input and output stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/capture-card-sdi-to-usb3-0-capture-usb3-0-sdi-capture-with-1080p60"
+    "title": "SMTAV SDI to USB3.0 Capture official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page packing list names ezcap262 USB3.0 UVC SDI Video Capture hardware, so this is shared-platform related-model evidence; all values above come from the SMTAV page itself."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,56 @@
+"id": "deltacast-hd-e-20"
+"brand": "Deltacast"
+"model": "DELTA-hd-e 20"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://web.archive.org/web/20150509055818/http://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-e-20"
+"summary": "Discontinued dual-input HD and SD-SDI capture card with BNC connectors."
+"specs":
+  "host_interface": "PCIe Gen1 x4; standard height, half-length"
+  "sdi_input": "2 independent SDI inputs, SD to HD-SDI; BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "720p to 60; 1080i to 60; 1080p and psf to 30; no 1080p50 or 60"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "720p listed from 60 down to 23.98."
+      "source_url": "https://web.archive.org/web/20150509055818/http://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-e-20"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080i60/59.94/50 and 1080p/psf30 to 23.98 stated; no 1080p50 or 1080p60 claimed."
+      "source_url": "https://web.archive.org/web/20150509055818/http://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-e-20"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the archived page"
+  "audio": "Embedding or de-embedding up to 16 channels per HD-SDI link"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150509055818/http://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-e-20"
+    "title": "DELTA-hd-e 20 archived product page (May 2015)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.deltacast.tv/products/product-list"
+    "title": "Deltacast current product list (model absent on 2026-10-11)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived page shows an active product with no EOL banner; discontinued status rests on absence from the current vendor product list, checked 2026-10-11."
+  - "Output-only sibling DELTA-hd-e 02 is out of scope and not recorded."
+  - "No HDCP behaviour is stated on the archived page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

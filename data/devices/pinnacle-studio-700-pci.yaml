@@ -1,0 +1,35 @@
+"id": "pinnacle-studio-700-pci"
+"brand": "Pinnacle"
+"model": "Studio MovieBoard Plus 700-PCI (Studio Deluxe 2)"
+"category": "pcie_capture"
+"origin": "Brand origin not verified"
+"summary": "PCI capture board sibling of the 500-PCI; numeric capture specs not established in opened sources."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCI slot"
+  "hdmi_input": null
+  "passthrough": "Not documented in opened sources"
+  "capture_summary": "Analog capture; numeric resolution and codec not established in opened sources"
+  "capture_modes": []
+  "onboard_encoding": "Not documented in opened sources"
+  "os_support": "Crashes during capture on 64-bit Windows with 2 GB or more RAM per Corel KB"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://kb.corel.com/en/126376"
+    "title": "Corel KB capture hardware supported with Pinnacle Studio"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Aliases 700-PCI to Pinnacle Studio Deluxe 2 and documents the 64-bit capture crash with 2 GB or more RAM."
+  - "url": "http://cdn.pinnaclesys.com/SupportFiles/Hardware_Installer/readmeHW10.htm"
+    "title": "Pinnacle hardware driver matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists Studio 700-PCI, Studio Movieboard Plus and Studio Deluxe version 2 as PCI."
+"notes":
+  - "No values are copied from the sibling 500-PCI record; its frame sizes and codecs are not claimed for this SKU."
+  - "Category uses pcie_capture for the legacy PCI interface, matching catalogue convention for internal capture boards."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

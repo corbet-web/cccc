@@ -1,0 +1,29 @@
+"id": "orivision-oh921"
+"brand": "Orivision"
+"model": "OH921"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/984FT-300M-4K-30-Mini-HDMI-Fiber-Optic-Extender-pd569233048.html"
+"origin": "China, Nantong"
+"summary": "Mini uncompressed 4K30 HDMI fiber extender to 300 m over OM3 multimode fiber with HDMI 2.0 and USB/HDMI power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone mini TX/RX kit over OM3 multimode fiber; integrated USB power with HDMI 5 V dual supply; hot-pluggable"
+  "hdmi_input": "HDMI input at 4K resolution with stable 30 Hz output; HDMI 2.0"
+  "conversion": "Uncompressed extension to 984 ft (300 m) over OM3 multimode fiber"
+  "audio": "Synchronous audio and video transmission"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/984FT-300M-4K-30-Mini-HDMI-Fiber-Optic-Extender-pd569233048.html"
+    "title": "984FT/300M 4K@30 Mini HDMI Fiber Optic Extender (OH921)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 4K30 extension to 300 m OM3, HDMI 2.0, dual power."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

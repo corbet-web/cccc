@@ -1,0 +1,43 @@
+"id": "mirabox-hsv3203"
+"brand": "Mirabox"
+"model": "HSV3203"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "4K-capable USB box with 4K60 input and loop-out; manual setup example shows 1080p30 YUY2."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 with Type-C device connector; UVC and UAC stated, driver-free"
+  "hdmi_input": "HDMI input; input and loop-out signals stated to reach 4K/60Hz"
+  "passthrough": "HDMI loop-out stated to reach 4K/60Hz"
+  "capture_summary": "1080p30 YUY2 shown in manual OBS setup example; maximum capture rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Manual OBS walkthrough uses 1920x1080 at 30 fps in YUY2 as the example; maximum capture rate not stated"
+      "source_url": "https://www.manualslib.com/manual/2912544/Mirabox-Hsv3203.html"
+      "evidence_type": "manual"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows, Linux and Mac OS X claimed"
+  "audio": "48 kHz and 44.1 kHz audio input claimed; 3.5 mm headphone output and microphone input"
+  "uvc_uac": "UVC and UAC stated; YUV 4:2:2 output stated"
+  "dimensions": "112 x 43 x 15 mm; 2.5 W working power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/2912544/Mirabox-Hsv3203.html"
+    "title": "Mirabox HSV3203 4K video capture box user manual (18 pages)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Manual states 4K/60Hz input and output signals; that is not a 4K capture claim, so no 4K capture mode is recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

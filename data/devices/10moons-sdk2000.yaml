@@ -1,0 +1,38 @@
+"id": "10moons-sdk2000"
+"brand": "10Moons"
+"model": "SDK2000"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20030219040831/http://www.10moons.com/ft/htm/cpsdk2000.htm"
+"summary": "PCI video capture card rated up to 640x480 24-bit color with rate up to 30 fps stated separately; software AVI recording."
+"specs":
+  "video_inputs_note": "Analog video capture is the product's function, but the page states no input connector counts, so no enum input interface is listed"
+  "host_interface": "Conventional PCI bus, Plug and Play; multiple cards per host stated"
+  "passthrough": null
+  "capture_summary": "Display resolution up to 640x480 24-bit color; rate up to 30 fps stated separately; capture pixel format not stated"
+  "capture_modes":
+    - "width": 640
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor states up to 640x480 24-bit color and up to 30 fps as separate maxima, not as one combination; capture pixel format not stated"
+      "source_url": "http://web.archive.org/web/20030219040831/http://www.10moons.com/ft/htm/cpsdk2000.htm"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software AVI recording stated; hardware encoder not stated; stills in BMP, JPG, PCX, GIF, TIF and TGA"
+  "os_support": "Windows 95, 98 and above; VFW and WDM"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20030219040831/http://www.10moons.com/ft/htm/cpsdk2000.htm"
+    "title": "10Moons SDK-2000 PCI capture card page, archived vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 天敏; the vendor page spells the model SDK-2000."
+  - "The page states no input connector counts or pixel format, so the mode keeps format and input unknown."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

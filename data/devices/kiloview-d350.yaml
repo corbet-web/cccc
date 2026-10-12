@@ -1,0 +1,35 @@
+"id": "kiloview-d350"
+"brand": "Kiloview"
+"model": "D350"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/decoders/d350/"
+"summary": "4K multi-functional IP decoder: H.264 12x1080p60 simultaneous decode (H.265 and SpeedHQ lower per table) to dual HDMI 4Kp60 plus 3G-SDI outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Dual Gigabit Ethernet, one PoE-powered; standalone appliance with web UI"
+  "capture_modes": []
+  "video_output": "2x HDMI up to 3840x2160p60; 1x 3G-SDI up to 1920x1080p60; any two of three outputs selectable with different content"
+  "decode_summary": "Per-codec performance table at 1080p60: H.264 12x, H.265 3x, SpeedHQ 3x, mixed H.264/H.265 with SpeedHQ 7+1; body claims 12 simultaneous 1080p60 streams in H.264/265, so the 12x figure is H.264-only"
+  "stream_input": "NDI HB, NDI HX2/HX3, SRT, RTMP/RTMPS, HLS, TS over UDP, RTP, RTSP"
+  "audio": "4-channel SDI embedded, 2-channel HDMI embedded, 3.5 mm line out; AAC, MPEG-4/2, G.711, Opus, LPCM, NDI"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "multiview": "Custom 1 to 9 and 16-screen layouts"
+  "dimensions": "162 x 104 x 25 mm; 340 g"
+  "power": "DC 12V/1A, PoE; 7 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/decoders/d350/"
+    "title": "Kiloview D350 4K Multi-functional Decoder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: 12x 1080p60 H.264/265 decode, HDMI to 4Kp60 plus SDI to 1080p60, SpeedHQ/H.264/H.265, multiview."
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "The on-page decoding table is a multi-column matrix (H.264, H.265, SpeedHQ, mixed) whose cell alignment does not establish every maximum in every codec; the summary follows the body claim plus the H.264-only placement of the top entries."
+  - "No HDR or HDCP statement was found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

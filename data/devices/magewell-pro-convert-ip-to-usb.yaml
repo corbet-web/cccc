@@ -1,0 +1,36 @@
+"id": "magewell-pro-convert-ip-to-usb"
+"brand": "Magewell"
+"model": "Pro Convert IP to USB"
+"category": "ip_decoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-ip-to-usb"
+"summary": "IP-to-USB bridge presenting one NDI or streaming source up to 1080p60 as a UVC webcam to host software."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "USB 3.0 Type-C UVC/UAC output; Gigabit Ethernet input"
+  "decode_summary": "Decodes one stream of NDI High Bandwidth, NDI HX2/HX3, RTMP, RTSP, RTP, UDP, SRT or HTTP at up to 1080p60; H.264/H.265"
+  "capture_modes": []
+  "usb_output": "UVC to 1920x1080p60 in YUY2/NV12 or 1080p30 MJPEG; UAC 2-channel 16-bit 48 kHz"
+  "passthrough": "No loop-through output documented"
+  "onboard_decoding": "SpeedHQ/H.264/H.265 video decoding, NDI 6.2"
+  "os_support": "Appears as a USB webcam to host software such as Zoom, Teams, VLC, OBS and vMix"
+  "audio": "UAC 2-channel 16-bit 48 kHz output"
+  "dimensions": "98.1 x 56.78 x 18 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-ip-to-usb"
+    "title": "Pro Convert IP to USB specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/pro-convert-ip-decoder"
+    "title": "Pro Convert IP decoder list with SKUs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 623000000 from the vendor IP decoder list."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

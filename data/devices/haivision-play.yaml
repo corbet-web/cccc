@@ -1,0 +1,36 @@
+"id": "haivision-play"
+"brand": "Haivision"
+"model": "Haivision Play Set-Top Box (4K)"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.haivision.com/products/haivision-play-set-top-box"
+"origin": "Canada"
+"summary": "SRT-capable IPTV set-top box for Haivision Media Platform systems: HD and 4K viewing up to 2160p60 with AES encryption."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone set-top box; centrally managed via Haivision Media Platform with local IR remote control"
+  "capture_modes": []
+  "decode_summary": "High and low bitrate HEVC and H.264 IPTV streams in HD and 4K; 2160p60 UHD streaming claimed"
+  "stream_input": "SRT with up to 256-bit AES encryption; live and VOD from Haivision Media Platform"
+  "video_output": "Display output to viewer displays; output interface not established in the opened sources"
+  "os_support": "Centrally managed appliance with IR remote; no host capture driver"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty."
+  - "A Haivision contribution-system diagram in the cited Rack datasheet PDF also names a Play 2000 receiver; no separate Play 2000 specs were established, so it is covered here as the 4K Play box."
+  - "The HD-only Play 1000 is recorded separately; this record covers the 4K-capable Play set-top box."
+  - "No HDCP statement was found in the opened vendor sources; protected-output behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/haivision-play-set-top-box"
+    "title": "Haivision Play: Flexible and Reliable IP Set-Top Boxes product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.foccusdigital.com/wp-content/uploads/2023/01/haivision-rack-datasheet-1.pdf"
+    "title": "Rack datasheets PDF with contribution-system diagram naming a Play 2000 receiver (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Cited only for the Play 2000 name in the system diagram, not for Play specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,53 @@
+"id": "avermedia-cm313bw"
+"brand": "AVerMedia"
+"model": "CM313BW"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CM313BW"
+"summary": "Mini-PCIe single-channel 3G-SDI capture card with simultaneous raw and hardware H.264 outputs up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Mini PCI Express (Mini PCIe)"
+  "sdi_input": "1-channel 3G-SDI (SMPTE 424M)"
+  "passthrough": "None documented"
+  "capture_summary": "1920x1080 at up to 60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Progressive SDI input; per-format frame-rate limits not established"
+      "source_url": "https://professional.avermedia.com/product-detail/CM313BW"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SDI input"
+      "source_url": "https://professional.avermedia.com/product-detail/CM313BW"
+      "evidence_type": "manufacturer"
+  "video_format": "YUY2, YV12, RGB24; 8-bit; per-format frame-rate limits not established"
+  "onboard_encoding": "Hardware H.264 encoder alongside uncompressed raw output"
+  "audio": "SDI embedded audio including AES per vendor overview"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux (32/64-bit)"
+  "dimensions": "50.95 x 30 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CM313BW"
+    "title": "CM313BW 1080p60 H.264 Mini PCIe SDI capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor rate list spans 24p/25p/30p/50p/60p/50i/60i at 1920x1080; only the progressive maximum and the interlaced case are recorded."
+  - "Extended-temperature design rated minus 40 to plus 85 degrees Celsius."
+"research_status": "documented"
+"research_group": "professional_capture"

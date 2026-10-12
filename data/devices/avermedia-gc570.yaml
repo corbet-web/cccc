@@ -1,0 +1,46 @@
+"id": "avermedia-gc570"
+"brand": "AVerMedia"
+"model": "Live Gamer HD 2 GC570"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC570"
+"summary": "1080p60 PCIe capture with HDMI loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI-Express Gen 2 x1"
+  "hdmi_input": "HDMI"
+  "passthrough": "HDMI output documented; pass-through rate not stated"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC570"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed capture; recording handled by host streaming software"
+  "audio": "HDMI plus 3.5 mm jack input and output"
+  "os_support": "Windows"
+  "dimensions": "125 x 151 x 21.5 mm; 145 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/GC570"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC570"
+    "title": "Live Gamer HD 2 GC570 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://videosalon.jp/news/c988_c985l/"
+    "title": "2017 launch coverage mapping C988 to Live Gamer HD 2 (Japanese press)"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold in Japan under the model number C988; same hardware, so no separate record was created."
+"research_status": "documented"
+"research_group": "professional_capture"

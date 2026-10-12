@@ -1,0 +1,79 @@
+"id": "dektec-dta-2172"
+"brand": "DekTec"
+"model": "DTA-2172"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2172/"
+"summary": "Dual bidirectional 3G-SDI/ASI PCIe card with genlock and 10-bit full-frame Matrix API access."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Low-profile PCIe gen2 x4"
+  "sdi_input": "2 bidirectional ports, each software-configurable as 3G/HD/SD-SDI input or output and as ASI; 3x 75-ohm micro-BNC plus genlock in"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p60 including 1080p50 explicitly listed; 720p, 1080i, 1080psf and SD 525i/625i listed without rates"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p50 and 1080p60 explicitly listed among all common formats and frame rates; 3G-SDI Level A and B supported; 10-bit full frame access noted separately."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2172/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p listed under video formats without an explicit rate; rate left null."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2172/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 525i input; SD-SDI per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2172/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 625i input; SD-SDI per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2172/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame access via Matrix API with 1/4 and 1/16 hardware scaling; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Audio extraction and insertion via Matrix API"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2172/"
+    "title": "DTA-2172 product page: dual 3G-SDI/ASI ports, formats, standards and OS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "1080i and 1080psf variants are listed on the page but recorded only in conditions, not as separate modes."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,44 @@
+"id": "avermedia-bu110"
+"brand": "AVerMedia"
+"model": "ExtremeCap UVC BU110"
+"category": "usb_capture"
+"origin": "Taiwan"
+"summary": "Bus-powered HDMI-to-USB UVC converter capturing up to 1080p60; MJPEG and YUY2 outputs with per-format rates unstated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C (UVC/UAC, plug and play)"
+  "hdmi_input": "HDMI"
+  "passthrough": "None (converter output is USB only)"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.bhphotovideo.com/c/product/1351403-REG/avermedia_bu110_extremecap_uvc.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "MJPEG output where listed; no H.264/H.265 host output documented"
+  "audio": "HDMI embedded audio"
+  "os_support": "Windows 8.1 and 10 (plug and play, no driver); macOS and Android via third-party apps"
+  "dimensions": "85 x 43 x 17 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/support/faq/faq_us_554"
+    "title": "BU110 ExtremeCap UVC setup FAQ"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1351403-REG/avermedia_bu110_extremecap_uvc.html"
+    "title": "ExtremeCap UVC BU110 retailer listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The SDI-input sibling BU111 has its own record (avermedia-bu111)."
+  - "Retailer listing names MJPEG and YUY2 outputs with up to 1080p60 overall; per-format frame rates are not stated."
+  - "Retailer listing additionally claims Windows 7 and Linux support beyond the vendor FAQ."
+  - "Vendor product page is discontinued; setup FAQ and retailer listing carry the capture specs."
+"research_status": "partial"
+"research_group": "professional_capture"

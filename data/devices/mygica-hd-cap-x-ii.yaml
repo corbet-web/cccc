@@ -1,0 +1,53 @@
+"id": "mygica-hd-cap-x-ii"
+"brand": "MyGica"
+"model": "HD Cap X-II"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.geniatech.com/product/hd-cap-x-ii/"
+"origin": "China, Shenzhen"
+"summary": "Standalone 1080p30 H.264 capture box recording to USB storage from HDMI, YPbPr or CVBS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Micro USB for PC recording, editing or uploading; standalone recording to USB drive or HDD with no PC"
+  "hdmi_input": "HDMI 1.4a input; 1080p input and output supported"
+  "passthrough": "HDMI output for playback; loop timing not stated"
+  "capture_summary": "Up to 1920x1080p at 30 fps H.264 recording; 720p encoder option also listed"
+  "onboard_encoding": "H.264 hardware compression with AVI, MOV, MP4, MKV, TS, M2TS, M3TS, M4TS, M5TS, MTS, M4V and FLV containers listed"
+  "os_support": "Standalone, no PC needed; PC link works with third-party software such as OBS"
+  "audio": "Stereo audio with HDMI, RCA and YUV inputs; 3.5 mm microphone input for commentary"
+  "analog_input": "YPbPr and CVBS inputs; capture rates for the analog inputs not stated"
+  "dimensions": "131 x 85 x 24 mm; 123 g"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.geniatech.com/product/hd-cap-x-ii/"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Analog YPbPr and CVBS inputs exist but the vendor states no capture resolution for them, so only an HDMI mode is recorded."
+  - "MyGica is the consumer brand of Geniatech; the Geniatech page also notes an IT9919 processor with a video scaling engine."
+"sources":
+  - "url": "https://www.geniatech.com/product/hd-cap-x-ii/"
+    "title": "Geniatech HD Cap X-II standalone capture box page with spec table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor lists the HDMI input as HDCP 1.4 compliant without stating whether protected content can be recorded."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.geniatech.com/product/hd-cap-x-ii/"
+"chipset_claims":
+  - "chipset": "IT9919"
+    "statement": "Vendor states the box is powered by an IT9919 processor with a built-in video scaling engine."
+    "source_url": "https://www.geniatech.com/product/hd-cap-x-ii/"
+    "evidence_type": "manufacturer"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

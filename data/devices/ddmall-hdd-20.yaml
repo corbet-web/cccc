@@ -1,0 +1,32 @@
+"id": "ddmall-hdd-20"
+"brand": "DDMALL"
+"model": "HDD-20"
+"category": "ip_decoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/4k60hz-hdmi-video-decoder-decode-ip-streams"
+"summary": "Mini USB-powered IP to HDMI decoder; H.265/H.264 SRT decoding to 2160p60 with scaling and EDID."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; wired Ethernet; USB-powered; web UI and Cloud control"
+  "capture_modes": []
+  "video_output": "HDMI 2.0 output to 3840x2160p60, 1080p60 and 1080i; up-scaling and down-scaling with EDID"
+  "decode_summary": "Stream decoding to 2160p60; H.265/HEVC and H.264/AVC"
+  "stream_input": "SRT, RTSP, ONVIF, UDP, TCP; dedicated 80 ms low-latency protocol with DDMALL encoders; Cloud-managed decoding list"
+  "audio": "HDMI embedded audio output; 3.5 mm analog; G.711u and AAC"
+  "os_support": "Standalone operation; web UI and Cloud control"
+  "dimensions": "75 x 32 x 22 mm; 32 to 35 g"
+  "power": "USB-powered 5V/1A; 2.0 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/4k60hz-hdmi-video-decoder-decode-ip-streams"
+    "title": "DDMALL HDD-20 IP decoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "An older vendor page for this product used a shorter 4k-hdmi-video-decoder product handle."
+"research_status": "documented"
+"research_group": "encoded_oem"

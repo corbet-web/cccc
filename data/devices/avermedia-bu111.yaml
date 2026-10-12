@@ -1,0 +1,42 @@
+"id": "avermedia-bu111"
+"brand": "AVerMedia"
+"model": "ExtremeCap SDI BU111"
+"category": "usb_capture"
+"origin": "Taiwan"
+"summary": "Bus-powered SDI-to-USB converter capturing up to 1080p60; MJPEG and YUY2 outputs with per-format rates unstated."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0 Type-C (plug and play, no driver)"
+  "sdi_input": "1-channel 3G/HD/SD-SDI via MCX (MCX to SDI cable included)"
+  "passthrough": "None (converter output is USB only)"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.bhphotovideo.com/c/product/1416608-REG/avermedia_bu111_extremesdi_plug_and_play.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "MJPEG output where listed; no H.264/H.265 host output documented"
+  "audio": "48 kHz PCM over SDI"
+  "os_support": "Windows 10/8.1/7; macOS 10.10 and above; Linux Ubuntu 14.04"
+  "dimensions": "85 x 43 x 17 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/1416608-REG/avermedia_bu111_extremesdi_plug_and_play.html"
+    "title": "ExtremeCap SDI BU111 retailer listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SDI sibling of the HDMI-only BU110; separate record because inputs and specs differ."
+  - "Retailer listing names MJPEG and YUY2 outputs with up to 1080p60 overall; per-format frame rates are not stated."
+  - "Retailer resolution list (1600x1200 down to 640x480) carries no per-mode rates, so no further modes are recorded."
+  - "Vendor product page exists but renders as a script shell with no retrievable specs; capture specs rest on the retailer listing."
+"research_status": "partial"
+"research_group": "professional_capture"

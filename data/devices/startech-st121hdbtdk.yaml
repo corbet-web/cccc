@@ -1,0 +1,36 @@
+"id": "startech-st121hdbtdk"
+"brand": "StarTech.com"
+"model": "ST121HDBTDK"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdbtdk"
+"summary": "Compact-transmitter HDBaseT HDMI kit with 4K30 to 130 ft (1080p and lower to 230 ft / 70 m), 7.1 audio and mounting hardware."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5/6/7 RJ45 link; compact USB-powered transmitter with built-in HDMI cable"
+  "hdmi_input": "HDMI input to 4K (4096x2160) at 30 Hz to 130 ft; 1080p and lower to 230 ft (70 m)"
+  "passthrough": "Point-to-point extension; 230 ft (70 m) at 1080p and lower, 130 ft at 4K"
+  "capture_summary": "No capture; compact HDBaseT HDMI extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; HDBaseT baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "7.1-channel audio support stated"
+  "dimensions": "3.1 x 2.7 x 1.0 in [80 x 68 x 25 mm]; 8.9 oz [252 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdbtdk"
+    "title": "StarTech.com ST121HDBTDK HDBaseT extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbtdk_datasheet.pdf"
+    "title": "StarTech.com ST121HDBTDK datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Dongle-style transmitter variant for space-constrained source ends; receiver is a standard desktop unit."
+  - "Corrected 2026-10-11: the 70 m maximum is for 1080p and lower; 4K is rated to 130 ft. Dimensions added from the datasheet."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

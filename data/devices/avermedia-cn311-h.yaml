@@ -1,0 +1,42 @@
+"id": "avermedia-cn311-h"
+"brand": "AVerMedia"
+"model": "CN311-H"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CN311-H"
+"summary": "M.2 4K30 HDMI frame grabber for embedded systems."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+  "host_interface": "PCIe Gen2 x2 (M.2 2280)"
+  "hdmi_input": "HDMI 1.4a, DVI-D 1.0"
+  "passthrough": "None (grabber output is host memory; bypass mode timing table only)"
+  "capture_summary": "4096x2160 at 30"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://professional.avermedia.com/product-detail/CN311-H"
+      "evidence_type": "manufacturer"
+  "video_format": "YUV444 / YUV422 / YUV420 / RGB variants; 8-bit and 10-bit; per-format frame-rate limits not established"
+  "onboard_encoding": "Software encoding"
+  "audio": "HDMI embedded audio at 32/44.1/48 kHz"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux via V4L2"
+  "dimensions": "22 x 80 mm; 3.8 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CN311-H"
+    "title": "CN311-H 4K30 HDMI M.2 frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Connects to the HDMI port through an I/O board and micro-coaxial cable, per vendor description."
+  - "1080p60 appears only in the input/output timing tables, not as a recording resolution, so only the stated 4K30 maximum is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

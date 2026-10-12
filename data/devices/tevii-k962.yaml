@@ -1,0 +1,58 @@
+"id": "tevii-k962"
+"brand": "Tevii"
+"model": "K962"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/k962.html"
+"summary": "Discontinued 4K30 standalone recorder with H.264 and H.265 MP4 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; no computer capture path stated"
+  "hdmi_input": "HDMI 2.0 input and output"
+  "passthrough": "HDMI 2.0 pass-through"
+  "capture_summary": "Standalone H.264 and H.265 recording at up to 4K30 with same-as-input resolutions"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Standalone MP4 files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording; H.264 at 16 Mbps and H.265 at 12 Mbps in UHD"
+      "source_url": "https://web.archive.org/web/20240228024227/https://tevii.com/k962.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording; H.264 at 12 Mbps and H.265 at 8 Mbps in FHD"
+      "source_url": "https://web.archive.org/web/20240228024227/https://tevii.com/k962.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 High profile and H.265 main profile with AAC audio; UHD 16 and 12 Mbps, FHD 12 and 8 Mbps"
+  "standalone_recording": "USB flash drive up to 128 GB and USB HDD up to 4 TB; 4 GB per file on FAT32 and 32 GB per file on NTFS and exFAT"
+  "os_support": "Standalone operation with multilingual OSD"
+  "audio": "Line input and output, microphone input and 48 kHz PCM sampling"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 pass-through compliance with HDCP 2.2; protected capture not established."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20240228024227/https://tevii.com/k962.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240228024227/https://tevii.com/k962.html"
+    "title": "Tevii K962 4K Video Recorder (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The product is discontinued: it appeared in the February 2024 HD Video Recorder menu but is gone from the current lineup."
+"research_status": "documented"
+"research_group": "encoded_oem"

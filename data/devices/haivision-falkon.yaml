@@ -1,0 +1,99 @@
+"id": "haivision-falkon"
+"brand": "Haivision"
+"model": "Falkon Mobile Transmitter (X4 / X2)"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/falkon-mobile-transmitter/"
+"origin": "Canada"
+"summary": "Bonded-cellular 4K UHD transmitter range: HEVC/H.264 encoding up to 2160p60 from 12G-SDI and HDMI 2.0 with HDR, SST/SRT and internal recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Portable transmitter; bonded 5G/4G/3G, Wi-Fi 6, Gigabit Ethernet and LEO satellite; touchscreen plus web UI"
+  "sdi_input": "1x 12G-SDI input on both X4 and X2"
+  "hdmi_input": "1x HDMI 2.0 input on both X4 and X2"
+  "passthrough": "X4 adds a 12G-SDI output for loopback or video return; both have an HDMI 2.0 output for video return"
+  "capture_summary": "HEVC/H.265 (4:2:0/4:2:2, 8/10-bit) encoding up to 2160p60 with HDR (HLG/PQ); H.264/AVC for HD; up to 80 Mbps UHD"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "X4 and X2; UHD 2160p60 standards; SDR and HDR (HLG/PQ)"
+      "source_url": "https://www.haivision.com/products/falkon-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "X4 and X2; HDMI 2.0 input; SDR and HDR (HLG/PQ)"
+      "source_url": "https://www.haivision.com/products/falkon-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "X4 and X2; HD 1080p standards; H.264/AVC 4:2:0 8-bit"
+      "source_url": "https://www.haivision.com/products/falkon-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "X4 and X2; HDMI 2.0 input; H.264/AVC 4:2:0 8-bit"
+      "source_url": "https://www.haivision.com/products/falkon-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.haivision.com/products/falkon-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC 4:2:0/4:2:2 8/10-bit and H.264/AVC 4:2:0 8-bit with dynamic resolution adjustment"
+  "encoded_host_output": "SST bonded cellular/Wi-Fi/Ethernet plus SRT over Ethernet; Full HD video return with AES encryption"
+  "streaming_protocols": "SST bonding, SRT; AES encryption"
+  "hdr_capture": "SDR and HDR (HLG/PQ) transmission claimed; 10-bit 4:2:2 color; per-mode HDR not separated"
+  "audio": "AAC-LC mono/stereo, up to 4 stereo or 8 mono channels; embedded over SDI and HDMI"
+  "standalone_recording": "Internal 128 GB memory; standalone or simultaneous recording with file transfer during or after recording"
+  "os_support": "Embedded touchscreen, web UI, Haivision Hub 360 and StreamHub control; no host capture driver"
+"notes":
+  - "Covers the Falkon X4 (four 5G modems, SDI loopback output, V/Gold-mount hot-swap battery) and Falkon X2 (two 5G modems, internal battery); both share the video encode specs."
+  - "The Falkon X2 also ships in GO (HD, SDR) and Ultra (UHD, HDR) license tiers on the same hardware."
+  - "Haivision Network Video heritage (Aviwest); origin recorded as Canada per task instruction."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/falkon-mobile-transmitter/"
+    "title": "Haivision Falkon Mobile Video Transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.vidovation.com/wp-content/uploads/DS_Haivision_Falkon_X2_HVS_DS_FALKX2_VidOvation_250301.pdf"
+    "title": "Falkon X2 datasheet HVS-DS-FALKX2-250301 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheet mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,42 @@
+"id": "magewell-ultra-encode-hdmi"
+"brand": "Magewell"
+"model": "Ultra Encode HDMI"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi"
+"summary": "Standalone HDMI streaming encoder; H.264 and H.265 main stream to 2048x1080p60 over RTMP, SRT, NDI HX2 and related protocols."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Ethernet, Wi-Fi and optional USB modem; standalone, browser-based control"
+  "hdmi_input": "HDMI 1.4a and DVI-D; typical 4096x2160/3840x2160 60 fps 4:2:0 and 30 fps 4:4:4/4:2:2; 1080p to 120 fps"
+  "passthrough": "HDMI loop through via dedicated loop-through port"
+  "capture_summary": "Main stream to 2048x1080p60 plus sub stream; H.264/H.265 to 16 Mbps; NDI HX2"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 dual-stream encoding; main stream to 16 Mbps"
+  "encoded_host_output": "H.264/H.265 over RTMP, RTMPS, SRT, RTSP, HLS, UDP/RTP and TVU ISSP; NDI HX2"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "edid_controls": "Custom EDID"
+  "audio": "HDMI embedded 8-channel input; 2-channel AAC encoding; 3.5 mm line in and line out"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi"
+    "title": "Ultra Encode HDMI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Listed inputs reach 4K while the listed main-stream encode ceiling is 2048x1080p60; 4K network output is not documented for this model."
+"research_status": "documented"
+"research_group": "professional_capture"

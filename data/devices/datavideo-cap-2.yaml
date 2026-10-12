@@ -1,0 +1,60 @@
+"id": "datavideo-cap-2"
+"brand": "Datavideo"
+"model": "CAP-2"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/us/product/CAP-2"
+"summary": "HDMI to USB 3.0 capture box; up to 1080p60 raw YUY2, UVC plug-and-play."
+"specs":
+  "host_interface": "USB 3.0 Micro-B; bus-powered, no external power needed"
+  "hdmi_input": "1x HDMI with embedded audio plus 3.5 mm stereo line in"
+  "capture_summary": "1080p60 and 720p60 YUY2 over USB 3.0; MJPEG over USB 2.0/3.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://datavideo.com/us/product/CAP-2"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://datavideo.com/us/product/CAP-2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "conditions": "MJPEG offered over USB 2.0 and 3.0; per-resolution MJPEG frame rates not stated"
+      "source_url": "https://datavideo.com/us/product/CAP-2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw YUY2 over USB 3.0; MJPEG over USB 2.0/3.0; H.264/H.265 output not documented"
+  "os_support": "Windows 7 (SP1) / 8.1 / 10, macOS 10.10 and above, Linux Ubuntu 14.04"
+  "audio": "HDMI embedded audio or 3.5 mm stereo line in, switchable"
+  "uvc_uac": "UVC stated"
+  "dimensions": "105 x 68 x 23 mm; 70 g"
+  "input_interfaces":
+    - "hdmi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://datavideo.com/us/product/CAP-2"
+    "title": "Datavideo CAP-2 HDMI to USB 3.0 Capture Box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No loopthrough output; USB is the only video output, so no passthrough is recorded."
+  - "1080i inputs are de-interlaced on output per the vendor spec table; no separate interlaced capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

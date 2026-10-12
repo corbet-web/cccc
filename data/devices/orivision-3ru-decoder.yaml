@@ -1,0 +1,32 @@
+"id": "orivision-3ru-decoder"
+"brand": "Orivision"
+"model": "3RU Video Decoder (1-16 channels)"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/cvbs-video-decoder-3ru"
+"origin": "China, Nantong"
+"summary": "3RU rack chassis mixing up to 16 decoder modules; HDMI/VGA modules decode 4K30, SDI modules 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Rackmount chassis with redundant power modules; 1 to 16 LAN ports with web UI"
+  "capture_modes": []
+  "video_output": "Up to 16 HDMI-plus-VGA outputs (4K30, 1080p60, 720p) or SDI outputs (1080p60, 720p), depending on fitted modules"
+  "decode_summary": "H.265/H.264 decode per card of 1x 4K30, 4x 1080p60 or 9x 720p on HDMI/VGA cards; 1x or 4x 1080p60 or 9x 720p on SDI cards"
+  "stream_input": "RTSP, HTTP, HTTPS, SRT, FLV, RTMP, UDP/RTP, HLS; embedded RTMP server; protocol conversion of 9 channels"
+  "audio": "3.5 mm audio on decoder modules"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "485 x 300 x 130 mm; 8 kg; 100-240 V AC/DC"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/cvbs-video-decoder-3ru"
+    "title": "H.265 1-16 Channels HDMI/SDI/VGA Video Decoder 3RU"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1-16 HDMI/VGA (4K30) or SDI (1080p60) decoder modules, redundant power."
+"notes":
+  - "Decoders have no capture modes; output capabilities are described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,38 @@
+"id": "startech-hdvgadp2hd"
+"brand": "StarTech.com"
+"model": "HDVGADP2HD"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/hdvgadp2hd"
+"summary": "4-port multi-input converter switch (2x HDMI, DisplayPort, VGA) to one HDMI display; 4K30 on digital inputs and 1920x1200 on VGA, with auto/priority switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+    - "vga"
+  "host_interface": "Standalone converter switch; AC adapter included; IR remote and RS232 control"
+  "hdmi_input": "Two HDMI plus one DisplayPort input to 4K30 (3840x2160) with 1080p/1440p/1600p intermediates; one VGA input to 1920x1200"
+  "passthrough": "Single switched HDMI output; auto-detect or priority source selection; mounting hardware included"
+  "capture_summary": "No capture; multi-input conversion and switching appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion and switching"
+  "os_support": "Standalone operation"
+  "audio": "Audio switching not separately detailed; 3.5 mm and IR ports per connectors"
+  "dimensions": "16.1 x 10.5 x 4.1 cm; 615 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/hdvgadp2hd"
+    "title": "StarTech.com HDVGADP2HD multi-input converter switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/hdvgadp2hd_datasheet.pdf"
+    "title": "StarTech.com HDVGADP2HD datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Blu-ray players are listed as example sources but no HDCP statement is made, so no HDCP claim is recorded."
+  - "Catalogued as a converter because of its built-in DP/VGA-to-HDMI conversion; pure switchers without conversion are out of scope."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

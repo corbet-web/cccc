@@ -1,0 +1,28 @@
+"id": "gomax-cv-117"
+"brand": "GoMax"
+"model": "CV-117"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/222"
+"origin": "Taiwan"
+"summary": "Passive DVI extender over single CatX to 30 m."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone passive transmitter/receiver pair over single Cat5/5e"
+  "dvi_input": "DVI input; 1024x768 at 60 Hz extension stated"
+  "extension": "DVI transmission to 30 m at XGA 1024x768@60Hz and 15 m at WUXGA 1920x1200@60Hz per bullets versus UXGA 1600x1200@60Hz per overview"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; passive baseband transport"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/222"
+    "title": "GoMax CV-117 passive DVI extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Passive design; no power or specification table on the legacy page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

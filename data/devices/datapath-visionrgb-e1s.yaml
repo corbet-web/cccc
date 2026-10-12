@@ -1,0 +1,48 @@
+"id": "datapath-visionrgb-e1s"
+"brand": "Datapath"
+"model": "VisionRGB-E1S"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionrgb-e1s/"
+"summary": "Single-channel DVI/analogue RGB PCIe capture; DVI modes to 1920x1200 with frame rate following the source."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCIe x4 low profile card, 68.9mm x 167.6mm (650 MB/s)"
+  "hdmi_input": "1x DVI-I connector; DVI single link to 165 MHz, analogue RGB to 170 MHz (340 MHz with dual-pass sampling)"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "DVI single-link modes to 1920x1200; analogue RGB to 2048x1536; capture frame rate matches source within bandwidth"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": null
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Highest DVI single-link mode listed at 24-bit sampling; capture frame rate follows the source subject to 650 MB/s."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionrgb-e1s/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Up to Windows 10 and Linux (vendor notes to check Linux-specific features with sales)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor marks HD modes via the Component-DVI connector as HDCP not supported; HDMI-adapter HDCP behaviour beyond that is not stated."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionrgb-e1s/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionrgb-e1s/"
+    "title": "VisionRGB-E1S product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Analogue RGB modes to 2048x1536 are documented alongside DVI; only the DVI timing is recorded as a mode."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-ext-h70p"
+"brand": "BZBGEAR"
+"model": "BG-EXT-H70P"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-ext-h70p-4k-uhd-hdmi-extender-over-cat5e-6-with-poc-ir-hdmi-loop-out-up-to-131ft-for-4k30/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K30 HDMI extender over Cat5e/6 (CAT6: 4K to 131ft/40 m, 1080p to 230ft/70 m; CAT5e: 4K to 115ft, 1080p to 197ft) with PoC, IR and loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; CAT6 to 230ft/70M at 1080p and 131ft/40M at 4K30, CAT5e to 197ft at 1080p and 115ft at 4K30; power over cable"
+  "hdmi_input": "HDMI 1.4 input to 4K30 YUV 4:4:4; uncompressed zero-latency transmission stated"
+  "passthrough": "HDMI receiver output; loopout on the transmitter with EDID copy"
+  "capture_summary": "No capture; 4K30 HDMI extension appliance"
+  "capture_modes": []
+  "audio": "Up to 7.1CH HD audio listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 1.4 and DVI 1.0 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-ext-h70p-4k-uhd-hdmi-extender-over-cat5e-6-with-poc-ir-hdmi-loop-out-up-to-131ft-for-4k30/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-ext-h70p-4k-uhd-hdmi-extender-over-cat5e-6-with-poc-ir-hdmi-loop-out-up-to-131ft-for-4k30/"
+    "title": "BZBGEAR BG-EXT-H70P"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

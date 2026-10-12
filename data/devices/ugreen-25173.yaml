@@ -4,25 +4,43 @@
 "category": "usb_capture"
 "origin": "China"
 "manufacturer_url": ""
-"summary": "Market catalogue record;claim precision noted in fields."
+"summary": "Market catalogue record; claim precision noted in fields."
 "specs":
-  "host_interface": "USB3.0"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0"
   "hdmi_input": "4K60"
   "passthrough": "4K60 HDR/VRR"
-  "capture_summary": "4K60 MJPEG;1440p144MJPEG;1080p240MJPEG;raw1080p60/1440p60NV12"
+  "capture_summary": "4K60 MJPEG; 1440p144 MJPEG; 1080p240 MJPEG; 1080p120 recording (format unspecified); raw 1080p60 / 1440p60 NV12"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
       "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.amazon.co.uk/dp/B0D4LV836Z"
       "evidence_type": "seller"
     - "width": 2560
       "height": 1440
       "fps": 144
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
       "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
       "evidence_type": "seller"
     - "width": 1920
@@ -30,15 +48,108 @@
       "fps": 240
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
       "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
       "evidence_type": "seller"
-  "onboard_encoding": "MJPEG;H.264/H.265 not documented"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.amazon.co.uk/dp/B0D4LV836Z"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.amazon.co.uk/dp/B0D4LV836Z"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.amazon.co.uk/dp/B0D4LV836Z"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.co.uk/dp/B0D4LV836Z"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
+      "evidence_type": "seller"
+  "onboard_encoding": "MJPEG; H.264/H.265 not documented"
   "encoded_host_output": "MJPEG/raw"
   "hdr_passthrough": "Yes"
-  "hdr_capture": "Not separately established"
+  "hdr_capture": "Capture output stated to exclude HDR/VRR on the brand-store UK listing; HDR applies to passthrough"
   "vrr": "Yes"
-  "os_support": "Windows8.1/10/11;macOS;Linux;Android5+;iOS17/18"
-  "dimensions": "129.5x65x18.5mm;230g"
+  "os_support": "Windows 8.1/10/11; macOS; Linux; Android 5+; iOS 17/18"
+  "dimensions": "129.5 x 65 x 18.5 mm; 230 g"
 "chipset_claims": []
 "hdcp_claims":
   - "statement": "Authorized India distributor excludes protected streaming/Blu-ray capture"
@@ -63,7 +174,13 @@
   - "url": "https://www.ugreenindia.com/products/ugreen-4k-60hz-capture-card-ultra-hd-hdmi-video-capture-card-1080p-240hz-usb-3-0-ultra-low-latency-with-vrr-and-hdr-for-streaming-gaming-recording-compatible-with-ipad-switch-ps5-xbox-pc-mac-25173"
     "title": "UGREEN 25173"
     "kind": "seller"
-    "checked_at": "2026-10-10"
-"notes": []
+    "checked_at": "2026-10-11"
+  - "url": "https://www.amazon.co.uk/dp/B0D4LV836Z"
+    "title": "UGREEN 25173 UK brand-store listing: capture excludes HDR/VRR"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11 against the distributor page; added the per-format raw modes it lists."
+  - "The UK brand-store listing states the USB-C capture output does not support HDR or VRR, so HDR stays a passthrough-only claim."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

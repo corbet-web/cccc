@@ -1,0 +1,38 @@
+"id": "aja-roi-sdi"
+"brand": "AJA Video Systems"
+"model": "ROI-SDI"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/roi-sdi"
+"origin": "United States"
+"summary": "Region-of-interest scan converter taking 3G-SDI to scaled 3G-SDI and HDMI outputs at 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "sdi_input": "1x 3G-SDI BNC input (SMPTE-259/292/424) to 1920x1080p60"
+  "passthrough": "1x 3G-SDI loop-through plus 1x scaled 3G-SDI and 1x HDMI v1.4 outputs; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI ROI scaling conversion to 1920x1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "SDI embedded audio to SDI/HDMI embedded plus analog RCA outputs"
+"notes":
+  - "Spec states the HDMI output is not HDCP-encrypted; protected-input behavior is not stated."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec states the HDMI output is not encoded with HDCP encryption; protected-input handling is not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/roi-sdi"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/roi-sdi"
+    "title": "ROI-SDI product page (SDI input, SDI/HDMI outputs, HDCP)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/roi-sdi/spec-sheet.pdf"
+    "title": "ROI-SDI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

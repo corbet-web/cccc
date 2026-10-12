@@ -1,0 +1,50 @@
+"id": "tbs-2631au"
+"brand": "TBS"
+"model": "2631au"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2631au-8-channel-hd-live-stream-iptv-encoder.html"
+"summary": "Discontinued eight-input HDMI live-stream encoder with ASI and IP output; encode to 720p60 or 1080i50."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1U appliance; ASI plus RJ45 100/1000M output"
+  "hdmi_input": "8x HDMI inputs; HD formats 720p50/60 and 1080i50"
+  "capture_summary": "Eight-channel 720p60 or 1080i50 IP encode; video codec not stated"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20200930193147/https://www.tbsdtv.com/products/tbs2631au-8-channel-hd-live-stream-iptv-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://web.archive.org/web/20200930193147/https://www.tbsdtv.com/products/tbs2631au-8-channel-hd-live-stream-iptv-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time hardware encoding; codec not stated"
+  "encoded_host_output": "RTMP/UDP/RTP streams plus ASI output"
+  "os_support": "Linux stated"
+  "dimensions": "1U chassis; 4 kg; <70 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20200930193147/https://www.tbsdtv.com/products/tbs2631au-8-channel-hd-live-stream-iptv-encoder.html"
+    "title": "Archived TBS2631au 8-channel HD live stream IPTV encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2020 archived vendor page."
+  - "Video codec is never stated, so codec stays null."
+"research_status": "partial"
+"research_group": "encoded_oem"

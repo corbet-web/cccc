@@ -1,0 +1,79 @@
+"id": "dektec-dta-2174b"
+"brand": "DekTec"
+"model": "DTA-2174B"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2174B/"
+"summary": "Quad 3G-SDI/ASI PCIe card with one full 12G-SDI 4K-capable port and quad-link 4K support."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Low-profile PCIe Gen3 x4"
+  "sdi_input": "4 bidirectional ports, software-programmable as input/output and ASI or SDI; port 1 supports full 12G-SDI; 5x 75-ohm micro-BNC plus genlock in"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "2160p 4K via 12G or quad-link 3G at unstated rate; 1080p, 1080psf, 1080i, 720p and SD 525i/625i listed without rates"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2160p listed; port 1 supports full 12G-SDI for 4K and the card supports quad-link 3G; no 4K frame rate is stated on the page, so the rate is left null."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2174B/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p listed under all common formats without a per-format rate, so the rate is left null."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2174B/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 525i input; SD-SDI supported."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2174B/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 625i input; SD-SDI supported."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2174B/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame access via Matrix API with 1/4 and 1/16 hardware scaling; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Audio extraction and insertion via Matrix API"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2174B/"
+    "title": "DTA-2174B product page: quad 3G-SDI/ASI ports with 12G 4K support"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+  - "No HDR capture statement is on the page, so HDR is left null."
+"research_status": "documented"
+"research_group": "professional_capture"

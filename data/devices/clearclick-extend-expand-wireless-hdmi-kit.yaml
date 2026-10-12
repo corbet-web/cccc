@@ -1,0 +1,31 @@
+"id": "clearclick-extend-expand-wireless-hdmi-kit"
+"brand": "ClearClick"
+"model": "Extend+Expand Wireless HDMI Transmitter and Receiver Kit"
+"category": "extender"
+"manufacturer_url": "https://www.clearclick.com/products/clearclick-extend-expand-wireless-hdmi-transmitter-receiver-kit-5-ghz-up-to-650-range-ir-usb-transmission"
+"origin": "Brand origin not verified"
+"summary": "Discontinued 5 GHz wireless HDMI transmitter and receiver kit with long-range transmission plus IR and USB back-control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "No host connection; wireless transmitter to receiver system"
+  "hdmi_input": "HDMI transmitter input with wired HDMI pass-through port"
+  "wireless": "5 GHz 802.11ac wireless up to 650 feet line of sight; up to 4 receivers; IR and USB transmission for back-control; 3.5 mm auxiliary audio on transmitter"
+  "capture_summary": "Extender only; no recording or file encoding"
+  "capture_modes": []
+  "onboard_encoding": "No recording path"
+"notes":
+  - "The page is sold out; the record is kept for the discontinued hardware."
+  - "Transmission resolution is unstated numerically, so no mode is recorded."
+  - "The add-on receiver is an accessory of the same system and gets no separate record."
+  - "No HDCP statement was found on the page checked."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/clearclick-extend-expand-wireless-hdmi-transmitter-receiver-kit-5-ghz-up-to-650-range-ir-usb-transmission"
+    "title": "Extend+Expand Wireless HDMI Transmitter and Receiver Kit"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

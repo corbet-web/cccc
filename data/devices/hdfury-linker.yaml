@@ -1,0 +1,39 @@
+"id": "hdfury-linker"
+"brand": "HDFury"
+"model": "Linker 4K60 4:4:4 600MHz"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/linker-4k60-444-600mhz-scaler/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "2-in/1-out HDMI 2.0a switcher and scaler up to 4K60 4:4:4 with HDR infoframe tools; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 HDMI inputs; HDMI 2.0a, 600 MHz / 18 Gbps"
+  "passthrough": "4K60 4:4:4 600 MHz / 18 Gbps"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "Upscale and downscale between 4K and 1080p with optional chroma conversion and 8/10/12/16-bit color depth; 2x1 switcher"
+  "hdr_passthrough": "HDR10+ and BT.2020 advertised; Dolby Vision support not explicitly claimed"
+  "hdr_conversion": "HDR and AVI infoframe live injector and extractor"
+  "vrr": "Not established"
+  "edid_controls": "Selected bank of 28 tables, custom upload, sink mode with forced flags, fixed basic"
+  "audio_extraction": "Any HDMI audio format passed through; no SPDIF or analog extraction stated; Dolby MAT 2.0 from Apple TV 4K explicitly unsupported"
+"notes":
+  - "HDCP conversion is limited to SD/HD/FHD/UHD signals; 1080i, 3D and PC signals pass in bypass mode."
+  - "A user review mentions downscaling for an external HDMI grabber; the unit itself does not capture."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/linker-4k60-444-600mhz-scaler/"
+    "title": "HDFury Linker 4K60 4:4:4 600MHz"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "4 HDCP 1.4 and 2.2 engines with both-ways 2.2/1.4 conversion for SD/HD/FHD/UHD signals; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/linker-4k60-444-600mhz-scaler/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

@@ -1,0 +1,45 @@
+"id": "tevii-d741"
+"brand": "Tevii"
+"model": "D741"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/d741.html"
+"summary": "HDMI and analog standalone recorder with 1080p60 H.264 and H.265 encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB-C to Windows PC for live streaming through OBS; Mac supports playback only, not OBS"
+  "hdmi_input": "HDMI 1.4b input"
+  "analog_input": "Analog AV input; recording resolution from analog input not stated"
+  "passthrough": "HDMI 1.4 1080p60 pass-through and playback"
+  "capture_summary": "Hardware H.264 and H.265 encoding up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware encoding; recording container not stated"
+      "source_url": "https://www.tevii.com/d741.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.264 and H.265 encoding up to 1080p60"
+  "standalone_recording": "SD card up to 512 GB and USB HDD or flash drive up to 2 TB"
+  "os_support": "Linux-based standalone operation; Windows PC live streaming through OBS"
+  "audio": "Earphone and microphone 3.5 mm jack for voice input recorded with video"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/d741.html"
+    "title": "Tevii D741 HD60 Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The device has a 3.5 in panel, a built-in speaker, an 1800 mAh battery and a 5 V power adapter."
+  - "Recording bitrate control and scheduled recording are stated without bitrate values."
+"research_status": "partial"
+"research_group": "encoded_oem"

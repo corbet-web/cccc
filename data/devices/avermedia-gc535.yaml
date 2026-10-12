@@ -1,0 +1,47 @@
+"id": "avermedia-gc535"
+"brand": "AVerMedia"
+"model": "Streamer ULTRA 2.1 GC535"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC535"
+"summary": "HDMI 2.1 USB capture with up to 4K60 recording (4K30 on macOS) and 4K144 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 2 Type-C, 10 Gbps (UVC)"
+  "hdmi_input": "HDMI 2.1 (HDMI 2.0 default mode)"
+  "passthrough": "HDMI 2.1: 2160p144 / 1440p240 / 1080p360 with VRR and HDR; HDMI 2.0: 2160p60 / 1440p144 / 1080p240 with HDR"
+  "capture_summary": "2160p60 (2160p30 on macOS)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC535"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "os": "macOS"
+      "source_url": "https://www.avermedia.com/product-detail/GC535"
+      "evidence_type": "manufacturer"
+  "video_format": "RGB24 / YUY2 / NV12 / P010; per-format frame-rate mapping deferred to the vendor FAQ, so modes carry no format"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "audio": "HDMI plus 4-pole 3.5 mm jack"
+  "os_support": "Windows 10 and later; macOS (max 4K30 capture)"
+  "dimensions": "113 x 70 x 28 mm; 190 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC535"
+    "title": "Streamer ULTRA 2.1 GC535 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states max 2160p60 recording and max 4K30 on macOS; per-format rates live in the linked vendor FAQ and are not transcribed."
+"research_status": "documented"
+"research_group": "professional_capture"

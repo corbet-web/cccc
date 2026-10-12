@@ -1,0 +1,51 @@
+"id": "uray-use264-4-4k"
+"brand": "URayTech/URayCoder"
+"model": "USE264-4-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-219.html"
+"summary": "Discontinued 4-channel SDI H.264 to IP encoder with 4K30 on ports 1-2 and 1080p60 on ports 3-4."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "4 x SDI; ports 1-2 up to 4K, ports 3-4 up to 1080p"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4K30 on ports 1-2 and 1080p60 on ports 3-4, H.264/MJPEG over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Ports 1 and 2"
+      "source_url": "https://web.archive.org/web/20230610112722/https://www.szuray.com/h-pd-219.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Ports 3 and 4"
+      "source_url": "https://web.archive.org/web/20230610112722/https://www.szuray.com/h-pd-219.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, MJPEG"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20230610112722/https://www.szuray.com/h-pd-219.html"
+    "title": "URayTech USE264-4-4K product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

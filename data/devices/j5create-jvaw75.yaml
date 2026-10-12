@@ -1,0 +1,35 @@
+"id": "j5create-jvaw75"
+"brand": "j5create"
+"model": "JVAW75"
+"category": "extender"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jvaw75"
+"summary": "ScreenCast 4K HDMI wireless extender kit for HDMI laptops with Miracast, AirPlay and Chromecast support stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "HDMI transmitter on laptops with HDMI video output; receiver at the display; plug and play"
+  "hdmi_input": "HDMI transmitter input; display of 4K content from the laptop stated"
+  "extension_output": "Receiver HDMI output with 4K@30 stated; wireless range to 98.4 ft (30 m) with latency under 130 ms stated"
+  "wireless_link": "Dual-band 2.4 and 5 GHz wireless stated; Miracast, AirPlay and Chromecast casting from phones and tablets without HDMI"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "Wireless extension transport; no baseband capture or encode output"
+  "audio": "HDMI audio and video extension stated"
+"capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor overview body says the extender is completely HDCP compliant; the spec table lists HDCP 1.4."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://en.j5create.com/products/jvaw75"
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jvaw75"
+    "title": "j5create JVAW75 ScreenCast 4K Wireless Display HDMI Extender - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Kit takes wired video through the HDMI transmitter; wireless casting from mobile devices without HDMI uses cast protocols rather than a vendor-stated IP input, so only hdmi is recorded."
+"research_status": "documented"
+"research_group": "root-benchmarks"

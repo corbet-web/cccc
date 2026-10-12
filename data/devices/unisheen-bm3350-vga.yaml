@@ -1,0 +1,42 @@
+"id": "unisheen-bm3350-vga"
+"brand": "Unisheen"
+"model": "BM3350-VGA"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3350-vga--professional-h265/h264-vga-video-encoder-with-wuxga-support--power-off-loop-through"
+"summary": "VGA hardware encoder with WUXGA input and power-off loop-through; 1080p60 IP streaming output."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "100M Ethernet; standalone web management"
+  "capture_summary": "IP streaming to 1080p60 from 1080p60 input; H.265/H.264 at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "1080p60 output only with 1080p60 input"
+      "source_url": "https://www.unisheen.cn/bm3350-vga--professional-h265/h264-vga-video-encoder-with-wuxga-support--power-off-loop-through"
+      "evidence_type": "manufacturer"
+  "passthrough": "VGA loop output, including power-off loop-through"
+  "onboard_encoding": "H.265/H.264; CBR/VBR; GOP 5-300; under 100 ms latency"
+  "encoded_host_output": "SRT, WebRTC, SAP, HTTP, RTSP, RTMP, HLS, FLV and UDP multicast/unicast"
+  "audio": "3.5 mm audio input and output; AAC/AAC+/MP3/MP2/AC3/G711.A/G711.U encoding"
+  "dimensions": "105x152(173)x28 mm"
+  "vga_input": "VGA WUXGA input to 1920x1200p60 plus a long list of VESA timings down to small LCD resolutions"
+"notes":
+  - "Wide VESA input list, but the only stated encoding output is 1080p60 with a 1080p60 input, so that is the only mode."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3350-vga--professional-h265/h264-vga-video-encoder-with-wuxga-support--power-off-loop-through"
+    "title": "BM3350-VGA official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,52 @@
+"id": "deltacast-3g-elp-d-8b"
+"brand": "Deltacast"
+"model": "DELTA-3G-elp-d 8b"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-d-8b/"
+"summary": "Versatile 8-channel 3G-SDI card with DIN connectors including dual-stream Level B."
+"specs":
+  "host_interface": "PCIe Gen2 x8; low-profile, half-length"
+  "sdi_input": "8 versatile channels, SD to 3G-SDI including Level B dual-stream; DIN 1.0/2.3; genlock input"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K to 2160p60 in 2SI or Square Division"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "2160p60/59.94/50 and lower listed for 3840x2160 or 4096x2160 in 8 or 10-bit, 2SI or Square Division. Fixed input and output counts not stated. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-d-8b/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-d-8b/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no colour converters stated; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 16 channels per HD link or 32 per 3G link per family spec"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-d-8b/"
+    "title": "DELTA-3G-elp-d 8b product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page carries a banner that the card is no longer recommended for new designs."
+  - "Exact fixed input and output counts are not stated, so the record stays partial."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

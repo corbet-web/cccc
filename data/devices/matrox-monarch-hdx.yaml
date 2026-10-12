@@ -1,0 +1,62 @@
+"id": "matrox-monarch-hdx"
+"brand": "Matrox Video"
+"model": "Monarch HDX (MHDX/I)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Dual-channel H.264 appliance with selectable HDMI or 3G-SDI input; 1080p60 single-encoder."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "10/100/1000 Base-T Ethernet; standalone appliance"
+  "hdmi_input": "1x HDMI up to 1080p60 (selectable with 3G-SDI input)"
+  "passthrough": "HDMI preview output; SDI input has 0-frame passthrough with power-loss relay"
+  "capture_summary": "1080p60 H.264 single-encoder; 720p60 or 1080p30 dual-encoder"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Single-encoder mode; dual-encoder operation caps at 720p60 or 1080p30"
+      "source_url": "https://www.spectratech.gr/Web/Matrox/pdf/Monarch-HDX.pdf"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Single-encoder mode on the selectable 3G-SDI input; spec lists 1080p60 SDI input and frame sync on both inputs"
+      "source_url": "https://www.spectratech.gr/Web/Matrox/pdf/Monarch-HDX.pdf"
+      "evidence_type": "seller"
+  "onboard_encoding": "Two independent H.264/MPEG-4 AVC encoders, Baseline/Main/High; 30 Mbps shared capacity"
+  "standalone_recording": "MP4/MOV to SD card, USB drives or network-mapped drive"
+  "os_support": "Browser-based Command Center; finder and firmware helpers for Windows and macOS"
+  "audio": "First two embedded HDMI/SDI channels or analog stereo in; AAC stereo out"
+  "dimensions": "5.6 x 8.5 x 1.4 in (14.2 x 21.6 x 3.6 cm)"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_monarch_hdx_datasheet.pdf"
+    "title": "Monarch HDX datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.spectratech.gr/Web/Matrox/pdf/Monarch-HDX.pdf"
+    "title": "Monarch HDX technical specifications (Matrox-authored, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Encode frame-rate table taken from the Matrox-authored spec sheet hosted by a reseller; vendor datasheet confirms the HDMI input and dual H.264 encoders."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

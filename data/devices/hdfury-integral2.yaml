@@ -6,8 +6,12 @@
 "origin": "Brand / manufacturing origin not verified"
 "summary": "Configurable HDMI processor frontend; no capture function."
 "specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 HDMI inputs; HDMI 2.0b Level A, 600 MHz / 18 Gbps"
   "passthrough": "4K60 RGB444 8-bit; vendor also advertises 4K120 YUV420 8-bit"
   "capture_summary": "No capture function"
+  "capture_modes": []
   "onboard_encoding": "None"
   "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision advertised"
   "vrr": "Not established"
@@ -15,12 +19,13 @@
 "notes":
   - "Do not equate 18 Gbps 4K120 YUV420 with full-bandwidth HDMI 2.1 FRL."
   - "Manufacturer pricing includes power-supply and bulk variants; the recorded starting price is not the Swiss landed cost."
+  - "Re-verified 2026-10-11 against the vendor product page: 2-in/2-out matrix and scaler with no capture function; stated to replace Integral, AVR-Key and Linker once sold out."
 "research_status": "documented"
 "sources":
   - "url": "https://hdfury.com/product/integral-2/"
     "title": "HDFury Integral2"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "offers":
   - "seller": "HDFury"

@@ -1,0 +1,33 @@
+"id": "gomax-cv-715s"
+"brand": "GoMax"
+"model": "CV-715S"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/2"
+"origin": "Taiwan"
+"summary": "Passive HDMI mini-receiver over single Cat5/5e/6 for the HDMI over CAT5 family."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone receiver; works with transmitters and splitters of the same family"
+  "hdmi_input": "HDMI reception over Cat5/5e/6 for remote HDMI displays"
+  "extension": "HD 720p/1080i to 25 m and Full HD 1080p to 15 m over Cat5/5e/6"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; passive baseband reception"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes the unit as HDCP compliant without naming a version; protected-content policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/2"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/2"
+    "title": "GoMax CV-715S HDMI mini-receiver legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only unit; needs a compatible family transmitter."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,46 @@
+"id": "tbs-2603-poe"
+"brand": "TBS"
+"model": "2603 PoE"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2603-poe-supported-h.265-or-h.264-video-encoder-or-decoder.html"
+"summary": "PoE-powered HDMI encoder, decoder and USB recorder with NDI HX2; encodes 1080p60 H.265/H.264 over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone appliance; PoE Ethernet with web control"
+  "hdmi_input": "1x HDMI 1.4 input; timings to 1920x1080p60"
+  "capture_summary": "1080p60 H.265/H.264 IP encode from HDMI; also decodes IP/NDI streams and records to USB"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tbsdtv.com/products/tbs2603-poe-supported-h.265-or-h.264-video-encoder-or-decoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 encode to 1080p60; 0.5 to 20 Mbps"
+  "encoded_host_output": "H.264/H.265 over NDI HX2, HTTP, HLS, RTSP, SRT, RTP/UDP, RTMP/RTMPS and ONVIF"
+  "decode_capability": "Decodes HDMI, IP and NDI HX2 sources to 1080p60 H.265 Main Level 4.1; HDMI and USB recording outputs"
+  "standalone_recording": "USB recording in MP4, TS, FLV, MKV and MOV"
+  "os_support": "Standalone operation with web control"
+  "audio": "HDMI embedded and 3.5 mm line-in audio; MP3, MP2 and PCMA encoding"
+  "dimensions": "100 x 60 x 31.5 mm; <6 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2603-poe-supported-h.265-or-h.264-video-encoder-or-decoder.html"
+    "title": "TBS2603 PoE NDI HX H.265/H.264 video encoder and decoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Bit depth is not stated, so it stays null."
+  - "No HDCP statement found on the page."
+  - "USB UVC camera input is described in specs but has no listed video interface, so it is not in input_interfaces."
+"research_status": "documented"
+"research_group": "encoded_oem"

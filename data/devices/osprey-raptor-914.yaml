@@ -1,0 +1,68 @@
+"id": "osprey-raptor-914"
+"brand": "Osprey Video"
+"model": "Raptor 914"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/raptor-hdmi"
+"summary": "Single-channel HDMI 1.4 PCIe capture card; vendor lists input formats to UHD and 4K DCI at 30 fps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4"
+  "hdmi_input": "1 full-size HDMI 1.4 input; 8 embedded audio channels"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "UHD and 4K DCI to 30 fps; 1080p to 60 fps; pixel format per mode not stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.ospreyvideo.com/raptor-hdmi"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.ospreyvideo.com/raptor-hdmi"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.ospreyvideo.com/raptor-hdmi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8/10/11 and Server 2008 R2/2012/2016/2019/2022; Raptor-series Linux drivers for x64 Ubuntu, RedHat and openSUSE"
+  "audio": "Embedded HDMI, 8 channels; 48 kHz at 24-bit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/raptor-hdmi"
+    "title": "Raptor HDMI capture cards product page (914, SKU 95-00504)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page lists accepted input video formats and rates; no pixel format is tied to a resolution row, so format is left null."
+  - "A rugged variant with extended temperature and humidity ratings is mentioned on the same page."
+"research_status": "documented"
+"research_group": "professional_capture"

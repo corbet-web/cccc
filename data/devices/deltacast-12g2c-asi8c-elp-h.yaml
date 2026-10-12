@@ -1,0 +1,52 @@
+"id": "deltacast-12g2c-asi8c-elp-h"
+"brand": "Deltacast"
+"model": "DELTA-12G2c-asi8c-elp-h"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-asi8c-elp-h/"
+"summary": "Configurable 8-channel 12G-SDI and DVB-ASI capture and playout card."
+"specs":
+  "host_interface": "PCIe Gen3 x8; low-profile, half-length"
+  "sdi_input": "8 independent I/Os, each dynamically input or output in SDI or ASI; 2 to 12G-SDI, rest to 3G-SDI; Micro BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K60 SDI capture and playout; DVB-ASI transport stream to 213.72 Mbps per channel"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "4K 2160p60 in 8 or 10-bit listed. Only 2 of 8 I/Os reach 12G; the rest are 3G max."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-asi8c-elp-h/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed in the video formats table."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-asi8c-elp-h/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with proxy scalers; no onboard H.264/H.265 output documented"
+  "asi_support": "DVB-ASI transport stream per EN50083-9 to 213.72 Mbps per channel; ASI has no catalogue interface value so only SDI is listed in input_interfaces"
+  "os_support": "Not stated on the product page"
+  "audio": "SDI embed/de-embed per page"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-asi8c-elp-h/"
+    "title": "DELTA-12G2c-asi8c-elp-h product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR appears only as HDR metadata in the ancillary list, so HDR capture is left null."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

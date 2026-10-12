@@ -1,0 +1,51 @@
+"id": "deltacast-12g-elp-h-20"
+"brand": "Deltacast"
+"model": "DELTA-12G-elp-h 20"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-20/"
+"summary": "Compact dual-channel 12G-SDI capture card with 8 input channels for 2x 4K to 60p."
+"specs":
+  "host_interface": "PCIe Gen3 x8; low-profile, half-length"
+  "sdi_input": "8 independent input channels, no outputs; 2 to 12G-SDI, rest to 3G-SDI; Micro BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "2x 4K to 60p via Quad-Link 3G (Square Division or 2SI) or single-link 12G"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "2160p60/59.94/50 and lower listed for 3840x2160 or 4096x2160 in 8 or 10-bit. Only 2 of 8 channels reach 12G. Signal modes include SDR and HDR."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-20/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed with 59.94/50, Level A and B variants, 1080i and psf variants."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-20/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with proxy scaler and programmable YUV-to-RGB converter; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "De-embedding only per page"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-elp-h-20/"
+    "title": "DELTA-12G-elp-h 20 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No 8K timing is listed on this page, so none is recorded."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

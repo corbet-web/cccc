@@ -1,0 +1,56 @@
+"id": "tbs-5301"
+"brand": "TBS"
+"model": "5301"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs5301-usb2.0-hdmi-hd-capture-card.html"
+"summary": "Discontinued USB 2.0 and Ethernet HDMI capture device with H.264 hardware compression; records 1080p30 or 720p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 plus 100M Ethernet; H.264 TS output with UDP/RTP streaming"
+  "hdmi_input": "1x HDMI 1.4a input; 1080p60/50 inputs are converted to interlaced before encoding"
+  "capture_summary": "Single-channel 1080p30 or 720p60 H.264 hardware-compressed capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MPEG-TS"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60/50 input is converted to 1080i before encoding per page remark"
+      "source_url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs5301-usb2.0-hdmi-hd-capture-card.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MPEG-TS"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs5301-usb2.0-hdmi-hd-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware compression, real-time recording mode"
+  "encoded_host_output": "H.264 TS over USB and Ethernet with UDP/RTP support"
+  "os_support": "Windows XP through 10; Linux"
+  "audio": "HDMI embedded audio plus audio line in"
+  "dimensions": "103 x 88 x 22 mm; 5 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states compliance with HDCP 1.4 specifications, without stating protected-input capture behavior."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs5301-usb2.0-hdmi-hd-capture-card.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20190318002452/https://www.tbsdtv.com/products/tbs5301-usb2.0-hdmi-hd-capture-card.html"
+    "title": "Archived TBS5301 USB2.0 HDMI HD capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2019 archived vendor page."
+  - "Predecessor of the USB 3.0 TBS5302, recorded separately."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,43 @@
+"id": "tbs-2640"
+"brand": "TBS"
+"model": "2640"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2640-16-channel-professional-4k-h.265-h.264-hdmi-video-encoder.html"
+"summary": "Discontinued sixteen-input HDMI 1.4a streaming encoder with Wi-Fi; H.265/H.264 dual-stream encode to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Ethernet plus 802.11n 2.4G Wi-Fi with web UI and Telnet"
+  "hdmi_input": "16x HDMI 1.4a inputs; HDMI resolutions to 3840x2160"
+  "capture_summary": "Sixteen-channel 4K30 H.265/H.264 main stream plus H.264 sub stream"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Main stream; page states 4K30 maximum resolution"
+      "source_url": "https://web.archive.org/web/20191118222217/https://www.tbsdtv.com/products/tbs2640-16-channel-professional-4k-h.265-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 main stream plus H.264 sub stream; 0.8 to 30 Mbps, CBR/VBR/FIXQP"
+  "encoded_host_output": "H.265/H.264 over HTTP, RTSP, RTP, RTMP and UDP, ONVIF discovery"
+  "os_support": "Standalone operation with web UI and Telnet"
+  "audio": "HDMI and line-in audio; AAC and MP3 encoding"
+  "dimensions": "600 x 480 x 260 mm; 12 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20191118222217/https://www.tbsdtv.com/products/tbs2640-16-channel-professional-4k-h.265-h.264-hdmi-video-encoder.html"
+    "title": "Archived TBS2640 16-channel 4K H.265/H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2019 archived vendor page."
+  - "Superseded by the TBS2640V2, recorded separately."
+  - "No HDCP statement found in the fetched spec section."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,45 @@
+"id": "hagibis-ms2131"
+"brand": "Hagibis"
+"model": "MS2131"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Older 4K loop-out box with 1080p capture recording over USB-C."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C to computer"
+  "hdmi_input": "HDMI input"
+  "passthrough": "4K loop-out per retail title; rate unspecified"
+  "capture_summary": "1080p recording; frame rate and format unspecified"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "unspecified"
+      "codec": null
+      "hdr": null
+      "conditions": "Retail title describes a 1080p grabber with 4K loop-out; fps not stated"
+      "source_url": "https://manuals.plus/m/0eaa5a88db9df909c9224e31c61e7740026f96b277dc7ec71d3473b8da641600"
+      "evidence_type": "manual"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "PS4/PS5 and Switch use documented"
+"chipset_claims":
+  - "chipset": "MS2131"
+    "statement": "Manual and retail title designate the card MS2131; silicon vendor not stated"
+    "source_url": "https://manuals.plus/m/0eaa5a88db9df909c9224e31c61e7740026f96b277dc7ec71d3473b8da641600"
+    "evidence_type": "manual"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://manuals.plus/m/0eaa5a88db9df909c9224e31c61e7740026f96b277dc7ec71d3473b8da641600"
+    "title": "Hagibis MS2131 4K HDMI Video Capture Card manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Third-party transcription of the vendor manual with linked AliExpress retail titles describing a 4K loop-out 1080p grabber for PS4/PS5 and Switch."
+"notes":
+  - "MS2131 may be a chipset designation reused as the retail model name; exact retail identity is uncertain, so research stays partial."
+  - "Not found on the current vendor storefront, suggesting a discontinued or marketplace-only card."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,45 @@
+"id": "unisheen-bm4508-h"
+"brand": "Unisheen"
+"model": "BM4508-H"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm4508-h--professional-8-channel-h265/h264-hdmi-video-encoder-with-srt--ultra-low-latency"
+"summary": "Eight-channel HDMI hardware encoder; H.265/H.264 IP streaming to 1080p30 per channel with SRT."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1000M Base-T Ethernet; standalone web and CGI management"
+  "hdmi_input": "8x HDMI 1.4; 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming to 1080p30; H.265/H.264/MJPEG at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/bm4508-h--professional-8-channel-h265/h264-hdmi-video-encoder-with-srt--ultra-low-latency"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 baseline/main/high profile level 4.2 and MJPEG; CBR/VBR; under 100 ms latency"
+  "encoded_host_output": "SRT, UTP, HTTP, RTSP, RTMP, RTMPS, HLS, FLV, RTP and UDP unicast/multicast"
+  "audio": "8x HDMI 1.4; AAC, MP3, MP2, AC3 and G.711A encoding"
+  "dimensions": "230x105x44 mm rack"
+"notes":
+  - "Inputs reach 1080p60 but the stated per-channel encoding output is 1080p30, so that is the only mode."
+"sources":
+  - "url": "https://www.unisheen.cn/bm4508-h--professional-8-channel-h265/h264-hdmi-video-encoder-with-srt--ultra-low-latency"
+    "title": "BM4508-H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Product page lists HDCP on the 8x HDMI 1.4 inputs."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.unisheen.cn/bm4508-h--professional-8-channel-h265/h264-hdmi-video-encoder-with-srt--ultra-low-latency"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

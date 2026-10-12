@@ -1,0 +1,40 @@
+"id": "startech-extend-hdmi-4k40c6p1"
+"brand": "StarTech.com"
+"model": "EXTEND-HDMI-4K40C6P1"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/extend-hdmi-4k40c6p1"
+"summary": "4K30 (40 m) / 1080p (70 m) HDMI-over-CAT6/5e kit with PoC single-adapter power, local HDMI cascade output, IR extension and 7.1 audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT6/5e RJ45 link; one adapter powers both units via PoC"
+  "hdmi_input": "HDMI 1.4 input; 4K30 to 40 m on CAT6 (35 m CAT5e), 1080p to 70 m on CAT6 (60 m CAT5e)"
+  "passthrough": "Local HDMI output on the transmitter for a nearby display or cascade to further extenders; IR blaster/receiver kit"
+  "capture_summary": "No capture; 4K30/1080p HDMI extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension at 10.2 Gbps stated"
+  "os_support": "Standalone operation; no IP configuration, software or drivers"
+  "audio": "7.1-channel HDMI audio; 4:4:4 chroma stated"
+  "dimensions": "8.0 x 7.1 x 1.7 cm per unit"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 1.4 for the extender kit."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/extend-hdmi-4k40c6p1_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/extend-hdmi-4k40c6p1"
+    "title": "StarTech.com EXTEND-HDMI-4K40C6P1 HDMI extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/extend-hdmi-4k40c6p1_datasheet.pdf"
+    "title": "StarTech.com EXTEND-HDMI-4K40C6P1 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Reach differs by cable grade; both CAT6 and CAT5e figures are quoted in specs."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

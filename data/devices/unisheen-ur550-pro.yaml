@@ -1,0 +1,83 @@
+"id": "unisheen-ur550-pro"
+"brand": "Unisheen"
+"model": "UR550-Pro"
+"category": "standalone_recorder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur550-pro-multi-input-video-recorder-with-7-screen--sdi-vga-dvi-hdmi-ypbpr-s-video--rca-inputs"
+"summary": "Multi-input standalone recorder with 7-inch screen and 3G-SDI input; external storage only."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "hdmi_input": "HDMI switchable with 3G-SDI, DVI, VGA, YPbPr, CVBS and S-Video; up to 4096x2160p30 on HDMI"
+  "sdi_input": "3G-SDI input within the multi-input set"
+  "capture_summary": "1920x1080, 1280x720, 1280x1024 and 1024x768 standalone MP4 recording and UVC computer mode; H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1920x1080; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur550-pro-multi-input-video-recorder-with-7-screen--sdi-vga-dvi-hdmi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x720; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur550-pro-multi-input-video-recorder-with-7-screen--sdi-vga-dvi-hdmi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 1024
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x1024; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur550-pro-multi-input-video-recorder-with-7-screen--sdi-vga-dvi-hdmi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1024x768; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur550-pro-multi-input-video-recorder-with-7-screen--sdi-vga-dvi-hdmi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop out"
+  "onboard_encoding": "H.264 MP4 recording at low 4M, mid 10M and high 18M video bitrates"
+  "encoded_host_output": "UVC computer mode with the same four record resolutions"
+  "os_support": "Windows 10, Mac OS and Linux in computer mode"
+  "audio": "HDMI embedded, external audio, line in and microphone in"
+  "dimensions": "220x175x22 mm"
+  "display": "7-inch screen with foot-switch snapshot, snapshot during recording and playback"
+  "storage": "No internal SSD; USB flash drive to 512G, hard disk to 8T and SD to 512G; FAT32, exFAT and NTFS"
+"notes":
+  - "Frame rates of the listed record resolutions are not stated, so fps stays null."
+  - "Distinguished from the UR550 by having no internal SSD; its own page states N/A for internal storage."
+"sources":
+  - "url": "https://www.unisheen.cn/ur550-pro-multi-input-video-recorder-with-7-screen--sdi-vga-dvi-hdmi-ypbpr-s-video--rca-inputs"
+    "title": "UR550-Pro official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

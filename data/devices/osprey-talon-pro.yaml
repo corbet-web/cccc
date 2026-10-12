@@ -1,0 +1,56 @@
+"id": "osprey-talon-pro"
+"brand": "Osprey Video"
+"model": "Talon Pro"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20191122025847/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-pro"
+"summary": "Discontinued fanless three-channel encoder with two 3G-SDI and one 4K30 HDMI input; H.264, H.265 and MJPEG."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "LAN plus Wi-Fi management; standalone appliance with HTTP interface"
+  "hdmi_input": "1 full-size HDMI 1.4 input; 4K30 UHD; 4 embedded stereo pairs"
+  "sdi_input": "2 full-size BNC 3G-SDI inputs; 1080p60; 4 embedded stereo pairs per input"
+  "passthrough": "HDMI preview output selectable from any input"
+  "capture_summary": "Three simultaneous encodes to 4K30 in H.264, H.265 or MJPEG within 100 Mbps total"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20191122025847/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-pro"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "http://web.archive.org/web/20191122025847/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-pro"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC), H.265 (HEVC) and MJPEG within 100 Mbps total output; full, half, quarter and sixth frame-rate options"
+  "encoded_host_output": "H.264/H.265 over RTMP, UDP, RTP, RTSP, SRT and Zixi; MP4 and TS file save to USB, micro SD or network drive"
+  "os_support": "Standalone appliance; browser-based control"
+  "audio": "Embedded SDI and HDMI plus analog unbalanced stereo; AAC-LC, AAC-HE and AAC-HEv2; 32, 44.1 and 48 kHz"
+  "dimensions": "188 x 88 x 38 mm; fanless; 9 to 15.4 VDC at 7 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191122025847/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-pro"
+    "title": "Talon Pro product page, archived vendor page (96-02022)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "MJPEG compression is listed alongside H.264 and H.265 without a tied encode mode, so only the H.264/H.265 combinations are recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

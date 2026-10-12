@@ -6,6 +6,8 @@
 "origin": "Taiwan"
 "summary": "4K144 describes HDMI input/loopout; USB capture reaches 4K60 SDR or 4K30 HDR."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.2 Gen 2 Type-C, 10 Gbps"
   "hdmi_input": "HDMI 2.1 FRL6, 48 Gbps, up to 4K144 without DSC"
   "passthrough": "4K144; 4K120 HDR supported"
@@ -59,7 +61,7 @@
   - "url": "https://www.gomax-electronics.com.tw/products/view/1040"
     "title": "GoMax CAP-52CR-4K-PLUS"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "offers":
   - "seller": "GoMax"

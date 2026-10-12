@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv483pro"
+"brand": "Lenkeng"
+"model": "LKV483Pro"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/261/type/types"
+"summary": "4K60 HDMI over-IP extender kit to 120 m over CAT6 with loop-out and IR passback."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 1 A"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4096x2160 at 60 Hz and 1080p60"
+  "conversion": "Extension over CAT5/5e/6 to 120 m on CAT6 via gigabit switch with one-to-one and one-to-many topologies; HDMI loop-out on TX; IR passback"
+  "latency": "Vendor latency ranges 80 to 130 ms at 1080p and 150 to 220 ms at 4K60"
+  "audio": "LPCM 2.0 output"
+  "power": "DC 5 V / 1 A; TX 3 W or less, RX 3 W or less"
+  "dimensions": "130.0 (L) x 84.0 (W) x 23.2 (H) mm; TX 200 g, RX 196 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 1.4 and HDCP 2.2 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/261/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/261/type/types"
+    "title": "LKV483Pro 4K60 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

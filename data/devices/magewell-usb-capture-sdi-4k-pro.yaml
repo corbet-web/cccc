@@ -1,0 +1,122 @@
+"id": "magewell-usb-capture-sdi-4k-pro"
+"brand": "Magewell"
+"model": "USB Capture SDI 4K Pro"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+"summary": "Single-input 12G-SDI USB 3.2 Type-C box with loop through; listed 2160p outputs to 60 fps with formats varying by host and OS."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.2 (20 Gbps) Type-C"
+  "sdi_input": "12G 4096x2160p60 10-bit YUV 4:2:2 input and loop through; connector type not stated on the specs page"
+  "passthrough": "Loop through of the input signal stated; loop connector not detailed on the specs page"
+  "capture_summary": "Capture up to 4096x2160 at up to 240 fps; listed outputs 4096x2160p and 3840x2160p to 60 fps and 1080p60; P010, Y210, NV12, I420, YUY2, UYVY, RGB24 and RGB32 listed separately with per-OS variation"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit PAL SD output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Explicit NTSC SD output row; pixel format varies with host USB interface and OS per linked vendor tables, so no format is recorded here."
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "os_support": "Windows, Linux, macOS and ChromeOS"
+  "audio": "Up to 8-channel 24-bit 192 kHz embedded; 3.5 mm line in and SDI audio line out"
+  "dimensions": "110.6 x 56.8 x 18 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro"
+    "title": "USB Capture SDI 4K Pro specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "P010/Y210 and 10-bit capture are listed as color depth only; the page makes no HDR capture claim."
+  - "Output resolutions and pixel formats are listed separately with per-OS variation, so modes carry no format."
+  - "The 240 fps ceiling is a pipeline limit; listed 4K outputs stop at 60 fps with per-OS caveats."
+"research_status": "documented"
+"research_group": "professional_capture"

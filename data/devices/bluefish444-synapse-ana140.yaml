@@ -1,0 +1,34 @@
+"id": "bluefish444-synapse-ana140"
+"brand": "Bluefish444"
+"model": "Synapse ANA140"
+"category": "converter"
+"manufacturer_url": "https://www.bluefish444.com/products/converters/range/5-synapse-converter-range/18-synapse-ana140.html"
+"origin": "Australia"
+"summary": "Analogue-to-SDI converter taking composite, YPbPr and S-video to SD/HD/3G-SDI with audio muxing."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter; firmware upgrade through USB"
+  "analog_input": "CVBS composite, YPbPr component and S-video inputs with stereo AES/EBU and analogue audio inputs muxed to SDI"
+  "passthrough": "Conversion-only path, no capture"
+  "capture_summary": "No capture; analogue to SD/HD/3G-SDI conversion with 1080p, 1080i, 720p and SD output modes"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "AES/EBU and analogue audio inputs to SDI embedded audio output"
+"notes":
+  - "Conversion features stated include downscaling, progressive-to-PsF, lockable power supply, auto 3G/HD/SD adaption, test pattern generator, status LEDs and on-screen display."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/converters/range/5-synapse-converter-range/18-synapse-ana140.html"
+    "title": "Synapse ANA140 intro page (analogue to SDI conversion)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/converters/specifications/5-synapse-converter-range/18-synapse-ana140.html"
+    "title": "Synapse ANA140 specifications table (video I/O, audio, formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

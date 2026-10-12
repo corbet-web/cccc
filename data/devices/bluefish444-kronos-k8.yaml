@@ -1,0 +1,129 @@
+"id": "bluefish444-kronos-k8"
+"brand": "Bluefish444"
+"model": "KRONOS K8 & K8 R"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/products/professional-cards/range/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+"origin": "Australia"
+"summary": "Current 8x bidirectional 3G-SDI PCIe card for multi-channel HD/UHD or quad-link 4K DCI capture and playback to 60p."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "8-lane PCI Express Gen3 (16-lane compatible); full-height single slot"
+  "sdi_input": "8x bidirectional 3G/HD/SD HD-BNC on K8 (K4002); 4x3G/8x1.5G on K8 R (K4001) with licence upgrade to 8x3G; dual-link 1.5G/3G and quad-link 1.5G/3G; dedicated reference input and output"
+  "passthrough": "4x 3G bypass relays stated; loopout timing not established as capture"
+  "capture_summary": "Up to 8 HD/2K channels or 2 UHD channels on K8 (1 UHD channel on K8 R); 4K DCI and UHD to 60p; 2K/HD 1080p to 60p; SD PAL/NTSC also listed"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K DCI 23.98/24/25/29.97/30 per YUV and RGB SDI tables"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "4K DCI 48/50/59.94/60 per YUV SDI table; RGB table lists 4K only to 30"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "UHD 23.98/24/25/29.97/30 per YUV and RGB SDI tables"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "UHD 48/50/59.94/60 per YUV SDI table; RGB table lists UHD only to 30"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2K 23.98 to 60 per YUV SDI table; RGB table lists 2K only to 30"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p/PsF 23.98 to 60 per YUV SDI table; RGB table lists HD only to 30"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p 23.98 to 60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; uncompressed pixel formats listed"
+  "encoded_host_output": "Frames delivered to host application; pixel formats listed include 2VUY, V210, ARGB and RGB48"
+  "hdr_capture": "4K/UHD HDR modes listed as a hardware feature; no per-mode HDR capture pairing stated"
+  "audio": "16 channels of embedded audio per SDI input and output; Dolby Digital pass-through"
+"notes":
+  - "K8 (K4002) and K8 R (K4001) share one record: same card with a licence limiting K8 R to 4x3G and one UHD channel; K83GUP licence upgrades it to full 8x3G multi-channel UHD."
+  - "Bundled IngeSTore software captures uncompressed QuickTime, AVI and DVCPRO/HD; it is host software, not an onboard encoder."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/professional-cards/range/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+    "title": "KRONOS K8 and K8 R intro page (licence options, channel counts)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/professional-cards/specifications/170017-kronos-k8-range/41-kronos-k8-k8-r.html"
+    "title": "KRONOS K8 specifications table (video I/O and formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/images/products/brochures/KRONOS_K8_DataSheet_2024.pdf"
+    "title": "KRONOS K8 data sheet (PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

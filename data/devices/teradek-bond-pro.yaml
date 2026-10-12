@@ -1,0 +1,46 @@
+"id": "teradek-bond-pro"
+"brand": "Teradek"
+"model": "Bond Pro HD-SDI (V-Mount)"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.aviteh.eu/teradek-bond-pro-v-mount-hd-sdi-h-264-cellular-bonding-device.html"
+"summary": "Discontinued camera-back bonded-cellular encoder: HD/SD-SDI input with looping output, H.264 encoding to 1080p30 at up to 10 Mbps over USB modems."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Camera-back appliance; 10/100BASE-T Ethernet, dual-band Wi-Fi and 6x powered USB host ports; V-Mount battery plate"
+  "sdi_input": "HD-SDI and SD-SDI input with looping HD-SDI/SD-SDI output"
+  "passthrough": "Looping HD-SDI/SD-SDI output; loop semantics not established as capture"
+  "capture_summary": "Hardware High Profile H.264 encode of resolutions to 1080p30 at 250 Kbps to 10 Mbps with scaler and deinterlacer"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.aviteh.eu/teradek-bond-pro-v-mount-hd-sdi-h-264-cellular-bonding-device.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "Hardware High Profile H.264 at 250 Kbps to 10 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "Bonded stream over 3G/4G/LTE modems, Wi-Fi, BGAN, fiber or Ethernet for Sputnik recombination"
+  "streaming_protocols": "MPEG-TS (point-to-point, unicast, multicast) and RTMP; MPEG-TS license sold separately"
+  "audio": "AAC-LC and MPEG Layer 2; embedded input plus analog line/mic in and headphone output"
+  "os_support": "Standalone operation with web UI and OLED display; iOS local monitoring and IFB"
+  "dimensions": "4.2 x 1.6 x 5.9 in (10.7 x 41 x 15 cm); 20 oz (567 g)"
+  "power": "V-Mount battery plus internal swap battery; 6 to 28V DC; 5 W plus 2.5 W per USB device"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aviteh.eu/teradek-bond-pro-v-mount-hd-sdi-h-264-cellular-bonding-device.html"
+    "title": "Bond Pro seller specification tab (SDI inputs, 1080p30, H.264, bitrates)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This record covers the listed V-Mount SKU TRD-10-0059; a Gold-Mount variant is unconfirmed in opened sources, which never mention Gold-Mount."
+  - "No local file recording is stated, so this record stays an IP encoder."
+  - "No HDCP statement was found in the opened seller specs."
+"research_status": "partial"
+"research_group": "encoded_oem"

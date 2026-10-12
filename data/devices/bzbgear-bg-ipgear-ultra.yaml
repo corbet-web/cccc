@@ -1,0 +1,36 @@
+"id": "bzbgear-bg-ipgear-ultra"
+"brand": "BZBGEAR"
+"model": "BG-IPGEAR-ULTRA"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-ipgear-ultra-4k-uhd-av-over-ip-multicast-transceiver-with-seamless-matrix-switching-video-wall-multiview-kvm-usb-2-0-poe-support/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4K60 HDMI-over-IP multicast transceiver with seamless switching, multiview, video wall and KVM."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1 GbE copper and fiber endpoints; PoE powered; central controller with web and app control"
+  "hdmi_input": "HDMI 2.0b input to 4K60 4:4:4 at 18 Gbps; local loopout on the encoder"
+  "passthrough": "HDMI decoder output; seamless matrix switching, multiview to 16 signals, video wall and roaming windows"
+  "capture_summary": "No capture; 4K60 AV-over-IP extension and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "H.264/H.265 protocol listed plus an H.264 preview stream on the encoder; transport is not a capture mode"
+  "os_support": "Standalone operation; Linux platform with web UI and app control"
+  "audio": "Analog audio embedding and de-embedding; LPCM 2-channel at 48 kHz"
+"notes":
+  - "Transport resolution is not a capture mode."
+  - "Each unit switches between encoder and decoder roles."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-ipgear-ultra-4k-uhd-av-over-ip-multicast-transceiver-with-seamless-matrix-switching-video-wall-multiview-kvm-usb-2-0-poe-support/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-ipgear-ultra-4k-uhd-av-over-ip-multicast-transceiver-with-seamless-matrix-switching-video-wall-multiview-kvm-usb-2-0-poe-support/"
+    "title": "BZBGEAR BG-IPGEAR-ULTRA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

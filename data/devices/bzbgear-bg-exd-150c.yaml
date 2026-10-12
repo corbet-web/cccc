@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exd-150c"
+"brand": "BZBGEAR"
+"model": "BG-EXD-150C"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exd-150c-4k-ultra-hd-displayport-1-2a-kvm-extender-kit-hdbaset-long-range-over-cat6-up-to-150m-bi-directional-poc-with-usb-ir-rs232/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 DisplayPort 1.2a KVM extender over Cat6 HDBaseT (4K to 100 m, 1080p to 150 m)."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "TX plus RX kit; single Cat6 to 100 m at 4K60 and 150 m at 1080p; USB KVM with PoC"
+  "hdmi_input": "Not applicable; DisplayPort 1.2a input to 4K60 YUV 4:4:4 with visually lossless compression stated; HDR, HDR10, HDR10+, Dolby Vision and HLG listed; 8/10/12-bit color depth; video bandwidth to 21.6 Gbps"
+  "passthrough": "HDBaseT receiver output to the display"
+  "capture_summary": "No capture; 4K DisplayPort extension appliance"
+  "capture_modes": []
+  "audio": "LPCM 2.0, Dolby Digital Plus 5.1 and DTS-HD Master 7.1 listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "DisplayPort 1.2a and HDCP 2.2 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exd-150c-4k-ultra-hd-displayport-1-2a-kvm-extender-kit-hdbaset-long-range-over-cat6-up-to-150m-bi-directional-poc-with-usb-ir-rs232/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exd-150c-4k-ultra-hd-displayport-1-2a-kvm-extender-kit-hdbaset-long-range-over-cat6-up-to-150m-bi-directional-poc-with-usb-ir-rs232/"
+    "title": "BZBGEAR BG-EXD-150C"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

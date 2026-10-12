@@ -6,6 +6,8 @@
 "manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp/"
 "summary": "Legacy 1080p60 raw/MJPEG USB capture, 4K30 passthrough; protected-capture anecdote retained."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.0 Type-C"
   "hdmi_input": "Up to 3840 x 2160p30"
   "passthrough": "3840 x 2160p30"
@@ -19,6 +21,8 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": "4K30 input with 4K30 passthrough; capture to PC up to 1080p60"
       "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp/"
       "evidence_type": "manufacturer"
   "onboard_encoding": "MJPEG; no H.264/H.265 output established"
@@ -63,8 +67,8 @@
   - "url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp/"
     "title": "Flint 4KP manufacturer specs"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Re-verified 2026-10-11: MJPEG and YUY2 output, recording up to 60 fps at 1920x1080, 4K30 passthrough, UVC plug and play on Windows, Mac, Linux and Android."
   - "url": "https://www.reddit.com/r/linux_gaming/comments/c5m1at/i_tested_4_linuxcompatible_usb_30_hdmi_capture/"
     "title": "2019 Linux capture-card hands-on comparison"
     "kind": "forum"
@@ -82,5 +86,6 @@
     "notes": "Linked by the corresponding structured record."
 "notes":
   - "Do not transfer the old tested variant behavior to Flint Plus/Pro, UHD Halo or other current models. A separate commenter reports overly dark video; another Plus owner reports washed-out colors."
+  - "Re-verified 2026-10-11 against the live product page: HDMI input with line in and mic in, 4K30 passthrough, up to 140 Mbps supported by software."
 "research_status": "documented"
 "research_group": "encoded_oem"

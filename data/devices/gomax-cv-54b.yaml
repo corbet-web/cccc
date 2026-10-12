@@ -1,0 +1,34 @@
+"id": "gomax-cv-54b"
+"brand": "GoMax"
+"model": "CV-54B"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/11"
+"origin": "Taiwan"
+"summary": "HDMI extender over 5-coax cable to 100 m at 1080p with IR and phantom power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over RGBHV or RG-6 coax"
+  "hdmi_input": "HDMI input; 1080p extension stated"
+  "extension": "1080p 36-bit to 100 m over coax"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; coax baseband transport"
+  "control": "Bidirectional IR pass-through with phantom power"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.1 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/11"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/11"
+    "title": "GoMax CV-54B HDMI over coax extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor mentions a bidirectional HDCP mechanism alongside the HDCP 1.1 compliance claim."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,84 @@
+"id": "zowietek-hdmi-usb-capture-dongle"
+"brand": "Zowietek"
+"model": "HDMI USB 3.0 Video Capture Dongle 90481-012"
+"category": "usb_capture"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20191208175412/https://www.zowietek.com/product/hdmi-usb-3-0-video-capture-dongle-2u/"
+"summary": "Discontinued UVC HDMI dongle with up to 1080p60 YUY2/RGB24 output and hardware scaling."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 with USB 2.0 fallback; UVC/UAC, driver-free"
+  "hdmi_input": "HDMI 1.4a input up to 1920x1200p60"
+  "passthrough": "No loop output documented"
+  "capture_summary": "1920x1200p60, 1080p60/30 and 720p60 YUY2/RGB24 via UVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175412/https://www.zowietek.com/product/hdmi-usb-3-0-video-capture-dongle-2u/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175412/https://www.zowietek.com/product/hdmi-usb-3-0-video-capture-dongle-2u/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175412/https://www.zowietek.com/product/hdmi-usb-3-0-video-capture-dongle-2u/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175412/https://www.zowietek.com/product/hdmi-usb-3-0-video-capture-dongle-2u/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2/RGB24 output; no onboard H.264/H.265 documented"
+  "encoded_host_output": "Uncompressed output over USB"
+  "standalone_recording": "No standalone recording; host software records"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio converted to 48 kHz PCM stereo"
+  "os_support": "Windows 7/8/8.1, Linux kernel 2.6.38 and above, OS X 10.8 and above; DirectShow/V4L2"
+  "uvc_uac": "UVC and UAC stated"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "93.5 x 42 x 13 mm metal housing; 76 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191208175412/https://www.zowietek.com/product/hdmi-usb-3-0-video-capture-dongle-2u/"
+    "title": "Archived Zowietek HDMI USB 3.0 Video Capture Dongle page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; lists 1080p60 input/output, YUY2/RGB24, UVC/UAC, P/N 90481-012."
+"notes":
+  - "Discontinued; documented from the vendor page via web archive. An SDI sibling dongle is a separate record. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

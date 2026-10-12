@@ -1,0 +1,46 @@
+"id": "unisheen-ur230a-b"
+"brand": "Unisheen"
+"model": "UR230A-B"
+"category": "standalone_recorder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur230a-b-vhs-to-digital-converter-with-battery-base"
+"summary": "Analog standalone recorder for CVBS and S-Video with 3-inch screen, 1080p MP4 recording and battery base."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "analog_input": "Switchable CVBS and S-Video; 720x576 and 720x480 NTSC/PAL timings; vendor headline also claims PAL, NTSC and SECAM support"
+  "capture_summary": "1080p, 576p and 480p standalone MP4 recording and UVC computer mode; H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Standalone MP4 recording and UVC computer mode both list 1080p; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur230a-b-vhs-to-digital-converter-with-battery-base"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop out at 1080p"
+  "onboard_encoding": "H.264 MP4 recording at 4, 6 and 8M video bitrates"
+  "encoded_host_output": "UVC computer mode at 1080p/576p/480p"
+  "os_support": "Windows 10, Mac OS and Linux in computer mode"
+  "audio": "RCA audio and external line in"
+  "dimensions": "158x70x25(40) mm"
+  "display": "3-inch screen with snapshot during recording, audio-only recording, playback and scheduled recording"
+  "storage": "USB flash drive and TF card to 512G; FAT32, exFAT and NTFS"
+  "power": "5V DC or F750/F970 battery base"
+"notes":
+  - "Frame rate of the 1080p recording is not stated, so fps stays null."
+  - "Distinguished from the UR230A by the battery base and battery power option; its own page states the specs above."
+"sources":
+  - "url": "https://www.unisheen.cn/ur230a-b-vhs-to-digital-converter-with-battery-base"
+    "title": "UR230A-B official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

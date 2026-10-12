@@ -1,0 +1,40 @@
+"id": "aja-udc-4k"
+"brand": "AJA Video Systems"
+"model": "UDC-4K"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/udc-4k"
+"origin": "United States"
+"summary": "4K/UHD up/down/cross-converter with frame sync taking 12G-SDI and HDMI to quad SDI and HDMI outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "hdmi_input": "1x HDMI Type A v2.0b input plus 1x HDMI Type A v2.0b output with HDR Infoframe decoding and generation (CTA-861.3)"
+  "sdi_input": "1x 12G-SDI BNC input (SMPTE ST 292/424/2081/2082)"
+  "passthrough": "4x 12G-SDI outputs plus HDMI output with frame sync; conversion-only path, no capture"
+  "capture_summary": "No capture; 4K/UHD and 2K/HD up/down/cross-conversion"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "hdr_capture": "HDR VPID decoding and generation with pass-through or override for colorimetry and transfer characteristics"
+"notes":
+  - "Five-year warranty and Mini-Config support per vendor page; 720p output is Level A only."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec states the HDMI output is not encoded with HDCP, HDCP input is not accepted, and SDI outputs are unencrypted."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/udc-4k"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/udc-4k"
+    "title": "UDC-4K product page (12G-SDI/HDMI conversion, HDR VPID)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/udc-4k/spec-sheet.pdf"
+    "title": "UDC-4K spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,28 @@
+"id": "gomax-cv-900s"
+"brand": "GoMax"
+"model": "CV-900S"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/655"
+"origin": "Taiwan"
+"summary": "VGA to CVBS scaler converter."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter"
+  "vga_input": "Analog VGA input at 640x480 or XGA 1024x768"
+  "conversion": "Analog VGA input at 640x480 or XGA 1024x768 converted to CVBS output at 480p/720p in real time"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/655"
+    "title": "GoMax CV-900S VGA to CVBS scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Analog-to-analog scaler for CVBS-only displays."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

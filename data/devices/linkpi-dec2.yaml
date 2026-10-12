@@ -1,0 +1,37 @@
+"id": "linkpi-dec2"
+"brand": "LinkPi"
+"model": "DEC2"
+"category": "ip_decoder"
+"manufacturer_url": "https://linkpi.cn/archives/2079"
+"origin": "China"
+"summary": "Dual-channel network decoder to 2x HDMI 4K60 plus VGA and CVBS outputs; no wired video input."
+"specs":
+  "input_interfaces": []
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45; web UI"
+  "decode_capability": "Network decode up to 4K30x8 / 1080P60x16 / 1080P30x32 (H.264/H.265/MJPEG)"
+  "video_outputs": "2x HDMI up to 4K60 each, VGA up to 1080P60, CVBS PAL"
+  "capture_modes": []
+  "streaming_protocols": "Decodes RTSP, RTMP, HTTP, HLS, UDP unicast/multicast, SRT and NDI HX (licence required); GB28181 send, ONVIF send/receive, RTMPS"
+  "standalone_recording": "USB and about 6 GB built-in space; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "HDMI stereo up to 48 kHz; 3.5 mm line in/out; AAC, MP3, MPEG-2, PCMA and OPUS"
+  "dimensions": "176x126x33 mm; 680 g"
+  "power": "DC 12 V 2 A; under 15 W"
+"notes":
+  - "Decoder with no wired video input; capture_modes is empty by design."
+  - "Page also lists an encode-performance row (4K30x1 / 1080P60x2 / 1080P30x4); with no video input it is described here, not recorded as capture."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries the generic site-wide note that most encoder models support HDCP input; decoder-output HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2079"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2079"
+    "title": "LinkPi DEC2 dual decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

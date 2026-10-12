@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exh-50c"
+"brand": "BZBGEAR"
+"model": "BG-EXH-50C"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-50c-hdmi-4k-uhd-18gbps-poc-w-ir-over-a-single-cat5-6-upto-165ft-extender-kit/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 4:4:4 HDMI 2.0 extender kit (CAT5e to 50 m; CAT6/6a/7 to 60 m at 4K60, 70 m at 4K30/1080p) with IR, PoC and loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; CAT5e to 164ft/50M at 4K60 and 4K30/1080p, CAT6/6a/7 to 197ft/60M at 4K60 and 230ft/70M at 4K30/1080p; power over cable"
+  "hdmi_input": "HDMI 2.0 input to 4K60 4:4:4 at 18 Gbps; HDR, HDR10+, Dolby Vision and HLG listed"
+  "passthrough": "HDMI receiver output to 4K60; loopout on the transmitter"
+  "capture_summary": "No capture; 4K60 HDMI extension appliance"
+  "capture_modes": []
+  "audio": "LPCM 2.0/2.1/5.1/6.1/7.1, Dolby Digital, Dolby TrueHD, Dolby Digital Plus, DTS-ES, DTS HD Master, DTS HD-HRA and DTS-X listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-50c-hdmi-4k-uhd-18gbps-poc-w-ir-over-a-single-cat5-6-upto-165ft-extender-kit/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-50c-hdmi-4k-uhd-18gbps-poc-w-ir-over-a-single-cat5-6-upto-165ft-extender-kit/"
+    "title": "BZBGEAR BG-EXH-50C"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

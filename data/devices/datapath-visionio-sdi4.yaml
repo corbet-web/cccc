@@ -1,0 +1,51 @@
+"id": "datapath-visionio-sdi4"
+"brand": "Datapath"
+"model": "VisionIO-SDI4"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-sdi4/"
+"summary": "Quad-channel 3G-SDI PCIe capture with loop-through and overlay; 4x 1080p60, combinable into one 4K/UHD capture."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe Gen 3 x8 plug-in card, 110mm x 177mm including heat sink"
+  "sdi_input": "4x DIN 1.0/2.3 SDI inputs at 2.97 Gbps capture bandwidth per channel with SMPTE-352 payload detection"
+  "passthrough": "4x DIN 1.0/2.3 SDI loop-through outputs with real-time hardware overlay and overlay watchdog"
+  "capture_summary": "4x 1920x1080p at 60 Hz, or 4096x2160p at 60 Hz combined from four channels"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "sdi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Per input; all four channels capture this timing simultaneously. RGB and YUV sample formats listed without per-timing binding."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-sdi4/"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "input": "sdi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Single 4K/UHD capture combined from the four channels per the vendor; not a single-link timing."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-sdi4/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Windows up to 10 per spec table"
+  "audio": "Capture of SDI signals with audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionio-range/visionio-sdi4/"
+    "title": "VisionIO-SDI4 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SDI-only card with no HDMI-compatible input; the loop-through outputs carry the inputs with overlay and are passthrough, not capture."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

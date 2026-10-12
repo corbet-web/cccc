@@ -1,0 +1,35 @@
+"id": "startech-vgahd2hdmi"
+"brand": "StarTech.com"
+"model": "VGAHD2HDMI"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vgahd2hdmi"
+"summary": "Mains-powered VGA or component plus RCA audio to HDMI converter in a metal enclosure; 1080p HD or 1600x1200 PC input."
+"specs":
+  "input_interfaces":
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone converter; AC adapter included"
+  "passthrough": "Single HDMI output combining VGA/component video with RCA stereo audio"
+  "capture_summary": "No capture; VGA/component to HDMI conversion, 1080p HD or 1600x1200 PC"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with audio embedding"
+  "os_support": "Standalone operation"
+  "audio": "RCA analog stereo input combined into the HDMI output"
+  "dimensions": "10.5 x 7.6 x 3.0 cm; 610 g; metal"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vgahd2hdmi"
+    "title": "StarTech.com VGAHD2HDMI VGA to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vgahd2hdmi_datasheet.pdf"
+    "title": "StarTech.com VGAHD2HDMI datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Ships with a component-to-VGA adapter cable; predecessor layout of the later VGA2HD2/VGA2HDMIPRO scaler line."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

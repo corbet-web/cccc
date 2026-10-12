@@ -1,0 +1,56 @@
+"id": "ezcap-279"
+"brand": "ezcap"
+"model": "279 SDIDigi SDI Full HD Recorder"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap279"
+"summary": "Five-inch battery recorder and monitor for SDI or HDMI to SD card."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB file download only; no host streaming claimed"
+  "hdmi_input": "HDMI 1.4"
+  "sdi_input": "SDI via micro jack; 3G-SDI class"
+  "passthrough": "HDMI output plus 5-inch screen"
+  "capture_summary": "Standalone 1080p60 H.264 MP4 up to 22 Mbps from SDI or HDMI input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Second resolution list is unlabeled and presumed to be the record list"
+      "source_url": "https://www.ezcap.com/ezcap279"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Features state SDI or HDMI recording to SD card up to 1080p60"
+      "source_url": "https://www.ezcap.com/ezcap279"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4 up to 22 Mbps at 1080p60; 3.8 GB per file"
+  "encoded_host_output": "Live encoded USB output not established; file download stated"
+  "standalone_recording": "H.264 MP4 to SD card; FAT32 and exFAT; NTFS unsupported"
+  "audio": "HDMI, SDI and microphone input stated"
+  "dimensions": "149 x 100 x 23 mm; 260 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap279"
+    "title": "ezcap279 SDIDigi SDI Full HD Recorder official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

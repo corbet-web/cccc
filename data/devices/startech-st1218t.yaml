@@ -1,0 +1,34 @@
+"id": "startech-st1218t"
+"brand": "StarTech.com"
+"model": "ST1218T"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st1218t"
+"summary": "8-port VGA-over-CAT5 transmitter with two local VGA ports; one source to eight remote displays to 150 m via ST121R receivers."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Transmitter only; 8 RJ45 remote ports plus 2 local VGA ports; AC adapter included"
+  "passthrough": "Eight remote legs (one ST121R receiver per display) plus two local displays; cascading and ST121EXT repeaters supported"
+  "capture_summary": "No capture; 8-way VGA distribution transmitter to 150 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "No audio path"
+  "dimensions": "18.0 x 8.5 x 2.0 cm; 444 g; aluminum"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st1218t"
+    "title": "StarTech.com ST1218T 8-port VGA transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st1218t_datasheet.pdf"
+    "title": "StarTech.com ST1218T datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Largest transmitter of the ST121 system; distance table matches the ST1214T (1600x1200 at 50 m to 1024x768 at 150 m)."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

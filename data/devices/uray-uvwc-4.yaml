@@ -1,0 +1,37 @@
+"id": "uray-uvwc-4"
+"brand": "URayTech/URayCoder"
+"model": "UVWC-4"
+"category": "hdmi_processor"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-180.html"
+"summary": "Discontinued 4-output HDMI, VGA, DVI and USB video-wall splicer, 1080p60 per output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "dvi"
+  "passthrough": "4 x HDMI spliced outputs in 2x2, 1x4, 4x1 and other layouts; processing path, no capture"
+  "capture_summary": "No capture; splices HDMI, VGA, DVI and USB media inputs to 4 HDMI outputs at up to 1080p60"
+  "capture_modes": []
+  "splice_outputs": "4 x HDMI with embedded audio"
+  "max_output": "1920x1080 per output stated; 60fps appears only in a misaligned header field"
+  "usb_function": "USB media input stated"
+  "os_support": "On-device control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Top field labels on the page are misaligned and the output timing is read from the body text instead."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP support with embedded audio up to 1080p; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20211130095051/https://www.szuray.com/h-pd-180.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20211130095051/https://www.szuray.com/h-pd-180.html"
+    "title": "URayTech UVWC-4 product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

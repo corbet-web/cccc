@@ -1,0 +1,30 @@
+"id": "clearclick-video2digital-converter-3-0"
+"brand": "ClearClick"
+"model": "Video2Digital Converter 3.0 (Third Generation)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/video2digital-converter-3-0-third-generation-record-video-audio-from-vcrs-vhs-av-rca-hi8-camcorder-dvd-turntables-cassette-tapes"
+"origin": "Brand origin not verified"
+"summary": "Standalone converter with 5-inch LCD and battery for AV video and 3.5 mm or RCA audio sources; recording resolution unstated."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone recording to USB flash drive or microSD card up to 512 GB; USB-C charging with built-in rechargeable battery"
+  "passthrough": "No passthrough; 5-inch preview LCD only"
+  "capture_summary": "Video and audio recording resolution unstated on the page"
+  "capture_modes": []
+  "onboard_encoding": "File container and codec unstated on the page"
+  "audio": "Audio recording from 3.5 mm and RCA sources such as cassette players and turntables"
+"notes":
+  - "Unlike the 2.0 edition, this page states no numeric recording resolution, so no capture mode is recorded."
+  - "The bundle edition is the same hardware with extra accessories, so it gets no separate record."
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/video2digital-converter-3-0-third-generation-record-video-audio-from-vcrs-vhs-av-rca-hi8-camcorder-dvd-turntables-cassette-tapes"
+    "title": "Video2Digital Converter 3.0 (Third Generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

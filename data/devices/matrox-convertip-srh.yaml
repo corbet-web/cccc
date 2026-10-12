@@ -1,0 +1,43 @@
+"id": "matrox-convertip-srh"
+"brand": "Matrox Video"
+"model": "ConvertIP SRH ST 2110/IPMX encoder/decoder"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-srh/"
+"summary": "Compact HDMI to ST 2110/IPMX encoder/decoder for 1G workflows with single-RJ45 media and control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "1x RJ45 1/2.5GbE for media and control; standalone appliance with PoE plus optional PSU"
+  "hdmi_input": "HDMI input and output; page describes HDMI loop-out for monitoring"
+  "conversion": "HDMI to and from ST 2110 or IPMX; Pro AV codec included with optional JPEG-XS license; ST 2110-30 and AES67 audio"
+  "passthrough": "Comparison table marks no input pass-through on Tx for this model despite loop-out wording on the page"
+  "audio": "Transmit and receive audio over ST 2110-30 and AES67"
+  "dimensions": "7.13 x 5.5 x 1.42 in (181 x 138 x 36 mm) per series table"
+  "os_support": "Command Center web UI, ConvertIP Manager, REST API, NMOS IS-04 and IS-05"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor comparison table marks HDCP as supported on this model and the product page describes HDMI I/O with HDCP support."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-srh/"
+    "title": "ConvertIP SRH product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+    "title": "ConvertIP series comparison datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Recorded as converter with empty capture modes because no host capture or standalone recording path is stated; ST 2110/IPMX transport is treated as conversion rather than a capture mode."
+  - "Series table states resolution up to 4Kp60 without a per-codec timing table, so no resolution plus codec plus frame-rate mode is invented."
+  - "Single RJ45 carries both media and control on this model; no ST 2022-7 redundancy and no independent control port per the series table."
+  - "Configurable as encoder or decoder with scaler, quad-split display output and fanless PoE design per the product page."
+"research_status": "documented"
+"research_group": "professional_capture"

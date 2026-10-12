@@ -1,0 +1,31 @@
+"id": "feelworld-wt1h"
+"brand": "FEELWORLD"
+"model": "WT1H"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-wt1h-4k-wireless-video-transmission-system-dual-hdmi-full-duplex-intercom-live-streaming"
+"summary": "Dual-HDMI 4K30 wireless video transmission set with 1000ft range, app monitoring and RTSP live streaming via adapter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Transmitter with 4K HDMI input and loop output; receiver with dual 4K HDMI outputs"
+  "extension": "Wireless HDMI transmission to 2160p30 (720p, 1080p, 1080i, 2160p30/25/24 rows); over 1000ft (300 m) range with 0.08 s latency; 5.1-5.9 GHz"
+  "capture_modes": []
+  "encoded_host_output": "Video feed out of the receiver streams on OBS and VLC over RTSP (rtsp test.264 URL) via the Type-C to Ethernet adapter accessory, without a separate capture device"
+  "standalone_recording": "Vendor advertises real-time app monitoring and recording for Android and iOS, but notes recording and scopes are still developing, so no recording mode is recorded"
+  "audio": "Wireless video and audio transmission; full-duplex intercom"
+  "latency": "0.08 s stated"
+  "power": "DC 6-16 V, NP-F battery slot and USB-C charging"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-wt1h-4k-wireless-video-transmission-system-dual-hdmi-full-duplex-intercom-live-streaming"
+    "title": "FEELWORLD WT1H official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "RTSP stream resolution and encoding are unstated, so no capture mode is recorded; the streaming path is described in specs."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

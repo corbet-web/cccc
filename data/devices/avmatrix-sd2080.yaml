@@ -1,0 +1,33 @@
+"id": "avmatrix-sd2080"
+"brand": "AVMATRIX"
+"model": "SD2080"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sd2080-2x8-sdi-hdmi-splitter-converter/"
+"summary": "2-input splitter and cross converter distributing one selected HDMI or 3G-SDI input to 4 SDI plus 4 HDMI outputs up to 1080p60 stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone splitter/converter; USB and locking DC power"
+  "hdmi_input": "1 HDMI input, auto-detected and selectable via DIP switches; input and output up to 1080p60 stated"
+  "sdi_input": "1 3G-SDI input with equalization and re-clock stated, selectable via DIP switches"
+  "passthrough": "No dedicated loop-out; selected input is distributed and converted to 4 3G-SDI plus 4 HDMI outputs"
+  "capture_summary": "No capture; 2x8 distribution with SDI/HDMI cross conversion"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution and conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sd2080-2x8-sdi-hdmi-splitter-converter/"
+    "title": "AVMATRIX SD2080 2x8 SDI/HDMI splitter and converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Filed under converter per brief; vendor also lists it under distribution amplifiers."
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

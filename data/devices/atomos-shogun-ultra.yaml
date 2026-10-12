@@ -1,0 +1,64 @@
+"id": "atomos-shogun-ultra"
+"brand": "Atomos"
+"model": "Shogun Ultra"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/shogun-ultra/"
+"summary": "7-inch AtomOS 11 monitor-recorder; records 4Kp60 video and up to 8Kp30 ProRes RAW over HDMI with cloud and streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; SSD media; built-in Wi-Fi 6E, Gigabit Ethernet and AirGlu sync"
+  "hdmi_input": "1 x HDMI 2.0 input and output"
+  "sdi_input": "12G-SDI input alongside HDMI"
+  "capture_summary": "4K DCI/UHD up to 60p; 8K RAW up to 30p and 4K RAW up to 120p via HDMI; 1080p up to 120p"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 4K up to 60p with no per-input split."
+      "source_url": "https://web.archive.org/web/20260217124041/https://www.atomos.com/product/shogun-ultra/"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "input": "hdmi"
+      "conditions": "8K RAW via HDMI from compatible cameras; exact 8K raster not stated."
+      "source_url": "https://web.archive.org/web/20260217124041/https://www.atomos.com/product/shogun-ultra/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "input": "hdmi"
+      "conditions": "4K RAW via HDMI from compatible cameras."
+      "source_url": "https://web.archive.org/web/20260217124041/https://www.atomos.com/product/shogun-ultra/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 1080p up to 120p with no per-input split."
+      "source_url": "https://web.archive.org/web/20260217124041/https://www.atomos.com/product/shogun-ultra/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes, Avid DNx or H.265; camera-to-cloud upload and livestreaming"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260217124041/https://www.atomos.com/product/shogun-ultra/"
+    "title": "Atomos Shogun Ultra product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 2K video and 2K RAW rows are scoped to SDI on the vendor table, so no 2K HDMI modes are recorded."
+  - "Output-side HDR auto detection does not establish recorded HDR metadata, so HDR is left unset."
+"research_status": "documented"
+"research_group": "professional_capture"

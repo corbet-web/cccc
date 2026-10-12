@@ -1,0 +1,50 @@
+"id": "matrox-maevex-6100"
+"brand": "Matrox Video"
+"model": "Maevex 6100 quad 4K encoder card (MVX-E6100X16-4)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/products/encoders-decoders/maevex-6100-series/6100-quad-4k-enterprise-encoder-card"
+"summary": "PCIe quad-mini-HDMI 4K H.264 encoder card with its own network port; no host driver needed."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x16 mechanical (PCIe x8 electrical); 1x RJ45 Ethernet"
+  "hdmi_input": "4x Mini HDMI (Type C); 2x 4K60 or 4x 4K30 input combos"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K60 H.264 in 2-input combo; 4K30 across all 4 inputs"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "4:2:0 encode combo of 2x 4K60 per datasheet table; 4-input operation at 4K30"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_maevex_6100_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC up to High 4:4:4 Predictive, level 5.2; 50 Kbps to 120 Mbps per stream"
+  "standalone_recording": "MP4/MOV/fMP4 to shared network drive or NAS"
+  "os_support": "Management software for Windows Server 2022/2019 and Windows 11/10 (per datasheet)"
+  "audio": "HDMI LPCM stereo per input plus analog stereo and mic in; AAC-LC/HE encoding"
+  "dimensions": "Full-height single-slot card with ATX bracket"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_maevex_6100_datasheet.pdf"
+    "title": "Maevex 6100 series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/products/encoders-decoders/maevex-6100-series/6100-quad-4k-enterprise-encoder-card"
+    "title": "Maevex 6100 encoder card product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Categorised as IP encoder because capture leaves the card as network streams and files, not over the PCIe bus."
+  - "The vendor product page (cited below) additionally describes the card as drawing only power from the PCIe slot with on-card processing and no host driver."
+  - "HDCP behaviour for this card is not established from an opened source; the paired-encoder HDCP statement covers the 61X2 appliances."
+"research_status": "documented"
+"research_group": "professional_capture"

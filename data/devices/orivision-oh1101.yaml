@@ -1,0 +1,34 @@
+"id": "orivision-oh1101"
+"brand": "Orivision"
+"model": "OH1101"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/oh1101-1080p-60-hdmi-optical-fiber-extender"
+"origin": "China, Nantong"
+"summary": "1080p60 HDMI fiber extender to 20 km over single-mode fiber with RS232 control and digital/analog audio switch."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over single-mode 1-core fiber with FC connector; plug-and-play"
+  "hdmi_input": "HDMI input to 1920x1080 at 60 Hz; headline states HDMI 1.4b while parameters state HDMI 1.3b and intro states HDMI 1.3"
+  "conversion": "Extension to 20 km over single-mode 1-core fiber or 300 m over multimode dual-core fiber; 40/80 km customizable; RS232 command control; audio switching between digital and analog"
+  "audio": "Digital and analog audio switching"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDMI 1.3b with HDCP 1.2 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/oh1101-1080p-60-hdmi-optical-fiber-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/oh1101-1080p-60-hdmi-optical-fiber-extender"
+    "title": "1080P@60 HDMI Optical Fiber Extender (OH1101)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p60 extension to 20 km, HDMI 1.4b, RS232, audio switch."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

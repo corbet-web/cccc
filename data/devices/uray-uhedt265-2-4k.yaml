@@ -1,0 +1,41 @@
+"id": "uray-uhedt265-2-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHEDT265-2-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-199.html"
+"summary": "2-channel 4K HDMI encoder, decoder and transcoder box, 4K30 path with codec unstated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 x HDMI per title"
+  "passthrough": "No loop-out established in text"
+  "capture_summary": "4K30 encode path over IP; video codec not stated in text"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device maximum; codec not stated in text"
+      "source_url": "https://www.szuray.com/h-pd-199.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Codec not stated in text; also decodes and transcodes IP streams"
+  "encoded_host_output": "IP streams; codec details not stated in text"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Page states adjustable 4K30 input and output without a video-codec row, so the mode keeps codec null; research_status is partial."
+  - "Record-setting labels appear in dashboard screenshots without storage detail in text, so recording is not established."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-199.html"
+    "title": "URayTech UHEDT265-2-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

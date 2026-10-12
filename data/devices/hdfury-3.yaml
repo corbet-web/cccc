@@ -1,0 +1,39 @@
+"id": "hdfury-3"
+"brand": "HDFury"
+"model": "HDfury rev.3 (2x HDMI to VGA and component)"
+"category": "converter"
+"manufacturer_url": "http://www.hdfury.com/product/hdmidvi-d-to-vgargbhv-and-yuvcomponent-with-optical51-and-analog-stereo-sound-rev-3/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Legacy dual-HDMI-input converter to VGA or component video with 5.1 optical and stereo audio; design sold as IP after discontinuation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 HDMI v1.3 inputs, DVI 1.0 compatible, with Auto/PortA/PortB switch; 10-bit deep color native"
+  "passthrough": "No HDMI passthrough output; conversion only"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "VGA female 10-bit analog, RGB or YPbPr dip-switch selectable; up to 1080p72 in RGB only, 1080p60 in component, 1080p24; 11-bit 225 MHz DAC"
+  "scaling": "No resolution or refresh-rate change stated"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "Two internal EEPROMs with CEA-861 blocks, dip-switch selectable; all-formats or 1080i-only defaults, both reprogrammable"
+  "audio_extraction": "SPDIF 5.1 Dolby/DTS plus analog L/R stereo"
+"notes":
+  - "The live vendor page is gone; this record uses the vendor's archived product page, which now sells the design as a virtual package rather than hardware."
+  - "Functionally the predecessor of the current X3, which is recorded separately."
+"research_status": "documented"
+"sources":
+  - "url": "https://web.archive.org/web/20260614070725/https://hdfury.com/product/hdmidvi-d-to-vgargbhv-and-yuvcomponent-with-optical51-and-analog-stereo-sound-rev-3/"
+    "title": "Archived HDfury rev.3 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "No explicit HDCP statement found in the archived text beyond compliant firmware and no end-user access to decrypted analog video."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20260614070725/https://hdfury.com/product/hdmidvi-d-to-vgargbhv-and-yuvcomponent-with-optical51-and-analog-stereo-sound-rev-3/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

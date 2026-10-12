@@ -1,0 +1,34 @@
+"id": "gomax-cv-305vs"
+"brand": "GoMax"
+"model": "CV-305VS"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/43"
+"origin": "Taiwan"
+"summary": "3G/HD/SD-SDI to HDMI, VGA and audio scaler converter with loopout."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter"
+  "sdi_input": "3G/HD/SD-SDI input up to 1080p60 4:2:2"
+  "conversion": "SDI converted to HDMI, analog VGA (via adapter) or component with analog audio; 1080p60 maximum"
+  "passthrough": "Low-jitter SDI local loop-out stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/43"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/43"
+    "title": "GoMax CV-305VS SDI scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "VGA/component output path needs an adapter per the vendor description."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

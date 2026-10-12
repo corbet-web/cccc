@@ -1,0 +1,62 @@
+"id": "velocap-hdr-u5a"
+"brand": "Velocap"
+"model": "HDR U5A (A481)"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Analog-only standalone recorder for composite and S-Video sources with 3.5-inch preview."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "No PC capture path; USB/SD standalone recording with HDMI preview output"
+  "hdmi_input": null
+  "passthrough": "HDMI preview output 720p60 of the analog input with OSD overlay"
+  "capture_summary": "SD H.264 local files from interlaced analog inputs"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Interlaced NTSC composite input; recording rate 720x480p60 as stated by seller"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/grabber-sygnalow-analogowych-hdr-velocap-u5a/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Interlaced PAL S-Video input (seller states CVBS as NTSC-only); recording rate 720x576p50 as stated by seller"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/grabber-sygnalow-analogowych-hdr-velocap-u5a/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 in MP4 hardware encoding; about 30 MB/min stated"
+  "encoded_host_output": "No host streaming path documented"
+  "standalone_recording": "USB flash/SD to 128 GB / HDD to 4 TB with own power supply; recording scheduler"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Analog stereo RCA with external mixer commentary option; 1 W speaker"
+  "os_support": "Standalone operation; no host OS path documented"
+  "dimensions": "3.5-inch 480x234 preview display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/archiwum/grabber-sygnalow-analogowych-hdr-velocap-u5a/"
+    "title": "C4i Velocap HDR U5A (A481)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Archived listing; seller brand field lists HDR and Velocap."
+"notes":
+  - "Progressive analog inputs are explicitly unsupported; only interlaced NTSC/PAL sources."
+  - "Seller names HDR U5 (D720) as the twin model adding HDMI capture, a battery and a remote."
+"research_status": "documented"
+"research_group": "encoded_oem"

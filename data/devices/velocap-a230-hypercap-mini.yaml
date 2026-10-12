@@ -1,0 +1,98 @@
+"id": "velocap-a230-hypercap-mini"
+"brand": "Velocap"
+"model": "A230 HyperCap Mini"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Analog capture box for composite, S-Video and AUX audio recording 1080p30 H.264 with UVC PC mode."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB-C UVC/UAC PC mode plus PC COPY card-reader mode; Windows, Mac and Linux"
+  "hdmi_input": null
+  "passthrough": "HDMI loop output converting analog input up to 1080p in real time"
+  "capture_summary": "1080p30, 576p25 and 480p30 H.264 local files; 1080p30 PC stream; MP3 audio-only recording from AUX"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Upscaled from interlaced NTSC analog input; PAL sources record 1080p25 per the seller table"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/a230-hypercap-mini-grabber-streamer-av-s-video-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Upscaled from interlaced PAL analog input"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/a230-hypercap-mini-grabber-streamer-av-s-video-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Native-rate option for PAL analog inputs"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/a230-hypercap-mini-grabber-streamer-av-s-video-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Native-rate option for NTSC analog inputs"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/a230-hypercap-mini-grabber-streamer-av-s-video-z-ekranem-lcd/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PC streaming over USB-C in UVC mode; seller table lists the same rate for PAL and NTSC inputs; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/a230-hypercap-mini-grabber-streamer-av-s-video-z-ekranem-lcd/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 in MP4 with 4/6/8 Mbps video and 128/196/320 Kbps audio steps; MP3 audio recorder mode"
+  "encoded_host_output": "UVC PC stream at 1080p30 per the seller resolution table; transfer codec not stated"
+  "standalone_recording": "microSD to 1 TB / USB flash to 1 TB / SSD to 2 TB, not simultaneously; pause and schedule functions"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Analog stereo RCA plus 3.5 mm AUX line-in with MP3 recording; headphone out and speaker"
+  "os_support": "Windows 10/11, Mac OS and Linux UVC/UAC; OBS, XSplit, VLC, Zoom and Skype named"
+  "uvc_uac": "UVC / UAC"
+  "dimensions": "158 x 70 x 25 mm; 180 g; 3.0-inch preview display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/a230-hypercap-mini-grabber-streamer-av-s-video-z-ekranem-lcd/"
+    "title": "C4i Velocap A230 HyperCap Mini"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Product title carries Velocap; seller brand field lists HDR."
+"notes":
+  - "No digital video input: composite, S-Video and AUX audio only, so this is the analog counterpart to U5A with PC streaming added."
+"research_status": "documented"
+"research_group": "encoded_oem"

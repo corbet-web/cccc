@@ -1,0 +1,29 @@
+"id": "lenkeng-lkv676p-i"
+"brand": "Lenkeng"
+"model": "LKV676P-I"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/290/type/types"
+"summary": "4K60 point-to-point HDMI extender kit to 70 m over CAT6/6A/7 with bidirectional PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit; bidirectional PoC so only one side needs the DC 12 V / 1 A supply"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4K60 and 4096x2160 at 24/25 Hz"
+  "conversion": "Zero-latency extension to 70 m over CAT6/6A/7; HDMI loop-out on TX; S/PDIF audio extraction on RX; EDID passthrough; IR passback"
+  "audio": "LPCM, DTS-HD, DTS Audio, Dolby Digital 5.1 and Dolby Atmos pass-through"
+  "power": "DC 12 V / 1 A on one side via bidirectional PoC; TX 4 W, RX 4 W"
+  "dimensions": "105.5 (L) x 102.5 (W) x 20 (H) mm; TX 243 g, RX 243 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/290/type/types"
+    "title": "LKV676P-I 4K60 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The consulted page text advertises HDR10 but the parameter table lists no HDCP row, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

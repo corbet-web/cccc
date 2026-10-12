@@ -1,0 +1,39 @@
+"id": "avermedia-cm311-h"
+"brand": "AVerMedia"
+"model": "CM311-H"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CM311-H"
+"summary": "Mini-PCIe HDMI frame grabber capturing up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI Express Gen2 x1 (Mini PCIe)"
+  "hdmi_input": "HDMI 1.4a"
+  "passthrough": "None documented"
+  "capture_summary": "1920x1080 at 60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://professional.avermedia.com/product-detail/CM311-H"
+      "evidence_type": "manufacturer"
+  "video_format": "YUV444 / YUV422 / YUV420 / RGB variants; 8-bit and 10-bit; per-format frame-rate limits not established"
+  "onboard_encoding": "Software encoding"
+  "audio": "HDMI embedded audio at 32/44.1/48 kHz"
+  "os_support": "Windows 7/8.1/10 (32/64-bit)"
+  "dimensions": "50.80 x 30 mm; about 4.0 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CM311-H"
+    "title": "CM311-H Mini-PCIe HDMI frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Ships with a 30-pin to HDMI adapter cable and thermal pad."
+"research_status": "documented"
+"research_group": "professional_capture"

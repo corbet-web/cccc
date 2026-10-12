@@ -1,0 +1,72 @@
+"id": "kiloview-p3"
+"brand": "Kiloview"
+"model": "P3"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/encoders/p3/"
+"summary": "5G wireless bonding encoder: 4Kp30 HDMI plus 1080p60 3G-SDI and USB inputs, H.265/H.264, SD/USB/NAS recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Gigabit Ethernet plus 4x 4G/5G cellular, Wi-Fi 5 and bonding; standalone appliance with LCD touchscreen"
+  "hdmi_input": "HDMI 1.4b; input and loop out up to 3840x2160p30"
+  "sdi_input": "3G-SDI; input and loop out; 1080p60 per vendor input table"
+  "usb_input": "USB video input up to 1920x1080p60 listed"
+  "passthrough": "HDMI and SDI loop out"
+  "capture_summary": "4Kp30 H.264/H.265 over IP (HDMI); 1080p60 H.264/H.265 over IP (SDI or USB)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4Kp30 HDMI input only per vendor note; page states up to 4Kp30 with H.265/H.264 encoding"
+      "source_url": "https://www.kiloview.com/en/products/encoders/p3/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; page lists 3G-SDI input with H.265/H.264 encoding"
+      "source_url": "https://www.kiloview.com/en/products/encoders/p3/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB video input with timings to 1080p60 per product page; no USB value exists in the input enum so input is omitted"
+      "source_url": "https://www.kiloview.com/en/products/encoders/p3/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC, M-JPEG; encoding rate within 40 Mbps"
+  "encoded_host_output": "H.264/H.265 IP streams over bonded cellular, Wi-Fi or Ethernet"
+  "streaming_protocols": "NDI HX2 (HX3 via future firmware per page), SRT, RTMP/RTMPS, RTP, HLS, WHIP, TS over UDP, RTSP"
+  "standalone_recording": "SD card, USB storage or NAS; MP4/MOV/TS per spec tab (body names MOV, MP4); recording while streaming"
+  "audio": "4-channel SDI/HDMI/USB embedded audio; 3.5 mm line in; AAC, G.711"
+  "os_support": "Standalone operation with web UI; KiloLink bonding platform"
+  "dimensions": "211 x 143 x 68 mm; 2000 g main unit"
+  "power": "DC 12V/3A; built-in 3300 mAh per spec tab (body Dual Battery section says 3500 mAh) plus removable 6600 mAh battery, 5 hours or more"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/encoders/p3/"
+    "title": "Kiloview P3 5G Wireless Bonding Encoder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec tab: HDMI 4Kp30 in/loop, SDI in/loop, USB input, H.265/H.264/M-JPEG, SD/USB/NAS recording."
+"notes":
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+  - "The vendor positions the P3 Mini as the upgraded P1/P2 model; the P3 is the 5G four-cellular sibling."
+"research_status": "documented"
+"research_group": "encoded_oem"

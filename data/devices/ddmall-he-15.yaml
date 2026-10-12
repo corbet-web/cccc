@@ -1,0 +1,36 @@
+"id": "ddmall-he-15"
+"brand": "DDMALL"
+"model": "HE-15"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/hdmi-extender-60m"
+"summary": "USB-powered HDMI over Cat extender kit; 1920x1200p60 extension to 60 m with zero delay and POC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6/7 cable; USB-powered with power over cable"
+  "hdmi_input": "HDMI input to 1920x1200p60 with zero delay and zero compression stated; auto-EDID"
+  "capture_summary": "No capture; point-to-point HDMI extension appliance to 1920x1200p60"
+  "capture_modes": []
+  "os_support": "Standalone operation; plug and play"
+  "audio": "Full range of HD audio including Dolby TrueHD, DTS-HD Master Audio, LPCM 7.1, DTS, Dolby-AC3 and DSD"
+  "power": "USB-powered with power over cable; power one side only; 1.7 W consumption stated"
+  "dimensions": "0.79 x 0.79 x 2.17 in; 0.04 lb"
+  "extension_range": "To 60 m over a single Cat5e/6 cable"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 1.4 with HDCP 1.2; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/hdmi-extender-60m"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/hdmi-extender-60m"
+    "title": "DDMALL HE-15 HDMI extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "TX takes power from most signal sources or display terminals directly, or by USB connection."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,31 @@
+"id": "bluefish444-epoch-core"
+"brand": "Bluefish444"
+"model": "Epoch | Core"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/support/downloads/5-video-card-documentation.html"
+"origin": "Australia"
+"summary": "Discontinued Epoch-range uncompressed HD/SD SDI capture card; per-model timing table not established."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express"
+  "sdi_input": "SDI video I/O; per-model connector counts not stated on the opened manual pages"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "Uncompressed HD/SD SDI capture and playback; per-model timings not established; 2K support not established for this model"
+  "capture_modes": []
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Uncompressed capture path; host-side pixel format not stated on the opened manual pages"
+"notes":
+  - "The November 2014 Epoch manual separates non-2K models (Horizon, Core, Ultra) from the 2K models and gives 2K timings only for 2K Ultra; the per-model product-matrix cells were not legible enough to attribute timings, so no modes are recorded here."
+  - "Sibling Epoch 2K Ultra timings are covered by the separate Epoch 2K Ultra record and were not copied here."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/930135/Bluefish444-Epoch-Horizon.html"
+    "title": "Epoch range user manual (covers Horizon, Core, Ultra, 2K Horizon, 2K Core, 2K Ultra)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

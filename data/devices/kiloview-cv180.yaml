@@ -1,0 +1,39 @@
+"id": "kiloview-cv180"
+"brand": "Kiloview"
+"model": "CV180"
+"category": "converter"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20220119203453/https://www.kiloview.com/en/product"
+"summary": "Legacy SD/HD/3G-SDI to HDMI/VGA/AV converter with loop out, scaling and frame-rate conversion, dual simultaneous outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter with USB PC connection for remote control"
+  "sdi_input": "1x BNC SDI (SD/HD/3G); formats 525i, 625i, 720p, 1080i and 1080p full-rate sets"
+  "passthrough": "1x BNC SDI loop out with EQ and clock recovery for signal relay"
+  "capture_modes": []
+  "video_output": "1x SDI loop, 1x HDMI, 1x BNC AV (CVBS), 1x VGA; any two of HDMI/VGA/AV simultaneously with self-defined resolution"
+  "conversion": "Frame rate and resolution conversion, scaling up/down, interlace/progressive conversion, 3D noise reduction, color adjustment; 10-bit YUV 4:2:2"
+  "audio": "Audio de-embedding with independent analog audio output"
+  "os_support": "OSD menu operation; PC configuration via USB"
+  "dimensions": "120 x 100 x 26 mm; 315 g"
+  "power": "12V 1A; 4 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://avlgear.com/products/kiloview-cv180-sdi-to-hdmi-and-vga-av-cvbs-converter"
+    "title": "Kiloview CV180 SDI to HDMI and VGA/AV/CVBS Converter (seller listing)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller page with full spec table: SD/HD/3G-SDI in, SDI/HDMI/AV/VGA out, format lists, loop, 120x100x26 mm, 4 W."
+  - "url": "https://web.archive.org/web/20220119203453/https://www.kiloview.com/en/product"
+    "title": "Kiloview Product Center (archived 2022-01-19)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor listing names the CV180 as SDI to HDMI/VGA/CVBS converter."
+"notes":
+  - "Pure converter with no capture or encode path, so capture_modes is empty. Seller listing is the detailed source; treat timings as seller-reported."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"research_status": "partial"
+"research_group": "encoded_oem"

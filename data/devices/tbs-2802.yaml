@@ -1,0 +1,54 @@
+"id": "tbs-2802"
+"brand": "TBS"
+"model": "2802"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2802-professional-2-channels-4k-60hz-h.265-and-h.264-hdmi-video-encoder.html"
+"summary": "Dual-input HDMI 2.0 streaming encoder with real 4K60 H.265 encode per channel and 4K60 loop out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet with web UI"
+  "hdmi_input": "2x HDMI 2.0 inputs; each to 3840x2160p60, progressive only"
+  "passthrough": "Zero-latency HDMI loop out to 4K60"
+  "capture_summary": "Dual-channel 4K60 H.265 or 1080p60 H.265/H.264 IP encode, 8-bit"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2802-professional-2-channels-4k-60hz-h.265-and-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2802-professional-2-channels-4k-60hz-h.265-and-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 1 to 70 Mbps, CBR"
+  "encoded_host_output": "H.265/H.264 over HTTP, HLS, RTSP, RTP/UDP unicast and multicast, SRT and RTMP/RTMPS"
+  "standalone_recording": "Page states HD content capture and recording from the HDMI inputs"
+  "os_support": "Standalone operation with web UI"
+  "audio": "HDMI embedded audio"
+  "dimensions": "313 x 220 x 48 mm; under 20 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2802-professional-2-channels-4k-60hz-h.265-and-h.264-hdmi-video-encoder.html"
+    "title": "TBS2802 professional 2-channel 4K 60Hz H.265 and H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K60 output is tagged H.265 on the page, so that mode carries H.265 only."
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,48 @@
+"id": "atomos-ninja-cast"
+"brand": "Atomos"
+"model": "Ninja CAST (Ninja V bundle)"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Retail bundle of Ninja V plus AtomX CAST module; 4-input HDMI switching with Ninja V recording and USB webcam output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone bundle; Ninja V records to SSDmini/SSD; USB-C webcam output to computer"
+  "hdmi_input": "4 x HDMI inputs through the CAST module plus direct Ninja V HDMI 2.0 input"
+  "capture_summary": "Switched 1080p program with Ninja V recording up to 4Kp60 and USB webcam output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Recording on the bundled Ninja V from an HDMI 2.0 source."
+      "source_url": "https://web.archive.org/web/20201231031516/https://www.atomos.com/ninjav"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": null
+      "format": "UVC"
+      "codec": null
+      "conditions": "Switched program output to computer over USB-C as a webcam source; vendor states 1080p inputs up to 60p but no UVC output resolution or rate."
+      "source_url": "https://web.archive.org/web/20221201170103/https://www.atomos.com/accessories/atomxcast"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ProRes/DNxHR program recording on the Ninja V; overlays and picture-in-picture on the switched output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20201231031516/https://www.atomos.com/ninjav"
+    "title": "Atomos Ninja V product page (archived 2020)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20221201170103/https://www.atomos.com/accessories/atomxcast"
+    "title": "Atomos AtomX CAST accessory page (archived 2022)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived Ninja CAST bundle page itself rendered no specifications, so modes reference the two component pages instead."
+  - "See the atomos-atomx-cast record for the module on its own."
+"research_status": "documented"
+"research_group": "professional_capture"

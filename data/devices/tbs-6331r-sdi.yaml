@@ -1,0 +1,40 @@
+"id": "tbs-6331r-sdi"
+"brand": "TBS"
+"model": "6331R-SDI"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6331r-sdi-3g-sdi-video-raw-data-capture-card.html"
+"summary": "PCIe raw-data capture card with one 3G/HD/SD-SDI input; uncompressed capture to 1080p60 plus SDI loop out."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe x1 Gen2; raw data output"
+  "sdi_input": "1x SDI BNC input, 3G/HD/SD-SDI; 3G-SDI timings to 1920x1080p60 Level A and B; SDI loop out for monitoring"
+  "capture_summary": "Single-channel raw capture to 1080p60; host software compression"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.tbsdtv.com/products/tbs6331r-sdi-3g-sdi-video-raw-data-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7/8/10/11; Linux Ubuntu, Rocky and Debian with kernel 5.15 or higher"
+  "audio": "SDI embedded audio at 48 kHz"
+  "dimensions": "100 x 68.9 mm; 70 g; 3 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6331r-sdi-3g-sdi-video-raw-data-capture-card.html"
+    "title": "TBS6331R-SDI 3G-SDI video raw data capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page lists NV12, YV12, YUY2 and 4:2:0 capture formats without per-format fps pairing, so the mode carries no format."
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "encoded_oem"

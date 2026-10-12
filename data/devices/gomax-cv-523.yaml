@@ -1,0 +1,29 @@
+"id": "gomax-cv-523"
+"brand": "GoMax"
+"model": "CV-523"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/198"
+"origin": "Taiwan"
+"summary": "Mini HDMI to 3G/HD/SD-SDI converter with daisy-chain output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone mini converter"
+  "hdmi_input": "HDMI 1.3c input; converts toward 3G/HD/SD-SDI"
+  "conversion": "HDMI converted to SDI in real time with low-jitter output for daisy chain"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio support"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/198"
+    "title": "GoMax CV-523 mini HDMI to SDI converter legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Mini form factor; no specification table survives on the legacy page."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

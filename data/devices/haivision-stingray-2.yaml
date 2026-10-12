@@ -1,0 +1,40 @@
+"id": "haivision-stingray-2"
+"brand": "Haivision"
+"model": "Stingray 2 Set-Top Box"
+"category": "ip_decoder"
+"manufacturer_url": "https://web.archive.org/web/20091215134441/http://www.haivision.com/products/stingray"
+"origin": "Canada"
+"summary": "Discontinued InStream-enabled HD set-top box for Furnace IPTV systems: centrally managed IP video to flat panels with HDMI output and IR remote."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Compact metal-box appliance; provisioned from the network; secondary Ethernet pass-through; IR remote"
+  "capture_modes": []
+  "decode_summary": "HD IPTV channel, guide and VoD playback from Furnace systems with InStream multi-stream layouts; exact decode ceiling not established"
+  "stream_input": "Furnace-provisioned IP video realms with conditional access; DHCP management"
+  "video_output": "HDMI output to flat-panel displays"
+  "os_support": "Centrally managed via Furnace Portal Manager with automatic provisioning; no host capture driver"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty."
+  - "Predecessor of the Haivision Play set-top boxes in Furnace/MEDIA PLATFORM IPTV systems."
+  - "A related Haivision Mantaray STB manual exists but was not examined; see open questions."
+  - "No HDCP statement was found in the opened manual text; protected-output behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/638153/Haivision-Stingray-2.html"
+    "title": "Haivision Stingray 2 User Manual v6.0 (vendor manual hosted by manual library)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor user guide VF-STB-UG02-600 for the Stingray 2 STB."
+  - "url": "https://web.archive.org/web/20091215134441/http://www.haivision.com/products/stingray"
+    "title": "Stingray product page (archived 2009-12-15; InStream STB, Ethernet in, Furnace conditional access)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://doc.haivision.com/Stingray/6.6/"
+    "title": "Haivision Stingray Set-Top Box InfoCenter documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

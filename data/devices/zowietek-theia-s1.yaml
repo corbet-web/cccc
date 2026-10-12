@@ -1,0 +1,42 @@
+"id": "zowietek-theia-s1"
+"brand": "Zowietek"
+"model": "Theia S1 4K NDI Live Streaming Switcher"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://enterprise.zowietek.com/product/4k-ndi-live-streaming-switcher-2/"
+"summary": "Four-channel 4K HDMI/NDI live switcher with HEVC/AVC program recording and streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Dual Gigabit Ethernet; USB Type-C video output to a computer via the vendor application"
+  "hdmi_input": "Four 4K HDMI video inputs up to 3840x2160 60p"
+  "ip_input": "NDI sources switchable alongside HDMI and local DDR media"
+  "passthrough": "1 HDMI program output up to 4K60 and 1 HDMI multiview output at 1080p60"
+  "capture_summary": "Program recording in HEVC/AVC 4K/Full HD from the switched mix; recording frame rate not stated"
+  "capture_modes": []
+  "onboard_encoding": "HEVC/AVC program recording in 4K/Full HD; H.265/H.264 streaming output"
+  "encoded_host_output": "HLS/RTMP/RTP/SRT/UDP streaming, up to 4 simultaneous pushes"
+  "standalone_recording": "Program recording to USB storage"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Six-channel mixing of HDMI/NDI embedded, DDR media and external analog audio"
+  "os_support": "Switched and streamed via onboard console; USB output depends on the vendor application"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "342 x 266.8 x 58.2 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://enterprise.zowietek.com/product/4k-ndi-live-streaming-switcher-2/"
+    "title": "Zowietek 4K NDI Live Streaming Switcher spec tab"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec lists 4-channel 4K input, 4K program recording, 4K60 program output, streaming protocols."
+"notes":
+  - "Program recording is stated as 1ch HEVC/AVC 4K/Full HD to USB with no recording frame rate, so no capture mode is recorded. The Bluetooth TopDirector multicam switcher is only an iOS app control surface with no video path and is out of scope. HDCP policy is not stated."
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,34 @@
+"id": "gomax-cv-57vp-100"
+"brand": "GoMax"
+"model": "CV-57VP-100"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/123"
+"origin": "Taiwan"
+"summary": "HDBaseT HDMI extender over single CatX to 100 m at 1080p with USB and Ethernet."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over single Cat5/5e/6; PoC single-supply"
+  "hdmi_input": "HDMI input; 1080p extension with 48-bit color stated"
+  "extension": "1080p to 100 m"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; HDBaseT baseband transport"
+  "control": "RS-232, bidirectional IR, Ethernet and USB pass-through"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes HDCP support for compliant players without naming a version; protected-content policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/123"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/123"
+    "title": "GoMax CV-57VP-100 HDBaseT extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Legacy full-HDBaseT design with USB alongside video extension."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

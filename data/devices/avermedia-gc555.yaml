@@ -1,0 +1,67 @@
+"id": "avermedia-gc555"
+"brand": "AVerMedia"
+"model": "Live Gamer BOLT GC555"
+"category": "thunderbolt_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC555"
+"summary": "Thunderbolt 3 external box capturing 4K60 HDR, 1440p144 or 1080p240 with matching passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Thunderbolt 3 only; USB 2.0/3.x ports not supported"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "2160p60 HDR / 1440p144 / 1080p240"
+  "capture_summary": "2160p60 HDR / 1440p144 / 1080p240"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": true
+      "source_url": "https://www.avermedia.com/product-detail/GC555"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": null
+      "codec": null
+      "source_url": "https://m.media-amazon.com/images/I/A17X4hIRluL.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "source_url": "https://m.media-amazon.com/images/I/A17X4hIRluL.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not established"
+  "audio": "7.1/5.1 channel LPCM surround passthrough"
+  "os_support": "Windows 10 x64; macOS 10.15 and later on Intel Thunderbolt 3 Macs (M-series and macOS 14 and later not supported; no HDR recording on Mac)"
+  "dimensions": "120 x 120 x 29.3 mm; 348 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/GC555"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC555"
+    "title": "Live Gamer BOLT GC555 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://m.media-amazon.com/images/I/A17X4hIRluL.pdf"
+    "title": "Live Gamer BOLT reviewer guide (vendor document)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/en/eol"
+    "title": "AVerMedia Japan EOL list"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Categorized as other because the host link is Thunderbolt 3, not USB or PCIe."
+  - "Japan EOL list marks GC555 discontinued in December 2024."
+"research_status": "documented"
+"research_group": "professional_capture"

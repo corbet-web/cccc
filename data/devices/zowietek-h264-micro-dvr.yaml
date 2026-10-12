@@ -1,0 +1,64 @@
+"id": "zowietek-h264-micro-dvr"
+"brand": "Zowietek"
+"model": "H.264 Micro DVR 30141-261"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20170531101051/http://www.zowietek.com/product/h-264-micro-dvr/"
+"summary": "Discontinued pocket single-channel Full D1 analog recorder with H.264 encoding."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "10/100 Ethernet as video server"
+  "analog_input": "Analog video input on lock connector (RCA 1Vpp); PAL/NTSC/SECAM"
+  "passthrough": "Analog RCA output of replayed video"
+  "capture_summary": "Full D1 H.264 local files: 720x576 at 25 fps PAL, 720x480 at 30 fps NTSC"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "Standalone recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL Full D1 input"
+      "os": null
+      "source_url": "http://web.archive.org/web/20170531101051/http://www.zowietek.com/product/h-264-micro-dvr/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "Standalone recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC Full D1 input"
+      "os": null
+      "source_url": "http://web.archive.org/web/20170531101051/http://www.zowietek.com/product/h-264-micro-dvr/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Main Profile Level 3, 600 kbps to 3 Mbps in three levels"
+  "encoded_host_output": "Ethernet video server streaming stated; protocol not specified"
+  "standalone_recording": "SD/SDHC card 512 MB to 32 GB; replaceable battery"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Two-channel audio/microphone input; AAC at 48 kHz"
+  "os_support": "Files read on PC via card reader; triggers include button, LANC, LAN and motion"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "87 x 70 x 23.5 mm; 200 g with battery and card"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20170531101051/http://www.zowietek.com/product/h-264-micro-dvr/"
+    "title": "Archived Zowietek H.264 Micro DVR page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2017-05-31 snapshot; lists Full D1 PAL/NTSC at 25/30 fps, H.264 Main Profile, P/N 30141-261."
+"notes":
+  - "Discontinued SD-era product; documented from the vendor page via web archive. Not an HD device; kept because it records a wired analog signal."
+"research_status": "documented"
+"research_group": "encoded_oem"

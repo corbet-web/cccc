@@ -1,0 +1,64 @@
+"id": "tevii-a487"
+"brand": "Tevii"
+"model": "A487"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/a487.html"
+"summary": "Analog composite and S-Video standalone recorder with 480p and 576p H.264 MP4 recording."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "analog_input": "Composite RCA input (NTSC 720x480i60, PAL 720x576i50) and S-Video input"
+  "host_interface": "Standalone recorder; no computer capture path stated"
+  "capture_summary": "NTSC 720x480 and 640x480 at 60p; PAL 720x576 at 50p; MP4 H.264 at 4 Mbps"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite or S-Video input"
+      "source_url": "https://www.tevii.com/a487.html"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL composite or S-Video input"
+      "source_url": "https://www.tevii.com/a487.html"
+      "evidence_type": "manufacturer"
+    - "width": 640
+      "height": 480
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite or S-Video input"
+      "source_url": "https://www.tevii.com/a487.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.264 encode at 4 Mbps; MP3 and WAV audio recording"
+  "standalone_recording": "SD card up to 512 GB, USB flash drive up to 512 GB and USB HDD up to 2 TB; 4 GB max per file"
+  "os_support": "Linux-based standalone operation"
+  "audio": "Analog stereo input; MP3 and WAV audio recording"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/a487.html"
+    "title": "Tevii A487 Analog Video and Audio Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI output at 1280x720p60 is for OSD preview and playback, not an input."
+  - "The device has a 3.5 in preview panel, a built-in speaker, an 1800 mAh battery and USB-C 5 V power."
+"research_status": "documented"
+"research_group": "encoded_oem"

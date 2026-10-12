@@ -1,0 +1,32 @@
+"id": "osprey-talon-og-12g-2d"
+"brand": "Osprey Video"
+"model": "Talon OG-12G-2D"
+"category": "ip_decoder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/talon-opengear-decoders"
+"summary": "Dual-channel openGear decoder for 12G/6G-SDI; single-channel 4K DCI 60 H.264/H.265 with genlock."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Dual Gigabit Ethernet (RJ45 plus openGear frame); openGear card needing a Ross Video frame"
+  "sdi_input": "Not applicable; decoder outputs on 2x 6G-SDI for dual 4K30 or 1x 12G-SDI for single 4K60, with blackburst and tri-level genlock via the frame"
+  "passthrough": "Not applicable; decoding appliance"
+  "capture_summary": "Decodes H.264/H.265 IP streams to 4K DCI 60 single-channel or dual 4K30"
+  "capture_modes": []
+  "onboard_encoding": "Decoding only; H.264 (AVC) and H.265 (HEVC) input over UDP, RTP, SRT and Zixi"
+  "encoded_host_output": "Decoded baseband output to 4096x2160p60 with 8-channel embedded audio per output; output matches input stream"
+  "os_support": "Standalone card; browser-based control via openGear Dashboard"
+  "audio": "AAC-LC input decoding; embedded SDI output, 8 channels per output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/talon-opengear-decoders"
+    "title": "Talon openGear decoders product page (OG-12G-2D, SKU 95-00532)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoders record no capture modes; decode ceilings are described in specs."
+  - "Interlaced decoding is supported only HEVC point-to-point between a Talon encoder and a Talon decoder."
+"research_status": "documented"
+"research_group": "professional_capture"

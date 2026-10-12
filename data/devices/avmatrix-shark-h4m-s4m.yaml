@@ -1,0 +1,44 @@
+"id": "avmatrix-shark-h4m-s4m"
+"brand": "AVMATRIX"
+"model": "SHARK H4M / S4M"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/shark-h4m-s4m-all-in-one-4-ch-sdi-hdmi-audio-video-switcher/"
+"summary": "All-in-one 4-channel AV switcher with DSP audio mixing, USB-C UVC output, RTMP/SRT streaming and USB/SD recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C output for capture to a host computer"
+  "hdmi_input": "H4M: 4 x HDMI; S4M: 2 x HDMI"
+  "sdi_input": "S4M: 2 x SDI; H4M has no SDI inputs"
+  "video_outputs": "2 x HDMI PGM outputs, 1 x HDMI multiview output"
+  "streaming": "RTMP/SRT streaming over LAN"
+  "recording": "USB disk and SD card program recording (rate unstated)"
+  "capture_summary": "Switching up to 1080p60 with USB-C UVC output, streaming and recording; USB and recording rates unstated"
+  "capture_modes": []
+  "onboard_encoding": "Hardware streaming engine (RTMP/SRT); program recording to USB disk and SD card"
+  "audio": "6 x microphone plus 2 x stereo inputs, 4-channel embedded audio, balanced XLR outputs with 48 V phantom power, 99 DSP effect modes, Bluetooth player"
+  "uvc_uac": "USB sound card function stated; UVC video capture via USB-C"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/shark-h4m-s4m-all-in-one-4-ch-sdi-hdmi-audio-video-switcher/"
+    "title": "AVMATRIX SHARK H4M/S4M official product page (covers both variants)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1891088-REG/avmatrix_shark_s4m_all_in_one_4_channel.html"
+    "title": "B&H SHARK S4M overview (1080p60 switching, inputs and outputs)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1891087-REG/avmatrix_shark_h4m_all_in_one_4_channel_hdmi_audio.html"
+    "title": "B&H SHARK H4M specifications (input and output video formats)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Single record covers the H4M (HDMI-only) and S4M (HDMI/SDI) variants sold on one vendor page; input_interfaces is the union and per-variant inputs are split above."
+  - "Seller specs confirm HDMI input and output formats up to 1080p60 but state no USB capture rate, so no capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

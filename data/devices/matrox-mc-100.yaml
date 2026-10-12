@@ -1,0 +1,35 @@
+"id": "matrox-mc-100"
+"brand": "Matrox Video"
+"model": "Matrox MC-100 Dual SDI to HDMI Mini Converter"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/#mc-100"
+"summary": "Portable dual-SDI converter switching, distributing and multiplexing SDI signals with HDMI monitoring up to 1080p."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; on-screen-display menu on all outputs, no computer needed"
+  "sdi_input": "2x SDI inputs (3G/3D, HD and SD-SDI); 2x SDI outputs"
+  "conversion": "SDI to HDMI up to 1920x1080 maintaining the 10-bit signal; two HD-SDI signals multiplex into one 3G-SDI stream; glitch-free switching between inputs"
+  "capture_summary": "No capture; baseband conversion, switching and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+  "audio": "16 channels of embedded SDI audio in; 8 channels on HDMI output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mc-100_datasheet.pdf"
+    "title": "MC-100 datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Matrox legacy products support page listing MC-100"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Datasheet gives HDMI conversion up to 1920x1080 without a frame rate, so no capture mode is recorded."
+  - "No HDCP statement found in the datasheet."
+"research_status": "documented"
+"research_group": "professional_capture"

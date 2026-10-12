@@ -1,0 +1,55 @@
+"id": "umagicap-yk960d"
+"brand": "UMAGICAP"
+"model": "YK960D"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/yk960d"
+"summary": "HDMI, VGA and analog box recorder and analog-to-digital converter; records 1080p60 H.264 MP4 up to 16 Mbps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "Micro USB 2.0 Type B to PC; storage via USB 2.0 Type A"
+  "hdmi_input": "HDMI in"
+  "vga_input": "VGA in"
+  "analog_input": "YPbPr component and composite CVBS (RCA) in; NTSC and PAL"
+  "passthrough": "HDMI pass-through stated with latency below 90 ms; rate not established"
+  "capture_summary": "Records 1080p H.264 MP4 up to 1080p60 and 16 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor states overall maximum of 1080p60 H.264; no per-input recording rate stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 up to 1080p60, max 16 Mbps, default 10 Mbps"
+  "encoded_host_output": "Not established"
+  "standalone_recording": "USB storage; new file auto-generated after each 2 GB"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "3.5 mm audio in (mic) and audio out"
+  "os_support": "No PC required for recording; PC-side support not established"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "HDMI pass-through below 90 ms"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "Marketed as an analog-to-digital video converter for VHS, VCR, camcorder and Hi8 sources."
+  - "Recording rate is a device-level vendor statement, so the single mode carries no input."
+"research_status": "documented"
+"research_group": "encoded_oem"

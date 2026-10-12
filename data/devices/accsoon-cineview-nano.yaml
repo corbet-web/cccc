@@ -1,0 +1,33 @@
+"id": "accsoon-cineview-nano"
+"brand": "Accsoon"
+"model": "CineView Nano"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineview-nano/"
+"summary": "Pocket HDMI wireless transmitter to phones and tablets; 1080p60 over 5 GHz Wi-Fi up to 500 ft at about 60 ms."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone pocket transmitter with built-in antennas; NP-F battery or 5 V USB-C powered; 1/4-inch mount plus phone holder"
+  "hdmi_input": "Single HDMI input; accepts up to 1080p60, output to apps 1080p 23.98-60fps"
+  "passthrough": "Wireless transport only; 5 GHz Wi-Fi to up to 4 iOS/Android devices, 500 ft line of sight, about 60 ms latency"
+  "capture_summary": "No capture; wireless extension of HDMI up to 1080p60 to phones and tablets"
+  "capture_modes": []
+  "onboard_encoding": "5 GHz Wi-Fi transmission; no receiver hardware, file recording or UVC output documented"
+  "audio": "44.1/48 kHz 16/24-bit PCM embedded HDMI audio transported with video"
+  "os_support": "Monitoring via Accsoon SEE app on iOS and Android"
+  "latency": "About 0.06 s, camera latency not included"
+  "dimensions": "76 x 113 x 20 mm; 72.3 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineview-nano/"
+    "title": "CineView Nano product page with video input/output specification table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter only; there is no dedicated Nano receiver hardware."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

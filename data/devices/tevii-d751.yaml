@@ -1,0 +1,23 @@
+"id": "tevii-d751"
+"brand": "Tevii"
+"model": "D751"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/d751.html"
+"summary": "4K video recorder listed as a current product; specifications are image-only."
+"specs":
+  "capture_summary": "4K video recording claimed in the product title; details not established"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/d751.html"
+    "title": "Tevii D751 4K Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor page carries its specifications as images without readable text, so no capture mode, input list or bitrate is recorded."
+  - "The input_interfaces list is omitted until a readable source states the inputs."
+"research_status": "unverified_lead"
+"research_group": "encoded_oem"

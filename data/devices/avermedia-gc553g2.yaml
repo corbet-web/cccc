@@ -6,6 +6,8 @@
 "manufacturer_url": "https://www.avermedia.com/dp/product-detail/GC553G2"
 "summary": "4K144 MJPEG in Windows Streaming Center; 4K60 on macOS; raw formats have lower mode limits"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 output documented"
   "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established"
   "host_interface": "USB 3.2 Gen 2 Type-C, 10 Gbit/s"
@@ -21,13 +23,21 @@
       "os": "Windows; Streaming Center"
       "source_url": "https://www.avermedia.com/dp/product-detail/GC553G2"
       "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "os": "macOS"
+      "source_url": "https://www.avermedia.com/dp/product-detail/GC553G2"
+      "evidence_type": "manufacturer"
   "hdr_capture": "P010 available; exact frame-rate matrix pending; macOS HDR capture excluded"
   "hdr_passthrough": "Yes"
   "vrr": "Passthrough advertised"
   "audio": "5.1 capture on Windows; LPCM stereo only; two 3.5mm 4-pole party-chat ports"
-  "os_support": "Windows 10/11 x64; macOS13/14+; iPadOS17+"
+  "os_support": "Windows 10/11 x64; macOS 13/14+; iPadOS 17+"
   "edid_controls": "Merge, Copy, Internal via Assist Central Pro firmware/software"
-  "dimensions": "120×70×27.6mm"
+  "dimensions": "120 x 70 x 27.6 mm"
 "chipset_claims": []
 "hdcp_claims":
   - "statement": "Protected Blu-ray/streaming HDMI cannot be captured even with HDCP disabled in Assist Central Pro; option changes source handshake, not protected-content bypass."
@@ -52,11 +62,11 @@
   - "url": "https://www.avermedia.com/dp/product-detail/GC553G2"
     "title": "Live Gamer ULTRA 2.1 GC553G2 specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://www.avermedia.com/uk/support/faq/Z71K716p"
     "title": "HDCP FAQ"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
   - "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-ultra2-1-gc553g2"
     "kind": "seller"
@@ -64,8 +74,9 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "4K144 input may be limited to4K120 when monitor relies on DSC."
+  - "4K144 input may be limited to 4K120 when monitor relies on DSC."
   - "4K60 MJPEG on Mac manufacturer recommends M1 Ultra/M2 Ultra or above."
   - "Software H.264/HEVC/AV1 encoding updates do not prove onboard encoder."
+  - "Per-format capture matrix (YUY2/NV12/RGB24/P010/MJPEG rates) is documented in the vendor FAQ and still needs transcription into modes."
 "research_status": "partial"
 "research_group": "professional_capture"

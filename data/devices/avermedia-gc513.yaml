@@ -1,0 +1,47 @@
+"id": "avermedia-gc513"
+"brand": "AVerMedia"
+"model": "Live Gamer Portable 2 PLUS GC513"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC513"
+"summary": "Portable box recording 1080p60 to microSD with 4K60 passthrough; no HDR support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB (details not established)"
+  "hdmi_input": "HDMI (version not established)"
+  "passthrough": "4K60"
+  "capture_summary": "1080p60 to microSD"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "conditions": "PC-free microSD recording"
+      "source_url": "https://www.avermedia.com/product-detail/GC513"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not established"
+  "standalone_storage": "microSD"
+  "os_support": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC513"
+    "title": "Live Gamer Portable 2 PLUS GC513 product page (marketing excerpts only)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://s2.geekay.com/en/avermedia-live-gamer-portable-2-plus"
+    "title": "Live Gamer Portable 2 PLUS GC513 retailer spec listing (no-HDR note)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.4gamer.net/games/234/G023421/20170602054/"
+    "title": "2017 Computex coverage mapping AVT-C878 PLUS to the GC513 revision (Japanese press)"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold in Japan under the model number AVT-C878 PLUS; same hardware, so no separate record was created."
+  - "Retrievable page text supports only 4K60 passthrough, 1080p60 microSD recording and no HDR; interface, formats, OS and dimensions stay unknown."
+  - "No HDCP statement was found on the available excerpts, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

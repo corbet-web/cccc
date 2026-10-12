@@ -1,0 +1,39 @@
+"id": "hagibis-swc08"
+"brand": "Hagibis"
+"model": "SWC08"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/swc08"
+"summary": "Portable Switch dock with 4K60 input and 2K30 capture recording plus 100W PD."
+"specs":
+  "video_inputs_note": "Switch video enters over the dock connection; no HDMI input is documented, so no enum input interface is listed"
+  "host_interface": "USB connection to computer; version unspecified"
+  "video_input": "4K@60Hz input over the dock connection"
+  "passthrough": "Portable-screen and TV-mode display use; loop-out rate unspecified"
+  "capture_summary": "2K@30Hz capture and recording; exact pixel dimensions not stated"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "hdr": null
+      "conditions": "Vendor labels this capture resolution 2K at 30 Hz against 4K at 60 Hz input; exact pixel dimensions not stated"
+      "source_url": "https://en.hagibis.com/products/swc08"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "power": "PD 100W maximum bidirectional power supply"
+  "os_support": "Potplayer, OBS, Wirecast, VMIX and XSplit named"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/swc08"
+    "title": "Hagibis SWC08 Video Capture Card with Switch Dock"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor-labeled 2K keeps null dimensions because the vendor states no size; vendor states no format."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

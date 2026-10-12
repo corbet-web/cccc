@@ -1,0 +1,30 @@
+"id": "uray-uhr-1u"
+"brand": "URayTech/URayCoder"
+"model": "UHR-1U"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-92.html"
+"summary": "Discontinued USB 2.0 driver-free HDMI host grabber, stated up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0"
+  "hdmi_input": "HDMI with embedded audio"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "HDMI host capture up to 1080p60; pixel format not stated"
+  "capture_modes": []
+  "os_support": "Driver-free stated; host application details not established"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Title calls it a recorder or grabber, but the stated output is USB 2.0 host capture with no storage, so it is kept as USB host capture."
+  - "No pixel-format combination is stated, so no capture mode is recorded and research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20190507003713/http://www.szuray.com:80/h-pd-92.html"
+    "title": "URayTech UHR-1U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

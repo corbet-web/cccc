@@ -1,0 +1,85 @@
+"id": "aja-kona-lhi"
+"brand": "AJA Video Systems"
+"model": "KONA LHi"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-lhi"
+"origin": "United States"
+"summary": "Legacy PCIe card with 3G-SDI, mini-HDMI and analog inputs capturing 2K to 25p and HD to 60p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "4-lane PCIe 1.0"
+  "hdmi_input": "1x mini-HDMI v1.3 input (30-bit RGB or YUV); SD, HD and 1080p 50/60"
+  "sdi_input": "3G-SDI (SMPTE 425) plus 1.5G-SDI (SMPTE 292M) and 270 Mbps SDI (SMPTE 259M-C) input"
+  "analog_input": "Composite/S-video plus HD/SD component YPbPr/RGB input"
+  "passthrough": "Matching SDI, HDMI and analog outputs; loop mode not established as capture"
+  "capture_summary": "2K ingest to 25p plus HD/SD ingest to 60p over SDI, HDMI or analog"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 2K raster per vendor table with max 25 fps stated"
+      "source_url": "https://www.aja.com/products/kona-lhi"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 1080p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/kona-lhi"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Mini-HDMI v1.3 input listed for 1080p 50/60; pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/kona-lhi"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.aja.com/products/kona-lhi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "audio": "SDI and HDMI embedded audio plus analog audio I/O"
+  "os_support": "macOS and Windows era Desktop Software (modern-OS support not established)"
+"notes":
+  - "Live vendor page and spec sheet still exist, but the model is absent from the current Desktop I/O nav, so it may be legacy."
+  - "Predates HDR; no HDR statement exists for this model."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-lhi"
+    "title": "KONA LHi product page (formats, inputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-lhi/spec-sheet.pdf"
+    "title": "KONA LHi spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

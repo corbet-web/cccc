@@ -1,0 +1,41 @@
+"id": "epiphan-vgadvi-recorder"
+"brand": "Epiphan Video"
+"model": "VGADVI Recorder"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "http://web.archive.org/web/20260702175604/https://www.epiphan.com/products/vgadvi-recorder/"
+"summary": "Discontinued streamer/recorder with a single HDMI/DVI/VGA input; 30 fps capture, resolution not established."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone appliance; Ethernet and USB storage ports"
+  "hdmi_input": "Single HDMI/DVI/VGA input plus S-video/composite input"
+  "capture_summary": "Video capture at 30 fps; capture resolution not established from opened sources"
+  "onboard_encoding": "Streaming and recording encoder; codec not established from opened sources"
+  "standalone_recording": "32 GB internal storage"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "3.5 mm analog audio input"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/support/pearl-software-documentation"
+    "title": "Pearl drivers, software, and documentation (compares VGADVI Recorder)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20260702175604/https://www.epiphan.com/products/vgadvi-recorder/"
+    "title": "VGADVI Recorder product page (archived discontinued notice)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/company/"
+    "title": "Epiphan company page (Ottawa, Canada office)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Vendor FAQ contrasts this device with Pearl: single HDMI/DVI/VGA input and 30 fps capture against Pearl at 60 fps; 32 GB internal storage."
+  - "No explicit resolution-plus-fps capture mode was found in opened sources, so no modes are recorded; the vendor tech-specs page has no archived snapshot."
+"research_status": "partial"
+"research_group": "professional_capture"

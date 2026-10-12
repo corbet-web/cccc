@@ -1,0 +1,46 @@
+"id": "osprey-raptor-915"
+"brand": "Osprey Video"
+"model": "Raptor 915"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/raptor-sdi"
+"summary": "Single-channel 3G-SDI PCIe capture card with a dedicated loopout output; 1080p60 ingest."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe 2.0 x4"
+  "sdi_input": "1 full-size BNC 3G-SDI input with loopout; SMPTE 259/292/296/372/424/425/435, 3G Level A only; 1080p to 60 fps; 16 embedded audio channels"
+  "passthrough": "Dedicated SDI loopout of the input"
+  "capture_summary": "1080p to 60 fps; pixel format per mode not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/raptor-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8/10/11 and Server 2008 R2/2012/2016/2019/2022; Raptor-series Linux drivers for x64 Ubuntu, RedHat and openSUSE"
+  "audio": "Embedded SDI, 16 channels; 48 kHz at 24-bit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/raptor-sdi"
+    "title": "Raptor SDI capture cards product page (915, SKU 95-00499)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page lists accepted input video formats and rates plus supported 8-bit color spaces, without tying a pixel format to a rate row, so format is left null."
+  - "A rugged variant with extended temperature and humidity ratings is mentioned on the same page."
+"research_status": "documented"
+"research_group": "professional_capture"

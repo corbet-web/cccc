@@ -6,16 +6,26 @@
 "manufacturer_url": "https://en.hagibis.com/products/ch10"
 "summary": "Manufacturer claims pending hands-on verification."
 "specs":
-  "host_interface": "USB-A/USB-C dual plug;speed unspecified"
-  "hdmi_input": "HDMI2.1 advertised;4K60"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A/USB-C dual plug; speed unspecified"
+  "hdmi_input": "HDMI 2.1 advertised; 4K60"
   "passthrough": "4K60;1440p144/120;1080p240"
-  "capture_summary": "4K60;1440p60;1080p120;format matrix absent"
+  "capture_summary": "4K60; 2K60 dimensions unstated; 1080p120; format matrix absent"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "unspecified"
       "codec": null
+      "source_url": "https://en.hagibis.com/products/ch10"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "conditions": "Vendor labels this recording resolution 2K at 60 fps; exact pixel dimensions not stated"
       "source_url": "https://en.hagibis.com/products/ch10"
       "evidence_type": "manufacturer"
     - "width": 1920
@@ -63,7 +73,7 @@
   - "url": "https://en.hagibis.com/products/ch10"
     "title": "Hagibis CH10"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://www.newegg.com/p/2S7-09SW-002Y7"
     "kind": "seller"
     "title": "Offer reference"
@@ -75,6 +85,7 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "Chinese CH10 page lists100W PD;THB05 retailer alias not proven identical."
+  - "Chinese CH10 page lists 100W PD; THB05 retailer alias not proven identical."
+  - "Re-verified 2026-10-11: vendor page states 4K 60 fps, 2K 60 fps and 1080p 120 fps recording; the 2K mode keeps null dimensions because the vendor states no size. RGB and HDR are advertised without a per-mode statement, so formats stay unspecified and HDR stays null."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

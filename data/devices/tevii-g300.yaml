@@ -1,0 +1,31 @@
+"id": "tevii-g300"
+"brand": "Tevii"
+"model": "G300"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g300.html"
+"summary": "ClickCast PRO wireless presentation kit with 4K60 H.265 and H.264 decoding on the receiver."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI input on the transmitter with extension cable"
+  "extension_output": "HDMI 2.0 output on the receiver up to 4K60 with H.265 and H.264 decoding and HDR10; receiver also takes AirPlay, Miracast, DLNA and Google Cast phone casting"
+  "wireless_link": "5G WiFi 11AC MIMO 2T2R; up to 50 m in clear line of sight; one transmitter to many receivers and up to 30 transmitters to one receiver with 4-way split screen"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "H.265 and H.264 hardware decoder IC on the receiver stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g300.html"
+    "title": "Tevii G300 ClickCast PRO"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless presentation, not a capture device, so no capture modes are recorded."
+  - "Touchscreen back control over USB and a whiteboard function are stated without being recorded as modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,31 @@
+"id": "blackmagic-updowncross-100g"
+"brand": "Blackmagic Design"
+"model": "UpDownCross 100G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "1 RU 8-channel SD, HD and Ultra HD standards converter with native SMPTE-2110 links over redundant 100G Ethernet."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "conversion": "Up to 8 separate channels of SD, HD and Ultra HD video converted to any other standard simultaneously over native 2110 IP links"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded audio on each 2110 video stream"
+  "host_interface": "1 RU with front LCD, menus and monitoring; USB-C plus 1G NMOS control; dual redundant AC power supplies"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (UpDownCross 100G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The listed links are 100G network, NMOS control, USB-C and headphone only, with no SDI connectors, so input_interfaces lists ip only."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,80 @@
+"id": "yuan-ub700g-hdmi21-l-hdr"
+"brand": "YUAN"
+"model": "UB700G HDMI2.1-L HDR"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/502"
+"summary": "USB 3.2 UVC capture box; 4K144 MJPEG output from 4K144 HDMI 2.1 input with loop-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Type-C SuperSpeed UVC"
+  "hdmi_input": "HDMI 2.1; max input 3840x2160@144 with 422 10-bit and 444 8-bit HDR timings"
+  "passthrough": "HDMI 2.1 loop-through"
+  "capture_summary": "4K144 MJPEG; 4K60 NV12; 4K50 YUY2; 4K30 P010 over USB 3.2 UVC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 host"
+      "source_url": "https://www.yuan.com.tw/product/502"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 host"
+      "source_url": "https://www.yuan.com.tw/product/502"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 host"
+      "source_url": "https://www.yuan.com.tw/product/502"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 host"
+      "source_url": "https://www.yuan.com.tw/product/502"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software compression in real-time mode; no onboard H.264/H.265 listed"
+  "encoded_host_output": "MJPEG, NV12, I420, YUY2 and P010 UVC output"
+  "os_support": "Windows 10/11, Linux and macOS listed"
+  "audio": "HDMI embedded audio and 3.5 mm analog stereo; 16-bit 48 kHz"
+  "dimensions": "114.4x79.4x23.92 mm"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/502"
+    "title": "YUAN UB700G HDMI2.1-L HDR specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists 422 10-bit HDR and 444 8-bit HDR input timings, but no UVC mode is explicitly stated as HDR capture, so hdr stays null."
+  - "A separate USB 3.0 fallback table peaks at 4K60 MJPEG / 4K30 NV12 and is not recorded as separate modes."
+  - "Unlike the UB700G HID+ sibling, this L variant lists no keyboard/mouse HID control and peaks at 4K144 input instead of 8K60."
+"research_status": "documented"
+"research_group": "professional_capture"

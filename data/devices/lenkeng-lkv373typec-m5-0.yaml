@@ -1,0 +1,35 @@
+"id": "lenkeng-lkv373typec-m5-0"
+"brand": "Lenkeng"
+"model": "LKV373TypeC-M5.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/314/type/types"
+"summary": "Type-C over-IP extender kit to 120 m over CAT6 with app-switched many-to-many matrix use."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone Type-C TX and RX kit; TX powered by the source device, RX on DC 5 V / 1 A; gigabit-switch matrix of up to 256 inputs and outputs"
+  "typec_input": "Type-C video input; ceilings 1080p60 and 1920x1200 at 60 Hz"
+  "conversion": "Extension over CAT5/5e/6 to 120 m on CAT6 over ipcolor STREAM with one-to-one, one-to-many, many-to-one, many-to-many and cascade topologies; source switching by app"
+  "latency": "Vendor transmission latency 80 to 130 ms"
+  "audio": "LPCM 2.0 output"
+  "power": "TX source-powered 3.5 W or less; RX on DC 5 V / 1 A 3 W or less"
+  "dimensions": "110.0 (L) x 58.0 (W) x 26.0 (H) mm; TX 158 g, RX 160 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 1.3 with HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/314/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/314/type/types"
+    "title": "LKV373TypeC-M5.0 Type-C extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor describes a Type-C video input without naming the alternate mode, so it is recorded under displayport as the closest vocabulary term. The output side renders HDMI timings."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

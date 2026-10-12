@@ -1,0 +1,46 @@
+"id": "osprey-816e"
+"brand": "Osprey Video"
+"model": "816e"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/8xx"
+"summary": "End-of-life single-channel SD/HD/3G-SDI PCIe capture card, replaced by the Raptor 916."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe card; lane width not established"
+  "sdi_input": "1 full-size BNC SD/HD/3G-SDI input with DVB-ASI; 1080p to 60 fps; 8 embedded audio channels"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p to 60 fps; 8, 10 and 12-bit RGB and YUV precision stated without per-mode rates"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/8xx"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP/7/8/10/11 and Server 2012/2016/2022; Ubuntu 14.04 LTS Linux"
+  "audio": "Embedded SDI, 8 channels; 48 kHz at 24-bit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/8xx"
+    "title": "8xx capture cards product page (816e, SKU 95-00495, EOL)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page states all 8xx cards except the 815e capture to 60 fps and lists SDI formats without tying a pixel format to a rate row, so format is left null."
+  - "The vendor marks the card EOL and names the Raptor 916 as its replacement."
+"research_status": "documented"
+"research_group": "professional_capture"

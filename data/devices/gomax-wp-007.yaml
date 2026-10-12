@@ -1,0 +1,28 @@
+"id": "gomax-wp-007"
+"brand": "GoMax"
+"model": "WP-007"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/284"
+"origin": "Taiwan"
+"summary": "Passive component/composite wall-plate extender over CatX with audio."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Passive wall-plate transmitter with remote receiver over CatX"
+  "analog_input": "Component video and composite (CVBS) audio/video input with digital S/PDIF or analog mono audio"
+  "extension": "Analog extension to 1,000 feet; 480i/480p/720p/1080i timings with resolution up to 1080p"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; passive baseband transport"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/284"
+    "title": "GoMax WP-007 analog wall-plate extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Passive design; no power required per headline bullets."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

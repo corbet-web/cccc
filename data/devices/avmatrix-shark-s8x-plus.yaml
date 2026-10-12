@@ -1,0 +1,37 @@
+"id": "avmatrix-shark-s8x-plus"
+"brand": "AVMATRIX"
+"model": "SHARK S8X PLUS"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/shark-s8x-plus-17-3-8ch-sdi-hdmi-portable-video-switcher/"
+"summary": "Portable 8-channel SDI/HDMI switcher with 17.3-inch display, USB-C UVC output, streaming and USB/SD/SATA recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB-C port for UVC lossless capture to a host computer"
+  "hdmi_input": "2 x SDI/4K HDMI inputs"
+  "sdi_input": "6 x 3G-SDI inputs"
+  "video_outputs": "2 x HDMI PGM (configurable), 4 x SDI PGM (configurable), 1 x HDMI multiview, 1 x REF output"
+  "streaming": "RTMP(S)/SRT/RTSP; NDI optional on NDI variants"
+  "recording": "Program recording and playback to USB flash drive, SD card and 2.5-inch SATA media (rate unstated on base-model page)"
+  "capture_summary": "USB-C UVC capture output, streaming and onboard recording documented without stated rates"
+  "capture_modes": []
+  "onboard_encoding": "Hardware streaming engine; program recording to USB/SD/SATA media"
+  "audio": "8 x embedded input audio plus 2 x XLR/TRS balanced and 3.5 mm stereo inputs; 3.5 mm stereo and XLR balanced outputs; 48 V phantom power"
+  "uvc_uac": "UVC lossless capture stated on USB-C port"
+  "display": "17.3-inch FHD IPS display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/shark-s8x-plus-17-3-8ch-sdi-hdmi-portable-video-switcher/"
+    "title": "AVMATRIX SHARK S8X PLUS official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor bullets for S8X PLUS match the SHARK S8X except for the added 17.3-inch display and POP layout; no rates stated, so no capture mode is recorded."
+  - "Related-model lead preserved, not mixed in: seller specs for the SHARK S8X PLUS-N NDI variant list 1080p at 60 fps recording; this applies to the NDI variant, not the base S8X PLUS."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

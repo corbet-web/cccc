@@ -1,0 +1,36 @@
+"id": "startech-st12mhdlan"
+"brand": "StarTech.com"
+"model": "ST12MHDLAN"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-de/audio-video-products/st12mhdlan"
+"summary": "1080p HDMI-over-IP distribution kit (transmitter plus receiver) for point-to-point Cat5e/6 extension to 100 m or switched LAN distribution with video walls."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; Cat5e/6 RJ45 network ports; Gigabit LAN for distribution, direct cable for point-to-point"
+  "hdmi_input": "HDMI source input on the transmitter with digital stereo audio; EDID copy function"
+  "passthrough": "No baseband loop-through; distribution to additional ST12MHDLANRX receivers and video-wall combinations"
+  "capture_summary": "No capture; 1080p HDMI-over-IP extension and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "IP distribution encoding for LAN transport; codec not stated"
+  "os_support": "Standalone operation; iOS/Android video-control app for source switching and video walls"
+  "audio": "Digital stereo audio to the displays"
+  "dimensions": "13.0 x 9.7 x 2.8 cm per unit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-de/audio-video-products/st12mhdlan"
+    "title": "StarTech.com ST12MHDLAN HDMI over IP distribution kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st12mhdlan_datasheet.pdf"
+    "title": "StarTech.com ST12MHDLAN datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Datasheet marks the kit as replaced by the ST12MHDLNHK, which has its own record."
+  - "Maximum digital resolution stated as 1920x1200 at 60 Hz; transport resolution, not a capture mode."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

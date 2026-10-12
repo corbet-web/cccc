@@ -6,16 +6,20 @@
 "manufacturer_url": "https://www.acasis.com.cn/h-pd-77.html"
 "summary": "Manufacturer claims; hands-on verification pending."
 "specs":
-  "host_interface": "USB5Gbps"
-  "hdmi_input": "TwoHDMI2.0 inputs"
-  "passthrough": "Not confidently established"
-  "capture_summary": "Manufacturer calls it dual-channel4K60 capture; exact simultaneous modes unknown"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 5 Gbps stated"
+  "hdmi_input": "Two HDMI 2.0 inputs stated"
+  "passthrough": "Dual HDMI loop-out reported by resellers only; not confidently established"
+  "capture_summary": "Manufacturer calls it dual-channel 4K60 capture; exact simultaneous modes unknown"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "unspecified"
       "codec": null
+      "bit_depth": null
+      "hdr": null
       "source_url": "https://www.acasis.com.cn/h-pd-77.html"
       "evidence_type": "manufacturer"
   "onboard_encoding": "Not established"
@@ -27,13 +31,15 @@
   - "url": "https://www.acasis.com.cn/h-pd-77.html"
     "title": "ACASIS VC-018MAX"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://manuals.plus/ae/1005009222186446"
     "title": "CombinedMax/Pro summary"
     "kind": "manual"
     "checked_at": "2026-10-10"
     "notes": "Conflated variants; not reliable for Max capture matrix."
 "notes":
-  - "Chineseprimary indexed but directsite blocked. Third-party combinedMax/Pro manual mixes1080p and4Kclaims; variantsmustbe separated."
+  - "Official page re-opened 2026-10-11; only inputs, transfer rate and dimensions verified there."
+  - "Chinese primary indexed but direct site blocked. Third-party combined Max/Pro manual mixes 1080p and 4K claims; variants must be separated."
+  - "Reseller pages claim dual 4K60 capture with per-format limits and dual loop-out, but conflict with each other; none recorded as modes."
 "research_status": "unverified_lead"
 "research_group": "Chinese consumer brands"

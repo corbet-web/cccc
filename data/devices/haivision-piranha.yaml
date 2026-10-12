@@ -1,0 +1,61 @@
+"id": "haivision-piranha"
+"brand": "Haivision"
+"model": "Piranha SD Encoder/Decoder System"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20081201082220/http://haivision.com/products/piranha/"
+"origin": "Canada"
+"summary": "Discontinued SD ISR codec system with KLV metadata: H.264 encode and decode at Full-D1/Half-D1 from SDI or analog blades in 1RU/3RU chassis."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Analog or digital encode blades in Piranha 1020 1RU or Piranha 1060 3RU chassis; Ethernet control and streaming"
+  "sdi_input": "SDI (SMPTE 259M-C) plus composite on the digital encode blade"
+  "analog_input": "S-Video and composite on the analog encode blade"
+  "capture_summary": "H.264 Baseline/Main encode and decode of SD at Full-D1 or Half-D1, 3 to 30 fps adjustable, 150 kbps to 6 Mbps, 180 to 300 ms latency"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Full-D1 SD input; frame rate independently adjustable 3 to 30 fps"
+      "source_url": "http://www.conference.co.th/products/haivision/Piranha.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Full-D1 PAL SD input; frame rate independently adjustable 3 to 30 fps"
+      "source_url": "http://www.conference.co.th/products/haivision/Piranha.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main Level 3.0 with CABAC/CAVLC; KLV/CoT metadata multiplexing per MISB RP 0604; serial metadata port"
+  "encoded_host_output": "H.264 over RTP and MPEG-TS over UDP/RTP with traffic shaping for constrained ISR links"
+  "streaming_protocols": "RTP/RTCP, MPEG-TS over UDP/RTP"
+  "audio": "4 analog audio channels per video channel plus SDI embedded audio; AAC"
+  "os_support": "Web UI, CLI over SSH/Telnet/RS-232, SNMPv3, FTP/TFTP; no host capture driver"
+"notes":
+  - "Encoder and decoder system (analog blade B-PIR1000-HM4ED, digital blade B-PIR1000-HM4EDC-SDIO); categorized as ip_encoder."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20081201082220/http://haivision.com/products/piranha/"
+    "title": "Piranha product page (archived 2008-12-01; ISR codec, KLV, 180 ms)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://www.conference.co.th/products/haivision/Piranha.pdf"
+    "title": "Piranha datasheet HDS13.1.8.2 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2013 Haivision Network Video datasheet mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

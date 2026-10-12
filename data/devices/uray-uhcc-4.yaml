@@ -1,0 +1,27 @@
+"id": "uray-uhcc-4"
+"brand": "URayTech/URayCoder"
+"model": "UHCC-4"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-226.html"
+"summary": "4-channel HDMI PCIe host capture card, stated up to 1080p without fps or format detail."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 x HDMI with embedded audio"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4-channel HDMI host capture up to 1080p; fps and pixel format not stated"
+  "capture_modes": []
+  "os_support": "Host application details not established"
+"notes":
+  - "Page states maximum 1080p input and output only, with no frame-rate or pixel-format combination, so no capture mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-226.html"
+    "title": "URayTech UHCC-4 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

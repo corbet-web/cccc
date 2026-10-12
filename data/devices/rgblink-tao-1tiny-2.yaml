@@ -1,0 +1,34 @@
+"id": "rgblink-tao-1tiny-2"
+"brand": "RGBlink"
+"model": "TAO 1tiny 2 410-5513-12-0"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/most-popular/tao-tiny2.html"
+"summary": "Second-generation UVC-to-HDMI smart converter with NDI HX encode and NDI HX/HX2/HX3 decode."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone; LAN for NDI; USB-C PD power at 9 V/2 A; 18 W max"
+  "hdmi_input": "No HDMI input; the video inputs are a USB-C port (to 2160p30) and a USB-A port for a UVC camera or remote control receiver"
+  "passthrough": "HDMI 2.0 output to 2160p30 SMPTE and 3840x2160p60 VESA per the output table"
+  "capture_summary": "No host capture output; converts a UVC camera feed to HDMI and encodes or decodes NDI over LAN"
+  "capture_modes": []
+  "onboard_encoding": "MJPEG, H.264 and H.265 video encoding; NDI HX encode to 1920x1080p30; RTMP and RTSP streaming"
+  "encoded_host_output": "NDI HX encode to 1920x1080p30; NDI HX/HX2/HX3 decode to 3840x2160p60"
+  "standalone_recording": "Recording is not stated for this model"
+  "uvc_uac": "Accepts cameras with UVC 1.1 or UVC 1.5 protocol; USB 3.0 supported standard"
+  "dimensions": "110 x 64.5 x 25.4 mm; 0.2 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/most-popular/tao-tiny2.html"
+    "title": "TAO 1tiny Gen 2 UVC to HDMI and NDI smart converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The USB camera inputs are outside the input_interfaces vocabulary (hdmi, sdi, displayport, dvi, vga, analog, ip); the LAN NDI decode path is listed as ip and the USB paths are described here."
+  - "The first-generation TAO 1tiny without NDI is a separate record; its specs were not copied here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,35 @@
+"id": "gomax-cv-503sgl"
+"brand": "GoMax"
+"model": "CV-503SGL"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/104"
+"origin": "Taiwan"
+"summary": "HDMI to 3G/HD/SD-SDI scaler converter with genlock."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 1.2 input; converts toward 3G/HD/SD-SDI"
+  "conversion": "HDMI scaled and converted to SDI in real time with low-jitter output and genlock"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio support"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP compliance but notes conversion from HDCP-protected signals is not supported."
+    "scope": "unspecified"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/104"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/104"
+    "title": "GoMax CV-503SGL HDMI to SDI scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Genlock support distinguishes this unit from the plain CV-503S line."
+  - "Headline bullets state HDCP compliance with a conversion-blocking note."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,51 @@
+"id": "atomos-ninja-2023"
+"brand": "Atomos"
+"model": "Ninja (2023, AtomOS 11)"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/ninja/"
+"summary": "5-inch AtomOS 11 HDMI monitor-recorder; records 4Kp60 video and up to 6Kp30 ProRes RAW over HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; Master Caddy II/III, SSDmini, CFast II via adapter; optional Atomos Connect for SDI, streaming and cloud"
+  "hdmi_input": "1 x HDMI 2.0 input and output, up to 4Kp60"
+  "capture_summary": "4K DCI/UHD up to 60p; 6K RAW up to 30p via HDMI; 1080p up to 120p"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20260715223000/https://www.atomos.com/product/ninja/"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "conditions": "6K RAW via HDMI from compatible cameras; exact 6K raster not stated."
+      "source_url": "https://web.archive.org/web/20260715223000/https://www.atomos.com/product/ninja/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20260715223000/https://www.atomos.com/product/ninja/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes, Avid DNxHD/HR or H.265 to SSD/CFast media"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260715223000/https://www.atomos.com/product/ninja/"
+    "title": "Atomos Ninja product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor table lists 8/10-bit video and up to 12-bit RAW as supported signal depths without tying a depth to one record mode, so bit depth is left unset."
+  - "Marketing copy about capturing 4K HDR gameplay does not establish recorded HDR metadata, so HDR is left unset."
+  - "SDI recording rows need the optional Atomos Connect accessory and are not recorded as HDMI modes."
+"research_status": "documented"
+"research_group": "professional_capture"

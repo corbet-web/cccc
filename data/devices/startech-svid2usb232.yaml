@@ -1,0 +1,60 @@
+"id": "startech-svid2usb232"
+"brand": "StarTech.com"
+"model": "SVID2USB232"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/svid2usb232"
+"summary": "Current Windows-only USB 2.0 capture cable for S-Video/composite with RCA audio and TWAIN support; 720x480 at 30 fps NTSC or 720x576 at 25 fps PAL/SECAM."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 (USB-A, 480 Mbps); bus-powered"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD capture at 720x480/30 NTSC or 720x576/25 PAL/SECAM with MPEG-1/2/4 encoding"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 480i NTSC input; MPEG-1/2/4 selectable in software"
+      "source_url": "https://media.startech.com/cms/pdfs/svid2usb232_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 576i PAL/SECAM input; MPEG-1/2/4 selectable in software"
+      "source_url": "https://media.startech.com/cms/pdfs/svid2usb232_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time MPEG-1, MPEG-2 or MPEG-4 via included Windows software"
+  "os_support": "Windows 7 to 10 only; not compatible with macOS; TWAIN support for third-party software"
+  "audio": "2-channel RCA stereo audio inputs"
+  "dimensions": "26 cm cable; capture unit 100.0 x 35.0 x 14.0 mm; 64 g"
+"chipset_claims":
+  - "statement": "Datasheet names an EM28281 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/svid2usb232_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/svid2usb232"
+    "title": "StarTech.com SVID2USB232 USB video capture adapter cable product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/svid2usb232_datasheet.pdf"
+    "title": "StarTech.com SVID2USB232 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Interlaced inputs are recorded at their field-rate-equivalent frame counts (30 for NTSC, 25 for PAL) per catalogue convention."
+  - "Snapshot still-image function stated but not recorded as a capture mode."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

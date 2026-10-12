@@ -1,0 +1,28 @@
+"id": "uray-uhcc-1ul-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHCC-1UL-4K"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-215.html"
+"summary": "Single-HDMI to USB 3.0 4K host capture box with loop-out, without fps or format detail."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0"
+  "hdmi_input": "1 x HDMI with embedded audio"
+  "passthrough": "HDMI loop-out per title; loop timing not stated in text"
+  "capture_summary": "Single-HDMI host capture up to 3840x2160; fps and pixel format not stated"
+  "capture_modes": []
+  "os_support": "Host application details not established"
+"notes":
+  - "Page states maximum 3840x2160 input and output only, with no frame-rate or pixel-format combination, so no capture mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-215.html"
+    "title": "URayTech UHCC-1UL-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

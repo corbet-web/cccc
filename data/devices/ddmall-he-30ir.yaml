@@ -1,0 +1,36 @@
+"id": "ddmall-he-30ir"
+"brand": "DDMALL"
+"model": "HE-30IR"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/4k-hdmi-ir-extender-70m"
+"summary": "USB-powered 4K HDMI over Cat IR extender kit; 4K60 HDR extension to 70 m with IR control and POC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat6/7 cable; USB-powered with power over cable; IR blaster and receiver included"
+  "hdmi_input": "HDMI 2.0; 3840x2160p60/30, 1080p60/50/30, 1080i and 720p; 4:4:4, 4:2:2 and 4:2:0 chroma; auto-EDID"
+  "capture_summary": "No capture; point-to-point 4K60 HDR HDMI extension appliance with IR extension"
+  "capture_modes": []
+  "os_support": "Standalone operation; plug and play"
+  "audio": "Full range of HD audio including Dolby TrueHD, DTS-HD Master Audio, LPCM, DTS, Dolby-AC3 and DSD"
+  "power": "USB-powered with power over cable; transmitter 2.5 W and receiver 2 W stated"
+  "extension_range": "To 70 m at 4K60; to 90 m at 1080p"
+  "ir_control": "20 to 60 kHz wide-frequency IR remote control"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists compliance with HDMI 2.0, HDCP 2.2 and HDCP 1.4; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/4k-hdmi-ir-extender-70m"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/4k-hdmi-ir-extender-70m"
+    "title": "DDMALL HE-30IR 4K HDMI IR extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "IR-capable variant of the HE-30; range, resolution and audio statements match."
+"research_status": "documented"
+"research_group": "encoded_oem"

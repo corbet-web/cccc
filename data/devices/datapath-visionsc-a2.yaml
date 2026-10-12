@@ -1,0 +1,42 @@
+"id": "datapath-visionsc-a2"
+"brand": "Datapath"
+"model": "VisionSC-A2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-a2/"
+"summary": "Dual-channel Aligo AV-over-IP PCIe capture for Aetria; each channel takes one 4K or four HD streams, up to 4096x2160 at 60 Hz."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "PCIe x8 plug-in card, 111mm x 210mm including active heat sink"
+  "ip_input": "Dual Aligo capture ports via 2x 10G SFP+; streams delivered from Aligo TX devices over the Aetria network"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to 4096x2160 at 60 Hz 8-bit 4:4:4 per channel; dual 4K60 decode or up to 8 HD decodes per card"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "input": "ip"
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per-channel ceiling; each channel receives either a single 4K or four HD Aligo streams."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-a2/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Compatible with Aetria wall controllers and workstations; host OS not separately stated"
+  "audio": "KVM functionality with Aligo sources stated; audio routing not separately detailed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-a2/"
+    "title": "VisionSC-A2 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The card has no direct HDMI, DVI or DisplayPort input; both channels receive Aligo network streams only."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exh-4kfe"
+"brand": "BZBGEAR"
+"model": "BG-EXH-4KFE"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-4kfe-4k-18gbps-hdmi-2-0-fiber-extender-kit-up-to-10-km-with-included-sfp-modules-and-usb-kvm-bi-directional-ir-rs-232-and-audio-de-embedding-support/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 4:4:4 HDMI 2.0 fiber extender to 10 km single-mode (300 m OM4) with USB KVM and loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit with SFP modules; single-mode fiber to 10 km; USB 1.1 KVM"
+  "hdmi_input": "HDMI 2.0b input to 4K60 4:4:4 at 18 Gbps with HDR10, HDR10+, Dolby Vision and HLG"
+  "passthrough": "Fiber receiver output; uncompressed transmission stated; HDMI loopout on the transmitter"
+  "capture_summary": "No capture; 4K fiber extension appliance"
+  "capture_modes": []
+  "audio": "Analog audio de-embedding at the receiver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 compatibility listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-4kfe-4k-18gbps-hdmi-2-0-fiber-extender-kit-up-to-10-km-with-included-sfp-modules-and-usb-kvm-bi-directional-ir-rs-232-and-audio-de-embedding-support/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-4kfe-4k-18gbps-hdmi-2-0-fiber-extender-kit-up-to-10-km-with-included-sfp-modules-and-usb-kvm-bi-directional-ir-rs-232-and-audio-de-embedding-support/"
+    "title": "BZBGEAR BG-EXH-4KFE"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,31 @@
+"id": "tevii-x500"
+"brand": "Tevii"
+"model": "X500"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/x500.html"
+"summary": "Conference PRO wireless presentation kit with 4K30 USB-C encoding and 4K60 H.265 decoding."
+"specs":
+  "input_interfaces":
+    - "displayport"
+    - "ip"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "transmitter_input": "USB-C input supporting DisplayPort 1.2 with 4K30 video input and data transfer; second USB-C for power with backward charging"
+  "extension_output": "Dual HDMI output on the receiver: HDMI 1 up to 4K60 and HDMI 2 up to 1080p60 with 4K60 H.265 decoding; receiver also takes AirPlay, Miracast and DLNA phone casting"
+  "wireless_link": "5G WiFi 11AC MIMO; up to 50 m in clear line of sight; one transmitter to up to 4 receivers and up to 22 transmitters to one receiver with 4-way split screen"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "H.265 hardware encoder IC on the transmitter stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/x500.html"
+    "title": "Tevii X500 Conference PRO"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless conferencing, not a capture device, so no capture modes are recorded."
+  - "The receiver also offers USB peripheral ports, a TF card slot, audio output and PoE Ethernet, which are connectivity rather than video inputs."
+"research_status": "documented"
+"research_group": "encoded_oem"

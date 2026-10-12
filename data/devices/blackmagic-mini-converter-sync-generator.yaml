@@ -1,0 +1,29 @@
+"id": "blackmagic-mini-converter-sync-generator"
+"brand": "Blackmagic Design"
+"model": "Mini Converter Sync Generator"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "Sync generator providing 6 crystal stabilized black burst or HD tri-sync reference outputs for studio timing."
+"specs":
+  "input_interfaces": []
+  "conversion": "Internal reference generation to 6 black burst or tri-level sync outputs, switchable for SD and HD studios"
+  "max_format": "1080p30 tri-sync reference"
+  "host_interface": "Standalone reference generator; USB for configuration and updates; mini switches"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (Sync Generator section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No video input; input_interfaces is empty because this model only generates reference signals."
+"research_status": "documented"
+"research_group": "professional_capture"

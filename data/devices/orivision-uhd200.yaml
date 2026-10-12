@@ -1,0 +1,33 @@
+"id": "orivision-uhd200"
+"brand": "Orivision"
+"model": "UHD200"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/100m-1080-60-hdmi+vga-wireless-extender"
+"origin": "China, Nantong"
+"summary": "Wireless HDMI extender kit to 100 m at 1080p60 with HDMI/VGA receiver outputs and mirror/extend modes over 2.4/5 GHz 802.11ac."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX/RX kit; Type-C powered at 5 V; plug-and-play without Wi-Fi"
+  "hdmi_input": "HDMI source input for wireless transmission at up to 1080p60"
+  "conversion": "Wireless extension to 100 m line-of-sight over IEEE 802.11ac 2.4/5 GHz; mirror and extended display modes; receiver outputs HDMI 1.4, VGA and audio"
+  "audio": "3.5 mm audio matching with HDMI and VGA outputs"
+  "os_support": "Windows, macOS and Linux"
+  "power": "TX 5 V / 2 A, RX 5 V / 1-2 A over Type-C"
+  "dimensions": "160 x 140 x 40 mm; 0.38 kg"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/100m-1080-60-hdmi+vga-wireless-extender"
+    "title": "100m 1080@60 HDMI+VGA Wireless Extender (UHD200)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p60 wireless extension to 100 m with HDMI/VGA outputs and mirror/extend modes."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "VGA appears only as a receiver-side output next to HDMI; no VGA transmitter input is stated, so inputs list HDMI only."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

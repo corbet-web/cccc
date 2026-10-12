@@ -1,0 +1,41 @@
+"id": "tbs-2602"
+"brand": "TBS"
+"model": "2602"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2602-ndi-or-hx2-supported-hd-sdi-video-encoder.html"
+"summary": "Single-input SDI streaming encoder with NDI HX2; dual-stream H.265/H.264 encode to 1080p over IP."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; 100/1000M Ethernet with web UI"
+  "sdi_input": "1x SDI input; timings to 1920x1080p plus 1080i, 720p, 576 and 480 timings"
+  "capture_summary": "Single-channel H.265/H.264 dual-stream IP encode to 1920x1080; per-size fps not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.tbsdtv.com/products/tbs2602-ndi-or-hx2-supported-hd-sdi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 main and sub streams; 16 Kbps to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "H.265/H.264 TS streams over HTTP, HLS, RTSP, RTMP, RTP/UDP, SRT and ONVIF, plus NDI HX2"
+  "os_support": "Standalone operation with web UI"
+  "audio": "SDI embedded and 3.5 mm line-in audio with gain; MP3, MP2 and G.711 encoding"
+  "dimensions": "100 x 118 x 40 mm; 0.3 kg; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2602-ndi-or-hx2-supported-hd-sdi-video-encoder.html"
+    "title": "TBS2602 NDI HX2 HD-SDI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page gives a 5 to 60 fps range and a 1920x1080 encode size without pairing them, so fps stays null rather than combining maxima."
+  - "No HDCP statement found on the page."
+"research_status": "partial"
+"research_group": "encoded_oem"

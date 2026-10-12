@@ -1,0 +1,96 @@
+"id": "tevii-k981"
+"brand": "Tevii"
+"model": "K981"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/k981.html"
+"summary": "UHD capture pad with 1080p60 MJPEG and YUY2 USB capture plus standalone recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "Micro USB to Windows PC for live streaming through OBS"
+  "hdmi_input": "HDMI 1.4 input; listed inputs include 4K30, 1080p60 and lower timings"
+  "vga_input": "VGA input through the MMI cable"
+  "analog_input": "YPbPr component and RCA composite input through the MMI cable"
+  "passthrough": "HDMI pass-through output up to 1080p60"
+  "capture_summary": "USB capture up to 1080p60 in MJPEG and YUY2; standalone recording at 1080p60, 720p60, 1024x768p60 and 1280x800p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB capture to computer"
+      "source_url": "https://www.tevii.com/k981.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB capture to computer"
+      "source_url": "https://www.tevii.com/k981.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording; recording format not stated"
+      "source_url": "https://www.tevii.com/k981.html"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording; recording format not stated"
+      "source_url": "https://www.tevii.com/k981.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 800
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording; recording format not stated"
+      "source_url": "https://www.tevii.com/k981.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG output over USB where listed; standalone recording codec not stated"
+  "standalone_recording": "SD card up to 512 GB, USB flash drive up to 512 GB and hard disk up to 8 TB"
+  "os_support": "Windows 7 SP1, 8.1 and 10; Linux Ubuntu 14.04 for computer recording"
+  "audio": "Microphone input, line input with sound mixing, line output and DVI audio input"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 1.4 on the HDMI 1.4 input."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/k981.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/k981.html"
+    "title": "Tevii K981 UHD Capture"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording resolutions are stated globally, so the modes use the HDMI input while the device also takes VGA, component and composite inputs."
+  - "The page also advertises 1080p30 streaming to Twitch and YouTube, which is a lower rate than the recorded 1080p60 modes."
+"research_status": "partial"
+"research_group": "encoded_oem"

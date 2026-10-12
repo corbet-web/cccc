@@ -1,0 +1,32 @@
+"id": "blackmagic-teranex-mini-optical-to-hdmi-12g"
+"brand": "Blackmagic Design"
+"model": "Teranex Mini Optical to HDMI 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranexmini"
+"summary": "Rack-mount optical fiber and SDI to HDMI converter with down conversion and XLR audio to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "SDI or SFP optical fiber SDI input to HDMI 2.0 output with down conversion and optical loop through up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "Audio de-embedded to 2 channels balanced analog and 4 channels AES/EBU via XLR"
+  "fiber": "Optional 3G, 6G or 12G-SDI single mode 1310 nm SFP module with LC connector, sold separately"
+  "host_interface": "Rack-mount converter; built-in AC supply with PoE+ alternate power; USB or Ethernet control; optional Smart Panel"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+    "title": "Teranex Mini technical specifications (Optical to HDMI 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini"
+    "title": "Teranex Mini lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Fiber input carries the same SDI signal over optical cable, so input_interfaces stays SDI with the SFP detail in the fiber field."
+"research_status": "documented"
+"research_group": "professional_capture"

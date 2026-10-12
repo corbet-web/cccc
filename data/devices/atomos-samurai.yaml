@@ -1,0 +1,32 @@
+"id": "atomos-samurai"
+"brand": "Atomos"
+"model": "Samurai (original, 2011)"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "5-inch SDI-only field recorder-monitor deck; 10-bit 4:2:2 ProRes/DNxHD recording from HD/SD-SDI at rates not established from an opened source."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone recorder-monitor deck; removable 2.5-inch HDD/SSD in Master Caddy; AC adapter and two Lithium Ion camera batteries included"
+  "sdi_input": "HD/SD-SDI input and loop output for cameras with HD/SD-SDI output"
+  "capture_summary": "10-bit 4:2:2 Apple ProRes or Avid DNxHD from HD/SD-SDI; recording rates not established"
+  "capture_modes": []
+  "onboard_encoding": "Apple ProRes or Avid DNxHD to removable 2.5-inch HDD/SSD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20131227065900/http://www.atomos.com/samurai/"
+    "title": "Atomos Samurai product page (archived 2013)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/964932-REG/atomos_atomsam002_samurai_blade_monitor.html"
+    "title": "Seller Samurai Blade listing stating the original records up to 1080/30p/60i"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This is the SDI-only original Samurai (order code ATOMSAM001), distinct from the later Samurai Blade."
+  - "A seller Blade listing says the original records up to 1080/30p/60i like the Blade, but that page specifies the Blade (ATOMSAM002), so no original-Samurai rate is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

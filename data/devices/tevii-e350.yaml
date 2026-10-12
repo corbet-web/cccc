@@ -2,13 +2,15 @@
 "brand": "Tevii"
 "model": "E350"
 "category": "standalone_recorder"
-"origin": "Taiwan brand; manufacturingoriginunverified"
+"origin": "Taiwan brand; manufacturing origin unverified"
 "manufacturer_url": "https://www.tevii.com/e350.html"
 "summary": "H.264/H.265 local recording; 4K30 listed with conflicting 4K60 claims"
 "specs":
-  "host_interface": "USB 3 UVC+local USB storage"
-  "hdmi_input": "HDMI 2.0up to4K60"
-  "passthrough": "HDMI 4K60"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.0 to PC with UVC support at 4K60"
+  "hdmi_input": "HDMI 2.0 input and output up to 4K60"
+  "passthrough": "HDMI 4K60 pass-through"
   "capture_summary": "H.264/H.265 local recording; 4K30 listed with conflicting 4K60 claims"
   "capture_modes":
     - "width": 3840
@@ -19,23 +21,37 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording; capture list tops out at 4K30 while bitrate rows claim 4K60 maximum"
+      "source_url": "https://www.tevii.com/e350.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "UVC output to PC over USB 3.0; stream format not stated"
       "source_url": "https://www.tevii.com/e350.html"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265, up to 50 Mbps; exact 4K60 codec limits unresolved"
-  "encoded_host_output": "UVC streamformat unspecified; H26x localfiles"
+  "encoded_host_output": "UVC stream format unspecified; H26x local files"
   "standalone_recording": "TF/USB/HDD MP4/TS"
   "hdr_capture": "unknown"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
-  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
-  "os_support": "Windows/Linux/mac OSUVC"
+  "audio": "HDMI embedded audio and analog audio; MP3 recording from line input"
+  "os_support": "Windows, Linux and Mac through UVC"
   "uvc_uac": "UVC to computer advertised; USB video codec not specified"
   "edid_controls": "unknown"
   "latency": "unknown"
-  "dimensions": "unknown"
+  "dimensions": "11.7 x 11.7 x 2.6 cm; 250 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "HDCP2.2compliance statedforpassthrough; protectedcapturenot established"
+  - "statement": "HDCP 2.2 compliance stated for pass-through; protected capture not established"
     "scope": "passthrough"
     "source_url": "https://www.tevii.com/e350.html"
     "evidence_type": "manufacturer"
@@ -45,9 +61,10 @@
   - "url": "https://www.tevii.com/e350.html"
     "title": "Tevii E350"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "notes":
   - "Manufacturer title and bitrate rows claim 4K60; capture resolution list says 4K30; package text says U600 4K30 even on the E350 page. Treat 60fps local recording as unresolved. UVC 4K60 is advertised without a format matrix. C4i firmware equivalence is unknown."
+  - "Re-verified 2026-10-11: the conflict is unchanged; the 4K60 UVC mode was added next to the existing 4K30 recording mode."
 "research_status": "partial"
 "research_group": "encoded_oem"

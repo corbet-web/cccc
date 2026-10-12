@@ -1,0 +1,44 @@
+"id": "avermedia-gc550"
+"brand": "AVerMedia"
+"model": "Live Gamer EXTREME GC550"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC550"
+"summary": "1080p60 capture over USB 3.0 with HDMI/Component loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 3.0; selected chipsets only; USB 2.0 not supported"
+  "hdmi_input": "HDMI / Component"
+  "passthrough": "HDMI / Component output (max rate not established in retrievable page text)"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.avermedia.com/product-detail/GC550"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4 (H.264+AAC) record format"
+  "os_support": "Windows 10 / 8.1 / 7"
+  "dimensions": "145.3 x 97.2 x 29 mm; 182 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC550"
+    "title": "Live Gamer EXTREME GC550 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/en/eol"
+    "title": "AVerMedia Japan EOL list"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the GC551; vendor EOL page lists GC550 as discontinued in January 2019."
+  - "HDCP and pass-through rate labels on the product page are not established in retrievable text, so no HDCP claim and no pass-through rate are recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

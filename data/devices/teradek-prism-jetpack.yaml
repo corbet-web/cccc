@@ -1,0 +1,62 @@
+"id": "teradek-prism-jetpack"
+"brand": "Teradek"
+"model": "Prism Jetpack Bonded Video System"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/pages/prism-jetpack"
+"summary": "Current backpack bonded-cellular 4K system: integrated encoder with 4x 12G-SDI plus HDMI 2.0 inputs, HEVC to 4KDCI p60 10-bit HDR over 8 internal 5G modems, with monitor and recording; H.264 4K rate unconfirmed."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone backpack appliance; dual Gigabit Ethernet, Wi-Fi 6 MIMO, 2x powered USB-A; 7-inch SmallHD touch monitor with PageOS"
+  "hdmi_input": "1x HDMI 2.0 Type-A receptacle"
+  "sdi_input": "4x 12G/6G/3G/HD/SD-SDI BNC inputs with SDI output"
+  "passthrough": "SDI output; loop semantics not established as capture"
+  "capture_summary": "Single HEVC stream to 4KDCI p60 4:2:2 10-bit HDR at 250 Kbps to 85 Mbps over up to 11 bonded connections; an H.264 4K encode rate is not stated in opened sources"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "sdi"
+      "conditions": "Up to one 4KDCI p60 4:2:2 10-bit stream; codec row states HEVC Main while streams row states 10-bit, conflict preserved"
+      "source_url": "https://guide.teradek.com/a/1952177-prism-jetpack"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Up to one 4KDCI p60 4:2:2 10-bit stream; codec row states HEVC Main while streams row states 10-bit, conflict preserved"
+      "source_url": "https://guide.teradek.com/a/1952177-prism-jetpack"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High and H.265 Main, 250 Kbps to 85 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "Bonded-cellular stream (Teradek Bonding Protocol/TRT) plus HLS, MPEG-TS, SRT, RTMP and related protocols to Core and C2C platforms"
+  "standalone_recording": "Full-size SD card, USB drive and NFS"
+  "streaming_protocols": "HLS, MPEG-TS, RIST, RTP Push, RTMP/E-RTMP/RTMPS, RTSP, SRT, WHIP/WHEP, Teradek Cloud Protocol and TRT"
+  "audio": "AAC-LC, MPEG Layer II, OPUS and AC3; up to 8 tracks; embedded SDI/HDMI plus analog TRS"
+  "os_support": "Standalone operation with SmallHD monitor UI, web UI, Prism iOS app and OLED display; Core Cloud remote management"
+  "dimensions": "Encoder unit 10.8 x 7.7 x 2.5 in (274 x 194 x 62 mm) with monitor; 5 lb 2 oz (2336 g) without backpack; custom Teradek x Lowepro backpack"
+  "power": "2-pin locking connector or Gold/Gold-26V/V-Lock plates, 6 to 28V DC; 20 W nominal, 36 W maximum"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1952177-prism-jetpack"
+    "title": "Prism Jetpack technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Codec conflict preserved: the codec row states HEVC Main (an 8-bit profile) while the streams row states 10-bit 4:2:2; H.264 4K encode rates are not stated, so no H.264 4K mode is recorded."
+  - "The Jetpack is an integrated backpack unit with 8 internal 5G modems and return-video decoding included; it is not stated to contain a removable retail Flex or Mobile SKU."
+  - "Only one stream is encoded at a time despite four SDI inputs."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

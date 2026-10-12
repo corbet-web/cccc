@@ -1,0 +1,29 @@
+"id": "uray-uhcdt265-1-4k60"
+"brand": "URayTech/URayCoder"
+"model": "UHCDT265-1-4K60"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-194.html"
+"summary": "Single-channel 4K60 IP decoder and transcoder with HDMI, CVBS and re-encoded IP output."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI and CVBS outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes IP streams to HDMI plus CVBS up to 4K60 with a 1080p60 transcoded IP stream"
+  "capture_modes": []
+  "decode_outputs": "HDMI plus CVBS; transcoded IP stream output"
+  "onboard_decoding": "H.265, H.264; up to 4096x2160 at 60fps decode, 1080p60 transcode"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Spec table writes the decode maximum as 4096x2610 at 60fps against 4096x2160 elsewhere; 2610 is preserved as a typo for 2160."
+  - "Header and table video-bitrate ranges differ (to 100 Mbit/s against to 32000 kbit/s); neither is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-194.html"
+    "title": "URayTech UHCDT265-1-4K60 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

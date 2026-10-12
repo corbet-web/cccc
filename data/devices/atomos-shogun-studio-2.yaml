@@ -1,0 +1,47 @@
+"id": "atomos-shogun-studio-2"
+"brand": "Atomos"
+"model": "Shogun Studio 2"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Dual-screen rackmount recorder; records two 4Kp60 channels or eight HDp60 ISOs in ProRes/DNx/RAW."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone rack recorder with dual 7-inch touchscreens; SSD/HDD media per channel"
+  "hdmi_input": "1 x HDMI 2.0 input per channel group"
+  "sdi_input": "SDI inputs per channel group with SDI conversion and 4K-to-HD downconversion"
+  "capture_summary": "Two channels of 4Kp60 or up to eight HDp60 ISO streams; 4K UHD gaming/console rates to 60p"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Two 4Kp60 channels; the link between channels 1 and 2 is limited to 4K DCI at 30p. Vendor table does not split this rate per input."
+      "source_url": "https://web.archive.org/web/20200620110838/https://www.atomos.com/shogun-studio-2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "sdi"
+      "conditions": "Multicam ISO recording and switching of up to 8 SDI inputs at up to 1080p60."
+      "source_url": "https://web.archive.org/web/20200620110838/https://www.atomos.com/shogun-studio-2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes, ProRes RAW or Avid DNx; ISO plus switched recording"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20200620110838/https://www.atomos.com/shogun-studio-2"
+    "title": "Atomos Shogun Studio 2 product page (archived 2020)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "RAW rows name cinema cameras needing RAW output, so no RAW HDMI video mode is recorded here."
+  - "Seller listings corroborate dual 4K60 recording with SDI and HDMI I/O."
+"research_status": "documented"
+"research_group": "professional_capture"

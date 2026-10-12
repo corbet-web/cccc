@@ -6,28 +6,34 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd"
 "summary": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3"
 "specs":
-  "host_interface": "USB4/Thunderbolt40Gbps host required"
-  "hdmi_input": "Not yet separately verified"
-  "passthrough": "DisplayPort4K60 monitor extension/mirroring listed;HDMIinput loopout not established"
-  "capture_summary": "Catalogue body advertises1080p60 or4K30 capture;per-channel/format limits not tabulated"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "40 Gbps Type-C; Thunderbolt 4/3 compatible; host needs USB4; external power supply included"
+  "hdmi_input": "Four HDMI inputs; simultaneous 4-channel capture stated"
+  "passthrough": "DisplayPort monitor extension/mirroring output up to 4K60 listed; this is monitor output, not capture; HDMI input loop-out not stated"
+  "capture_summary": "1080p60 or 4K30 live/record stated; per-channel and format limits not tabulated"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 30
       "format": "unspecified"
       "codec": null
-      "source_url": "https://www.acasis.com/products.json?limit=250"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd"
       "evidence_type": "manufacturer"
     - "width": 1920
       "height": 1080
       "fps": 60
       "format": "unspecified"
       "codec": null
-      "source_url": "https://www.acasis.com/products.json?limit=250"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "Not yet extracted"
-  "encoded_host_output": "Not yet extracted"
-  "os_support": "Windows10 or later;USB4 required"
+  "onboard_encoding": "H.264/H.265 output not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 10 or later stated; Mac not supported per FAQ"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -71,8 +77,8 @@
   - "url": "https://www.acasis.com/products/acasis-thunderbolt-3-4-hdmi-channel-video-capture-card-hdmi-camera-capture-card-4-hdmi-inputs-1080p60-full-hd-4k60-ac-tp4hd"
     "title": "Acasis 40Gbps 4 HDMI 1080P 60FPS Video Capture Card for Windows Compatible with Thunderbolt 4/3"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+    "checked_at": "2026-10-11"
+    "notes": "Product page opened 2026-10-11; capture, interface and OS details extracted."
   - "url": "https://www.acasis.com/products.json?limit=250"
     "title": "ACASIS live retail catalogue"
     "kind": "manufacturer"
@@ -94,6 +100,7 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
+  - "Product page reviewed 2026-10-11; mode sources corrected from the retail catalogue feed to the product page."
+  - "Daisy-chain via the second Thunderbolt port extends to 8 HDMI channels; multi-unit simultaneity not measured."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

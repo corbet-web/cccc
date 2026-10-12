@@ -1,0 +1,52 @@
+"id": "haivision-makito-xcr"
+"brand": "Haivision"
+"model": "Makito XCR Encoder"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x-h264-video-encoder/"
+"origin": "Canada"
+"summary": "Compact ruggedized quad-input H.264 IP encoder for ISR: HD/SD-SDI plus composite up to 1080p30 with KLV metadata."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Ruggedized MIL-STD-810G/DO-160G appliance; Ethernet control and streaming"
+  "sdi_input": "Quad HD/SD-SDI inputs"
+  "analog_input": "Composite inputs; per-input analog encode rates not established"
+  "capture_summary": "Quad-input H.264 encoding up to 1080p30 for ISR full-motion video"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Quad-input model; up to 1080p30"
+      "source_url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC for low latency ISR streaming"
+  "encoded_host_output": "IP streams via SRT with full KLV/CoT metadata support (KLV model S-292E-XCR-KLV)"
+  "streaming_protocols": "SRT"
+  "os_support": "Web UI, CLI, SNMP; no host capture driver"
+  "dimensions": "51 x 127 x 185 mm; 1.25 kg; 28 VDC, 30 W"
+"notes":
+  - "Covers the base (S-292E-XCR) and KLV (S-292E-XCR-KLV) quad-input models."
+  - "Ruggedized military-grade form factor for demanding ISR environments."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x-h264-video-encoder/"
+    "title": "Makito X H.264 Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Parent Makito X family page; XCR specifics come from the series brochure below."
+  - "url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+    "title": "Makito X Series brochure HDS18.2.MXE.2.2_MXD2.1 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2018 vendor brochure mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

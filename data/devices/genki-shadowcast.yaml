@@ -1,0 +1,41 @@
+"id": "genki-shadowcast"
+"brand": "Genki"
+"model": "ShadowCast"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.genkithings.com/products/shadowcast"
+"summary": "Original crowdfunded HDMI-to-USB capture dongle with USB-C 2.0 host link and no loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 2.0 cable included (1.8 m)"
+  "hdmi_input": "HDMI input; converts console HDMI output into a USB video stream"
+  "passthrough": "No HDMI loop output described"
+  "capture_summary": "Exact capture rates not established from opened vendor sources"
+  "capture_modes": []
+  "onboard_encoding": "No onboard encoding documented"
+  "os_support": "Genki Arcade app for Mac, Windows, iPad and browser; OBS walkthrough provided in the vendor setup guide"
+  "uvc_uac": "Driverless; presents as a readable video stream source"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/20240720212223/https://www.genkithings.com/products/shadowcast"
+    "title": "Genki ShadowCast product page (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.genkithings.com/blogs/blog/setting-up-the-genki-shadowcast-2"
+    "title": "Setting up Genki ShadowCast with OBS and Genki Arcade"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20210126074900/https://www.kickstarter.com/projects/humanthings/genki-shadowcast"
+    "title": "GENKI ShadowCast Kickstarter campaign by Human Things (archived)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued: the vendor product page now returns 404; the archived copy still describes the gen-1 dongle."
+  - "The Kickstarter rewards list a USB-C 2.0 cable (1.8 m) in the box; the vendor setup guide ships ShadowCast 1 with a USB-C 2.0 cable and states it does not support 1440p30."
+  - "No capture mode is recorded because no opened vendor source states an explicit resolution plus frame-rate capture combination; reviews report 1080p30 and 720p60 app modes but that still needs a citable source."
+  - "HDCP behaviour for gen-1 hardware is not stated in any opened source; the vendor HDCP guide covers the ShadowCast 2 (Pro), so no HDCP claim is recorded here."
+"offers": []
+"research_status": "partial"
+"research_group": "root-benchmarks"

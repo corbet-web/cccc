@@ -1,0 +1,36 @@
+"id": "orivision-hdmi-fiber-1ru"
+"brand": "Orivision"
+"model": "Multi-Channel HDMI Fiber Optic Extender 1RU"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/multi-channel-hdmi-fiber-optical-extender"
+"origin": "China, Nantong"
+"summary": "1RU rack multi-channel HDMI fiber extender; zero-latency transport at up to 10 Gbps to 4K30 or 1080p120 with RS232 and analog audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1RU rack chassis; 1-core LC or multi-core FC fiber options; plug-and-play"
+  "hdmi_input": "Multi-channel HDMI inputs to 3840x2160 at 30 Hz or 1920x1080 at 120 Hz; RGB/YUV 4:4:4/4:2:2/4:2:0; HDMI 1.4 with 3D"
+  "conversion": "Zero-latency transport at up to 10 Gbps over single-mode fiber at 10 km standard; 2-channel bidirectional or 4-channel unidirectional RS232"
+  "audio": "7.1-channel PCM surround and compressed audio plus 4 independent analog stereo channels"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page lists HDCP support on this multi-channel fiber extender."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/multi-channel-hdmi-fiber-optical-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/multi-channel-hdmi-fiber-optical-extender"
+    "title": "4K@30 Multi-Channel HDMI Fiber Optic Extender-1RU"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K30 multi-channel 1RU transport, 10 Gbps, RS232, HDCP, 7.1 audio."
+"notes":
+  - "No vendor model code was found on the opened page, so the descriptive title is used as the model."
+  - "The page never states uncompressed transport, only zero-latency transport at up to 10 Gbps, so no compression claim is recorded."
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

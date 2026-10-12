@@ -1,0 +1,79 @@
+"id": "ezcap-361"
+"brand": "ezcap"
+"model": "361 Dual CamLink RAW"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap361"
+"summary": "Dual-HDMI USB capture box with independent per-input recording limits."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen1 Type-C; UVC stated"
+  "hdmi_input": "2x HDMI 1.4; up to 2160p30, 1080p60"
+  "passthrough": "No video output documented"
+  "capture_summary": "First input 4K30 MJPEG, 1440p120 MJPEG and 1080p120; second input up to 1080p60 NV12/I420/YUY2"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "First HDMI input"
+      "source_url": "https://www.ezcap.com/ezcap361"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "First HDMI input"
+      "source_url": "https://www.ezcap.com/ezcap361"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "First HDMI input"
+      "source_url": "https://www.ezcap.com/ezcap361"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Second HDMI input"
+      "source_url": "https://www.ezcap.com/ezcap361"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64 full dual input; macOS single channel only"
+  "dimensions": "99 x 99 x 23 mm; 190 g"
+  "audio": "Two independent line audio inputs stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap361"
+    "title": "ezcap361 Dual CamLink RAW official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "On macOS only one channel is available, per the vendor page."
+  - "Simultaneous dual-input maxima are not stated."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

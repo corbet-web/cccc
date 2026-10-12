@@ -1,0 +1,75 @@
+"id": "haivision-pro460"
+"brand": "Haivision"
+"model": "Haivision Pro460"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+"origin": "Canada"
+"summary": "Bonded-cellular 4K/multi-HD transmitter: single 2160p60 or up to four frame-synced 1080p60 SDI feeds in HEVC/H.264 with HDR over 5G."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Portable transmitter with six 5G modems, dual Gigabit Ethernet and Wi-Fi; touchscreen plus web UI; V/Gold-mount battery"
+  "sdi_input": "1x 12G/3G-SDI input plus 3x 3G-SDI inputs (BNC); single UHD or quadruple HD density"
+  "capture_summary": "HEVC/H.265 (4:2:0/4:2:2, 8/10-bit) encoding up to 2160p60 or 4x 1080p60 with HDR (HLG/PQ); H.264/AVC for HD feeds"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single UHD encode; 2 to 80 Mbps for UHD"
+      "source_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four frame-synced HD feeds with genlock; 300 kbps to 20 Mbps for HD"
+      "source_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four frame-synced HD feeds with genlock"
+      "source_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware-accelerated H.265/HEVC 4:2:0/4:2:2 8/10-bit and H.264/AVC 4:2:0 8-bit; dual encode for simultaneous live and record in single HD mode"
+  "encoded_host_output": "SST bonded cellular/Ethernet/Wi-Fi plus SRT over Ethernet; Full HD video return with AES encryption"
+  "streaming_protocols": "SST bonding, SRT; AES encryption; sub-second glass-to-glass latency claimed (from 80 ms single-encoder)"
+  "hdr_capture": "High Dynamic Range (HLG and PQ) claimed; per-mode HDR not separated"
+  "audio": "AAC-LC mono/stereo, up to 4 stereo or 8 mono per source; embedded over SDI"
+  "standalone_recording": "UHD/HD recording on micro SD card with progressive file forwarding"
+  "os_support": "Embedded touchscreen, web UI, StreamHub and Manager control; no host capture driver"
+  "dimensions": "26.6 x 8.4 x 12.5 cm; 1.5 kg; DC 18 V; about 4 hours on 90 Wh battery"
+"notes":
+  - "The page summary card reads Inputs 4 x SDI / 1 x HDMI, but the detailed interface table lists the HDMI 1.4 port as an output (for video return); inputs are recorded as SDI-only per the detailed table."
+  - "The 12G-SDI output is marked for future use, not an established capture or loop path."
+  - "Haivision Network Video heritage (Aviwest); origin recorded as Canada per task instruction."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+    "title": "Haivision Pro Mobile Video Transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://zest-technologies.co.uk/wp-content/uploads/2023/10/haivision_pro460_datasheet.pdf"
+    "title": "Pro460 datasheet HVS-DS-PRO460-230801 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheet mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

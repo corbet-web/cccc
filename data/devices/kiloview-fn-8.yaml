@@ -1,0 +1,60 @@
+"id": "kiloview-fn-8"
+"brand": "Kiloview"
+"model": "FN-8"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/rack/fn-7-fn-8/"
+"summary": "Rack HD conversion card for RF02: 1080p60 HDMI input and loop out to full-protocol IP, decode back to HDMI, USB webcam input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gigabit Ethernet; card powered by RF02"
+  "hdmi_input": "1080p60 HDMI input and loop out (FN-8 variant; FN-7 is the SDI sibling)"
+  "usb_input": "USB webcam input supported"
+  "passthrough": "HDMI loop out"
+  "capture_summary": "1080p60 HDMI to NDI HB/HX2/HX3, SRT, RTMP and other IP protocols"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input on the H.264/AVC or H.265/HEVC encode path; page states bidirectional HDMI/IP conversion up to 1080p60"
+      "source_url": "https://www.kiloview.com/en/products/rack/fn-7-fn-8/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input on the NDI (SpeedHQ) encode path; page states bidirectional HDMI/IP conversion up to 1080p60 with SpeedHQ"
+      "source_url": "https://www.kiloview.com/en/products/rack/fn-7-fn-8/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC, SpeedHQ (NDI); 8-bit"
+  "encoded_host_output": "NDI HB, NDI HX2/HX3, SRT, RTMP, RTSP, HLS, RTP, TS-UDP"
+  "streaming_protocols": "NDI HB, NDI HX2/HX3, SRT, RTMP, RTSP, HLS, RTP, TS-UDP"
+  "decode_output": "Decodes IP streams directly to HDMI output"
+  "audio": "NDI audio, AAC-LC, Opus, G.711; 2-channel encode and decode"
+  "os_support": "Chassis-level management via RF02"
+  "chassis": "Kiloview Cradle Series RF02 media center; not for RU01/RU03"
+  "power": "7 W or less"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/rack/fn-7-fn-8/"
+    "title": "Kiloview FN-7/FN-8 HD Bi-Directional Conversion Cards"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: FN-7 SDI, FN-8 HDMI; up to 1080p60 both directions, H.265/H.264/SpeedHQ, full protocols, USB webcam in, RF02."
+"notes":
+  - "Only the FN-8 HDMI statements are used here; the FN-7 SDI sibling is recorded separately."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,29 @@
+"id": "clearclick-mini-wireless-hdmi-kit"
+"brand": "ClearClick"
+"model": "Mini Wireless HDMI Transmitter and Receiver Kit"
+"category": "extender"
+"manufacturer_url": "https://www.clearclick.com/products/mini-wireless-hdmi-transmitter-receiver-kit-5-ghz-up-to-150-range-compact-portable"
+"origin": "Brand origin not verified"
+"summary": "Discontinued compact 5 GHz wireless HDMI transmitter and receiver kit for portable use."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "No host connection; wireless transmitter to receiver system"
+  "wireless": "5 GHz wireless HDMI transmission; range up to 150 feet; compact and portable"
+  "capture_summary": "Extender only; no recording or file encoding"
+  "capture_modes": []
+  "onboard_encoding": "No recording path"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "Transmission resolution is unstated numerically, so no mode is recorded."
+  - "No HDCP statement was found on the page checked."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/mini-wireless-hdmi-transmitter-receiver-kit-5-ghz-up-to-150-range-compact-portable"
+    "title": "Mini Wireless HDMI Transmitter and Receiver Kit"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

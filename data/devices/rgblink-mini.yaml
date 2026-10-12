@@ -1,0 +1,43 @@
+"id": "rgblink-mini"
+"brand": "RGBlink"
+"model": "mini 230-0001-01-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2022id_/https://www.rgblink.com/productsinfo.aspx?id=67"
+"summary": "Discontinued first-generation 4-input HDMI streaming switcher; UVC USB output in H.265 to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A 3.0 capture output; DC jack power at 12 V/1.5 A; LAN; 2-inch TFT preview"
+  "hdmi_input": "Four HDMI inputs at 720p to 1080p60 (no 4K input row)"
+  "passthrough": "One HDMI output at 720p to 1080p60 with 6-picture preview/program switching"
+  "capture_summary": "USB H.265 output to 1920x1080p60, 1360x768p60, 1280x1024p60 and 1024x768p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB H.265 row lists 1920x1080 at 30, 50 and 60; the program feed mixes the HDMI inputs."
+      "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202112100911294670.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 (ITU-T H.265 / ISO/IEC 23008-2) USB output"
+  "encoded_host_output": "UVC-compliant USB capture output for live streaming per the key features"
+  "audio": "AFV or line-in audio modes; 3.5 mm stereo in and out"
+  "dimensions": "180 x 113 x 49 mm; 0.5 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202112100911294670.pdf"
+    "title": "Archived RGBlink mini Specification V1.1 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; superseded by mini+, the second-generation mini and mini v3, which are separate records."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

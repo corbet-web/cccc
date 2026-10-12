@@ -1,0 +1,65 @@
+"id": "unisheen-uc3500b"
+"brand": "Unisheen"
+"model": "UC3500B"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3500b-3-input-digital-video-capture-box--sdi-hdmi--dvi-d-1080p60-plug-and-play-for-modern-av-systems"
+"summary": "Three-input SDI, HDMI and DVI USB 3.0 capture box; 1080p60 with UVC host capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+  "host_interface": "USB 3.0, 360 MB/s bandwidth; USB 2.0 compatible"
+  "hdmi_input": "HDMI 1.4a; shared 1080p50/60, 1080i50/60, 720p50/60 and SD input list"
+  "sdi_input": "SD/HD/3G-SDI per SMPTE 259/274/296/372/424/425/292; same shared input list"
+  "capture_summary": "1080p60 per input; YUY2 output; UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3500b-3-input-digital-video-capture-box--sdi-hdmi--dvi-d-1080p60-plug-and-play-for-modern-av-systems"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc3500b-3-input-digital-video-capture-box--sdi-hdmi--dvi-d-1080p60-plug-and-play-for-modern-av-systems"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "dvi"
+      "source_url": "https://www.unisheen.cn/uc3500b-3-input-digital-video-capture-box--sdi-hdmi--dvi-d-1080p60-plug-and-play-for-modern-av-systems"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10 x86/x64, Windows Server 2008 R2, Linux and OS X 10.8 and above"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI and SDI embedded"
+  "dimensions": "110x78x22 mm"
+"notes":
+  - "Vendor gives one shared input-timing list for all three inputs; each mode records the top progressive timing for one input."
+  - "Lower shared timings are described in specs rather than repeated per input."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3500b-3-input-digital-video-capture-box--sdi-hdmi--dvi-d-1080p60-plug-and-play-for-modern-av-systems"
+    "title": "UC3500B official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

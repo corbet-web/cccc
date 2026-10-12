@@ -1,0 +1,36 @@
+"id": "haivision-makito-x-h264-decoder"
+"brand": "Haivision"
+"model": "Makito X H.264 Decoder"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x-decoder"
+"origin": "Canada"
+"summary": "Single/dual channel H.264 IP decoder appliance or blade: HD to 3G-SDI and HDMI outputs up to 1080p60 with SRT."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Compact appliance or mini-blade for 6-slot 1RU or 21-slot 4RU chassis (up to 12 channels per RU)"
+  "capture_modes": []
+  "decode_summary": "Dual-channel H.264 HD decode to 3G-SDI and HDMI, all HD standards up to 1080p60"
+  "stream_input": "SRT with AES encryption, forward error correction and adjustable receive buffer"
+  "video_output": "3G-SDI and HDMI interfaces; dual channel HD"
+  "os_support": "Web UI, CLI, SNMP; no host capture driver"
+  "dimensions": "Appliance 21 x 129 x 187 mm; 1.14 kg; 12 VDC, 20 W"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty."
+  - "Covers the single (S/B-292D-HD1) and dual (S/B-292D-HD2) models and the harsh-environment dual decoder."
+  - "No HDCP statement was found in the opened vendor sources; protected-output behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x-decoder"
+    "title": "Makito X H.264 High Quality Video Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+    "title": "Makito X Series brochure HDS18.2.MXE.2.2_MXD2.1 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2018 vendor brochure mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

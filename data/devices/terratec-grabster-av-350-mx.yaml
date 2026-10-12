@@ -1,0 +1,48 @@
+"id": "terratec-grabster-av-350-mx"
+"brand": "TerraTec"
+"model": "Grabster AV 350 MX 10599"
+"category": "usb_capture"
+"origin": "Germany brand"
+"summary": "USB 2.0 analog capture box with SCART, S-Video and composite inputs; MPEG-2 at 720x576 25 fps."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 (USB-B, 480 Mb/s)"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "MPEG-2 720x576 at 25 fps"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PAL figure; NTSC figure not stated"
+      "source_url": "https://geizhals.de/terratec-grabster-av-350-mx-10599-a370831.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "MPEG-2 compression stated"
+  "os_support": "Windows (bundled MAGIX Video easy Terratec Edition per retail context)"
+  "audio": "RCA stereo line input"
+  "dimensions": "85 x 85 x 30 mm; 116 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://geizhals.de/terratec-grabster-av-350-mx-10599-a370831.html"
+    "title": "TerraTec Grabster AV 350 MX spec sheet"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "States MPEG-2 compression, 720x576 at 25 fps, SCART/S-Video/RCA inputs and USB-B 2.0 interface."
+  - "url": "https://www.amazon.de/TerraTec-VideoSystem-Grabby-USB-2-0/dp/B001PA8WCW"
+    "title": "TerraTec retail listing with AV350MX comparison column"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Comparison column corroborates SCART, composite, S-Video and stereo RCA inputs with PAL/NTSC/SECAM standards."
+"notes":
+  - "Only the PAL resolution figure is stated; no NTSC resolution or bitrate figures are recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

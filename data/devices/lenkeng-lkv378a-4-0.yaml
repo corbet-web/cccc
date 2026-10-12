@@ -1,0 +1,26 @@
+"id": "lenkeng-lkv378a-4-0"
+"brand": "Lenkeng"
+"model": "LKV378A-4.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/136/type/types"
+"summary": "1080p60 HDMI over-IP optical extender kit to 40 km over single-mode fiber with loop-out and IR passback."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit"
+  "hdmi_input": "HDMI input; ceiling 1080p60"
+  "conversion": "Extension to 40 km over single-mode fiber; local loop-out; IR passback"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/136/type/types"
+    "title": "LKV378A-4.0 optical extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page carries specifications mainly as images, so only the title, keywords and description text are established here; power, dimensions and HDCP details are not confirmed from the consulted text."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

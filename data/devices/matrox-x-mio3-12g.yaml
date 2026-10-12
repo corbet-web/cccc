@@ -1,0 +1,35 @@
+"id": "matrox-x-mio3-12g"
+"brand": "Matrox Video"
+"model": "X.mio3 12G (dual 12G SDI I/O with 4K processing)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Half-length PCIe developer card with two 12G SDI inputs, two 12G outputs and two reconfigurable 3G I/Os for 4K/HD simulcast."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Half-length PCI Express card"
+  "sdi_input": "Two 12G SDI inputs plus two reconfigurable SD, HD and 3G SDI I/Os; frame synchronizer on each input"
+  "passthrough": "Two 12G SDI outputs for 4K and HD simulcast playout"
+  "capture_summary": "4K and HD simulcast I/O for DSX SDK applications; per-format timings not stated"
+  "capture_modes": []
+  "onboard_encoding": "Onboard 4K scaling, compositing and mixing; software codecs through the DSX SDK"
+  "os_support": "Windows and Linux developer SDKs"
+  "audio": "Up to 16 channels of AES/EBU inputs and outputs plus up to 8 LTC inputs and outputs"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "http://web.archive.org/web/20190909191709/https://matrox.com/video/en/products/developer/hardware/xmio3_12g/"
+    "title": "X.mio3 12G product page (archived Matrox page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20171215050455/http://www.matrox.com:80/video/en/press/releases/2016/xmio3-12g-announcement/"
+    "title": "X.mio3 12G launch press release (archived Matrox page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "No per-format raster or frame-rate table was found in an opened source, so no capture mode is recorded."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "partial"
+"research_group": "professional_capture"

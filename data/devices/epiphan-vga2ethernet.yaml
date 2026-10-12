@@ -1,0 +1,34 @@
+"id": "epiphan-vga2ethernet"
+"brand": "Epiphan Video"
+"model": "VGA2Ethernet"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/old-pdfs/frame_grabber_install_guide.pdf"
+"summary": "Discontinued network VGA frame grabber sending captured images over Ethernet to a workstation; no combined mode established."
+"specs":
+  "host_interface": "Ethernet network to the video capture workstation; 1-gigabit recommended"
+  "input_interfaces":
+    - "vga"
+  "vga_input": "VGA/RGB source capture over the network"
+  "capture_summary": "Resolutions to 2048x2048 and rates to 120 fps stated as separate maxima; no combined mode established"
+  "onboard_encoding": "Pre-compression for network transfer; no standard stream codec established"
+  "os_support": "Windows, Mac OS X and Linux capture workstations per vendor install guide"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/old-pdfs/frame_grabber_install_guide.pdf"
+    "title": "Frame grabber install guide (vendor PDF)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Covers network frame grabbers including VGA2Ethernet and VGA2Ethernet Pro: Ethernet connection, hardware features and workstation requirements."
+  - "url": "https://www.tenesys.com/images/PDFdatasheets/ProductBrochures.pdf"
+    "title": "Distributor-hosted copy of Epiphan product brochures including VGA2Ethernet"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Distributor compilation reproducing the vendor VGA2Ethernet brochure maxima."
+"offers": []
+"notes":
+  - "Opened sources state resolution and rate maxima separately without tying them, so no capture mode is recorded rather than combining maxima."
+  - "A VGA2Ethernet Pro model is named in the vendor install guide, but no per-model specs distinguish it, so it shares this record."
+"research_status": "partial"
+"research_group": "professional_capture"

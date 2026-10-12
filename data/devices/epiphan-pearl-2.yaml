@@ -1,0 +1,95 @@
+"id": "epiphan-pearl-2"
+"brand": "Epiphan Video"
+"model": "Pearl-2"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/pearl-2/tech-specs"
+"summary": "Flagship 4K recorder/encoder; up to six 1080p30 or one 4K30 H.264 channel from HDMI and SDI inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Ethernet, USB and RS-232"
+  "hdmi_input": "4 HDMI type A inputs: 2 HDMI 1.4a and 2 4K HDMI (UHD/DCI) up to 30 fps, DVI compatible"
+  "sdi_input": "2 12G SDI inputs; USB video inputs also listed"
+  "capture_summary": "Up to six 1080p channels at 30 fps or one 4K channel at 30 fps in H.264 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.epiphan.com/products/pearl-2/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.epiphan.com/products/pearl-2/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Single 4K channel recommended; units bought before 2026-04-05 need a 4K feature add-on for 4K encoding"
+      "source_url": "https://www.epiphan.com/products/pearl-2/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Single 4K channel recommended; units bought before 2026-04-05 need a 4K feature add-on for 4K encoding"
+      "source_url": "https://www.epiphan.com/products/pearl-2/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC 4:2:0 8-bit up to 50 Mbps; Motion JPEG; NDI and NDI HX"
+  "encoded_host_output": "H.264 over Ethernet (MPEG-TS, RTSP, SRT, HLS); no encoded USB host output established"
+  "standalone_recording": "512 GB internal SSD; AVI, MOV, MP4 and MPEG-TS to local, USB or network storage"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Embedded HDMI audio de-embedded; XLR and RCA analog inputs; MP3, AAC and PCM processing"
+  "dimensions": "Desktop 300 mm x 240 mm x 90 mm; rackmount model also sold"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor marks the HDMI inputs HDCP compliant without stating protected-content capture behavior."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.epiphan.com/products/pearl-2/tech-specs"
+"sources":
+  - "url": "https://www.epiphan.com/products/pearl-2/tech-specs"
+    "title": "Pearl-2 tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/company/"
+    "title": "Epiphan company page (Ottawa, Canada office)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/compare-pearl-systems/"
+    "title": "Compare Pearl systems (video inputs per model)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Input frame rate is up to 60 fps except on the 4K HDMI input ports, which support up to 30 fps."
+  - "Recorded and streamed ranges reach 2160p, but the only explicit combined 4K mode is the single 4K30 channel."
+  - "Channel encodes apply to any video input, so each mode is repeated per HDMI and SDI input; USB video inputs have no catalogue input value and get no separate mode."
+"research_status": "documented"
+"research_group": "professional_capture"

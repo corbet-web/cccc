@@ -1,0 +1,41 @@
+"id": "unisheen-bm3380-s"
+"brand": "Unisheen"
+"model": "BM3380-S"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3380-s--professional-3g-sdi-h265/h264-video-encoder-with-1080p60-loop-out-srt"
+"summary": "1080p60 3G-SDI hardware encoder with loopout; H.265/H.264 IP streaming up to 1080p60 with SRT."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "100M Ethernet; standalone website and CGI management"
+  "sdi_input": "3G-SDI Level-B with loopout; 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming up to 1080p60; H.265/H.264 at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/bm3380-s--professional-3g-sdi-h265/h264-video-encoder-with-1080p60-loop-out-srt"
+      "evidence_type": "manufacturer"
+  "passthrough": "3G-SDI loopout"
+  "onboard_encoding": "H.265/H.264; CBR/VBR; GOP 5-300; chip latency under 100 ms"
+  "encoded_host_output": "UTP, SRT, RTSP, RTMP, RTMPS, HLS push, multicast and SAP"
+  "audio": "SDI embedded plus line in; AAC/AAC+/AAC++/MP3 encoding"
+  "dimensions": "104x103x33 mm"
+"notes":
+  - "SDI sibling of the compact 1080p60 encoder line with a loopout the HDMI model lacks."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3380-s--professional-3g-sdi-h265/h264-video-encoder-with-1080p60-loop-out-srt"
+    "title": "BM3380-S official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

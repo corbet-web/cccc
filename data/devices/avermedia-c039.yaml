@@ -1,0 +1,52 @@
+"id": "avermedia-c039"
+"brand": "AVerMedia"
+"model": "DVD EZMaker 7 C039"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/us/product-detail/C039"
+"summary": "Legacy USB analog capture stick for composite and S-Video sources; records NTSC 720x480 or PAL/SECAM 720x576."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB output to host PC"
+  "analog_input": "Composite video plus S-Video with stereo RCA audio"
+  "passthrough": "None documented"
+  "capture_summary": "NTSC 720x480; PAL/SECAM 720x576"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite or S-Video input; rate not stated"
+      "source_url": "https://www.avermedia.com/us/product-detail/C039"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL/SECAM composite or S-Video input; rate not stated"
+      "source_url": "https://www.avermedia.com/us/product-detail/C039"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not established"
+  "audio": "Stereo RCA input"
+  "os_support": "Windows 10 x64 (version 2004 or later) / 11 x64 or later; Mac OS not supported"
+  "dimensions": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/us/product-detail/C039"
+    "title": "DVD EZMaker 7 C039 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sole product in the vendor AV/S-Video capture category; positioned for digitising VHS-era tapes rather than gameplay."
+  - "Capture formats and dimensions are not established in retrievable page text."
+"research_status": "documented"
+"research_group": "professional_capture"

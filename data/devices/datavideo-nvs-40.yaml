@@ -1,0 +1,62 @@
+"id": "datavideo-nvs-40"
+"brand": "Datavideo"
+"model": "NVS-40"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.datavideo.com/global/product/NVS-40"
+"summary": "Four-channel H.264 streaming encoder and recorder; 4x HDMI with channel 1 SDI/HDMI selectable, up to 1080p60 per channel."
+"specs":
+  "host_interface": "Gigabit Ethernet plus SSD/HDD recording; standalone 1U-width appliance"
+  "hdmi_input": "HDMI x4 (channel 1 SDI/HDMI selectable) with supported inputs to 1080p60"
+  "sdi_input": "Channel 1 selectable SDI/HDMI input; SDI loopthrough output"
+  "passthrough": "HDMI 1.4 output plus SDI loopthrough"
+  "capture_summary": "Up to 1080p60 H.264 per channel; 30 Mbps record-plus-stream per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Per-channel encode; each channel record-plus-stream up to 30 Mbps CBR"
+      "source_url": "https://www.datavideo.com/global/product/NVS-40"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Channel 1 SDI/HDMI selectable; per-channel record-plus-stream up to 30 Mbps CBR"
+      "source_url": "https://www.datavideo.com/global/product/NVS-40"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC High Profile Level 4.1; independent per-channel encoder settings with de-interlacer and downscaler"
+  "standalone_recording": "MP4, MOV and TS to one SSD/HDD; NTFS, FAT and exFAT"
+  "os_support": "Standalone operation with web UI"
+  "audio": "RCA stereo pair plus 2x XLR; AAC-LC up to 384 Kbps"
+  "dimensions": "480 x 180 x 44 mm"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datavideo.com/global/product/NVS-40"
+    "title": "Datavideo NVS-40 4 Channel Streaming Encoder/Recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.datavideo.com/faq/360056730754"
+    "title": "Datavideo NVS series encode settings guide (covers NVS-40)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Isolated, PIP and PBP multi-channel processing modes are described by sellers; only the per-channel 1080p60 encode above is recorded as a mode."
+"research_status": "documented"
+"research_group": "professional_capture"

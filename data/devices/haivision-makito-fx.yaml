@@ -1,0 +1,85 @@
+"id": "haivision-makito-fx"
+"brand": "Haivision"
+"model": "Makito FX Encoder"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-fx-video-encoder/"
+"origin": "Canada"
+"summary": "Compact fanless 4K HEVC/H.264 IP encoder for mission-critical use: HDMI or 12G-SDI ingest, DisplayPort version with loop out, up to 4096x2160p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "displayport"
+  "host_interface": "Ultra-compact fanless appliance; dual network interfaces with IPv6 support"
+  "hdmi_input": "Full 4K UHD ingest over HDMI (S-MFXE-SDI-HDMI) with 10-bit 4:2:2 sampling"
+  "sdi_input": "12G-SDI input for full 4K UHD ingest"
+  "displayport_input": "Separate DisplayPort appliance version with loop out for monitoring video inputs"
+  "capture_summary": "HEVC/H.265 encoding up to 4096x2160p60 from HDMI or DisplayPort, 4K UHD HEVC/H.264 from 12G-SDI; two encoding cores"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; two encoding cores for simultaneous multi-bitrate streams"
+      "source_url": "https://www.haivision.com/products/makito-fx-video-encoder/"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "DisplayPort appliance version, which also provides loop out for monitoring"
+      "source_url": "https://www.haivision.com/products/makito-fx-video-encoder/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Full 4K UHD ingest over the 12G-SDI input with 10-bit 4:2:2 sampling"
+      "source_url": "https://doc.haivision.com/MFXE/1.1"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Full 4K UHD ingest over the 12G-SDI input with 10-bit 4:2:2 sampling"
+      "source_url": "https://doc.haivision.com/MFXE/1.1"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "HEVC/H.265 and H.264/AVC; two encoding cores for simultaneous low latency multi-bitrate streams"
+  "encoded_host_output": "IP streaming over SRT, UDP, RTP and RTSP with KLV metadata"
+  "streaming_protocols": "SRT, UDP, RTP, RTSP"
+  "audio": "Not established in the opened sources"
+  "os_support": "Web interface, CLI and SNMP per InfoCenter guides; no host capture driver"
+"notes":
+  - "DCI 4096x2160p60 is claimed for the HDMI/DisplayPort versions; the SDI ingest is documented as full 4K UHD, recorded here as 3840x2160p60."
+  - "The DisplayPort loop out is a monitoring output; loop semantics are not established as capture."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-fx-video-encoder/"
+    "title": "Makito FX Mission-Critical, Compact Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://doc.haivision.com/MFXE/1.1"
+    "title": "Makito FX Encoder InfoCenter documentation (SDI-HDMI model and DisplayPort install guide)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"
