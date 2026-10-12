@@ -62,7 +62,7 @@ Edit `data/devices/<id>.yaml`, one file per stable device identity. Existing dat
 
 The build validates syntax, structure, IDs, evidence references, dates and price ranges. It rejects duplicate keys, aliases, custom tags and unsafe numbers. Validation cannot prove hardware claims. Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting.
 
-`snapshots/<sha256>.json` is a generated publication archive, **not an editable database**. Retain previously published snapshots so pinned URLs remain usable. Builds regenerate JSON/SQLite/CSV downloads and a static read API:
+Published snapshots are generated, **not an editable database**, and are not committed: any earlier snapshot is reproducible by building its Git revision (the manifest records it). `snapshots/` only keeps the small first baselines. Builds regenerate JSON/SQLite/CSV downloads and a static read API:
 
 - `/api/v1/manifest.json`: revision, hash, record count and immutable dataset URL.
 - `/api/v1/snapshots/<sha256>.json`: full catalogue, cached immutably.

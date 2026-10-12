@@ -11,7 +11,7 @@ Use your existing GitLab identity to fork [corbet-web/cccc](https://gitlab.com/c
 
 Use spaces, readable named fields and ordinary lists. Quote text, dates and identifiers. Do not use duplicate keys, YAML anchors/aliases, custom tags or includes. Extra research fields are preserved; required fields and known structured values follow `cccc schema`. The schema intentionally allows new descriptive fields rather than deleting useful evidence.
 
-Edit YAML, not generated JSON/CSV/SQLite. Maintainers generate new `snapshots/<sha256>.json` archives during publication, retain all previously published archives, commit inputs and the archive, then rebuild from a clean commit. Git blame shows who supplied each line; sources establish where the assertion originated.
+Edit YAML, not generated JSON/CSV/SQLite. Snapshots are generated at publication from a clean commit and are never committed; the manifest names the source revision. Git blame shows who supplied each line; sources establish where the assertion originated.
 
 ## Contributor agreement
 
