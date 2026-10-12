@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv373vga"
+"brand": "Lenkeng"
+"model": "LKV373VGA"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20200731044415/http://www.lenkeng.com:80/ProductDetails_LKV373VGA_514.html"
+"summary": "Discontinued VGA extender pair carrying 1080p60 to 120 m over CAT6 with 3.5 mm audio."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone TX and RX pair on DC 5 V / 2 A each, with switch/router cascading and one-to-many support"
+  "vga_input": "RGBHV VGA input; ceiling 1920x1080 at 60 Hz with downward compatibility"
+  "conversion": "Point-to-point extension of VGA to 120 m on CAT6 (80 m CAT5, 100 m CAT5E, up to 150 m on premium cable); 3.5 mm audio carried alongside; cascading through switches or routers"
+  "audio": "3.5 mm high-fidelity audio synchronised with video"
+  "power": "DC 5 V / 2 A per side; TX under 7.5 W, RX under 7 W"
+  "dimensions": "124 x 102 x 24.8 mm; TX 290 g, RX 280 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200731044415/http://www.lenkeng.com:80/ProductDetails_LKV373VGA_514.html"
+    "title": "LKV373VGA VGA extender (vendor page, archived 2020-07-31)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/stop"
+    "title": "Lenkeng discontinued products listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists this model among discontinued products; the specifications come from an archived vendor page snapshot of 2020-07-31. The consulted text states no HDCP claim, so none is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

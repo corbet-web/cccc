@@ -1,0 +1,62 @@
+"id": "zowietek-hd-sdi-micro-dvr"
+"brand": "Zowietek"
+"model": "HD SDI Micro DVR 30261-021"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20191208184154/https://www.zowietek.com/product/hd-sdi-micro-dvr/"
+"summary": "Discontinued battery-powered 1080p30 H.264 SDI recorder with power-over-coax camera supply."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB device import to PC; no network streaming documented"
+  "sdi_input": "HD/3G SDI input; 3G SDI records as 1080p25/30; 720p and 1080i inputs accepted"
+  "passthrough": "No loop output documented"
+  "capture_summary": "1080p30 H.264/MPEG4 local files from SDI; 3G SDI down-recorded to 1080p25/30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone AVI recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G SDI input records as 1080p25/30"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208184154/https://www.zowietek.com/product/hd-sdi-micro-dvr/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP and MPEG-4 max 12 Mbps"
+  "encoded_host_output": "No streaming output documented"
+  "standalone_recording": "SDHC card up to 32 GB or USB storage on some variants; internal battery"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Onboard gain-adjustable microphone; AAC"
+  "os_support": "Files imported to PC via USB or card reader; ExtremeApp replay software supplied"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "87 x 70 x 23.5 mm; 178 g with battery and card"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191208184154/https://www.zowietek.com/product/hd-sdi-micro-dvr/"
+    "title": "Archived Zowietek HD SDI Micro DVR page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; lists 1080p25/30 recording, 3G SDI down-record note, variants 30261-020 to 30261-067."
+  - "url": "http://web.archive.org/web/20191208180741/https://www.zowietek.com/product/hd-motorsport-dvr/"
+    "title": "Archived Zowietek HD Motorsport DVR page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; same SDI recorder hardware bundled with a bullet camera as kit 30261-520."
+  - "url": "http://web.archive.org/web/20170531101446/http://www.zowietek.com/product/hd-sdi-micro-dvr-module/"
+    "title": "Archived Zowietek HD SDI Micro DVR Module page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2017-05-31 snapshot; bare OEM module with the same recording spec, P/N 30261-000."
+"notes":
+  - "Discontinued. The HD Motorsport DVR is the same recorder bundled with an HD SDI bullet camera, and the module is the same recorder as a bare OEM board, so both are covered here rather than as separate records; the bullet cameras themselves are out of scope. Recording frame rates are 24/25/30 fps only. Interlaced 1080i inputs are accepted but their recorded mapping is not stated, so no interlaced mode is recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

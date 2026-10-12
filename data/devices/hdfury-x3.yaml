@@ -1,0 +1,38 @@
+"id": "hdfury-x3"
+"brand": "HDFury"
+"model": "HDFURY X3"
+"category": "converter"
+"manufacturer_url": "https://hdfury.com/product/hd-fury-x3/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Dual-HDMI-input converter to analog RGB or component video with digital and analog audio outputs; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 HDMI v1.3 inputs, DVI 1.0 compatible, with Auto/PortA/PortB switch"
+  "passthrough": "No HDMI passthrough output; conversion only"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "VGA female, RGB or YPbPr dip-switch selectable; up to 1080p72 in RGB only, 1080p60 in component, 1080p24; 11-bit 225 MHz DAC"
+  "scaling": "No resolution or refresh-rate change stated"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "4 EDID banks, 2 per channel and user programmable; all-formats or 1080i-only defaults"
+  "audio_extraction": "SPDIF 5.1 Dolby/DTS plus analog L/R stereo on a dual-purpose 3.5 mm jack"
+"notes":
+  - "Successor context: the page notes the older HDfury3 is out of stock and points to the X4."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/hd-fury-x3/"
+    "title": "HDFury X3"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Integrated HDCP decipher engine with pre-programmed key stated; HDCP 1.1 compliance."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/hd-fury-x3/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

@@ -1,0 +1,40 @@
+"id": "mirabox-hsv3218"
+"brand": "Mirabox"
+"model": "HSV3218"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://web.archive.org/web/20240708011049/https://miraboxbuy.com/collections/capture-card/products/mirabox%C2%AE-hsv3218-4k-60hz-input-and-passthrough-1080p-60fps-yuy2-4-4-4-obs-setting-capture-card"
+"summary": "USB HDMI box with 4K60 input and passthrough and 1080p60 YUY2 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB host connection; OBS, XSplit, PotPlayer, Twitch, YouTube Live, Facebook Live, Wirecast, Skype, Zoom and Teams named"
+  "hdmi_input": "HDMI input claimed up to 4K@60Hz, including PS5"
+  "passthrough": "HDMI pass-through claimed up to 4K@60Hz with zero latency"
+  "capture_summary": "1080p60 YUY2 4:4:4"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20240708011049/https://miraboxbuy.com/collections/capture-card/products/mirabox%C2%AE-hsv3218-4k-60hz-input-and-passthrough-1080p-60fps-yuy2-4-4-4-obs-setting-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "os_support": "Linux, Windows 7/8/10, Mac OS and Ubuntu Mate claimed"
+  "dimensions": "6.14 x 3.39 x 1.85 in; 8.4 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240708011049/https://miraboxbuy.com/collections/capture-card/products/mirabox%C2%AE-hsv3218-4k-60hz-input-and-passthrough-1080p-60fps-yuy2-4-4-4-obs-setting-capture-card"
+    "title": "Mirabox HSV3218 4K@60Hz input and passthrough 1080P 60FPS YUY2 vendor page (archived 2024)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor technical table states item model number HSV3218, which fixes the model."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

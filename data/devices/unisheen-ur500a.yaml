@@ -1,0 +1,82 @@
+"id": "unisheen-ur500a"
+"brand": "Unisheen"
+"model": "UR500A"
+"category": "standalone_recorder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur500a-multi-input-video-recorder-with-7-screen--hdmi-vga-dvi-ypbpr-s-video--rca-inputs"
+"summary": "Multi-input standalone recorder with 7-inch screen; HDMI, VGA, YPbPr, S-Video and RCA inputs with PIP/POP/PMP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "hdmi_input": "HDMI 1.4 switchable; up to 4096x2160p30 inputs plus VGA, CVBS and YPbPr inputs"
+  "capture_summary": "1920x1080, 1280x720, 1280x1024 and 1024x768 standalone MP4 recording and UVC computer mode; H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1920x1080; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-multi-input-video-recorder-with-7-screen--hdmi-vga-dvi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x720; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-multi-input-video-recorder-with-7-screen--hdmi-vga-dvi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 1024
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x1024; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-multi-input-video-recorder-with-7-screen--hdmi-vga-dvi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1024x768; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-multi-input-video-recorder-with-7-screen--hdmi-vga-dvi-ypbpr-s-video--rca-inputs"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop out"
+  "onboard_encoding": "H.264 MP4 recording"
+  "encoded_host_output": "UVC computer mode with the same four record resolutions"
+  "os_support": "Windows 10, Mac OS and Linux in computer mode"
+  "audio": "HDMI embedded, external audio, line in and microphone in"
+  "dimensions": "220x112x22 mm"
+  "display": "7-inch screen with PIP/POP/PMP picture modes, snapshot during recording and playback"
+  "storage": "USB flash drive to 512G, hard disk to 8T and SD to 512G; FAT32, exFAT and NTFS"
+  "power": "F550/F750/F970 battery support"
+"notes":
+  - "Frame rates of the listed record resolutions are not stated, so fps stays null."
+  - "DVI appears in the page title but the spec table lists only HDMI, VGA, CVBS and YPbPr inputs, so dvi is not in input interfaces."
+  - "Analog S-Video and CVBS inputs are covered by the analog interface without a separate timed mode."
+"sources":
+  - "url": "https://www.unisheen.cn/ur500a-multi-input-video-recorder-with-7-screen--hdmi-vga-dvi-ypbpr-s-video--rca-inputs"
+    "title": "UR500A official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

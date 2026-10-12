@@ -1,0 +1,36 @@
+"id": "orivision-ckd501"
+"brand": "Orivision"
+"model": "ZY-CKD501"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/ckd501-120m-4k30-dvi-kvm-network-extender"
+"origin": "China, Nantong"
+"summary": "4K30 DVI KVM extender to 120 m over CAT5/6 with bidirectional audio, RS232, EDID and optional PoE."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone TX/RX KVM kit over RJ45; point-to-point or point-to-multipoint via gigabit switch; PoE optional; 12 V DC / 1 A"
+  "dvi_input": "DVI input to 3840x2160 at 30 Hz plus lower timings to 800x600"
+  "conversion": "Extension to 120 m; bidirectional RS232; EDID support; all-USB2.0 KVM devices"
+  "audio": "Duplex audio transmit at 44.1 to 192 kHz with mic input at receiver"
+  "power": "12 V DC / 1 A under 5 W; PoE optional"
+  "dimensions": "187 x 105 x 28 mm; 0.3 kg per unit"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDCP support at version 1.4 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/ckd501-120m-4k30-dvi-kvm-network-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ckd501-120m-4k30-dvi-kvm-network-extender"
+    "title": "120m 4K@30 DVI KVM Network Extender (ZY-CKD501)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K30 DVI KVM extension to 120 m, HDCP 1.4, duplex audio, RS232, PoE option."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

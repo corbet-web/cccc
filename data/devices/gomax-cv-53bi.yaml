@@ -1,0 +1,36 @@
+"id": "gomax-cv-53bi"
+"brand": "GoMax"
+"model": "CV-53BI"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/6"
+"origin": "Taiwan"
+"summary": "3G/HD/SD-SDI and HDMI bidirectional converter with audio embedder and extractor."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 1.3 input; converts toward 3G/HD/SD-SDI up to 1080p60 4:2:2"
+  "sdi_input": "3G/HD/SD-SDI input up to 1080p60 4:2:2; converts toward HDMI with 720p, 1080i/p and SD timings"
+  "conversion": "Bidirectional HDMI to SDI and SDI to HDMI conversion in real time"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio with analog stereo embedder and extractor"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/6"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/6"
+    "title": "GoMax CV-53BI bidirectional converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Pure-digital conversion claimed without loss for audio and video."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

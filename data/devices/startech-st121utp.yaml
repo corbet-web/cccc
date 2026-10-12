@@ -1,0 +1,34 @@
+"id": "startech-st121utp"
+"brand": "StarTech.com"
+"model": "ST121UTP"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121utp"
+"summary": "VGA-over-CAT5 kit driving 2 local plus 2 remote displays to 150 m (1440x900 at 50 m, 1280x1024 at 100 m, 1024x768 at 150 m)."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Local plus remote unit pair; CAT5 RJ45 link; mounting brackets included"
+  "passthrough": "Two local VGA monitor ports plus two remote displays from the single source"
+  "capture_summary": "No capture; VGA extension and distribution appliance to 150 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "No audio path"
+  "dimensions": "2.4 x 3.3 x 0.8 in [60.0 x 83.0 x 20.0 mm]; 11.8 oz [335.0 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121utp"
+    "title": "StarTech.com ST121UTP VGA over CAT5 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121utp_datasheet.pdf"
+    "title": "StarTech.com ST121UTP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Base kit of the ST121 VGA series; distance-dependent resolution table quoted in specs."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

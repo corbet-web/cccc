@@ -1,0 +1,32 @@
+"id": "tevii-e100"
+"brand": "Tevii"
+"model": "E100"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/e100.html"
+"summary": "1080p60 wireless HDMI dongle pair with a Type-C transmitter variant."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI input on the E100 transmitter; 1080p60 output stated"
+  "transmitter_input": "Type-C video input on the E100C transmitter variant"
+  "extension_output": "HDMI output on the receiver; up to 8 transmitters to one receiver"
+  "wireless_link": "5G WiFi 11n 1T1R; up to 30 m in clear line of sight; automatic connection with channel switching"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "H.264 hardware encoder IC stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/e100.html"
+    "title": "Tevii E100 and E100C Wireless HDMI Dongle"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "The E100C Type-C input is recorded as displayport following the catalogue convention for USB-C video transmitter inputs."
+"research_status": "documented"
+"research_group": "encoded_oem"

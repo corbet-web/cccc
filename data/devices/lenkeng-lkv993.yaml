@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv993"
+"brand": "Lenkeng"
+"model": "LKV993"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/246/type/types"
+"summary": "4K60 HDMI over-IP optical extender kit to 40 km over single-mode fiber with uncompressed zero-latency transport."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 2 A with SFP+ modules"
+  "hdmi_input": "HDMI 2.0 input with HDR10; ceilings 4K60 and 1080p60"
+  "conversion": "Uncompressed zero-latency HDR10 extension to 40 km over single-mode LC fiber over the ipcolor protocol; one-to-one, one-to-many and switch cascading; HDMI loop-out and ARC; bidirectional IR; RS-232; CEC; S/PDIF audio output on RX"
+  "audio": "Up to LPCM 7.1, DTS-HD, Dolby TrueHD and Dolby Atmos over HDMI"
+  "power": "DC 5 V / 2 A; under 7 W"
+  "dimensions": "123.95 (L) x 115.20 (W) x 30.00 (H) mm; TX 420 g, RX 420 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 with HDCP 2.2."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/246/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/246/type/types"
+    "title": "LKV993 optical extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

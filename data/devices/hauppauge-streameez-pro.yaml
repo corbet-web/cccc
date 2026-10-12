@@ -1,0 +1,146 @@
+"id": "hauppauge-streameez-pro"
+"brand": "Hauppauge"
+"model": "StreamEez-Pro 1528"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+"summary": "USB H.264 streaming encoder for HDMI and component sources; 1080p30 maximum with local PC recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 2.0 or 3.0"
+  "hdmi_input": "HDMI in from sources without HDCP; component HD up to 1080p60"
+  "passthrough": "No-delay HDMI passthrough; HDMI in to HDMI out up to 1080p60, component in to HDMI out up to 1080p60"
+  "capture_summary": "1080p30 H.264 maximum for streaming and local recording; 1080p60 inputs recorded as 1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "1080p60 input recorded as 1080p30 per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "1080p60 input recorded as 1080p30 per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "1080p50 input recorded as 1080p25 per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "1080p50 input recorded as 1080p25 per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 AVCHD; 1 to 13.5 Mbits/sec CBR, up to about 21 Mbits/sec VBR; streaming profiles 0.5 to 12.5 Mbits/sec"
+  "os_support": "Windows 11, 10, 8, 7"
+  "audio": "Audio-format list claims 5.1-channel AC-3 from HDMI or optical audio; connection and package lists show no optical connector (see notes)"
+  "dimensions": "6 in wide x 6 in deep x 1.5 in high; 0.75 lb / 0.34 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the device will not record or encode HDMI video with HDCP copy protection."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_streameez-pro.html"
+    "title": "Hauppauge StreamEez-Pro product page, model 1528"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Internal conflict on optical audio: the page audio-format section claims 5.1-channel AC-3 recording from HDMI or optical audio, but the same page input/connection list and package contents list no optical/S/PDIF connector, matching the HD PVR 2 family text verbatim; optical 5.1 capture is therefore unverified for this model."
+  - "Streaming-oriented sibling of the HD PVR 2 hardware with the same encoder bitrates and recording-format list; management app supports Wowza, RTMP, RTP, Twitch and YouTube."
+  - "Built-in downscaler converts 1080p60 HDMI to lower resolutions such as 720p or 480p for streaming."
+  - "Recording formats are listed once per video input: the vendor states both HDMI and component inputs record at the same formats, so each mode appears with input hdmi and input analog; composite/S-Video SD recording is not recorded here as separate modes."
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,44 @@
+"id": "yuan-sc6e0n1-hdmi-ip-uvc"
+"brand": "YUAN"
+"model": "SC6E0N1 HDMI to IP/UVC V2"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/380"
+"summary": "1080p60 H.26x HDMI encoder with simultaneous IP streaming and USB 3.0 UVC output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1x RJ45 10/100/1000 Ethernet with DHCP client plus USB 3.0 Type-B UVC output; web UI; PoE input supported"
+  "hdmi_input": "1x HDMI input with H.26X Baseline/Main/High profile compression to 1080p60"
+  "passthrough": "No HDMI loop output listed"
+  "capture_summary": "1080p60 H.26X over IP with UVC output; NDI and Dante AV-H by optional license"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/380"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.26X Baseline/Main/High hardware compression; RTSP, RTMP, HLS, SRT and TS over UDP listed"
+  "encoded_host_output": "H.26X IP stream plus USB 3.0 UVC output"
+  "os_support": "Standalone operation; web UI for configuration"
+  "audio": "AAC-LC 32-384 kbps at 48 kHz 16-bit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/380"
+    "title": "YUAN SC6E0N1 HDMI to IP/UVC V2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Full NDI, NDI HX and Dante AV-H are marked as license-optional, so no NDI/Dante mode is recorded."
+  - "The USB 3.0 UVC output is listed without a resolution table, so no UVC mode is recorded."
+  - "Sibling SC6E0 AIO, decoder and 4K SC6D0/SC6T0 variants are not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

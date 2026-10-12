@@ -1,0 +1,187 @@
+"id": "epiphan-dvi2usb-3-0"
+"brand": "Epiphan Video"
+"model": "DVI2USB 3.0"
+"category": "usb_capture"
+"origin": "Malaysia"
+"manufacturer_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+"summary": "USB 3.0 frame grabber for DVI/HDMI/VGA up to 1920x1200 at 60 fps in YUV 4:2:0."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+  "host_interface": "USB 3.0, USB 2.0"
+  "hdmi_input": "DVI-I connector; VGA and DVI input, HDMI video compatible, with HDMI audio capture"
+  "capture_summary": "Up to 1920x1200 at 60 fps in YUV 4:2:0 or 30 fps in RGB24"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 connection; HDMI sources via converter cable"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 connection; HDMI sources via converter cable"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 connection; HDMI sources via converter cable"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 connection; HDMI sources via converter cable"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10 (x64); DirectShow on Windows"
+  "audio": "HDMI PCM audio input 16-bit at 32 kHz, 44.1 kHz and 48 kHz"
+  "dimensions": "90 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor support FAQ states the device cannot capture a protected or encrypted HDMI signal."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.epiphan.com/support/dvi2usb-3-0-software-documentation"
+"sources":
+  - "url": "https://www.epiphan.com/products/dvi2usb-3-0/tech-specs"
+    "title": "DVI2USB 3.0 tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/support/dvi2usb-3-0-software-documentation"
+    "title": "DVI2USB 3.0 drivers, software, and documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Spec table gives one frame rate per resolution for each of two color spaces, so each recorded mode keeps its stated color space."
+  - "Spec table applies to any input on the shared DVI-I connector, so each mode is repeated per video input."
+  - "USB 2.0 connection transfers video at a lower frame rate and cannot capture embedded audio."
+"research_status": "documented"
+"research_group": "professional_capture"

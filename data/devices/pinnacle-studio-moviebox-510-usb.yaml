@@ -1,0 +1,34 @@
+"id": "pinnacle-studio-moviebox-510-usb"
+"brand": "Pinnacle"
+"model": "Studio MovieBox 510-USB (500-USB / 510-USB)"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "USB 2.0 MovieBox capture hardware (500-USB / 510-USB); connector list not established in opened sources."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": null
+  "passthrough": "Not documented in opened sources"
+  "capture_summary": "Analog and DV-era USB capture hardware; numeric resolution and codecs not stated in opened sources"
+  "capture_modes": []
+  "onboard_encoding": "Not documented in opened sources"
+  "os_support": "32-bit and 64-bit drivers listed in vendor driver matrix (14.0.0.162 / 14.0.0.166)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://cdn.pinnaclesys.com/SupportFiles/Hardware_Installer/readmeHW10.htm"
+    "title": "Pinnacle hardware driver matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists Pinnacle 500-USB and MovieBox 510-USB as USB2 with 32-bit and 64-bit drivers."
+  - "url": "https://kb.corel.com/en/126376"
+    "title": "Corel KB capture hardware supported with Pinnacle Studio"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists 510-USB and 500-USB as supported USB hardware."
+"notes":
+  - "Connector list, outputs and codecs are not stated for these SKUs in the opened sources, so no values are carried over from the 710-USB bundle page."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

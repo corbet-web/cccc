@@ -1,0 +1,76 @@
+"id": "haivision-makito-x-h264-encoder"
+"brand": "Haivision"
+"model": "Makito X H.264 Encoder"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x-h264-video-encoder/"
+"origin": "Canada"
+"summary": "Compact H.264 IP encoder appliance or blade: single/dual 3G-SDI plus composite, or DVI-I plus component, up to 1080p60 with SRT."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "dvi"
+    - "analog"
+  "host_interface": "Standalone appliance or mini-blade for MB6/MB21 chassis; 10/100/1000 Ethernet for control and streaming"
+  "sdi_input": "Single (S/B-292E-HDSDI1) or dual (S/B-292E-HDSDI2) 3G/HD/SD-SDI plus composite"
+  "dvi_input": "Single DVI-I plus component analog (S/B-292E-DVI); DVI up to 1080p60 or 1920x1200 at 60 Hz"
+  "analog_input": "Composite on SDI models; component analog on the DVI model; per-input analog encode rates not established"
+  "capture_summary": "H.264/AVC High Profile encoding up to 1080p60; multi-bitrate streaming to unicast, multicast and RTMP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; single or dual channel models; 32 kbps to 25 Mbps"
+      "source_url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "DVI-I input on the DVI model"
+      "source_url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC High Profile to Level 4.2; four encoding engines for multi-bitrate output; network adaptive encoding"
+  "encoded_host_output": "IP streams via SRT, MPEG-TS over UDP/RTP, RTMP; KLV/STANAG metadata for ISR workflows"
+  "streaming_protocols": "SRT with AES-128/256, MPEG-TS over UDP/RTP, RTMP, SAP"
+  "audio": "Embedded SDI/DVI audio plus balanced/unbalanced stereo analog audio and talkback; AAC-LC"
+  "standalone_recording": "Optional fixed or removable SSD (250 GB up to 1 TB) records .ts/.mp4; export to USB, SD card, FTP, NFS or Haivision cloud"
+  "os_support": "Web UI, CLI over SSH/Telnet, SNMP; no host capture driver"
+  "dimensions": "Appliance 21 x 129 x 196 mm (1.14 kg, 12 VDC 20 W); storage models 1.36 kg"
+"notes":
+  - "Covers the single/dual SDI and DVI models, the harsh-environment variants and the fixed/removable storage options, which share encode specs."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x-h264-video-encoder/"
+    "title": "Makito X H.264 Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://files.d-tools.com/Visualizations/Approved/Haivision/Documents/Haivision_Makito%20X%20Decoder_Brochure1.pdf"
+    "title": "Makito X Series brochure HDS18.2.MXE.2.2_MXD2.1 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2018 vendor brochure mirrored on a dealer site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exh-50uwp-w"
+"brand": "BZBGEAR"
+"model": "BG-EXH-50UWP-W"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/the-bg-exh-50uwp-w-4k-uhd-18gbps-hdmi-usb-c-wall-plate-transmitter-receiver-kit-up-to-164ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDMI/USB-C wall-plate transmitter and receiver kit (4K60 4:4:4 to 35 m, 4K24 to 50 m)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wall-plate TX plus RX; Cat5e/6 to 50 m at 4K24 and 35 m at 4K60 4:4:4"
+  "hdmi_input": "HDMI input to 4K60 4:4:4 at 18 Gbps; USB-C input at 5.4 Gbps video bandwidth; HDR10 and Dolby Vision listed"
+  "passthrough": "Receiver HDMI output; 4K60 4:4:4 to 35 m and 4K24 to 50 m"
+  "capture_summary": "No capture; 4K60 wall-plate extension appliance"
+  "capture_modes": []
+  "audio": "LPCM, Dolby Digital/Plus/EX, Dolby TrueHD, DTS, DTS-EX, DTS-96/24, DTS High Res, DTS-HD Master Audio and DSD listed"
+"notes":
+  - "The USB-C input carries alt-mode video at 5.4 Gbps versus 18 Gbps on HDMI; USB has no cccc input-interface value so only HDMI is listed."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.0b, HDCP 2.2 and DisplayPort 1.2a compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/the-bg-exh-50uwp-w-4k-uhd-18gbps-hdmi-usb-c-wall-plate-transmitter-receiver-kit-up-to-164ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/the-bg-exh-50uwp-w-4k-uhd-18gbps-hdmi-usb-c-wall-plate-transmitter-receiver-kit-up-to-164ft/"
+    "title": "BZBGEAR BG-EXH-50UWP-W"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

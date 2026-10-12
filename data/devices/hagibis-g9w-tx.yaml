@@ -1,0 +1,27 @@
+"id": "hagibis-g9w-tx"
+"brand": "Hagibis"
+"model": "G9W-TX"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/wireless-hdmi-video-transmitter-247"
+"summary": "Wireless HDMI transmitter that sends console video to tablets and phones via app."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless transmitter; receiving side is a mobile app, no receiver hardware"
+  "hdmi_input": "HDMI input for Switch, PS and Xbox consoles"
+  "conversion": "Wireless HDMI transmission to tablets and phones with direct device-hotspot connection and a dedicated iOS, Android and HarmonyOS app; computer screen copy and extend modes; low-latency audio-video sync"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/wireless-hdmi-video-transmitter-247"
+    "title": "Hagibis G9W-TX Wireless HDMI Video Transmitter"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A transmitter-only extender with app-based reception, not a capture device, so no capture modes are recorded."
+  - "Resolution is not stated on the vendor page."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,46 @@
+"id": "uray-uhce264-16-3u"
+"brand": "URayTech/URayCoder"
+"model": "UHCE264-16-3U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-276.html"
+"summary": "3U rack 16-channel HDMI plus CVBS to IP encoder, H.264 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "hdmi_input": "16 x HDMI"
+  "analog_input": "16 x CVBS, PAL and NTSC"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-276.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264; 3 streams per channel"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Live spec table shows the model string as UHCE264-16S-3U; a discontinued page under that string (archived) describes matching hardware and is kept as a second source rather than a separate record."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-276.html"
+    "title": "URayTech UHCE264-16-3U product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20221205001945/https://www.szuray.com/h-pd-45.html"
+    "title": "URayTech UHCE264-16S-3U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

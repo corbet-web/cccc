@@ -1,0 +1,29 @@
+"id": "osprey-12gsfe"
+"brand": "Osprey Video"
+"model": "12GSFE"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/converters"
+"summary": "12G-SDI fiber extender with loopout and dual reclocking SDI outputs for single-mode runs to 10 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone extender pair"
+  "sdi_input": "1 12G-SDI input with loopout; 2 reclocking 12G-SDI outputs over single-mode fiber to 10 km"
+  "passthrough": "SDI loopout of the input at the transmit end"
+  "capture_summary": "No capture; fiber extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband fiber transport"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/converters"
+    "title": "Video converters product page (12GSFE, SKU 97-00005)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extenders record no capture modes; transport direction and reach are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,69 @@
+"id": "magewell-eco-capture-hdmi-4k-plus-m2"
+"brand": "Magewell"
+"model": "Eco Capture HDMI 4K Plus M.2"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/eco-capture-hdmi-4k-plus-m2"
+"summary": "Single-channel 4K60 M.2 capture from HDMI 2.0 over PCIe Gen3 x4; typical 4K60 and 1080p120 outputs; HDR10 input support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "M.2 2280 Type M, PCIe Gen3 x4"
+  "hdmi_input": "HDMI 2.0 (DVI-D 1.0 signals) via LVDS accessory; 594 MHz receiver, input up to 4096x2160p60 4:4:4"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Typical 4096x2160p and 3840x2160p up to 60 fps; 1920x1080p up to 120 fps; NV12, I420, YUYV, UYVY, RGB24, RGB32"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "HDMI input path."
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/eco-capture-hdmi-4k-plus-m2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "HDMI input path."
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/eco-capture-hdmi-4k-plus-m2"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "HDR10 input support stated"
+  "os_support": "Windows and Linux; macOS not listed"
+  "edid_controls": "Custom EDID"
+  "audio": "Up to 8-channel embedded audio streams via SDK"
+  "dimensions": "22 x 80 mm, M.2 2280"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/eco-capture-hdmi-4k-plus-m2"
+    "title": "Eco Capture HDMI 4K Plus M.2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor output format is written YUYV, the same 4:2:2 packing as YUY2."
+  - "No DVI-path modes are recorded: capture rows are interface-agnostic while single-link DVI-D 1.0 cannot carry the listed 4K60 or 1080p120 timings."
+"research_status": "documented"
+"research_group": "professional_capture"

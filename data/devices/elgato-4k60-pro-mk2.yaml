@@ -1,0 +1,73 @@
+"id": "elgato-4k60-pro-mk2"
+"brand": "Elgato"
+"model": "Game Capture 4K60 Pro MK.2"
+"category": "pcie_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/360033795031-Elgato-Game-Capture-4K60-Pro-MK-2-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "Internal 4K60 PCIe card with HDR10 capture, high refresh rate capture and on-device HDR to SDR tone mapping."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4 (fits x4/x8/x16 slots)"
+  "hdmi_input": "HDMI 2.0 input, unencrypted, up to 2160p60 HDR10"
+  "passthrough": "HDMI pass-through up to 2160p60 HDR10, 1440p144, 1080p240"
+  "capture_summary": "2160p60 HDR; 1440p144; 1080p240; lower resolutions"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; HDR recording is HEVC via host software"
+  "hdr_capture": "HDR10 capture; on-device HDR to SDR tone mapping"
+  "os_support": "Windows 10 (64-bit) listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360033795231-Elgato-Game-Capture-4K60-Pro-MK-2-Supported-Resolutions-and-Frame-Rates"
+      "evidence_type": "manufacturer"
+      "hdr": true
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360033795231-Elgato-Game-Capture-4K60-Pro-MK-2-Supported-Resolutions-and-Frame-Rates"
+      "evidence_type": "manufacturer"
+      "hdr": true
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360033795231-Elgato-Game-Capture-4K60-Pro-MK-2-Supported-Resolutions-and-Frame-Rates"
+      "evidence_type": "manufacturer"
+      "hdr": true
+"notes":
+  - "MK.1 and MK.2 support the same resolutions, frame rates and refresh rates; only MK.2 records HDR and tone-maps HDR to SDR."
+  - "HDR10 is the supported HDR format; Dolby Vision, HLG and HDR10+ are not supported."
+  - "4K recording bitrates up to 140 Mbps H.264 SDR or 105 Mbps HEVC HDR are listed for 4K Capture Utility."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/360033795031-Elgato-Game-Capture-4K60-Pro-MK-2-Technical-Specifications"
+    "title": "Elgato Game Capture 4K60 Pro MK.2 technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360033795231-Elgato-Game-Capture-4K60-Pro-MK-2-Supported-Resolutions-and-Frame-Rates"
+    "title": "Elgato Game Capture 4K60 Pro MK.2 supported resolutions and HDR capture matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360032739771-Elgato-Game-Capture-4K60-Pro-MK-2-What-are-the-differences-between-it-and-the-older-model"
+    "title": "Elgato 4K60 Pro MK.2 differences from the original model"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360032194032-Elgato-Game-Capture-4K60-Pro-MK-2-Which-HDR-Formats-Are-Supported"
+    "title": "Elgato 4K60 Pro MK.2 supported HDR formats (HDR10 only)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists unencrypted HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/360033795031-Elgato-Game-Capture-4K60-Pro-MK-2-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

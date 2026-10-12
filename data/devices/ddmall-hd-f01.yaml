@@ -1,0 +1,38 @@
+"id": "ddmall-hd-f01"
+"brand": "DDMALL"
+"model": "HD-F01"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/hdmi-fiber-optic-extender"
+"summary": "HDMI over fiber extender kit; 1920x1200p60 extension to 20 km over LC single-mode fiber with VGA support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+  "host_interface": "Standalone TX plus RX pair; single LC single-mode fiber optic cable"
+  "hdmi_input": "HDMI input to 1920x1200p60 and 1080p60 with zero compression and zero loss stated"
+  "capture_summary": "No capture; point-to-point fiber extension appliance to 1920x1200p60"
+  "capture_modes": []
+  "os_support": "Standalone operation; plug and play"
+  "audio": "3.5 mm line-in analog audio with embedding and de-embedding"
+  "dimensions": "110 x 94 x 30 mm"
+  "power": "DC 12 V, 2 A adapters; 5 W consumption stated"
+  "serial_extension": "RS-232 serial port on both units"
+  "extension_range": "To 20 km over LC single-mode fiber"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists the signal type as HDCP 1.4 compliant; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/hdmi-fiber-optic-extender"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/hdmi-fiber-optic-extender"
+    "title": "DDMALL HD-F01 fiber optic extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The generic connector line lists an HDMI type-A female connector while the TX input list specifies an HDMI type-A male; both statements are preserved here. Both units carry a VGA connector and a 3.5 mm ear-jack; the page states HDMI, DVI, VGA and line-in audio transmission over the single fiber."
+"research_status": "documented"
+"research_group": "encoded_oem"

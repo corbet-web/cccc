@@ -4,10 +4,12 @@
 "category": "usb_capture"
 "origin": "China"
 "manufacturer_url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
-"summary": "Market catalogue record;claim precision noted in fields."
+"summary": "Market catalogue record; claim precision noted in fields."
 "specs":
-  "host_interface": "USB3.0 USB-A/USB-C"
-  "hdmi_input": "HDMI4K60 4:2:0"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 USB-A/USB-C"
+  "hdmi_input": "HDMI 4K60 4:2:0"
   "passthrough": "4K60 4:2:0"
   "capture_summary": "1080p60"
   "capture_modes":
@@ -16,15 +18,18 @@
       "fps": 60
       "format": "unspecified"
       "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
       "source_url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265 not documented"
   "hdr_capture": "No"
-  "hdr_passthrough": "HDR unsupported perproduct"
-  "os_support": "Windows8.1/10/11;macOS;Linux;Android5+;iOS17+"
+  "hdr_passthrough": "HDR unsupported per product"
+  "os_support": "Windows 8.1/10/11; macOS; Linux; Android 5+; iOS 17+"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer says unsupported;disable consoleHDCP"
+  - "statement": "Manufacturer says unsupported; disable console HDCP"
     "scope": "capture"
     "source_url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
     "evidence_type": "manufacturer"
@@ -45,12 +50,13 @@
   - "url": "https://fr.ugreen.com/products/15390a-amz?variant=53174862020928"
     "title": "UGREEN 15390A / CM630"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://m.media-amazon.com/images/I/A1NOBdpUWtL.pdf"
     "title": "UGREEN CM630 original manual"
     "kind": "manual"
     "checked_at": "2026-10-10"
-    "notes": "Confirms4K60loop4:2:0;consoleHDCP must be disabled."
-"notes": []
+    "notes": "Confirms 4K60 loop 4:2:0; console HDCP must be disabled."
+"notes":
+  - "Re-verified 2026-10-11: vendor page still describes 4K60 passthrough with 1080p60 capture and no HDCP/HDR/3D support."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

@@ -1,0 +1,70 @@
+"id": "roland-vr-400uhd"
+"brand": "Roland"
+"model": "VR-400UHD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vr-400uhd/"
+"origin": "Japan"
+"summary": "4K HDMI streaming mixer with USB-C UVC output up to 2160p30 in SDR; pixel format not stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C for 4K streaming output (USB 3.2 Gen 2, 10 Gbps)"
+  "hdmi_input": "7 x HDMI 2.0 type A connectors, up to 4 usable at once: inputs 1-3 plus one of 4-1 to 4-4; HDCP 1.4 and 2.2 supported; up to 2160p60 with HDR on the switching path"
+  "capture_summary": "2160p30, 1080p60 and 720p60 UVC program output; SDR Rec.709"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "conditions": "4K streaming lists 3840x2160 at 25, 29.97 and 30 fps with SDR Rec.709 over UVC; pixel format not stated."
+      "source_url": "https://proav.roland.com/global/products/vr-400uhd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "conditions": "1080p sits in the up-to-60 fps streaming group with SDR Rec.709 over UVC; pixel format not stated."
+      "source_url": "https://proav.roland.com/global/products/vr-400uhd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "conditions": "720p sits in the up-to-60 fps streaming group with SDR Rec.709 over UVC; pixel format not stated."
+      "source_url": "https://proav.roland.com/global/products/vr-400uhd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "UVC streaming output; no hardware streaming engine or disk recording on this model"
+  "os_support": "Web remote control and LAN; USB output works with webcam-compatible streaming software"
+  "audio": "14-channel mixer per spec page; combo, TRS, RCA and embedded HDMI audio; USB stereo audio"
+"notes":
+  - "The HDMI switching path accepts HDR10 and HLG, but the USB streaming path is explicitly SDR, so the modes record hdr false."
+  - "The vendor streaming list also names 960x540 and 2560x1440; only the 2160p, 1080p and 720p rows are recorded as modes."
+  - "The spec page counts 14 audio channels while the VR-series comparison chart says 16; the record follows the spec page."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vr-400uhd/specifications/"
+    "title": "Roland VR-400UHD specifications (HDMI inputs, 4K streaming formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/vr-series_streaming_switcher_comparison/"
+    "title": "Roland VR-series comparison (VR-400UHD USB streaming column)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP 1.4 and 2.2 support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vr-400uhd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

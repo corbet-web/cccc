@@ -1,0 +1,42 @@
+"id": "blackmagic-atem-mini"
+"brand": "Blackmagic Design"
+"model": "ATEM Mini"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemmini"
+"summary": "Discontinued 4-input HDMI live switcher with USB webcam output up to 1080p60; no built-in streaming engine or disk recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C 2.0 for webcam out, software control and updates"
+  "hdmi_input": "4 x HDMI type A, 10-bit HD switchable, with re-sync and format converters on every input"
+  "capture_summary": "1080p program feed over USB webcam output at the switcher video standard"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "USB webcam output in full resolution 1080HD quality per the vendor overview; exact rate follows the switcher video standard and is not stated."
+      "source_url": "https://www.blackmagicdesign.com/products/atemmini"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No hardware streaming engine or direct disk recording on this model; streaming and recording happen on the connected computer"
+  "os_support": "ATEM Software Control on Mac and Windows; webcam output works with any webcam-compatible software"
+  "audio": "2 channel embedded HDMI audio per input plus 2 analog stereo inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2021id_/https://www.blackmagicdesign.com/products/atemmini/techspecs"
+    "title": "Archived ATEM Mini technical specifications (ATEM Mini section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemmini"
+    "title": "ATEM Mini current lineup (base model no longer listed)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; absent from the current vendor lineup and tech specs selector, so specifications come from a 2021 web archive capture."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

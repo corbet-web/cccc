@@ -1,0 +1,38 @@
+"id": "blackmagic-micro-converter-bidirectional-sdi-hdmi-12g"
+"brand": "Blackmagic Design"
+"model": "Micro Converter BiDirectional SDI/HDMI 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/microconverters"
+"summary": "Pocket-size bidirectional 12G converter handling SDI to HDMI and HDMI to SDI at once in different formats to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "conversion": "SDI to HDMI and HDMI to SDI simultaneously, each direction in an independent SD, HD or Ultra HD format up to 2160p60"
+  "max_format": "2160p60"
+  "lut": "33 point 3D LUT loadable via software utility for the SDI to HDMI path"
+  "camera_control": "Bidirectional conversion supports camera control protocol and tally for use with SDI switchers"
+  "host_interface": "USB-C for power, settings and updates; AC power supply bundle sold as wPSU variant"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "conversion"
+    "source_url": "https://www.blackmagicdesign.com/products/microconverters/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/microconverters/techspecs"
+    "title": "Micro Converter technical specifications (BiDirectional SDI/HDMI 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/microconverters"
+    "title": "Micro Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The wPSU bundle adds an AC power supply with international adapters; it is not a separate conversion product and is covered by this record."
+"research_status": "documented"
+"research_group": "professional_capture"

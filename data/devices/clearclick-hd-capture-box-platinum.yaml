@@ -1,0 +1,58 @@
+"id": "clearclick-hd-capture-box-platinum"
+"brand": "ClearClick"
+"model": "HD Capture Box Platinum"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/hd-capture-box-platinum-capture-video-from-hdmi-rca-av-vga-ypbpr-vhs-vcr-dvd-camcorders-hi8"
+"origin": "Brand origin not verified"
+"summary": "Standalone recorder for HDMI, AV, VGA and YPbPr sources with 1080p30 HD recording and PC streaming over OBS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone recording to USB 3.0 flash drive or external hard drive; PC recording and streaming stated"
+  "hdmi_input": "HDMI input up to 4K30 or 1080p60"
+  "passthrough": "HDMI Out port passes the signal to a TV while recording; passthrough resolution unstated"
+  "capture_summary": "1080p30 from HD sources; 720x480 from AV, RCA, VGA and YPbPr SD sources"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.clearclick.com/products/hd-capture-box-platinum-capture-video-from-hdmi-rca-av-vga-ypbpr-vhs-vcr-dvd-camcorders-hi8"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "AV, RCA, VGA or YPbPr SD source"
+      "source_url": "https://www.clearclick.com/products/hd-capture-box-platinum-capture-video-from-hdmi-rca-av-vga-ypbpr-vhs-vcr-dvd-camcorders-hi8"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 files; video codec unstated"
+  "audio": "Microphone input for overlaying extra audio"
+  "os_support": "PC streaming with OBS only; Mac and XSplit not supported"
+"notes":
+  - "Input maxima (4K30, 1080p60) are kept separate from the recording maxima."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor says the device does not record, live stream or pass through from HDMI sources with HDCP content protection enabled."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/hd-capture-box-platinum-capture-video-from-hdmi-rca-av-vga-ypbpr-vhs-vcr-dvd-camcorders-hi8"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/hd-capture-box-platinum-capture-video-from-hdmi-rca-av-vga-ypbpr-vhs-vcr-dvd-camcorders-hi8"
+    "title": "HD Capture Box Platinum"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

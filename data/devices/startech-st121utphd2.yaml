@@ -1,0 +1,39 @@
+"id": "startech-st121utphd2"
+"brand": "StarTech.com"
+"model": "ST121UTPHD2"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121utphd2"
+"summary": "HDBaseT HDMI-over-single-CAT5 kit to 100 m with 4K to 50 m, RS232 plus IR extension and mounting hardware."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link"
+  "hdmi_input": "HDMI input; 4K (3840x2160) to 50 m, 1920x1200/1080p to 100 m"
+  "passthrough": "Point-to-point extension; unidirectional RS232 plus IR extension for control"
+  "capture_summary": "No capture; HDBaseT HDMI extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; HDBaseT baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio extension stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes the kit as High Speed HDMI and HDCP compliant, with an HDCP status LED."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121utphd2_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121utphd2"
+    "title": "StarTech.com ST121UTPHD2 HDBaseT HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121utphd2_datasheet.pdf"
+    "title": "StarTech.com ST121UTPHD2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDCP statement covers interface compliance plus a status LED, so its scope is passthrough."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

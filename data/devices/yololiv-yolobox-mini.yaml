@@ -1,0 +1,49 @@
+"id": "yololiv-yolobox-mini"
+"brand": "YoloLiv"
+"model": "YoloBox Mini"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.yololiv.com/yolobox-mini-spec"
+"summary": "Compact single-HDMI all-in-one streaming box with 1080p60 H.264 streaming, MP4 recording and USB webcam output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Wi-Fi, Ethernet and 4G; HDMI output to monitor or computer"
+  "hdmi_input": "1 HDMI input; accepted input formats 1080i/720p/1080p"
+  "capture_summary": "Live broadcast 480p/720p/1080p at up to 60 fps; H.264 stream with MP4 recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Frame rate up to 60 fps per spec page; HDMI and USB sources cannot be used at the same time"
+      "source_url": "https://www.yololiv.com/yolobox-mini-spec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 video; AAC audio; MP4 record files"
+  "encoded_host_output": "RTMP/RTMPS streaming; recognized as a webcam over USB per vendor overview"
+  "standalone_recording": "SD card recording in MP4; card up to 1 TB, FAT32/exFAT/NTFS"
+  "usb_input": "USB webcam input mutually exclusive with HDMI input; some webcams capture video only"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Mic and line inputs plus 3.5 mm headphone output; 32/44.1/48/16 kHz 16-bit input, AAC encoded"
+  "dimensions": "155 x 92.6 x 20 mm; 320 g"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.yololiv.com/yolobox-mini-spec"
+    "title": "YoloBox Mini tech specs (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.yololiv.com/yoloboxPro"
+    "title": "YoloBox Pro overview covering Mini webcam output (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Only one of HDMI and USB can be used at a time, so the single recorded mode uses the HDMI input with this limit in conditions."
+"research_status": "documented"
+"research_group": "professional_capture"

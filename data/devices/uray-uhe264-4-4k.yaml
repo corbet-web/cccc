@@ -1,0 +1,56 @@
+"id": "uray-uhe264-4-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-4-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-115.html"
+"summary": "Discontinued 4-channel HDMI H.264 to IP encoder with 4K30 on ports 1-2 and 1080p60 on ports 3-4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 x HDMI with HDCP support"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4K30 on ports 1-2 and 1080p60 on ports 3-4, H.264/MJPEG over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Ports 1 and 2"
+      "source_url": "https://web.archive.org/web/20221006094426/https://www.szuray.com/h-pd-115.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Ports 3 and 4"
+      "source_url": "https://web.archive.org/web/20221006094426/https://www.szuray.com/h-pd-115.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, MJPEG"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support for the HDMI inputs; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20221006094426/https://www.szuray.com/h-pd-115.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221006094426/https://www.szuray.com/h-pd-115.html"
+    "title": "URayTech UHE264-4-4K product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

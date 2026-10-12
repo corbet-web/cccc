@@ -1,0 +1,54 @@
+"id": "velocap-hdr-game-streamer-duo"
+"brand": "Velocap"
+"model": "HDR Game Streamer Duo 2x HDMI (U3 Pro)"
+"category": "usb_capture"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Dual-HDMI UVC streamer and seamless 2x1 switcher capturing the multiview output at 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C data to Windows 10, Mac or Linux Ubuntu; UVC/UAC, driverless"
+  "hdmi_input": "2x HDMI: input 1 up to 4K60 (1440p144 and 1080p144 max), input 2 up to 4K30 (1080p120 max)"
+  "passthrough": "HDMI preview output up to 1080p60, multiview and PiP switching without resync"
+  "capture_summary": "1080p60 capture of the selected or composited preview; MJPEG, YUY2 and YUV transfer formats listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Captures the switched or multiview preview output, not each input independently"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/podwojny-grabber-hdmi-velocap-hdr-game-streamer-duo-2x-hdmi-4k/"
+      "evidence_type": "seller"
+  "onboard_encoding": "No local recording; host transfer formats MJPEG, YUY2 and YUV listed without per-mode mapping"
+  "encoded_host_output": "MJPEG, YUY2 and YUV listed; 1080p60 is the only stated capture combination"
+  "os_support": "Windows 10, MacOS 10.13.4, Linux Ubuntu 14.04; OBS, XSplit, Wirecast and conferencing apps named"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI audio with mic/line-in mixing and line-out de-embed; PCM 48 kHz"
+  "uvc_uac": "UVC / UAC"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP 2.2 support; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/podwojny-grabber-hdmi-velocap-hdr-game-streamer-duo-2x-hdmi-4k/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/podwojny-grabber-hdmi-velocap-hdr-game-streamer-duo-2x-hdmi-4k/"
+    "title": "C4i Velocap Dual HDMI Grabber 4K HDR Game Streamer Duo"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller brand field lists HDR and Velocap; unit code U3-PRO."
+"notes":
+  - "4K inputs are downscaled: the loop preview and the host capture top out at 1080p60."
+  - "Lower capture rasters (800x600 through 1680x1050) are listed without frame rates, so only 1080p60 is recorded as a mode."
+"research_status": "documented"
+"research_group": "encoded_oem"

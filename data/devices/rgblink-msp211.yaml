@@ -1,0 +1,28 @@
+"id": "rgblink-msp211"
+"brand": "RGBlink"
+"model": "MSP 211 600-0211-01-0"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=120"
+"summary": "Discontinued HDMI to DVI converter; detailed specs not recovered."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; configurable from XPOSE per the archived page"
+  "hdmi_input": "HDMI input to DVI output per the vendor same-series listing"
+  "passthrough": "DVI output; timings not recovered"
+  "capture_summary": "Protocol conversion only; no capture, recording or streaming stated"
+  "capture_modes": []
+  "onboard_encoding": "No encoding stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=120"
+    "title": "Archived RGBlink MSP 211 product page (converter series listing)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; the archived Specification V1.0 PDF is image-only with no recoverable text, so function and identity rest on the vendor series listing and this record stays an unverified lead."
+"research_status": "unverified_lead"
+"research_group": "professional_capture"

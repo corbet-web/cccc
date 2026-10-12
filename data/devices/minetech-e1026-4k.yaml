@@ -53,6 +53,8 @@
   "edid_controls": "unknown"
   "latency": "unknown"
   "dimensions": "150x110x45mm"
+  "input_interfaces":
+    - "hdmi"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":

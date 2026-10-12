@@ -1,0 +1,79 @@
+"id": "asus-tuf-capture-box-fhd120"
+"brand": "ASUS"
+"model": "TUF Gaming Capture Box FHD120"
+"category": "usb_capture"
+"manufacturer_url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120"
+"origin": "Brand origin not verified"
+"summary": "1080p-focused USB capture box with 1080p120 capture, 4K60 passthrough and an onboard scaler."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1x1 Type-C UVC output"
+  "hdmi_input": "HDMI 2.0 input; 4K60, 2K60, 1080p120 and lower input timing"
+  "passthrough": "4K up to 60 Hz, 2K up to 60 Hz, Full HD up to 120 Hz"
+  "capture_summary": "Uncompressed 1080p up to 120 fps and 720p up to 60 fps on USB 3.2 Gen 1; 720p30/25 on USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Interlaced 1080i input; frame rate unstated"
+      "source_url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120/techspec"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120/techspec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output; onboard downscaling and upscaling to 1080p; no H.264/H.265 output documented"
+  "audio": "Two 3.5 mm jacks for headset and controller party-chat audio"
+  "dimensions": "11.5 x 9 x 2.1 cm; 140 g"
+  "uvc_uac": "UVC stated; OBS Studio certified"
+"notes":
+  - "The spec table also lists 1080p30, 720p30, 576p50 and 480p60 rows on USB 3.2 Gen 1, not recorded as separate modes here."
+  - "4K and 2K timings are input and passthrough only, not capture."
+  - "The status lighting includes an HDCP-detected indicator."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes say the product does not support viewing, recording or streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120/techspec"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120"
+    "title": "TUF Gaming Capture Box-FHD120"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.asus.com/accessories/streaming-kits/video-capture-streaming/tuf-gaming-capture-box-fhd120/techspec"
+    "title": "TUF Gaming Capture Box-FHD120 - Tech Specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

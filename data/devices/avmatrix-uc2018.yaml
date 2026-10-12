@@ -1,0 +1,55 @@
+"id": "avmatrix-uc2018"
+"brand": "AVMATRIX"
+"model": "UC2018"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sdi-hdmi-usb-capture-uc2018/"
+"summary": "HDMI/SDI to USB 3.1 Gen1 capture with 1080p60 YUY2 stated maximum and UVC/UAC operation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB 3.1 Gen1 Type-C output; UVC, driver free"
+  "hdmi_input": "HDMI input with automatic detection up to 1080p60; single input at a time"
+  "sdi_input": "SDI input with automatic detection up to 1080p60; single input at a time"
+  "capture_summary": "1080p60 YUY2 stated maximum on HDMI or SDI input; lower timings not enumerated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Stated maximum; HDMI or SDI input; lower timings not enumerated"
+      "source_url": "https://www.avmatrix.com/products/sdi-hdmi-usb-capture-uc2018/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Stated maximum; HDMI or SDI input; lower timings not enumerated"
+      "source_url": "https://www.avmatrix.com/products/sdi-hdmi-usb-capture-uc2018/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2 stated; H.264/H.265 not documented"
+  "encoded_host_output": "YUY2; H.264/H.265 not documented"
+  "os_support": "Windows, Linux, macOS"
+  "audio": "HDMI/SDI embedded audio or line in; UAC"
+  "uvc_uac": "UVC/UAC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sdi-hdmi-usb-capture-uc2018/"
+    "title": "UC2018 SDI/HDMI to USB3.1 Gen1 capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Parameter tab is a spec-table image and was not transcribed; only page text bullets are recorded here."
+"research_status": "partial"
+"research_group": "professional_capture"

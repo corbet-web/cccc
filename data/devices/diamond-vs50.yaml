@@ -1,0 +1,38 @@
+"id": "diamond-vs50"
+"brand": "Diamond"
+"model": "VS50 V-Stream Wireless HDMI Dongle Kit (VS50SE)"
+"category": "extender"
+"origin": "US brand"
+"summary": "USB-powered wireless HDMI sender and receiver dongles for point-to-point 1080p extension up to 30 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "No PC required; plug-and-play dongles powered over USB"
+  "hdmi_input": "HDMI input on transmitter; HDMI output on receiver"
+  "passthrough": "No loop output documented"
+  "capture_summary": "Extender only; no capture modes"
+  "capture_modes": []
+  "onboard_encoding": null
+  "os_support": "No PC required"
+  "audio": "Wireless HDMI audio transmission"
+  "wireless": "5 GHz point-to-point only; one transmitter cannot serve two receivers"
+  "max_resolution": "1080p full HD; HDMI 1.3"
+  "dimensions": "1.5 x 3.2 x 0.6 in per dongle"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 1.3 (HDCP 1.2)."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20250115181404/https://www.diamondmm.com/product/diamond-wireless-vs50-hdmi-hd-video-receiver-and-sender-dongle-copy/"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250115181404/https://www.diamondmm.com/product/diamond-wireless-vs50-hdmi-hd-video-receiver-and-sender-dongle-copy/"
+    "title": "Archived Diamond VS50 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states USB-powered 1080p wireless HDMI dongles, HDMI 1.3 with HDCP 1.2, 5 GHz operation and 30 ft point-to-point range."
+"notes":
+  - "Sold as the VS50SE bundle; the page SKU is VS50."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

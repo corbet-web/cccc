@@ -1,0 +1,61 @@
+"id": "orivision-eh1308"
+"brand": "Orivision"
+"model": "ZY-EH1308"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/eh1308-h264-8-channels-4k30-h264-hdmi-video-encoder-1u"
+"origin": "China, Nantong"
+"summary": "8-channel 1U H.265/H.264 HDMI encoder; 4 channels of 4K30 plus 4 channels of 1080p60 with 32 simultaneous streams."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1U appliance; 2x RJ45 with web UI"
+  "hdmi_input": "8x HDMI 1.4 inputs; up to 4 channels of 4K30 and 4 channels of 1080p60 simultaneously"
+  "passthrough": "No loop-out documented"
+  "capture_summary": "H.265/H.264/MJPEG to 4K30 on four channels and 1080p60 on four channels; 4 streams per channel"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Up to 4 channels at 4K30 simultaneously; up to 12 Mbps per channel"
+      "source_url": "https://www.orivisiontech.com/products/eh1308-h264-8-channels-4k30-h264-hdmi-video-encoder-1u"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Up to 4 channels at 1080p60 simultaneously; up to 12 Mbps per channel"
+      "source_url": "https://www.orivisiontech.com/products/eh1308-h264-8-channels-4k30-h264-hdmi-video-encoder-1u"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265/MJPEG; 16 kbps to 12 Mbps"
+  "encoded_host_output": "Up to 32 simultaneous streams (4 per channel)"
+  "streaming_protocols": "SRT, HTTP, RTSP, RTMP/RTMPS, HLS, FLV; multicast UDP/RTP"
+  "audio": "HDMI embedded plus 8x external audio inputs; MP3/MP2/AAC/G711/AC3/EAAC variants; audio-only encoding supported"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "485 x 215 x 45 mm; 1.75 kg; 220 V AC under 40 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 support on this HDMI encoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/eh1308-h264-8-channels-4k30-h264-hdmi-video-encoder-1u"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/eh1308-h264-8-channels-4k30-h264-hdmi-video-encoder-1u"
+    "title": "H.265&H.264 8 Channels HDMI Video Encoder 1U (ZY-EH1308)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4x 4K30 plus 4x 1080p60 encoding, 32 streams, SRT/RTMP, HDCP 1.4."
+"notes":
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

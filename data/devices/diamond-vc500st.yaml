@@ -1,0 +1,57 @@
+"id": "diamond-vc500st"
+"brand": "Diamond"
+"model": "VC500ST One-Touch Standalone Digital Converter"
+"category": "standalone_recorder"
+"origin": "US brand"
+"summary": "Standalone analog-to-MP4 recorder with built-in LCD and HDMI playback output; records 720x480p60 or 720x576p50 in H.264."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "No PC required; records to SD card, USB flash drive or HDD"
+  "hdmi_input": null
+  "passthrough": "HDMI output at 1280x720p60 for large-screen playback, not a capture loopthrough"
+  "capture_summary": "Hardware-encoded 480p MPEG-4 (PAL 576i); recording at 720x480p60 or 720x576p50 to MP4 H.264"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "NTSC recording figure; 4 GB maximum file size"
+      "source_url": "https://web.archive.org/web/20241126180620/https://www.diamondmm.com/product/diamond-vc500st-one-touch-standalone-digital-converter/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PAL recording figure; 4 GB maximum file size"
+      "source_url": "https://web.archive.org/web/20241126180620/https://www.diamondmm.com/product/diamond-vc500st-one-touch-standalone-digital-converter/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "480p MPEG-4 hardware encoder (PAL 576i)"
+  "standalone_recording": "SD card and USB flash drive per spec table (128 GB each); self-powered HDD; FAT32/NTFS/exFAT"
+  "os_support": "Standalone; PC optional for editing with included PowerDirector download"
+  "audio": "Analog audio input; built-in speaker"
+  "analog_input": "Composite CVBS and S-Video in; NTSC 720x480i60 and PAL 720x576i50"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20241126180620/https://www.diamondmm.com/product/diamond-vc500st-one-touch-standalone-digital-converter/"
+    "title": "Archived Diamond VC500ST product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states standalone MP4 H.264 recording figures, CVBS/S-Video inputs, 720p HDMI playback output and storage support."
+"notes":
+  - "Scheduled recording and auto-stop limits (60/90/120/150 min) plus pause recording are documented on the vendor page."
+  - "The marketing features text claims USB flash and SD support up to 512 GB while the spec table states 128 GB each; both figures are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

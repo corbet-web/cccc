@@ -1,0 +1,108 @@
+"id": "aja-ki-pro"
+"brand": "AJA Video Systems"
+"model": "Ki Pro"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/ki-pro"
+"origin": "United States"
+"summary": "Discontinued original Ki Pro field recorder with SDI, HDMI and component inputs recording ProRes to 1080p29.97."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Standalone recorder; Ethernet for web UI control"
+  "hdmi_input": "1x HDMI v1.1 input"
+  "sdi_input": "1x SD/HD-SDI input (SMPTE-259/292/296, 10-bit, single link 4:2:2)"
+  "analog_input": "SD/HD component input (3x BNC)"
+  "passthrough": "SDI, HDMI and composite outputs active during record; loop semantics not established as capture"
+  "capture_summary": "ProRes 422-family recording; 1080p to 29.97, 720p to 60; 1080i is interlaced, not 1080p60"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 29.97
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 1080p tier per archived vendor shorthand to 29.97, pixel dimensions not stated"
+      "source_url": "https://web.archive.org/web/20161121042422/https://www.aja.com/products/ki-pro"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 29.97
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v1.1 input; 1080p tier per archived vendor shorthand to 29.97, pixel dimensions not stated"
+      "source_url": "https://web.archive.org/web/20161121042422/https://www.aja.com/products/ki-pro"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input (25, 29.97, 30 per archived specs)"
+      "source_url": "https://web.archive.org/web/20161121042422/https://www.aja.com/products/ki-pro"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v1.1 input; interlaced 1080i input (25, 29.97, 30 per archived specs)"
+      "source_url": "https://web.archive.org/web/20161121042422/https://www.aja.com/products/ki-pro"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p tier per archived vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://web.archive.org/web/20161121042422/https://www.aja.com/products/ki-pro"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v1.1 input; 720p tier per archived vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://web.archive.org/web/20161121042422/https://www.aja.com/products/ki-pro"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes 422, HQ, LT and Proxy; no H.264/H.265 stated"
+  "encoded_host_output": "File recording to KiStor modules and ExpressCard media; no host streaming output"
+  "standalone_recording": "KiStor module slot plus ExpressCard slots"
+  "audio": "SDI and HDMI embedded audio plus analog audio inputs"
+  "os_support": "Front panel plus web UI for control; no host capture driver"
+"notes":
+  - "Live product URL now redirects to the Digital Recorders family page; formats above come from the 2016 archived vendor specs."
+  - "Predates HDR; no HDR statement exists for this model."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ki-pro"
+    "title": "Ki Pro product URL (redirects to Digital Recorders family; discontinued)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20161121042422/https://www.aja.com/products/ki-pro"
+    "title": "Archived Ki Pro tech specs (formats, inputs, codecs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

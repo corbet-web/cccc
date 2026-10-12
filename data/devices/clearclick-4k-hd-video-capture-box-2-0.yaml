@@ -1,0 +1,44 @@
+"id": "clearclick-4k-hd-video-capture-box-2-0"
+"brand": "ClearClick"
+"model": "4K HD Video Capture Box 2.0 (Second Generation)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/4k-hd-video-capture-box-2-0-second-generation-record-audio-and-4k-video-from-4k-hdmi-sources-saves-onto-usb-flash-drive-or-microsd-card"
+"origin": "Brand origin not verified"
+"summary": "Standalone HDMI recorder that saves 4K video to USB or microSD without a computer and can also record or stream to PC or Mac over USB-C."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recording to USB flash drive or microSD card; included USB-C cable for PC or Mac recording and streaming"
+  "hdmi_input": "HDMI sources up to 4K60"
+  "passthrough": "No passthrough stated; the device plays back recordings to a TV"
+  "capture_summary": "4K video recording stated without a numeric frame-rate table"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/4k-hd-video-capture-box-2-0-second-generation-record-audio-and-4k-video-from-4k-hdmi-sources-saves-onto-usb-flash-drive-or-microsd-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "File container and codec unstated on the page; audio-only MP3 recording stated"
+  "audio": "3.5 mm microphone and line input for audio overlay"
+"notes":
+  - "The page states 4K input and 4K recording but gives no recording frame rate, so fps is left null."
+  - "No HDCP sentence beyond the protected-source note; see the HDCP claim."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes that protected or copyrighted HDMI sources are not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/4k-hd-video-capture-box-2-0-second-generation-record-audio-and-4k-video-from-4k-hdmi-sources-saves-onto-usb-flash-drive-or-microsd-card"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/4k-hd-video-capture-box-2-0-second-generation-record-audio-and-4k-video-from-4k-hdmi-sources-saves-onto-usb-flash-drive-or-microsd-card"
+    "title": "4K HD Video Capture Box 2.0 (Second Generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

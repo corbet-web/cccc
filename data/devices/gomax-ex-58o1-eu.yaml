@@ -1,0 +1,35 @@
+"id": "gomax-ex-58o1-eu"
+"brand": "GoMax"
+"model": "EX-58O1-EU"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1084"
+"origin": "Taiwan"
+"summary": "O1stream residential HDMI 2.1 over IP system with 4K120 codec and LAN pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone O1stream residential pair for point-to-point and IP transmission"
+  "hdmi_input": "HDMI 2.1 input with simultaneous DisplayPort input; home-theater and multi-room distribution use described"
+  "extension": "4K120 4:4:4 to 100 m over Cat5e via managed Gigabit switch"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Proprietary 4K120 video codec with multi-decode and seamless receiver switching"
+  "control": "Bidirectional IR, RS-232, USB 3.1 per title versus USB 3.0 host per comparison table, eARC/ARC and LAN pass-through; seamless switching with PiP/PbP/PoP"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.1 and HDCP 2.3 support with HDCP and CEC bypass."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1084"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1084"
+    "title": "GoMax EX-58O1-EU O1stream residential system product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Residential O1stream line; seamless switching refers to the receiver output, not capture."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

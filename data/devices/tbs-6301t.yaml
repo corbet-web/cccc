@@ -1,0 +1,47 @@
+"id": "tbs-6301t"
+"brand": "TBS"
+"model": "6301T"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6301t-h.265-or-h.264-4k-60hz-hdmi-encoding-card.html"
+"summary": "PCIe hardware-encoding card with one HDMI 2.0 input; H.265/H.264 encode of up to 4K60 input as a TS over PCIe."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x1; H.264/H.265 transport stream output, works like a DVB tuner card"
+  "hdmi_input": "1x HDMI 2.0 input with HDMI loop out; timings to 3840x2160p60"
+  "passthrough": "HDMI loop-out port; loop rate not stated"
+  "capture_summary": "Single-channel H.265/H.264 hardware encode of up to 3840x2160 input, 8-bit 4:2:0; encode fps not paired"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "MPEG-TS"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Page states max 3840x2160p60 input with H.265/H.264 encoding but never pairs an encode size with an encode frame rate"
+      "source_url": "https://www.tbsdtv.com/products/tbs6301t-h.265-or-h.264-4k-60hz-hdmi-encoding-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 1 to 70 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264/H.265 transport stream over PCIe for DVB software such as Tvheadend, DVBlast and Astra"
+  "os_support": "Windows XP through 10; Linux CentOS and Ubuntu with kernel 4.4.0 and above"
+  "audio": "HDMI embedded audio at fixed 192 Kbps"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Input interface row states HDCP 2.2 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs6301t-h.265-or-h.264-4k-60hz-hdmi-encoding-card.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6301t-h.265-or-h.264-4k-60hz-hdmi-encoding-card.html"
+    "title": "TBS6301T H.265/H.264 4K 60Hz HDMI encoding card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR is not mentioned, so hdr stays null."
+  - "Page gives a max 3840x2160p60 input, H.265/H.264 encoding and a separate 20/24/25/30/50/60 fps list with no explicit 4K60 encode pairing, so fps stays null; the sibling 6302T page pairs output sizes with rates explicitly."
+"research_status": "documented"
+"research_group": "encoded_oem"

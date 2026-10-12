@@ -1,0 +1,29 @@
+"id": "gomax-ex-57o1-c"
+"brand": "GoMax"
+"model": "EX-57O1-C"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1083"
+"origin": "Taiwan"
+"summary": "O1stream Commercial HDMI 2.1 over IP transceiver with 4K120 codec, 4K144 and eARC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone O1stream Commercial transceiver pair over Ethernet; USB 3.1 per title versus USB 3.0 over IP and USB 3.0 host for UVC webcam per comparison table"
+  "hdmi_input": "HDMI 2.1 input; 4K144, eARC and CEC support stated"
+  "extension": "Point-to-point and IP-based AV transmission; distance not stated on the page"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Proprietary 4K120 video codec encoder/decoder stated"
+  "control": "Bidirectional IR, RS-232, audio extension, USB 3.1, KVM and video wall"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1083"
+    "title": "GoMax EX-57O1-C O1stream Commercial transceiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor positions this as the commercial O1stream line above current HDMI 2.0 products."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

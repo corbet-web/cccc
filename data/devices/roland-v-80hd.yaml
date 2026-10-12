@@ -1,0 +1,93 @@
+"id": "roland-v-80hd"
+"brand": "Roland"
+"model": "V-80HD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/v-80hd/"
+"origin": "Japan"
+"summary": "8-input SDI/HDMI direct-streaming switcher with USB-C output, LAN RTMP/SRT streaming and H.264 MP4 recording to SD."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C for streaming output, remote control and Graphics Presenter; USB-A host for flash drive"
+  "hdmi_input": "4 x HDMI type A including two 4K-capable inputs; HDCP supported; multi-format"
+  "sdi_input": "4 x SDI BNC per SMPTE 424M, 292M"
+  "capture_summary": "1080p60 USB program output in YUY2 or Motion JPEG; 1080p60 H.264 direct stream and MP4 recording over LAN/SD"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p uncompressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-80hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p compressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-80hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 720/60p uncompressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-80hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 720/60p compressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-80hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Direct stream/record path lists 1080/60p at the system format with H.264 up to 20 Mbps; RTMP/RTMPS/SRT over LAN and MP4 recording to SDHC/SDXC or USB flash drive."
+      "source_url": "https://proav.roland.com/global/products/v-80hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware RTMP/RTMPS/SRT direct streaming and H.264 MP4 recording; uncompressed or Motion JPEG USB output"
+  "streaming": "Direct Stream LAN port for RTMP, RTMPS and SRT caller/listener; AAC stereo audio"
+  "standalone_recording": "MP4 with H.264 video and AAC audio to SDHC/SDXC card or USB flash drive; SDXC required for video recording"
+  "os_support": "Remote control from PC and iPad; USB output works with webcam-compatible streaming software"
+  "audio": "28-channel mixer; combo, RCA, embedded HDMI/SDI and Bluetooth audio; USB stereo audio"
+"notes":
+  - "The vendor USB list also names 640x480 and lower frame-rate variants; only the 1080p60 and 720p60 rows are recorded as USB modes."
+  - "Stream/record and video player/SRT-in functions cannot run together above 1080/30p or above a combined 20 Mbps per the vendor notes."
+"sources":
+  - "url": "https://proav.roland.com/global/products/v-80hd/specifications/"
+    "title": "Roland V-80HD specifications (inputs, USB stream, direct stream and recording formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/v-series_video_switcher_comparison/"
+    "title": "Roland V-series switcher comparison (USB, LAN streaming and SD recording columns)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs, outputs and through outputs list HDCP support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/v-80hd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

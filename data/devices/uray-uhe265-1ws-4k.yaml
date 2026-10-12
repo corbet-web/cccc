@@ -1,0 +1,45 @@
+"id": "uray-uhe265-1ws-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-1WS-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-298.html"
+"summary": "Wireless 4K HDMI to IP streaming encoder, 4K30 and up to 120fps below 4K."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Ethernet or Wi-Fi"
+  "hdmi_input": "1 x HDMI, HDCP 1.4 supported"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4K30 H.265/H.264/MJPEG over IP; up to 120fps below 4K"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.szuray.com/h-pd-298.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264, MJPEG; 4 simultaneous streams"
+  "encoded_host_output": "H.264/H.265 IP streams over Ethernet or Wi-Fi"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Page also states up to 120fps at 2K or lower without naming a resolution, so no sub-4K mode is recorded."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP 1.4 input support; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.szuray.com/h-pd-298.html"
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-298.html"
+    "title": "URayTech UHE265-1WS-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

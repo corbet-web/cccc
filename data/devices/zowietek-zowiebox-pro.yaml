@@ -4,12 +4,14 @@
 "category": "ip_encoder"
 "origin": "Shanghai, China"
 "manufacturer_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
-"summary": "60fps at 4K onboard H26x; distinguish IP from USB"
+"summary": "4K60 H.264/H.265 IP encoder/decoder with NDI HX3, Wi-Fi 6 and HDMI loop."
 "specs":
-  "host_interface": "Gigabit Ethernet/Wi Fi6; USB UVCin/out advertised"
-  "hdmi_input": "HDMI 2.0up to4K60"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet and Wi-Fi 6; USB UVC input/output advertised"
+  "hdmi_input": "HDMI 2.0 up to 4K60"
   "passthrough": "4K60 HDMI loop"
-  "capture_summary": "4K60 H.264/H.265 over IP"
+  "capture_summary": "4K60, 1080p60 and 720p60 H.264/H.265 over IP"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -18,12 +20,35 @@
       "codec": "H.264/H.265"
       "bit_depth": null
       "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
       "os": null
       "source_url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264 max 200 Mbps/H.265 max 120 Mbps"
   "encoded_host_output": "H.264/H.265 over IP. USB UVC webcam output exists, but its supported codecs are not specified."
-  "standalone_recording": "TF/USB/NASfiles"
+  "standalone_recording": "TF/USB/NAS files"
   "hdr_capture": "unknown"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
@@ -32,7 +57,7 @@
   "uvc_uac": "USB UVC device mode explicitly works as a webcam; host mode supports storage and UVC cameras."
   "edid_controls": "unknown"
   "latency": "unknown"
-  "dimensions": "123x68x29.6mm"
+  "dimensions": "123 x 68 x 29.6 mm; 196 g"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -53,8 +78,8 @@
   - "url": "https://zowietek.com/product/4k60-ndi-video-streaming-encoder-decoder/"
     "title": "Zowietek Zowie Box Pro 30721-110"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Re-verified 2026-10-11: spec lists 4K60/1080p60/720p60 input and output, 4K60 loop, H.264 200 Mbps / H.265 120 Mbps."
   - "url": "https://zowietek.com/store/product/zowiebox-pro-4k60-ai-video-encoder-decoder-ndi6-wifi6/"
     "title": "Zowietekofficial Zowie Box Pro 30721-110"
     "kind": "seller"
@@ -72,5 +97,6 @@
     "notes": "Direct HTTP read of article body; web fetch intermittently timed out."
 "notes":
   - "The $399 offer is SKU 30721-110 with NDI; 30721-100 without NDI also exists with no checked price. HDR and HDCP policy remain unknown. UVC output is real, but H.264/H.265 over UVC is not established."
+  - "Re-verified 2026-10-11 against the vendor spec tab; added the explicit 1080p60 and 720p60 encode modes next to the existing 4K60 mode."
 "research_status": "documented"
 "research_group": "encoded_oem"

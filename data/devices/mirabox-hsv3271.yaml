@@ -1,0 +1,48 @@
+"id": "mirabox-hsv3271"
+"brand": "Mirabox"
+"model": "HSV3271"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Dual-HDMI-input USB 3.1 box with one 4K60 loop-out; manual setup example shows 1080p30 YUY2."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 over Type-C; bus powered, no external supply"
+  "hdmi_input": "Two HDMI inputs; listed formats from 480i to 1080p60 plus 4K60 frame rates"
+  "passthrough": "One HDMI loop-out stated to reach 4K/60Hz"
+  "capture_summary": "1080p30 YUY2 shown in manual OBS setup example; maximum capture rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Manual OBS walkthrough uses 1920x1080 at 30 fps in YUY2 as the example; maximum capture rate not stated"
+      "source_url": "https://www.manualslib.com/manual/2609392/Mirabox-Hsv3271.html"
+      "evidence_type": "manual"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows, Linux and Mac OS X claimed"
+  "audio": "48 kHz audio claimed; 3.5 mm headphone output and microphone input"
+  "dimensions": "130 x 55 x 15 mm; 3.5 W working power"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states compatibility with HDCP 2.2 without describing protected-content capture behavior."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manual"
+    "source_url": "https://www.manualslib.com/manual/2609392/Mirabox-Hsv3271.html"
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/2609392/Mirabox-Hsv3271.html"
+    "title": "Mirabox HSV3271 4K user manual (24 pages)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Manual describes a two-in-one box with two HDMI inputs and one loop-out; both inputs share the same limits, so the mode uses a single hdmi input."
+  - "One manual section is headed HSV3217 4K; the HSV3217-4K vendor box differs in size, connectors and claimed specs, so it is kept as a separate record and HSV3217 here is related-model scope only."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

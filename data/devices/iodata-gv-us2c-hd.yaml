@@ -1,0 +1,87 @@
+"id": "iodata-gv-us2c-hd"
+"brand": "I-O DATA"
+"model": "GV-US2C/HD"
+"category": "usb_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-us2chd"
+"origin": "Japan"
+"summary": "Discontinued hardware-encode USB 2.0 HDMI capture unit with 1080p60 recording, standalone SD recording and 4K60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 Type-C to PC; standalone recording to SD card without a PC"
+  "hdmi_input": "HDMI x1; inputs up to 3840x2160, recording up to 1920x1080p60"
+  "passthrough": "HDMI x1 with 4K60 passthrough"
+  "capture_summary": "1080p60 / 1080p30 / 720p60 / 480p60 H.264, on PC or standalone to SD card"
+  "onboard_encoding": "Hardware encoding"
+  "os_support": "Windows 11/10/8.1 (64-bit), macOS 10.15 to 13 and 26, Chrome OS for browser-based meeting apps; bundled recording software Windows-only"
+  "dimensions": "129 x 27 x 74 mm; 130 g"
+  "audio": "AAC 48 kHz recording; headset and party-chat terminals"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "PC recording as MP4 or standalone recording to SD card as MOV"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-us2chd/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "PC recording as MP4 or standalone recording to SD card as MOV"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-us2chd/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "PC recording as MP4 or standalone recording to SD card as MOV"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-us2chd/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "PC recording as MP4 or standalone recording to SD card as MOV"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-us2chd/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The recording table pairs three image sizes with four frame-rate entries; the 1080p size is read as offering both 60fps and 30fps, matching the same table layout used for GV-HDREC."
+  - "4K input is a passthrough-only path; 4K display, recording and streaming on the PC side are explicitly unsupported."
+  - "No HDR statement was found, so HDR is left unknown on all modes."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP-protected video such as DVDs and digital broadcasts cannot be recorded or displayed."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-us2chd/spec.htm"
+  - "statement": "Input and output terminals support HDCP passthrough only."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-us2chd/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-us2chd/spec.htm"
+    "title": "GV-US2C/HD specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

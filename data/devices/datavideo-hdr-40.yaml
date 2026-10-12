@@ -1,0 +1,65 @@
+"id": "datavideo-hdr-40"
+"brand": "Datavideo"
+"model": "HDR-40"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.datavideo.com/product/HDR-40"
+"summary": "Desktop SDI/HD-SDI hard-drive recorder and player; MPEG-2 M2T files to removable enclosure."
+"specs":
+  "host_interface": "Standalone appliance; file transfer via Firewire 400 in HDD mode or USB 2.0 from the removable enclosure"
+  "sdi_input": "1x HD/SD-SDI with embedded audio plus XLR balanced analog audio in"
+  "passthrough": "HD/SD-SDI active loopthrough for record monitoring; HDMI output for playback"
+  "capture_summary": "1080i, 720p and SD MPEG-2 recording at selectable bitrates"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "1080i50/59.94 interlaced SDI input; HD bitrates 20 to 60 Mbps selectable"
+      "source_url": "https://resource.holdan.co.uk/Datavideo/manuals/Datavideo_HDR-40_HDR-50.pdf"
+      "evidence_type": "manual"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "720p50/59.94 SDI input; HD bitrates 20 to 60 Mbps selectable"
+      "source_url": "https://resource.holdan.co.uk/Datavideo/manuals/Datavideo_HDR-40_HDR-50.pdf"
+      "evidence_type": "manual"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "480i59.94 or 576i50 SD SDI input; SD bitrates 5, 10 or 15 Mbps selectable"
+      "source_url": "https://resource.holdan.co.uk/Datavideo/manuals/Datavideo_HDR-40_HDR-50.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "MPEG-2 video with MPEG-1 Layer 2 audio at 384 Kbps; M2T container"
+  "standalone_recording": "M2T files to removable 2.5 inch hard-drive enclosure"
+  "os_support": "Standalone operation; RS-422, RS-232 and GPI control"
+  "audio": "SDI embedded or XLR balanced analog in; headphone monitoring on front panel"
+  "dimensions": "211 x 285 x 87 mm; 3 kg; desktop chassis"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://resource.holdan.co.uk/Datavideo/manuals/Datavideo_HDR-40_HDR-50.pdf"
+    "title": "Datavideo HDR-40 and HDR-50 instruction manual (dealer-hosted vendor document)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Desktop sibling of the rackmount HDR-50 with identical recording specs; cannot record DV/HDV over IEEE-1394, SDI input only."
+"research_status": "documented"
+"research_group": "professional_capture"

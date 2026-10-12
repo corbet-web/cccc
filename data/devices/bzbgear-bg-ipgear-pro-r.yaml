@@ -1,0 +1,37 @@
+"id": "bzbgear-bg-ipgear-pro-r"
+"brand": "BZBGEAR"
+"model": "BG-IPGEAR-PRO-R"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-ipgear-pro-4k-uhd-hdmi-2-0-over-ip-multicast-transmitter-receiver-with-video-wall-kvm-usb-poe-support/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4K60 HDMI-over-IP multicast receiver; decodes BG-IPGEAR-PRO-T transmitter streams to HDMI."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "1 GbE multicast endpoint; PoE powered; BG-IPGEAR-PRO-C controller managed"
+  "hdmi_input": "Not applicable; decoder outputs on HDMI to 4K60 4:4:4 8-bit"
+  "passthrough": "HDMI output to paired displays; video wall layouts via system control"
+  "capture_summary": "No capture; 4K60 AV-over-IP decoding and extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Decoding only; source codec not named; 2-frame maximum latency listed"
+  "os_support": "Standalone operation; web UI and control app"
+  "audio": "Audio de-embedding; surround to 7.1 channels; IR and RS-232 extension; USB 2.0 KVM"
+  "dimensions": "194 x 133 x 28 mm; 644 g"
+"notes":
+  - "Transport resolution is not a capture mode."
+  - "The matching BG-IPGEAR-PRO-T transmitter is recorded separately."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-ipgear-pro-4k-uhd-hdmi-2-0-over-ip-multicast-transmitter-receiver-with-video-wall-kvm-usb-poe-support/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-ipgear-pro-4k-uhd-hdmi-2-0-over-ip-multicast-transmitter-receiver-with-video-wall-kvm-usb-poe-support/"
+    "title": "BZBGEAR BG-IPGEAR-PRO-T/R (receiver specs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

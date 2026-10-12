@@ -1,0 +1,52 @@
+"id": "blackmagic-decklink-micro-recorder"
+"brand": "Blackmagic Design"
+"model": "DeckLink Micro Recorder"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "Miniature single-lane Mini PCIe capture card with HDMI or HD-SDI input for SD and HD formats up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCI Express Mini Card, 1 lane Gen 1"
+  "hdmi_input": "HDMI video input via built-in Hirose connector with accessory cable; SD and HD"
+  "capture_summary": "1080p30; capture codec list not stated on vendor spec page"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "input": "hdmi"
+      "conditions": "Applies to the HDMI input option."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "conditions": "Applies to the HD-SDI input option."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented on vendor spec page"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (Micro Recorder section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture codec or copy protection statement is given for this model on the vendor spec page, so format and HDCP stay unknown."
+  - "Not to be confused with the SDI-only DeckLink SDI Micro M.2 card, which has no HDMI input and is out of scope."
+"research_status": "documented"
+"research_group": "professional_capture"

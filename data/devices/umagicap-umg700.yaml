@@ -6,6 +6,10 @@
 "manufacturer_url": "https://www.umagicap.com/product/umg700"
 "summary": "4K60 onboard H.264/H.265 recording; USB UVC mode separately advertised"
 "specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
   "host_interface": "USB 3.0 UVC"
   "hdmi_input": "HDMI 2.0, 3840x2160p60; analog AV/VGA/component via MMI; 7-inch panel"
   "passthrough": "3840x2160p60"
@@ -19,6 +23,20 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": "HDMI input; MMI analog input recording resolution not stated"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4/TS standalone"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Vendor lists 1080p60 among captured input resolutions in H.264/H.265"
       "source_url": "https://www.umagicap.com/js/umagicap.js"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
@@ -45,7 +63,7 @@
   - "url": "https://www.umagicap.com/js/umagicap.js"
     "title": "UMAGICAP site application product specification data"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": "HTML is JS-only; read static product data inside site JS."
 "notes":
   - "Manufacturer says UVC to PC 4K60 but does not identify pixel/codec format."

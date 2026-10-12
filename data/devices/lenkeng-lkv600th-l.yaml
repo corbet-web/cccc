@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv600th-l"
+"brand": "Lenkeng"
+"model": "LKV600TH-L"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/213/type/types"
+"summary": "Type-C to HDMI video extender kit: 60 m at 4K60 and 25 m at 4K120 over CAT6/6A/7."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone Type-C TX and HDMI RX kit; TX powered by the source device, RX on DC 5 V 500 mA"
+  "typec_input": "Type-C video input on TX, HDMI 2.0 output on RX; ceilings 4K120 and 1440p144"
+  "conversion": "Zero-latency extension over CAT6/6A/7: 4K60 to 60 m, 1440p120/144 to 30 m, 4K100/120 to 25 m; EDID passthrough with auto downscaling; 3D support; HDR10 support"
+  "audio": "PCM, DTS and Dolby pass-through"
+  "power": "TX source-powered under 3 W; RX under 3 W"
+  "dimensions": "67 (L) x 38 (W) x 21 (H) mm; TX 85 g, RX 72 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/213/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/213/type/types"
+    "title": "LKV600TH-L Type-C to HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor describes a Type-C video input without naming the alternate mode, so it is recorded under displayport as the closest vocabulary term."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

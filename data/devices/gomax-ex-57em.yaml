@@ -1,0 +1,35 @@
+"id": "gomax-ex-57em"
+"brand": "GoMax"
+"model": "EX-57EM"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/151"
+"origin": "Taiwan"
+"summary": "HDMI 2.0 over IP multicast system to 120 m at 4K60 with video wall."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter/receiver system over Gigabit Ethernet"
+  "hdmi_input": "HDMI 2.0 input; 4K60 4:2:0 10-bit extension stated"
+  "extension": "4K60 input to 120 m over Cat5e/6 via managed IGMP switch with jumbo frames"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "IP transport codec not named"
+  "control": "IR and RS-232 pass-through; video wall support; broadcast management software"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/151"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/151"
+    "title": "GoMax EX-57EM HDMI over IP system product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Non-PoE sibling of the EX-57EM-W."
+  - "Headline bullets cap HDMI output at 4K30 RGB while input reaches 4K60."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

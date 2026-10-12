@@ -1,0 +1,47 @@
+"id": "nedis-vgrru101bk"
+"brand": "Nedis"
+"model": "VGRRU101BK"
+"category": "usb_capture"
+"manufacturer_url": "https://nedis-shop.nl/en/products/videograbber-usb-2-0-480p-a-v-kabel-scart"
+"origin": "Brand origin not verified"
+"summary": "USB 2.0 analog video grabber with composite, S-Video and SCART inputs for digitising VHS tapes."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0, USB powered"
+  "analog_input": "Composite RCA and S-Video inputs via the included A/V cable and SCART adapter"
+  "passthrough": "No video output (capture-only device)"
+  "capture_summary": "480p-class capture; manual spec table lists 852x480 pixels maximum"
+  "onboard_encoding": "No hardware encoder documented; recording done in host software such as OBS"
+  "os_support": "Windows 7, 8, 10 and 11 per the brand shop"
+  "dimensions": "56 x 23 x 10 mm; 36 g"
+  "capture_modes":
+    - "width": 852
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "source_url": "https://www.manua.ls/nedis/vgrru101bk/manual"
+      "evidence_type": "manual"
+"notes":
+  - "Frame rate is not stated, so fps is left null; the brand shop markets the device as 480p."
+  - "The vendor quick-start manual points at OBS with the device appearing as AV-USB 2.0 for video and USB 2.0 MIC for audio."
+  - "The brand shop lists Height 17 mm, Length 200 mm, Width 23 mm and Weight 116 g for the same SKU against the manual-hosting 56 x 23 x 10 mm and 36 g, likely including cables or packaging; both figures are preserved here."
+"sources":
+  - "url": "https://nedis-shop.nl/en/products/videograbber-usb-2-0-480p-a-v-kabel-scart"
+    "title": "Nedis shop VGRRU101BK video grabber page with specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manua.ls/nedis/vgrru101bk/manual"
+    "title": "Nedis VGRRU101BK manual and spec table (852x480 max, inputs, OBS setup)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Third-party hosting of the vendor manual and datasheet values."
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,53 @@
+"id": "epiphan-dvi2usb-duo"
+"brand": "Epiphan Video"
+"model": "DVI2USB Duo"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "http://web.archive.org/web/20150322110829/http://www.epiphan.com/products/dvi2usb-duo/tech-specs/"
+"summary": "Discontinued dual-input USB 2.0 DVI frame grabber; single-link and dual-link DVI up to 2560x1600 at content-dependent rates."
+"specs":
+  "host_interface": "USB 2.0 (USB 1.1 supported); 5V DC power supply connector"
+  "input_interfaces":
+    - "dvi"
+  "dvi_input": "Single-link and dual-link DVI, digital input only; video modes up to 2560x1600 and 2048x2048"
+  "capture_summary": "1024x768 at up to 60 fps and 1600x1200 at up to 34 fps per archived spec update-rate ranges"
+  "capture_modes":
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Upper end of archived vendor spec content-dependent 15 to 60 fps range"
+      "source_url": "http://web.archive.org/web/20150322110829/http://www.epiphan.com/products/dvi2usb-duo/tech-specs/"
+      "evidence_type": "manufacturer"
+    - "width": 1600
+      "height": 1200
+      "fps": 34
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Upper end of archived vendor spec content-dependent 8 to 34 fps range"
+      "source_url": "http://web.archive.org/web/20150322110829/http://www.epiphan.com/products/dvi2usb-duo/tech-specs/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "On-board lossless compression and cropping; uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 2000, XP, Vista, 7 (i386 and x64); Mac OS X 10.4 and up; Linux (x86 and x86_64)"
+  "dimensions": "170 mm x 109 mm x 30 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "http://web.archive.org/web/20150322110829/http://www.epiphan.com/products/dvi2usb-duo/tech-specs/"
+    "title": "DVI2USB Duo technical specifications (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Sampling formats (24-bit, 16-bit, 8-bit and grey scale) are listed separately from the update-rate rows, so format is left null."
+"research_status": "documented"
+"research_group": "professional_capture"

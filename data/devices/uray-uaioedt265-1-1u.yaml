@@ -1,0 +1,48 @@
+"id": "uray-uaioedt265-1-1u"
+"brand": "URayTech/URayCoder"
+"model": "UAIOEDT265-1-1U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-202.html"
+"summary": "1U rack multi-input encoder, decoder and transcoder box, 1080p60 path with codec unstated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "vga"
+    - "dvi"
+    - "analog"
+  "hdmi_input": "HDMI input per title"
+  "sdi_input": "SDI input per title"
+  "vga_input": "VGA and YPbPr inputs per title"
+  "analog_input": "CVBS input per title"
+  "passthrough": "No loop-out established in text"
+  "capture_summary": "1080p60 encode path over IP; video codec not stated in text"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device-level maximum; codec not stated in text"
+      "source_url": "https://www.szuray.com/h-pd-202.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Codec not stated in text; also decodes and transcodes IP streams"
+  "encoded_host_output": "IP streams; codec details not stated in text"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Page states adjustable 1080p60 input and output without a video-codec row, so the mode keeps codec null; research_status is partial."
+  - "SD-card record and file-manage screenshots are shown without storage detail in text, so recording is not established."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-202.html"
+    "title": "URayTech UAIOEDT265-1-1U product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

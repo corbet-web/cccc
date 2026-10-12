@@ -1,0 +1,35 @@
+"id": "gomax-wpe-57vj-a"
+"brand": "GoMax"
+"model": "WPE-57VJ-A"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/933"
+"origin": "Taiwan"
+"summary": "HDMI wall-plate extender over single CatX with HDBaseT-Lite, IR, PoC and ARC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wall-plate transmitter with remote receiver over single Cat5/5e/6"
+  "hdmi_input": "HDMI input; 4K60 4:2:0 10-bit and 4K30 4:4:4 8-bit maxima stated"
+  "extension": "1080p 36-bit to 70 m per bullets and 60 m per spec table; 4K30 to 40 m per bullets; 4K60 to 40 m on Cat5e/6 and 70 m on Cat6a per spec table"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; HDBaseT-Lite baseband transport"
+  "control": "Bidirectional IR, PoC and ARC; CEC pass-through; 3D support claimed"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/933"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/933"
+    "title": "GoMax WPE-57VJ-A HDMI wall-plate extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Wall-plate transmitter with remote receiver; 12 V supply."
+  - "Conflicting evidence preserved: bullets state 1080p 70 m and 4K30 40 m while the spec table states 1080p60 at 60 m with 4K60 rows."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

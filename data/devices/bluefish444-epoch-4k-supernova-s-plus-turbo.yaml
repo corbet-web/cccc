@@ -1,0 +1,38 @@
+"id": "bluefish444-epoch-4k-supernova-s-plus-turbo"
+"brand": "Bluefish444"
+"model": "Epoch | 4K Supernova S+ Turbo"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/products/professional-cards/range/6-epoch-supernova-range/5-epoch-4k-supernova-s.html"
+"origin": "Australia"
+"summary": "Supernova-range variant listed among the manual's covered products; per-model video modes not established."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express"
+  "sdi_input": "Supernova-range SDI video I/O; per-model connectors and modes not stated on the opened pages"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_modes": []
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; host-side pixel format not stated on the opened manual page"
+"notes":
+  - "The end-user manual lists Epoch | 4K Supernova S+ Turbo among its four covered products, but the mode table has only three model columns (Supernova, Supernova S+, Supernova Turbo) with no S+ Turbo column, so no capture mode is attributed here; an earlier draft wrongly attributed the Turbo column values to this model."
+  - "The plain Turbo column behavior is recorded on the separate Epoch 4K Supernova Turbo record and was not copied here."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html"
+    "title": "Supernova end user manual (products covered include 4K Supernova S+ Turbo)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=3#manual"
+    "title": "Supernova manual products covered (four products including S+ Turbo)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+    "title": "Supernova manual mode table (three model columns; no S+ Turbo column)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "unverified_lead"
+"research_group": "professional_capture"

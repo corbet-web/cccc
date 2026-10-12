@@ -1,0 +1,29 @@
+"id": "rgblink-msp318-v2"
+"brand": "RGBlink"
+"model": "MSP 318 V2 610-0318-02-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-318-v2.html"
+"summary": "4K60 HDMI over fiber extender with USB keyboard/mouse; to 10 km single-mode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set; connector, power and dimension rows not rendered on the fetched page"
+  "hdmi_input": "HDMI input on TX with loop output; resolution to 4K2K60 4:4:4 per the intro"
+  "passthrough": "HDMI output on RX with audio de-embedding; single-mode fiber to 10 km"
+  "capture_summary": "Fiber extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; fiber extension with keyboard/mouse transmission"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-318-v2.html"
+    "title": "MSP 318 V2 4K60 HDMI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The spec tab rendered empty in the fetched page; the intro claims above are the only verified specs, so this record stays partial."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

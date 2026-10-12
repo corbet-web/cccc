@@ -1,0 +1,30 @@
+"id": "osprey-og-3g-2fsc"
+"brand": "Osprey Video"
+"model": "OG-3G-2FSC"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/opengear-workflow"
+"summary": "Dual-channel openGear fiber-to-3G-SDI converter card with dual parallel SDI outputs per input."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "openGear card needing a Ross Video OGx, OG3 or DFR8321 frame; Dashboard control"
+  "sdi_input": "2 LC single-mode fiber inputs (1270 to 1610 nm) to 2 3G-SDI outputs on HD-BNC with 2 parallel outputs per input; SMPTE 259/292/424 and DVB-ASI"
+  "passthrough": "Not applicable; fiber-to-SDI converter"
+  "capture_summary": "No capture; fiber extension card"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone card; openGear Dashboard on Windows, Linux and macOS"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/opengear-workflow"
+    "title": "openGear workflow products page (OG-3G-2FSC, SKU 95-00535)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extenders record no capture modes; transport direction is described in specs."
+  - "The signal carried is SDI over fiber; sdi is the closest input_interfaces value."
+"research_status": "documented"
+"research_group": "professional_capture"

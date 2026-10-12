@@ -1,0 +1,61 @@
+"id": "roland-vr-4hd"
+"brand": "Roland"
+"model": "VR-4HD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vr-4hd/"
+"origin": "Japan"
+"summary": "Discontinued all-in-one HD AV mixer with uncompressed USB 3.0 program output up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 3.0 Type-B device port for USB video/audio streaming and remote control"
+  "hdmi_input": "4 x HDMI type A, fourth input with scaler; HDCP supported; up to 1080p"
+  "capture_summary": "1080p30 and 720p30 uncompressed USB program output by system format"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB 3.0 lists 1080/29.97p and 1080/25p by system format; vendor describes the output as uncompressed without naming a pixel format."
+      "source_url": "https://web.archive.org/web/20210802162905id_/https://proav.roland.com/global/products/vr-4hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB 3.0 lists 720/29.97p and 720/25p by system format; vendor describes the output as uncompressed without naming a pixel format."
+      "source_url": "https://web.archive.org/web/20210802162905id_/https://proav.roland.com/global/products/vr-4hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed USB output; no hardware streaming engine or disk recording on this model"
+  "os_support": "Remote control from PC and Mac via RCS app; USB output works with webcam-compatible streaming software"
+  "audio": "18-channel mixer per comparison chart; XLR, RCA, miniature and embedded HDMI audio plus internal microphones; USB stereo audio with loopback"
+"notes":
+  - "Discontinued; specifications come from a 2021 web archive capture of the vendor spec page."
+  - "Input 4 also takes analog RGB/component on mini D-sub and composite; described here as vga and analog interfaces."
+"sources":
+  - "url": "https://web.archive.org/web/20210802162905id_/https://proav.roland.com/global/products/vr-4hd/specifications/"
+    "title": "Archived Roland VR-4HD specifications (inputs, USB 3.0 output formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/vr-series_streaming_switcher_comparison/"
+    "title": "Roland VR-series comparison (VR-4HD USB streaming column)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20210802162905id_/https://proav.roland.com/global/products/vr-4hd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

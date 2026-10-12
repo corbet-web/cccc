@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv104vw"
+"brand": "Lenkeng"
+"model": "LKV104VW"
+"category": "hdmi_processor"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/240/type/types"
+"summary": "1-in-4-out 1080p60 video wall controller with 1x1 to 2x2 splicing set by DIP switch or RS-232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wall controller on DC 5 V / 1 A"
+  "hdmi_input": "One HDMI 1.4 input compliant to HDCP 1.4; ceiling 1080p60"
+  "conversion": "One input spliced to four HDMI outputs in 1x1, 2x1, 1x2, 2x2, 3x1, 1x3, 4x1 and 1x4 modes; mode set by DIP switch or RS-232 at 9600 baud"
+  "audio": "PCM stereo over 3.5 mm and HDMI"
+  "power": "DC 5 V / 1 A; under 4 W"
+  "dimensions": "160 (L) x 90 (W) x 20.6 (H) mm; 381 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 1.4 with HDCP 1.4 compatibility."
+    "scope": "processing"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/240/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/240/type/types"
+    "title": "LKV104VW wall controller product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A wall controller scales and routes rather than capturing; it is recorded as a processor with no capture modes."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

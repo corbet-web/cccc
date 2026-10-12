@@ -1,0 +1,27 @@
+"id": "benfei-vga-to-hdmi-adapter"
+"brand": "BENFEI"
+"model": "VGA to HDMI Adapter"
+"category": "converter"
+"manufacturer_url": "https://www.benfei.com/"
+"origin": "China"
+"summary": "Active VGA-source to HDMI-display converter up to 1080p60 with USB audio embedding."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "conversion": "VGA source (computer/laptop) to HDMI display (monitor, projector, HDTV), up to 1920x1080@60; uni-directional, not reversible"
+  "audio": "Integrated USB cable embeds digital audio with the HDMI video on Windows only; no audio on other operating systems per the listing"
+  "power": "USB powered; VGA alone cannot power the chipset, external USB supply required"
+  "capture_modes": []
+"notes":
+  - "No capture, encode or record function is stated; capture_modes is empty by design."
+  - "No HDCP statement was found on the opened listing, so no HDCP claim is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/dp/B07K14NR8P"
+    "title": "BENFEI VGA to HDMI Adapter, 1080P Converter with Audio Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

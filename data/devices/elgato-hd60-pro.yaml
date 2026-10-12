@@ -1,0 +1,59 @@
+"id": "elgato-hd60-pro"
+"brand": "Elgato"
+"model": "Game Capture HD60 Pro"
+"category": "pcie_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/4409964638861-Elgato-Game-Capture-HD60-Pro-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "Internal PCIe capture card with 1080p60 capture and onboard H.264 encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x1 (fits x1/x4/x8/x16 slots)"
+  "hdmi_input": "HDMI input, unencrypted"
+  "passthrough": "HDMI lag-free pass-through"
+  "capture_summary": "1080p60; 1080i; 720p60; 576p; 576i; 480p"
+  "onboard_encoding": "Onboard H.264 encoder; up to 60 Mbps at 1080p60"
+  "os_support": "Windows 10 (64-bit); no Mac support"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/4409964638861-Elgato-Game-Capture-HD60-Pro-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/4409964638861-Elgato-Game-Capture-HD60-Pro-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "Desktop Windows PC with a PCIe slot required; laptops and Macs are explicitly unsupported."
+  - "480p input is supported at 720 by 480 only; 640 by 480 is not supported."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/4409964638861-Elgato-Game-Capture-HD60-Pro-Technical-Specifications"
+    "title": "Elgato Game Capture HD60 Pro technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360041842611-Elgato-Capture-Devices-Device-comparison"
+    "title": "Elgato capture device comparison (encoder and bitrate table)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360028243571-Elgato-Game-Capture-HD60-Pro-System-Requirements"
+    "title": "Elgato Game Capture HD60 Pro system requirements (Windows-only, no Mac or laptop)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists unencrypted HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/4409964638861-Elgato-Game-Capture-HD60-Pro-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,47 @@
+"id": "clearclick-video2digital-converter-2-0-mini"
+"brand": "ClearClick"
+"model": "Video2Digital Converter 2.0 Mini Edition (Second Generation)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/video2digital-converter-2-0-second-generation-mini-edition-capture-video-from-vcrs-vhs-tapes-hi8-camcorder-dvd-gaming-systems-no-computer-required"
+"origin": "Brand origin not verified"
+"summary": "Compact standalone converter for RCA and AV tape sources with SD MP4 recording to USB or microSD."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone recording to USB flash drive or microSD card; no computer required"
+  "passthrough": "No passthrough; smaller preview LCD than the full 2.0 edition"
+  "capture_summary": "SD 720x480 or 640x480 recording"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/video2digital-converter-2-0-second-generation-mini-edition-capture-video-from-vcrs-vhs-tapes-hi8-camcorder-dvd-gaming-systems-no-computer-required"
+      "evidence_type": "manufacturer"
+    - "width": 640
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/video2digital-converter-2-0-second-generation-mini-edition-capture-video-from-vcrs-vhs-tapes-hi8-camcorder-dvd-gaming-systems-no-computer-required"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 files; video codec unstated"
+"notes":
+  - "Distinct hardware from the full 2.0 edition (smaller LCD, microSD slot, 640x480 option), so it gets its own record."
+  - "Recording frame rate is unstated, so fps is left null."
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/video2digital-converter-2-0-second-generation-mini-edition-capture-video-from-vcrs-vhs-tapes-hi8-camcorder-dvd-gaming-systems-no-computer-required"
+    "title": "Video2Digital Converter 2.0 Mini Edition (Second Generation)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

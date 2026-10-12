@@ -1,0 +1,31 @@
+"id": "seetec-whd150"
+"brand": "SEETEC"
+"model": "WHD150"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "http://www.seetec.cn/seetec-150m-sdi-hdmi-wireless-video-transmission-system-whd150"
+"summary": "Uncompressed SDI/HDMI wireless transmission set with 150 m range and under 1 ms latency to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "hdmi_input": "Transmitter with 1 x HDMI input; HDMI rows 720p60/59.94/50, 1080i60/59.94/50, 1080p60/59.94/50/30/29.97/25/24/23.98"
+  "sdi_input": "Transmitter with 1 x 3G/HD/SD-SDI input, auto-selected per SMPTE 259/274/292/296/372/424/425; SDI rows 480i59.94, 720p60/59.94/50, 1080i60/59.94/50, 1080p60/59.94/50/30/29.97/25/24/23.98"
+  "extension": "Uncompressed 3G/HD/SD-SDI and HDMI transmission over WHDI (OFDM) to 150 m (up to 200 m with possible quality loss); under 1 ms latency; 5.1-5.9 GHz configurable bands with up to 4 sets per location; AES-128 encryption"
+  "passthrough": "Receiver with 1 x SDI and 1 x HDMI output simultaneously; SDI signal takes priority when both are input"
+  "capture_modes": []
+  "audio": "SDI embedded 4-channel 24-bit 48 kHz input audio"
+  "latency": "Under 1 ms stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.seetec.cn/seetec-150m-sdi-hdmi-wireless-video-transmission-system-whd150"
+    "title": "SEETEC WHD150 wireless video transmission system official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture, record or network streaming function is stated; capture_modes is empty by design."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

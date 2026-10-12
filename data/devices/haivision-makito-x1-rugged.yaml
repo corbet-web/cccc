@@ -1,0 +1,63 @@
+"id": "haivision-makito-x1-rugged"
+"brand": "Haivision"
+"model": "Makito X1 Rugged Encoder"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x1-rugged-video-encoder/"
+"origin": "Canada"
+"summary": "Ultra-compact fanless rugged HEVC/H.264 IP encoder: single HD channel up to 1080p60 from SDI or composite with dual simultaneous encoding cores."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Rugged standalone appliance or OEM board; Ethernet control and streaming with SRT"
+  "sdi_input": "Single SD/HD/3G-SDI input up to 1080p60"
+  "analog_input": "Composite NTSC/PAL/PAL-M input; per-input analog encode rates not established"
+  "capture_summary": "Single-channel HD up to 1080p60 in HEVC/H.265 and H.264/AVC simultaneously via dual encoding cores"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single HD input; dual cores allow simultaneous HEVC and H.264 encodes"
+      "source_url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single HD input; dual cores allow simultaneous HEVC and H.264 encodes"
+      "source_url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC (Baseline and Main profiles); 2 encoding cores; independent scaling, cropping and encoding parameters"
+  "encoded_host_output": "IP streams via SRT with KLV metadata (synchronous or asynchronous, MISB/STANAG)"
+  "streaming_protocols": "SRT, MPEG-TS over UDP/RTP"
+  "audio": "8 audio channels per vendor spec card; embedded SDI and analog audio"
+  "os_support": "Web-based interface plus Haivision EMS for fleet management; no host capture driver"
+  "dimensions": "30.5 x 72.5 x 90.2 mm; 0.372 kg; 5 VDC, about 5 to 6 W; minus 40 to 70 C operating"
+"notes":
+  - "Covers the appliance (S-MX1E-R-SDI1-ISR) and OEM board (B-MX1E-I-SDI1-ISR) variants; both encode a single HD input up to 1080p60."
+  - "HD-only device: the X4 series resolution table gives the X1 Rugged no 4K UHD column."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x1-rugged-video-encoder/"
+    "title": "Makito X1 Rugged Video Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+    "title": "Makito X4 Series datasheet HVS-DS-MX4S-230801 (vendor PDF hosted by reseller)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheet mirrored on a reseller site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

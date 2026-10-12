@@ -1,0 +1,33 @@
+"id": "uray-uaior-1-4k"
+"brand": "URayTech/URayCoder"
+"model": "UAIOR-1-4K"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-292.html"
+"summary": "Multi-interface 4K recorder box with live preview; specifications are image-only on the page."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "vga"
+    - "dvi"
+    - "analog"
+  "hdmi_input": "HDMI input per title"
+  "sdi_input": "SDI input per title"
+  "passthrough": "No loop-out established in text"
+  "capture_summary": "4K multi-interface recording with live preview; no machine-readable resolution or frame-rate combination"
+  "capture_modes": []
+  "standalone_recording": "Recorder box per title; storage and formats not stated in text"
+  "os_support": "Live preview stated; control details not established"
+"notes":
+  - "Spec table is image-only with no machine-readable resolution, frame-rate or codec text, so no capture mode is recorded; research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-292.html"
+    "title": "URayTech UAIOR-1-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

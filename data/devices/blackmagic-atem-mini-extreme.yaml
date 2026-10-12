@@ -1,0 +1,51 @@
+"id": "blackmagic-atem-mini-extreme"
+"brand": "Blackmagic Design"
+"model": "ATEM Mini Extreme"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemmini"
+"summary": "8-input HDMI live switcher with hardware RTMP and SRT streaming, H.264 program recording to USB disks, and USB webcam output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2 x USB Type-C 3.1 Gen 1 for external drive recording, webcam out, control and updates; Ethernet for streaming and control"
+  "hdmi_input": "8 x HDMI type A, 10-bit HD switchable, with re-sync and format converters on every input"
+  "capture_summary": "1080p H.264 program recording to USB disk at the switcher video standard; 1080p USB webcam output; 1080p RTMP and SRT streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "conditions": "Program recording to external USB media as .mp4 with AAC audio at the switcher video standard."
+      "source_url": "https://www.blackmagicdesign.com/products/atemmini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "USB webcam output in full resolution 1080HD quality per the vendor overview; exact rate follows the switcher video standard and is not stated."
+      "source_url": "https://www.blackmagicdesign.com/products/atemmini"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming engine for RTMP and SRT per current specs, with archived 2023 specs listing RTMP only; H.264 program recording to USB disks"
+  "os_support": "ATEM Software Control on Mac and Windows; webcam output works with any webcam-compatible software"
+  "audio": "2 channel embedded HDMI audio per input plus 2 analog stereo inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemmini/techspecs"
+    "title": "ATEM Mini technical specifications (ATEM Mini Extreme section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemmini"
+    "title": "ATEM Mini live production and streaming details"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "Video path is HD only; Ultra HD video standards are explicitly none."
+  - "SRT streaming appears on the current spec page while archived 2023 specs list RTMP only, so SRT availability depends on firmware era."
+"research_status": "documented"
+"research_group": "professional_capture"

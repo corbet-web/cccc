@@ -1,0 +1,68 @@
+"id": "uray-uaioe265-1-1u"
+"brand": "URayTech/URayCoder"
+"model": "UAIOE265-1-1U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-271.html"
+"summary": "1U rack multi-input encoder with HDMI, SDI, VGA and analog inputs, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "vga"
+    - "analog"
+  "hdmi_input": "HDMI input, one active input at a time"
+  "sdi_input": "SDI input, one active input at a time"
+  "vga_input": "VGA and YPbPr inputs, one active input at a time"
+  "analog_input": "CVBS input, one active input at a time"
+  "passthrough": "Single-channel SDI local output for reuse; looped signal matches input without loss"
+  "capture_summary": "1080p60 H.265/H.264 over IP from the selected input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-271.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-271.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-271.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Analog CVBS and YPbPr inputs are described without separate timing, so no analog mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-271.html"
+    "title": "URayTech UAIOE265-1-1U product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,148 @@
+"id": "hauppauge-colossus-2"
+"brand": "Hauppauge"
+"model": "Colossus 2 1577"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+"summary": "PCIe H.264 recorder with HDMI and component input; 1080p30 maximum with 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "PCI Express x1 or x16, full height board"
+  "hdmi_input": "HDMI input for unencrypted sources"
+  "passthrough": "No-delay passthrough; 1080p60 supported"
+  "capture_summary": "1080p30 H.264 maximum; 1080p60 inputs recorded as 1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "1080p60 input recorded as 1080p30 per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "1080p60 input recorded as 1080p30 per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "1080p50 input recorded as 1080p25 per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "1080p50 input recorded as 1080p25 per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Magnum H.264; 1 to 13.5 Mbits/sec CBR or VBR, about 21 Mbits/sec maximum VBR"
+  "os_support": "Windows 11, 10, 8, 7"
+  "audio": "AC-3 recording from AC-3 source; optical audio input for surround sound"
+"chipset_claims":
+  - "chipset": "Magnum H.264 encoder with Analog Devices video front end"
+    "statement": "Vendor names a Magnum studio-quality video encoder with an Analog Devices video front end."
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+"hdcp_claims":
+  - "statement": "Vendor notes recording from the set-top-box HDMI port is sometimes blocked and points to component video; HDMI input is for unencrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_colossus2.html"
+    "title": "Hauppauge Colossus 2 product page, model 1577"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor describes the same studio-quality encoder as used in the HD PVR 2."
+  - "Includes IR blaster cable for scheduled set-top-box recordings with WinTV v10."
+  - "Recording formats are listed once per video input: the vendor states both HDMI and component inputs record at the same formats, so each mode appears with input hdmi and input analog; composite/S-Video SD recording is not recorded here as separate modes."
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,46 @@
+"id": "unisheen-bm3371r-h-a"
+"brand": "Unisheen"
+"model": "BM3371R-H-A"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3371r-h-a--professional-1080p60-hdmi-h265-video-encoder-with-1tb-tf-card-recording-srt--webrtc"
+"summary": "1080p60 HDMI hardware encoder with 1TB TF-card recording; H.265/H.264 IP streaming with SRT and WebRTC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1000M Ethernet; standalone, web and CGI management"
+  "hdmi_input": "HDMI 1.4; 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming up to 1080p60 plus local TF recording; H.265/H.264/MJPEG at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/bm3371r-h-a--professional-1080p60-hdmi-h265-video-encoder-with-1tb-tf-card-recording-srt--webrtc"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC and MJPEG; CBR/VBR; GOP 5-300; 100 ms latency; switchable EDID"
+  "encoded_host_output": "WebRTC, UTP, SRT, HTTP, RTSP, RTMP(S), HLS, FLV and UDP; ONVIF"
+  "audio": "HDMI embedded plus 3.5 mm analog audio; AAC, MP3, MP2, AC3, G711 and Opus encoding"
+  "dimensions": "115x104x30 mm"
+  "storage": "TF card recording to 1TB (FAT32, NTFS, exFAT)"
+"notes":
+  - "Local TF-card recording is stated alongside network streaming; stream resolution ceiling is 1080p60."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3371r-h-a--professional-1080p60-hdmi-h265-video-encoder-with-1tb-tf-card-recording-srt--webrtc"
+    "title": "BM3371R-H-A official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Product page states HDCP support on the HDMI input."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.unisheen.cn/bm3371r-h-a--professional-1080p60-hdmi-h265-video-encoder-with-1tb-tf-card-recording-srt--webrtc"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,74 @@
+"id": "ezcap-365"
+"brand": "ezcap"
+"model": "365 Dual CamLink RAW PCIe"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap365"
+"summary": "Dual-HDMI 4K30 PCIe card with independent inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen3 x2"
+  "hdmi_input": "2x HDMI 1.4; up to 2160p30, 1440p60, 1080p120, 720p60"
+  "passthrough": "No passthrough documented"
+  "capture_summary": "4K30 MJPEG/NV12/I420; 1440p120 MJPEG; 1080p120 MJPEG/NV12/I420"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap365"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap365"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page lists 144fps and 120fps for MJPEG"
+      "source_url": "https://www.ezcap.com/ezcap365"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap365"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Not stated"
+  "dimensions": "151 x 121 x 22 mm; 160 g"
+  "audio": "HDMI x2 plus two 3.5 mm line inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap365"
+    "title": "ezcap365 Dual CamLink RAW PCIe official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Operating system support is not stated on the page."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

@@ -4,12 +4,17 @@
 "category": "ip_encoder"
 "origin": "Changsha, China"
 "manufacturer_url": "https://www.kiloview.com/products/encoders/e3/"
-"summary": "30fps at 4K onboard H26x; distinguish IP from USB"
+"summary": "Dual-interface H.264/H.265 IP encoder: 4Kp30 HDMI plus 1080p60 3G-SDI with loop out, USB/NAS recording."
 "specs":
-  "host_interface": "Gigabit Ethernet"
-  "hdmi_input": "HDMI 1.4b 4K30 +3GSDI/USB inputs"
-  "passthrough": "HDMI 1.4b 4K30 loop"
-  "capture_summary": "4K30 H.264/H.265 over IP"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Gigabit Ethernet; standalone appliance with web UI"
+  "hdmi_input": "HDMI 1.4b; input and loop out up to 3840x2160p30"
+  "sdi_input": "3G-SDI; input and loop out up to 1920x1080p60"
+  "usb_input": "USB video input up to 1920x1080p60 listed; USB ports also used for storage"
+  "passthrough": "HDMI loop out and SDI loop out"
+  "capture_summary": "4Kp30 H.264/H.265 over IP (HDMI); 1080p60 H.264/H.265 over IP (SDI or USB)"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -18,21 +23,39 @@
       "codec": "H.264/H.265"
       "bit_depth": null
       "hdr": null
-      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI input; manual states encoding resolution up to 4KP30 in H.265/H.264"
+      "source_url": "https://enstatic.kiloview.com/wp-content/uploads/2025/08/User-Manual_E3.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; manual states SDI input up to 1920x1080p60 with H.265/H.264 encoding"
+      "source_url": "https://enstatic.kiloview.com/wp-content/uploads/2025/08/User-Manual_E3.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB video input with timings to 1080p60 per product page; no USB value exists in the input enum so input is omitted"
       "source_url": "https://www.kiloview.com/products/encoders/e3/"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264/H.265/MJPEG; 8 destinations; combined≤160Mbps"
-  "encoded_host_output": "H26x IP; USB output not established"
-  "standalone_recording": "unknown"
-  "hdr_capture": "unknown"
-  "hdr_passthrough": "unknown"
-  "vrr": "unknown"
-  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
-  "os_support": "Network video via compatible host applications; control through web UI. USB support, where present, is listed separately."
-  "uvc_uac": "unknown"
-  "edid_controls": "unknown"
-  "latency": "unknown"
-  "dimensions": "unknown"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC and M-JPEG per spec tab; up to 8 simultaneous destinations, combined bitrate not over 160 Mbps"
+  "encoded_host_output": "H.264/H.265 IP streams; no raw USB capture output established"
+  "streaming_protocols": "NDI HX2/HX3, SRT, RTMP/RTMPS, HLS, TS over UDP, RTP, RTSP, WHIP, Onvif"
+  "standalone_recording": "USB storage or NAS; MOV/MP4/TS; streaming and recording simultaneously"
+  "audio": "4-channel SDI, HDMI and USB embedded audio per spec tab; 3.5 mm line in; AAC, G.711 and others"
+  "os_support": "Standalone operation with web UI; KiloLink Server centralized management"
+  "dimensions": "140 x 100 x 28 mm; 400 g"
+  "power": "DC 12V/1A, PoE; 6 W per manual"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -51,16 +74,25 @@
     "notes": "Seller supplies an enclosure without the Kiloview logo; customized white-label software is optional."
 "sources":
   - "url": "https://www.kiloview.com/products/encoders/e3/"
-    "title": "Kiloview E3"
+    "title": "Kiloview E3 4K Multi-interface Video Encoder"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Product page: HDMI up to 4Kp30, SDI up to 1080p60, H.264/H.265, loop through, USB/NAS recording."
+  - "url": "https://enstatic.kiloview.com/wp-content/uploads/2025/08/User-Manual_E3.pdf"
+    "title": "E3 4K HDMI/3G-SDI Encoder User Manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Manual parameters: HDMI input up to 4Kp30, SDI input up to 1080p60, encoding H.265/H.264, encoding resolution up to 4KP30."
   - "url": "https://www.cvc.de/en/kiloview-e3.html"
     "title": "CVC E3"
     "kind": "seller"
     "checked_at": "2026-10-10"
     "notes": ""
 "notes":
-  - "A reseller claims dual 4K60 HDMI engines, contradicting the manufacturer specification of one HDMI 4K30 input plus SDI. Use the official modes; retain reseller conflict as evidence."
+  - "A reseller claims dual 4K60 HDMI engines, contradicting the manufacturer specification of HDMI 4K30 plus SDI. Use the official modes; retain reseller conflict as evidence."
+  - "Verified 2026-10-11 against the product page and the vendor user manual; added input_interfaces and per-input modes. The manual states the E3 combines the functions of the earlier E1 and E2 with added 4K processing."
+  - "The manual states 8-channel SDI embedded audio against the spec tab's 4-channel SDI/HDMI/USB; the spec-tab figure is used and the conflict is retained."
+  - "1080i inputs are converted to progressive encode output per the manual, but no output fps is stated, so no interlaced-derived mode is recorded."
+  - "No HDCP statement was found in the opened vendor page or manual; protected-input behavior is unknown."
 "research_status": "documented"
 "research_group": "encoded_oem"

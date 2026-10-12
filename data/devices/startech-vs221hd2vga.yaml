@@ -1,0 +1,41 @@
+"id": "startech-vs221hd2vga"
+"brand": "StarTech.com"
+"model": "VS221HD2VGA"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vs221hd2vga"
+"summary": "2x1 HDMI plus VGA to VGA converter switch with priority switching and EDID management; to 1920x1200 with encrypted HDMI blocked."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+  "host_interface": "Standalone converter switch; AC adapter included; mounting brackets"
+  "hdmi_input": "HDMI input converted to the VGA output; encrypted HDMI content is not displayed"
+  "passthrough": "Single switched VGA output with EDID pass-through, copy and emulation; manual or priority selection"
+  "capture_summary": "No capture; HDMI/VGA conversion and switching appliance to 1920x1200/1080p"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion and switching"
+  "os_support": "Standalone operation"
+  "audio": "Audio support stated without detail"
+  "dimensions": "8.4 x 5.9 x 2.0 cm; 172 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states digitally encrypted content from the HDMI source will not be displayed on the VGA display."
+    "scope": "passthrough"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/vs221hd2vga_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vs221hd2vga"
+    "title": "StarTech.com VS221HD2VGA converter switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vs221hd2vga_datasheet.pdf"
+    "title": "StarTech.com VS221HD2VGA datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "VGA-output mirror of the VS221VGA2HD; for an HDMI-output setup the vendor points to that sibling."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

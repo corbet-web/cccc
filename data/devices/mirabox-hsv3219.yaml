@@ -1,0 +1,52 @@
+"id": "mirabox-hsv3219"
+"brand": "Mirabox"
+"model": "HSV3219"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://web.archive.org/web/20240418234808/https://miraboxbuy.com/collections/capture-card/products/mirabox%C2%AE-2021-real-4k-usb3-1-capture-card"
+"summary": "USB 3.1 HDMI box with added USB-C input; 4K30 NV12 and 1080p60 YUY2 capture claimed."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 with added USB-C input; OBS, Zoom, Teams, Twitch, YouTube, Facebook Live, PotPlayer and VLC named"
+  "hdmi_input": "Vendor claims compatibility with 4K@60Hz, 1080p and 720p HDMI devices; input bullet states 1080p60 HDR input while the page also claims NV12 4K30 capture"
+  "passthrough": "HDMI loop-out claimed up to 1080p60 with HDR and zero latency"
+  "capture_summary": "4K30 NV12; 1080p60 YUY2"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20240418234808/https://miraboxbuy.com/collections/capture-card/products/mirabox%C2%AE-2021-real-4k-usb3-1-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20240418234808/https://miraboxbuy.com/collections/capture-card/products/mirabox%C2%AE-2021-real-4k-usb3-1-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows 7/8/10, Mac OS and Linux claimed"
+  "audio": "3.5 mm audio-out and mic-in for monitoring and voice pickup"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240418234808/https://miraboxbuy.com/collections/capture-card/products/mirabox%C2%AE-2021-real-4k-usb3-1-capture-card"
+    "title": "Mirabox 2021 NEW 1080P USB3.1 Capture Card vendor page (archived 2024)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page title carries no model number; model HSV3219 is attributed from the vendor CDN image filenames (3219-*) on that page, matching the confirmed HSV3218 page pattern."
+  - "One bullet says Real 1080P@30Hz USB3.1 Capture while the page twice claims 1080p60 and NV12 4K30 capture; the conflict is preserved here and the 1080p30 bullet is not recorded as a separate mode."
+  - "HDR is claimed for HDMI input and passthrough only, not for capture, so HDR stays null on both modes."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

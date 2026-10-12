@@ -1,0 +1,28 @@
+"id": "atomos-connect-h2s"
+"brand": "Atomos"
+"model": "Connect H2S"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Battery-powered HDMI-to-SDI converter; converts one HDMI input to two 3G/HD/SD-SDI outputs up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; internal battery plus NP-series battery plate; AC adapter included"
+  "hdmi_input": "1 x HDMI input with embedded audio"
+  "conversion": "1 x HDMI input to 2 x 3G/HD/SD-SDI outputs with timecode and trigger pass-through"
+  "formats": "1080p60/59.94/50/30/29.97/25/24/23.98, 1080psF, 1080i60/59.94/50, 720p60/59.94/50, 486i/480i/576i"
+  "power": "Internal battery up to 1 hour; NP-series batteries up to 30 hours; AC supply included; 2 W while converting"
+  "dimensions": "45.0 x 76.5 x 34.0 mm; 113 g without battery"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170417003054/https://www.atomos.com/connect"
+    "title": "Atomos Connect converter page with H2S/S2H specs (archived 2017)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This is the battery-powered H2S, distinct from the AC-powered Connect-AC H2S."
+"research_status": "documented"
+"research_group": "professional_capture"

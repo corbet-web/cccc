@@ -1,0 +1,140 @@
+"id": "accsoon-cineview-m7"
+"brand": "Accsoon"
+"model": "CineView M7"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineview-m7/"
+"summary": "7-inch 4K60 monitor-recorder with HDMI 2.0 and 3G-SDI; records to SD/USB, live streams over Wi-Fi, no wireless video link."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone 7-inch touchscreen monitor-recorder; SD card slot and USB 3.0 Type-C for external storage; NP-F, DC or USB-C PD powered"
+  "display": "7-inch 1920x1080 capacitive touchscreen, 1000 nits, 1000:1, factory calibrated with 1D/3D LUT support"
+  "hdmi_input": "HDMI 2.0 input; DCI 4K and UHD up to 60fps, 1080p60, 1080i and 720p"
+  "sdi_input": "3G SDI input; 1080p up to 60fps Level A/B and 1080i"
+  "passthrough": "HDMI 2.0 and 3G-SDI outputs with SDI/HDMI cross conversion, up/down conversion and LUT-box output"
+  "capture_summary": "On-device recording to SD card or USB storage; recording resolution and frame rate follow the HDMI output configuration up to DCI 4K60"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "On-device recording to SD card or USB storage; recording codec and bitrate options are adjustable but not named in the opened sources"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "On-device recording to SD card or USB storage; recording codec and bitrate options are adjustable but not named in the opened sources"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "On-device recording to SD card or USB storage; recording codec and bitrate options are adjustable but not named in the opened sources"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i50 input; on-device recording to SD card or USB storage"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i59.94/60 input; on-device recording to SD card or USB storage"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "On-device recording to SD card or USB storage; recording codec and bitrate options are adjustable but not named in the opened sources"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "On-device recording to SD card or USB storage; recording codec and bitrate options are adjustable but not named in the opened sources"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i50 input; on-device recording to SD card or USB storage"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i59.94/60 input; on-device recording to SD card or USB storage"
+      "source_url": "https://accsoon.com/cineview-m7-series/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Recording with adjustable video/audio bitrates, encoder type and clip size to SD card or USB drive; encoder options not named; Wi-Fi live streaming with adjustable bitrate and encoder; Frame.io C2C upload"
+  "audio": "3.5 mm TRS microphone input and CTIA headphone jack; 16-bit 48 kHz sampling; HDMI/SDI embedded audio"
+  "os_support": "Android-based smart monitor OS; Bluetooth headphone support"
+  "dimensions": "182.2 x 120.7 x 31.5 mm; 476 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineview-m7-series/"
+    "title": "CineView M7 series page with per-model comparison and full input/output format tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://accsoon.com/wp-content/uploads/2026/03/CineView-M7-User-Manual-EN-CN.pdf"
+    "title": "CineView M7 user manual (record settings, SD/USB storage, live streaming, I/O formats)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The base M7 has no wireless video transmission; only the Pro and M7H Pro models transmit and receive."
+  - "The vendor states all recording resolution and frame rate are identical to the real-time HDMI output configuration; the recording file codec is not named in the opened sources."
+  - "The SDI input table lists 1080p and 1080i only, so no SDI 720p mode is recorded."
+  - "No HDCP statement was found in the opened vendor sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

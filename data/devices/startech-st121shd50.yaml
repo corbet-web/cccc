@@ -1,0 +1,36 @@
+"id": "startech-st121shd50"
+"brand": "StarTech.com"
+"model": "ST121SHD50"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121shd50"
+"summary": "1080i HDMI-over-dual-CAT5e/6 kit to 50 m (1080p to 40 m on CAT6, shorter on CAT5) with PoC single-adapter power and EDID emulation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; dual CAT5e/6 RJ45 links; one adapter powers both units via PoC"
+  "hdmi_input": "HDMI input to 1080p (1920x1080); 1080i to 50 m on CAT6 or solid CAT5e (40 m stranded CAT5e); 1080p to 40 m on CAT6, 20 m on solid CAT5 and 16 m on stranded CAT5"
+  "passthrough": "Point-to-point extension only; EDID emulation for display compatibility"
+  "capture_summary": "No capture; 1080p/1080i HDMI extension appliance (50 m at 1080i; 1080p shorter)"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "HDMI audio extension stated"
+  "dimensions": "3.1 x 2.0 x 0.8 in [80.0 x 51.0 x 21.0 mm]; 11.1 oz [314.0 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121shd50"
+    "title": "StarTech.com ST121SHD50 HDMI over dual CAT5 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121shd50_datasheet.pdf"
+    "title": "StarTech.com ST121SHD50 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Uses two parallel CAT5e/6 runs; reach varies by solid/stranded and CAT5e/CAT6 grade per the datasheet table."
+  - "Corrected 2026-10-11: 50 m is the 1080i reach; 1080p reaches 40 m on CAT6 and 16-20 m on CAT5 per the datasheet table."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

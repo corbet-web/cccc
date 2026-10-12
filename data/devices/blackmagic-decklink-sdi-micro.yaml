@@ -1,0 +1,57 @@
+"id": "blackmagic-decklink-sdi-micro"
+"brand": "Blackmagic Design"
+"model": "DeckLink SDI Micro"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "Miniature M.2 3G-SDI capture and playback card for SD and HD formats up to 1080p60 with reference input."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 PCI Express 1 lane generation 3, B and M key type 2260 and 2280"
+  "capture_summary": "1080p60 simultaneous capture and playback via 3G-SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No codec list is published for this model; capture format unverified"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (SDI Micro section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor publishes no supported-codec list and no audio statement for this model, so format and audio stay unknown."
+  - "No HDR support is stated for this model."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,87 @@
+"id": "zowietek-hd-portable-megadvr"
+"brand": "Zowietek"
+"model": "HD Portable MegaDVR 30421-030"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20191208175407/https://www.zowietek.com/product/hd-portable-megadvr/"
+"summary": "Discontinued battery-powered 1080p60 H.264 portable recorder with HDMI, SDI and DVI inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+  "host_interface": "10/100 Ethernet for RTSP streaming"
+  "hdmi_input": "HDMI input; DVI via HDMI/DVI adapter or cable"
+  "sdi_input": "HD/3G SDI input with SDI loop out"
+  "passthrough": "SDI loop out"
+  "capture_summary": "1080p60 and 1080p30 H.264/MPEG4 local files from HDMI or SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175407/https://www.zowietek.com/product/hd-portable-megadvr/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175407/https://www.zowietek.com/product/hd-portable-megadvr/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175407/https://www.zowietek.com/product/hd-portable-megadvr/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208175407/https://www.zowietek.com/product/hd-portable-megadvr/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 HP and MPEG-4 SP max 12 Mbps"
+  "encoded_host_output": "RTSP streaming over LAN"
+  "standalone_recording": "USB flash drive, USB HDD and SD card; internal battery for about 5 hours"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "External gain-adjustable microphone input; AAC stereo"
+  "os_support": "Preview on LCD or external monitor; PC imports files via USB or card reader"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "102 x 82 x 39 mm aluminum case; 320 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191208175407/https://www.zowietek.com/product/hd-portable-megadvr/"
+    "title": "Archived Zowietek HD Portable MegaDVR page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; lists 1080p25/30/50/60 recording, HDMI/SDI/DVI inputs, P/N 30421-030."
+"notes":
+  - "Discontinued predecessor of the megaDVR II and III. DVI input is stated but its recording frame rate is not, so modes are recorded for HDMI and SDI only. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

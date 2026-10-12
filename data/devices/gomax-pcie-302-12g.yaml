@@ -1,0 +1,52 @@
+"id": "gomax-pcie-302-12g"
+"brand": "GoMax"
+"model": "PCIE-302-12G"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1047"
+"origin": "Taiwan"
+"summary": "PCIe 12G-SDI capture card; 4K60 capture with 4K60 SDI loopout."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe Gen 3 x4"
+  "sdi_input": "12G/6G/3G/HD/SD-SDI input up to 4K60"
+  "passthrough": "12G-SDI loopout up to 4K60"
+  "capture_summary": "4K60; 1080p60 and lower SDI rates in input table"
+  "onboard_encoding": "Software compression stated; no onboard H.264/H.265 output documented"
+  "audio": "SDI embedded audio and mono microphone input; loopout up to 7.1 channels"
+  "dimensions": "180 g; bracket form factor"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "Formats RGB, YUY2, NV12, I420 and MJPEG listed without a per-format rate matrix"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1047"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "3G-SDI input row; per-format rate matrix not published"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1047"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1047"
+    "title": "GoMax PCIE-302-12G 12G-SDI PCIe capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Input table covers 12G/6G/3G/HD rates with cable equalization distances; only peak modes recorded here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

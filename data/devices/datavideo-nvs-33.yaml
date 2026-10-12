@@ -1,0 +1,61 @@
+"id": "datavideo-nvs-33"
+"brand": "Datavideo"
+"model": "NVS-33"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/us/product/NVS-33"
+"summary": "Single-channel H.264 streaming encoder and MP4 recorder with HDMI and SDI inputs; up to 1080p60."
+"specs":
+  "host_interface": "Ethernet plus SD card recording; standalone appliance"
+  "hdmi_input": "1x HDMI with embedded audio"
+  "sdi_input": "1x HD-SDI with embedded audio"
+  "passthrough": null
+  "capture_summary": "1080p60 H.264 stream and/or record; simultaneous record-plus-stream capped at 1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Record-only up to 15-16 Mbps at 1080p50/60; simultaneous record-plus-stream capped at 10 Mbps 1080p25/30"
+      "source_url": "https://datavideo.com/us/product/NVS-33"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Record-only up to 15-16 Mbps at 1080p50/60; simultaneous record-plus-stream capped at 10 Mbps 1080p25/30"
+      "source_url": "https://datavideo.com/us/product/NVS-33"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC Main/High Profile Level 4.1; record-only up to 16 Mbps, stream-only up to 10 Mbps at 1080p50/60"
+  "standalone_recording": "MP4 to SD card; NTFS, FAT32 and exFAT for continuous recording without file-size limits"
+  "os_support": "Standalone operation with web UI; front-panel stream/record buttons"
+  "audio": "SDI or HDMI embedded audio, RCA unbalanced stereo, or mixed"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://datavideo.com/us/product/NVS-33"
+    "title": "Datavideo NVS-33 H.264 Video Streaming Encoder and MP4 Recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/1825855/Datavideo-Nvs-33.html"
+    "title": "Datavideo NVS-33 instruction manual (manual-host copy)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor product page states record-only up to 16 Mbps at 1080p50/60 while the manual states up to 15 Mbps; the conflict is preserved and the lower manual figure is not treated as a separate mode."
+"research_status": "documented"
+"research_group": "professional_capture"

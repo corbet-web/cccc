@@ -1,0 +1,59 @@
+"id": "roland-vc-100uhd"
+"brand": "Roland"
+"model": "VC-100UHD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vc-100uhd/"
+"origin": "Japan"
+"summary": "12G-SDI/HDMI 4K scaler and converter with UVC USB streaming output up to 1080p in SDR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-B for UVC streaming output and UAC audio; USB-A host for flash drive; RJ45 for remote control"
+  "hdmi_input": "HDMI 4K type A with HDCP 1.4 and 2.2 support; up to 2160p60 plus high-refresh HD timings"
+  "sdi_input": "12G-SDI BNC input per SMPTE 2082, 2081, 424M and below; formats up to 2160p60 including DCI 4K"
+  "conversion": "4K scaler with down conversion, ROI control, frame-rate conversion up to 240 Hz, deinterlacing, color correction and HDR to SDR conversion; SDI/HDMI through outputs"
+  "capture_summary": "1080p and 720p UVC uncompressed 4:2:2 8-bit USB streaming at full or half the system frame rate; SDR"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": false
+      "conditions": "UVC uncompressed 4:2:2 8-bit streaming at full or half the system frame rate; SDR Rec.601/709; pixel format name not stated."
+      "source_url": "https://proav.roland.com/global/products/vc-100uhd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": false
+      "conditions": "UVC uncompressed 4:2:2 8-bit streaming at full or half the system frame rate; SDR Rec.601/709; pixel format name not stated."
+      "source_url": "https://proav.roland.com/global/products/vc-100uhd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed UVC output; no onboard H.264/H.265 output documented"
+  "os_support": "USB output works with UVC-compatible streaming software; remote control over LAN"
+  "audio": "Embedded 12G-SDI and HDMI audio with patchbay, delay and EQ; analog line and balanced audio; USB stereo 48 kHz 16-bit"
+  "dimensions": "210 x 284.5 x 43 mm; 2.2 kg"
+"notes":
+  - "The vendor USB streaming list also names 640x480; only the 1080p and 720p rows are recorded as modes."
+  - "The switching path accepts HDR10 and HLG, but the USB streaming path is explicitly SDR, so the modes record hdr false."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vc-100uhd/specifications/"
+    "title": "Roland VC-100UHD specifications (SDI/HDMI formats, USB streaming, HDCP)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI lists HDCP 1.4 and 2.2 support; conversion of protected content to USB capture is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vc-100uhd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

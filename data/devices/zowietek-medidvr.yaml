@@ -1,0 +1,90 @@
+"id": "zowietek-medidvr"
+"brand": "Zowietek"
+"model": "HD MediDVR 30371-010"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://enterprise.zowietek.com/products/medical-video-recorderr/"
+"summary": "First-generation medical 1080p60 H.264 recorder with universal HDMI, SDI, DVI, VGA and analog inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "10/100 Ethernet for RTSP/HTTP streaming"
+  "hdmi_input": "HDMI input; DVI-D preview output; VGA via DVI/VGA adapter; YPbPr component input"
+  "sdi_input": "HD/3G SDI input with SDI loop out"
+  "analog_input": "CVBS and S-Video inputs"
+  "passthrough": "SDI loop out and local DVI preview output"
+  "capture_summary": "1080p60 and 1080p30 H.264/MPEG4 local files from HDMI or SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/products/medical-video-recorderr/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/products/medical-video-recorderr/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/products/medical-video-recorderr/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/products/medical-video-recorderr/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 HP and MPEG-4 SP; three quality levels"
+  "encoded_host_output": "RTSP streaming over hospital network"
+  "standalone_recording": "Internal removable SATA HDD plus USB flash, USB HDD and SD card"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Onboard and external microphones; AAC stereo"
+  "os_support": "Live preview on LCD and DVI monitor; LANC remote and foot pedal control"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "320 x 165 x 110 mm; 2.98 kg without HDD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://enterprise.zowietek.com/products/medical-video-recorderr/"
+    "title": "Zowietek first-generation HD MediDVR spec page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page lists 1080p25/30/50/60 recording, universal inputs, P/N 30371-010/011/012/015."
+"notes":
+  - "Predecessor of the MD2; desktop bullet-shape housing. DVI, VGA and analog inputs are stated but their recording frame rates are not, so modes are recorded for HDMI and SDI only. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

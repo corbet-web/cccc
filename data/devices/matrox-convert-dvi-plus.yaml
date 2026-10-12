@@ -1,0 +1,37 @@
+"id": "matrox-convert-dvi-plus"
+"brand": "Matrox Video"
+"model": "Matrox Convert DVI Plus HD-SDI Scan Converter"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/#convert-dvi"
+"summary": "DVI-to-SDI scan converter with region-of-interest scaling, genlock and simultaneous analog and digital outputs."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone; PC or Mac user interface over USB, then standalone operation"
+  "dvi_input": "DVI-I (digital) input up to 1920x1200; HDMI and VGA sources via adapters"
+  "conversion": "Computer and DVI content to HD/SD-SDI with simultaneous analog component, S-Video and composite; mouse-defined region-of-interest scaling to the broadcast resolution"
+  "capture_summary": "No capture; computer-to-broadcast scan conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation after USB setup on PC or Mac"
+  "audio": "Stereo minijack in; embedded SDI audio and RCA out with audio-video sync maintained"
+  "genlock": "SD analog black burst or HD tri-level genlock with timing offsets"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_convert_dvi_plus_datasheet_0.pdf"
+    "title": "Convert DVI Plus datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Matrox legacy products support page listing Convert DVI and Convert DVI Plus"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Datasheet gives input and output connector lists without output frame-rate tables, so no capture mode is recorded."
+  - "Distinct from the original Convert DVI, which is a separate record; the shared rackmount kit fits both units."
+  - "No HDCP statement found in the datasheet."
+"research_status": "documented"
+"research_group": "professional_capture"

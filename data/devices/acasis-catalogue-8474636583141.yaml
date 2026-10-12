@@ -6,14 +6,29 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-4k-hdmi-capture-card-usb-3-0-hdmi-to-usb-a-c-1080p-60fps-vc-002"
 "summary": "Acasis 4K 30Hz HDMI HD USB-A/C Switch Video Capture Card 1080P 60FPS"
 "specs":
-  "host_interface": "Not yet extracted"
-  "hdmi_input": "Not yet separately verified"
-  "passthrough": "Not yet separately verified"
-  "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction"
-  "capture_modes": []
-  "onboard_encoding": "Not yet extracted"
-  "encoded_host_output": "Not yet extracted"
-"chipset_claims": []
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2-in-1 USB-A and USB-C; USB 3.0 or faster required, no USB 2.0"
+  "hdmi_input": "Single HDMI input up to 4K30; consoles, cameras and DSLRs listed as sources"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "1080p60 output stated; 4K30 is input only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-hdmi-capture-card-usb-3-0-hdmi-to-usb-a-c-1080p-60fps-vc-002"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 output not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows, Mac OS, Android and Linux stated without versions; phones need video transmission support"
+"chipset_claims":
+  - "statement": "Page names an MS2130 high-performance chip."
+    "source_url": "https://www.acasis.com/products/acasis-4k-hdmi-capture-card-usb-3-0-hdmi-to-usb-a-c-1080p-60fps-vc-002"
+    "evidence_type": "manufacturer"
 "hdcp_claims": []
 "offers":
   - "seller": "ACASIS direct"
@@ -32,8 +47,8 @@
   - "url": "https://www.acasis.com/products/acasis-4k-hdmi-capture-card-usb-3-0-hdmi-to-usb-a-c-1080p-60fps-vc-002"
     "title": "Acasis 4K 30Hz HDMI HD USB-A/C Switch Video Capture Card 1080P 60FPS"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+    "checked_at": "2026-10-11"
+    "notes": "Product page opened 2026-10-11; capture, input, chipset and OS details extracted."
   - "url": "https://www.acasis.com/products.json?limit=250"
     "title": "ACASIS live retail catalogue"
     "kind": "manufacturer"
@@ -45,6 +60,7 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-"research_status": "unverified_lead"
+  - "Product page reviewed 2026-10-11; 4K30 is input only, 1080p60 is the stated output."
+  - "Related model acasis-vc-002pro (VC-002Pro) is the 4K60 edition; kept as a separate record."
+"research_status": "partial"
 "research_group": "Chinese consumer brands"

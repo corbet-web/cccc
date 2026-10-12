@@ -1,0 +1,49 @@
+"id": "rgblink-msp331"
+"brand": "RGBlink"
+"model": "MSP 331 601-0331-01-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=228"
+"summary": "Discontinued first MSP 331 HDMI to USB-C capture dongle: 4K30 and 1080p120 capture with 4K60 loop."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C for capture preview and record plus power; 3 Gbps USB-C bandwidth; USB 3.0 with USB 2.0 backward compatibility; 5 V/1 A; 2.5 W max"
+  "hdmi_input": "HDMI 2.0 input plus loop to 2160p60 and 4096x2160p60 with HDCP 2.2"
+  "passthrough": "HDMI loop output of the input signal"
+  "capture_summary": "USB-C capture at 4K30 and 1080p120; capture pixel formats not stated; 4K50/60 inputs capture at up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Spec states USB-C capture preview/record to 4K30 and 1080p120; the 4K30 row names no 3840 vs 4096 size so only the explicit 1080p120 row becomes a mode."
+      "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202202100934018594.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No encoding stated; third-party UVC and UAC software named as OBS, Zoom and vMix"
+  "encoded_host_output": "UVC and UAC host output; capture, record and stream on Android phones per the key features"
+  "uvc_uac": "Compatible with UVC and UAC protocols per the key features"
+  "os_support": "Windows 7/8/8.1/10, macOS and Linux with plug and play; capture, record and stream on Android phones"
+  "audio": "3.5 mm microphone in and line out"
+  "dimensions": "80.5 x 80.5 x 23 mm; 0.05 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI input and loop support to 4K60 4:4:4 with HDCP 2.2 and backward compatibility; encrypted capture behavior is not stated."
+    "scope": "passthrough"
+    "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202202100934018594.pdf"
+    "evidence_type": "manufacturer"
+    "status": "claimed_supported"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202202100934018594.pdf"
+    "title": "Archived RGBlink MSP 331 Specification V1.0 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the MSP 331U Gen1/Gen2 family; color space 8-bit RGB/YCbCr and 10-bit RGB/YCbCr 4:2:2 without an HDR statement, so HDR stays unknown."
+"research_status": "documented"
+"research_group": "professional_capture"

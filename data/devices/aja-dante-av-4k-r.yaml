@@ -1,0 +1,35 @@
+"id": "aja-dante-av-4k-r"
+"brand": "AJA Video Systems"
+"model": "Dante AV 4K-R"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.aja.com/products/dante-av-4k-r"
+"origin": "United States"
+"summary": "Dante AV Ultra receiver decoding 1 GigE JPEG 2000 IP video to 12G-SDI and HDMI 2.0 outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone converter; standard 1 GigE Dante network plus Dante Controller on Mac/PC"
+  "passthrough": "1x 12G-SDI plus 1x HDMI 2.0 decoded outputs; decode-only path, no capture"
+  "capture_summary": "No capture; Dante AV Ultra decode to 12G-SDI and HDMI"
+  "capture_modes": []
+  "onboard_encoding": "Dante AV Ultra (optimized JPEG 2000 FPGA implementation); unicast or multicast to 700 Mbps"
+  "encoded_host_output": "Decoded baseband outputs from Dante AV Ultra over 1 GigE"
+  "audio": "Dante audio-over-IP to embedded SDI/HDMI audio outputs"
+"notes":
+  - "Receive-side counterpart of Dante AV 4K-T, which is recorded separately."
+  - "The spec lists HDCP 2.2 and 2.3 copy protection for the network path; whether protected streams are decoded or blocked is unverified, so the claim stays unknown."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec lists HDCP 2.2 and 2.3 copy protection for the network path; protected-stream decode behavior unverified."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/dante-av-4k-r"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/dante-av-4k-r"
+    "title": "Dante AV 4K-R receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

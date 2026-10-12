@@ -1,0 +1,73 @@
+"id": "blackmagic-video-assist-3g-5in"
+"brand": "Blackmagic Design"
+"model": "Video Assist 5\" 3G"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist"
+"summary": "5-inch HD monitor-recorder with 3G-SDI and HDMI inputs; records ProRes and DNxHD to a single SD card."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone monitor-recorder; USB Type-C for webcam out, setup, software updates and utility control"
+  "hdmi_input": "1 x HDMI video input; supported formats up to 1080p60"
+  "capture_summary": "1080p60 ProRes and DNxHD recording to SD card"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "hdmi"
+      "conditions": "Recording to SD card; vendor lists ProRes 422 HQ, 422, LT and Proxy and states formats up to 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "sdi"
+      "conditions": "Recording to SD card; vendor lists ProRes 422 HQ, 422, LT and Proxy and states formats up to 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "DNxHD"
+      "codec": "DNxHD"
+      "input": "hdmi"
+      "conditions": "Recording to SD card; vendor lists DNxHD 220x, 145 and 45 in QuickTime and MXF and states formats up to 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "DNxHD"
+      "codec": "DNxHD"
+      "input": "sdi"
+      "conditions": "Recording to SD card; vendor lists DNxHD 220x, 145 and 45 in QuickTime and MXF and states formats up to 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ProRes and DNxHD recording to a single UHS-I SD card; USB webcam output"
+  "os_support": "Mac and Windows utility software"
+  "audio": "16 channels embedded SDI audio; 8 channels embedded HDMI audio"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+    "title": "Video Assist technical specifications (Video Assist 5 inch 3G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Single UHS-I SD slot; no external USB-disk recording on the 3G models."
+  - "No HDR support is listed for the 3G models."
+  - "Per-mode bit_depth stays null: the source states no per-codec depth, only device-level 4:2:2 sampling and 10-bit color precision, and the DNxHD mode lumps 220x with 8-bit 145/45 variants."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,47 @@
+"id": "matrox-monarch-edge-s1"
+"brand": "Matrox Video"
+"model": "Monarch EDGE S1 single-channel encoder/decoder (MDG2/ED10/I2)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/monarch-edge-s1/"
+"summary": "Single-channel SDI contribution appliance with simultaneous encode and return-feed decode; H.264 10-bit 4:2:2 to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "2x RJ45 100/1000Base-T Ethernet; standalone appliance, no host bus"
+  "sdi_input": "1x 3G-SDI input with 1x 3G-SDI output for simultaneous encode/decode; input streams at up to 1080p60"
+  "capture_summary": "H.264 encode of 1080p@60 at multiple bitrates plus a 720p30 proxy from the single SDI input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Single-input encode density example per datasheet: 1080p@60 at multiple bitrates plus 720p30 proxy"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/03/en-monarch-edge-s1-datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC to High 4:2:2 profile, level 5.2; video to 120 Mbps per stream"
+  "encoded_host_output": "SRT, MPEG-2 TS and RTP/RTSP; RTMP on the encoder side"
+  "decode_note": "Simultaneous 1:1 encode/decode; decodes the program return feed while encoding the contribution feed."
+  "os_support": "Monarch EDGE Command Center web UI and Control Hub Windows app; REST API"
+  "audio": "16 embedded SDI audio channels; AAC-HE/LC and PCM; balanced analog in and out via optional cable"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/monarch-edge-s1/"
+    "title": "Monarch EDGE S1 product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/03/en-monarch-edge-s1-datasheet.pdf"
+    "title": "Monarch EDGE S1 datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Encode-plus-decode appliance categorized as ip_encoder because it encodes; decode capability is described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

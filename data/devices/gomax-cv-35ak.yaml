@@ -1,0 +1,32 @@
+"id": "gomax-cv-35ak"
+"brand": "GoMax"
+"model": "CV-35AK"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/984"
+"origin": "Taiwan"
+"summary": "12G/6G/3G/HD-SDI to HDMI 2.0 converter with audio extractor and loopout."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 2.0 compliant output; 4K UHD timings to 2160p60 stated"
+  "sdi_input": "12G/6G/3G/HD-SDI input; 12G 2160p60 stated"
+  "conversion": "SDI converted to HDMI in pure-digital claimed lossless transformation"
+  "passthrough": "Low-jitter SDI local loop-out stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio with 7.1/5.1 support and analog stereo output"
+  "formats": "4:2:2 video sampling stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/984"
+    "title": "GoMax CV-35AK 12G-SDI to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Non-capture sibling of the CV-35CAK capture-converter."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

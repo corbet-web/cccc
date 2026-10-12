@@ -1,0 +1,30 @@
+"id": "osprey-hsc-2"
+"brand": "Osprey Video"
+"model": "HSC-2"
+"category": "converter"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/converters"
+"summary": "End-of-life USB-powered HDMI to dual 3G-SDI micro converter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; USB powered"
+  "hdmi_input": "1 HDMI input; 2 3G-SDI outputs"
+  "passthrough": "Not applicable; format converter"
+  "capture_summary": "No capture; HDMI-to-SDI conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/converters"
+    "title": "Video converters product page (HSC-2, SKU 97-21102, EOL)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Converters record no capture modes; conversion direction is described in specs."
+  - "The vendor marks this model EOL on the converters page."
+"research_status": "documented"
+"research_group": "professional_capture"

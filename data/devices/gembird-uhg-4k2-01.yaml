@@ -1,0 +1,57 @@
+"id": "gembird-uhg-4k2-01"
+"brand": "Gembird"
+"model": "UHG-4K2-01"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "USB HDMI grabber with 4K60 input and pass-through, UVC output and analog audio in and out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 and 2.0 compatible; UVC video and UAC audio"
+  "hdmi_input": "HDMI input and output; 3840x2160 at 60 Hz and 1080p at 60 Hz with 8, 10 and 12-bit colour depth"
+  "passthrough": "HDMI pass-through output; 4K60 stated"
+  "capture_summary": "USB output of 3840x2160 at 60 Hz or 1080p at 60 Hz in YUV or JPEG form"
+  "onboard_encoding": "No named hardware encoder; JPEG output mentioned alongside YUV"
+  "audio": "L-PCM; analog microphone input and stereo audio output"
+  "dimensions": "42 x 40 x 11 mm"
+  "uvc_uac": "UVC and UAC stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Seller describes USB output as YUV/JPEG at 4K60; exact format ambiguous"
+      "source_url": "https://www.kenable.co.uk/usb-cables-adapters/usb-accessories/usb-devices/usb-hdmi-video-audio-grabber-capture-4k-resolutions-with-pass-through-hdmi-011643"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Seller describes USB output as YUV/JPEG at 1080p60; exact format ambiguous"
+      "source_url": "https://www.kenable.co.uk/usb-cables-adapters/usb-accessories/usb-devices/usb-hdmi-video-audio-grabber-capture-4k-resolutions-with-pass-through-hdmi-011643"
+      "evidence_type": "seller"
+"notes":
+  - "No Gembird product page was found for this model, so the record rests on a seller listing that mirrors vendor marketing text."
+"sources":
+  - "url": "https://www.kenable.co.uk/usb-cables-adapters/usb-accessories/usb-devices/usb-hdmi-video-audio-grabber-capture-4k-resolutions-with-pass-through-hdmi-011643"
+    "title": "Kenable seller listing for the Gembird UHG-4K2-01 with specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Seller lists HDCP 1.4 on the HDMI input and output without stating capture behaviour."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "seller"
+    "source_url": "https://www.kenable.co.uk/usb-cables-adapters/usb-accessories/usb-devices/usb-hdmi-video-audio-grabber-capture-4k-resolutions-with-pass-through-hdmi-011643"
+"chipset_claims": []
+"research_status": "partial"
+"research_group": "root-oem-frontends"

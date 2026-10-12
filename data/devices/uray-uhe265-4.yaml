@@ -1,0 +1,56 @@
+"id": "uray-uhe265-4"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-4"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-190.html"
+"summary": "Discontinued 4-channel HDMI UHD encoder, 4K30 on channels 1-2 and 1080p on channels 3-4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 x HDMI with HDCP support; channels 1-2 up to 4K, channels 3-4 up to 1080p"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4K30 on channels 1-2 and 1080p60 on lower inputs, H.265/H.264/MJPEG over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Channels 1 and 2"
+      "source_url": "http://web.archive.org/web/20211028181707/https://www.szuray.com/h-pd-190.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p or lower inputs; channels 3 and 4 cap at 1080p"
+      "source_url": "http://web.archive.org/web/20211028181707/https://www.szuray.com/h-pd-190.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264, MJPEG"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support with HD Blu-ray wording; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20211028181707/https://www.szuray.com/h-pd-190.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20211028181707/https://www.szuray.com/h-pd-190.html"
+    "title": "URayTech UHE265-4 product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

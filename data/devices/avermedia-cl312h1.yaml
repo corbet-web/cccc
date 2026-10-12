@@ -1,0 +1,40 @@
+"id": "avermedia-cl312h1"
+"brand": "AVerMedia"
+"model": "CL312H1"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CL312H1"
+"summary": "Low-profile PCIe card with two HDMI inputs capturing up to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen2 x4 (low profile)"
+  "hdmi_input": "HDMI 1.4a x2 (max input 4096x2160 at 30)"
+  "passthrough": "None documented"
+  "capture_summary": "2-channel 4096x2160 at 30"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "conditions": "2-channel recording"
+      "source_url": "https://professional.avermedia.com/product-detail/CL312H1"
+      "evidence_type": "manufacturer"
+  "video_format": "YUV444 / YUV422 / YUV420 / RGB variants; 8-bit and 10-bit; per-format frame-rate limits not established"
+  "onboard_encoding": "Software encoding"
+  "audio": "HDMI embedded PCM at 32/44.1/48 kHz"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux kernel 2.6.14 and later"
+  "dimensions": "180 x 68.78 mm; 16 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CL312H1"
+    "title": "CL312H1 2-channel PCIe frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Lower-rate per-channel modes (for example 1080p60) are not broken out on the vendor page, so only the stated 4K30 maximum is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

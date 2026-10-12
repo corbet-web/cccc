@@ -1,0 +1,67 @@
+"id": "zowietek-e700"
+"brand": "Zowietek"
+"model": "HD Video Encoder E700 90491-700"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20191208190525/https://www.zowietek.com/product/hd-video-encorder-board/"
+"summary": "Discontinued 1080p30 H.264 HiP streaming encoder board with DVI, VGA and HDMI inputs."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "vga"
+    - "hdmi"
+  "host_interface": "100/1000 Ethernet; configured over the network"
+  "hdmi_input": "HDMI input via DVI to HDMI adapter or cable; up to 1920x1080"
+  "dvi_input": "DVI-D/DVI-A unified input with DVI loop out"
+  "vga_input": "Analog and digital VGA signals via the unified DVI input"
+  "passthrough": "DVI loop out"
+  "capture_summary": "1080p30 H.264 High Profile IP streaming from DVI or HDMI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208190525/https://www.zowietek.com/product/hd-video-encorder-board/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI via DVI to HDMI adapter"
+      "os": null
+      "source_url": "http://web.archive.org/web/20191208190525/https://www.zowietek.com/product/hd-video-encorder-board/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 High Profile, 512 kbps to 6 Mbps, 1 to 30 fps adjustable"
+  "encoded_host_output": "Unicast, multicast, UDP/TCP on-demand, RTSP and ONVIF streaming"
+  "standalone_recording": "No local recording documented"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "AAC audio processing at 48 kHz stated; input path not detailed"
+  "os_support": "Configured by network equipment; SDK provided for development"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Data delay stated not over 150 ms; not a capture measurement"
+  "dimensions": "180 x 138 x 30 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20191208190525/https://www.zowietek.com/product/hd-video-encorder-board/"
+    "title": "Archived Zowietek HD Video Encorder E700 page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2019-12-08 snapshot; lists 1080p H.264 High Profile to 30 fps, unified DVI/VGA/HDMI input, P/N 90491-700."
+"notes":
+  - "Discontinued encoder board; vendor spells the product Encorder. The E600 named on the archived encoder category page has no spec page of its own and is not added. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

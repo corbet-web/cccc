@@ -1,0 +1,54 @@
+"id": "avmatrix-shark-s4-plus"
+"brand": "AVMATRIX"
+"model": "SHARK S4 PLUS"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/shakr-s4-plus-4-ch-sdi-hdmi-video-switcher/"
+"summary": "Portable 4-channel SDI/HDMI switcher with 10.1-inch display, USB-C capture output up to 1080p60, streaming and recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C output for capture and streaming on a host PC"
+  "hdmi_input": "2 x HDMI inputs, auto-detected, up to 1080p60"
+  "sdi_input": "2 x 3G-SDI inputs, auto-detected"
+  "video_outputs": "2 x HDMI PGM outputs, 1 x HDMI multiview output, configurable AUX output"
+  "streaming": "RTMP/SRT streaming over LAN; encode bitrate 2-32 Mbps CBR/VBR"
+  "recording": "USB disk and SD card program recording as MP4/TS"
+  "capture_summary": "USB Type-C capture output up to 1080p60; PGM and multiview outputs up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB Type-C capture output; vendor user manual lists USB Capture Out up to 1080p60."
+      "source_url": "https://www.bhphotovideo.com/lit_files/1092693.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Hardware streaming engine; program recording to USB disk and SD card"
+  "audio": "2 x HDMI plus 2 x SDI embedded audio and 2-channel MIC/line input; audio delay available"
+  "uvc_uac": "USB capture output for streaming software such as OBS, PotPlayer and vMix"
+  "display": "10.1-inch FHD IPS LCD display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/shakr-s4-plus-4-ch-sdi-hdmi-video-switcher/"
+    "title": "AVMATRIX SHARK S4 PLUS official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/lit_files/1092693.pdf"
+    "title": "AVMATRIX SHARK S4 PLUS vendor user manual (PDF via B&H)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://api.syntex.cz/media/document/32113/shark-h4-h4plus-s4-s4plus.pdf"
+    "title": "AVMATRIX SHARK H4/H4 PLUS/S4/S4 PLUS vendor datasheet (PDF via distributor mirror)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor product URL contains a typo (shakr-s4-plus) preserved as the canonical manufacturer URL."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

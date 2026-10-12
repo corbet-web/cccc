@@ -1,0 +1,43 @@
+"id": "magewell-pro-convert-sdi-plus-module"
+"brand": "Magewell"
+"model": "Pro Convert SDI Plus Module"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-sdi-plus-module"
+"summary": "Modator rack module encoding 3G-SDI input to NDI High Bandwidth at up to 2048x1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Modator slot interface; hot-swappable module for the Modator 2U chassis"
+  "sdi_input": "SD/HD/3G-SDI BNC input and loop through; max 2048x1080p60; 3G signals received up to 150 m"
+  "passthrough": "SDI loop through of the input signal"
+  "capture_summary": "NDI High Bandwidth to 2048x1080p60 4:2:2 8-bit; 16-channel embedded audio"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-sdi-plus-module"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth real-time encoding, NDI 6.2"
+  "encoded_host_output": "NDI High Bandwidth over the chassis network; control via WebUI, Control Hub and HTTP APIs"
+  "os_support": "Chassis-managed module; control through web UI and Control Hub"
+  "audio": "16-channel SDI embedded input and NDI-embedded output"
+  "dimensions": "184.4 x 30.0 x 81.5 mm; about 296 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-sdi-plus-module"
+    "title": "Pro Convert SDI Plus Module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This module page states NDI 6.2 while the 12G SDI module page states NDI 6.3."
+  - "Vendor page states HDR HLG support; per-mode HDR capture is not established."
+"research_status": "documented"
+"research_group": "professional_capture"

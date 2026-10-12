@@ -1,0 +1,34 @@
+"id": "kiloview-d260"
+"brand": "Kiloview"
+"model": "D260"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/decoders/d260/"
+"summary": "HD multi-interface IP decoder: 4 simultaneous 1080p60 H.264/H.265 streams (only 1 for NDI High Bandwidth) to dual HDMI plus 3G-SDI outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Dual Gigabit Ethernet; standalone appliance with web UI"
+  "capture_modes": []
+  "video_output": "2x HDMI plus 1x 3G-SDI, each up to 1920x1080p60; simultaneous, combined or mirrored with 1 to 4 stream layouts"
+  "decode_summary": "4-channel simultaneous 1080p60 H.264/H.265 decoding, including 1 channel NDI High Bandwidth"
+  "stream_input": "NDI High Bandwidth, NDI HX2/HX3, SRT, RTMP/RTMPS, HLS, TS over UDP, RTP, RTSP"
+  "audio": "4-channel SDI embedded, 2-channel HDMI embedded, 3.5 mm line out; AAC, MPEG-4/2, G.711, Opus, LPCM"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "multiview": "Custom 1 to 4-screen layouts with preview plus output mode"
+  "dimensions": "140 x 104 x 25 mm; 360 g"
+  "power": "DC 12V/1A; 8 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/decoders/d260/"
+    "title": "Kiloview D260 HD Multi-interface Video Decoder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: 4x 1080p60 H.264/H.265 decode with SDI plus dual HDMI to 1080p60, 1 to 4 layouts, interlaced and progressive."
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "No HDR or HDCP statement was found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

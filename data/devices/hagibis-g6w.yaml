@@ -1,0 +1,26 @@
+"id": "hagibis-g6w"
+"brand": "Hagibis"
+"model": "G6W"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/wireless-hdmi-transmitter--receiver-extender-kits-366"
+"summary": "5G wireless HDMI transmitter and receiver kit with 50 m range and HDMI plus VGA outputs."
+"specs":
+  "video_inputs_note": "Retrievable vendor text states no transmitter input; receiver outputs HDMI, VGA and audio, so no enum input interface is listed"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "conversion": "Wireless HDMI extension up to 50 m over 5G with low latency; receiver offers HDMI, VGA and audio outputs simultaneously or separately; up to 8 transmitters to one receiver; point-to-point plus software projection with copy and extended modes; landscape and portrait switching; one-click disconnection and reconnection"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/wireless-hdmi-transmitter--receiver-extender-kits-366"
+    "title": "Hagibis G6W Wireless HDMI Transmitter and Receiver Extender Kits"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "Resolution is not stated on the vendor page."
+  - "Transmitter input is unstated in retrievable text despite the HDMI product title, so no input interface is listed."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

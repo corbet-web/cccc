@@ -1,0 +1,28 @@
+"id": "uray-uhscvd265-1w-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHSCVD265-1W-4K"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-183.html"
+"summary": "Wireless 4K IP decoder to simultaneous SDI, HDMI, CVBS and VGA outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Ethernet or Wi-Fi"
+  "passthrough": "SDI, HDMI, CVBS and VGA outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes up to 4 IP streams to SDI, HDMI, CVBS and VGA, 4K30 and 1080p60"
+  "capture_modes": []
+  "decode_outputs": "SDI plus HDMI plus CVBS plus VGA simultaneously"
+  "onboard_decoding": "H.265, H.264, MJPEG; 4K30 and 1080p60 decode stated"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-183.html"
+    "title": "URayTech UHSCVD265-1W-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,34 @@
+"id": "startech-comp2vga"
+"brand": "StarTech.com"
+"model": "COMP2VGA"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/comp2vga"
+"summary": "Mains-powered composite/S-Video to VGA converter for playing consoles, VCRs and camcorders on a VGA monitor, with audio pass-through and PC/game push-button switching."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter; AC adapter included"
+  "passthrough": "VGA output to the monitor plus push-button switching with a second PC VGA input; audio pass-through to PC speakers"
+  "capture_summary": "No capture; composite/S-Video (NTSC 720x480, PAL 720x576) to VGA conversion to 1280x1024"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband analog conversion"
+  "os_support": "Standalone operation; no drivers"
+  "audio": "Audio pass-through to amplified PC speakers or headphones (headphone jack not supported on speaker-out port)"
+  "dimensions": "16.5 x 10.1 x 2.5 cm; 49 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/comp2vga"
+    "title": "StarTech.com COMP2VGA composite/S-Video to VGA converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/comp2vga_datasheet.pdf"
+    "title": "StarTech.com COMP2VGA datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Marketed as Video Game Jockey for consoles (Xbox, PS2, GameCube, Dreamcast era); works with the computer powered off."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

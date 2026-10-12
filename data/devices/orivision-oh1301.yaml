@@ -1,0 +1,30 @@
+"id": "orivision-oh1301"
+"brand": "Orivision"
+"model": "OH1301"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/Uncompressed-4K-60-HDMI-Fiber-Optic-Extender-pd562588348.html"
+"origin": "China, Nantong"
+"summary": "Uncompressed 4K60 HDMI fiber extender to 20 km over single-mode fiber with EDID and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over single-mode 1-core fiber; plug-and-play"
+  "hdmi_input": "HDMI input to 4096x2160 at 60 fps with 3D support; HDMI 2.0"
+  "conversion": "Uncompressed zero-delay extension to 20 km; EDID and RS232 control"
+  "audio": "Synchronous audio and video transmission"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/Uncompressed-4K-60-HDMI-Fiber-Optic-Extender-pd562588348.html"
+    "title": "Uncompressed 4K@60 HDMI Fiber Optic Extender (OH1301)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 4K60 extension to 20 km, HDMI 2.0, EDID, RS232."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "An EDID Mode and HDCP heading appears on the page but its body covers EDID only, so no HDCP claim is recorded."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

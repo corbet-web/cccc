@@ -1,0 +1,41 @@
+"id": "startech-st121hdbtl"
+"brand": "StarTech.com"
+"model": "ST121HDBTL"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdbtl"
+"summary": "HDBaseT HDMI kit with IR and serial extension; 4K30 to 35 m, 1080p60 to 70 m, YUV encoding with PoC power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link; adapter placeable at either end via PoC"
+  "hdmi_input": "HDMI input; 4096x2160 at 30 Hz to 35 m (3840x2160 listed as supported without a stated distance), 1080p60 to 70 m; YUV encoding with 4:4:4"
+  "passthrough": "Point-to-point extension with RS232 and IR extension/control"
+  "capture_summary": "No capture; HDBaseT HDMI extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "YUV video encoding stated for the extension path; codec not named"
+  "os_support": "Standalone operation"
+  "audio": "7.1-channel audio stated"
+  "dimensions": "3.6 x 2.6 x 1.1 in [92 x 66 x 27 mm]; 16.0 oz [452 g]"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 1.4 for the extender kit."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121hdbtl_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdbtl"
+    "title": "StarTech.com ST121HDBTL HDBaseT extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbtl_datasheet.pdf"
+    "title": "StarTech.com ST121HDBTL datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Serial/IR control variant of the 70 m HDBaseT line."
+  - "Corrected 2026-10-11: the 35 m 4K timing is 4096x2160 at 30 Hz; 3840x2160 is listed as supported without a distance. Dimensions added from the datasheet."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

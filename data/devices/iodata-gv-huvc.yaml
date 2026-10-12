@@ -1,0 +1,55 @@
+"id": "iodata-gv-huvc"
+"brand": "I-O DATA"
+"model": "GV-HUVC / GV-HUVC/S"
+"category": "usb_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-huvc"
+"origin": "Japan"
+"summary": "UVC HDMI-to-USB conversion adapter with 1080p60 capture; GV-HUVC/S is the same hardware with a longer USB cable."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1 Type-C (USB 3.0); USB 2.0 fallback limited to SD sizes"
+  "hdmi_input": "HDMI x1; inputs up to 1920x1080"
+  "passthrough": "No HDMI loop output documented"
+  "capture_summary": "1080p60 YUY2 over USB 3.0"
+  "onboard_encoding": "Software encoding; UVC output"
+  "os_support": "Windows 11/10 (64-bit) and 8.1, macOS 10.13 to 15 and 26, Chrome OS for browser-based meeting apps"
+  "hdr_capture": "HDR not supported"
+  "dimensions": "43 x 85 x 12 mm; 33 g"
+  "audio": "LPCM 48 kHz stereo"
+  "uvc_uac": "UVC stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "USB 3.0 connection; vendor states maximum recording resolution of 1080p at 60fps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-huvc/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "GV-HUVC/S is the same adapter bundled with an approximately 2 m USB A-C cable instead of the two cables of GV-HUVC; no spec difference is documented."
+  - "Lower output resolutions down to 640x360 over USB 3.0 and SD sizes over USB 2.0 are listed without explicit per-resolution frame-rate pairings, so only the stated 1080p60 maximum is recorded as a mode."
+  - "Vendor states no support for CEC, HDCP, HDR, 3D or 4K output."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the product does not support an HDCP function."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-huvc/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-huvc/spec.htm"
+    "title": "GV-HUVC specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.iodata.jp/product/av/capture/gv-huvc"
+    "title": "GV-HUVC product overview (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

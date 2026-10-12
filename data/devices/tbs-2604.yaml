@@ -1,0 +1,43 @@
+"id": "tbs-2604"
+"brand": "TBS"
+"model": "2604"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2604-4k-uhd-hd-h265-and-h264-hdmi-video-encoder.html"
+"summary": "Discontinued single-input HDMI 1.4a streaming encoder with Wi-Fi; dual-stream H.265/H.264 encode to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Ethernet plus 802.11n 2.4G Wi-Fi with web UI and Telnet"
+  "hdmi_input": "1x HDMI 1.4a input; HDMI resolutions to 3840x2160"
+  "capture_summary": "Single-channel 4K30 H.265/H.264 main stream plus H.264 sub stream over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Main stream; page states 4K30 maximum resolution"
+      "source_url": "https://web.archive.org/web/20190713174600/https://www.tbsdtv.com/products/tbs2604-4k-uhd-hd-h265-and-h264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 main stream plus H.264 sub stream; 0.8 to 30 Mbps, CBR/VBR/FIXQP"
+  "encoded_host_output": "H.265/H.264 over HTTP, RTSP, RTP, RTMP and UDP, ONVIF discovery"
+  "os_support": "Standalone operation with web UI and Telnet"
+  "audio": "HDMI and line-in audio; AAC and MP3 encoding"
+  "dimensions": "114 x 96 x 27 mm; 0.6 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20190713174600/https://www.tbsdtv.com/products/tbs2604-4k-uhd-hd-h265-and-h264-hdmi-video-encoder.html"
+    "title": "Archived TBS2604 4K UHD H.265 and H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2019 archived vendor page."
+  - "Superseded by the TBS2604V2, recorded separately."
+  - "No HDCP statement found in the fetched spec section."
+"research_status": "documented"
+"research_group": "encoded_oem"

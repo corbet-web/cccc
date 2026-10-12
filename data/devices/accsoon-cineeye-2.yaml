@@ -1,0 +1,38 @@
+"id": "accsoon-cineeye-2"
+"brand": "Accsoon"
+"model": "CineEye 2"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineeye-2/"
+"summary": "Pocket HDMI wireless transmitter to phones and tablets; 1080p60 with loop out, 500 ft at under 60 ms."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone pocket transmitter; NP-F battery powered; monitoring and recording in the phone app"
+  "hdmi_input": "HDMI input with HDMI loop output; 1080p up to 60fps, 1080i, 720p and 480p"
+  "passthrough": "Wireless transport to up to 4 iOS/Android devices; 500 ft line of sight, under 0.06 s latency, up to 20 channels"
+  "capture_summary": "No capture; wireless extension of HDMI up to 1080p60 to phones and tablets"
+  "capture_modes": []
+  "onboard_encoding": "Wi-Fi transmission; app-side audio and video recording with LUT support; no receiver hardware or file output on the unit"
+  "audio": "44.1/48 kHz 16/24-bit PCM embedded audio transported with video"
+  "os_support": "Monitoring via app on iOS 8.0+ and Android 7.0+"
+  "latency": "Under 0.06 s, camera latency not included"
+  "dimensions": "108 x 68.5 x 30 mm, antennas excluded; 200 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineeye-2/"
+    "title": "CineEye 2 product page with transmitter specification table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://accsoon.com/download-center/"
+    "title": "Accsoon download center describing CineEye 2 range, loop output and channel count"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter only; there is no dedicated CineEye 2 receiver hardware."
+  - "The vendor product page remains live and points to CineView models as current recommendations; no discontinuation statement was found."
+  - "No HDCP statement was found in the opened vendor sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

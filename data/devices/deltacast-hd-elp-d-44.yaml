@@ -1,0 +1,65 @@
+"id": "deltacast-hd-elp-d-44"
+"brand": "Deltacast"
+"model": "DELTA-hd-elp-d 44"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "http://web.archive.org/web/20201027095930/https://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-elp-d-44"
+"summary": "Discontinued 4-input 4-output HD and SD-SDI card with DIN connectors and genlock."
+"specs":
+  "host_interface": "PCIe Gen2 x4; low-profile, half-length"
+  "sdi_input": "4 inputs plus 4 outputs; HD-SDI, dual-link HD-SDI and SD-SDI stated; DIN 1.0/2.3; genlock reference input"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "HD capture with 4K 2160p to 30 listed"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "720p listed at 60/59.94/50/30/29.97/25/24/23.98."
+      "source_url": "http://web.archive.org/web/20201027095930/https://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-elp-d-44"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "4K 3840x2160 and 4096x2160 listed at 2160p30/29.97/25/24/23.98. No per-mode HDR statement, so HDR is left null."
+      "source_url": "http://web.archive.org/web/20201027095930/https://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-elp-d-44"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080i, 1080p and 1080psf family stated; per-timing frame rates follow the archived table rather than a single combined rate."
+      "source_url": "http://web.archive.org/web/20201027095930/https://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-elp-d-44"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the archived page"
+  "audio": "Embedding or de-embedding, up to 16 channels per HD-SDI link"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20201027095930/https://www.deltacast.tv/products/developer-products/sdi-cards/delta-hd-elp-d-44"
+    "title": "DELTA-hd-elp-d 44 archived product page (October 2020)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.deltacast.tv/products/product-list"
+    "title": "Deltacast current product list (model absent on 2026-10-11)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived page shows an active product with no EOL banner; discontinued status rests on absence from the current vendor product list, checked 2026-10-11."
+  - "No HDCP behaviour is stated on the archived page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

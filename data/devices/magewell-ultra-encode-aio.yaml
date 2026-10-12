@@ -1,0 +1,43 @@
+"id": "magewell-ultra-encode-aio"
+"brand": "Magewell"
+"model": "Ultra Encode AIO"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-encode-aio"
+"summary": "Standalone HDMI plus SDI streaming encoder; encodes one input or combines both, main stream 4K30 H.264/H.265."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Gigabit Ethernet; standalone, browser-based control"
+  "hdmi_input": "HDMI 1.4a and DVI-D to 4096x2160p60 plus SD/HD/3G/6G SDI to 4K30; one input encoded or both combined into one output"
+  "passthrough": "HDMI and SDI loop through listed"
+  "capture_summary": "Main stream 4096x2160p/3840x2160p to 30 fps plus sub stream; H.264/H.265 to 32 Mbps; NDI HX2/HX3"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "Single HDMI or SDI input, or both inputs combined into one encoded output."
+      "source_url": "https://www.magewell.com/tech-specs/ultra-encode-aio"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 dual-stream encoding; main stream to 32 Mbps, NDI HX3 to 62 Mbps"
+  "encoded_host_output": "H.264/H.265 over RTMP, RTMPS, SRT, RTSP, HLS, UDP/RTP, TVU ISSP, ZIXI and RIST; NDI HX2/HX3"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "edid_controls": "Custom EDID"
+  "audio": "HDMI embedded 8-channel and SDI embedded 16-channel input; up to 8 encoded audio streams; 3.5 mm line in and line out"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-encode-aio"
+    "title": "Ultra Encode AIO specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,71 @@
+"id": "datavideo-hrs-30"
+"brand": "Datavideo"
+"model": "HRS-30"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.datavideo.com/product/HRS-30"
+"summary": "Portable SDI recorder with 10.1 inch monitor; MPEG-2 MXF/MOV files to removable SSD."
+"specs":
+  "host_interface": "Standalone portable appliance; removable 2.5 inch SSD up to 1 TB; V-mount battery slot"
+  "sdi_input": "1x HD/SD-SDI with 8-channel embedded audio"
+  "passthrough": "SDI input loopthrough plus HDMI and SDI playback outputs"
+  "capture_summary": "1080p24, 1080i and 720p MPEG-2 recording in Long GOP or I-frame-only"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 24
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "1080p23.97/24 progressive SDI input"
+      "source_url": "https://www.datavideo.com/af/product/compare/13/HRS-30"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "1080i50/59.94/60 interlaced SDI input; 10 to 120 Mbps Long GOP or 80 to 125 Mbps I-frame-only"
+      "source_url": "https://www.datavideo.com/af/product/compare/13/HRS-30"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "720p50/59.94/60 SDI input"
+      "source_url": "https://www.datavideo.com/af/product/compare/13/HRS-30"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-2 Long GOP or I-frame-only, 4:2:0 or 4:2:2, 8 to 125 Mbps HD; uncompressed PCM 48 kHz 24-bit audio"
+  "standalone_recording": "MXF OP1A or MOV to removable SSD; NTFS file system"
+  "os_support": "Standalone operation; GPI control, timecode and genlock (black burst and tri-level)"
+  "audio": "8-channel SDI embedded in, 2-channel HDMI embedded out, 3.5 mm line out"
+  "preview_display": "10.1 inch IPS LCD, 1280 x 800"
+  "dimensions": "275 x 260 x 100 mm; desktop portable chassis"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datavideo.com/af/product/compare/13/HRS-30"
+    "title": "Datavideo HRS-30 portable recorder spec comparison (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.datavideo.jp/discontinues/hrs_30.html"
+    "title": "Datavideo Japan HRS-30 discontinued product page with full specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "All-in-one field recorder and monitor aimed at multi-camera EFP work; SSD-only storage is recommended since the bracket has no protective enclosure."
+  - "SD 480i/576i inputs are also supported but no SD mode is recorded here."
+"research_status": "documented"
+"research_group": "professional_capture"

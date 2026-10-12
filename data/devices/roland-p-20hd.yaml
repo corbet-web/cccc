@@ -1,0 +1,41 @@
+"id": "roland-p-20hd"
+"brand": "Roland"
+"model": "P-20HD"
+"category": "standalone_recorder"
+"manufacturer_url": "https://proav.roland.com/global/products/p-20hd/"
+"origin": "Japan"
+"summary": "Two-HDMI sports instant replay recorder with H.264 recording to SD card and MP4 export."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; USB-A host for flash drive, tablet and keyboard; LAN for remote control and FTP"
+  "hdmi_input": "2 x HDMI type A, multi-format up to 1080p; multi-format supported"
+  "capture_summary": "Instant replay H.264 recording to SD card with resolution or framerate priority; exact recording raster not stated"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Instant replay recording to SD/SDHC/SDXC as MPEG2-TS with H.264 High@L4.1 10 Mbps 8-bit 4:2:0; files export as MP4; the recorded raster and rate are not stated beyond the resolution/framerate priority choice, so no dimensions are recorded."
+      "source_url": "https://proav.roland.com/global/products/p-20hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.264 replay encoding; no USB video output on this model"
+  "standalone_recording": "MPEG2-TS recording to SD/SDHC/SDXC card with AAC audio; recording files export as MP4"
+  "os_support": "Standalone operation with 4.3 inch touch LCD; remote control over LAN and RS-232"
+  "audio": "RCA analog input plus embedded HDMI stereo; RCA output and headphone jack"
+  "dimensions": "265 x 216 x 87 mm; 2.1 kg"
+"notes":
+  - "No recording raster or rate is stated, so the mode records no dimensions; the HDMI program pipeline runs up to 1080p."
+"sources":
+  - "url": "https://proav.roland.com/global/products/p-20hd/specifications/"
+    "title": "Roland P-20HD specifications (inputs, recording mode and media)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

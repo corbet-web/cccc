@@ -1,0 +1,56 @@
+"id": "pengo-1080p-hdmi-grabber"
+"brand": "Pengo"
+"model": "1080p HDMI to USB-C Grabber 8RGR2-H01C01T0PE"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "Bus-powered HDMI to USB-C dongle that captures up to 1080p60 with no loop-through output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C (USB 3.0); USB 2.0 data uplink supported; bus-powered with USB-C to USB-A adapter included"
+  "hdmi_input": "HDMI 1.4b input up to 1080p60; 24-bit color; 4:4:4 sampling"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://static.bhphoto.com/lit_files/598716.pdf"
+      "evidence_type": "manual"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://static.bhphoto.com/lit_files/598716.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Output color spaces YUY2 and RGB listed without per-mode mapping; no onboard H.264/H.265 output documented"
+  "audio": "16-bit PCM HDMI audio at 48 kHz"
+  "os_support": "Windows 8 and above; Mac OS X 10.13 and above"
+  "dimensions": "42 x 240 x 14 mm including cable; 40 g"
+  "uvc_uac": "UVC stated"
+"notes":
+  - "The manual also lists 640x480p60, not recorded as a separate mode here."
+  - "The manual states HDCP and interlaced inputs (1080i, 720i, 480i) are not supported."
+  - "No brand-origin statement was found, so origin is left unverified."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states the grabber does not support HDCP and cannot record HDCP content such as DVD or Blu-ray players."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://static.bhphoto.com/lit_files/598716.pdf"
+    "evidence_type": "manual"
+"offers": []
+"sources":
+  - "url": "https://static.bhphoto.com/lit_files/598716.pdf"
+    "title": "Pengo HDMI to USB 3.0 1080p Grabber user manual (EN)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

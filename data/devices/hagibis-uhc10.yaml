@@ -6,6 +6,8 @@
 "manufacturer_url": "https://hagibis.com/products/hdmi-video-capture-cable-318"
 "summary": "Manufacturer claims pending hands-on verification."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB3.0 5Gbps"
   "hdmi_input": "4K60"
   "passthrough": "No HDMI loop-out documented"
@@ -38,8 +40,9 @@
   - "url": "https://hagibis.com/products/hdmi-video-capture-cable-318"
     "title": "Hagibis UHC10"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "notes":
-  - "PD100W input;below4K capture target retained."
-"research_status": "partial"
+  - "PD100W input; below 4K capture target retained."
+  - "Re-verified 2026-10-11: vendor page still states 4K@60Hz input, 1080p60 capture, YUY2/MJPEG formats, MS2130 and USB 3.0 5 Gbps."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

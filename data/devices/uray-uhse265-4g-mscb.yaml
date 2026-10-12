@@ -1,0 +1,54 @@
+"id": "uray-uhse265-4g-mscb"
+"brand": "URayTech/URayCoder"
+"model": "UHSE265-4G-MSCB"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-200.html"
+"summary": "Multi-SIM 4G bonding HDMI and SDI live encoder, 4K30 on HDMI and 1080p60 on SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "4G multi-SIM bonding"
+  "hdmi_input": "HDMI, up to 4K30"
+  "sdi_input": "SDI, up to 1080p60"
+  "passthrough": "No loop-out established in text"
+  "capture_summary": "4K30 on HDMI and 1080p60 on SDI over IP; video codec not stated in text"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; codec not stated in text"
+      "source_url": "https://www.szuray.com/h-pd-200.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; codec not stated in text"
+      "source_url": "https://www.szuray.com/h-pd-200.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Codec not stated in text"
+  "encoded_host_output": "IP streams over RTMP(S) and SRT"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Thin page with no video or audio encoding rows, so the modes keep codec null; research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-200.html"
+    "title": "URayTech UHSE265-4G-MSCB product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,45 @@
+"id": "tbs-2610"
+"brand": "TBS"
+"model": "2610"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2610-1-hdmi-and-2-av-cvbs-video-encoder.html"
+"summary": "Discontinued three-input encoder with one HDMI and two CVBS inputs; H.264 encode to 1080p60 over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone appliance; 100/1000M Ethernet with browser configuration"
+  "hdmi_input": "1x HDMI input; input resolutions to 1920x1080"
+  "analog_input": "2x CVBS inputs; SD timings listed among input resolutions"
+  "capture_summary": "1080p60 H.264 dual-stream IP encode; per-input encode sizes not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20200326162910/https://www.tbsdtv.com/products/tbs2610-1-hdmi-and-2-av-cvbs-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 baseline/main/high profile encoding; 16 Kbps to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264 TS streams over HTTP, RTSP, RTMP and UDP multicast/unicast, ONVIF"
+  "os_support": "Standalone operation with browser configuration"
+  "audio": "HDMI embedded, 2x AV and 3.5 mm audio with gain; AAC, MP3 and G.711 encoding"
+  "dimensions": "100 x 118 x 40 mm; 0.3 kg; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20200326162910/https://www.tbsdtv.com/products/tbs2610-1-hdmi-and-2-av-cvbs-video-encoder.html"
+    "title": "Archived TBS2610 1 HDMI plus 2 AV/CVBS video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2020 archived vendor page."
+  - "Predecessor of the TBS2611 with H.264-only encoding; the two models are recorded separately."
+  - "CVBS inputs have no stated encode size, so they carry no mode."
+"research_status": "documented"
+"research_group": "encoded_oem"

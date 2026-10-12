@@ -1,0 +1,50 @@
+"id": "atomos-ninja-raw"
+"brand": "Atomos"
+"model": "Ninja RAW"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/ninja-raw/"
+"summary": "5-inch 1500-nit HDMI-only monitor-recorder; records up to 6Kp30 RAW and 4Kp60 video to CFexpress or USB-C storage."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; CFexpress Type B slot and USB-C external storage"
+  "hdmi_input": "1 x HDMI 2.0 input and output, up to 6Kp30"
+  "capture_summary": "RAW up to 6Kp30; 4K DCI/UHD up to 60p; 1080p up to 120p; 720p up to 60p"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "conditions": "RAW up to 6Kp30 from compatible cameras; exact 6K raster not stated."
+      "source_url": "https://web.archive.org/web/20260610152939/https://www.atomos.com/product/ninja-raw/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20260610152939/https://www.atomos.com/product/ninja-raw/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20260610152939/https://www.atomos.com/product/ninja-raw/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ProRes RAW, ProRes RAW HQ, ProRes LT/422/422 HQ and H.265 pre-activated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260610152939/https://www.atomos.com/product/ninja-raw/"
+    "title": "Atomos Ninja RAW product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Unlike the TX models this unit has no SDI input and no built-in Wi-Fi; networking needs a USB-C adapter."
+  - "NDI and Avid DNx codecs are not offered on this model per the vendor comparison."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,32 @@
+"id": "rgblink-ask-nano-4k-usb-c"
+"brand": "RGBlink"
+"model": "ASK nano 4K USB-C 450-2003-01-1"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/wireless-video/ask-nano-4k-usb-c-version.html"
+"summary": "USB-C transmitter plus HDMI receiver wireless set: 4K30 in with 4K60 out over 802.11ac 5 GHz."
+"specs":
+  "input_interfaces": []
+  "host_interface": "USB-C TX stick powered by the source device; RX with USB-C power at 5 V/1 A"
+  "usb_input": "TX takes a male USB-C Alt-mode video input to 3840x2160p30 for laptops, tablets and phones"
+  "hdmi_output": "One HDMI output on RX to 3840x2160p60"
+  "passthrough": "802.11ac 5 GHz wireless between TX and RX with about 100 ms latency and 30 m line of sight"
+  "capture_summary": "Wireless extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding stated; wireless mirroring and extended display with AES-128 security"
+  "audio": "PCM audio"
+  "dimensions": "TX 93 x 28.3 x 13 mm at 50 g; RX 83 x 32 x 13 mm at 30 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/wireless-video/ask-nano-4k-usb-c-version.html"
+    "title": "ASK nano 4K USB-C version wireless collaboration product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The TX video input is USB-C Alt-mode from the source device, which is outside the input_interfaces vocabulary, so the list is empty and the USB path is described here."
+  - "Up to 4 transmitters to 1 receiver with one-key switching; Windows, iOS, Android and any HDMI-jack device named as supported."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

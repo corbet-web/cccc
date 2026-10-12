@@ -1,0 +1,29 @@
+"id": "acasis-sw-2201"
+"brand": "ACASIS"
+"model": "SW-2201"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-4k-60hz-bidirectional-hdmi-2-0-switch-splitter-2-in-1-out"
+"summary": "Bidirectional HDMI 2.0 switch and splitter; 4K60 stated for the base variant."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Two HDMI inputs in switch mode; one HDMI input in splitter mode"
+  "passthrough": "4K60 switching and splitting stated for the SW-2201 variant"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-4k-60hz-bidirectional-hdmi-2-0-switch-splitter-2-in-1-out"
+    "title": "Acasis 4k 60hz Bidirectional HDMI 2.1 KVM Switch/Splitter 2 in 1 Out"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Shared product page sells two variants; this record covers the SW-2201 4K 60Hz HDMI 2.0 Switch variant only."
+  - "Only the variant title establishes the 4K60 rate for SW-2201; detailed specs on the page describe the SW-2201Pro variant recorded separately."
+  - "Only one display shows at a time in splitter mode per the vendor page."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

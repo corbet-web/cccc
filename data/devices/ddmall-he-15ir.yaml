@@ -1,0 +1,36 @@
+"id": "ddmall-he-15ir"
+"brand": "DDMALL"
+"model": "HE-15IR"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/hdmi-ir-extender-100m-1"
+"summary": "USB-powered HDMI over Cat IR extender kit; 1920x1200p60 extension to 60 m with IR control and POC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat6/7 cable; USB-powered with power over cable; IR blaster and receiver included"
+  "hdmi_input": "HDMI input to 1920x1200p60 with zero delay and zero compression stated; auto-EDID"
+  "capture_summary": "No capture; point-to-point HDMI extension appliance with IR extension"
+  "capture_modes": []
+  "os_support": "Standalone operation; plug and play"
+  "audio": "Full range of HD audio including Dolby TrueHD, DTS-HD Master Audio, LPCM 7.1, DTS, Dolby-AC3 and DSD"
+  "power": "USB-powered with power over cable; power one side only; 1.7 W consumption stated"
+  "extension_range": "To 60 m over a single Cat6/7 cable"
+  "ir_control": "20 to 60 kHz wide-frequency IR control"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 1.4 with HDCP 1.2 compliance; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/hdmi-ir-extender-100m-1"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/hdmi-ir-extender-100m-1"
+    "title": "DDMALL HE-15IR HDMI IR extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "IR-capable variant of the 60 m HE-15 class extender; range and resolution are identical."
+"research_status": "documented"
+"research_group": "encoded_oem"

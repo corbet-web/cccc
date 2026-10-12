@@ -1,0 +1,57 @@
+"id": "epiphan-av-io-hd-plus"
+"brand": "Epiphan Video"
+"model": "AV.io HD+"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/av-io-hd-plus/tech-specs"
+"summary": "Current UVC grabber for HDMI sources; 1080p60 output in YUV 4:2:2."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0, USB 2.0"
+  "hdmi_input": "HDMI including audio; 3.5 mm analog audio input"
+  "capture_summary": "1080p60 output in YUV 4:2:2; input resolutions up to 1920x1200"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.epiphan.com/products/av-io-hd-plus/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "YUV 4:2:2 output to host over USB"
+  "os_support": "Windows 10, 11 and up; Mac OS X 10.10 and up; Linux distribution with kernel 3.5.0 or higher"
+  "uvc_uac": "UVC and UAC device"
+  "audio": "HDMI PCM input 16-bit and 24-bit at 32 kHz, 44.1 kHz and 48 kHz; 16-bit 48 kHz stereo output"
+  "latency": "Near zero claimed; third-party applications may add delay"
+  "dimensions": "90 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the device cannot capture from video sources protected by HDCP."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.epiphan.com/products/av-io-hd-plus/tech-specs"
+"sources":
+  - "url": "https://www.epiphan.com/products/av-io-hd-plus/tech-specs"
+    "title": "AV.io HD+ tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/compare-usb-video-grabbers/"
+    "title": "Compare USB capture cards"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/company/"
+    "title": "Epiphan company page (Ottawa, Canada office)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Spec table pairs its resolution list (up to 1920x1200) with a 5 to 60 fps range rather than per-resolution maxima; only the 1080p60 combination is corroborated by the vendor comparison page, so only it is recorded as a mode."
+"research_status": "documented"
+"research_group": "professional_capture"

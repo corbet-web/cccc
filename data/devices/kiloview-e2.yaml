@@ -1,0 +1,50 @@
+"id": "kiloview-e2"
+"brand": "Kiloview"
+"model": "E2"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20240507030605/https://www.kiloview.com/en/encoder/h264-wired/"
+"summary": "Legacy wired H.264 encoder: HDMI input with loop, up to 1080p60, SRT streaming, SD/TF/USB/NAS recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wired Ethernet; standalone appliance with web console"
+  "hdmi_input": "HDMI input with loop; input up to 1920x1080p60"
+  "passthrough": "HDMI loop for monitoring"
+  "capture_summary": "1080p60 H.264 over IP from HDMI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; archived page states input up to 1080p60, H.264 encode, main stream up to 1080p60"
+      "source_url": "https://web.archive.org/web/20240507030605/https://www.kiloview.com/en/encoder/h264-wired/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC plus Motion-JPEG; main stream up to 1080p60, sub stream up to 720p60; bitrate 64 kbps to 40 Mbps"
+  "encoded_host_output": "H.264 IP streams; up to 16 platforms via main plus sub streams"
+  "streaming_protocols": "RTSP, RTMP/RTMPS, SRT, RTP, HLS, TS-UDP, Onvif"
+  "standalone_recording": "Micro SD/TF, USB or NAS; TS, MP4, MOV, MKV, AVI; simultaneous with streaming"
+  "audio": "HDMI embedded and 3.5 mm analog audio coding; voice intercom support"
+  "os_support": "Standalone operation with web console"
+  "latency": "SRT encoding under 67 ms claimed on archived page"
+  "dimensions": "125 x 89 x 28 mm; 380 g"
+  "power": "DC 12V 1A; 4 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240507030605/https://www.kiloview.com/en/encoder/h264-wired/"
+    "title": "Kiloview E1/E2 H.264 wired encoder page (archived 2024-05-07)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: E1 SDI in/loop, E2 HDMI in/loop, up to 1080p60, H.264, main 1080p60/sub 720p60, SD/TF/USB/NAS recording."
+"notes":
+  - "Legacy product: absent from the current Kiloview product center and download family. HDMI sibling of the E1; do not copy E1 SDI details beyond this shared page."
+  - "No HDCP statement was found in the opened archived source; protected-input behavior is unknown."
+  - "Archived parameter table lists 125*89*28 mm, 380 g, DC 12V 1A / 4 W."
+"research_status": "documented"
+"research_group": "encoded_oem"

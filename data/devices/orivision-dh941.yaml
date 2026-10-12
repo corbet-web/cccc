@@ -1,0 +1,32 @@
+"id": "orivision-dh941"
+"brand": "Orivision"
+"model": "ZY-DH941"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/dh941-h265-4k-30-ip-video-media-gateway"
+"origin": "China, Nantong"
+"summary": "Dual-Ethernet H.265/H.264 IP video gateway and decoder; forwards 9 IP streams across networks and decodes to 4K30 HDMI/VGA."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "2x RJ45 1000M Ethernet; standalone with web UI"
+  "capture_modes": []
+  "video_output": "1x HDMI plus 1x VGA plus 1x CVBS plus audio per parameters; header block omits CVBS; decodes to 3840x2160 at 30 Hz, 1080p60 and lower timings"
+  "decode_summary": "H.265/H.264 decode of 1x 4K30, 4x 1080p or 9x 720p streams plus IP-to-IP forwarding of up to 9 channels"
+  "stream_input": "HTTP, HTTPS, RTSP, RTMP, SRT, UDP/RTP; forwards RTSP/HTTP/UDP/HTTPS/SRT/RTMP to RTMP/RTMPS/UDP/RTP"
+  "audio": "AAC/MP3 decode with stereo output and adjustable volume; intro text also mentions AAC/G711"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "163 x 111 x 32 mm; 0.35 kg; under 5 W on 12 V DC / 1 A"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/dh941-h265-4k-30-ip-video-media-gateway"
+    "title": "H.265 Dual Ethernet IP To IP Video Decoder And Video Media Gateway (ZY-DH941)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states dual Ethernet gateway with 9-channel forwarding plus 4K30 HDMI/VGA decode."
+"notes":
+  - "Decoders have no capture modes; output capabilities are described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

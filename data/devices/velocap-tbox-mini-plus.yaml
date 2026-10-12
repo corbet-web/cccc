@@ -1,0 +1,134 @@
+"id": "velocap-tbox-mini-plus"
+"brand": "HDR"
+"model": "TBOX Mini Plus"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone 1080p30 H.264 recorder with micro-USB PC capture; predecessor of Velocap Plus 4K."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Micro USB PC capture via USB Recorder software with OBS Studio support"
+  "hdmi_input": "HDMI input up to 1080p60; 4K TVs/monitors may lose audio per seller"
+  "passthrough": "HDMI loop output listed; rate not stated"
+  "capture_summary": "1080p30/25/24, 720p60/50 and SD H.264 local files; PC capture via software"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 24
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "SD capture rate per the seller format row: 720x576 (50p)"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "SD capture rate per the seller format row: 720x480 (60p)"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 640
+      "height": 480
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "SD capture rate per the seller format row: 640x480 (60p)"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/AVC hardware encoding up to 16 Mbps with 2023 firmware; AAC LC 192 kbps 48 kHz stereo"
+  "encoded_host_output": "PC capture via USB Recorder software; transfer codec and rate table not stated"
+  "standalone_recording": "USB storage to 2 TB; NTFS required to avoid 2 GB file splits"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; microphone input"
+  "os_support": "PC capture on Windows computers via bundled software with UX Player key; OBS Studio named"
+  "dimensions": "87 x 87 x 22 mm; 150 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP 2.0 handling and describes switching the HDCP mode with the REC button when the loop output stays dark; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/archiwum/tbox-mini-plus-grabber-hdmi-na-usb-pc/"
+    "title": "C4i TBOX Mini Plus"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Archived listing; seller brand field lists HDR."
+"notes":
+  - "Filed under the Velocap lineup because the seller presents Velocap Plus 4K (C260) as its direct newer version; seller brand field says HDR."
+  - "C4i USB test measured about 10.2 Mbps total for a 1080p60 film source recorded as 1080p29.97."
+"research_status": "documented"
+"research_group": "encoded_oem"

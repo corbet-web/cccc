@@ -1,0 +1,88 @@
+"id": "haivision-pro3"
+"brand": "Haivision"
+"model": "PRO3 Series Transmitter (PRO380 / PRO340, Aviwest)"
+"category": "ip_encoder"
+"manufacturer_url": ""
+"origin": "Canada"
+"summary": "Discontinued bonded-cellular HD transmitter series: HEVC/H.264 up to 1080p60 from 3G-SDI and HDMI 1.4 with 8 internal LTE modems and SD recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Rugged portable transmitter with V/Gold-mount battery (4 hours on 90 Wh); 8 LTE modems, dual Ethernet and Wi-Fi"
+  "sdi_input": "1x 3G-SDI input (BNC) with 3G-SDI output"
+  "hdmi_input": "1x HDMI 1.4 input with HDMI 1.4 output"
+  "capture_summary": "H.265/HEVC and H.264/AVC encoding up to 1080p60 at 200 kbps to 20 Mbps with sub-second latency"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "PRO380/PRO340; HEVC 4:2:0 8-bit"
+      "source_url": "https://broadcaststoreeurope.com/upload_dir/shop/2018-PRO3Series-1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "PRO380/PRO340; HDMI 1.4 input"
+      "source_url": "https://broadcaststoreeurope.com/upload_dir/shop/2018-PRO3Series-1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "PRO380/PRO340"
+      "source_url": "https://broadcaststoreeurope.com/upload_dir/shop/2018-PRO3Series-1.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "PRO380/PRO340; HDMI 1.4 input"
+      "source_url": "https://broadcaststoreeurope.com/upload_dir/shop/2018-PRO3Series-1.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC 4:2:0 8-bit with dynamic resolution adjustment; dual encode for simultaneous live and record"
+  "encoded_host_output": "SafeStreams bonded LTE/Ethernet/Wi-Fi/satellite delivery; intercom/IFB and GPS metadata"
+  "streaming_protocols": "SafeStreams (SST) bonding"
+  "audio": "AAC-LC; embedded over SDI/HDMI plus analog on mini XLR; up to 4 channels"
+  "standalone_recording": "Simultaneous live and record on pluggable SD card with progressive file forwarding"
+  "os_support": "On-screen display, web UI, Manager and StreamHub control; no host capture driver"
+  "dimensions": "24.5 x 5.5 x 12.8 cm; 1.35 kg; DC 12 to 24 V XLR with hot swap"
+"notes":
+  - "Aviwest heritage (pre-Haivision rebrand); predecessor of the Haivision Pro360-5G; origin recorded as Canada per task instruction."
+  - "No live or archivable vendor product page for the PRO3 series could be opened, so manufacturer_url is empty; the successor Pro page below is cited for lineage only."
+  - "The comparison chart names PRO380 (8 modems/antennas) and PRO340 (4 modems/antennas); video specs are shared."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://broadcaststoreeurope.com/upload_dir/shop/2018-PRO3Series-1.pdf"
+    "title": "PRO3 Series datasheet 2018 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Aviwest (now Haivision Network Video) datasheet mirrored on a dealer site."
+  - "url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+    "title": "Haivision Pro product page (successor series)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Cited only for successor lineage, not for PRO3 specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

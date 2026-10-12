@@ -1,0 +1,35 @@
+"id": "gomax-ex-57o1"
+"brand": "GoMax"
+"model": "EX-57O1"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1062"
+"origin": "Taiwan"
+"summary": "HDMI 2.1 over IP multicast transceiver to 100 m at 4K144/8K60 DSC with KVM."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone O1stream transceiver pair over copper Ethernet"
+  "hdmi_input": "HDMI 2.1 input up to FRL 6 (48G); up to 4K144 4:4:4 / 8K60 4:2:2 DSC stated"
+  "extension": "Video and audio to 100 m over Cat6A with video wall support"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Multi-Encode and Decode proprietary codecs; 4K144 4:4:4 / 8K60 4:2:2 DSC transport stated"
+  "control": "Bidirectional IR, RS-232, audio extension, USB-C Alt Mode DP 1.4 with simultaneous HDMI/DisplayPort input, USB 3.1, KVM mouse roaming, VRR/ALLM and eARC/ARC"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.3 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1062"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1062"
+    "title": "GoMax EX-57O1 HDMI 2.1 over IP transceiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "O1stream flagship series; DSC use for the top timing is stated."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

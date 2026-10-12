@@ -1,0 +1,46 @@
+"id": "10moons-sdk3000"
+"brand": "10Moons"
+"model": "SDK3000"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20041111101039/http://www.10moons.com/htm/sdk3000.htm"
+"summary": "PCI analog capture card with Philips 7130 silicon, four composite plus one S-Video input and PAL 720x576 YUY2 capture."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Conventional PCI bus, Plug and Play; multiple cards per host stated"
+  "analog_input": "Four composite Video and one S-Video input with fast channel switching; NTSC, PAL and SECAM systems"
+  "passthrough": null
+  "capture_summary": "Display up to 720x576 PAL with YUY2 capture; 30 fps NTSC and 25 fps PAL stated as separate maxima"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL input; vendor states up to 720x576 PAL resolution and 25 fps PAL rate as separate maxima, not as one combination"
+      "source_url": "http://web.archive.org/web/20041111101039/http://www.10moons.com/htm/sdk3000.htm"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2, RGB32, RGB24 and RGB555 output; software AVI recording; JPEG and BMP stills"
+  "os_support": "Windows 2000 and Windows XP; DirectX and VFW"
+"chipset_claims":
+  - "chipset": "Philips 7130"
+    "statement": "Vendor states Philips 7130 capture chip with 9-bit ADC"
+    "source_url": "http://web.archive.org/web/20041111101039/http://www.10moons.com/htm/sdk3000.htm"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20041111101039/http://www.10moons.com/htm/sdk3000.htm"
+    "title": "10Moons SDK3000 PCI capture card page, archived vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 天敏; contemporary vendor contact numbers use the 0755 Shenzhen area code."
+  - "The card is sold as a二次开发 (secondary development) SDK product for surveillance and vertical applications."
+  - "No NTSC capture mode is recorded because the page states the 30 fps NTSC figure without an NTSC resolution."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

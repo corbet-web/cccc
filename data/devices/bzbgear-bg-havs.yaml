@@ -1,0 +1,42 @@
+"id": "bzbgear-bg-havs"
+"brand": "BZBGEAR"
+"model": "BG-HAVS"
+"category": "ip_encoder"
+"manufacturer_url": "https://bzbgear.com/product/bg-havs-1080p-fhd-h-264-265-hdmi-video-and-audio-streaming-encoder/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Single-channel HDMI streaming encoder; 1080p60 H.264/H.265 main stream plus 720p sub-stream."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "100/1000 Mbps self-adaptive Ethernet; standalone appliance with web UI"
+  "hdmi_input": "HDMI input to 1080p60"
+  "passthrough": "HDMI loopout for monitoring"
+  "capture_summary": "1080p60 main stream plus 720p sub-stream; H.264/H.265 to 12 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://bzbgear.com/product/bg-havs-1080p-fhd-h-264-265-hdmi-video-and-audio-streaming-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 dual-stream encoding; video bitrate 16 Kbps to 12 Mbps"
+  "encoded_host_output": "H.265/H.264 over RTSP, RTP, RTMP, RTMPS, HTTP, UDP, SRT; unicast and multicast"
+  "os_support": "Standalone device; control through web UI"
+  "audio": "3.5 mm analog input embedded; AAC/MP3/MP2/G711 to 320 Kbps"
+  "dimensions": "104 x 76 x 25 mm; 310 g"
+"notes":
+  - "Encoding resolutions down to 640x360 are listed beneath the 1080p60 ceiling."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-havs-1080p-fhd-h-264-265-hdmi-video-and-audio-streaming-encoder/"
+    "title": "BZBGEAR BG-HAVS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,57 @@
+"id": "dektec-dta-2178"
+"brand": "DekTec"
+"model": "DTA-2178"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2178/"
+"summary": "Octal 12G-SDI/ASI PCIe card; two ports stream full 2160p50/60, all ports downscale 12G to 3G."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Low-profile PCIe Gen3 x8; vendor advises a x16 slot for demanding applications"
+  "sdi_input": "8 bidirectional ports, software-configurable as input/output and ASI or SDI; ports 1 and 5 handle full 12G-SDI; 9x 75-ohm micro-BNC plus genlock in"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "2160p50/60 on ports 1 and 5; 1080p, 1080psf, 1080i, 720p and SD 525i/625i listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2160p50/60 explicitly stated for ports 1 and 5 with full 12G-SDI input; 12G-SDI per SMPTE 2082."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2178/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p listed under all common formats; only the 2160p50/60 rate is explicit on the page, so this rate is left null; 1080i, 1080psf, 720p and SD variants also listed."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2178/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame access via Matrix API with 1/4 and 1/16 hardware scaling plus 4K to 2K per-port scaling; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Audio extraction and insertion via Matrix API"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2178/"
+    "title": "DTA-2178 product page: octal 12G-SDI/ASI ports with 2160p50/60"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "All 8 ports accept 12G input internally scaled to 3G; only ports 1 and 5 stream full 12G."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

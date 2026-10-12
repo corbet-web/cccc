@@ -1,0 +1,63 @@
+"id": "linkpi-enc4sp"
+"brand": "LinkPi"
+"model": "ENC4SP"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/2048"
+"origin": "China"
+"summary": "Four-input 3G-SDI encoder box with SDI/HDMI outputs; encodes up to four 1080P60 H.264/H.265 channels."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45; web UI"
+  "sdi_input": "4x 3G-SDI up to 1080P60 each"
+  "passthrough": "SDI output up to 1080P60 stated; loop not stated. HDMI output up to 4K60 stated; loop not stated (inputs are 1080P60-only, so not a loop)"
+  "capture_summary": "1080P60x4 / 1080P30x8 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Four 1080P60 encode channels per vendor encode performance; 3G-SDI inputs"
+      "source_url": "https://linkpi.cn/archives/2048"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to eight 1080P30 encode channels per vendor encode performance; 3G-SDI inputs"
+      "source_url": "https://linkpi.cn/archives/2048"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps per channel; CBR/VBR/AVBR/FIXQP; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "decode_capability": "Network decode up to 4K30x2 / 1080P60x4 / 1080P30x8"
+  "streaming_protocols": "RTSP, RTMP, RTMPS, HTTP, HLS, UDP unicast/multicast, SRT, NDI HX (licence required, 30-minute trial without), ONVIF send/receive, GB28181 send"
+  "standalone_recording": "USB and about 6 GB built-in space; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "SDI stereo 48 kHz; HDMI output stereo up to 48 kHz; 3.5 mm line in/out; AAC, MP3, MPEG-2, PCMA and OPUS"
+  "dimensions": "176x126x33 mm; 680 g"
+  "power": "DC 12 V 2 A; under 15 W"
+"notes":
+  - "The page also lists a 4K30x2 encode row, but all four video inputs are 1080P60 SDI, so no 4K mode is recorded."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2048"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2048"
+    "title": "LinkPi ENC4SP SDI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

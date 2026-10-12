@@ -1,0 +1,57 @@
+"id": "magewell-usb-capture-dvi-plus"
+"brand": "Magewell"
+"model": "USB Capture DVI Plus"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-capture-dvi-plus"
+"summary": "1080p60 capture from DVI-I, including HDMI signals via breakout, plus VGA and component; USB 3.0 raw output."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "host_interface": "USB 3.0, compatible with USB 2.0 and USB 3.1 Gen 1"
+  "hdmi_input": "DVI-I (DVI 1.0); HDMI 1.4a signals via DVI-I to HDMI breakout, VGA via adapter, component via breakout; 225 MHz receiver, input up to 1920x1080p60"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1920x1080p and 1280x720p at 60 fps plus SD timings; YUYV, UYVY, RGB24, RGB32"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "HDMI signals via the DVI-I to HDMI breakout cable."
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-dvi-plus"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows, Linux, macOS and ChromeOS"
+  "edid_controls": "Custom EDID"
+  "audio": "3.5 mm microphone in; stereo capture; 3.5 mm line out"
+  "dimensions": "101.5 x 56.8 x 17 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals and names this model among the affected USB Capture products."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-capture-dvi-plus"
+    "title": "USB Capture DVI Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor output format is written YUYV, the same 4:2:2 packing as YUY2."
+"research_status": "documented"
+"research_group": "professional_capture"

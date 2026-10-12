@@ -6,16 +6,29 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
 "summary": "Manufacturer claims; hands-on verification pending."
 "specs":
-  "host_interface": "USB3.2 Gen1"
-  "hdmi_input": "4K60 HDMI"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 at 5 Gbps; USB 3.0 or faster port required; plug-and-play on PC and Mac"
+  "hdmi_input": "Single HDMI input; 4K60 capture stated"
   "passthrough": "No HDMI loop-out documented"
-  "capture_summary": "4K60 MJPEG; 4K30 NV12/MJPEG; 1080p240 MJPEG"
+  "capture_summary": "4K60 MJPEG; 4K30 MJPEG and NV12; 2K60 MJPEG and NV12; 2K30 MJPEG, YUY2 and RGB24; 1080p240 MJPEG; 1080p60 MJPEG, NV12, YUY2 and RGB24"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "MJPEG"
       "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
       "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -23,6 +36,103 @@
       "fps": 30
       "format": "NV12"
       "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor labels this resolution 2K; exact pixel dimensions not stated"
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Vendor labels this resolution 2K; exact pixel dimensions not stated"
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor labels this resolution 2K; exact pixel dimensions not stated"
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Vendor labels this resolution 2K; exact pixel dimensions not stated"
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor labels this resolution 2K; exact pixel dimensions not stated"
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
       "source_url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
       "evidence_type": "manufacturer"
   "onboard_encoding": "MJPEG; no H.264/H.265 documented"
@@ -46,8 +156,10 @@
   - "url": "https://www.acasis.com/products/acasis-4k-60hz-hdmi-to-usb-rgb-video-capture-card"
     "title": "ACASIS VC-002Pro"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "notes":
   - "Model name inferred from manufacturer image filenames VC-002Pro; verify printed model."
-"research_status": "partial"
+  - "Product page re-opened 2026-10-11; full per-format capture list transcribed without merging."
+  - "Related model acasis-catalogue-8474636583141 (VC-002) is the 4K30-input edition; kept as a separate record."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

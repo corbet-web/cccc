@@ -1,0 +1,57 @@
+"id": "bzbgear-bg-mfvs61-g2"
+"brand": "BZBGEAR"
+"model": "BG-MFVS61-G2"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-mfvs61-g2-6-input-3g-sdi-and-hdmi-video-mixer-and-production-switcher-with-integrated-capture/"
+"origin": "US brand; manufacturing country not established"
+"summary": "6-input 3G-SDI/HDMI production switcher with integrated USB-C capture of the 1080p60 program."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB-C capture output; RJ45 LAN"
+  "hdmi_input": "2x HDMI inputs to 1080p60"
+  "sdi_input": "4x 3G/HD/SD-SDI inputs to 1080p60"
+  "passthrough": "2x SDI and 1x HDMI program outputs to 1080p60; SDI and HDMI multiview outputs"
+  "capture_summary": "1080p60 USB-C program output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Switched USB-C program output"
+      "source_url": "https://bzbgear.com/product/bg-mfvs61-g2-6-input-3g-sdi-and-hdmi-video-mixer-and-production-switcher-with-integrated-capture/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Switched USB-C program output"
+      "source_url": "https://bzbgear.com/product/bg-mfvs61-g2-6-input-3g-sdi-and-hdmi-video-mixer-and-production-switcher-with-integrated-capture/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "os_support": "USB capture output; host OS details not established"
+  "audio": "Embedded audio de-embedded from all inputs and mixed with 3.5 mm and RCA analog inputs"
+  "dimensions": "330 x 244 x 67 mm; 1.0 kg"
+"notes":
+  - "USB output carries the switched program output, not an isolated input; the USB capture pixel format is not stated."
+  - "The original BG-MFVS61 (discontinued) has no USB output and is out of scope as a plain switcher."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-mfvs61-g2-6-input-3g-sdi-and-hdmi-video-mixer-and-production-switcher-with-integrated-capture/"
+    "title": "BZBGEAR BG-MFVS61-G2"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

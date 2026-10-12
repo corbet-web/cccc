@@ -1,0 +1,84 @@
+"id": "tevii-k934"
+"brand": "Tevii"
+"model": "K934"
+"category": "usb_capture"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/k934.html"
+"summary": "HDMI UVC box with 1080p120, 1440p60 and 2160p30 recording and 4K60 HDR pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Type-C; UVC and UAC plug and play"
+  "hdmi_input": "HDMI 2.0 input"
+  "passthrough": "HDMI pass-through and loop out up to 2160p60 HDR, 1440p144 and 1080p240"
+  "capture_summary": "PC recording at 1080p60 HDR, 1080p120, 1440p60 and 2160p30 in RGB, YUY2, NV12 and P010"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Vendor lists this resolution as 1080p60 HDR; color space mapping not stated"
+      "source_url": "https://www.tevii.com/k934.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Color space mapping not stated"
+      "source_url": "https://www.tevii.com/k934.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Color space mapping not stated"
+      "source_url": "https://www.tevii.com/k934.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Color space mapping not stated"
+      "source_url": "https://www.tevii.com/k934.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw UVC output in RGB, YUY2, NV12 and P010; H.264/H.265 not documented"
+  "encoded_host_output": "RGB, YUY2, NV12 and P010 over USB without per-resolution mapping"
+  "os_support": "Windows 10, Mac OS and Linux; OBS and XSplit support"
+  "uvc_uac": "UVC and UAC stated"
+  "hdr_capture": "1080p60 HDR recording stated; other modes have no HDR statement"
+  "hdr_passthrough": "2160p60 HDR pass-through stated"
+  "audio": "48 kHz PCM sampling; microphone plus HDMI audio overlap"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 2.0 with HDCP 2.2 support."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/k934.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/k934.html"
+    "title": "Tevii K934 UVC Box Live-Streamer"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Lower PC recording timings (VGA through 720p) are stated without frame rates and are not recorded as modes."
+  - "The page also advertises LAN video broadcast sharing without technical detail."
+"research_status": "documented"
+"research_group": "encoded_oem"

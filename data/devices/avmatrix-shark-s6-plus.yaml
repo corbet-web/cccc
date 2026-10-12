@@ -1,0 +1,61 @@
+"id": "avmatrix-shark-s6-plus"
+"brand": "AVMATRIX"
+"model": "SHARK S6 PLUS"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/shark-s6-plus-17-3-6ch-sdi-hdmi-portable-video-switcher/"
+"summary": "6-channel portable SDI/HDMI switcher with 17.3-inch display, USB-C UVC output, hardware streaming and USB/SD recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB-C for UVC capture output to a host computer"
+  "hdmi_input": "2 x 4K HDMI inputs"
+  "sdi_input": "6 x 3G-SDI inputs (seller lists 4 x 3G-SDI plus 2 x 4K HDMI; input count differs between vendor and seller pages)"
+  "video_outputs": "2 x HDMI PGM (configurable), 4 x SDI PGM (configurable), 1 x HDMI multiview"
+  "streaming": "RTMP/SRT/RTSP; hardware IP encoding up to 1080p60 at 32 Mb/s with 2 simultaneous streams (seller specs)"
+  "recording": "USB disk and SD card program recording up to 1080p60 H.264 MP4 at up to 200 Mb/s (seller specs)"
+  "capture_summary": "1080p60 hardware stream encoding; 1080p60 H.264 program recording; USB-C UVC output (rate unstated)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Program recording to USB disk or SD card as MP4 at up to 200 Mb/s."
+      "source_url": "https://www.bhphotovideo.com/c/product/1941625-REG/avmatrix_shark_s6_plus_17_3.html/overview"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Hardware IP encoding path for RTMP/RTMPS/RTSP/SRT streaming at 32 Mb/s; 2 simultaneous streams."
+      "source_url": "https://www.bhphotovideo.com/c/product/1941625-REG/avmatrix_shark_s6_plus_17_3.html/overview"
+      "evidence_type": "seller"
+  "onboard_encoding": "Hardware streaming engine (RTMP/SRT/RTSP); H.264 program recording to USB disk or SD card"
+  "audio": "Embedded audio on 6 inputs plus 2 x XLR/TRS/3.5 mm inputs; 3.5 mm and RCA outputs; 48 V phantom power"
+  "uvc_uac": "UVC lossless capture stated on USB-C port"
+  "display": "17.3-inch FHD IPS multiview display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/shark-s6-plus-17-3-6ch-sdi-hdmi-portable-video-switcher/"
+    "title": "AVMATRIX SHARK S6 PLUS official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1941625-REG/avmatrix_shark_s6_plus_17_3.html/overview"
+    "title": "B&H SHARK S6 PLUS specifications (streaming and recording rates)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page states 6 x 3G-SDI inputs while the seller page states 4 x 3G-SDI inputs; both agree on 2 x 4K HDMI inputs. Input count discrepancy preserved."
+  - "USB-C UVC output is documented by the vendor but no capture rate is stated for it, so no USB capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

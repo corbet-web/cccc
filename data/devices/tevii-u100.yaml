@@ -1,0 +1,51 @@
+"id": "tevii-u100"
+"brand": "Tevii"
+"model": "U100"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/u100.html"
+"summary": "Discontinued USB-C screen recorder with 1080p60 H.264 and H.265 recording."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "USB 3.1 Type-C; recordings save in the device and in the connected PC, phone or pad"
+  "transmitter_input": "Type-C input for Windows and Android phones and Android pads; the PC or notebook needs a Type-C DP function"
+  "capture_summary": "1080p60 recording in H.264 MP4 and H.265 MP4"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Type-C DP video source"
+      "source_url": "https://web.archive.org/web/20240228035040/https://tevii.com/u100.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Type-C DP video source"
+      "source_url": "https://web.archive.org/web/20240228035040/https://tevii.com/u100.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4 and H.265 MP4 recording saved in the device"
+  "os_support": "Windows 10 with computer requirements stated for streaming software"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240228035040/https://tevii.com/u100.html"
+    "title": "Tevii U100 Full HD Screen Recorder (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The product is discontinued: it appeared in the February 2024 Game Capture menu but is gone from the current lineup."
+  - "The page claims support for all resolution inputs without listing them, so only the 1080p60 modes are recorded."
+"research_status": "partial"
+"research_group": "encoded_oem"

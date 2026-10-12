@@ -1,0 +1,54 @@
+"id": "ugreen-25772"
+"brand": "UGREEN"
+"model": "25772"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "USB-C input capture card with 4K30 input, up to 2K30 or 1080p60 capture and 100W PD."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "USB-A and USB-C output, USB 3.0 5 Gbps"
+  "usb_c_input": "USB-C male input for DisplayPort Alt Mode sources, up to 4K@30Hz; no HDMI input"
+  "passthrough": "No loop-out described for this SKU"
+  "capture_summary": "Up to 2K30; 1080p60"
+  "capture_modes":
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "USB-C DisplayPort Alt Mode source required"
+      "source_url": "https://www.amazon.com/dp/B0CN2Q32HJ"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "USB-C DisplayPort Alt Mode source required"
+      "source_url": "https://www.amazon.com/dp/B0CN2Q32HJ"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Windows 8/10/11; macOS; Linux; Android; iPadOS 17/18"
+  "hdr_capture": "Not established"
+  "audio": "Audio and video captured together per listing"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/dp/B0CN2Q32HJ"
+    "title": "UGREEN 25772 US listing: USB-C input, 4K30 in, 2K30/1080p60 capture, 100W PD"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The USB-C video input is DisplayPort Alt Mode; it is recorded under the displayport interface."
+  - "Related SKU 65856 describes similar capture rates with an added HDMI loop-out; kept separate pending hardware comparison."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

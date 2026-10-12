@@ -1,0 +1,26 @@
+"id": "hagibis-g10w"
+"brand": "Hagibis"
+"model": "G10W"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/wireless-hdmi-transmitter-receiver-extender-kits-307"
+"summary": "Dual-band wireless HDMI transmitter and receiver kit with HDMI plus VGA outputs."
+"specs":
+  "video_inputs_note": "Transmitter uses a USB/Type-C computer connection; receiver outputs HDMI and VGA, so no enum input interface is listed"
+  "host_interface": "Standalone wireless TX and RX pair; transmitter plugs into USB/Type-C on computers"
+  "conversion": "Wireless HDMI extension up to 50 m over 2.4G plus 5G dual frequency; receiver offers HDMI, VGA and 3.5 mm audio outputs simultaneously or separately; up to 8 transmitters to one receiver; landscape and portrait switching"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/wireless-hdmi-transmitter-receiver-extender-kits-307"
+    "title": "Hagibis G10W Wireless HDMI Transmitter and Receiver Extender Kits"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "Resolution is not stated on the vendor page."
+  - "Vendor description text matches the G11W page word for word; they stay separate records because the model numbers and product pages differ."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

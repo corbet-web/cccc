@@ -1,0 +1,126 @@
+"id": "velocap-hdr-u5"
+"brand": "Velocap"
+"model": "HDR U5 (D720)"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Battery portable recording 1080p60 H.264 from HDMI or composite AV to USB, SD or PC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Micro USB UVC capture to Windows 7/8/10; USB/SD standalone recording"
+  "hdmi_input": "HDMI input up to 1080p60; 1080i50 decoder sources explicitly targeted"
+  "passthrough": "HDMI loop output up to 1080p60"
+  "capture_summary": "1080p60/50 and 720p60 H.264 local files; 1080p30 and 720p60 UVC PC streams"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "1080i/1080p 50 Hz decoder sources record at 1080p50 per seller"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture over micro USB in UVC mode; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture over micro USB in UVC mode per the seller PC table; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "720x480 (60p) is a device-level recording option; seller does not split it per input, and HDMI timings include 720x480"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "720x480 (60p) is a device-level recording option; seller does not split it per input, and composite AV covers 720x480 sources"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/AVC in MP4 with adjustable bitrate up to 30 Mbps; 4 GB file splits"
+  "encoded_host_output": "UVC PC stream up to 1080p30 (720p60 also listed); transfer codec not stated"
+  "standalone_recording": "USB/HDD to 4 TB, flash to 128 GB, SD to 128 GB; 3000 mAh battery; recording scheduler"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/AV audio with microphone mixing; built-in speaker; 3.5-inch 480x320 preview"
+  "os_support": "Windows 7/8/10 UVC for PC capture"
+  "uvc_uac": "UVC stated for PC port"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP support without a version; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/archiwum/przenosny-grabber-streamer-hdmi-velocap-hdr-u5/"
+    "title": "C4i HDR U5 (D720)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Archived listing; seller brand field lists HDR and Velocap."
+"notes":
+  - "1080p50 from 50 Hz sources is explicitly stated as supported for this model."
+  - "Twin model HDR U5A (A481) covers S-Video/AV only without battery or remote."
+"research_status": "documented"
+"research_group": "encoded_oem"

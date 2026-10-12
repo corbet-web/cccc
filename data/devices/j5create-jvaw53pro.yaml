@@ -1,0 +1,36 @@
+"id": "j5create-jvaw53pro"
+"brand": "j5create"
+"model": "JVAW53PRO"
+"category": "extender"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jvaw53pro"
+"summary": "Long-range wireless HDMI extender kit; 1080p extension stated to 100 m with HDCP 1.4, with a conflicting 60 m MIMO bullet (see notes)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone hardware-to-hardware transmitter and receiver pair; no Wi-Fi network, software or driver needed"
+  "hdmi_input": "Transmitter HDMI input; 1080p FHD with HDCP 1.4 stated"
+  "extension_output": "Receiver HDMI output to the display"
+  "wireless_link": "5 GHz wireless; overview and features state range up to 328 ft (100 m) with delay under 0.06 s (60 ms), while a MIMO antenna bullet states up to 200 ft (60 m) and the spec table lists range up to 100 meters; solid materials may reduce range"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "Wireless extension transport; no baseband capture or encode output"
+  "audio": "HDMI audio and video with IR pass-through for source remote control"
+"capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 support with 1080p wireless extension."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://en.j5create.com/products/jvaw53pro"
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jvaw53pro"
+    "title": "j5create JVAW53PRO Wireless Display HDMI Extender Pro - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Long-range sibling of the JVAW53; range rises from 60 m to 100 m while the 1080p ceiling is unchanged."
+  - "Vendor range statements conflict: overview, features graphic and spec table state up to 100 m, but a MIMO antenna bullet states up to 200 ft (60 m); the sub-0.06 s delay figure comes from overview and features text, not the spec table."
+"research_status": "documented"
+"research_group": "root-benchmarks"

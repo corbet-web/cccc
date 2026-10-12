@@ -1,0 +1,30 @@
+"id": "avmatrix-sd1242-4k"
+"brand": "AVMATRIX"
+"model": "SD1242-4K"
+"category": "hdmi_processor"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sd1242-4k-1x4-4k60-hdmi-distribution-amplifier/"
+"summary": "1x4 HDMI2.0 distribution amplifier stated up to 4K60 with EDID management and USB-C plus DC power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone distribution amplifier"
+  "hdmi_input": "1 HDMI2.0 input distributed to 4 HDMI2.0 outputs up to 4K60 stated"
+  "passthrough": "1x4 HDMI distribution of the input; EDID management stated"
+  "capture_summary": "No capture; 1x4 HDMI distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sd1242-4k-1x4-4k60-hdmi-distribution-amplifier/"
+    "title": "AVMATRIX SD1242-4K 1x4 4K60 HDMI distribution amplifier product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables and EDID modes not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

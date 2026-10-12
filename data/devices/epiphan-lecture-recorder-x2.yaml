@@ -1,0 +1,60 @@
+"id": "epiphan-lecture-recorder-x2"
+"brand": "Epiphan Video"
+"model": "Lecture Recorder x2"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "http://web.archive.org/web/20191018095652/https://www.epiphan.com/products/lecture-recorder-x2/tech-specs/"
+"summary": "Discontinued lecture streamer/recorder for DVI/HDMI/VGA; 1080p30 H.264 encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone appliance; 10/100 Ethernet with PoE, USB 2.0 storage ports"
+  "hdmi_input": "DVI-I/HDMI/VGA input with supplied adapter, plus S-Video/composite"
+  "capture_summary": "30 fps at 1920x1080 or smaller, 25 fps at 1920x1200, in H.264, MPEG-4 or Motion JPEG"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI via DVI-I port with supplied adapter; rate may differ under certain conditions"
+      "source_url": "http://web.archive.org/web/20191018095652/https://www.epiphan.com/products/lecture-recorder-x2/tech-specs/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 25
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI via DVI-I port with supplied adapter; rate may differ under certain conditions"
+      "source_url": "http://web.archive.org/web/20191018095652/https://www.epiphan.com/products/lecture-recorder-x2/tech-specs/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, MPEG-4 and Motion JPEG at up to 10 Mbit/sec, YUV 4:2:0"
+  "encoded_host_output": "HTTP (FLV, ASF, MJPEG), RTSP, RTP/UDP multicast, RTMP/RTSP publish"
+  "standalone_recording": "16 GB internal solid-state storage; AVI, MPEG-TS or MOV with USB and network offload"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "3.5 mm stereo analog input (mic and line-in); MP3, PCM, AAC and G.711 encoding"
+  "dimensions": "202 mm x 105 mm x 35 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "http://web.archive.org/web/20191018095652/https://www.epiphan.com/products/lecture-recorder-x2/tech-specs/"
+    "title": "Lecture Recorder x2 technical specifications (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "MPEG-4 and Motion JPEG encoders are also offered; the recorded modes use H.264 as one explicitly stated combination."
+  - "DVI-I pass-through output carries analog and digital versions with automatic conversion."
+"research_status": "documented"
+"research_group": "professional_capture"

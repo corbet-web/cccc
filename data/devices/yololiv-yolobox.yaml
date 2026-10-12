@@ -1,0 +1,50 @@
+"id": "yololiv-yolobox"
+"brand": "YoloLiv"
+"model": "YoloBox"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.yololiv.com/hardware-spec"
+"summary": "Original all-in-one live production box: HDMI/USB switching with H.264 streaming and MP4 recording up to 1080p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Wi-Fi, Ethernet and 4G; no host computer required"
+  "hdmi_input": "Two HDMI inputs per vendor nav and comparison page; accepted input formats 1080i/720p/1080p"
+  "capture_summary": "Live broadcast 480p/720p/1080p; H.264 stream with MP4 recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Spec page states 1080p live broadcast without fps; accepted input formats 1080i/720p/1080p"
+      "source_url": "https://www.yololiv.com/hardware-spec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 video; AAC audio; MP4 record files"
+  "encoded_host_output": "RTMP(S) streaming"
+  "standalone_recording": "SD card recording in MP4; card expanded to 128 GB in FAT32 format"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Audio input for lavalier microphone or mixer plus headphone output; 32/44.1/48 kHz 16-bit input, AAC encoded"
+  "dimensions": "185 x 107 x 19.5 mm; 480 g"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.yololiv.com/hardware-spec"
+    "title": "YoloBox tech specs (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.yololiv.com/compare"
+    "title": "Compare YoloBox models (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "The spec port list shows a single HDMI IN label while the vendor nav and comparison page describe two HDMI inputs; the two-input claim is used with this conflict noted."
+  - "No fps is stated for the 1080p broadcast/record path, so fps is left null rather than carried over from the nav 1080P30 input label."
+  - "USB IN accepts webcams with video-only capture on some models; it is described in specs, not as a listed video input interface."
+"research_status": "partial"
+"research_group": "professional_capture"

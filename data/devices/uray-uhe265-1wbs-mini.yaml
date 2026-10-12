@@ -1,0 +1,51 @@
+"id": "uray-uhe265-1wbs-mini"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-1WBS-Mini"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-186.html"
+"summary": "Discontinued Wi-Fi and battery mini HDMI encoder, 1080p60, with conflicting model and spec text."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Wi-Fi or LAN"
+  "hdmi_input": "HDMI with HDCP support"
+  "analog_input": "AV/CVBS/RCA, selectable with HDMI per spec table and description"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.265/H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20211130084155/https://www.szuray.com/h-pd-186.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams over Wi-Fi or LAN"
+  "power": "Battery powered"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Overview and spec table show the model string as UHAE265-1W-Mini against the header UHE265-1WBS-Mini."
+  - "Header input is HDMI-only while the spec table and description offer AV/CVBS/RCA for selection."
+  - "Stream-count and bitrate wording differs between header and body and is not recorded; research_status is partial."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDMI HDCP support with HD Blu-ray wording; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20211130084155/https://www.szuray.com/h-pd-186.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20211130084155/https://www.szuray.com/h-pd-186.html"
+    "title": "URayTech UHE265-1WBS-Mini product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

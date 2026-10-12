@@ -1,0 +1,32 @@
+"id": "lenkeng-lkv372s-v2-0"
+"brand": "Lenkeng"
+"model": "LKV372S-V2.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/262/type/types"
+"summary": "Mini-size uncompressed 1080p60 HDMI extender pair to 50 m over CAT6/6A/7 with zero latency."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone miniature TX and RX pair; TX powered over a micro USB cable, no attached supply"
+  "hdmi_input": "HDMI 1.3 input; ceiling 1080p60"
+  "conversion": "Uncompressed point-to-point extension to 50 m over CAT6/6A/7 with zero latency; 6.75 Gbps maximum rate"
+  "power": "Micro USB powered TX; no supply attached"
+  "dimensions": "71.35 (L) x 25.9 (W) x 11.05 (H) mm; TX 10 g, RX 10 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.2 compliance."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/262/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/262/type/types"
+    "title": "LKV372S-V2.0 mini HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

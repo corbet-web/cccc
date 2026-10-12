@@ -1,0 +1,69 @@
+"id": "epiphan-vga2usb-lr"
+"brand": "Epiphan Video"
+"model": "VGA2USB LR"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/vga2usb-lr/"
+"summary": "Discontinued USB 2.0 VGA frame grabber with lossless compression; up to 1280x1024 at content-dependent rates."
+"specs":
+  "host_interface": "USB 2.0 (USB 1.1 supported with reduced performance); external power adapter required"
+  "input_interfaces":
+    - "vga"
+  "vga_input": "VGA D type connector; VESA-compatible VGA sources up to 1280x1024"
+  "capture_summary": "Up to 1280x1024 capture; 1024x768 at up to 60 fps and 1280x1024 at up to 51 fps per brochure update-rate ranges"
+  "capture_modes":
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Upper end of vendor brochure content-dependent 15 to 60 fps update-rate range"
+      "source_url": "https://www.tenesys.com/images/PDFdatasheets/ProductBrochures.pdf"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 1024
+      "fps": 51
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Upper end of vendor brochure content-dependent 10 to 51 fps update-rate range"
+      "source_url": "https://www.tenesys.com/images/PDFdatasheets/ProductBrochures.pdf"
+      "evidence_type": "seller"
+  "onboard_encoding": "Onboard lossless compression; uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7, 8/8.1, 10 (32-bit and 64-bit drivers); Mac OS X 10.9 to 10.10; Linux x86_64 with V4L"
+  "dimensions": "90 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/products/vga2usb-lr/"
+    "title": "VGA2USB LR product page (discontinued notice)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/support/vga2usb-lr-drivers-documentation/"
+    "title": "VGA2USB LR drivers, documentation, and software"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/wp-content/uploads/2015/06/Videograbbers-EOL-Transition.pdf"
+    "title": "Video grabbers end-of-life transition plan (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Comparison table: no 1920x1200 capture, records video, uncompressed capture, no USB 3.0, powered over USB."
+  - "url": "https://www.tenesys.com/images/PDFdatasheets/ProductBrochures.pdf"
+    "title": "Distributor-hosted copy of Epiphan product brochures including VGA2USB LR"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Distributor compilation reproducing the vendor VGA2USB LR brochure update-rate table."
+"offers": []
+"notes":
+  - "No vendor-hosted LR brochure remains; the update-rate table comes from a distributor-hosted copy of the vendor brochure, so the record stays partial."
+  - "Color resolutions (RGB24, RGB16, RGB8, YUY2, UYVU) are listed separately from the update-rate rows, so format is left null."
+  - "Vendor succession plan replaces VGA2USB LR with DVI2USB 3.0."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,101 @@
+"id": "aja-dante-av-4k-t"
+"brand": "AJA Video Systems"
+"model": "Dante AV 4K-T"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.aja.com/products/dante-av-4k-t"
+"origin": "United States"
+"summary": "Dante AV Ultra transmitter taking HDMI 2.0 or 12G-SDI to 4K/UHD JPEG 2000 over 1 GigE; HLG/PQ HDR on HDMI input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; standard 1 GigE Dante network plus Dante Controller on Mac/PC"
+  "hdmi_input": "1x HDMI Type A v2.0 input (one input at a time, auto-detect) plus 1x 12G/6G/3G/1.5G-SDI input; 4K/UHD/2K/HD to 60, 720p to 60, VESA RGB 4:4:4 60 Hz 8-bit"
+  "passthrough": "Not applicable; conversion-only path to IP"
+  "capture_summary": "HDMI/SDI to Dante AV Ultra single video channel, up to 4K/UHD 60p, to 700 Mbps"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (Dante AV Ultra)"
+      "codec": "Dante AV Ultra (JPEG 2000, IntoPIX FPGA)"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; HLG/PQ workflows stated without per-resolution pairing (HDMI RGB+YUV)"
+      "source_url": "https://www.aja.com/products/dante-av-4k-t"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (Dante AV Ultra)"
+      "codec": "Dante AV Ultra (JPEG 2000, IntoPIX FPGA)"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; HLG/PQ workflows stated without per-resolution pairing (SDI YUV-only)"
+      "source_url": "https://www.aja.com/products/dante-av-4k-t"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (Dante AV Ultra)"
+      "codec": "Dante AV Ultra (JPEG 2000, IntoPIX FPGA)"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; HLG/PQ workflows stated without per-resolution pairing (HDMI RGB+YUV)"
+      "source_url": "https://www.aja.com/products/dante-av-4k-t"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (Dante AV Ultra)"
+      "codec": "Dante AV Ultra (JPEG 2000, IntoPIX FPGA)"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; HLG/PQ workflows stated without per-resolution pairing (SDI YUV-only)"
+      "source_url": "https://www.aja.com/products/dante-av-4k-t"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream (Dante AV Ultra)"
+      "codec": "Dante AV Ultra (JPEG 2000, IntoPIX FPGA)"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; HLG/PQ workflows stated without per-resolution pairing (HDMI RGB+YUV)"
+      "source_url": "https://www.aja.com/products/dante-av-4k-t"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream (Dante AV Ultra)"
+      "codec": "Dante AV Ultra (JPEG 2000, IntoPIX FPGA)"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; HLG/PQ workflows stated without per-resolution pairing (SDI YUV-only)"
+      "source_url": "https://www.aja.com/products/dante-av-4k-t"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Dante AV Ultra (optimized JPEG 2000 FPGA implementation); unicast or multicast to 700 Mbps"
+  "encoded_host_output": "Dante AV Ultra over 1 GigE; VESA RGB 4:4:4 computer rasters also listed"
+  "hdr_capture": "HLG and PQ workflows on 4K-T (HDMI RGB and YUV, SDI YUV-only); real-time HDR Infoframe reporting with metadata pass-through/override; no per-resolution HDR pairing stated"
+  "audio": "8-channel HDMI embedded audio, 24-bit 48 kHz PCM, plus Dante audio-over-IP"
+  "os_support": "Dante Controller on macOS/Windows for setup; no host capture driver"
+  "dimensions": "8.74 x 7.09 x 1.65 in (222.0 x 180.09 x 41.91 mm); 3.1 lbs (1.5 kg); 30W max, POE+"
+"notes":
+  - "Only one input (SDI or HDMI) is usable at a time."
+  - "The spec lists HDCP 2.2/2.3 copy protection for the network path with a front-panel HDCP status LED; whether protected HDMI input is encoded or blocked is unverified, so the claim stays unknown."
+  - "Stated dimensions match the Io 4K chassis figures exactly and may reflect a vendor sheet error; kept as stated in both the spec sheet and the live product page."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec lists HDCP 2.2 and 2.3 copy protection for the network path with a front-panel HDCP status LED; protected-input capture behavior unverified."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/dante-av-4k-t"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/dante-av-4k-t"
+    "title": "Dante AV 4K-T transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,31 @@
+"id": "avmatrix-sd1121-12g"
+"brand": "AVMATRIX"
+"model": "SD1121-12G"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/12g-sdi-repeater/"
+"summary": "1x2 12G-SDI signal repeater with automatic SD/HD/3G/6G/12G detection, cable equalization, retiming, and DVB-ASI support."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone repeater; 5V USB Type-C power"
+  "sdi_input": "1 12G-SDI input with automatic SD, HD, 3G, 6G and 12G-SDI detection stated"
+  "passthrough": "1x2 repeater with 2 12G-SDI outputs; ancillary data and embedded audio passed stated"
+  "capture_summary": "No capture; 1x2 SDI repeater appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband repeating with automatic cable equalization and signal retiming stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/12g-sdi-repeater/"
+    "title": "AVMATRIX SD1121-12G 12G-SDI signal repeater product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states detachable wall-mount bracket design."
+  - "Function/parameter tabs are spec images and were not transcribed; cable-reach figures not stated in page text."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,79 @@
+"id": "haivision-pro360"
+"brand": "Haivision"
+"model": "Haivision Pro360-5G"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+"origin": "Canada"
+"summary": "Bonded-cellular single-HD transmitter for single-camera workflows: HEVC/H.264 up to 1080p60 from 3G-SDI and HDMI 1.4 over 5G."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Portable transmitter with 5G/4G modems, dual Ethernet and Wi-Fi; web UI and StreamHub control"
+  "sdi_input": "1x 3G-SDI input (BNC) with 3G-SDI output"
+  "hdmi_input": "1x HDMI 1.4 input with HDMI 1.4 output"
+  "capture_summary": "Single-HD HEVC/H.265 (4:2:0 8-bit) and H.264/AVC encoding up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single HD encode"
+      "source_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single HD encode from the HDMI 1.4 input"
+      "source_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single HD encode"
+      "source_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single HD encode from the HDMI 1.4 input"
+      "source_url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC 4:2:0 8-bit and H.264/AVC 4:2:0 8-bit with dynamic resolution adjustment"
+  "encoded_host_output": "SST bonded cellular/Ethernet/Wi-Fi plus SRT over Ethernet; Full HD video return with AES encryption"
+  "streaming_protocols": "SST bonding, SRT"
+  "audio": "AAC-LC; embedded over SDI/HDMI plus analog on mini XLR; SD card slot for recording"
+  "os_support": "Web UI, StreamHub and Manager control; no host capture driver"
+"notes":
+  - "HD-only single-camera counterpart to the 4K/multi-HD Pro460 on the same product page."
+  - "Haivision Network Video heritage (Aviwest); origin recorded as Canada per task instruction."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/pro-mobile-transmitter/"
+    "title": "Haivision Pro Mobile Video Transmitter product page (Pro460 and Pro360-5G specs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

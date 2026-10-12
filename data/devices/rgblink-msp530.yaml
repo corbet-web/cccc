@@ -1,0 +1,27 @@
+"id": "rgblink-msp530"
+"brand": "RGBlink"
+"model": "MSP 530"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=188"
+"summary": "RGBlink MSP 530 record held as a lead; no specifications recovered from an openable source."
+"specs":
+  "input_interfaces": []
+  "host_interface": "Details not recovered; the cited archived page returns only an error message"
+  "passthrough": "Medium, distance and timings not recovered"
+  "capture_summary": "No capture, recording or streaming established; nothing recovered from an openable source"
+  "capture_modes": []
+  "onboard_encoding": "No encoding stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=188"
+    "title": "Archived RGBlink MSP 530 product page (returns an error message; no product data recovered)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "All four Wayback captures of the cited page (July 2022 to May 2024) return only the text Object reference not set to an instance of an object, so no product data, order codes or series listing could be recovered."
+  - "Order codes 611-0530-01-0, 611-0530-02-0 and 611-0530-00-0 plus the TX/RX set and series-listing claims from the earlier draft were removed because no openable source supports them; no video input interface is claimed and this record stays an unverified lead."
+"research_status": "unverified_lead"
+"research_group": "professional_capture"

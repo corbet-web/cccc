@@ -1,0 +1,156 @@
+"id": "velocap-plus-4k"
+"brand": "Velocap"
+"model": "Plus 4K"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone 1080p60 H.264 recorder for HDMI sources up to 4K60, with micro-USB PC capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Micro USB PC capture up to 1080p via vendor software"
+  "hdmi_input": "HDMI input up to 3840x2160p60"
+  "passthrough": "HDMI loop output listed; rate not stated"
+  "capture_summary": "1080p60/50/30/25/24, 720p60/50 and SD H.264 local files; 1080p PC capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 24
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "SD capture rate per the seller format row: 720x576 (50p)"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "SD capture rate per the seller format row: 720x480 (60p)"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+    - "width": 640
+      "height": 480
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "SD capture rate per the seller format row: 640x480 (60p)"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/AVC hardware encoding; AAC LC 128 kbps 48 kHz stereo"
+  "encoded_host_output": "PC capture path documented without a stated codec or frame rate"
+  "standalone_recording": "USB storage / HDD up to 4 TB"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; microphone input"
+  "os_support": "PC capture on Windows computers via bundled USB Recorder (Tevii Player) software"
+  "dimensions": "86 x 86 x 21 mm; 80 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller lists HDCP 1.4/2.2 handling and describes switching the HDCP mode with the REC button when the loop output stays dark; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-4k-grabber-hdmi-usb-pc/"
+    "title": "C4i Velocap Plus 4K"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Archived listing."
+"notes":
+  - "1080i/1080p sources can be recorded as 720p50/60 or 1080p25/30 at the seller's option; native sub-30 fps recording stated for film rates."
+  - "A separate archived Velocap Plus 4K C260 listing raises drive limits and PC software; keep the two records apart."
+"research_status": "documented"
+"research_group": "encoded_oem"

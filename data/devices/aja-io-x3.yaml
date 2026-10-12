@@ -1,0 +1,105 @@
+"id": "aja-io-x3"
+"brand": "AJA Video Systems"
+"model": "Io X3"
+"category": "thunderbolt_capture"
+"manufacturer_url": "https://www.aja.com/products/io-x3"
+"origin": "United States"
+"summary": "Thunderbolt 3 desktop I/O with 3G-SDI and HDMI 1.4b ingest of 2K/HD/SD to 60p; app-dependent HDR10/HLG."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Thunderbolt 3"
+  "hdmi_input": "1x HDMI v1.4b input (30/36-bit RGB or YUV); 2K, HD and SD"
+  "sdi_input": "3G-SDI (SMPTE 425) plus 1.5G-SDI (SMPTE 292M) and 270 Mbps SDI (SMPTE 259M-C) input"
+  "passthrough": "Matching SDI and HDMI outputs; HDMI loop mode not established as capture"
+  "capture_summary": "2K/HD/SD ingest to 60p over SDI or HDMI; HFR Thunderbolt/host-dependent"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; HFR Thunderbolt/host-dependent"
+      "source_url": "https://www.aja.com/products/io-x3"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v1.4b input, listed for 2K, HD and SD; HFR Thunderbolt/host-dependent"
+      "source_url": "https://www.aja.com/products/io-x3"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p tier per vendor shorthand, pixel dimensions not stated; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-x3"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v1.4b input; 1080p tier per vendor shorthand, pixel dimensions not stated; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-x3"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.aja.com/products/io-x3"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v1.4b input; interlaced 1080i input"
+      "source_url": "https://www.aja.com/products/io-x3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "hdr_capture": "HDR10 Infoframe (HDMI 2.0a/CTA-861.3) plus HLG (HDMI 2.0b/CTA-861-G) and SDI VPID signaling; HDR support is application dependent with no per-mode pairing"
+  "audio": "16-channel SDI embedded audio plus 8-channel HDMI embedded audio, 48 kHz"
+  "os_support": "macOS, Windows, Rocky and Ubuntu Linux via AJA Desktop Software (see release notes for versions)"
+"notes":
+  - "The vendor format table is shared across inputs; 2K and 1080p tiers are recorded for both SDI and HDMI inputs."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/io-x3"
+    "title": "Io X3 product page (formats, inputs, HDR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/io-x3/spec-sheet.pdf"
+    "title": "Io X3 spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

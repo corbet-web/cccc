@@ -1,0 +1,56 @@
+"id": "gembird-uvg-002"
+"brand": "Gembird"
+"model": "UVG-002"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gembird.nl/item_view.aspx?id=7998&lang=en"
+"origin": "Brand origin not verified"
+"summary": "USB analog videograbber with composite, S-Video and SCART inputs and bundled converting software."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 3.x and 2.0 compatible; USB 2.0 port required"
+  "analog_input": "Composite RCA, S-Video and stereo RCA audio inputs with SCART adapter"
+  "passthrough": "No video output (capture-only device)"
+  "capture_summary": "NTSC 720x480 at 30 fps; PAL 720x576 at 25 fps; output formats depend on the bundled software"
+  "onboard_encoding": "No hardware encoder documented; bundled software lists AVCHD, MPEG-1, MPEG-2, MPEG-2 HD, WMV-HD, MPEG-4, MPEG-4 AVC, WMV, DV-AVI, QuickTime, RealMedia and 3GPP2 outputs"
+  "os_support": "Windows 2000, XP, Vista and 7 through 11"
+  "dimensions": "90 x 27 x 14 mm"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC input; output codec depends on the bundled software"
+      "source_url": "https://www.gembird.nl/item_view.aspx?id=7998&lang=en"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL input; output codec depends on the bundled software"
+      "source_url": "https://www.gembird.nl/item_view.aspx?id=7998&lang=en"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Format is left null because the resolution and the file codec are stated independently for the bundled software."
+"sources":
+  - "url": "https://www.gembird.nl/item_view.aspx?id=7998&lang=en"
+    "title": "Gembird UVG-002 USB videograbber page with specifications and chipset"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "UTV007 or UTVF007"
+    "statement": "Vendor lists the chipset as UTV007 or UTVF007 depending on unit."
+    "source_url": "https://www.gembird.nl/item_view.aspx?id=7998&lang=en"
+    "evidence_type": "manufacturer"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

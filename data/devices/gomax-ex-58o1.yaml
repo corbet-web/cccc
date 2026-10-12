@@ -1,0 +1,34 @@
+"id": "gomax-ex-58o1"
+"brand": "GoMax"
+"model": "EX-58O1"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1067"
+"origin": "Taiwan"
+"summary": "HDMI 2.1 over IP multicast system to 100 m at 4K120."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone system over copper Ethernet"
+  "hdmi_input": "HDMI 2.1 input up to FRL 5 (40G); 4K120 4:4:4 stated"
+  "extension": "Video and audio to 100 m over Cat5e via managed Gigabit switch"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Multi-Encode and Decode proprietary codecs stated"
+  "control": "Bidirectional IR, RS-232, USB 3.1 host/device modes, eARC/ARC, VRR/ALLM and LAN pass-through; broadcast management software"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.3 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1067"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1067"
+    "title": "GoMax EX-58O1 HDMI 2.1 over IP system product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Box-form sibling of the WP-58O1 wall-plate system."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

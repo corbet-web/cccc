@@ -6,15 +6,46 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch"
 "summary": "Acasis 2 Channel HDMI/SDI 4K 30Hz Input USB 3.0 Video Capture Card"
 "specs":
-  "host_interface": "USB3.0 advertised"
-  "hdmi_input": "Not yet separately verified"
-  "passthrough": "Not yet separately verified"
-  "capture_summary": "See catalogue title; input,loop-out andcapture distinctions require full extraction"
-  "capture_modes": []
-  "onboard_encoding": "Not yet extracted"
-  "encoded_host_output": "Not yet extracted"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB 3.0 at 300-350 Mbps stated; USB 2.0 compatible; UVC/UAC driver-free"
+  "hdmi_input": "One HDMI 1.4 input, DVI adaptable; switched input, not simultaneous"
+  "sdi_input": "One SDI input; switched input, captures whichever source connects first"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "1080p60 on HDMI and SDI stated; 4K stated for input only; YUY2, RGB24 and NV12 outputs listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 output not documented"
+  "encoded_host_output": "YUY2, RGB24 and NV12 listed without per-mode mapping"
+  "audio": "LINE plus HDMI/SDI audio mixed to the computer stated"
+  "os_support": "Windows, Linux and OS X stated with DirectShow and V4L2"
 "chipset_claims": []
 "hdcp_claims":
+  - "statement": "Page lists HDCP support without clarifying protected-input capture; do not infer bypass."
+    "scope": "unspecified"
+    "source_url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
   - "statement": "India seller page lists HDCP support without clarifying protected-input capture; do not infer bypass."
     "scope": "unspecified"
     "source_url": "https://acasis.in/product/acu3sdh/"
@@ -37,8 +68,8 @@
   - "url": "https://www.acasis.com/products/acasis-2-channel-sdi-hdmi-compatible-hd-video-capture-card-usb3-0-1920-1080p-for-game-record-live-stream-for-ps4-xbox-one-switch"
     "title": "Acasis 2 Channel HDMI/SDI 4K 30Hz Input USB 3.0 Video Capture Card"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": "Distinct product identity retained from official catalogue; detailed page specification review pending."
+    "checked_at": "2026-10-11"
+    "notes": "Product page opened 2026-10-11; capture, input, format, audio and OS details extracted."
   - "url": "https://www.acasis.com/products.json?limit=250"
     "title": "ACASIS live retail catalogue"
     "kind": "manufacturer"
@@ -55,6 +86,7 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "Partial catalogue row; no title advertised resolution is assumed to be true capture."
-"research_status": "unverified_lead"
+  - "Product page reviewed 2026-10-11; 4K is input-only, 1080p60 is the stated USB capture."
+  - "HDMI and SDI share one switched input path; only the first-connected source is captured."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

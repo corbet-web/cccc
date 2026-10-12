@@ -1,0 +1,72 @@
+"id": "epiphan-pearl-mini"
+"brand": "Epiphan Video"
+"model": "Pearl Mini"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/pearl-mini/tech-specs"
+"summary": "Compact HD recorder/encoder with touchscreen; up to three 1080p30 H.264 channels from HDMI and SDI inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Ethernet, USB and RS-232 via USB adapter"
+  "hdmi_input": "2 HDMI 1.4a inputs, 640x480 to 1920x1200 at up to 60 fps input"
+  "sdi_input": "1 3G SDI input; USB video inputs also listed"
+  "capture_summary": "Up to three 1080p channels at 30 fps in H.264 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Up to three 1080p channels with one full HD source per channel, recommended"
+      "source_url": "https://www.epiphan.com/products/pearl-mini/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Up to three 1080p channels with one full HD source per channel, recommended"
+      "source_url": "https://www.epiphan.com/products/pearl-mini/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC 4:2:0 8-bit up to 50 Mbps; Motion JPEG"
+  "encoded_host_output": "H.264 over Ethernet (MPEG-TS, RTSP, SRT, HLS); no encoded USB host output established"
+  "standalone_recording": "SD card and SATA M.2 SSD (SSDs only on units bought after 2024-06-01); AVI, MOV, MP4 and MPEG-TS"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Embedded HDMI audio de-embedded; XLR/TRS, RCA and 3.5 mm analog inputs"
+  "dimensions": "261 mm x 172 mm x 60 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor marks the HDMI inputs HDCP compliant without stating protected-content capture behavior."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.epiphan.com/products/pearl-mini/tech-specs"
+"sources":
+  - "url": "https://www.epiphan.com/products/pearl-mini/tech-specs"
+    "title": "Pearl Mini tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/company/"
+    "title": "Epiphan company page (Ottawa, Canada office)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/compare-pearl-systems/"
+    "title": "Compare Pearl systems (video inputs per model)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "A general 60 fps output frame rate is stated, but the only explicit combined HD mode is three 1080p channels at 30 fps, so only that is recorded."
+  - "Channel encodes apply to any video input, so the mode is repeated per HDMI and SDI input; USB video inputs have no catalogue input value and get no separate mode."
+"research_status": "documented"
+"research_group": "professional_capture"

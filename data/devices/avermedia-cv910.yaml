@@ -1,0 +1,50 @@
+"id": "avermedia-cv910"
+"brand": "AVerMedia"
+"model": "ExtremeCap 910 CV910"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/CV910"
+"summary": "Standalone lecture recorder: 1080p30 capture from HDMI or VGA to SD card with 1080p30 pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+  "host_interface": "Standalone (one-click recording, no PC software required)"
+  "hdmi_input": "HDMI / VGA"
+  "passthrough": "1080p30"
+  "capture_summary": "1080p30 at 10 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.vectordigitals.net/wp-content/uploads/2020/08/Aver-ExtremeCap-910-Datasheet.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "H.264 hardware encoder"
+  "standalone_storage": "SD card"
+  "audio": "Built-in microphone with background noise reduction"
+  "dimensions": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.vectordigitals.net/wp-content/uploads/2020/08/Aver-ExtremeCap-910-Datasheet.pdf"
+    "title": "ExtremeCap 910 datasheet (vendor document)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=avermedia&product=cv910"
+    "title": "ExtremeCap 910 CV910 distributor listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.amazon.com/dp/B0149IQCWS"
+    "title": "ExtremeCap 910 CV910 retailer listing (H.264 encoder, 1080p30 HDMI/VGA capture)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor product page is discontinued (page shell only); capture specifics rest on the vendor datasheet and the retailer listing."
+  - "Retailer listing states 1080p 30fps capture and pass-through; the vendor datasheet's 1080p60 pass-through maximum is not adopted."
+  - "Positioned for lectures and corporate training rather than gameplay."
+"research_status": "partial"
+"research_group": "professional_capture"

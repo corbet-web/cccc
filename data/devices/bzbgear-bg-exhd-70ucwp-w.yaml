@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exhd-70ucwp-w"
+"brand": "BZBGEAR"
+"model": "BG-EXHD-70UCWP-W"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-mdp-rs-232-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDMI/DisplayPort wall-plate switcher and HDBaseT extender kit with RS-232 control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Wall-plate TX plus HDBaseT RX; single CAT6/6a/7 to 230ft/70M at 1080p and 131ft/40M at 4K60; RS-232 pass-through; PoE from receiver to transmitter"
+  "hdmi_input": "Switched HDMI input to 4K60 4:4:4 at 18 Gbps and mini-DisplayPort input at 5.4 Gbps; HDR10 and Dolby Vision listed"
+  "passthrough": "HDBaseT receiver HDMI output; 1080p to 230ft/70M and 4K60 to 131ft/40M"
+  "capture_summary": "No capture; 4K60 wall-plate extension appliance"
+  "capture_modes": []
+  "audio": "LPCM, Dolby Digital/Plus/EX, Dolby TrueHD, DTS, DTS-EX, DTS-96/24, DTS High Res, DTS-HD Master Audio and DSD listed; analog audio output on receiver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 and DisplayPort 1.2a compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-mdp-rs-232-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-mdp-rs-232-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+    "title": "BZBGEAR BG-EXHD-70UCWP-W"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

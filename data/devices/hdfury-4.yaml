@@ -1,0 +1,39 @@
+"id": "hdfury-4"
+"brand": "HDFury"
+"model": "HDfury rev.4 (HDMI to HDMI, VGA and component)"
+"category": "converter"
+"manufacturer_url": "http://www.hdfury.com/product/hdmidvi-d-to-hdmidvi-d-vgargbhv-and-yuvcomponent-with-optical-5-1-and-analog-stereo-sound-rev-4/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Legacy HDMI scaler and converter with simultaneous digital and analog outputs plus 3D conversion; design sold as IP after discontinuation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 HDMI v1.4 input, DVI 1.0 compatible, 12-bit deep color native"
+  "passthrough": "Digital HDMI/DVI-D output alongside analog with passthrough of any resolution"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "VGA female 10-bit analog, RGB or YPbPr selectable; 1080p down to 480i including 1080p72 RGB-only and 1080p24; 11-bit 225 MHz DAC"
+  "scaling": "Up and downscale any CEA/VESA input up to 1920x1200x60 to a specified output up to 1080p96; frame doubling to 1080p96; 3D frame-sequential conversion"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "Two internal EEPROMs, dip-switch selectable and reprogrammable, plus sink-based dynamic EDID"
+  "audio_extraction": "HDMI passthrough with 7.1 TrueHD and DTS-MA; SPDIF 5.1 plus analog stereo"
+"notes":
+  - "The live vendor page is gone; this record uses the vendor's archived product page, which now sells the design as a virtual package rather than hardware."
+  - "Functionally the predecessor of the current X4, which is recorded separately."
+"research_status": "documented"
+"sources":
+  - "url": "https://web.archive.org/web/20260413212135/https://hdfury.com/product/hdmidvi-d-to-hdmidvi-d-vgargbhv-and-yuvcomponent-with-optical-5-1-and-analog-stereo-sound-rev-4/"
+    "title": "Archived HDfury rev.4 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI 1.4 HDCP compliant input stated with no end-user access to decrypted analog video; no separate decipher-engine line found."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20260413212135/https://hdfury.com/product/hdmidvi-d-to-hdmidvi-d-vgargbhv-and-yuvcomponent-with-optical-5-1-and-analog-stereo-sound-rev-4/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

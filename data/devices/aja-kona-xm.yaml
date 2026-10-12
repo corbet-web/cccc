@@ -1,0 +1,127 @@
+"id": "aja-kona-xm"
+"brand": "AJA Video Systems"
+"model": "KONA XM"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-xm"
+"origin": "United States"
+"summary": "OEM PCIe card for AI/AR and medical devices with 12G-SDI and HDMI 2.0 capturing 4K/UHD/2K/HD/SD to 60p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCIe Gen 3 x4 developer/OEM card"
+  "hdmi_input": "1x HDMI v2.0 input plus 1x HDMI output; YCbCr 4:2:2 10-bit to 60p, RGB 4:4:4 12-bit to 30p; 4K, UltraHD, 2K, HD and SD plus VESA rasters"
+  "sdi_input": "12G-SDI input (SMPTE-2082/2081/425/292M/259M-C); bracket carries 1x SDI in plus 1x SDI out"
+  "passthrough": "SDI and HDMI outputs for monitoring; loop mode not established as capture"
+  "capture_summary": "4K/UHD/2K/HD/SD ingest to 60p over 12G-SDI or HDMI 2.0"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v2.0 input; 4K CEA to 60p per HDMI format table"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; 4K to 60p per SDI format table"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; 2K to 60p per SDI format table"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v2.0 input; 2K CEA to 60p per HDMI format table"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; UHD to 60p per SDI format table"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v2.0 input; UHD to 60p per HDMI format table"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI v2.0 input; 1080p to 60p per HDMI format table"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.aja.com/products/kona-xm"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application and Developer SDK; pixel format and encoding not stated"
+  "hdr_capture": "HLG and HDR10 via HDMI plus SDI VPID signaling for SDR/HDR characteristics; header support is application dependent with no per-mode pairing"
+  "audio": "SDI and HDMI embedded audio"
+  "os_support": "Windows and Linux support for OEM applications via the AJA SDK"
+"notes":
+  - "Format tables match KONA X; the XM bracket differs with one SDI input plus one SDI output instead of bidirectional ports."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-xm"
+    "title": "KONA XM product page (format tables, inputs, HDR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-xm/spec-sheet.pdf"
+    "title": "KONA XM spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

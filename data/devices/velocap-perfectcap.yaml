@@ -1,0 +1,115 @@
+"id": "velocap-perfectcap"
+"brand": "Velocap"
+"model": "PerfectCap"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone H.264 recorder for HDMI and MMI analog/VGA sources with single-file USB capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "Micro USB PC capture up to 1080p30 via bundled software with OBS/XSplit support"
+  "hdmi_input": "HDMI input accepting 4K30 and 1440p30 sources; records scaled to 1080p/720p"
+  "passthrough": "HDMI loop output without delay; rate not stated"
+  "capture_summary": "1080p30 and 720p60 H.264 local files from any input; matching PC rates via software"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "MMI/VGA input; all supported inputs scale to the chosen recording format"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "MMI composite/component input; all supported inputs scale to the chosen recording format"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture via bundled software; rate from the device-level PC table, which is not split per input; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture via bundled software; rate from the device-level PC table, which is not split per input; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/MPEG-4 AVC hardware encoding; AAC LC 192 kbps 48 kHz stereo; single-file USB recording"
+  "encoded_host_output": "PC capture 1080p30, 720p60/50/30 and 480p60/30 via bundled software; transfer codec not stated"
+  "standalone_recording": "USB flash / HDD to 2 TB; recording scheduler; doubles as composite/component-to-HDMI converter"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/MMI audio with microphone input and headphone out; external-audio-to-HDMI embedder"
+  "os_support": "PC capture on Windows via bundled software; OBS/XSplit named"
+  "dimensions": "109 x 109 x 152 mm per seller; 200 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states full HDCP 2.2 support and compatibility; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/archiwum/perfectcap-grabber-hdmi-nastepca-velocap-u/"
+    "title": "C4i Velocap PerfectCap"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Archived listing; presented as the successor of the original VELOCAP."
+"notes":
+  - "Analog path covers composite, component and VGA through one MMI cable per seller."
+  - "PC modes use the seller device-level PC table, which also lists 720p50/30 and 480p60/30; those rates are kept in the encoded_host_output text only."
+"research_status": "documented"
+"research_group": "encoded_oem"

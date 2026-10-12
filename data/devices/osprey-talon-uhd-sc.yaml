@@ -1,0 +1,56 @@
+"id": "osprey-talon-uhd-sc"
+"brand": "Osprey Video"
+"model": "Talon UHD-SC"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/talon-encoders"
+"summary": "Single-channel 12G-SDI streaming encoder; UHD60 H.264/H.265 with KLV metadata support."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet; standalone appliance with web UI and REST API"
+  "sdi_input": "1 12G-SDI input; UHD formats to 60 fps; 16 embedded audio channels"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "UHD to 60 fps H.264/H.265 to 100 Mbps; 1080p to 60 fps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/talon-encoders"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/talon-encoders"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC) and H.265 (HEVC) to 100 Mbps, VBR and CBR"
+  "encoded_host_output": "H.264/H.265 over RTMP(S), UDP, RTP, RTSP, Zixi, SRT and WHIP; simultaneous MP4 file save"
+  "os_support": "Standalone appliance; browser-based control"
+  "audio": "Embedded SDI audio; AAC-LC and OPUS encoding; 44.1 and 48 kHz"
+  "hdr_capture": "HDR (HLG) listed under color with REC 2020 and REC 709; not tied to a specific encode mode, so mode HDR is left null"
+  "dimensions": "5.5 x 5.5 x 1.5 in"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/talon-encoders"
+    "title": "Talon desktop encoders product page (UHD-SC, SKU 96-02027)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Interlaced encoding is supported only HEVC point-to-point between Talon encoders/decoders and validated third-party decoders or CDNs."
+  - "A rugged UHD-SC variant is a separate record."
+"research_status": "documented"
+"research_group": "professional_capture"

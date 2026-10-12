@@ -1,0 +1,64 @@
+"id": "zowietek-hd-live-streaming-encoder"
+"brand": "Zowietek"
+"model": "HD Live Streaming Encoder 30421-010"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20181229063744/http://www.zowietek.com/product/hd-live-video-streaming-encoder/"
+"summary": "Discontinued compact 1080p30 H.264 live streaming encoder with HDMI and SDI inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "4G, Wi-Fi and 10/100 Ethernet uplink with automatic strongest-signal switching"
+  "hdmi_input": "HDMI 1.4a input up to 1080p60"
+  "sdi_input": "SD/HD/3G SDI input with SDI loop out"
+  "passthrough": "SDI video and audio loop output"
+  "capture_summary": "1080p30 H.264 streaming from HDMI or SDI over 4G/Wi-Fi/Ethernet"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20181229063744/http://www.zowietek.com/product/hd-live-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20181229063744/http://www.zowietek.com/product/hd-live-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP, 256 kbps to 10 Mbps, frame rate 25/30"
+  "encoded_host_output": "RTMP streaming; RTSP optional"
+  "standalone_recording": "MicroSD/TF storage present; recording use not detailed"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "SDI/HDMI embedded audio with analog input and output; AAC"
+  "os_support": "Configured via WeChat mini-program, web, LCD menu"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "102 x 82 x 30 mm aluminum; 320 g including battery"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20181229063744/http://www.zowietek.com/product/hd-live-video-streaming-encoder/"
+    "title": "Archived Zowietek HD Live Video Streaming Encoder page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2018-12-29 snapshot; lists 1080p25/30 encode, HDMI/SDI inputs, P/N 30421-010/011/02X."
+"notes":
+  - "Discontinued earliest bonded-streaming model; single-channel predecessor of the LiveV200/V210/V300/V400 dual-input line. Encode frame rate is 25/30 fps only."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,37 @@
+"id": "aja-ha5-plus"
+"brand": "AJA Video Systems"
+"model": "HA5-Plus"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/ha5-plus"
+"origin": "United States"
+"summary": "Mini-converter taking HDMI 1.4 to 3G-SDI output at 1920x1080p60; HDCP content not supported."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "hdmi_input": "1x HDMI Type A v1.4 input (YCbCr 4:2:2/4:4:4/4:2:0, 8 or 10-bit); 1920x1080p to 60, 1080i and 720p"
+  "passthrough": "1x 3G-SDI output (Level A or B); conversion-only path, no capture"
+  "capture_summary": "No capture; HDMI-to-SDI conversion to 1920x1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "HDMI embedded audio to SDI embedded audio"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec notes HDCP content is not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/ha5-plus"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ha5-plus"
+    "title": "HA5-Plus product page (HDMI input, SDI output, HDCP)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ha5-plus/spec-sheet.pdf"
+    "title": "HA5-Plus spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

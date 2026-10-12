@@ -1,0 +1,35 @@
+"id": "aja-ipr-10g2-sdi"
+"brand": "AJA Video Systems"
+"model": "IPR-10G2-SDI"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.aja.com/products/ipr-10g2-sdi"
+"origin": "United States"
+"summary": "Standalone bridge decoding SMPTE ST 2110 over 10 GigE to mirrored 3G-SDI outputs to 2048x1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone Mini-Converter; 2x SFP+ 10 GigE media cages plus USB setup"
+  "passthrough": "2x mirrored 3G-SDI outputs (single decoded source); decode-only path, no capture"
+  "capture_summary": "No capture; ST 2110 decode to 3G-SDI with ST 2022-7 hitless input redundancy"
+  "capture_modes": []
+  "onboard_encoding": "ST 2110 de-encapsulation of uncompressed essence; no H.264/H.265 stated"
+  "encoded_host_output": "Decoded baseband from SMPTE ST 2110 over 10 GigE (2x SFP+, SFPs not included)"
+  "audio": "Up to 16-channel ST 2110 audio to SDI embedded audio plus RCA analog outputs"
+  "os_support": "eMini-Setup on macOS/Windows for network setup; no host capture driver"
+"notes":
+  - "Single decoded essence is mirrored to both SDI outputs; HD/2K to 60p per spec."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ipr-10g2-sdi"
+    "title": "IPR-10G2-SDI product page (ST 2110 input, SDI outputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ipr-10g2-sdi/spec-sheet.pdf"
+    "title": "IPR-10G2-SDI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

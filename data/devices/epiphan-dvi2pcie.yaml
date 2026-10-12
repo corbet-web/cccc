@@ -1,0 +1,60 @@
+"id": "epiphan-dvi2pcie"
+"brand": "Epiphan Video"
+"model": "DVI2PCIe"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/dvi2pcie"
+"summary": "Discontinued single-input PCIe 1.1 x4 frame grabber for DVI/HDMI/VGA; 1080p at 60 fps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+  "host_interface": "PCI Express 1.1 x4; DirectShow on Windows, V4L on Linux"
+  "hdmi_input": "Single DVI-I connector; DVI dual link, VGA and HDMI video only"
+  "capture_summary": "1920x1080 and 1920x1200 at 60 fps; 2048x2048 at 20 fps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI video only; no HDMI audio capture on this model"
+      "source_url": "http://web.archive.org/web/20191018095518/https://www.epiphan.com/products/dvi2pcie/tech-specs/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI video only; no HDMI audio capture on this model"
+      "source_url": "http://web.archive.org/web/20191018095518/https://www.epiphan.com/products/dvi2pcie/tech-specs/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7, Windows 8; Linux x86 and x86_64"
+  "dimensions": "Low-profile short card, 140 mm x 64 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "http://web.archive.org/web/20191018095518/https://www.epiphan.com/products/dvi2pcie/tech-specs/"
+    "title": "DVI2PCIe technical specifications (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/products/dvi2pcie"
+    "title": "DVI2PCIe product page (discontinued notice)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Update-rate table states fps per resolution but does not tie a color format to each row, so format is left null; RGB24, RGB16, RGB8, YUY2 and UYVU color resolutions are listed separately."
+  - "Optional A/V Kit adds TRS, S-Video and 3.5 mm audio connectors; it is an accessory, not a separate capture product."
+"research_status": "documented"
+"research_group": "professional_capture"

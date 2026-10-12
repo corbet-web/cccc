@@ -1,0 +1,30 @@
+"id": "datavideo-nvd-40"
+"brand": "Datavideo"
+"model": "NVD-40"
+"category": "ip_decoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/us/product/NVD-40"
+"summary": "4K H.264/H.265 IP video decoder with HDMI and composite outputs; decodes up to 2160p60."
+"specs":
+  "host_interface": "10/100/1000M Ethernet stream input; standalone appliance with remote control"
+  "capture_modes": []
+  "os_support": "Standalone operation with web UI plus socket commands"
+  "audio": "HDMI embedded audio plus 2x RCA analog stereo out"
+  "video_output": "HDMI 2.0 (digital) plus composite (analog); 3840x2160p up to 60/59.94/50 (H.265 only) and 4096x2160p up to 30"
+  "stream_input": "SRT caller, RTSP, RTMP pull and push, HLS, MPEG-TS, UDP raw; direct decode from YouTube Live, Dailymotion and Livestream"
+  "dimensions": "220 x 143 x 42 mm; 1 kg"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://datavideo.com/us/product/NVD-40"
+    "title": "Datavideo NVD-40 4K HDMI IP Video Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "Matches Datavideo NVS-33/34/35/40 encoders for point-to-point 4K links over Ethernet, Wi-Fi or internet."
+"research_status": "documented"
+"research_group": "professional_capture"

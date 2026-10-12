@@ -1,0 +1,34 @@
+"id": "aja-fido-r"
+"brand": "AJA Video Systems"
+"model": "FiDO-R"
+"category": "extender"
+"manufacturer_url": "https://www.aja.com/products/fido-r"
+"origin": "United States"
+"summary": "Single-channel LC single-mode fiber to 3G-SDI receiver with mirrored dual outputs from 10 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; no host connection"
+  "sdi_input": "SDI essence arriving on 1x LC single-mode fiber input (SMPTE-297, 1260-1620 nm); dual matching 3G-SDI BNC outputs"
+  "passthrough": "Mirrored 3G-SDI outputs from the fiber feed; extension-only path, no capture"
+  "capture_summary": "No capture; fiber-to-3G-SDI extension, format-agnostic 150 Mbps to 3G"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+"notes":
+  - "The fiber input carries SDI essence, so the input is listed as SDI with the fiber transport described here."
+  - "ST, SC and multi-mode siblings (FiDO-R-ST, FiDO-R-SC, FiDO-R-MM) share the receive design and are not separate records."
+  - "Pairs with FiDO-T transmitters, which are recorded separately."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/fido-r"
+    "title": "FiDO-R product page (fiber input, SDI outputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/fido-r/spec-sheet.pdf"
+    "title": "FiDO-R spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

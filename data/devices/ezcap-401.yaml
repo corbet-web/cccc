@@ -1,14 +1,16 @@
 "id": "ezcap-401"
-"brand": "ezcap / ForwardVideo"
+"brand": "ezcap"
 "model": "401"
 "category": "usb_capture"
 "origin": "Shenzhen, China"
 "manufacturer_url": "https://www.ezcap.com/ezcap401"
-"summary": "Manufacturer-documented capture product; no encrypted-input behavior established."
+"summary": "USB-C game capture box with 4K144 MJPEG recording and HDMI 2.1 passthrough."
 "specs":
-  "host_interface": "USB-C 3.2 Gen2 10Gbps"
-  "hdmi_input": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
-  "passthrough": "HDMI2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen2 10 Gbps with Gen1 fallback table; UVC, plug and play"
+  "hdmi_input": "HDMI 2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
+  "passthrough": "HDMI 2.1; 4K144 HDR/VRR; 1440p240; 1080p360"
   "capture_summary": "4K144 MJPEG; 4K60 NV12; 4K50 YUY2; 4K30 RGB24; 4K30 P010"
   "capture_modes":
     - "width": 3840
@@ -16,7 +18,10 @@
       "fps": 144
       "format": "MJPEG"
       "codec": "MJPEG"
-      "bit_depth": 8
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host; vendor recommends recent CPU, GPU and 16 GB RAM"
       "source_url": "https://www.ezcap.com/ezcap401"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -25,6 +30,9 @@
       "format": "NV12"
       "codec": null
       "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
       "source_url": "https://www.ezcap.com/ezcap401"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -33,6 +41,9 @@
       "format": "YUY2"
       "codec": null
       "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
       "source_url": "https://www.ezcap.com/ezcap401"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -41,6 +52,9 @@
       "format": "RGB24"
       "codec": null
       "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
       "source_url": "https://www.ezcap.com/ezcap401"
       "evidence_type": "manufacturer"
     - "width": 3840
@@ -49,17 +63,42 @@
       "format": "P010"
       "codec": null
       "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
+      "source_url": "https://www.ezcap.com/ezcap401"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
+      "source_url": "https://www.ezcap.com/ezcap401"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen2 host"
       "source_url": "https://www.ezcap.com/ezcap401"
       "evidence_type": "manufacturer"
   "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
   "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
-  "os_support": "Windows10/11; macOS13/14+; Mac HDR recording unsupported"
-  "hdr_capture": "P010 modes; unsupported on macOS"
+  "os_support": "Windows 10/11 x64; macOS 13/14 and above; HDR recording unsupported on macOS"
+  "hdr_capture": "P010 modes listed without an explicit HDR capture statement"
   "hdr_passthrough": "Yes"
   "vrr": "Yes"
-  "dimensions": "128x92x28mm"
-  "latency": "Manufacturer claims <50ms"
-  "audio": "HDMI, TRS line-in, CTIA headset microphone/headphone"
+  "dimensions": "128 x 92 x 28 mm"
+  "latency": "Manufacturer claims below 50 ms"
+  "audio": "HDMI, TRS line input, CTIA headset microphone and headphone"
   "uvc_uac": "UVC stated"
 "chipset_claims": []
 "hdcp_claims": []
@@ -80,12 +119,15 @@
   - "url": "https://www.ezcap.com/ezcap401"
     "title": "ezcap 401 official specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://www.newegg.com/p/3C6-02VD-03MM7"
     "kind": "seller"
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
-"notes": []
-"research_status": "partial"
+"notes":
+  - "Re-verified 2026-10-11: page adds a Gen1 fallback table and ultrawide 3440x1440 and 2560x1080 rows not all recorded here."
+  - "An ezcap401P variant is mentioned in downloads but not covered as a separate record."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

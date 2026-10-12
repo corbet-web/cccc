@@ -1,15 +1,17 @@
 "id": "ezcap-333"
-"brand": "ezcap / ForwardVideo"
+"brand": "ezcap"
 "model": "333"
 "category": "usb_capture"
 "origin": "Shenzhen, China"
 "manufacturer_url": "https://www.ezcap.com/ezcap333"
-"summary": "Manufacturer-documented capture product; no encrypted-input behavior established."
+"summary": "USB-C game capture box with 4K30 and 1080p120 recording and rich audio ports."
 "specs":
-  "host_interface": "USB-C3.1 Gen1"
-  "hdmi_input": "HDMI1.4; 4K30; 1440p60;1080p120"
-  "passthrough": "HDMI1.4; 4K30; 1440p60;1080p120"
-  "capture_summary": "4K30 NV12"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.1 Gen1; UVC, no driver"
+  "hdmi_input": "HDMI 1.4; up to 2160p30, 1440p60, 1080p120"
+  "passthrough": "HDMI 1.4 out; up to 2160p30, 1440p60, 1080p120"
+  "capture_summary": "4K30 NV12; 1440p60 NV12; 1080p120 NV12; 1080p30 XRGB"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -17,15 +19,67 @@
       "format": "NV12"
       "codec": null
       "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap333"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap333"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap333"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap333"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap333"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "XRGB"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://www.ezcap.com/ezcap333"
       "evidence_type": "manufacturer"
   "onboard_encoding": "Only raw YUY2/NV12/RGB listed; no H.264/H.265"
   "encoded_host_output": "Not documented"
-  "os_support": "Windows, Mac, Linux, Android advertised"
-  "audio": "HDMI, microphone, line, headset"
+  "os_support": "Windows 10 x64; macOS 10.15 and above; Linux and Android advertised in marketing"
+  "audio": "HDMI, microphone input, line input, headset input and output"
   "uvc_uac": "UVC"
-  "dimensions": "110x63x22mm"
-  "latency": "Claim <50ms"
+  "dimensions": "110 x 63 x 22 mm"
+  "latency": "Claimed below 50 ms"
 "chipset_claims": []
 "hdcp_claims": []
 "offers": []
@@ -33,8 +87,10 @@
   - "url": "https://www.ezcap.com/ezcap333"
     "title": "ezcap 333 official specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "notes":
-  - "Retained below-baseline passthrough product; page marketing subheading mentions 2K120 but detailed table says1440p60."
-"research_status": "partial"
+  - "Retained below-baseline passthrough product; page marketing subheading mentions 2K120 but detailed table says 1440p60."
+  - "A 333P variant with 4K60 YUV420 input and passthrough plus RGB24 recording up to 1080p60 is mentioned but not covered as a separate record."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

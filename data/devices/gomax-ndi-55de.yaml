@@ -1,0 +1,36 @@
+"id": "gomax-ndi-55de"
+"brand": "GoMax"
+"model": "NDI-55DE"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/996"
+"origin": "Taiwan"
+"summary": "NDI to HDMI 1.4 decoder with 1080p60 output."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Gigabit Ethernet NDI input with PoE; web, IP and push-button control"
+  "hdmi_input": "Specification table: NDI input decoded to 1080p60 HDMI 1.4 output; overview claims HDMI 2.0 input and loop-out with 4K60 source output"
+  "passthrough": "Not applicable; decoder output only"
+  "capture_summary": "No capture; NDI decode appliance"
+  "onboard_encoding": "NDI decoding stated"
+  "audio": "Stereo output with HDMI embedded audio"
+  "dimensions": "188 g; portable aluminum housing"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compliance; protected-content policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/996"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/996"
+    "title": "GoMax NDI-55DE NDI to HDMI decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder input accepts NDI up to 1080p60 per the vendor specification."
+  - "Conflicting evidence preserved: the overview claims 4K60 output with HDMI 2.0 loop-out against the specification table 1080p60 rows."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

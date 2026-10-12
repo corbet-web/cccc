@@ -1,0 +1,38 @@
+"id": "lenkeng-lkv671kvm"
+"brand": "Lenkeng"
+"model": "LKV671KVM"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/100/type/types"
+"summary": "4K30 HDMI KVM extender kit to 100 m over CAT6/6A/7 without compression and with near-zero latency."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 1 A with gigabit-switch one-to-many support"
+  "hdmi_input": "HDMI 1.4 input; ceilings 4K30, 2560x1080 at 60 Hz and 1080p60"
+  "conversion": "Extension to 100 m over CAT6/6A/7 without compression and with near-zero latency; EDID passback with panel button; USB keyboard and mouse at the receiver"
+  "audio": "PCM, LPCM, Dolby and DTS pass-through; 10.2 Gbps maximum rate"
+  "power": "DC 5 V / 1 A; TX under 3 W, RX under 2 W"
+  "dimensions": "132.37 (L) x 89.70 (W) x 24.90 (H) mm; TX 320 g, RX 310 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The user manual states HDCP 2.2 compliance."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/resource/20210128/2021-01-286012898b77f67.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/100/type/types"
+    "title": "LKV671KVM KVM extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/resource/20210128/2021-01-286012898b77f67.pdf"
+    "title": "LKV671KVM user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Resolution ceilings and power figures come from the vendor user manual, also cited as a source. KVM keyboard and mouse control rides on this extender; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

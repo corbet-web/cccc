@@ -1,0 +1,85 @@
+"id": "j5create-jva06"
+"brand": "j5create"
+"model": "JVA06"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jva06"
+"summary": "Dual-HDMI USB capture box with six multiview modes and chroma key; uncompressed 1080p60 capture stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.0 host with USB-C power port; up to 60 W Power Delivery 3.0 pass-through; UVC, plug and play"
+  "hdmi_input": "2 x HDMI inputs; progressive timings to 1920x1080@60 plus interlaced 1080i50/60, 576i50 and 480i60 inputs"
+  "passthrough": "1080p60 HDMI PGM loopout stated"
+  "capture_summary": "Uncompressed 1080p60 capture stated; supported output list adds 720p60, 576p50, 480p60 and 640x480p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Uncompressed path over a USB 3.x host connection"
+      "source_url": "https://en.j5create.com/products/jva06"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://en.j5create.com/products/jva06"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://en.j5create.com/products/jva06"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://en.j5create.com/products/jva06"
+      "evidence_type": "manufacturer"
+    - "width": 640
+      "height": 480
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://en.j5create.com/products/jva06"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; USB transfer listed as YUV 4:2:2 on USB 3.0 and MJPEG on USB 2.0 without per-mode rates"
+  "os_support": "Windows 7 and later, macOS X 10.10 and later, Linux and Android 7.0 and higher listed"
+  "hdr_capture": "Vendor spec tab states HDR not supported"
+  "audio": "Embedded HDMI audio plus 3.5 mm mic in and speaker out with a three-channel mixer"
+  "uvc_uac": "UVC stated"
+  "dimensions": "134.6 x 63.7 x 18.4 mm; 172 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jva06"
+    "title": "j5create JVA06 Dual HDMI Video Capture - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The supported output list states each timing with its fps, so all five timings are recorded; only the 1080p60 entry is additionally confirmed as uncompressed capture."
+  - "Interlaced timings are inputs only; no interlaced capture mode is claimed."
+"research_status": "documented"
+"research_group": "root-benchmarks"

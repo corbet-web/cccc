@@ -1,0 +1,54 @@
+"id": "roland-vc-30hd"
+"brand": "Roland"
+"model": "VC-30HD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vc-30hd/"
+"origin": "Japan"
+"summary": "Discontinued multi-input converter and encoder with DV and MPEG-2 TS output over USB 2.0 and Firewire."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB Type-B Hi-Speed for DV and MPEG-2 TS video plus audio/MIDI; dual Firewire i.LINK outputs up to 50 Mbps"
+  "hdmi_input": "HDMI type A up to 1080i and 720p plus SD timings"
+  "capture_summary": "1080i MPEG-2 TS and 480i/576i DV output over USB at up to 25 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Default USB MPEG-2 TS setup at 1920x1080/59.94i and 25 Mbps; vendor also lists a 50i variant. Interlaced output."
+      "source_url": "https://proav.roland.com/global/products/vc-30hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "DV"
+      "codec": "DV"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB DV output at 720x480/59.94i; vendor also lists a 720x576/50i variant. Interlaced output."
+      "source_url": "https://proav.roland.com/global/products/vc-30hd/specifications/"
+      "evidence_type": "manufacturer"
+  "conversion": "Uncompressed analog and digital video encoded to MPEG-2 TS, HDV or DV with audio-video sync compensation"
+  "onboard_encoding": "Hardware MPEG-2, HDV and DV encoding to USB and Firewire simultaneously"
+  "os_support": "Mac lacks drivers for HDV, DV and MPEG-2 TS over USB; Windows USB support for HDV is limited and dated per vendor notes"
+  "audio": "RCA, XLR and AES/EBU inputs; MPEG-1 Layer 2 or PCM audio in the USB streams"
+  "dimensions": "146 x 210 x 47 mm; 900 g"
+"notes":
+  - "Discontinued; the vendor spec page remains live under discontinued products."
+  - "Analog inputs are component on BNC, composite on BNC and S-video; Firewire i.LINK input and output carry HDV, DV and MPEG-2 TS."
+  - "USB output carries no signal when the bitrate preset is set to 35 or 50 Mbps, and carries no embedded audio from Firewire, per the vendor notes."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vc-30hd/specifications/"
+    "title": "Roland VC-30HD specifications (inputs, codec formats, USB output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

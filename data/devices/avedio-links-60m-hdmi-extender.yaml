@@ -1,0 +1,31 @@
+"id": "avedio-links-60m-hdmi-extender"
+"brand": "Avedio Links"
+"model": "196ft/60m HDMI Extender"
+"category": "extender"
+"manufacturer_url": "https://avediolinks.com/products/avedio-links-196ft-60m-hdmi-extender-1"
+"origin": "Brand origin not verified"
+"summary": "1080p HDMI extender over CAT5e/6/7 up to 60m with EDID copy."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter/receiver pair; no drivers"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "other_features": "Up to 60m over CAT6/7 (50m over CAT5e); 1080p/1080i/720p and 3D timings; HDMI 1.4a; 6.75 Gbps; EDID copy and reset button; Dolby TrueHD/DTS-HD audio listed"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page lists HDCP 1.4 support for the extender."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://avediolinks.com/products/avedio-links-196ft-60m-hdmi-extender-1"
+"offers": []
+"sources":
+  - "url": "https://avediolinks.com/products/avedio-links-196ft-60m-hdmi-extender-1"
+    "title": "avedio links 196ft/60m HDMI Extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page recommends direct HDMI connections and advises against signal converters at the endpoints."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

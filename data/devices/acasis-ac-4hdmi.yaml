@@ -6,22 +6,26 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-quad-hdmi-pcie-video-capture-card-1080p-60fps-4-channel-built-in-capture-device-ultra-low-latency-for-live-broadcasting-multiview-camera-capture-card-recording-for-live-streaming-ac-4hdmi"
 "summary": "Manufacturer claims; hands-on verification pending."
 "specs":
-  "host_interface": "PCIe2.0 x4"
-  "hdmi_input": "Four HDMI inputs, up1080p60"
-  "passthrough": "Not listed"
-  "capture_summary": "Four channels1080p60"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4"
+  "hdmi_input": "Four HDMI inputs, up to 1080p60"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "Four channels 1080p60; vendor resolution list adds 1080p50/30/25/24, 720p60 and SD timings; YUY2 raw plus H.264 Main hardware compression"
   "capture_modes":
     - "width": 1920
       "height": 1080
       "fps": 60
       "format": "YUY2"
       "codec": null
+      "bit_depth": 8
+      "hdr": null
       "source_url": "https://www.acasis.com/products/acasis-quad-hdmi-pcie-video-capture-card-1080p-60fps-4-channel-built-in-capture-device-ultra-low-latency-for-live-broadcasting-multiview-camera-capture-card-recording-for-live-streaming-ac-4hdmi"
       "evidence_type": "manufacturer"
   "onboard_encoding": "Manufacturer explicitly claims H.264 Main profile hardware compression"
   "encoded_host_output": "H.264 host transport/mode unspecified; YUY2 also listed"
-  "audio": "Stereo16bit48kHz"
-  "os_support": "LegacyWindows OS listed; SDK includes V4L2"
+  "audio": "Stereo 16-bit 48 kHz"
+  "os_support": "Legacy Windows OS listed up to 7/Server 2008 R2; SDK includes V4L2"
   "dimensions": "100x86mm"
 "chipset_claims": []
 "hdcp_claims": []
@@ -42,8 +46,10 @@
   - "url": "https://www.acasis.com/products/acasis-quad-hdmi-pcie-video-capture-card-1080p-60fps-4-channel-built-in-capture-device-ultra-low-latency-for-live-broadcasting-multiview-camera-capture-card-recording-for-live-streaming-ac-4hdmi"
     "title": "ACASIS AC-4HDMI"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "notes":
-  - "Retained below4K target because onboard H.264 claim; verify encoder availability through driver/SDK."
-"research_status": "partial"
+  - "Product page re-opened 2026-10-11; YUY2, H.264 hardware compression and resolution list confirmed."
+  - "Related model acasis-catalogue-8166609879269 (AC-4HDMIPlus) is the fan-cooled edition; kept as a separate record."
+  - "Retained below 4K target because onboard H.264 claim; verify encoder availability through driver/SDK."
+"research_status": "documented"
 "research_group": "Chinese consumer brands"

@@ -1,0 +1,58 @@
+"id": "unisheen-uc2700h"
+"brand": "Unisheen"
+"model": "UC2700H"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc2700h-4k60-hdr-video-capture-box-with-vrr-passthrough--2160p60-usb-30-plug-and-play-for-ps5-xbox--pc-game-streaming"
+"summary": "4K60 HDR game capture box with 2160p60 SDR recording, 1080p60 HDR recording and VRR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TYPE-C, USB 3.0 compatible"
+  "hdmi_input": "HDMI; 4K60/30, 1080p240/144/50/60, 1080i, 720p and SD timings"
+  "capture_summary": "2160p60 SDR recording and 1080p50/60 HDR recording; YUV/NV12 output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Vendor states 2160p60 SDR capture"
+      "source_url": "https://www.unisheen.cn/uc2700h-4k60-hdr-video-capture-box-with-vrr-passthrough--2160p60-usb-30-plug-and-play-for-ps5-xbox--pc-game-streaming"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Vendor states 1080p60 HDR capture"
+      "source_url": "https://www.unisheen.cn/uc2700h-4k60-hdr-video-capture-box-with-vrr-passthrough--2160p60-usb-30-plug-and-play-for-ps5-xbox--pc-game-streaming"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop 2160p60, 1080p240 and 1440p120; HDR passthrough at 2160p60, 1440p120 and 1080p240; VRR passthrough"
+  "vrr": "Yes"
+  "hdr_capture": "1080p60 HDR; 2160p60 is SDR"
+  "hdr_passthrough": "Yes"
+  "onboard_encoding": "Software compression on the host; single-channel 2160p60 over USB 3.0"
+  "os_support": "Windows 10/11, Linux and Mac OS; driver-free"
+  "audio": "HDMI embedded plus line in and microphone in; PCM stereo"
+  "dimensions": "95x95x18 mm"
+"notes":
+  - "HDR split is explicit: the 2160p60 mode is SDR and the 1080p60 mode is HDR."
+  - "High input and loop timings (1080p240/144, 1440p120) have no stated recording resolution and are passthrough only."
+  - "Output color spaces (YUV, NV12) are not mapped per recording resolution, so format and bit depth stay null."
+"sources":
+  - "url": "https://www.unisheen.cn/uc2700h-4k60-hdr-video-capture-box-with-vrr-passthrough--2160p60-usb-30-plug-and-play-for-ps5-xbox--pc-game-streaming"
+    "title": "UC2700H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

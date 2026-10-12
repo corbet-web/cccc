@@ -1,0 +1,30 @@
+"id": "avmatrix-hvs0402u"
+"brand": "AVMATRIX"
+"model": "HVS0402U"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/hvs0402u-4ch-hdmi-streaming-switcher/"
+"summary": "Discontinued micro 4-channel HDMI streaming switcher with USB-C capture output (archived vendor specs)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C output for capture and streaming on a host PC"
+  "hdmi_input": "4 x HDMI inputs, auto-detected"
+  "video_outputs": "1 x HDMI PGM output, 1 x HDMI multiview output, configurable AUX output"
+  "capture_summary": "USB-C capture output for streaming on PC; rates unstated in archived specs"
+  "capture_modes": []
+  "audio": "HDMI embedded audio plus 2-channel MIC/line input; audio delay available"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221201225142/https://www.avmatrix.com/products/hvs0402u-4ch-hdmi-streaming-switcher/"
+    "title": "Archived AVMATRIX HVS0402U official product page (2022 capture)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Model is discontinued: absent from the current vendor product listing; specs come from an archived vendor page, so manufacturer_url may no longer resolve."
+  - "No capture rate is stated, so no capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

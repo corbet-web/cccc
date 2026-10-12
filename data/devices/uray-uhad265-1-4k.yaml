@@ -1,0 +1,28 @@
+"id": "uray-uhad265-1-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHAD265-1-4K"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-48.html"
+"summary": "4K IP decoder to simultaneous HDMI and CVBS outputs with USB auto-playback."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI and CVBS outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes IP streams to HDMI plus CVBS, up to 4K60 stated"
+  "capture_modes": []
+  "decode_outputs": "HDMI plus CVBS simultaneously"
+  "onboard_decoding": "H.265, H.264; up to 3840x2160 at 60fps decode stated"
+  "usb_function": "USB flash-disk video auto-playback; not recording"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-48.html"
+    "title": "URayTech UHAD265-1-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

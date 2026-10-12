@@ -1,0 +1,37 @@
+"id": "diamond-ipc100"
+"brand": "Diamond"
+"model": "IPC100 HDMI over Ethernet Extender Kit"
+"category": "extender"
+"origin": "US brand"
+"summary": "Wired HDMI extender over CAT6/6A/7 up to 230 ft with loop-out, 4K video support and bidirectional IR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "No PC required; plug-and-play transmitter and receiver"
+  "hdmi_input": "HDMI input on transmitter with HDMI loop output; HDMI output on receiver"
+  "passthrough": "HDMI loop-out on transmitter"
+  "capture_summary": "Extender only; no capture modes"
+  "capture_modes": []
+  "onboard_encoding": null
+  "os_support": "No PC required"
+  "audio": "LPCM, DTS-HD, DTS Audio and Dolby Digital 5.1; S/PDIF and ARC optical output on receiver"
+  "wired": "CAT6/6A/7 up to 230 ft (70 m); point-to-point; bidirectional IR pass-back; EDID through"
+  "max_resolution": "3840x2160 at 24/25/30/50/60 Hz and 4096x2160 at 24/25 Hz; HDMI 2.0; 18 Gbps; HDR10 YUV 4:4:4 stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP compliance: HDCP 2.2, compatible HDCP 1.4."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20250118073731/https://www.diamondmm.com/product/diamond-hdmi-over-ethernet-sender-and-receiver-kit-with-ip-color-technology-1-to-1-ipc100/"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250118073731/https://www.diamondmm.com/product/diamond-hdmi-over-ethernet-sender-and-receiver-kit-with-ip-color-technology-1-to-1-ipc100/"
+    "title": "Archived Diamond IPC100 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states CAT6/7 extension to 230 ft, HDMI 2.0 with HDCP 2.2, 4K video support, loop-out and IR pass-back."
+"notes":
+  - "Resolution and HDR figures describe extension transport, not capture, and are kept in specs text rather than modes."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

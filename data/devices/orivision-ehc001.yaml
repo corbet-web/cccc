@@ -1,0 +1,52 @@
+"id": "orivision-ehc001"
+"brand": "Orivision"
+"model": "ZY-EHC001"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/ehc001-h264-1080p-60-hdmi-cvbs-video-encoder"
+"origin": "China, Nantong"
+"summary": "Dual-input H.264 encoder for HDMI or CVBS sources; encodes 1080p60 over IP with SRT support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone appliance; 1000M Ethernet with web panel"
+  "hdmi_input": "1x HDMI 1.4 input (HDCP 1.4 noted) plus 1x CVBS input; listed inputs to 1920x1080; frame rate 5 to 60 Hz"
+  "passthrough": "No loop-out documented"
+  "capture_summary": "H.264 to 1080p60 over IP from HDMI input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; up to 20 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/ehc001-h264-1080p-60-hdmi-cvbs-video-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264; 16 kbps to 20 Mbps; CBR/VBR"
+  "encoded_host_output": "IP stream output over Ethernet"
+  "streaming_protocols": "HTTP (TS/FLV), RTMP/RTMPS, RTSP (ES/TS), FLS, SRT, HLS; multicast UDP/RTP"
+  "audio": "HDMI embedded plus external audio input; AAC/G711 variants at 64 to 384 kbps"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "182 x 165 x 30 mm; 0.4 kg; DC 12 V / 1 A"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Input row notes HDCP 1.4 next to the HDMI/CVBS input on this encoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/ehc001-h264-1080p-60-hdmi-cvbs-video-encoder"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ehc001-h264-1080p-60-hdmi-cvbs-video-encoder"
+    "title": "H.264 1080P@60 HDMI/CVBS Video Encoder (ZY-EHC001)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states HDMI plus CVBS inputs, H.264 1080p60, SRT/RTMP, HDCP 1.4 input note."
+"notes":
+  - "The encode rate from the CVBS input is not stated, so no analog-input mode is recorded."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

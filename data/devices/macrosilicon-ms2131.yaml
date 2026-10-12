@@ -1,0 +1,59 @@
+"id": "macrosilicon-ms2131"
+"brand": "MacroSilicon"
+"model": "MS2131 USB 3.0 HDMI capture chip with loop out"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/display.asp?id=130"
+"origin": "China, Hefei"
+"summary": "USB 3.0 HDMI capture chip with HDMI loop out, 4K30 input tolerance and 1080p60 YUV422 and MJPEG output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Device with USB 2.0 compatibility; UVC video and UAC audio"
+  "hdmi_input": "HDMI receiver with RGB444, YCbCr 422/444/420 color spaces and 24/30/36-bit deep color; maximum input 4K@30"
+  "passthrough": "HDMI receiver to transmitter pass-through with maximum output 4K@30; USB host recording while looping out is stated"
+  "display_output": "Can display or expand host screen content to larger display devices over USB 3.0; modes and resolutions not specified"
+  "capture_summary": "1080p60 default maximum USB output in YUV422 and MJPEG modes"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows XP/7/8/10/11, Android 5.0 or higher, Linux, macOS"
+  "audio": "Two-channel digital audio I2S input with mixing against HDMI audio; two-channel I2S and one SPDIF output; USB audio 48 kHz stereo output"
+  "dimensions": "LQFP-100, 14 mm x 14 mm"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor default maximum USB output; input accepts up to 4K@30"
+      "source_url": "http://en.macrosilicon.com/display.asp?id=130"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor default maximum USB output; input accepts up to 4K@30"
+      "source_url": "http://en.macrosilicon.com/display.asp?id=130"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The 4K figures cover input tolerance and loop-out output, not USB capture, which tops out at 1080p60."
+  - "No HDCP statement was found on the MS2131 vendor page, so no HDCP claim is recorded."
+"research_status": "documented"
+"sources":
+  - "url": "http://en.macrosilicon.com/display.asp?id=130"
+    "title": "MacroSilicon MS2131 chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2131"
+    "statement": "MS2131 USB 3.0 HDMI video and audio capture chip with loop out"
+    "source_url": "http://en.macrosilicon.com/display.asp?id=130"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

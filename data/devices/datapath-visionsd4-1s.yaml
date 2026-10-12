@@ -1,0 +1,46 @@
+"id": "datapath-visionsd4-1s"
+"brand": "Datapath"
+"model": "VisionSD4+1S"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionsd41s/"
+"summary": "Five-channel PCIe capture: one DVI-I/HDMI HD channel (modes to 1920x1200) plus four SD analogue channels."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "analog"
+  "host_interface": "PCIe x4 plug-in card, 110mm x 204mm (650 MB/s)"
+  "hdmi_input": "1x DVI-I connector with supplied DVI/HDMI adapter; DVI single-link modes to 1920x1200; plus 4x SD composite/S-Video inputs"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "HD channel via DVI/HDMI adapter (DVI modes to 1920x1200); 4x SD PAL/NTSC/SECAM channels"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": null
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Highest DVI single-link mode listed; product description states the HD channel up to 1920x1080 DVI; capture frame rate follows the source."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionsd41s/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP through 8, Server 2003 through 2012, and Linux"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor marks HD modes via the supplied DVI/component or DVI/HDMI adapter as HDCP not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionsd41s/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/vision-range/visionsd41s/"
+    "title": "VisionSD4+1S product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only the HD channel is recorded as a mode; the four SD channels (PAL/NTSC/SECAM composite or S-Video) carry no HDMI-compatible signal."
+"research_status": "documented"
+"research_group": "professional_capture"

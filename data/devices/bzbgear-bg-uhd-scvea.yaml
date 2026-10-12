@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-uhd-scvea"
+"brand": "BZBGEAR"
+"model": "BG-UHD-SCVEA"
+"category": "converter"
+"manufacturer_url": "https://bzbgear.com/product/bg-uhd-scvea-hdmi-dp-vga-cvbs-ypbpr-to-hdmi-scaler-converter-video-enhancement-w-audio-de-embedder/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Multi-format HDMI/DisplayPort/VGA/CVBS/YPbPr to HDMI scaler and converter to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone scaler; USB firmware updates"
+  "hdmi_input": "HDMI 1.4 input among multi-format inputs"
+  "passthrough": "Single HDMI output to 4K30 4:4:4; conversion-only path, no capture"
+  "capture_summary": "No capture; multi-format to HDMI scaling to 4K30"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "Analog audio embedding to the HDMI output via the 3.5mm stereo input; PCM 2-channel"
+  "dimensions": "144 x 113 x 30 mm; 264 g"
+"notes":
+  - "YPbPr and CVBS inputs are recorded as analog; no separate input value exists for component or composite."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-uhd-scvea-hdmi-dp-vga-cvbs-ypbpr-to-hdmi-scaler-converter-video-enhancement-w-audio-de-embedder/"
+    "title": "BZBGEAR BG-UHD-SCVEA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,41 @@
+"id": "startech-st121hd20fxa"
+"brand": "StarTech.com"
+"model": "ST121HD20FXA"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hd20fxa"
+"summary": "4K60 HDMI 2.0-over-fiber kit: 1 km single-mode or 300 m multimode over LC fiber, HDR10, 7.1 audio, IR and serial extension."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; LC fiber link; 7 ft test cable included"
+  "hdmi_input": "HDMI 2.0 input to 4K60 (3840x2160) with HDR10 and 4:4:4"
+  "passthrough": "Point-to-point fiber extension; serial (to 115.2 Kbps) and IR extension over the same fiber"
+  "capture_summary": "No capture; 4K60 HDMI fiber extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; uncompressed fiber extension with EMI immunity stated"
+  "os_support": "Standalone operation; no IP configuration, drivers or network equipment"
+  "audio": "7.1-channel HDMI audio"
+  "dimensions": "16.1 x 6.8 x 1.8 cm; 282 g; steel"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 2.2 for the fiber extender kit."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121hd20fxa_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hd20fxa"
+    "title": "StarTech.com ST121HD20FXA HDMI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hd20fxa_datasheet.pdf"
+    "title": "StarTech.com ST121HD20FXA datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Marketing text resolves 4K60 as 3840x2160 while the spec table lists 4096x2160 at 60 Hz for both fiber grades; the headline figure is used and the table value preserved here."
+  - "LC-fiber 4K60 sibling of the ST121HD20FXA2; no transceiver/module type is stated in this datasheet."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

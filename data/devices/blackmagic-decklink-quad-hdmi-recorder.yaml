@@ -1,0 +1,55 @@
+"id": "blackmagic-decklink-quad-hdmi-recorder"
+"brand": "Blackmagic Design"
+"model": "DeckLink Quad HDMI Recorder"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "PCIe capture card with 4 independent HDMI 2.0b inputs for simultaneous capture from SD, HD, Ultra HD, 4K and computer sources."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI Express 8 lane generation 3"
+  "hdmi_input": "4 x HDMI 2.0b inputs, switchable between SD, HD, Ultra HD, 4K DCI and DVI modes"
+  "capture_summary": "2160p60 and 1080p60 per input via Desktop Video codecs; all four inputs usable at the same time"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "conditions": "Per input; vendor states all four inputs capture at the same time. Ultra HD 50p and 60p sampling is 8-bit YUV 4:2:0 per vendor."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "conditions": "Per input."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "8 channels embedded HDMI audio in SD, HD, UHD and 4K"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI inputs cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (Quad HDMI Recorder section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor states HDMI 2.0b supports Deep Color and HDR as a connection capability, but HDR recording per mode is not explicit, so HDR stays null."
+  - "DVI computer-format inputs up to 2560x1600p60 are listed but not recorded as capture modes here."
+"research_status": "documented"
+"research_group": "professional_capture"

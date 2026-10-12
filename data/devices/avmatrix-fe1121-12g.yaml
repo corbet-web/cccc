@@ -1,0 +1,30 @@
+"id": "avmatrix-fe1121-12g"
+"brand": "AVMATRIX"
+"model": "FE1121-12G"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/12g-sdi-fiber-optic-extender/"
+"summary": "12G-SDI fiber extender pair with transmitter loopout and dual receiver outputs for runs stated to 10 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone extender pair; USB power"
+  "sdi_input": "12G/6G/3G-SDI input with loopout on transmitter; dual 12G-SDI outputs on receiver; automatic SD/HD/3G/6G/12G switching stated"
+  "passthrough": "SDI loop-out of the input at the transmit end stated"
+  "capture_summary": "No capture; fiber extension appliance supporting up to 12G bandwidth over SFP/LC fiber to 10 km stated"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband fiber transport with SDI equalization and re-clocking stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/12g-sdi-fiber-optic-extender/"
+    "title": "AVMATRIX FE1121-12G 12G-SDI fiber optic extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Function/parameter tabs are spec images and were not transcribed; fiber type detail beyond SFP/LC not established from page text."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

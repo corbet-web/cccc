@@ -1,0 +1,27 @@
+"id": "hagibis-g9w"
+"brand": "Hagibis"
+"model": "G9W"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/wireless-hdmi-transmitter--receiver-extender-236"
+"summary": "5G wireless HDMI transmitter and receiver with HDMI plus VGA output and dongle mode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI input on transmitter; non-HDMI sources need an HDMI converter"
+  "conversion": "Wireless HDMI extension up to 50 m over 5G with ultra-low latency; receiver offers HDMI and VGA dual-screen output; up to 8 transmitters to one receiver; extender mode plus wireless display dongle mode; landscape and portrait switching"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/wireless-hdmi-transmitter--receiver-extender-236"
+    "title": "Hagibis G9W Wireless HDMI Transmitter and Receiver Extender"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "Resolution is not stated on the vendor page."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

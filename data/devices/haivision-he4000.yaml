@@ -1,0 +1,75 @@
+"id": "haivision-he4000"
+"brand": "Haivision"
+"model": "HE4000 UHD Multi-HD HEVC Encoder (Aviwest)"
+"category": "ip_encoder"
+"manufacturer_url": ""
+"origin": "Canada"
+"summary": "Discontinued half-rack UHD HEVC contribution encoder: one 2160p60 or four 1080p60 channels in 10-bit 4:2:2 from 12G/3G-SDI and HDMI 2.0 over bonded networks."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Half-rack 1RU appliance, 21.4 x 4.2 x 27.1 cm, 2.2 kg; Gigabit Ethernet plus external QUAD CellLink modems"
+  "sdi_input": "4x SDI inputs configurable as 1x 12G-SDI or 4x 3G-SDI (SMPTE 425-1 Level A/B, 4 quadrants or 2SI)"
+  "hdmi_input": "1x HDMI 2.0 input"
+  "capture_summary": "H.265/HEVC 4:2:0/4:2:2 8/10-bit encoding of one UHD or up to four HD channels, 200 kbps to 200 Mbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single UHD channel from the 12G-SDI configuration"
+      "source_url": "https://www.avc-group.com/assets/products/Aviwest/pdf/aviwest-ds-he4000.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single UHD channel from the HDMI 2.0 input"
+      "source_url": "https://www.avc-group.com/assets/products/Aviwest/pdf/aviwest-ds-he4000.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Up to four simultaneous HD channels"
+      "source_url": "https://www.avc-group.com/assets/products/Aviwest/pdf/aviwest-ds-he4000.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC 4:2:0/4:2:2 8/10-bit only; no H.264 encode listed; SafeStreams bonding with FEC and retransmission"
+  "encoded_host_output": "SST bonded cellular/internet delivery at low latency; StreamHub and Manager integration"
+  "streaming_protocols": "SST bonding"
+  "audio": "AAC-LC mono/dual-mono/stereo, up to 4 channels per video input; embedded over SDI/HDMI"
+  "os_support": "On-screen display, web UI, Manager and StreamHub control; no host capture driver"
+  "dimensions": "21.4 x 4.2 x 27.1 cm; 2.2 kg; DC 12 V with external AC supply, 120 W max"
+"notes":
+  - "Aviwest heritage (pre-Haivision rebrand); functional predecessor of the Haivision Rack400; origin recorded as Canada per task instruction."
+  - "No live or archivable vendor product page for the HE4000 could be opened, so manufacturer_url is empty; the successor Rack page below is cited for lineage only."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avc-group.com/assets/products/Aviwest/pdf/aviwest-ds-he4000.pdf"
+    "title": "HE4000 datasheet 2019 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Aviwest (now Haivision Network Video) datasheet mirrored on a dealer site."
+  - "url": "https://www.haivision.com/products/rack-video-encoder/"
+    "title": "Haivision Rack product page (successor series)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Cited only for successor lineage, not for HE4000 specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,40 @@
+"id": "guermok-usb-capture-stick-1080p60"
+"brand": "Guermok"
+"model": "USB 3.0 HDMI to USB C Audio Capture Card 1080p60"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/GUERMOKForYourEletronics/page/F025D2FE-672A-40C0-9703-FAC2F1EFC07B"
+"origin": "Brand origin not verified"
+"summary": "1080p60 USB capture stick with 4K30 HDMI input; no loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; plug and play, no drivers or external power"
+  "hdmi_input": "4K30 maximum input stated"
+  "passthrough": "No HDMI loopout listed"
+  "capture_summary": "1080p60 maximum output"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows 7/8/10, Mac OS X 10.9 or above, Linux, Android"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/2S7-09G8-00152"
+      "evidence_type": "seller"
+"notes":
+  - "Appears to be the same white-label hardware class as guermok-usb-capture-stick-2k30; the listing names no chipset, so no identity claim is made."
+  - "No capture format, chipset or HDCP statement was found on the opened listing, so none is recorded."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.newegg.com/p/2S7-09G8-00152"
+    "title": "Guermok Video Capture Card USB 3.0 HDMI to USB C 1080p60 Newegg listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

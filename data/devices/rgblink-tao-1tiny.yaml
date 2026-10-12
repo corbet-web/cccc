@@ -1,0 +1,36 @@
+"id": "rgblink-tao-1tiny"
+"brand": "RGBlink"
+"model": "TAO 1tiny 410-5513-02-3"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2022id_/https://www.rgblink.com/productsinfo.aspx?id=227"
+"summary": "Discontinued first-generation UVC-to-HDMI capture converter for webcams and USB cameras."
+"specs":
+  "input_interfaces": []
+  "host_interface": "Standalone; USB-C PD power at 9 V/2 A or 5 V/2 A; 18 W max; USB Bluetooth control support"
+  "usb_input": "USB-C source input to 3840x2160p30 plus USB-A source input; accepts cameras with UVC 1.1 or UVC 1.5 protocol"
+  "hdmi_output": "One HDMI 2.0 output at 720p, 1080p and 2160p30 SMPTE and to 3840x2160p60 VESA"
+  "passthrough": "No loop output; converts the UVC camera feed to HDMI with MJPEG, YUV or H.264 decoding"
+  "capture_summary": "Conversion only; no host capture output, recording or streaming stated"
+  "capture_modes": []
+  "onboard_encoding": "Decoding formats MJPEG, YUV and H.264 for the USB camera feed"
+  "audio": "Audio paths not stated"
+  "dimensions": "90.5 x 55.5 x 27.2 mm; 0.08 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202407290713044428.pdf"
+    "title": "Archived RGBlink TAO 1tiny Specification V1.4 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/2022id_/https://www.rgblink.com/productsinfo.aspx?id=227"
+    "title": "Archived RGBlink TAO 1tiny product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; superseded by TAO 1tiny 2, which adds NDI encode and decode. Compatibility tested with RGBlink mini series, ATEM mini models, OBSBOT, Insta360, Logitech, DJI and Yealink cameras."
+  - "The USB camera inputs are outside the input_interfaces vocabulary, so the list is empty and the USB paths are described here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,34 @@
+"id": "avmatrix-pvs0613u"
+"brand": "AVMATRIX"
+"model": "PVS0613U"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/pvs0613u-portable-6ch-streaming-switcher/"
+"summary": "Discontinued portable 6-channel SDI/HDMI streaming switcher with 13.3-inch display and USB-C UVC/UAC output (archived vendor specs)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "1 x USB Type-C output for uncompressed UVC/UAC live-streaming capture"
+  "hdmi_input": "2 x HDMI inputs"
+  "sdi_input": "4 x SDI inputs; multi-format inputs auto-detected with selectable PGM output format"
+  "video_outputs": "2 x SDI plus 1 x HDMI PGM outputs, 1 x SDI plus 1 x HDMI multiview outputs, 1 x SDI AUX output (PGM or PVW)"
+  "capture_summary": "USB-C UVC/UAC capture output; rates unstated in archived specs"
+  "capture_modes": []
+  "audio": "Audio mixing with AFV mode"
+  "uvc_uac": "Uncompressed capture for live streaming, UVC and UAC compliant"
+  "display": "13.3-inch FHD IPS LCD monitor"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221201223716/https://www.avmatrix.com/products/pvs0613u-portable-6ch-streaming-switcher/"
+    "title": "Archived AVMATRIX PVS0613U official product page (2022 capture)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Model is discontinued: absent from the current vendor product listing; specs come from an archived vendor page, so manufacturer_url may no longer resolve."
+  - "No capture rate is stated, so no capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

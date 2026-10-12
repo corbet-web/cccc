@@ -1,0 +1,31 @@
+"id": "feelworld-z7"
+"brand": "FEELWORLD"
+"model": "Z7"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://web.archive.org/web/2020id_/http://www.feelworld.cn/HTML/EN_Product_GBJJSR/7-Aluminum-Design-IPS-1280x800-Camera-Top-Monitor-with-Waveform-Scopes-and-HDMI-converted-to-SDI-output-Z7.html"
+"summary": "Discontinued 7-inch camera-top monitor with built-in HDMI to SDI conversion output (archived vendor specs)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "hdmi_input": "1 x HDMI input; converted HDMI rows 480i, 576i, 720p60/59.94/50, 1080i60/59.94/50, 1080p30/29.97/25/24/23.98"
+  "sdi_input": "1 x 3G/HD/SD-SDI input plus 1 x SDI loop output; SDI rows 720p, 1080i, 1080p to 60"
+  "conversion": "Built-in HDMI to SDI conversion output; same-format conversion"
+  "passthrough": "HDMI loop output; composite video output"
+  "capture_modes": []
+  "preview_display": "7-inch 1280x800 IPS panel with waveform, vector scope and histogram"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2020id_/http://www.feelworld.cn/HTML/EN_Product_GBJJSR/7-Aluminum-Design-IPS-1280x800-Camera-Top-Monitor-with-Waveform-Scopes-and-HDMI-converted-to-SDI-output-Z7.html"
+    "title": "Archived FEELWORLD Z7 official product page (2020 capture)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Model is discontinued: absent from the current vendor product listing; specs come from an archived vendor page, so manufacturer_url may no longer resolve outside the archive."
+  - "The host product is a camera monitor; it is recorded here for its specified HDMI to SDI conversion output. It has no capture, record or streaming function, so capture_modes is empty by design."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

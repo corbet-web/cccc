@@ -1,0 +1,37 @@
+"id": "matrox-avio-f120"
+"brand": "Matrox Video"
+"model": "Avio F120 fiber KVM extender (AV-F120TXF/RXF)"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Dual-DVI fiber KVM pair moving two single-link or one dual-link display with HID USB and audio up to 10 km."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "capture_modes": []
+  "dvi_support": "Two single-link DVI channels up to 1920x1200 or 2048x1080 at 60 Hz, or one dual-link channel up to 2560x1600 at 60 Hz and 4096x2160 at 24-30 Hz; monitor pairs to 1920x1200 over VGA with the DVI-to-VGA adapter; uncompressed 10 Gbps link with no dropped frames"
+  "host_interface": "DVI-D single/dual-link video, mini-B USB HID and USB-B 2.0 plus PS/2 and 3.5 mm audio on the transmitter; receiver adds local DVI-I outputs, USB-A HID ports and a debug port"
+  "extension": "400 m on OM3/OM4 multi-mode (shorter on OM1/OM2); 10 km on OS2 or 2 km on OS1 single-mode with the upgrade kit; local transmitter outputs for maintenance or video-wall sharing"
+  "usb": "USB HID for keyboards, mice and touchscreens plus basic USB 2.0 device ports; PS/2 legacy keyboard and mouse support"
+  "audio": "Analog stereo line, microphone and headphone connections on 3.5 mm"
+  "management": "On-screen display with diagnostics and EDID management; DDC compliance; plug-and-play with no software installation; silent fanless rackable units"
+  "os_support": "Windows, Mac OS X, Linux and UNIX compatible; fiber-switch compatible"
+  "dimensions": "8.5 x 1.65 x 5.34 in per unit"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Legacy products index (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_avio_1_series_datasheet.pdf"
+    "title": "Avio F120 and F125 series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Values above come from the F120 columns of the shared Avio 1 series table; the F125 adds high-speed USB and HDCP pass-through and has its own record."
+  - "No HDCP support is stated for the F120; HDCP pass-through is documented only for the F125."
+  - "Recorded as an extender with empty capture modes because it transports displays over fiber instead of capturing to a host."
+"research_status": "documented"
+"research_group": "professional_capture"

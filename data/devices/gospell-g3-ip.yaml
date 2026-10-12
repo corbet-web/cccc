@@ -1,0 +1,34 @@
+"id": "gospell-g3-ip"
+"brand": "Gospell"
+"model": "G3-IP"
+"category": "hdmi_processor"
+"manufacturer_url": "http://en.gospell.com/prod_view.aspx?TypeId=99&Id=213&FId=t3:99:3"
+"origin": "China"
+"summary": "Modular 3RU IP multiviewer; TS-over-IP inputs decoded to an HDMI 1.3 mosaic output with up to 60 monitored services."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "3RU chassis with up to 8 pluggable modules; web browser management; USB ports for TS recoding (as stated) and upgrades"
+  "stream_input": "TS-over-UDP/RTP inputs (MPTS/SPTS), unicast and multicast"
+  "video_output": "1 HDMI 1.3 mosaic output on the decoder and control module; layouts 2x2, 3x3, 3x4, 4x4, 4x6, 5x6 and user-defined"
+  "capture_summary": "No capture; multiview monitoring appliance"
+  "capture_modes": []
+  "decode_summary": "MPEG-2 and MPEG-4 AVC SD/HD/FHD; up to 60 SD and HD services across modules; MPEG-1 Layer II audio with AAC and AC-3 options"
+  "multiview": "2x2 to 5x6 grids plus user-defined; video lost, freeze, black and mosaic alarms with email and WeChat notification"
+  "audio": "Stereo VU monitoring; audio lost and unsynchronised alarms"
+  "os_support": "Standalone operation; G3 web browser management"
+  "dimensions": "482 x 133 x 427 mm; 16 kg"
+"notes":
+  - "Multiviewers record no capture modes; I/O is described in specs."
+  - "The vendor listing shows two G3-IP entries; this record follows the opened High Density IP Multi-Viewer page."
+  - "No HDCP statement was found on the opened vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "http://en.gospell.com/prod_view.aspx?TypeId=99&Id=213&FId=t3:99:3"
+    "title": "Gospell G3-IP High Density IP Multi-Viewer product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

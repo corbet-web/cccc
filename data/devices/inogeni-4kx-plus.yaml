@@ -1,0 +1,67 @@
+"id": "inogeni-4kx-plus"
+"brand": "INOGENI"
+"model": "4KX-PLUS"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/4kxplus/"
+"summary": "Single-input HDMI 4K to USB 3.0 converter with HDMI loop, analog audio and external power for BYOM setups."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-B (USB 3.0/2.0); powered by USB at 5 V / 900 mA or external 5 V / 1 A supply"
+  "hdmi_input": "HDMI 1.4a; 4K UHD (3840/4096x2160) at 30 Hz max, lower resolutions to 60 Hz"
+  "passthrough": "HDMI 1.4a loop output; resolutions to 4K UHD (3840/4096x2160) at 30 Hz max, lower resolutions to 60 Hz"
+  "capture_summary": "Up to 4K (3840/4096x2160) at 30 fps and 1080p at 60 fps over USB 3.0; MJPEG over USB 2.0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://inogeni.com/product/4kxplus/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://inogeni.com/product/4kxplus/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://inogeni.com/product/4kxplus/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+      "conditions": "USB 2.0 connection"
+  "onboard_encoding": "Uncompressed YUY2/NV12 output over USB 3.0; MJPEG over USB 2.0; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "2-channel 48 kHz LPCM from HDMI, mixable with 3.5 mm mic/line input; 3.5 mm line output"
+  "uvc_uac": "UVC stated"
+  "dimensions": "7.0 x 9.7 x 2.3 cm; 130 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/4kxplus/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/4kxplus/"
+    "title": "INOGENI 4KX-PLUS product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/4kxplus/?tpl=techspecs"
+    "title": "INOGENI 4KX-PLUS technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB 3.0 output codecs are listed as YUY2 4:2:2 and NV12/I420/YV12 4:2:0; YUY2 modes above are representative and NV12-family output is also claimed."
+  - "Loop output frame rates are stated on the tech-specs page and included in the passthrough claim above."
+  - "Positioned for Cisco Webex BYOM rooms; capture pipeline matches the 4KXUSB3 with added external power option."
+"research_status": "documented"
+"research_group": "professional_capture"

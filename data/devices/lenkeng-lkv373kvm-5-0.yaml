@@ -1,0 +1,30 @@
+"id": "lenkeng-lkv373kvm-5-0"
+"brand": "Lenkeng"
+"model": "LKV373KVM-5.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/254/type/types"
+"summary": "1080p60 HDMI KVM extender kit to 120 m over CAT6 with one-to-many switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 1 A"
+  "hdmi_input": "HDMI 1.3 and 1.4 input; ceilings 1080p60 and 1920x1200 at 60 Hz"
+  "conversion": "Extension over CAT5/5e/6 to 120 m on CAT6 via gigabit switch with one-to-one and one-to-many topologies; KVM control passback; 4.96 Gbps maximum rate"
+  "latency": "Vendor transmission latency 80 to 110 ms"
+  "audio": "LPCM 2.0 output"
+  "power": "TX and RX on DC 5 V / 1 A; TX 3.5 W or less, RX 2.5 W or less"
+  "dimensions": "TX/RX 109.6 (L) x 89.5 (W) x 26.3 (H) mm; TX 240 g, RX 243 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/254/type/types"
+    "title": "LKV373KVM-5.0 KVM extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "KVM keyboard and mouse control rides on this extender; USB is outside the input_interfaces vocabulary. The consulted text states no HDCP version, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

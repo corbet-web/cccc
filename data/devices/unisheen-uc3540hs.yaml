@@ -1,0 +1,52 @@
+"id": "unisheen-uc3540hs"
+"brand": "Unisheen"
+"model": "UC3540HS"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3540hs-4-channel-hybrid-capture-card--2x-3g-sdi--2x-hdmi-pcie-x4-1080p60-for-professional-multi-camera-production"
+"summary": "Four-channel hybrid PCIe x4 capture card with 2x HDMI and 2x 3G-SDI; 1080p60 per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCIe 2.0 x4; compatible with x8 and x16 slots"
+  "hdmi_input": "2x HDMI 1.4a; shared 1080p50/60, 1080i50/60, 720p50/60 and SD input list"
+  "sdi_input": "2x 3G-SDI Level B; same shared input list"
+  "capture_summary": "1080p60 per channel; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3540hs-4-channel-hybrid-capture-card--2x-3g-sdi--2x-hdmi-pcie-x4-1080p60-for-professional-multi-camera-production"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc3540hs-4-channel-hybrid-capture-card--2x-3g-sdi--2x-hdmi-pcie-x4-1080p60-for-professional-multi-camera-production"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "HDMI and SDI embedded"
+  "dimensions": "98x87 mm; full-height bracket"
+"notes":
+  - "Vendor gives one shared input-timing list for HDMI and SDI channels; each mode records the top progressive timing for one interface."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3540hs-4-channel-hybrid-capture-card--2x-3g-sdi--2x-hdmi-pcie-x4-1080p60-for-professional-multi-camera-production"
+    "title": "UC3540HS official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

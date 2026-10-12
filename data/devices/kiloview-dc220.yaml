@@ -1,0 +1,36 @@
+"id": "kiloview-dc220"
+"brand": "Kiloview"
+"model": "DC220"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20220509045720/https://www.kiloview.com/en/decoder/h264-dc220/"
+"summary": "Legacy single-channel H.264 HD decoder: SDI plus DVI-I (HDMI/VGA compatible) outputs up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "1x RJ45 Ethernet plus USB 2.0 Type-A; standalone appliance with web operation"
+  "capture_modes": []
+  "video_output": "1x SDI up to 1080p60 plus 1x DVI-I up to 1080p60 (HDMI 1.4/DVI 1.0/VGA compatible); same content simultaneously"
+  "decode_summary": "Single-channel H.264 video decoding up to 1080p60 with adjustable resolution and frame rate"
+  "stream_input": "SRT, RTMP, HLS, TS over UDP, RTP, RTSP; built-in RTMP service"
+  "audio": "SDI embedded plus 3.5 mm output; AAC/G.711 decoding"
+  "os_support": "Standalone operation with web console; 16-stream preview with 1-output selection"
+  "vga_output": "VGA up to UXGA 1600x1200 plus 1080p/720p and other VESA formats via DVI-I"
+  "dimensions": "138 x 105 x 27 mm; 380 g"
+  "power": "12V 1A; 5 W"
+  "latency": "Decoding delay under 200 ms claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220509045720/https://www.kiloview.com/en/decoder/h264-dc220/"
+    "title": "Kiloview DC220 HD Video H.264 IP Decoder (archived 2022-05-09)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: single-channel H.264, SDI plus DVI-I outputs to 1080p60, VESA VGA list, parameter table."
+"notes":
+  - "Legacy product. Decoder with no capture path, so capture_modes is empty; VGA compatibility is described in specs, not as a mode."
+  - "The page notes the DC220 lacks some NTSC fractional frame rates that the DC230 supports."
+  - "No HDR or HDCP statement was found in the opened archived source."
+"research_status": "documented"
+"research_group": "encoded_oem"

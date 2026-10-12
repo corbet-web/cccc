@@ -1,0 +1,53 @@
+"id": "unisheen-ur-m2"
+"brand": "Unisheen"
+"model": "UR-M2"
+"category": "standalone_recorder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur-m2-hdmi--dp-video-recorder--4k60-input-1080p60-recording"
+"summary": "Switchable HDMI and DisplayPort standalone recorder; 4K60 input recorded as 1080p60 H.264 MP4 to TF card."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "hdmi_input": "Switchable HDMI or DisplayPort-over-USB-C input; up to 3840x2160p60 timings"
+  "capture_summary": "1080p60 H.264 MP4 standalone recording to TF card"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording to TF card; switchable single-channel input"
+      "source_url": "https://www.unisheen.cn/ur-m2-hdmi--dp-video-recorder--4k60-input-1080p60-recording"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Standalone recording to TF card; switchable single-channel input"
+      "source_url": "https://www.unisheen.cn/ur-m2-hdmi--dp-video-recorder--4k60-input-1080p60-recording"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop out up to 2160p60"
+  "onboard_encoding": "H.264 MP4 recording at 10M bitrate"
+  "audio": "HDMI and Type-C DisplayPort stereo; earphone monitoring via AUX"
+  "dimensions": "107x60x18 mm"
+  "storage": "TF card to 1TB; FAT32, exFAT and NTFS"
+"notes":
+  - "Input reaches 4K60 but the stated recording ceiling is 1080p60, so no 4K capture mode is recorded."
+"sources":
+  - "url": "https://www.unisheen.cn/ur-m2-hdmi--dp-video-recorder--4k60-input-1080p60-recording"
+    "title": "UR-M2 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

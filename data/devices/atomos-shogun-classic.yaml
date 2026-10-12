@@ -1,0 +1,74 @@
+"id": "atomos-shogun-classic"
+"brand": "Atomos"
+"model": "Shogun Classic"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/shogun-classic/"
+"summary": "7-inch monitor-recorder-switcher; records 4Kp60 ProRes/DNxHR over HDMI and SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder-switcher; SSD media; quad-link/12G SDI with HDMI conversion"
+  "hdmi_input": "1 x HDMI 2.0 input and loop output"
+  "sdi_input": "Quad-link/12G SDI with HDMI conversion"
+  "capture_summary": "4K DCI/UHD up to 60p; 1080i50/60 and 720p60 over HDMI; 1080p120 via SDI only"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "conditions": "4K UHD up to 60p via HDMI."
+      "source_url": "https://web.archive.org/web/20260922031655/https://www.atomos.com/product/shogun-classic/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "sdi"
+      "conditions": "4K UHD up to 60p via SDI."
+      "source_url": "https://web.archive.org/web/20260922031655/https://www.atomos.com/product/shogun-classic/"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "4K DCI up to 60p; vendor table does not split this rate per input."
+      "source_url": "https://web.archive.org/web/20260922031655/https://www.atomos.com/product/shogun-classic/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "hdmi"
+      "conditions": "1080i50/60 via HDMI; exact recorded rate not established. Progressive 1080p is stated only as up to 1080p120 via SDI, so no HDMI progressive HD mode is recorded."
+      "source_url": "https://web.archive.org/web/20260922031655/https://www.atomos.com/product/shogun-classic/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "input": "sdi"
+      "conditions": "1080i50/60 via SDI; exact recorded rate not established. Progressive 1080p is stated only as up to 1080p120 via SDI, so no additional SDI progressive HD mode is recorded here."
+      "source_url": "https://web.archive.org/web/20260922031655/https://www.atomos.com/product/shogun-classic/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT or Avid DNxHD/HR"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260922031655/https://www.atomos.com/product/shogun-classic/"
+    "title": "Atomos Shogun Classic product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 1080p120 and 2K rows are scoped to SDI on the vendor table, so they are not recorded as HDMI modes."
+  - "Output-side HDR auto detection does not establish recorded HDR metadata, so HDR is left unset."
+"research_status": "documented"
+"research_group": "professional_capture"

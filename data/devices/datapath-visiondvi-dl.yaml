@@ -1,0 +1,39 @@
+"id": "datapath-visiondvi-dl"
+"brand": "Datapath"
+"model": "VisionDVI-DL"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"summary": "Discontinued single-channel dual-link DVI PCIe capture with 330 MHz sampling and Quad-HD digital cinema modes at up to 30 fps."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "PCIe x4 plug-in card, 110mm x 170mm (650 MB/s)"
+  "hdmi_input": "1x Dual-Link DVI-D connector with single/dual-link auto-detection; 330 MHz sampling; 4K x 4K canvas; input equalisation for longer cables"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Quad-HD Digital Cinema modes at 24/25/30 fps; HD capture for all progressive and interlaced DVI/HDMI modes"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Vendor states Quad-HD Digital Cinema modes at 24/25/30 fps; exact pixel dimensions for that timing not stated."
+      "source_url": "https://web.archive.org/web/20161216225042/http://datapath.co.uk/images/datasheets/VisionDVI-DL_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP, Vista, Server 2003 and Server 2008, Windows 7"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20161216225042/http://datapath.co.uk/images/datasheets/VisionDVI-DL_datasheet.pdf"
+    "title": "VisionDVI-DL archived vendor datasheet (December 2016 snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Resolution is deliberately left null: Quad-HD is not resolved to explicit pixel dimensions by the source, so no width or height is recorded."
+  - "No HDCP behaviour is stated in the datasheet, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,79 @@
+"id": "unisheen-ur500"
+"brand": "Unisheen"
+"model": "UR500"
+"category": "standalone_recorder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur500-video-recorder-2-channel-hdmi-pip-pop-pmp"
+"summary": "Dual-HDMI standalone video recorder with 4K input, 1080p MP4 recording and multi-view PIP/POP/PMP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2x HDMI switchable; 4K60 on HD1 and 4K30 on HD2 per key points, up to 4096x2160 inputs"
+  "capture_summary": "1920x1080, 1280x720, 1280x1024 and 1024x768 standalone MP4 recording and UVC computer mode; H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1920x1080; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500-video-recorder-2-channel-hdmi-pip-pop-pmp"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x720; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500-video-recorder-2-channel-hdmi-pip-pop-pmp"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 1024
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x1024; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500-video-recorder-2-channel-hdmi-pip-pop-pmp"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1024x768; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500-video-recorder-2-channel-hdmi-pip-pop-pmp"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop out at 1080p"
+  "onboard_encoding": "H.264 MP4 recording at low 4M, mid 10M and high 18M video bitrates"
+  "encoded_host_output": "UVC computer mode with the same four record resolutions"
+  "os_support": "Windows 10, Mac OS and Linux in computer mode"
+  "audio": "HDMI and RCA audio plus external line in"
+  "dimensions": "220x112x22 mm"
+  "display": "3-inch screen with snapshot during recording, playback and scheduled recording"
+  "storage": "USB flash drive to 512G, hard disk to 8T and SD to 512G; FAT32, exFAT and NTFS"
+"notes":
+  - "Frame rates of the listed record resolutions are not stated, so fps stays null."
+  - "Page headlines claim a large 7-inch LCD monitor while the spec table states a 3-inch display screen; contradiction preserved."
+  - "Recording and input ceilings differ: inputs reach 4K60 while recording tops out at 1080p."
+"sources":
+  - "url": "https://www.unisheen.cn/ur500-video-recorder-2-channel-hdmi-pip-pop-pmp"
+    "title": "UR500 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

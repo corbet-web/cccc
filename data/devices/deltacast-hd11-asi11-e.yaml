@@ -1,0 +1,56 @@
+"id": "deltacast-hd11-asi11-e"
+"brand": "Deltacast"
+"model": "DELTA-hd11-asi11-e"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://web.archive.org/web/20150509143541/http://www.deltacast.tv/products/developer-products/mixed-interfaces-cards/delta-hd11-asi11-e"
+"summary": "Discontinued mixed card with one SDI input, one SDI output, one ASI input and one ASI output."
+"specs":
+  "host_interface": "PCIe Gen1 x4; standard height, half-length"
+  "sdi_input": "1 SDI input plus 1 SDI output, SD to HD-SDI; BNC; genlock reference input"
+  "asi_support": "1 ASI input plus 1 ASI output; DVB-ASI at 270 Mb/s with MPEG-2, H.264, HEVC/H.265 and JPEG2000 compliant transport stream; ASI has no catalogue interface value so only SDI is listed in input_interfaces"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SDI capture to 1080p30 family; ASI transport stream ingest"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "720p listed from 60 down to 23.98 on the SDI side."
+      "source_url": "https://web.archive.org/web/20150509143541/http://www.deltacast.tv/products/developer-products/mixed-interfaces-cards/delta-hd11-asi11-e"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080i, 1080p and 1080psf family stated on the SDI side; no 1080p50 or 1080p60 claimed."
+      "source_url": "https://web.archive.org/web/20150509143541/http://www.deltacast.tv/products/developer-products/mixed-interfaces-cards/delta-hd11-asi11-e"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the archived page"
+  "audio": "Embedding or de-embedding up to 16 channels per HD-SDI link"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150509143541/http://www.deltacast.tv/products/developer-products/mixed-interfaces-cards/delta-hd11-asi11-e"
+    "title": "DELTA-hd11-asi11-e archived product page (May 2015)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.deltacast.tv/products/product-list"
+    "title": "Deltacast current product list (model absent on 2026-10-11)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived page shows an active product with no EOL banner; discontinued status rests on absence from the current vendor product list, checked 2026-10-11."
+  - "No HDCP behaviour is stated on the archived page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,85 @@
+"id": "ezcap-420"
+"brand": "ezcap"
+"model": "420 CamLink 4K Pro"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap420"
+"summary": "Single-HDMI 4K60 USB capture dongle with high-refresh 1080p and 1440p modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen1; UVC stated"
+  "hdmi_input": "HDMI 2.0; HDR input supported per page"
+  "passthrough": "No passthrough documented"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12; 1440p144 MJPEG; 1080p240 MJPEG"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap420"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap420"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap420"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap420"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 120
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap420"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64; macOS 11 and above"
+  "hdr_capture": "HDR input stated but no per-mode HDR capture statement"
+  "dimensions": "89 x 99 x 12 mm excluding cable"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap420"
+    "title": "ezcap420 CamLink 4K Pro official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page has no audio section, so no audio claim is recorded."
+  - "RGB appears only in the 720p table row; the 1080p RGB feature line has no table pairing, so no 1080p RGB mode is recorded."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

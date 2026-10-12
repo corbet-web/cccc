@@ -1,0 +1,56 @@
+"id": "benfei-000368-capture-card"
+"brand": "BENFEI"
+"model": "Video/Audio Capture Card 000368grey"
+"category": "usb_capture"
+"manufacturer_url": "https://www.benfei.com/products/benfei-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+"origin": "China"
+"summary": "1080p60 USB capture stick with 4K30 HDMI input; no loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-A/Type-C; plug and play without drivers"
+  "hdmi_input": "HDMI 1.4b; input up to 3840x2160@30"
+  "passthrough": "No HDMI loopout listed"
+  "capture_summary": "1080p60 USB output in YUV422/MJPEG"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "uvc_uac": "UVC stated; iPhone unsupported, iPadOS 17 or later required"
+  "os_support": "Windows XP/7/8/10/11, Linux, Android and Mac OS"
+  "audio": "HDMI embedded audio up to 48 kHz"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.benfei.com/products/benfei-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.benfei.com/products/benfei-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Same stick form factor as common white-label 1080p60 HDMI capture sticks; the page names no chipset, so no identity claim is made."
+"research_status": "documented"
+"sources":
+  - "url": "https://www.benfei.com/products/benfei-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+    "title": "BENFEI Video/Audio Capture Card 1080P 60FPS product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Brand page says PS4/PS5 work with this capture card when HDCP is turned off."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.benfei.com/products/benfei-video-audio-capture-card-supporting-full-hd-1080p-60fps-for-streaming-recording-gaming-compatible-with-switch-ps4-ps5-xbox-work-with-pc-windows-mac-os"
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

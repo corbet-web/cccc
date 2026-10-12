@@ -1,0 +1,31 @@
+"id": "gomax-cv-53bz"
+"brand": "GoMax"
+"model": "CV-53BZ"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1048"
+"origin": "Taiwan"
+"summary": "HDMI 2.0 and 12G-SDI cross and scaler converter with 3.5-inch monitor and waveform."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter and monitor with five-button OSD control"
+  "hdmi_input": "HDMI 2.0 input; converts toward 12G/6G/3G/HD-SDI"
+  "sdi_input": "12G/6G/3G/HD-SDI input; 12G 2160p60 stated; converts toward HDMI"
+  "conversion": "HDMI and SDI cross-conversion with scaling, OSD image adjustment and multi-format/pattern support"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Audio embedder and de-embedder"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1048"
+    "title": "GoMax CV-53BZ cross converter with monitor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Waveform monitoring covers luminance, chrominance and RGB components per the vendor description."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

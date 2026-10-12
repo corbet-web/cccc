@@ -1,0 +1,27 @@
+"id": "linkpi-3g-sdi-to-hdmi"
+"brand": "LinkPi"
+"model": "3G-SDI to HDMI converter"
+"category": "converter"
+"manufacturer_url": "https://linkpi.cn/archives/2007"
+"origin": "China"
+"summary": "Board-style converter from SD/HD/3G-SDI input to HDMI output up to 1080P60 with an SDI loop."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "SD-SDI, HD-SDI and 3G-SDI input up to 1080P60; listed timings 1080P60 down to 720P50, plus 1080i"
+  "conversion": "SDI to HDMI output (at or below HDMI 1.3 resolutions) plus SDI loop of the input signal"
+  "capture_modes": []
+  "power": "DC 5-12 V, typical 0.5 W, max 1 W (12 V 1 A recommended)"
+"notes":
+  - "No capture, encode, record or network streaming function is stated; capture_modes is empty by design."
+  - "No audio spec, dimensions, or HDCP statement were found in the opened vendor page."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2007"
+    "title": "LinkPi 3G-SDI to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

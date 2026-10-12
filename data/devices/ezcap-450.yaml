@@ -1,0 +1,78 @@
+"id": "ezcap-450"
+"brand": "ezcap"
+"model": "450 CamLink Plus"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap450"
+"summary": "Dual-camera switcher box streaming to two USB hosts with picture-in-picture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2x USB-C 3.2 Gen2 for two host PCs"
+  "hdmi_input": "2x HDMI 1.4; up to 2160p30, 1440p60, 1080p60"
+  "passthrough": "2x HDMI 1.4 outputs; up to 2160p30"
+  "capture_summary": "2160p60 MJPEG; 2160p30 NV12; 1440p120 MJPEG; 1080p120 MJPEG/NV12"
+  "capture_modes":
+    - "width": null
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution stated as 2160p only"
+      "source_url": "https://www.ezcap.com/ezcap450"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution stated as 2160p only"
+      "source_url": "https://www.ezcap.com/ezcap450"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": 1440
+      "fps": 120
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution stated as 1440p only"
+      "source_url": "https://www.ezcap.com/ezcap450"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Resolution stated as 1080p only"
+      "source_url": "https://www.ezcap.com/ezcap450"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64"
+  "dimensions": "180 x 110 x 38 mm"
+  "audio": "3.5 mm headset, line input and microphone input; headset output; no HDMI audio listed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap450"
+    "title": "ezcap450 CamLink Plus official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Resolutions are stated in shorthand form, so widths are left null rather than assumed."
+  - "Interlaced input signals are stated as unsupported."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

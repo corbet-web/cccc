@@ -1,0 +1,62 @@
+"id": "osprey-827e"
+"brand": "Osprey Video"
+"model": "827e"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/8xx"
+"summary": "Dual-input PCIe capture card pairing a 3G-SDI input with a multi-function HDMI, DVI, VGA and analog input."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCIe card; lane width not established"
+  "hdmi_input": "Multi-function input via supplied adapters: HDMI to 1080p60, DVI to 1920x1080 and lower VESA modes, plus VGA, component, composite and S-Video; 8 embedded HDMI audio channels"
+  "sdi_input": "1 3G-SDI input; SMPTE 259/292/296/424/425, 3G Level A only; 1080p to 60 fps; 8 embedded audio channels"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p60 on the SDI input and on the MFI HDMI path; pixel format per mode not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/8xx"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Multi-function input via the supplied DVI-to-HDMI adapter"
+      "source_url": "https://www.ospreyvideo.com/8xx"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP/7/8/10/11 and Server 2012/2016/2022; Ubuntu 14.04 LTS Linux"
+  "audio": "Embedded SDI and HDMI; AES/EBU, SPDIF and balanced/unbalanced stereo via the separate audio input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/8xx"
+    "title": "8xx capture cards product page (827e MFI, SKU 95-00487)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "DVI resolutions are listed without frame rates and analog paths top out at 1080i/576i, so no DVI, VGA or analog mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

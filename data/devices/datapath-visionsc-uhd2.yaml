@@ -1,0 +1,46 @@
+"id": "datapath-visionsc-uhd2"
+"brand": "Datapath"
+"model": "VisionSC-UHD2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-uhd2/"
+"summary": "Dual-channel HDMI 2.0 PCIe capture; vendor states 4K60 with 4:4:4 sampling on both inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x8 plug-in card (Gen 3, 6 GB/s net capture bandwidth)"
+  "hdmi_input": "2x HDMI 2.0 (HDMI 2.0, 1.4 and 1.3 sources); 600 MHz TMDS clock; capture surface up to 8K x 8K"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K60 with 4:4:4 chroma sampling on each of two independent channels"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Vendor states two HDMI 2.0 channels at 4K60 with 4:4:4 chroma sampling; pixel dimensions not stated (sibling cards resolve 4K as 4096 wide), so width and height are left null."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-uhd2/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Linux, Windows 10, Windows 11, Windows Server 2019 / 2022"
+  "dimensions": "110mm x 195mm (incl heat sink)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes two HDMI 2.0 capture channels with HDCP 2.2 support at 4K60p."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-uhd2/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-uhd2/"
+    "title": "VisionSC-UHD2 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 8K x 8K figure is a maximum capture surface; the page ties frame-synchronised ganging of inputs to dual 4K into 8K x 2K, so no 8K capture mode is recorded."
+  - "Pixel transfer formats (including 10-bit RGB/YUV options) are listed without per-timing rates, so only the headline 4K60 combination is recorded as a mode."
+"research_status": "documented"
+"research_group": "professional_capture"

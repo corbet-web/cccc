@@ -1,0 +1,52 @@
+"id": "mirabox-hsv3215"
+"brand": "Mirabox"
+"model": "HSV3215"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://web.archive.org/web/20240316141858/https://miraboxbuy.com/collections/capture-card/products/mirabox-real-4k-usb3-0-capture-card"
+"summary": "USB 3.0 HDMI box with 4K60 HDR input and passthrough, 4K30 NV12 and 1080p60 YUY2 capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 high-speed transmission; OBS, Zoom, Teams, Twitch, YouTube, Facebook Live, PotPlayer and VLC named"
+  "hdmi_input": "HDMI input claimed up to 4K@60Hz with HDR"
+  "passthrough": "HDMI loop-out claimed up to 4K@60Hz with HDR and zero latency"
+  "capture_summary": "4K30 NV12; 1080p60 YUY2"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20240316141858/https://miraboxbuy.com/collections/capture-card/products/mirabox-real-4k-usb3-0-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20240316141858/https://miraboxbuy.com/collections/capture-card/products/mirabox-real-4k-usb3-0-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows 7/8/10, Mac OS and Linux claimed"
+  "audio": "3.5 mm audio-out and mic-in for monitoring and voice pickup"
+  "uvc_uac": "Not established"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240316141858/https://miraboxbuy.com/collections/capture-card/products/mirabox-real-4k-usb3-0-capture-card"
+    "title": "Mirabox 2021 Real 4K USB3.0 Capture Card vendor page (archived 2024)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page title carries no model number; model HSV3215 is attributed from the vendor CDN image filenames (3215-*) on that page, matching the confirmed HSV3218 page pattern."
+  - "HDR is claimed for HDMI input and passthrough only, not for capture, so HDR stays null on both modes."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,50 @@
+"id": "blackmagic-atem-sdi-pro-iso"
+"brand": "Blackmagic Design"
+"model": "ATEM SDI Pro ISO"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemsdi"
+"summary": "4-input SDI live switcher with ISO recording of all inputs plus program as H.264 files, hardware streaming, and USB webcam output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB Type-C 3.1 Gen 1 for external drive recording, webcam out, control and updates; Ethernet for streaming and control"
+  "sdi_input": "4 x 3G-SDI, 10-bit HD switchable, with re-sync and format converters on every input"
+  "capture_summary": "1080p H.264 ISO recording of 4 inputs plus program at the switcher video standard; 1080p USB webcam output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "conditions": "ISO recording of 4 SDI inputs plus program to external USB media as .mp4 with AAC audio at the switcher video standard; ISO inputs at up to 70Mb/s, program at the streaming quality setting."
+      "source_url": "https://www.blackmagicdesign.com/products/atemsdi/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "USB webcam output in full resolution 1080HD quality per the vendor overview; exact rate follows the switcher video standard and is not stated."
+      "source_url": "https://www.blackmagicdesign.com/products/atemsdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming engine for RTMP and SRT; H.264 ISO and program recording to USB disks"
+  "os_support": "ATEM Software Control on Mac and Windows; webcam output works with any webcam-compatible software"
+  "audio": "2 channel embedded SDI audio per input plus 2 analog stereo inputs; audio inputs recorded as separate WAV files"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemsdi/techspecs"
+    "title": "ATEM SDI technical specifications (ATEM SDI Pro ISO section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemsdi"
+    "title": "ATEM SDI ISO recording and streaming details"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "A DaVinci Resolve project file is saved alongside the ISO recordings for re-editing."
+"research_status": "documented"
+"research_group": "professional_capture"

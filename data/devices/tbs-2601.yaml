@@ -1,0 +1,46 @@
+"id": "tbs-2601"
+"brand": "TBS"
+"model": "2601"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2601-hd-hdmi-cvbs-video-encoder.html"
+"summary": "Discontinued two-input encoder with one HDMI 1.3a and one CVBS input; H.264 encode to 1080p over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone appliance; Gigabit Ethernet with web control"
+  "hdmi_input": "1x HDMI 1.3a input; HDMI resolutions to 1920x1080 60i/60P"
+  "analog_input": "1x CVBS input"
+  "capture_summary": "1080p H.264 IP encode; frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/2016/http://www.tbsdtv.com/products/tbs2601-hd-hdmi-cvbs-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC main and high profile encoding; 16 Kbps to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264 over HTTP, UDP, RTSP and RTMP"
+  "os_support": "Standalone operation with web control"
+  "audio": "AAC and MP3 encoding"
+  "dimensions": "120 x 105 x 40 mm; 0.25 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2016/http://www.tbsdtv.com/products/tbs2601-hd-hdmi-cvbs-video-encoder.html"
+    "title": "Archived TBS2601 HD HDMI/CVBS video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2016 archived vendor page."
+  - "Page lists HDMI resolutions without any encode-output or frame-rate pairing, so fps stays null."
+  - "CVBS input has no stated encode size, so it carries no mode."
+  - "No HDCP statement found in the fetched spec section."
+"research_status": "partial"
+"research_group": "encoded_oem"

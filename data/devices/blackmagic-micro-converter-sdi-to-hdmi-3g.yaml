@@ -1,0 +1,31 @@
+"id": "blackmagic-micro-converter-sdi-to-hdmi-3g"
+"brand": "Blackmagic Design"
+"model": "Micro Converter SDI to HDMI 3G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/microconverters"
+"summary": "Pocket-size SDI to HDMI monitoring converter with SDI loop out and 17 point 3D LUT for SD/HD to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "SD, HD or 3G-SDI input to HDMI output with SDI loop out up to 1080p60 including DCI film rates"
+  "max_format": "1080p60"
+  "lut": "17 point 3D LUT loadable via software utility, also available on the SDI loop output"
+  "host_interface": "USB-C for power, settings and updates; AC power supply bundle sold as wPSU variant"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/microconverters/techspecs"
+    "title": "Micro Converter technical specifications (SDI to HDMI 3G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/microconverters"
+    "title": "Micro Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The wPSU bundle adds an AC power supply with international adapters; it is not a separate conversion product and is covered by this record."
+"research_status": "documented"
+"research_group": "professional_capture"

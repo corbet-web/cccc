@@ -1,0 +1,35 @@
+"id": "rgblink-msp312"
+"brand": "RGBlink"
+"model": "MSP 312 621-0312-01-0"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-converter/msp-312.html"
+"summary": "HDMI 2.0 to DisplayPort 1.2 converter to 3840x2160p60 with HDCP 2.2 compliance."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; DC 5 V plug pack"
+  "hdmi_input": "One HDMI 2.0 input at 720p, 1080p and 2160p30/50/60 plus VESA timings to 3840x2160p60"
+  "passthrough": "One DisplayPort 1.2 output with VESA timings to 3840x2160p60"
+  "capture_summary": "Protocol conversion only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; protocol conversion advertised with HDR input/output to 4K60 YUV 4:4:4"
+  "dimensions": "98 x 47 x 24 mm; 0.1 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the MSP 312 is HDCP 2.2 compliant; capture behavior for protected inputs is not stated."
+    "scope": "unspecified"
+    "source_url": "https://www.rgblink.com/msp-signal-converter/msp-312.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-converter/msp-312.html"
+    "title": "MSP 312 HDMI to DP converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The intro advertises 4K60 YUV 4:4:4 conversion with HDR; HDR here describes conversion passthrough, not HDR capture, so no HDR capture mode is recorded."
+  - "Two units can slot together or mount in the MSP Garage rack kit."
+"research_status": "documented"
+"research_group": "professional_capture"

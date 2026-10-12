@@ -1,0 +1,51 @@
+"id": "unisheen-ucahd-2ch"
+"brand": "Unisheen"
+"model": "UCAHD-2CH"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ucahd-2ch--professional-dual-channel-ahd-1080p-pcie-capture-card"
+"summary": "Dual-channel AHD analog HD PCIe x1 capture card; 1080p30 with YUV2 output and no audio input."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCIe 2.0 x1; compatible with x8 and x16 slots"
+  "capture_summary": "1080p25/30 and 720p25/30 analog HD capture; YUV2 4:2:2 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "analog"
+      "source_url": "https://www.unisheen.cn/ucahd-2ch--professional-dual-channel-ahd-1080p-pcie-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "analog"
+      "source_url": "https://www.unisheen.cn/ucahd-2ch--professional-dual-channel-ahd-1080p-pcie-capture-card"
+      "evidence_type": "manufacturer"
+  "analog_input": "2x AHD; AHD-HD and AHD-FHD formats; 1080p25/30, 720p25/30 plus 576/480 SD timings"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 10 and 11, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "No audio input"
+  "dimensions": "95x50 mm; full and half-height brackets"
+"notes":
+  - "AHD is an analog HD signal over coax, so the input interface is analog."
+  - "576/480 SD timings are listed without dimensions and are specs-only."
+"sources":
+  - "url": "https://www.unisheen.cn/ucahd-2ch--professional-dual-channel-ahd-1080p-pcie-capture-card"
+    "title": "UCAHD-2CH official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

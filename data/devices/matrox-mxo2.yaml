@@ -1,0 +1,54 @@
+"id": "matrox-mxo2"
+"brand": "Matrox Video"
+"model": "MXO2 (HDMI/SDI/analog I/O)"
+"category": "other"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Host-tethered HD/SD capture and playback box with HDMI, SDI and analog I/O plus AES/EBU audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Tethered box via PCIe host adapter or ExpressCard/34; AC or field-battery power"
+  "hdmi_input": "1x HD HDMI input with embedded audio; plus SDI, component, S-Video and composite inputs"
+  "passthrough": "Simultaneous HD/SD monitoring outputs over HDMI, SDI and analog with hardware conversion"
+  "capture_summary": "HD/SD capture up to 1080p30 into host NLE codecs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "1080p30 source captured as 1080p30 per Premiere Pro capture table (matching format, no input scaling); 1080i inputs capture at 29.97"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mxo2_le_installation_and_user_guide.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Base model captures to host codecs; MAX variant adds H.264 acceleration hardware"
+  "os_support": "Mac and PC editing tools including Final Cut Pro and Adobe Premiere Pro"
+  "audio": "Balanced XLR and unbalanced RCA plus AES/EBU and embedded HDMI/SDI audio; 5.1 surround monitoring"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Guide states HDCP sources are not supported on the HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mxo2_le_installation_and_user_guide.pdf"
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mxo2_le_installation_and_user_guide.pdf"
+    "title": "MXO2 installation and user guide with input/capture tables (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.spectratech.gr/Web/Matrox/pdf/MXO-I-O.pdf"
+    "title": "Matrox MXO2/Mojito I/O family comparison (Matrox-authored, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy product; the install guide covers MXO2, MXO2 Rack and MXO2 LE with shared input and capture tables."
+  - "Unlike MXO2 LE this model adds AES/EBU audio I/O, more analog audio channels and 5.1 surround monitoring."
+"research_status": "documented"
+"research_group": "professional_capture"

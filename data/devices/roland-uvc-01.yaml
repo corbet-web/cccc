@@ -1,0 +1,56 @@
+"id": "roland-uvc-01"
+"brand": "Roland"
+"model": "UVC-01"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/uvc-01/"
+"origin": "Japan"
+"summary": "Plug-and-play HDMI to USB 3.0 capture box with uncompressed YUY2 output up to 1080p; HDCP input not supported."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-B for video/audio streaming; bus powered, 500 mA"
+  "hdmi_input": "HDMI type A, multi-format; HDCP not supported"
+  "capture_summary": "1080p and lower YUY2 USB output at up to 60 fps following the HDMI input timing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Listed USB output resolution; vendor states a maximum 60 fps and the rate follows the HDMI input timing."
+      "source_url": "https://proav.roland.com/global/products/uvc-01/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Listed USB output resolution; vendor states a maximum 60 fps and the rate follows the HDMI input timing."
+      "source_url": "https://proav.roland.com/global/products/uvc-01/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2 output; no onboard H.264/H.265 output documented"
+  "os_support": "Plug and play operation per vendor overview; supported OS versions not established"
+  "audio": "HDMI embedded stereo plus analog AUX in; USB stereo 48 kHz 16-bit"
+  "dimensions": "90 x 37 x 23 mm; 96 g"
+"notes":
+  - "The vendor USB resolution list also names PC timings such as 1920x1200, 1600x1200 and 640x480; only the 1080p and 720p video rows are recorded as modes."
+  - "Roland pairs this box with V-series switchers in its livestreaming bundles."
+"sources":
+  - "url": "https://proav.roland.com/global/products/uvc-01/specifications/"
+    "title": "Roland UVC-01 specifications (HDMI input, USB output formats and resolutions)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI input does not support HDCP, so protected sources cannot be captured."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/uvc-01/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

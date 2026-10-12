@@ -1,0 +1,46 @@
+"id": "magewell-xi200xusb"
+"brand": "Magewell"
+"model": "XI200XUSB 20181"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/xi200xusb"
+"summary": "Discontinued two-channel HD USB 3.0 capture box; DVI-I inputs for HDMI, VGA and component to 1920x1080p60, plus composite SD inputs."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 3.0, compatible with USB 2.0 at lower frame rates"
+  "dvi_input": "2x DVI-I for HDMI, VGA and YPbPr signals; DVI and HDMI inputs to dual 1920x1080p60"
+  "analog_input": "Dual YPbPr to 1080p and dual composite PAL/NTSC via breakout"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "HD output range 40x30 to 2048x1536 at 1 to 100 fps; SD output range 176x144 to 768x576 at 1 to 30 fps; YUYV, UYVY, I420, NV12, RGB24 and RGB32"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "os_support": "Windows XP Professional/Vista/7/8/8.1/10 and Server 2003/2008/2008 R2 listed; Linux not in tech-specs Supported OS"
+  "audio": "Dual LPCM HDMI audio input"
+  "dimensions": "116 x 116 x 32 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/xi200xusb"
+    "title": "XI200XUSB specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/xi200xusb"
+    "title": "XI200XUSB product page, part number 20181"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/legacy-products"
+    "title": "Legacy products page with discontinued dates"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor legacy page marks this model discontinued on 2021-09-08 and names USB Capture DVI Plus as the alternative."
+  - "Outputs are stated only as resolution and frame rate ranges with color spaces listed separately, so no explicit resolution-plus-format mode is recorded."
+  - "OS conflict: the tech-specs Supported OS lists Windows versions only with Windows-only software, while the product overview page names Windows and Linux; Linux support is not established by the tech-specs page."
+"research_status": "partial"
+"research_group": "professional_capture"

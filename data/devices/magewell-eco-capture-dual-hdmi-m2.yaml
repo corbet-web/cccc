@@ -1,0 +1,55 @@
+"id": "magewell-eco-capture-dual-hdmi-m2"
+"brand": "Magewell"
+"model": "Eco Capture Dual HDMI M.2"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/eco-capture-dual-hdmi-m2"
+"summary": "Two-channel HD M.2 capture from HDMI 1.4a inputs; 1080p raw capture per channel within stated limits."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "M.2 2280 Type M, PCIe Gen2 x4"
+  "hdmi_input": "2x HDMI 1.4a (DVI 1.0 signals) via JST or FPC sockets; 165 MHz receiver; input resolutions up to 2048x2160 per channel"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture resolutions up to 2048x2160 per channel; up to 144 fps with 1080p up to 80 fps; NV12, YUY2, BGR24 and related 8-bit formats"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "Per channel, within stated limits: 1080p up to 80 fps; 144 fps ceiling overall. HDMI input path."
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/eco-capture-dual-hdmi-m2"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows and Linux; macOS not listed"
+  "edid_controls": "Custom EDID"
+  "audio": "Up to 8-channel embedded audio streams via SDK"
+  "dimensions": "22 x 80 mm, M.2 2280"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/eco-capture-dual-hdmi-m2"
+    "title": "Eco Capture Dual HDMI M.2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No DVI-path mode is recorded: the page gives only card-level ceilings with no per-interface DVI timing table."
+"research_status": "documented"
+"research_group": "professional_capture"

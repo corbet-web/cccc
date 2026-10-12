@@ -1,0 +1,46 @@
+"id": "magewell-pro-capture-sdi-4k-plus"
+"brand": "Magewell"
+"model": "Pro Capture SDI 4K Plus 11180"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-sdi-4k-plus"
+"summary": "Single-channel 12G-SDI PCIe capture card; single, dual and quad link inputs to 4096x2160 with no loop-through stated."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe Gen2 x4"
+  "sdi_input": "4x HD-BNC: two SD/HD/3G, one to 6G and one to 12G; single, dual and quad link with auto detection; input to 4096x2160"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture resolutions up to 4096x2160; frame rates up to 144 fps subject to PCIe bandwidth and resolution; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Page gives only ceilings: capture up to 4096x2160, up to 144 fps subject to PCIe bandwidth and image resolution."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-sdi-4k-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "os_support": "Windows, Linux and macOS"
+  "audio": "Up to 8 mono channels at 48 kHz from SDI embedded audio"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-sdi-4k-plus"
+    "title": "Pro Capture SDI 4K Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/pro-capture/list"
+    "title": "Pro Capture list page with part numbers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11180 from the vendor Pro Capture list page."
+"research_status": "documented"
+"research_group": "professional_capture"

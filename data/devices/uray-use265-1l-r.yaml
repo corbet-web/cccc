@@ -1,0 +1,40 @@
+"id": "uray-use265-1l-r"
+"brand": "URayTech/URayCoder"
+"model": "USE265-1L-R"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-282.html"
+"summary": "1080p60 SDI to IP encoder with SDI loop-out and TF-card recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "1 x SDI"
+  "passthrough": "Single-channel SDI local output for reuse; looped signal matches input without loss"
+  "capture_summary": "1080p60 H.265/H.264/MJPEG over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.szuray.com/h-pd-282.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264, MJPEG"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "standalone_recording": "One-click recording to TF-card"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Spec table shows the model string as USE265-1L against the page model USE265-1L-R."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-282.html"
+    "title": "URayTech USE265-1L-R product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

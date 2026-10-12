@@ -1,0 +1,31 @@
+"id": "avmatrix-sd1191"
+"brand": "AVMATRIX"
+"model": "SD1191"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/1x9-sdi-reclocking-distribution-amplifier/"
+"summary": "1x9 SD/HD/3G-SDI re-clocking distribution amplifier with cable equalization and ASI-compatible inputs and outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone distribution amplifier"
+  "sdi_input": "1 SD/HD/3G-SDI input with automatic detection stated"
+  "passthrough": "1x9 distribution; cable reach stated up to SD 400m, HD 200m, 3G 120m"
+  "capture_summary": "No capture; 1x9 SDI distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution with cable equalization and re-clocking stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/1x9-sdi-reclocking-distribution-amplifier/"
+    "title": "AVMATRIX SD1191 1x9 SDI distribution amplifier product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states ASI distributor-amplifier compatibility on inputs and outputs."
+  - "Function/parameter tabs are spec images and were not transcribed."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

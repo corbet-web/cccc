@@ -1,0 +1,30 @@
+"id": "rgblink-msp315-4"
+"brand": "RGBlink"
+"model": "MSP 315-4 TX 611-0315-05-1 / RX 611-0315-05-2"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-315-4.html"
+"summary": "HDBaseT 4K extender set to 2160p30 over Cat5e/6a with PoE, IR and RS232 pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set; DC 12 V/1 A each end; PoE powers one end"
+  "hdmi_input": "One HDMI 1.4 input on TX to 2160p30 and 3840x2160p30"
+  "passthrough": "One HDMI 1.4 output on RX; HDBaseT 1.0 over RJ45 between units with RS232 and IR both ends"
+  "capture_summary": "HDBaseT extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; HDBaseT extension"
+  "dimensions": "120 x 16 x 74 mm; 0.24 kg per unit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-315-4.html"
+    "title": "MSP 315-4 HDBaseT 4K extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmission: 1080p to 70 m, 2160p30 to 40 m over Cat5e/6a."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

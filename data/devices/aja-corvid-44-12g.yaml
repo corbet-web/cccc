@@ -1,0 +1,70 @@
+"id": "aja-corvid-44-12g"
+"brand": "AJA Video Systems"
+"model": "Corvid 44 12G"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/corvid-44-12g"
+"origin": "United States"
+"summary": "Developer PCIe card with 4x bidirectional 12G-SDI for 8K/4K multi-channel or single-link 4K ingest via SDK."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "8-lane PCIe 3.0 with reference input"
+  "sdi_input": "4x bidirectional 12G-SDI inputs (SMPTE-2082/2081/425/292M/259M-C); 8K via quad-12G, 4K via single-12G/6G or quad-3G"
+  "passthrough": "Programmable inputs and outputs; loop mode not established as capture"
+  "capture_summary": "8K/UltraHD2/4K/UHD/2K/HD/SD ingest with 8K to 60p host-dependent"
+  "capture_modes":
+    - "width": 8192
+      "height": 4320
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Developer card; 8K to 60p per vendor table, host-dependent"
+      "source_url": "https://www.aja.com/products/corvid-44-12g"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Developer card; 4K to 60p per vendor table, application dependent"
+      "source_url": "https://www.aja.com/products/corvid-44-12g"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Developer card; UHD to 60p per vendor table, application dependent"
+      "source_url": "https://www.aja.com/products/corvid-44-12g"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to SDK application; pixel format and encoding not stated"
+  "hdr_capture": "VPID signaling for SDR/HDR characteristics plus PQ, HLG and Dolby Vision support with HDR metadata capture; application dependent with no per-mode pairing"
+  "audio": "SDI embedded audio (channel counts per developer documentation)"
+  "os_support": "AJA Developer SDK platforms (exact OS support per AJA developer documentation)"
+"notes":
+  - "Corvid 44 12G BNC is a full-size BNC variant of the same 4x bidirectional 12G-SDI design and is covered by this record, not a separate one."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/corvid-44-12g"
+    "title": "Corvid 44 12G product page (formats, bidirectional 12G-SDI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/corvid-44-12g/spec-sheet.pdf"
+    "title": "Corvid 44 12G spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

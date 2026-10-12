@@ -1,0 +1,60 @@
+"id": "cloneralliance-box-pro-pocket"
+"brand": "ClonerAlliance"
+"model": "Box Pro Pocket CA-997VL"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-box-pro-pocket/"
+"summary": "Battery-powered portable 1080p60 H.264 recorder with 3-inch screen and HDMI, AV, YPbPr and VGA inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "To-PC mode for recording and live streaming; details not fully extracted"
+  "hdmi_input": "HDMI input up to 3840 x 2160 at 30 fps"
+  "vga_input": "VGA input up to 1080p60"
+  "analog_input": "RCA composite input 480i NTSC / 576i PAL; YPbPr component input up to 1080p60; NTSC, PAL, PAL-60"
+  "passthrough": "HDMI passthrough; passthrough resolution not stated; latency less than 90 ms"
+  "capture_summary": "1080p60 MP4 H.264 standalone recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Portable battery-powered recording without an external monitor"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-box-pro-pocket/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4/H.264, up to 18 Mbps"
+  "encoded_host_output": "To-PC recording and streaming supported; host codec not established"
+  "standalone_recording": "USB flash drive or SD card up to 512 GB, external hard drive up to 8 TB; FAT32, NTFS, exFAT; MBR, GPT"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Audio inputs not detailed on product page"
+  "os_support": "PC connection for recording and streaming; OS list not stated on product page"
+  "uvc_uac": "unknown"
+  "schedule_recording": "Supported"
+  "display": "Built-in 3-inch screen for instant playback"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-box-pro-pocket/"
+    "title": "ClonerAlliance Box Pro Pocket - Portable HD Video Recorder, No PC Needed"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Product page showed SOLD OUT on 2026-10-11."
+  - "Recording resolution for the AV, YPbPr and VGA inputs is not stated per input; only the HDMI path is recorded as an explicit 1080p60 mode."
+  - "Comparison table lists recorded resolution 1080p60 and bitrate up to 18 Mbps."
+"research_status": "documented"
+"research_group": "encoded_oem"

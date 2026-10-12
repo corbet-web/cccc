@@ -1,0 +1,31 @@
+"id": "lenkeng-lkv383vga"
+"brand": "Lenkeng"
+"model": "LKV383VGA"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20200731043922/http://www.lenkeng.com:80/ProductDetails_LCN6383VGA_116.html"
+"summary": "Discontinued HDbitT VGA extender pair carrying 1080p60 to 120 m over CAT6 with 3.5 mm audio."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone TX and RX pair in aluminium wall-mount housings, with switch/router cascading and one-to-many distribution"
+  "vga_input": "RGBHV VGA input; ceiling 1080p60"
+  "conversion": "HDbitT extension of VGA to 120 m on CAT6 at 1080p60 (up to 150 m on premium cable); 3.5 mm audio jack; cascading and one-transmitter-to-many-receivers topologies"
+  "audio": "3.5 mm audio jack"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200731043922/http://www.lenkeng.com:80/ProductDetails_LCN6383VGA_116.html"
+    "title": "LKV383VGA HDbitT VGA extender (vendor page archived as LCN6383VGA, 2020-07-31)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/stop"
+    "title": "Lenkeng discontinued products listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists LKV383VGA among discontinued products; the specifications come from an archived vendor page snapshot of 2020-07-31 titled LCN6383VGA, the older HDbitT-series name for this hardware. Power, dimensions and HDCP details are not established from the consulted text."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "kiloview-fd-360"
+"brand": "Kiloview"
+"model": "FD-360"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/rack/fd-360/"
+"summary": "Rack 4K decoding card for RF02: up to 12 simultaneous 1080p60 streams to HDMI 4Kp60 plus 3G-SDI outputs, 16-preview multiviewer."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Adaptive PCIe Gigabit Ethernet; card integrates with RF02; web UI"
+  "capture_modes": []
+  "video_output": "1x HDMI up to 3840x2160p60 plus 1x 3G-SDI up to 1920x1080p60, synchronous identical or distinct feeds"
+  "decode_summary": "H.264/H.265 up to 12x 1080p30, 12x 1080p60 or 2x 4K UHD 4Kp60-class; NDI HB up to 7x 1080p60 or 1x 4K UHD 4Kp30-class"
+  "stream_input": "NDI HB, NDI HX/HX3, SRT, RTMP/RTMPS, HLS, TS over UDP, RTP, RTSP"
+  "audio": "Embedded SDI/HDMI or USB Type-A expanded analog audio out; AAC, MPEG-4/2, G.711, Opus"
+  "os_support": "Web UI with up to 16 real-time previews; chassis-level management"
+  "multiview": "1 to 16 layouts; hardware multiviewer use stated"
+  "chassis": "Kiloview Cradle Series RF02 media center; not for RU01/RU03"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/rack/fd-360/"
+    "title": "Kiloview FD-360 4K Multi-functional Decoding Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: 12x 1080p60 decode, HDMI 4Kp60 plus SDI outputs, NDI HB/HX and other protocols, 16 previews, RF02."
+"notes":
+  - "Decoder card with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "No HDR or HDCP statement was found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

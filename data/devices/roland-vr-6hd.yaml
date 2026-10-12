@@ -1,0 +1,91 @@
+"id": "roland-vr-6hd"
+"brand": "Roland"
+"model": "VR-6HD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vr-6hd/"
+"origin": "Japan"
+"summary": "Six-HDMI direct-streaming mixer with USB-C output up to 1080p60, LAN RTMP/SRT streaming and H.264 MP4 recording to SD."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C for streaming output and remote control; USB-A host for flash drive"
+  "hdmi_input": "6 x HDMI type A with scalers; HDCP supported; multi-format"
+  "capture_summary": "1080p60 USB program output in YUY2 or Motion JPEG; 1080p60 H.264 direct stream and MP4 recording over LAN/SD"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p uncompressed; 1080p output needs the system format set to 1080p; USB 2.0 connection limits output to 640x480."
+      "source_url": "https://proav.roland.com/global/products/vr-6hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p compressed; 1080p output needs the system format set to 1080p; USB 2.0 connection limits output to 640x480."
+      "source_url": "https://proav.roland.com/global/products/vr-6hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 720/60p uncompressed; rate follows the unit frame-rate setting."
+      "source_url": "https://proav.roland.com/global/products/vr-6hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 720/60p compressed; rate follows the unit frame-rate setting."
+      "source_url": "https://proav.roland.com/global/products/vr-6hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Direct stream/record path lists 1080/60p with H.264 up to 20 Mbps; RTMP/RTMPS/SRT over LAN and MP4 recording to SDHC/SDXC or USB flash drive."
+      "source_url": "https://proav.roland.com/global/products/vr-6hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware RTMP/RTMPS/SRT direct streaming and H.264 MP4 recording; uncompressed or Motion JPEG USB output"
+  "streaming": "Direct Stream LAN port for RTMP, RTMPS and SRT caller/listener; AAC stereo audio"
+  "standalone_recording": "MP4 with H.264 video and AAC audio to SDHC/SDXC card or USB flash drive; SDXC required for video recording"
+  "os_support": "Remote control from PC and iPad; USB output works with webcam-compatible streaming software"
+  "audio": "28-channel mixer; combo, RCA, embedded HDMI and Bluetooth audio; USB stereo audio"
+"notes":
+  - "The vendor USB list also names 640x480 and lower frame-rate variants; only the 1080p60 and 720p60 rows are recorded as USB modes."
+  - "Stream/record and video player/SRT-in functions cannot run together above 1080/30p or above a combined 20 Mbps per the vendor notes."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vr-6hd/specifications/"
+    "title": "Roland VR-6HD specifications (inputs, USB stream, direct stream and recording formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/vr-series_streaming_switcher_comparison/"
+    "title": "Roland VR-series comparison (USB, LAN streaming and SD recording columns)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vr-6hd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

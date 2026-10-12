@@ -1,0 +1,37 @@
+"id": "terratec-grabby"
+"brand": "TerraTec"
+"model": "Grabby 10620"
+"category": "usb_capture"
+"manufacturer_url": "https://www.terratec.de/details.php?artnr=10620&lang=en"
+"origin": "Germany brand"
+"summary": "USB analog video digitizer for VHS-type sources with MAGIX editing bundle; no numeric capture mode published in opened text sources."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "SD analog capture; resolution, frame rate and codec not stated in opened text sources"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows drivers offered (10/7, 32/64-bit); Linux driver offered"
+  "audio": "Stereo audio input per retail comparison context"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.terratec.de/details.php?artnr=10620&lang=en"
+    "title": "TERRATEC GRABBY product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Confirms article 10620 with datasheet, quick-start guide, MAGIX software and Windows/Linux drivers; spec text is image-based."
+  - "url": "https://www.amazon.de/TerraTec-VideoSystem-Grabby-USB-2-0/dp/B001PA8WCW"
+    "title": "TerraTec Grabby retail listing with family comparison table"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor-supplied page content describes USB transfer of analog sources with MAGIX Video easy; comparison table covers sibling models."
+"notes":
+  - "Numeric SD capture figures (e.g. 720x576) are not stated for the Grabby in the opened sources, so no structured mode is recorded."
+  - "Brand operated by ultron AG, Baesweiler, Germany, per the vendor impressum."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

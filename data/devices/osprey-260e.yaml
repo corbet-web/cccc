@@ -1,0 +1,63 @@
+"id": "osprey-260e"
+"brand": "Osprey Video"
+"model": "260e"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/analog"
+"summary": "Single-channel analog PCIe capture card for composite, S-Video or component video with balanced and unbalanced audio."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCIe card; lane width not established"
+  "hdmi_input": "Not applicable; analog-only card"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "NTSC 720x480 or 852x480 widescreen at 29.97/30i; PAL 720x576 at 25i"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 29.97
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "NTSC composite, S-Video or component input"
+      "source_url": "https://www.ospreyvideo.com/_files/ugd/2c643c_6fe67c4fbd7a48dabc4272b634282f98.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PAL composite, S-Video or component input"
+      "source_url": "https://www.ospreyvideo.com/_files/ugd/2c643c_6fe67c4fbd7a48dabc4272b634282f98.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8/10/11 and Server 2008 R2/2012/2016; Ubuntu 11.04 (kernel 2.6.38) Linux"
+  "audio": "Balanced and unbalanced stereo inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/analog"
+    "title": "Analog PCIe capture cards product page (260e)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/_files/ugd/2c643c_6fe67c4fbd7a48dabc4272b634282f98.pdf"
+    "title": "Analog PCIe series brochure with per-model video modes (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The brochure additionally lists an 852x480 NTSC widescreen mode with wide-screen signaling for this model; only the standard rasters are recorded as modes."
+  - "Optional SimulStream support is documented for the 210e, 260e and 460e in the brochure."
+"research_status": "documented"
+"research_group": "professional_capture"

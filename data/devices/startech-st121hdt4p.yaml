@@ -1,0 +1,35 @@
+"id": "startech-st121hdt4p"
+"brand": "StarTech.com"
+"model": "ST121HDT4P"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdt4p"
+"summary": "1080p HDMI-over-single-CAT5e/6 kit to 100 m (4K to 90 m) with PoC power, Ethernet pass-through and IR extension."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link with PoC and Ethernet pass-through"
+  "hdmi_input": "HDMI input; 1080p to 100 m, 4K to 90 m"
+  "passthrough": "Point-to-point extension with Ethernet pass-through alongside video; IR extension for source control"
+  "capture_summary": "No capture; HDMI extension appliance with Ethernet pass-through"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio extension stated"
+  "dimensions": "8.1 x 5.7 x 2.9 in [20.5 cm x 14.5 cm x 73 mm]; 27.9 oz [790 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdt4p"
+    "title": "StarTech.com ST121HDT4P HDMI over CAT5e/6 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdt4p_datasheet.pdf"
+    "title": "StarTech.com ST121HDT4P datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Adds Ethernet LAN pass-through connections beside the HDMI extension path; the datasheet states no LAN speed."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,69 @@
+"id": "aja-ipt-1g-hdmi"
+"brand": "AJA Video Systems"
+"model": "IPT-1G-HDMI"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.aja.com/products/ipt-1g-hdmi"
+"origin": "United States"
+"summary": "Discontinued 1 GbE bridge taking HDMI 1.4a HD input to VSF TR-01 JPEG 2000 in MPEG-2 TS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone Mini-Converter; 2x RJ-45 10/100/1000Base-T (media plus control) plus USB mini-B setup"
+  "hdmi_input": "1x full-size HDMI v1.4a input, 24/30-bit RGB/YUV, with 2-channel embedded audio"
+  "passthrough": "Not applicable; conversion-only path to IP"
+  "capture_summary": "HDMI HD essence encoded to VSF TR-01 compliant JPEG 2000 within MPEG-2 TS over 1 GbE; 2K/HD to 60p"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": "IP stream (JPEG 2000)"
+      "codec": "JPEG 2000 (VSF TR-01 in MPEG-2 TS)"
+      "hdr": null
+      "conditions": "HDMI v1.4a input"
+      "source_url": "https://www.aja.com/products/ipt-1g-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream (JPEG 2000)"
+      "codec": "JPEG 2000 (VSF TR-01 in MPEG-2 TS)"
+      "hdr": null
+      "conditions": "HDMI v1.4a input"
+      "source_url": "https://www.aja.com/products/ipt-1g-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "IP stream (JPEG 2000)"
+      "codec": "JPEG 2000 (VSF TR-01 in MPEG-2 TS)"
+      "hdr": null
+      "conditions": "HDMI v1.4a input"
+      "source_url": "https://www.aja.com/products/ipt-1g-hdmi/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "VSF TR-01 JPEG 2000 in MPEG-2 TS"
+  "encoded_host_output": "JPEG 2000 essence over 1 GbE to IPR receivers or KONA IP"
+  "audio": "2-channel HDMI embedded audio plus 2-channel RCA analog input"
+  "os_support": "Web/REST control plus eMini-Setup; no host capture driver"
+  "dimensions": "5.53 x 4.48 x 0.954 in (140.46 x 113.79 x 24.23 mm); 0.6 lb (0.3 kg)"
+"notes":
+  - "Spec sheet marked no longer available; unit is discontinued."
+  - "1080i and SD timings are listed in the sheet but not recorded as modes."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ipt-1g-hdmi"
+    "title": "IPT-1G-HDMI product page (no longer available)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ipt-1g-hdmi/spec-sheet.pdf"
+    "title": "IPT-1G-HDMI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://d26ddnfpy9hzf8.cloudfront.net/aja-web/public/pdf/2017/AJA_IPT-1G-SDI_and_IPT-1G-HDMI_ReleaseNotes_v1.1.pdf"
+    "title": "IPT-1G-HDMI release notes v1.1 (HDMI input details)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

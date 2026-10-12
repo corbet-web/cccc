@@ -1,0 +1,32 @@
+"id": "blackmagic-teranex-mini-sdi-to-hdmi-12g"
+"brand": "Blackmagic Design"
+"model": "Teranex Mini SDI to HDMI 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranexmini"
+"summary": "Rack-mount 12G-SDI to HDMI converter with down conversion, 33 point 3D LUT and HDMI instant lock to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "12G-SDI input to HDMI 2.0 output with SDI loop output and down conversion to the best format the HDMI monitor supports, up to 2160p60"
+  "max_format": "2160p60"
+  "lut": "33 point 3D LUT loadable via Teranex utility"
+  "audio": "Audio de-embedded to 2 channels balanced analog and 4 channels AES/EBU via XLR"
+  "host_interface": "Rack-mount converter; built-in AC supply with PoE+ alternate power; USB or Ethernet control; optional Smart Panel"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+    "title": "Teranex Mini technical specifications (SDI to HDMI 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini"
+    "title": "Teranex Mini lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor describes HDMI instant lock for glitch-free switching when sources change at the same format."
+"research_status": "documented"
+"research_group": "professional_capture"

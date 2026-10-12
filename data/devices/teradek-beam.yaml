@@ -1,0 +1,35 @@
+"id": "teradek-beam"
+"brand": "Teradek"
+"model": "Beam TX/RX"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "http://cdn.teradek.com/Public/Beam/Docs/Teradek_Beam_User_Guide_v1.3.1_1015.pdf"
+"summary": "Legacy Wi-Fi SDI transmission pair: TX encodes SD/HD/3G-SDI to H.264 Baseline at up to 1080p60 for up to 4 Wi-Fi decoders with 70 to 80 ms latency."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone TX/RX pair; Wi-Fi or 10/100 Ethernet LAN with multicast; RTSP server on TX"
+  "sdi_input": "SD/HD/3G-SDI input on Beam TX with looped SDI output"
+  "passthrough": "Looped SDI output on TX and SDI output on RX; extension-only path, no capture"
+  "capture_summary": "No capture; H.264 wireless SDI extension to 1080p60 at 100 Kbps to 30 Mbps over Wi-Fi (50 Mbps Ethernet)"
+  "capture_modes": []
+  "onboard_encoding": "H.264 Baseline level 4.2 with deinterlacing; 100 Kbps to 30 Mbps wireless, 50 Mbps Ethernet"
+  "encoded_host_output": "Wi-Fi transmission to up to 4 Beam decoders, unlimited receivers on wired multicast; decoder re-stream and RTSP server"
+  "streaming_protocols": "RTSP server on TX; multicast on wired LAN"
+  "audio": "SD/HD/3G-SDI embedded audio"
+  "os_support": "Standalone operation with OLED front panel"
+  "latency": "Vendor claims 70 to 80 ms end-to-end in 1080i59.94 HD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://cdn.teradek.com/Public/Beam/Docs/Teradek_Beam_User_Guide_v1.3.1_1015.pdf"
+    "title": "Beam user guide (SDI transmission, H.264 engine, 1080p60, latency, multicast)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Beam is filed as a wireless extender because its function is SDI transmission to paired receivers, not host capture or file recording."
+  - "Supported formats run 1080p23.98 to 1080p60 plus interlaced, PsF, 720p and SD variants; only the stated peak encode combination is summarized since there is no capture path."
+  - "No HDCP statement was found in the opened vendor manual."
+"research_status": "documented"
+"research_group": "encoded_oem"

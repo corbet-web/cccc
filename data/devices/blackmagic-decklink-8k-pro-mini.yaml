@@ -1,0 +1,60 @@
+"id": "blackmagic-decklink-8k-pro-mini"
+"brand": "Blackmagic Design"
+"model": "DeckLink 8K Pro Mini"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "Low profile PCIe capture and playback card with 4 independent 12G-SDI Micro BNC connections for SD through 8K; no HDMI."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express 8 lane generation 3"
+  "capture_summary": "4320p60 and 2160p60 via Desktop Video codecs over quad 12G-SDI"
+  "capture_modes":
+    - "width": 7680
+      "height": 4320
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "8K over quad link 12G-SDI Micro BNC connections."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "hdr_capture": "Vendor lists HDR static metadata packing with HLG and PQ transfer characteristics; no per-mode HDR capture statement."
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "16 channels embedded in SD, HD and 2K; 64 channels embedded in 4K and 8K"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (8K Pro Mini section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This model has no HDMI connection; the spec section lists only SDI, sync and PCIe, unlike the 8K Pro G2 which adds HDMI 2.1."
+  - "Higher 4K and HD frame rates are listed in the standards tables but not recorded as capture modes here."
+  - "HDR fields stay null because the HDR statement is device-level and not tied to a capture mode."
+"research_status": "documented"
+"research_group": "professional_capture"

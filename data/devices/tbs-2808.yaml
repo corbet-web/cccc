@@ -1,0 +1,49 @@
+"id": "tbs-2808"
+"brand": "TBS"
+"model": "2808 Comix"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2808-comix-4k-30fps-hdmi-video-encoder.html"
+"summary": "Discontinued eight-input HDMI 1.4a streaming encoder with single-LAN output; per-input H.265 encode to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; single LAN port with web UI and LCD display"
+  "hdmi_input": "8x HDMI 1.4a inputs; timings to 3840x2160p30"
+  "capture_summary": "Eight-channel 4K30 H.265 IP encode"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Per HDMI input; real-time 4K30 encode on all eight channels"
+      "source_url": "https://web.archive.org/web/20240519175351/https://www.tbsdtv.com/products/tbs2808-comix-4k-30fps-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTSP, SRT, UDP/RTP unicast and multicast and RTMP/RTMPS"
+  "standalone_recording": "Page states HD content capture and recording from the HDMI inputs"
+  "os_support": "Standalone Linux operation with web UI"
+  "audio": "HDMI embedded audio; AAC-LC and AAC-HE encoding"
+  "dimensions": "313 x 220 x 48 mm; 2.64 kg; <45 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states HDCP 1.4 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20240519175351/https://www.tbsdtv.com/products/tbs2808-comix-4k-30fps-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240519175351/https://www.tbsdtv.com/products/tbs2808-comix-4k-30fps-hdmi-video-encoder.html"
+    "title": "Archived TBS2808 Comix 4K 30fps HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2024 archived vendor page."
+  - "Only the explicitly stated 4K30 H.265 encode is recorded; H.264 at 4K30 is never paired and smaller sizes lack an fps pairing."
+  - "Bit depth is not confirmed in the fetched spec section, so it stays null."
+"research_status": "documented"
+"research_group": "encoded_oem"

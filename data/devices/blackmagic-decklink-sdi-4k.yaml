@@ -1,0 +1,58 @@
+"id": "blackmagic-decklink-sdi-4k"
+"brand": "Blackmagic Design"
+"model": "DeckLink SDI 4K"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "PCIe capture and playback card with single 6G-SDI input and output for SD, HD, 2K and Ultra HD up to 2160p30."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express 4 lane generation 2"
+  "capture_summary": "2160p30 and 1080p60 via Desktop Video codecs; no HDR stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "16 channels embedded in HD, 2K and 4K; 8 channels embedded in SD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (SDI 4K section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K DCI entries are limited to 23.98p, 24p and 25p; only the Ultra HD 2160p30 mode is recorded as the peak mode."
+  - "No HDR support is stated for this model; HDR fields stay null."
+"research_status": "documented"
+"research_group": "professional_capture"

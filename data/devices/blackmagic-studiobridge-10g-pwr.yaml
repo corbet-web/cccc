@@ -1,0 +1,31 @@
+"id": "blackmagic-studiobridge-10g-pwr"
+"brand": "Blackmagic Design"
+"model": "StudioBridge 10G PWR"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "2 RU bridge combining 8 separate 10G Ethernet 2110 links into a redundant 100G pair, with 90W PoE++ power on every 10G port."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "conversion": "Bridges 8 separate 10G Ethernet SMPTE-2110 links into a redundant pair of 100G Ethernet links for HD and Ultra HD"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded audio on each 2110 video stream over 100G and 10G Ethernet"
+  "host_interface": "2 RU with front LCD, menus and monitoring; USB-C plus 1G NMOS control; dual AC power inputs"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (StudioBridge 10G PWR section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "IP-only bridge with no SDI connectors, so input_interfaces lists ip only."
+"research_status": "documented"
+"research_group": "professional_capture"

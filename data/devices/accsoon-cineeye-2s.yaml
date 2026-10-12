@@ -1,0 +1,40 @@
+"id": "accsoon-cineeye-2s"
+"brand": "Accsoon"
+"model": "CineEye 2S"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineeye-2s/"
+"summary": "SDI/HDMI wireless transmitter to phones with RTMP streaming; 1080p60 up to 500 ft at under 60 ms."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone pocket transmitter; Sony NP battery plates or 7.4-16.8 V DC input with hot swap; monitoring in the phone app plus RTMP streaming to web platforms"
+  "hdmi_input": "HDMI input 1080p up to 60fps, 720p and 480p"
+  "sdi_input": "SDI input 1080p up to 60fps Level A"
+  "passthrough": "Wireless transport to up to 4 iOS/Android devices; 500 ft line of sight, under 0.06 s latency"
+  "capture_summary": "No capture; wireless extension of SDI/HDMI up to 1080p60 with RTMP restreaming from the app"
+  "capture_modes": []
+  "onboard_encoding": "Wi-Fi transmission; RTMP streaming to YouTube and other platforms via the app; no receiver hardware documented"
+  "audio": "44.1/48 kHz 16/24-bit PCM embedded audio transported with video"
+  "os_support": "Monitoring via app on iOS 8.0+ and Android 7.0+"
+  "latency": "Under 0.06 s, camera latency not included"
+  "dimensions": "108 x 68.5 x 30 mm, antennas excluded; 213 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineeye-2s/"
+    "title": "CineEye 2S product page with transmitter specification table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://accsoon.com/download-center/"
+    "title": "Accsoon download center describing CineEye 2S SDI input and RTMP streaming"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The SDI spec rows read 1080p rates twice with the second row showing an odd 23.89 value, likely a vendor typo for an interlaced or segmented format; no mode is recorded from that row."
+  - "The vendor product page remains live and points to CineView models as current recommendations; no discontinuation statement was found."
+  - "No HDCP statement was found in the opened vendor sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

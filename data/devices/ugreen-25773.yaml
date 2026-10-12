@@ -4,27 +4,49 @@
 "category": "usb_capture"
 "origin": "China"
 "manufacturer_url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
-"summary": "Market catalogue record;claim precision noted in fields."
+"summary": "Market catalogue record; claim precision noted in fields."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB-A/USB-C"
-  "hdmi_input": "HDMI1.4 4K30"
+  "hdmi_input": "HDMI 1.4 4K30"
   "passthrough": "4K30"
-  "capture_summary": "2K30 or1080p60;not4K capture"
+  "capture_summary": "2K30 or 1080p60; not 4K capture"
   "capture_modes":
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/dp/B0DGXJS6BF"
+      "evidence_type": "seller"
     - "width": 1920
       "height": 1080
       "fps": 60
       "format": "unspecified"
       "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
       "source_url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264/H.265 not documented"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 8.1/10/11; macOS; Linux; Android; iPadOS 17+"
+  "hdr_capture": "Not supported per vendor page"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer saysHDCP devices unsupported"
+  - "statement": "Manufacturer says HDCP devices unsupported"
     "scope": "capture"
     "source_url": "https://eu.ugreen.com/nl-nl/products/25773-amz?variant=59147751391580"
     "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+  - "statement": "US listing says PS4/PS5 work with HDCP turned off and excludes Fire TV Stick capture."
+    "scope": "capture"
+    "source_url": "https://www.amazon.com/dp/B0DGXJS6BF"
+    "evidence_type": "seller"
     "status": "claimed_blocked"
 "offers":
   - "seller": "UGREEN EU"
@@ -44,6 +66,11 @@
     "title": "UGREEN 25773"
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
-"notes": []
+  - "url": "https://www.amazon.com/dp/B0DGXJS6BF"
+    "title": "UGREEN 25773 US listing: 4K30 input/loop, 2K30 MJPEG/YUY2, 1080p60"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extended 2026-10-11 with the 2K30 MJPEG/YUY2 modes from the US brand-store listing; the EU vendor page blocks direct fetching."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

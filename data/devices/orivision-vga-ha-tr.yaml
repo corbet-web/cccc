@@ -1,0 +1,31 @@
+"id": "orivision-vga-ha-tr"
+"brand": "Orivision"
+"model": "VGA-HA-TR"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/uncompressed-1920-1200-60-vga-extender-with-fiber-optic"
+"origin": "China, Nantong"
+"summary": "Uncompressed 1920x1200 at 60 Hz VGA fiber extender with local VGA output and bidirectional RS232."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone TX/RX kit over fiber; plug-and-play"
+  "vga_input": "VGA input to 1920x1200 at 60 Hz"
+  "conversion": "Full digital uncompressed extension; VGA, audio and RS232 over 1-core single-mode fiber at 10 km standard with 30/60 km options, or 300 m over multi-mode fiber; local VGA output at transmitter; bidirectional RS232"
+  "audio": "Synchronous audio and video transmission"
+  "power": "DC 12 V / 1 A; under 4 W"
+  "dimensions": "175 x 115 x 30 mm; TX 0.4 kg, RX 0.4 kg"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/uncompressed-1920-1200-60-vga-extender-with-fiber-optic"
+    "title": "Uncompressed 1920x1200@60 VGA Extender with Fiber Optic (VGA-HA-TR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 1920x1200 at 60 Hz VGA extension with local output and RS232."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

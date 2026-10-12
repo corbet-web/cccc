@@ -6,6 +6,8 @@
 "origin": "US brand; manufacturing country not established"
 "summary": "HDMI 8K60 / 4K144 loopout, with 4K60 MJPEG or 4K30 NV12 capture."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.2 Gen 1 Type-C, 5 Gbps"
   "hdmi_input": "HDMI 2.1, 48 Gbps, up to 8K60 / 4K144"
   "passthrough": "8K60/4K144"
@@ -58,8 +60,8 @@
   - "url": "https://bzbgear.com/product/bg-8kch-hdmi-2-1-to-usb-c-4k60-video-capture-card-box-with-8k60-input-loop-out-and-audio-mixing/"
     "title": "BZBGEAR BG-8KCH"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Re-verified 2026-10-11: capture to 4K60/1440p144, YUY2/NV12/I420/MJPEG; input/loopout to 8K60/4K144."
 "offers":
   - "seller": "BZBGEAR"
     "amount": null

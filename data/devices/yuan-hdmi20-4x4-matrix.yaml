@@ -1,0 +1,32 @@
+"id": "yuan-hdmi20-4x4-matrix"
+"brand": "YUAN"
+"model": "HDMI2.0 4x4 Matrix"
+"category": "hdmi_processor"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/188"
+"summary": "4x4 HDMI 2.0 matrix switch routing any of 4 inputs to any of 4 outputs at up to 4K60 4:4:4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; USB, RJ45, button and RS232 control; 7.5-15 V DC input"
+  "hdmi_input": "4x HDMI 2.0 inputs to 4K60 at 4:4:4/4:2:2/4:2:0 and 12/10/8-bit"
+  "passthrough": "4x HDMI 2.0 outputs mirror the selected input format"
+  "capture_summary": "No capture; 4K60 matrix switching"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband switching"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "HDMI 8 channels 24-bit to 192 kHz plus 3.5 mm L/R embed and de-embed per port"
+  "dimensions": "168.9x102.22x32 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/188"
+    "title": "YUAN HDMI2.0 4x4 Matrix specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "The listed switching rates describe matrix throughput, not capture modes."
+"research_status": "documented"
+"research_group": "professional_capture"

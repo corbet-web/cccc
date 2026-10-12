@@ -1,0 +1,43 @@
+"id": "avermedia-gc313pro"
+"brand": "AVerMedia"
+"model": "ELITE GO GC313Pro"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/charging-dock-GC313Pro"
+"summary": "100W GaN wall charger, hub and UVC capture device; records 1080p60 from a USB-C DisplayPort alt-mode source."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "2x USB-C 3.2 Gen 1 to streaming PC (UVC); USB-A 2.0 for peripherals"
+  "video_source": "USB-C1 DisplayPort 1.4 alt-mode input from console, phone, tablet or laptop"
+  "passthrough": "4K60 over HDMI 1.4 out (4K60 in YUV 4:2:0 only)"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "displayport"
+      "source_url": "https://www.avermedia.com/product-detail/charging-dock-GC313Pro"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "audio": "Stereo output"
+  "os_support": "Windows 10 and later (UVC); macOS 13/14 and later; iPadOS 17 and later (Type-C)"
+  "dimensions": "66 x 36.6 x 62 mm; 250 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/charging-dock-GC313Pro"
+    "title": "ELITE GO GC313Pro specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists YUY2 and MJPEG outputs without per-format rates; firmware guidance recommends 1080p60 YUY2, so mode format stays unknown."
+  - "Also functions as a 100W PD 3.0 triple-device charger and hub without AC power; USB-A and HDMI out require a C1 source connection."
+  - "No HDR capture and no HDCP statement were found on the product page."
+  - "The non-capturing CORE GO GC313 sibling has no capture specs and is out of scope, so no record was created for it."
+"research_status": "documented"
+"research_group": "professional_capture"

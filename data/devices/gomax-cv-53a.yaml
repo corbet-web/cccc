@@ -1,0 +1,31 @@
+"id": "gomax-cv-53a"
+"brand": "GoMax"
+"model": "CV-53A"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/59"
+"origin": "Taiwan"
+"summary": "HDMI to 3G/HD/SD-SDI converter with audio embedder up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI input; converts toward 3G/HD/SD-SDI up to 1080p60 4:2:2"
+  "conversion": "HDMI converted to SDI in real time with low-jitter output"
+  "passthrough": "One SDI and one HDMI compliant output stated"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio with analog stereo embedder"
+  "formats": "4:2:2 video sampling stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/59"
+    "title": "GoMax CV-53A HDMI to SDI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

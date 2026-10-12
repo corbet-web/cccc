@@ -1,0 +1,74 @@
+"id": "haivision-mako"
+"brand": "Haivision"
+"model": "Mako HD Encoder/Decoder Blade (B-1000-HDED, Hai1020/Hai1060)"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20100426223246/http://www.haivision.com/products/mako"
+"origin": "Canada"
+"summary": "Discontinued telecom-grade HD codec blade for Hai1020/Hai1060 chassis: H.264 encode and decode to 1080p30 from HD-SDI/SD-SDI plus RGBHV/YPbPr at 70 ms latency."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Blade for Hai1020 1RU (1 blade, 2 channels) or Hai1060 3RU (5 blades, 10 channels) with single IP port"
+  "sdi_input": "HD-SDI and SD-SDI (SMPTE 259M-C/274M/292M/296M) with embedded audio"
+  "analog_input": "RGBHV or YPbPr (up to 1280x768 at 60 Hz on RGB); dual-stream encode can pair SDI with analog inputs"
+  "capture_summary": "H.264 Baseline/Main encode and decode: 1080p to 30 fps, 1080i/720p to 60 fps; 256 kbps to 10 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD-SDI input; 1080p at 25/30 fps (no 1080p60)"
+      "source_url": "http://www.solutions-catalogue.com/waroot/images/datasheets/bd1001.PDF"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD-SDI input; 720p at up to 60 fps"
+      "source_url": "http://www.solutions-catalogue.com/waroot/images/datasheets/bd1001.PDF"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input at 25/30 fps"
+      "source_url": "http://www.solutions-catalogue.com/waroot/images/datasheets/bd1001.PDF"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main Level 4.1; dual-port encode (HD-SDI with YPbPr or RGBHV at adjusted rates); HiLo streaming"
+  "encoded_host_output": "H.264 over RTP and MPEG-TS over UDP/RTP; sub-70 ms end-to-end latency claimed"
+  "streaming_protocols": "RTP/RTCP, MPEG-TS over UDP/RTP"
+  "decode_summary": "Same blade decodes H.264 at the same resolution table for bidirectional telepresence use"
+  "audio": "SDI embedded plus 4 analog channels (XLR/RCA); AAC, up to 4 channels per video channel"
+  "os_support": "Web, CLI over SSH/Telnet/RS-232, SNMPv3, FTP/TFTP; no host capture driver"
+"notes":
+  - "Encoder and decoder in one blade; categorized as ip_encoder with decode capability described in specs."
+  - "Analog RGBHV/YPbPr inputs are listed in input_interfaces but encode modes use the SDI input, where rates are explicit."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20100426223246/http://www.haivision.com/products/mako"
+    "title": "Mako product page (archived 2010-04-26; 1080p hai1000 blade, 70 ms)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://www.solutions-catalogue.com/waroot/images/datasheets/bd1001.PDF"
+    "title": "Mako H.264 HD Encoder/Decoder Blade datasheet 2011 (vendor PDF hosted by catalogue site)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2011 Haivision Network Video datasheet mirrored on a catalogue site."
+"research_status": "documented"
+"research_group": "encoded_oem"

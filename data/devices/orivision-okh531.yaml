@@ -1,0 +1,34 @@
+"id": "orivision-okh531"
+"brand": "Orivision"
+"model": "OKH531"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/okh531-4k30-hdmi-kvm-optical-fiber-extender"
+"origin": "China, Nantong"
+"summary": "4K30 HDMI USB2.0 KVM fiber extender to 20 km over single-mode fiber (300 m multimode) with EDID and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX KVM kit over single-mode 1-core or multimode dual-core fiber; plug-and-play"
+  "hdmi_input": "HDMI input to 4096x2160 at 30 Hz per intro text and 3840x2160 at 30 Hz per parameters; HDMI 1.4"
+  "conversion": "Extension to 20 km over single-mode 1-core fiber or 300 m multimode; 40 to 80 km customizable; EDID and RS232 control; Rx PC power button"
+  "audio": "Bidirectional audio and mic transmission; USB2.0 for keyboard, mouse, storage and printers"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDMI 1.4 with HDCP 1.4 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/okh531-4k30-hdmi-kvm-optical-fiber-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/okh531-4k30-hdmi-kvm-optical-fiber-extender"
+    "title": "4K@30 HDMI USB2.0 Optical Fiber Extender (OKH531)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K30 extension to 20 km single-mode, EDID, RS232, USB2.0 KVM."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

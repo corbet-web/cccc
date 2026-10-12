@@ -1,0 +1,52 @@
+"id": "deltacast-ip-st2022-6-tico"
+"brand": "Deltacast"
+"model": "DELTA-ip-ST2022-6-tico"
+"category": "ip_decoder"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip-st2022-6-tico/"
+"summary": "Single-channel ST 2022-6 IP card with TICO support for UHD over 2022-6."
+"specs":
+  "host_interface": "PCIe Gen2 x8; low-profile, half-length"
+  "ip_input": "Single-channel IP ST 2022-6 with TICO RDD-35 for 12G UHD carriage; dual 10GbE SFP; genlock reference"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "UHD 2160p to 60 with TICO; proxy capture and de-embedding stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "UHD 3840x2160 and 4096x2160 listed from 23.98 to 60 with TICO support. Receive direction follows the proxy-capture line; the page does not assign a fixed input direction. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip-st2022-6-tico/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080i, 1080p and 1080psf listed from 23.98 to 60."
+      "source_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip-st2022-6-tico/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "TICO mezzanine path with proxy capture; no H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip-st2022-6-tico/"
+    "title": "DELTA-ip-ST2022-6-tico product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page carries a discontinuation banner."
+  - "No fixed input direction is assigned on the page, so the record stays partial."
+  - "No baseband SDI or HDMI I/O on this card."
+  - "No HDR or HDCP behaviour is stated on the vendor page, so neither is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

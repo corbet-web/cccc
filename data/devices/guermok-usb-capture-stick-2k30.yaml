@@ -1,0 +1,55 @@
+"id": "guermok-usb-capture-stick-2k30"
+"brand": "Guermok"
+"model": "USB3.0 HDMI to USB-C Capture Device 2K@30FPS (Black)"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/GUERMOKForYourEletronics/page/F025D2FE-672A-40C0-9703-FAC2F1EFC07B"
+"origin": "Brand origin not verified"
+"summary": "1080p60/2K30 USB capture stick with 4K30 HDMI input; no loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-A/C; plug and play, no drivers"
+  "hdmi_input": "4K30 input stated"
+  "passthrough": "No HDMI loopout; capture use only, not for direct screen casting"
+  "capture_summary": "1080p60 or 2K30 output; MJPEG and YUV422 supported but not mapped per resolution"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows 7/8/10, Mac OS, Linux, Android; iPad and Quest headsets listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/Capture-GUERMOK-Streaming-Recorder-Compatible/dp/B097D22ZKM"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.amazon.com/Capture-GUERMOK-Streaming-Recorder-Compatible/dp/B097D22ZKM"
+      "evidence_type": "seller"
+"notes":
+  - "Appears to be the same white-label hardware class as guermok-usb-capture-stick-1080p60; the listing names no chipset, so no identity claim is made."
+  - "Capture introduces millisecond-level latency through decoding, per the listing."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.amazon.com/Capture-GUERMOK-Streaming-Recorder-Compatible/dp/B097D22ZKM"
+    "title": "GUERMOK Video Capture Card USB3.0 HDMI to USB-C 2K@30FPS Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Listing says to disable HDCP if a PS5 shows a black screen."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "seller"
+    "source_url": "https://www.amazon.com/Capture-GUERMOK-Streaming-Recorder-Compatible/dp/B097D22ZKM"
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

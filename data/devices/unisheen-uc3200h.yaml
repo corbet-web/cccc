@@ -1,0 +1,53 @@
+"id": "unisheen-uc3200h"
+"brand": "Unisheen"
+"model": "UC3200H"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3200h-hdmi-video-capture-box--single-channel-1080p60-usb-30-plug-and-play-for-streaming--conferencing"
+"summary": "Single-channel HDMI USB 3.0 capture box; 1080p60 YUV2 UVC capture for streaming and conferencing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0, 360 MB/s bandwidth; USB 2.0 compatible"
+  "hdmi_input": "HDMI 1.4a; 1080p50/60, 1080i50/60, 720p50/60 and 576/480 SD timings"
+  "capture_summary": "1080p60 and 720p50/60 capture; YUV2 output; UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3200h-hdmi-video-capture-box--single-channel-1080p60-usb-30-plug-and-play-for-streaming--conferencing"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3200h-hdmi-video-capture-box--single-channel-1080p60-usb-30-plug-and-play-for-streaming--conferencing"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8.1 and 10 x86/x64 and Windows Server 2008 R2; Linux kernel 2.6.38 and above; OS X 10.8 and above"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI embedded"
+  "dimensions": "46x84x14 mm; boxed 100x146x53 mm"
+"notes":
+  - "Vendor lists input timings plus a YUV2 output color space; modes pair the listed progressive input timings with that output."
+  - "1080i input is listed but does not establish a progressive capture mode, so no interlaced-derived mode is recorded."
+  - "576p/576i/480p/480i SD inputs are listed without dimensions and are described in specs only."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3200h-hdmi-video-capture-box--single-channel-1080p60-usb-30-plug-and-play-for-streaming--conferencing"
+    "title": "UC3200H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

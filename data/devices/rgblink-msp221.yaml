@@ -1,0 +1,37 @@
+"id": "rgblink-msp221"
+"brand": "RGBlink"
+"model": "MSP 221 650-0221-01-0"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-test-tools/msp-221.html"
+"summary": "EDID and HDCP manager with HDMI/VGA inputs and DVI/VGA outputs; configurable output to 2560x816."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+  "host_interface": "Standalone; USB mini-B for configuration; 7 front-panel buttons with LEDs; 12 V DC; 0.5 A max"
+  "hdmi_input": "One HDMI 1.4 input to 1080p60 plus one DB15 VGA input; automatic EDID identification with read, copy and write"
+  "passthrough": "One DVI and one DB15 VGA output; standard or user-configurable timings to 2560x816p60"
+  "capture_summary": "EDID management and format output only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; EDID and HDCP management with signal output"
+  "audio": "Audio paths not stated"
+  "dimensions": "98 x 92.9 x 23.5 mm; 0.18 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product is an EDID and HDCP manager with HDCP listed as a feature; passthrough or blocking behavior is not stated."
+    "scope": "unspecified"
+    "source_url": "https://www.rgblink.com/msp-signal-test-tools/msp-221.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-test-tools/msp-221.html"
+    "title": "MSP 221 EDID manager product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold under Signal Test Tools; recorded as a converter because it outputs the HDMI/VGA input over DVI/VGA with EDID handling."
+  - "Remote control app named for Android and Windows."
+"research_status": "partial"
+"research_group": "professional_capture"

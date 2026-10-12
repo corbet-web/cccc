@@ -1,0 +1,66 @@
+"id": "startech-pexhdcap60l2"
+"brand": "StarTech.com"
+"model": "PEXHDCAP60L2"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://media.startech.com/cms/pdfs/pexhdcap60l2_datasheet.pdf"
+"summary": "Dual-profile PCIe capture card for HDMI, DVI, VGA and analog inputs at 1080p60 output with H.264 encoding and raw DirectShow output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCI Express with low-profile and full-profile brackets for compact or standard slots"
+  "hdmi_input": "HDMI input alongside DVI-I, VGA and component via adapters and breakout cables, plus S-Video/composite breakout"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p60 output capture (digital input to 1080p/30/50/60); analog path to 1080p/30/50/60; H.264 software encode or raw DirectShow"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "H.264 encode via included software, or raw video via DirectShow software such as OBS"
+      "source_url": "https://media.startech.com/cms/pdfs/pexhdcap60l2_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Analog HD path (VGA, component); single analog ceiling stated as 1080p/30/50/60 across all analog inputs"
+      "source_url": "https://media.startech.com/cms/pdfs/pexhdcap60l2_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 via included software; raw/lossless output to DirectShow software"
+  "os_support": "Windows 11, 10, 8.1, 8 per system requirements; spec table lists Windows 10, 8.1, 8, 7 (32 or 64 bit)"
+  "audio": "2-channel stereo audio via HDMI or RCA"
+  "dimensions": "14.1 x 6.9 x 1.5 cm; 70 g"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3367CMK chip."
+    "source_url": "https://media.startech.com/cms/pdfs/pexhdcap60l2_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states the device will not record digitally encrypted content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/pexhdcap60l2_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://media.startech.com/cms/pdfs/pexhdcap60l2_datasheet.pdf"
+    "title": "StarTech.com PEXHDCAP60L2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No current startech.com product page was found; reseller listings in 2026 show the card as no longer available, so it is treated as discontinued."
+  - "The 1080p60 output figure is only plausible over the HD analog inputs (VGA, component), not S-Video/composite, though the datasheet states one shared analog ceiling."
+  - "The 1080p60 sibling of the 30 fps PEXHDCAP2; SDI sources supported via the separate SDI2HD converter."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

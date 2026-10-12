@@ -6,7 +6,9 @@
 "manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/999"
 "summary": "HEVC 4K60 or AVC 4K30 encoder/recorder with HDMI loop-through."
 "specs":
-  "host_interface": "Ethernet IP streams; USB host storage on REC-515UHD"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Ethernet IP streams; USB host storage"
   "hdmi_input": "HDMI 2.0 / 2.0a, up to 4K60"
   "passthrough": "HDMI loop-through listed; up to 4K60 implied by HDMI timing/bandwidth, not independently tested"
   "capture_summary": "H.265 4K60; H.264 4K30"
@@ -32,8 +34,8 @@
       "source_url": "https://www.gomax-electronics.com.tw/products/view/999"
       "evidence_type": "manufacturer"
   "onboard_encoding": "HEVC up to 120 Mbps / AVC up to 100 Mbps; main 4:2:0 8-bit"
-  "encoded_host_output": "RTSP, RTMP(S), RTP/UDP, SRT; REC-525 also lists NDI HX2; no encoded USB host output established"
-  "standalone_recording": "USB flash / SD / HDD / SSD recording"
+  "encoded_host_output": "TCP, UDP, RTP, RTMP, RTMPS, HLS and SRT per headline bullets (printed RSTP for RTSP); spec table lists RTSP, TCP, RTP, RTMP and SRT; no encoded USB host output established"
+  "standalone_recording": "USB flash drive, SD card and external HDD recording; MP4 or TS files"
   "hdr_capture": "unknown; 8-bit encoding specified"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
@@ -45,7 +47,7 @@
   "dimensions": "unknown"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "HDCP 2.2 compliance stated; REC-525 additionally lists 1.4. Protected-capture policy unclear."
+  - "statement": "HDCP 2.2 compliance stated. Protected-capture policy unclear."
     "scope": "unspecified"
     "source_url": "https://www.gomax-electronics.com.tw/products/view/999"
     "evidence_type": "manufacturer"
@@ -68,9 +70,10 @@
   - "url": "https://www.gomax-electronics.com.tw/products/view/999"
     "title": "REC-515UHD manufacturer specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "notes":
-  - "No exact chip identification or public price located. REC-515 overview mentions 4K60 4:4:4 while codec specification says 4:2:0 8-bit; preserve input/output distinction."
+  - "No exact chip identification or public price located. The overview mentions 4K60 4:4:4 while the codec specification says 4:2:0 8-bit; preserve the input/output distinction."
+  - "Re-verified 2026-10-11: headline bullets state compression up to 4K60 H.265 and 4K30 H.264 with USB flash, SD and HDD recording."
 "research_status": "documented"
-"research_group": "encoded_oem"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,42 @@
+"id": "blackmagic-atem-sdi"
+"brand": "Blackmagic Design"
+"model": "ATEM SDI"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemsdi"
+"summary": "4-input SDI live switcher with USB webcam output; no built-in streaming engine or disk recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB Type-C 2.0 for webcam out, software control and updates; Ethernet for control and updates"
+  "sdi_input": "4 x 3G-SDI, 10-bit HD switchable, with re-sync and format converters on every input"
+  "capture_summary": "1080p program feed over USB webcam output at the switcher video standard"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "USB webcam output in full resolution 1080HD quality per the vendor overview; exact rate follows the switcher video standard and is not stated."
+      "source_url": "https://www.blackmagicdesign.com/products/atemsdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No hardware streaming engine or direct disk recording on this model; streaming and recording happen on the connected computer"
+  "os_support": "ATEM Software Control on Mac and Windows; webcam output works with any webcam-compatible software"
+  "audio": "2 channel embedded SDI audio per input plus 2 analog stereo inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemsdi/techspecs"
+    "title": "ATEM SDI technical specifications (ATEM SDI section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemsdi"
+    "title": "ATEM SDI model lineup and webcam output details"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "Video path is HD only; Ultra HD video standards are explicitly none."
+"research_status": "documented"
+"research_group": "professional_capture"

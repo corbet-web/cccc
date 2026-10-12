@@ -1,0 +1,35 @@
+"id": "osprey-210"
+"brand": "Osprey Video"
+"model": "210"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20170417000300/https://www.ospreyvideo.com/index.php/products/capture-cards/legacy-series"
+"summary": "Discontinued single-channel PCI analog capture card for composite and S-Video with unbalanced audio."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCI; lane details not established"
+  "hdmi_input": "Not applicable; analog-only card"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD NTSC/PAL capture; numeric resolution and frame rate not stated for this model"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8 and Server 2008 R2/2012; supported by LinuxTV.org"
+  "audio": "One unbalanced audio input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20170417000300/https://www.ospreyvideo.com/index.php/products/capture-cards/legacy-series"
+    "title": "Legacy PCI and PCI-X capture cards page, archived vendor page (Osprey 210)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived index describes one composite/CVBS plus S-Video input with unbalanced audio; no numeric capture modes are stated, so none are recorded."
+  - "Category other reflects the legacy PCI host bus rather than PCIe."
+"research_status": "partial"
+"research_group": "professional_capture"

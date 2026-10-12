@@ -1,0 +1,81 @@
+"id": "unisheen-ur500a-m"
+"brand": "Unisheen"
+"model": "UR500A-M"
+"category": "standalone_recorder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur500a-m-4k-capture-box-switchable-video-recorder-vga-dvi-hdmi-ypbpr-rca-camera"
+"summary": "Switchable-input standalone recorder with 3-inch screen; HDMI, VGA, CVBS and YPbPr inputs with 4K30 input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "hdmi_input": "HDMI switchable with VGA, CVBS and YPbPr; up to 4096x2160p30 inputs"
+  "capture_summary": "1920x1080, 1280x720, 1280x1024 and 1024x768 standalone MP4 recording and UVC computer mode; H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1920x1080; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-m-4k-capture-box-switchable-video-recorder-vga-dvi-hdmi-ypbpr-rca-camera"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x720; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-m-4k-capture-box-switchable-video-recorder-vga-dvi-hdmi-ypbpr-rca-camera"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 1024
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1280x1024; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-m-4k-capture-box-switchable-video-recorder-vga-dvi-hdmi-ypbpr-rca-camera"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Alone Mode and Computer Mode both list 1024x768; frame rate not stated"
+      "source_url": "https://www.unisheen.cn/ur500a-m-4k-capture-box-switchable-video-recorder-vga-dvi-hdmi-ypbpr-rca-camera"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop out at 1080p"
+  "onboard_encoding": "H.264 MP4 recording at low 4M, mid 10M and high 18M video bitrates"
+  "encoded_host_output": "UVC computer mode with the same four record resolutions"
+  "os_support": "Windows 10, Mac OS and Linux in computer mode"
+  "audio": "HDMI and RCA audio plus external line in"
+  "dimensions": "158x70x25 mm"
+  "display": "3-inch screen with snapshot during recording, playback and scheduled recording"
+  "storage": "USB flash drive to 512G, hard disk to 8T and SD to 512G; FAT32, exFAT and NTFS"
+"notes":
+  - "Frame rates of the listed record resolutions are not stated, so fps stays null."
+  - "DVI appears in the page title but the spec table lists only HDMI, VGA, CVBS and YPbPr inputs, so dvi is not in input interfaces."
+  - "Smaller 3-inch-screen sibling of the multi-input recorder line; its own page states the specs above."
+"sources":
+  - "url": "https://www.unisheen.cn/ur500a-m-4k-capture-box-switchable-video-recorder-vga-dvi-hdmi-ypbpr-rca-camera"
+    "title": "UR500A-M official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

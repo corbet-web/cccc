@@ -1,0 +1,52 @@
+"id": "magewell-pro-capture-hdmi-4k"
+"brand": "Magewell"
+"model": "Pro Capture HDMI 4K 11120"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k"
+"summary": "Single-channel 4K PCIe capture from HDMI 1.4; capture to 4096x2160 with frame rate unstated per format."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 x4"
+  "hdmi_input": "HDMI and DVI-D (HDMI 1.4); 297 MHz receiver; input resolutions up to 4096x2160"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture resolutions up to 4096x2160; frame rates up to 144 fps subject to PCIe bandwidth and resolution; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "Resolution and format stated; per-format frame rate not stated. Page gives only ceilings: resolutions up to 4096x2160, up to 144 fps subject to PCIe bandwidth and image resolution."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows, Linux and macOS"
+  "edid_controls": "Custom EDID"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k"
+    "title": "Pro Capture HDMI 4K 11120 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11120 from the vendor Pro Capture comparison list."
+  - "This page states only ceilings, unlike the 4K Plus page with an explicit per-format 4K60 row; no per-format frame rate is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

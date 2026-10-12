@@ -1,0 +1,39 @@
+"id": "matrox-dsx-le4"
+"brand": "Matrox Video"
+"model": "DSX LE4 FH / DSX LE4 LP (multichannel SDI I/O)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Half-length PCIe developer cards with up to 12 (FH) or 8 (LP) reconfigurable SD-to-4K SDI I/Os."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Half-length PCIe card; full-height (FH) and low-profile (LP) brackets"
+  "sdi_input": "Up to 12 (FH) or 8 (LP) reconfigurable SDI inputs or outputs, from SD to 4K, with frame synchronizers on inputs"
+  "passthrough": "Automatic video relay bypass; optional on the LP model"
+  "capture_summary": "Channel counts and formats are application-defined through the DSX SDK; no fixed timing stated"
+  "capture_modes": []
+  "onboard_encoding": "No onboard encoding stated; software codecs and file I/O through the DSX SDK"
+  "os_support": "Windows and Linux developer SDKs"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "http://web.archive.org/web/20150401215750/http://www.matrox.com:80/video/en/products/developer/hardware/dsx_le4_fh/"
+    "title": "DSX LE4 FH product page (archived Matrox page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20161231043654/http://www.matrox.com:80/video/en/products/developer/hardware/dsx_le4_lp/"
+    "title": "DSX LE4 LP product page (archived Matrox page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20140325212348/http://www.matrox.com:80/video/en/press/releases/2014/pcie_video_card/dsx_le4/"
+    "title": "DSX LE4 launch press release (archived Matrox page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy developer product; FH and LP share the same SD-to-4K reconfigurable I/O range and differ in channel count and bracket only, so both are covered here."
+  - "No per-format raster or frame-rate table was found in an opened source, so no capture mode is recorded."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "partial"
+"research_group": "professional_capture"

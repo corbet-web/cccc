@@ -1,0 +1,39 @@
+"id": "avermedia-c985"
+"brand": "AVerMedia"
+"model": "Live Gamer HD C985"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/C985"
+"summary": "First Live Gamer HD PCIe card: 1080p30 hardware-encoded capture with 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI-Express x1, plus USB hot button"
+  "hdmi_input": "HDMI"
+  "passthrough": "1080p60"
+  "capture_summary": "1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "source_url": "https://www.avermedia.com/product-detail/C985"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware encoder; MPEG-4 (H.264+AAC) record format"
+  "audio": "HDMI plus 3-pole 3.5 mm jack input and output"
+  "os_support": "Windows 8 / 7; Windows 10 support via downloads only"
+  "dimensions": "123 x 104 x 22 mm; 102.5 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/C985"
+    "title": "Live Gamer HD C985 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Designed for same-PC game capture without draining system resources, per vendor positioning."
+  - "Product page shows an HDCP warning banner rendered as image text; not transcribed as a claim."
+"research_status": "documented"
+"research_group": "professional_capture"

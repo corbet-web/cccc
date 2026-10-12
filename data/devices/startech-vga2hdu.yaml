@@ -1,0 +1,38 @@
+"id": "startech-vga2hdu"
+"brand": "StarTech.com"
+"model": "VGA2HDU"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vga2hdu"
+"summary": "Portable USB-powered VGA to HDMI adapter with native USB audio on Windows; to 1080p for connecting legacy VGA computers to HDMI displays."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Cable-form active adapter; USB-powered with built-in USB cable"
+  "passthrough": "Single HDMI output combining VGA video with USB audio on Windows; no loop-through"
+  "capture_summary": "No capture; VGA to HDMI conversion at 18 stated timings to 1920x1080 (1680x1050, 1600x1200, 1600x900, 1440x900, 1400x1050, 1366x768, 1360x768, 1280x1024, 1280x960, 1280x800, 1280x768, 1280x720, 1280x600, 1152x864, 1024x768, 800x600, 640x480)"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; active conversion"
+  "os_support": "Any OS for video; native USB audio on Windows (volume controlled at the output device)"
+  "audio": "USB audio from a Windows host embedded into HDMI"
+  "dimensions": "9.8 in [25.0 cm] cable; adapter body 0.5 in [12.4 mm] x 3.1 in [78.5 mm]; 2.1 oz [60 g]"
+"chipset_claims":
+  - "statement": "Datasheet names a MacroSilicon MS9282 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/vga2hdu_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vga2hdu"
+    "title": "StarTech.com VGA2HDU VGA to HDMI adapter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vga2hdu_datasheet.pdf"
+    "title": "StarTech.com VGA2HDU datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Short-cable sibling of the 2 m VGA2HDMM2M; both share the MS9282 chip and 1080p ceiling."
+  - "This datasheet spells the MS9282 chip vendor MacroSilicon while the VGA2HDMM2M datasheet spells it Micro Silicon; each record follows its own source."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

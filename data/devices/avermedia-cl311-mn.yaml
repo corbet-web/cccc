@@ -1,0 +1,43 @@
+"id": "avermedia-cl311-mn"
+"brand": "AVerMedia"
+"model": "CL311-MN"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.cn/professional/product-detail/CL311-MN"
+"summary": "Low-profile PCIe multi-interface card (SDI/HDMI/DVI/VGA) capturing up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+    - "dvi"
+    - "vga"
+  "host_interface": "PCIe Gen2 x1 (low profile)"
+  "hdmi_input": "HDMI via DVI-I adapter (up to 1920x1080p at 60)"
+  "passthrough": "SDI pass-through on optional daughter board only"
+  "capture_summary": "1920x1080 at 60 (up to 1920x1200 at 60 over VGA-class timings)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.avermedia.cn/professional/product-detail/CL311-MN"
+      "evidence_type": "manufacturer"
+  "video_format": "YUV444 / YUV422 / YUV420 / RGB variants; 8-bit and 10-bit"
+  "onboard_encoding": "Software encoding"
+  "audio": "Embedded SDI/HDMI PCM"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux via V4L2"
+  "dimensions": "138 x 64.3 mm; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.cn/professional/product-detail/CL311-MN"
+    "title": "CL311-MN PCIe capture card specifications (China)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only the HDMI input path is covered by the recorded mode; SDI, DVI and VGA per-path capture rates are not broken out in the retrieved specs."
+"research_status": "partial"
+"research_group": "professional_capture"

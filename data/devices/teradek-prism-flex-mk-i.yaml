@@ -1,0 +1,63 @@
+"id": "teradek-prism-flex-mk-i"
+"brand": "Teradek"
+"model": "Prism Flex Encoder 10-2855 (Mk I, 2021-2024)"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/prism-flex-4k-encoder"
+"summary": "Superseded first-generation Prism Flex encoder (refurbished only): 12G-SDI and HDMI 2.0 inputs with HEVC encoding to UHD p60 HDR plus SD/USB/NFS recording; H.264 4K rate unconfirmed."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; dual Gigabit Ethernet, Wi-Fi 6 MIMO and 2x powered USB-C host ports with modem support"
+  "hdmi_input": "1x HDMI 2.0 Type-A receptacle (RGB 4:4:4 8-bit sampling)"
+  "sdi_input": "1x SD/HD/3G/6G/12G-SDI BNC with SDI loop output (YCbCr 4:2:2 10-bit sampling)"
+  "passthrough": "1x SDI loop output; loop semantics not established as capture"
+  "capture_summary": "HEVC Main encoding to UHD p60 HDR at 250 Kbps to 85 Mbps (10-bit 4:2:2 over SDI, 8-bit RGB over HDMI); an H.264 4K encode rate is not stated in opened sources"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main, to level 4.1)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "sdi"
+      "conditions": "UHD p60 per supported-resolutions table; codec row states HEVC Main to level 4.1 while 10-bit 4:2:2 image fidelity is stated separately, conflict preserved; HDR Rec. 2100"
+      "source_url": "https://guide.teradek.com/a/1536446-prism-flex-mk-i-2021-2024"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main, to level 4.1)"
+      "bit_depth": 8
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "UHD p60 per supported-resolutions table; HDMI sampling RGB 4:4:4 8-bit per color-sampling row; HDR Rec. 2100"
+      "source_url": "https://guide.teradek.com/a/1536446-prism-flex-mk-i-2021-2024"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 to level 4.2 and H.265 Main to level 4.1, 250 Kbps to 85 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "RTMP, MPEG-TS, SRT and bonded Sputnik/Core outputs to CDNs and Core"
+  "standalone_recording": "Full-size SD card, USB external drive and NFS"
+  "streaming_protocols": "RTMP, MPEG-TS, SRT, RTSP/RTP and Sputnik/Core bonding"
+  "audio": "Stereo and 5.1 surround; AAC-LC; 2-channel embedded input plus analog TRRS"
+  "os_support": "Standalone operation with web UI, mobile app and OLED display; Core remote management"
+  "dimensions": "6.25 x 3.6 x 1.4 in (162 x 92 x 35 mm); 11.6 oz (328.9 g); milled aluminum"
+  "power": "2-pin locking connector, 8 to 28V DC; 21 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1536446-prism-flex-mk-i-2021-2024"
+    "title": "Prism Flex Mk I (2021-2024) technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Mk I is superseded by the Mk II (separate record) with revised audio, HDR writeup, power and USB/networking details; core 4K60 10-bit encode capability is shared."
+  - "Resolution conflict preserved: the intro states 4Kp60 while the supported-resolutions table caps DCI at p59.94 and lists UHD to p60, so modes use the UHD p60 entry."
+  - "Codec conflict preserved: the codec row states H.264 only to level 4.2 and HEVC Main to level 4.1 while 10-bit 4:2:2 image fidelity is stated separately; H.264 4K encode rates are not stated, so no H.264 4K mode is recorded."
+  - "The companion Mk I decoder (SKU 10-2875, dual SDI plus HDMI outputs, same decode specs) is noted here and not given a separate file."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

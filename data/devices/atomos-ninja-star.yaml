@@ -1,0 +1,53 @@
+"id": "atomos-ninja-star"
+"brand": "Atomos"
+"model": "Ninja Star"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Button-operated pocket HDMI recorder without a screen; records 1080p ProRes to CFast cards."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder without a monitor; records to CFast cards via USB 2.0/3.0 reader"
+  "hdmi_input": "1 x HDMI Micro 1.4 input and loop output"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60 and 1080p24/25/30"
+  "capture_summary": "1080p24/25/30, 1080i50/60 and 720p50/60 in ProRes HQ/422/LT"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor codec table lists 1080p24/25/30 recording; signal depth is camera-dependent so bit depth is unset."
+      "source_url": "https://web.archive.org/web/20170420165406/https://www.atomos.com/ninja-star"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Interlaced 1080i50/60 input listed in the record table; exact recorded rate not established."
+      "source_url": "https://web.archive.org/web/20170420165406/https://www.atomos.com/ninja-star"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "720p50/60 input."
+      "source_url": "https://web.archive.org/web/20170420165406/https://www.atomos.com/ninja-star"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT to CFast cards"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170420165406/https://www.atomos.com/ninja-star"
+    "title": "Atomos Ninja Star product page (archived 2017)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The Star has four control buttons and no display; monitoring happens through the HDMI loop output."
+  - "4K UHD appears on the page only as downscale-for-monitoring, so no 4K capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

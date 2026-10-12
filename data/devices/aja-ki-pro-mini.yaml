@@ -1,0 +1,108 @@
+"id": "aja-ki-pro-mini"
+"brand": "AJA Video Systems"
+"model": "Ki Pro Mini"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/ki-pro-mini"
+"origin": "United States"
+"summary": "Discontinued compact field recorder with HDMI 1.3 input recording ProRes or DNxHD to CompactFlash."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone field recorder; 10/100/1000 Ethernet for web UI control only"
+  "hdmi_input": "1x HDMI v1.3 input (2-channel embedded audio in) plus 1x HD/SD-SDI input"
+  "passthrough": "HDMI and SDI outputs simultaneously active with the input; loop semantics not established as capture"
+  "capture_summary": "HD/SD ProRes or DNxHD recording; 1080p to 29.97, 720p to 60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input"
+      "source_url": "https://www.aja.com/products/ki-pro-mini/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD/SD-SDI input"
+      "source_url": "https://www.aja.com/products/ki-pro-mini/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input"
+      "source_url": "https://www.aja.com/products/ki-pro-mini/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD/SD-SDI input"
+      "source_url": "https://www.aja.com/products/ki-pro-mini/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Avid DNxHD (QuickTime)"
+      "codec": "Avid DNxHD 220x/145/36"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; DNxHD for 1080p/PsF sources only"
+      "source_url": "https://www.aja.com/products/ki-pro-mini/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Avid DNxHD (QuickTime)"
+      "codec": "Avid DNxHD 220x/145/36"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD/SD-SDI input; DNxHD for 1080p/PsF sources only"
+      "source_url": "https://www.aja.com/products/ki-pro-mini/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes 422 family plus Avid DNxHD (1080p/PsF sources only); hardware codecs"
+  "encoded_host_output": "File recording to CompactFlash only; no host streaming output"
+  "standalone_recording": "2x CompactFlash slots, qualified media only"
+  "audio": "2-channel HDMI embedded audio in (8-channel out), plus SDI embedded and analog XLR"
+  "os_support": "Front panel plus web UI for control; LANC machine control; no host capture driver"
+  "dimensions": "4.35 x 1.82 x 5.9 in (110.6 x 46.2 x 149.98 mm); 1.3 lb (0.6 kg)"
+"notes":
+  - "Unit is discontinued; vendor page points to current Ki Pro alternatives."
+  - "Predates HDR; no HDR statement exists for this model."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP is not supported on either input or output."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://www.aja.com/pdf/AJA_Ki_Pro_Mini_Manual_4.0.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ki-pro-mini"
+    "title": "Ki Pro Mini product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ki-pro-mini/spec-sheet.pdf"
+    "title": "Ki Pro Mini spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/pdf/AJA_Ki_Pro_Mini_Manual_4.0.pdf"
+    "title": "Ki Pro Mini manual 4.0"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

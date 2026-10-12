@@ -1,0 +1,48 @@
+"id": "startech-usbc2dvcapro"
+"brand": "StarTech.com"
+"model": "USBC2DVCAPRO"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/usbc2dvcapro"
+"summary": "USB 3.0 DVI capture box bundled with USB-C and USB-A host cables; records 1080p60 with UVC drivers and DirectShow support on Windows and macOS."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "USB 3.0 device (USB-B port) with included USB-C to USB-B and USB-A to USB-B cables; Thunderbolt 3 hosts supported"
+  "passthrough": "DVI pass-through port for monitoring while capturing"
+  "capture_summary": "1080p60 capture (analog and digital maxima both 1920x1080 at 60 fps); H.264 software encode or raw DirectShow"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "H.264 encode via included software, or raw video via DirectShow software such as OBS"
+      "source_url": "https://media.startech.com/cms/pdfs/usbc2dvcapro_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 via included software; raw/lossless output to DirectShow software"
+  "os_support": "Windows and macOS with UVC drivers and DirectShow support; macOS software does not support video streaming"
+  "audio": "Separate 3.5 mm stereo input embedded with the capture"
+  "dimensions": "92 x 58 x 28 mm; 88 g; aluminum enclosure"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/usbc2dvcapro_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/usbc2dvcapro"
+    "title": "StarTech.com USBC2DVCAPRO DVI to USB-C capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/usbc2dvcapro_datasheet.pdf"
+    "title": "StarTech.com USBC2DVCAPRO datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "DVI sibling of the HDMI USBC2HDCAPRO bundle; no HDCP statement found in the datasheet, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

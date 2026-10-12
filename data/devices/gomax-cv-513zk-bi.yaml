@@ -1,0 +1,32 @@
+"id": "gomax-cv-513zk-bi"
+"brand": "GoMax"
+"model": "CV-513ZK-BI"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1010"
+"origin": "Taiwan"
+"summary": "12G/6G/3G/HD-SDI and HDMI 2.0 bidirectional converter with embedder and extractor."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 2.0 input; 4K UHD timings to 2160p60 stated"
+  "sdi_input": "12G/6G/3G/HD-SDI input plus SMPTE 259M SD-SDI NTSC/PAL; 12G 2160p60 stated"
+  "conversion": "Bidirectional HDMI to SDI and SDI to HDMI conversion in real time with low-jitter SDI output"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Up to 8-channel audio with analog stereo embedder and extractor"
+  "formats": "4:2:2 video sampling stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1010"
+    "title": "GoMax CV-513ZK-BI bidirectional 12G converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

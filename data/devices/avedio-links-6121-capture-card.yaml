@@ -1,0 +1,41 @@
+"id": "avedio-links-6121-capture-card"
+"brand": "Avedio Links"
+"model": "Audio Video Capture Card 6121"
+"category": "usb_capture"
+"manufacturer_url": "https://avediolinks.com/products/avedio-links-audio-video-capture-card"
+"origin": "Brand origin not verified"
+"summary": "1080p60 USB-C capture card with microphone and headphone audio ports."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C; plug and play, no complicated setup"
+  "hdmi_input": "HDMI input stated; no maximum input resolution given"
+  "passthrough": "No HDMI loopout listed"
+  "capture_summary": "Capture resolutions up to 1080p60"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows 7/8/10/11, Mac OS, Linux; Twitch, YouTube, OBS, Potplayer, VLC"
+  "audio": "3.5mm audio input and output ports; streaming microphone and game audio can be recorded together"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://avediolinks.com/products/avedio-links-audio-video-capture-card"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Aluminum alloy housing stated."
+  - "No capture format, chipset, input maximum or HDCP statement was found on the opened brand page, so none is recorded."
+"research_status": "documented"
+"sources":
+  - "url": "https://avediolinks.com/products/avedio-links-audio-video-capture-card"
+    "title": "Avedio Links Audio Video Capture Card 6121 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

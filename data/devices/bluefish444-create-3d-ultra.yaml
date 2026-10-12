@@ -1,0 +1,138 @@
+"id": "bluefish444-create-3d-ultra"
+"brand": "Bluefish444"
+"model": "Create | 3D Ultra"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/support/downloads/5-video-card-documentation.html"
+"origin": "Australia"
+"summary": "Discontinued dual-link 4:4:4 DI card adding dual-link and 3D stereoscopic input to the Create 3D set."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express"
+  "sdi_input": "Dual-link 4:4:4 and 3D stereoscopic SDI input and output; incorporates the Create HD and Create 3D feature sets"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "Uncompressed HD/SD capture plus dual-link 2K/4:4:4, HSDL and 3D stereoscopic input"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 24
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Dual-link 2K input stated for this model; range table marks 2048x1080p at 23.976/24 Yes with an Adobe CS5 support footnote"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 24
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 2048x1080i input at 47.96/48 Hz; range table marks Yes with an Adobe CS5 support footnote"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1556
+      "fps": 15
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HSDL 2048x1556PsF at 14.98/15 Hz; range table marks Yes with an Adobe CS5 support footnote"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p at 23.976/24/25/29.97/30 per range table; incorporates the Create HD and 3D feature sets"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 24
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "PsF 1920x1080PsF input at 23.976/24 Hz; range table marks Yes with an Adobe CS5 support footnote"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input listed at 50/59.94/60 Hz field rates"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p at 23.976/24/50/59.94/60 per range table"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced PAL 720x576i input at 50 Hz"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 486
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced NTSC 720x486i input at 59.94 Hz"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Uncompressed capture path; host-side formats not stated on the opened pages"
+"notes":
+  - "The manual states this card incorporates the Create HD and Create 3D feature sets and adds dual-link and 3D stereoscopic input for digital-intermediary workflows."
+  - "The Ultra column also marks 1920x1080PsF, 2048x1080i and HSDL 2048x1556PsF Yes with an Adobe CS5 footnote; all are recorded as capture modes."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html"
+    "title": "Create range user manual (covers Create HD, Create 3D, Create 3D Ultra)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=6#manual"
+    "title": "Create manual per-model descriptions (HD, 3D, 3D Ultra feature sets)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+    "title": "Create manual feature comparison (video modes and signal formats)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

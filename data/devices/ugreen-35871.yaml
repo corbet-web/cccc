@@ -1,0 +1,56 @@
+"id": "ugreen-35871"
+"brand": "UGREEN"
+"model": "35871 / UG701"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://eu.ugreen.com/products/35871"
+"summary": "4K144 capture and loop-out box over USB 3.2 Gen 2."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C, USB 3.2 Gen 2 up to 10 Gbps"
+  "hdmi_input": "HDMI, up to 4K@144Hz"
+  "passthrough": "HDMI loop-out up to 4K@144Hz"
+  "capture_summary": "Up to 4K144; 4K144 MJPEG stated; NV12/YUY2/P010/RGB24/I420 record formats listed without per-format rates"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 2 (10 Gbps) host port with the included cable; listed for OBS Studio or TikTok LIVE Studio"
+      "source_url": "https://m.media-amazon.com/images/I/C1D4evmQTPL.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG/raw output; H.264/H.265 not documented"
+  "os_support": "Windows 7/8.1/10/11; macOS; Linux; Android 5.0+; iPadOS 17+; iPhones not compatible"
+  "hdr_capture": "Vendor page advertises HDR capture but ties it to no specific mode; left unassigned"
+  "hdr_passthrough": "Advertised with VRR on vendor page"
+  "vrr": "Advertised on vendor page"
+  "audio": "HDMI embedded audio; 3.5 mm microphone input and headset output; up to 24-bit/48 kHz per manual"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor page says to disable HDCP on the source; manual says HDCP-protected content such as Blu-ray cannot be recorded."
+    "scope": "capture"
+    "source_url": "https://m.media-amazon.com/images/I/C1D4evmQTPL.pdf"
+    "evidence_type": "manual"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://eu.ugreen.com/products/35871"
+    "title": "UGREEN 35871 vendor page: 4K144 recording and loop-out, VRR and HDR"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://m.media-amazon.com/images/I/C1D4evmQTPL.pdf"
+    "title": "UGREEN UG701 / 35871 user manual: spec table and 4K144 MJPEG notes"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor page blocks direct fetching; its content was confirmed via search render. The manual spec table was confirmed the same way."
+  - "Only the 4K144 MJPEG combination is stated explicitly; other listed formats have no per-format rates and were not turned into modes."
+  - "Vendor and marketplace titles call it HDMI 2.1, but no fetched source states the HDMI version, so it is not recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

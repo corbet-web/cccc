@@ -1,0 +1,29 @@
+"id": "osprey-mvs-3"
+"brand": "Osprey Video"
+"model": "MVS-3"
+"category": "hdmi_processor"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/converters"
+"summary": "Four-channel 3G-SDI multiviewer with HDMI and dual SDI outputs and Ethernet control."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone box; Ethernet and DIP-switch control"
+  "sdi_input": "4 3G-SDI inputs; multiview output on 1 HDMI plus 2 3G-SDI outputs"
+  "passthrough": "Not applicable; multiview processor outputs, not a loop-through"
+  "capture_summary": "No capture; multiview monitoring appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband multiview processing"
+  "os_support": "Standalone operation; Ethernet control software and API from the vendor"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/converters"
+    "title": "Video converters product page (MVS-3, SKU 97-00003)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Multiviewers record no capture modes; I/O is described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,30 @@
+"id": "tevii-g101"
+"brand": "Tevii"
+"model": "G101"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g101.html"
+"summary": "1080p60 wireless HDMI transmitter and receiver dongle kit."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI input on the transmitter; 1080p60 output stated"
+  "extension_output": "HDMI output on the receiver"
+  "wireless_link": "5G WiFi 11AC MIMO 1T1R; up to 30 m in clear line of sight"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "H.264 hardware encoder IC stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g101.html"
+    "title": "Tevii G101 ClickCast Dongle"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "The February 2024 menu named this entry G101 and G103 without separating their specifications; only G101 is recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

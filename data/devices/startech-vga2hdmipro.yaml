@@ -1,0 +1,39 @@
+"id": "startech-vga2hdmipro"
+"brand": "StarTech.com"
+"model": "VGA2HDMIPRO"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vga2hdmipro"
+"summary": "Professional VGA to HDMI/DVI-D converter with scaler, OSD and native-resolution detection; 3.5 mm plus Toslink audio, to 1920x1200/1080p."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter/scaler; AC adapter included"
+  "passthrough": "HDMI or DVI-D output with scaled resolution selected via OSD; separate 3.5 mm and Toslink audio outputs"
+  "capture_summary": "No capture; VGA to HDMI/DVI-D scaling conversion, 1080p HD or 1920x1200 PC"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; scaler-based conversion with audio embedding"
+  "os_support": "Standalone operation; automatic display native-resolution detection"
+  "audio": "3.5 mm analog plus Toslink inputs combined into HDMI or passed to separate audio outputs"
+  "dimensions": "10.5 x 7.6 x 3.0 cm; 612 g; steel"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists the converter as HDCP 1.1 and DVI 1.0 compliant."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/vga2hdmipro_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vga2hdmipro"
+    "title": "StarTech.com VGA2HDMIPRO VGA to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vga2hdmipro_datasheet.pdf"
+    "title": "StarTech.com VGA2HDMIPRO datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Directly replaced by the VGA2HDPRO2 per the successor datasheet; both records are kept."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

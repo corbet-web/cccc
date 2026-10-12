@@ -1,0 +1,59 @@
+"id": "matrox-x-mio5-12g"
+"brand": "Matrox Video"
+"model": "X.mio5 12G (12G SDI I/O with onboard processing)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/broadcast-developer/xmio5-12g/"
+"summary": "Reconfigurable 12G/6G/3G SDI I/O developer card with four 12G inputs and onboard HDR conversion and compositing."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Half-length full-height single-slot PCIe Gen3 card; x16 mechanical, x8 electrical"
+  "sdi_input": "Four 12G inputs and four 12G outputs with reconfigurable 3G I/O; 12 connectors on X2, 8 on /8"
+  "passthrough": "Reconfigurable outputs for simultaneous input and output of different video standards"
+  "capture_summary": "Multichannel 12G capture up to 3840x2160p60 with onboard HDR conversion and compositing"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "12G SDI 3840x2160p input at up to 60 per vendor spec table; reconfigurable I/O; capture path set by DSX SDK host application"
+      "source_url": "https://video.matrox.com/en/product/broadcast-developer/xmio5-12g/"
+      "evidence_type": "manufacturer"
+    - "width": 7680
+      "height": 4320
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Card-level 8K input and output support at up to 60 per vendor spec table; channel mapping set by application"
+      "source_url": "https://video.matrox.com/en/product/broadcast-developer/xmio5-12g/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Onboard multichannel HDR conversion, scaling and compositing plus proxy scaling and colour conversion; capture codecs through DSX SDK host software"
+  "os_support": "Windows and Linux development tooling; full SDK OS matrix not stated on the opened page"
+  "audio": "Up to 16 channels of embedded audio per SDI stream at 48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/product/broadcast-developer/xmio5-12g/"
+    "title": "X.mio5 12G product page with technical specifications (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20190909191744/https://matrox.com/video/en/press/releases/2018/xmio5-12g-dsx-le5-12g-multichannel-sdi-cards/"
+    "title": "X.mio5 12G and DSX LE5 12G launch press release (archived Matrox page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Unlike DSX LE5 12G this card adds onboard HDR conversion, scaling and compositing engines with 4K/UHDp60 processing."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

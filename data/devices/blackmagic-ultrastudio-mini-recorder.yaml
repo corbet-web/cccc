@@ -1,0 +1,63 @@
+"id": "blackmagic-ultrastudio-mini-recorder"
+"brand": "Blackmagic Design"
+"model": "UltraStudio Mini Recorder"
+"category": "thunderbolt_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/ultrastudiomini"
+"summary": "Discontinued pocket sized Thunderbolt capture device with SDI and HDMI inputs for SD and HD up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Thunderbolt; powered by Thunderbolt cable"
+  "hdmi_input": "1 x HDMI type A connector; SD and HD switchable"
+  "capture_summary": "1080p30 via Desktop Video codecs over HDMI and SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Progressive 1080p30 listed; archived page notes SDI and HDMI switchable between SD and HD with shared standards."
+      "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD, DNxHR and other Desktop Video codecs"
+  "os_support": "Mac OS X 10.11 through macOS 10.13, 64-bit Windows 7, 8.1 and 10, and Linux per archived spec page"
+  "audio": "8 channels embedded SDI and HDMI audio in SD and HD"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "title": "Archived UltraStudio technical specifications (Mini Recorder section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued original pocket model; distinct from the current UltraStudio Mini Recorder 12G already in the catalogue."
+  - "Category is other because the host link is Thunderbolt, not USB video class or PCIe."
+  - "1080p60 is not listed for this model; the HD list tops out at 1080p30."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,34 @@
+"id": "startech-st121whdlr"
+"brand": "StarTech.com"
+"model": "ST121WHDLR"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121whdlr"
+"summary": "Long-range 5 GHz wireless HDMI kit to 200 m at 1080p60 with low latency and 2-channel audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 5 GHz wireless TX plus RX pair"
+  "hdmi_input": "HDMI input to 1080p60 (1080i/720p/480p and PC timings listed)"
+  "passthrough": "Point-to-point long-range wireless extension"
+  "capture_summary": "No capture; 1080p wireless extension appliance to 200 m"
+  "capture_modes": []
+  "onboard_encoding": "Wireless transmission with low latency stated; codec not stated"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "2-channel HDMI audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121whdlr"
+    "title": "StarTech.com ST121WHDLR long-range wireless HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121whdlr_datasheet.pdf"
+    "title": "StarTech.com ST121WHDLR datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Long-range member of the wireless family; 5 GHz operation stated."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

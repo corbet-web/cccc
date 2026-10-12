@@ -1,0 +1,61 @@
+"id": "blackmagic-decklink-quad-2"
+"brand": "Blackmagic Design"
+"model": "DeckLink Quad 2"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "PCIe capture and playback card with 8 configurable 3G-SDI channels for SD and HD up to 1080p60 per channel."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express 8 lane generation 2"
+  "capture_summary": "1080p60 per channel over 8 configurable 3G-SDI connections via Desktop Video codecs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Each of the 8 bidirectional connections switches between capture and playback as an independent channel."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "1080p30 listed; 12-bit RGB 4:4:4 above 1080p30 is playback only."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "hdr_capture": "Vendor lists HDR static metadata packing with HLG and PQ transfer characteristics; no per-mode HDR capture statement."
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "16 channels embedded in SD and HD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (Quad 2 section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "12-bit RGB 4:4:4 is stated as playback only, so no 12-bit capture mode is recorded."
+  - "HDR fields stay null because the HDR statement is device-level and not tied to a capture mode."
+"research_status": "documented"
+"research_group": "professional_capture"

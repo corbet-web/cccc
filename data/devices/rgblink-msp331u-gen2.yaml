@@ -2,24 +2,17 @@
 "brand": "RGBlink"
 "model": "MSP331U Gen2 601-0331-04-1"
 "category": "usb_capture"
-"origin": "China,Xiamen"
-"manufacturer_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
-"summary": "4K60MJPEG;raw 4K30YUY2/NV12/I420;P0101080p60;1440p144/1080p240MJPEG"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+"summary": "Single-HDMI 4K USB 3.2 capture box: 4K60 MJPEG, raw 4K30, 1080p240 MJPEG and 1080p60 P010."
 "specs":
-  "onboard_encoding": "No H.264/H.265 host output documented"
-  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "USB3.2 Type-C5Gbit/s"
-  "hdmi_input": "HDMI2.0 up to4096×2160p60"
-  "passthrough": "4K60 4:4:4 8bit;1440p144;1080p240"
-  "capture_summary": "4K60MJPEG;raw 4K30YUY2/NV12/I420;P0101080p60;1440p144/1080p240MJPEG"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Type-C capture; 9 V/1.5 A external power; 15 W max"
+  "hdmi_input": "HDMI 2.0, one input plus one loop output; inputs to 4096x2160p60 and 1440p144 per the family table"
+  "passthrough": "HDMI loop to 2160p60, 1080p, 1080psf, 1080i, 720p, 576p and 480p per the family table"
+  "capture_summary": "4K60 MJPEG (Gen2); raw 4K30 YUY2/NV12/I420; 1080p240 MJPEG; 1440p144 MJPEG; 1080p120 NV12/I420; 1080p60 P010 and RGB24"
   "capture_modes":
-    - "width": 3840
-      "height": 2160
-      "fps": 60
-      "format": "MJPEG"
-      "codec": "MJPEG"
-      "source_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
-      "evidence_type": "manufacturer"
     - "width": 3840
       "height": 2160
       "fps": 30
@@ -27,15 +20,325 @@
       "codec": null
       "source_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
       "evidence_type": "manufacturer"
-  "hdr_capture": "P010 only1080p60 in matrix"
-  "hdr_passthrough": "HDR advertised"
-  "uvc_uac": "UVC1.5/UAC1.0"
-  "os_support": "Windows/macOS/Linux"
-  "audio": "Linein+HDMI mix;24bit48kHz;analogout"
-  "dimensions": "131×81×24mm"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists RGB24 1920x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists RGB24 1280x720 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists YUY2 3840x2160 at 30/25. Raw capture tops at 4K30."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists YUY2 2560x1440 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists YUY2 2560x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists YUY2 1920x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists YUY2 1280x720 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists NV12 3840x2160 at 30/25."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists NV12 2560x1440 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists NV12 2560x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists NV12 1920x1080 at 120/60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists NV12 1920x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists NV12 1280x720 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists I420 3840x2160 at 30."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists I420 2560x1440 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1080
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists I420 2560x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists I420 1920x1080 at 120/60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists I420 1920x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists I420 1280x720 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists P010 1920x1080 at 60. No HDR capture statement accompanies it."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists P010 1280x720 at 60. No HDR capture statement accompanies it."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists MJPEG 3840x2160 at 60 (60 for Gen2, S and H models)."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists MJPEG 2560x1440 at 144/60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists MJPEG 2560x1440 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists MJPEG 2560x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists MJPEG 1920x1080 at 240/60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists MJPEG 1920x1080 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Family USB 3.2 matrix lists MJPEG 1280x720 at 60."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 host output not established"
+  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
+  "hdr_capture": "P010 1080p60 listed without an HDR capture statement; HDR capture unknown"
+  "hdr_passthrough": "HDR advertised in the earlier record; the current family page makes no HDR statement"
+  "uvc_uac": "UVC 1.5 / UAC 1.0 per the earlier record; the current family page does not restate a UVC version"
+  "os_support": "Windows, macOS and Linux per the earlier record; OS support not restated on the current family page"
+  "audio": "Line in plus HDMI mix; 24-bit 48 kHz; analog out"
+  "dimensions": "140.5 x 99.5 x 29.4 mm; 280 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "DatasheetHDCP2.3support appliesHDMIinput/loop;encrypted captureunspecified."
+  - "statement": "Datasheet HDCP 2.3 support applies to the HDMI input and loop; encrypted capture is unspecified."
     "scope": "passthrough"
     "source_url": "https://www.rgblink.com/uppic/file/202407110942581917.pdf"
     "evidence_type": "manufacturer"
@@ -64,7 +367,14 @@
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.rgblink.com/capture-nodes/msp-331u-gen2.html"
+    "title": "MSP 331 Family 4K capture cards (Gen1, Gen2, S, H, HE) product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
 "notes":
-  - "Headline4Kuncompressed does notmeanraw 4K60;matrixlimitsraw 4K30. Intro2K240contradicts1440p144table."
-"research_status": "partial"
+  - "Headline 4K uncompressed does not mean raw 4K60; the matrix limits raw capture to 4K30."
+  - "Re-verified 2026-10-11 against the current MSP 331 Family page (Specification V1.3, order code 601-0331-04-1): the earlier combined NV12/YUY2/I420 4K30 mode is preserved above and now split into per-format modes from the same matrix; the earlier MJPEG 4K60 mode was removed as an exact duplicate of the matrix MJPEG 4K60 mode."
+  - "The current family page states no HDCP version, no UVC version and no OS list; those earlier claims are preserved with their original source."
+  - "Sibling models MSP 331U Gen1, MSP 331S, MSP 331H and MSP 331HE are separate records; their specs were not copied here."
+"research_status": "documented"
 "research_group": "professional_capture"

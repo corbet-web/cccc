@@ -1,0 +1,40 @@
+"id": "linkpi-hdmi-4kp60-capture"
+"brand": "LinkPi"
+"model": "HDMI 4Kp60 USB capture card"
+"category": "usb_capture"
+"manufacturer_url": "https://linkpi.cn/archives/2119"
+"origin": "China"
+"summary": "HDMI 2.0 to USB 3.0 capture card marketed as 4Kp60; the detailed timing list tops out at 1080P60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 device output"
+  "hdmi_input": "HDMI 2.0 input; marketed in the title as 4Kp60"
+  "capture_summary": "Timing table lists up to 1080P60 (plus 1080i); 4K timing rows not detailed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Listed capture timing; output pixel format not stated"
+      "source_url": "https://linkpi.cn/archives/2119"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No encode performance block stated despite 265 in the title; host-side capture"
+  "power": "DC 5-12 V, typical 0.5 W, max 1 W (12 V 1 A recommended)"
+"notes":
+  - "The title markets 4Kp60 capture but the detailed timing list tops out at 1080P60, so only 1080P60 is recorded."
+  - "No loop output, audio spec, OS support, dimensions, or HDCP statement were found in the opened vendor page."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2119"
+    "title": "LinkPi HDMI 4Kp60 USB capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

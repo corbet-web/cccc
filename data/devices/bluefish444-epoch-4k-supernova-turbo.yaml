@@ -1,0 +1,178 @@
+"id": "bluefish444-epoch-4k-supernova-turbo"
+"brand": "Bluefish444"
+"model": "Epoch | 4K Supernova Turbo"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/products/developer-cards/range/7-epoch-supernova-range/22-epoch-4k-supernova.html"
+"origin": "Australia"
+"summary": "Discontinued 4K Supernova variant; manual Turbo column marks 4K/UHD YUV to 60p and 4K RGB rows Yes."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express"
+  "sdi_input": "SDI video I/O in the Supernova family; per-connector counts not stated on the opened manual page"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "HD/2K 1080p to 60p; HSDL 2048x1556PsF; 4K DCI and UHD YUV to 60p; 4K RGB to 30p"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; 4K DCI 23.976/24/25/29.97/30 YUV per manual mode table"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; UHD 23.976/24/25/29.97/30 YUV per manual mode table"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; 4K DCI 48/50/59.94/60 YUV per manual Turbo column"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; UHD 48/50/59.94/60 YUV per manual Turbo column"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; 4K DCI RGB 23.976/24/25/29.97/30 per manual Turbo column"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; UHD RGB 23.976/24/25/29.97/30 per manual Turbo column"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; 2K 23.976 to 60 per manual mode table"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1556
+      "fps": 15
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; HSDL 2048x1556PsF at 14.98/15 Hz per manual mode table"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; HD 1080p/PsF 23.976 to 60 per manual mode table"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Turbo variant; 720p 23.976 to 60 per manual mode table"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 486
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced NTSC 720x486i input"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced PAL 720x576i input"
+      "source_url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; host-side pixel format not stated on the opened manual page"
+"notes":
+  - "The manual mode table marks the Turbo column Yes for every row: SD/HD/2K, HSDL 2048x1556PsF, 4K/UHD YUV to 60p and 4K RGB to 30p; the base Supernova and S+ columns are No for 4K/UHD 48-60p YUV and 4K RGB."
+  - "Base-card specs are covered by the separate Epoch 4K Supernova record and were not copied here."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html"
+    "title": "Supernova end user manual (products covered include 4K Supernova Turbo)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/1130674/Bluefish444-Epoch-4k-Supernova.html?page=7#manual"
+    "title": "Supernova manual mode table (per-model SD/HD/2K/4K rows)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

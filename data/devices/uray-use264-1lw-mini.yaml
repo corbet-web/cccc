@@ -1,0 +1,40 @@
+"id": "uray-use264-1lw-mini"
+"brand": "URayTech/URayCoder"
+"model": "USE264-1LW-Mini"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-162.html"
+"summary": "Discontinued mini wireless single-SDI H.264 to IP encoder with loop-out, 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Ethernet or Wi-Fi"
+  "sdi_input": "1 x SDI"
+  "passthrough": "Single-channel SDI local output for reuse; looped signal matches input without loss"
+  "capture_summary": "1080p60 H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "http://web.archive.org/web/20240526125147/https://www.szuray.com/h-pd-162.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264"
+  "encoded_host_output": "H.264 IP streams over Ethernet or Wi-Fi"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20240526125147/https://www.szuray.com/h-pd-162.html"
+    "title": "URayTech USE264-1LW-Mini product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

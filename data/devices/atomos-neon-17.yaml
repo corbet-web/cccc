@@ -1,0 +1,54 @@
+"id": "atomos-neon-17"
+"brand": "Atomos"
+"model": "Neon 17"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "17-inch precision HDR monitor-recorder; records 4Kp60 ProRes/DNxHR over HDMI or SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone monitor-recorder with Master Control Unit; Master Caddy II/SSDmini media"
+  "hdmi_input": "1 x HDMI 2.0 input, 4Kp60"
+  "sdi_input": "12G-SDI via included AtomX module"
+  "capture_summary": "4K DCI/UHD up to 60p; 1080p up to 120p; 720p up to 60p"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor spec-sheet record table lists 4K DCI/UHD up to 60p with no per-input split."
+      "source_url": "https://web.archive.org/web/20210702132215/https://downloads.atomos.com/neon/Neon-Series-Specifications-Nov2020.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor spec-sheet record table lists 1080p up to 120p with no per-input split."
+      "source_url": "https://web.archive.org/web/20210702132215/https://downloads.atomos.com/neon/Neon-Series-Specifications-Nov2020.pdf"
+      "evidence_type": "manual"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor spec-sheet record table lists 720p up to 60p with no per-input split."
+      "source_url": "https://web.archive.org/web/20210702132215/https://downloads.atomos.com/neon/Neon-Series-Specifications-Nov2020.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Apple ProRes LT/422/HQ, ProRes RAW, Avid DNxHR/HD or CDNG"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20210702132215/https://downloads.atomos.com/neon/Neon-Series-Specifications-Nov2020.pdf"
+    "title": "Atomos Neon series specifications (vendor PDF, Nov 2020)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The spec sheet covers Neon 17 and Neon 24 with identical recording sections; panel size and brightness differ."
+  - "2K DCI recording is scoped to SDI only, so no 2K HDMI mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

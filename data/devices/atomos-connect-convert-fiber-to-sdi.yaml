@@ -1,0 +1,24 @@
+"id": "atomos-connect-convert-fiber-to-sdi"
+"brand": "Atomos"
+"model": "Connect Convert Fiber Fiber to SDI"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/converters"
+"summary": "Fiber-to-SDI converter for video runs beyond SDI cable or repeater limits."
+"specs":
+  "input_interfaces": []
+  "host_interface": "Standalone converter; locking DC power with AC adapter or USB power; removable mounting ears"
+  "conversion": "Fiber input to SDI output for runs beyond SDI cable length limits"
+  "power": "Locking DC power; AC adapter or USB power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20181230074548/https://www.atomos.com/converters"
+    "title": "Atomos Connect Converters overview listing all 15 models (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The video input is fiber, which has no value in the input_interfaces list, so the list is empty; supported rates are not established."
+"research_status": "documented"
+"research_group": "professional_capture"

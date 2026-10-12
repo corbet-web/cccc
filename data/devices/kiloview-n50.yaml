@@ -1,0 +1,72 @@
+"id": "kiloview-n50"
+"brand": "Kiloview"
+"model": "N50"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/ndi/n50/"
+"summary": "12G-SDI bi-directional converter: 4K SDI to NDI HB/HX or SRT/RTMP with loop out, decode back to SDI, USB/TF/NAS recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Dual Gigabit Ethernet, one with PoE; standalone appliance with web UI"
+  "sdi_input": "1x 12G-SDI input up to 3840x2160p60 (4096x2160p50 for DCI); 1x SDI output for decoding or loop out"
+  "passthrough": "SDI loop out for monitoring during encoding"
+  "capture_summary": "4K 12G-SDI to NDI High Bandwidth, NDI HX2/HX3, SRT or RTMP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": null
+      "hdr": true
+      "input": "sdi"
+      "conditions": "NDI High Bandwidth encode path; page states 4K 12G-SDI converts to NDI HB with 4K HDR 4:2:2 10-bit image quality"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n50/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "NDI HX2/HX3, SRT or RTMP encode path; page states 4K 12G-SDI converts to those streams with AVC/HEVC codecs"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n50/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i50/i60 input; native 1080i output (NDI HB or H.265 only, never H.264) or deinterlaced progressive output; page blocks conflict on deinterlace output (1080p50/p60 vs 1080p30/p25)"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n50/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ (NDI), H.265/HEVC, H.264/AVC"
+  "encoded_host_output": "NDI HB, NDI HX2/HX3, SRT, RTSP, RTMP, HLS, UDP, RTP, WHIP; no raw USB capture output established"
+  "streaming_protocols": "NDI HB, NDI HX2/HX3, SRT, RTSP, RTMP, HLS, UDP, RTP, WHIP"
+  "standalone_recording": "USB drives or TF card locally, NAS over network; MOV/MP4"
+  "decode_output": "Decodes NDI HB, NDI HX2/HX3, SRT or RTMP to 12G-SDI; output timings up to 4096x2160p60"
+  "audio": "3.5 mm line in and line out; SDI de-embedding; up to 8-channel encode, 16-channel decode with mapping"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "dimensions": "135 x 105 x 35 mm; 520 g"
+  "power": "DC 12V or PoE; 16 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/ndi/n50/"
+    "title": "Kiloview N50 12G-SDI All-in-One Encoder/Decoder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec tab: 3840x2160p60 SDI input, SpeedHQ/H.265/H.264, HDR support row, recording via USB/TF/NAS."
+"notes":
+  - "DCI 4096x2160 input is listed up to 50 fps without 60/59.94; no DCI encode mode is recorded."
+  - "The page repeats interlaced handling in two blocks with different deinterlace outputs; both agree native 1080i output needs NDI HB or H.265, never H.264."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

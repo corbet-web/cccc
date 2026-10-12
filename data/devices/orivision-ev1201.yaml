@@ -1,0 +1,46 @@
+"id": "orivision-ev1201"
+"brand": "Orivision"
+"model": "ZY-EV1201"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/ev901-h265-1080p-60-vga-video-encode-with-loop-out"
+"origin": "China, Nantong"
+"summary": "Single-channel VGA encoder sibling of the EV901; encodes 1080p30 with 2 simultaneous streams over 100M Ethernet."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone appliance; 100M Ethernet with web panel"
+  "vga_input": "1x VGA input; maximum output resolution 1920x1080 at 30 Hz"
+  "passthrough": "1x VGA loop-out per the shared output-interface row"
+  "capture_summary": "H.265/H.264/MJPEG to 1080p30 over IP; stream 1 to 1080p30, stream 2 to 720p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "VGA input; stream 1 encodes to 1080p30; frame rate up to 30 Hz"
+      "source_url": "https://www.orivisiontech.com/products/ev901-h265-1080p-60-vga-video-encode-with-loop-out"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/MJPEG per the shared encoding row; 16 kbps to 12 Mbps; CBR/VBR"
+  "encoded_host_output": "Up to 2 simultaneous streams"
+  "streaming_protocols": "HTTP, RTSP, RTMP/RTMPS, SRT, HLS, FLV; multicast UDP/RTP"
+  "audio": "External audio input plus audio output; AAC-LC/EAAC/MP2/AC3 variants at 64 to 384 kbps per the shared audio rows"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "163 x 111 x 32 mm; 0.35 kg; 5 W on DC 12 V / 1 A per the shared general rows"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ev901-h265-1080p-60-vga-video-encode-with-loop-out"
+    "title": "H265 1080P60 VGA Video Encoder page, EV1201 column (ZY-EV1201)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "EV1201 column states 1080p30 max output, 2 streams, 100M Ethernet; other rows are shared with EV901."
+"notes":
+  - "The EV1201 has no dedicated product page; shared spec-table rows are attributed to it alongside its EV1201-specific column values."
+  - "No HDCP or HDR statement was found for this model; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

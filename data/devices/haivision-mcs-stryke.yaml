@@ -1,0 +1,34 @@
+"id": "haivision-mcs-stryke"
+"brand": "Haivision"
+"model": "MCS Stryke Tactical Video Processor"
+"category": "ip_decoder"
+"manufacturer_url": "https://haivisionmcs.com/"
+"origin": "Canada"
+"summary": "Backpack-portable fanless tactical video processor: 4x 4K30 HDMI inputs, H.264 IP decoding up to 8x 1080p30 (16x with fan), 4x 4K60 HDMI outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Portable fanless chassis (optional fan attachment), Windows 10 IoT; managed by Command 360 or CineNet software"
+  "hdmi_input": "Up to 4x 4K (3840x2160) at 30 Hz over HDMI"
+  "capture_modes": []
+  "decode_summary": "H.264 IP decoding up to 8x 1080p30, or 16x with the fan attachment"
+  "stream_input": "H.264 IP streams over the LAN for shared operating-picture display"
+  "video_output": "Up to 4x 4K (3840x2160) at 60 Hz over HDMI; DisplayLink over USB-C for the control point"
+  "os_support": "Windows 10 IoT Enterprise; Command 360 browser-based management; no host capture driver"
+  "dimensions": "10.4 x 8.1 x 3.9 inches; 12 lbs 5 oz; 85 to 120 W; AC, 24 VDC and BA-5590/BA-2590 battery"
+"notes":
+  - "Decoder/processor with no established capture-to-file or encode-count path, so capture_modes is empty; per-stream H.264 encode counts are not stated."
+  - "Haivision MCS (formerly CineMassive) video wall division; origin recorded as Canada per task instruction."
+  - "Designed to MIL-STD-461E EMI with MIL-STD-810G high/low temperature, shock and vibration objectives pending certification."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://haivisionmcs.com/pdf/HaivisionMCS-Stryke-Video-Processor.pdf"
+    "title": "Stryke Tactical Video Processor datasheet HMCS-DS-StrykeDoD-2200606"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

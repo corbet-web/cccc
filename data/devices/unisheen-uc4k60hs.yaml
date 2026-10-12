@@ -1,0 +1,52 @@
+"id": "unisheen-uc4k60hs"
+"brand": "Unisheen"
+"model": "UC4K60HS"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc4k60hs--professional-12g-sdi--4k60-hdmi-pcie-capture-card"
+"summary": "Dual-input 12G-SDI plus 4K60 HDMI 2.0 PCIe x4 capture card with YUY2 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCIe 2.0 x4; compatible with x8 and x16 slots"
+  "hdmi_input": "HDMI 2.0 up to 20 Gb/s; shared 2160p60/30/24, 1080p50/60, 1080i, 720p and SD input list"
+  "sdi_input": "12G-SDI; same shared input list"
+  "capture_summary": "2160p60 per input; YUY2 4:2:2 output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc4k60hs--professional-12g-sdi--4k60-hdmi-pcie-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc4k60hs--professional-12g-sdi--4k60-hdmi-pcie-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "SDI and HDMI embedded"
+  "dimensions": "122x65 mm; full and half-height brackets"
+"notes":
+  - "Vendor gives one shared input-timing list topping out at 2160p60 for both inputs; each mode records that timing for one input."
+"sources":
+  - "url": "https://www.unisheen.cn/uc4k60hs--professional-12g-sdi--4k60-hdmi-pcie-capture-card"
+    "title": "UC4K60HS official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

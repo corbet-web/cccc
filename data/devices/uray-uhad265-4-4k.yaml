@@ -1,0 +1,27 @@
+"id": "uray-uhad265-4-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHAD265-4-4K"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-207.html"
+"summary": "1U rack 4-channel 4K IP decoder to HDMI plus CVBS outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI and CVBS outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes IP streams to 4 HDMI plus 4 CVBS outputs, up to 4K60 stated"
+  "capture_modes": []
+  "decode_outputs": "4 x HDMI plus 4 x CVBS; up to 30 stream URLs per port"
+  "onboard_decoding": "H.265, H.264; up to 3840x2160 at 60fps decode stated"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-207.html"
+    "title": "URayTech UHAD265-4-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

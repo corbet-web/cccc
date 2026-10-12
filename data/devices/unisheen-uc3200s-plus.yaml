@@ -1,0 +1,57 @@
+"id": "unisheen-uc3200s-plus"
+"brand": "Unisheen"
+"model": "UC3200S-Plus"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3200s-plus-single-channel-3g-sdi-capture-box--usb-30-1080p60-supports-level-b--level-a-for-broadcast-compatibility"
+"summary": "Single-channel 3G-SDI USB 3.0 capture box; 1080p60 UVC capture with Level-A and Level-B support."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0, 360 MB/s bandwidth; USB 2.0 compatible"
+  "sdi_input": "1x SD/HD/3G-SDI Level-A and Level-B per SMPTE 259/274/296/372/424/425/292; 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "1080p60 and 720p50/60 capture; YUY2/NV12/I420 output color space; UVC host capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc3200s-plus-single-channel-3g-sdi-capture-box--usb-30-1080p60-supports-level-b--level-a-for-broadcast-compatibility"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.unisheen.cn/uc3200s-plus-single-channel-3g-sdi-capture-box--usb-30-1080p60-supports-level-b--level-a-for-broadcast-compatibility"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7 through 11, Android 5.0 and above, Linux and Mac OS"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "SDI embedded"
+  "dimensions": "70x100x24 mm"
+"notes":
+  - "Vendor lists input timings plus YUY2/NV12/I420 output color space; modes use YUY2 with the listed progressive timings."
+  - "1080i input is listed but does not establish a progressive capture mode, so no interlaced-derived mode is recorded."
+  - "The vendor lists this box under two near-identical URLs; both are kept as sources and describe the same hardware."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3200s-plus-single-channel-3g-sdi-capture-box--usb-30-1080p60-supports-level-b--level-a-for-broadcast-compatibility"
+    "title": "UC3200S-Plus official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.unisheen.cn/uc3200s-plus-single-level-b-3g-sdi-video-capture-box"
+    "title": "UC3200S-Plus duplicate vendor listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

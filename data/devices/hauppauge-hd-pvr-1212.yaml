@@ -1,0 +1,70 @@
+"id": "hauppauge-hd-pvr-1212"
+"brand": "Hauppauge"
+"model": "HD PVR 1212"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20160105230017/http://www.hauppauge.com/site/products/data_hdpvr.html"
+"summary": "Discontinued USB H.264 recorder with component, composite and S-Video input and no HDMI; 1080i maximum."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 high speed"
+  "analog_input": "Component video (YCrCb or YPrPb) up to 1080i; composite and S-Video on the front panel"
+  "passthrough": "Component video plus stereo and optical audio loop through"
+  "capture_summary": "1080i H.264 maximum; the video input format determines the recorded format"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i60 input; input format determines the recorded format"
+      "source_url": "http://web.archive.org/web/20160105230017/http://www.hauppauge.com/site/products/data_hdpvr.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i50 input; input format determines the recorded format"
+      "source_url": "http://web.archive.org/web/20160105230017/http://www.hauppauge.com/site/products/data_hdpvr.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "720p60 input; input format determines the recorded format"
+      "source_url": "http://web.archive.org/web/20160105230017/http://www.hauppauge.com/site/products/data_hdpvr.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "720p50 input; input format determines the recorded format"
+      "source_url": "http://web.archive.org/web/20160105230017/http://www.hauppauge.com/site/products/data_hdpvr.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 AVCHD; 1 to 13.5 Mbits/sec CBR or VBR; TS, M2TS and MP4 recording formats"
+  "os_support": "Windows 7, Vista, XP SP2"
+  "audio": "Two-channel stereo or optical audio input with five-channel Dolby Digital"
+  "dimensions": "19.8 cm wide x 17.3 cm deep x 7 cm high; 1 lb 3 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20160105230017/http://www.hauppauge.com/site/products/data_hdpvr.html"
+    "title": "Archived Hauppauge HD PVR product page, models 01212 and 01219"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the HD PVR 2; product page recovered via web.archive.org since the live page is gone."
+  - "The HD PVR Gaming Edition is a bundle variant of the same hardware with a component cable and green record ring instead of the IR blaster cable and blue ring; specs do not differ, so it is covered here rather than as a separate record."
+  - "SD timings (480i, 480p, 576i, 576p) listed on the vendor page are not recorded here as separate modes."
+  - "This device has no HDMI port, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "root-benchmarks"

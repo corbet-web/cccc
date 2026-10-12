@@ -1,0 +1,86 @@
+"id": "ezcap-382"
+"brand": "ezcap"
+"model": "382 GameLink Neo Pro"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap382"
+"summary": "Mid-range 4K60 USB-C HDMI game capture box with 1080p60 P010 listing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen1 Type-C; UVC stated"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "HDMI out; up to 2160p60, 1440p60, 1080p120; HDR stated"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12/I420; 1440p60 NV12/I420; 1080p120 NV12/I420; 1080p60 P010"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap382"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap382"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap382"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap382"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap382"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows 10/11 x64; macOS 11/12"
+  "hdr_passthrough": "HDR stated for input and passthrough; HDR capture not stated"
+  "vrr": "VRR stated for passthrough"
+  "dimensions": "120 x 64 x 20 mm; 70 g"
+  "audio": "HDMI audio stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap382"
+    "title": "ezcap382 GameLink Neo Pro official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 1080p60 P010 listing does not state HDR capture, so hdr is null; 10-bit alone is not HDR evidence."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

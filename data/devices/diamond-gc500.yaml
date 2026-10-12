@@ -1,0 +1,55 @@
+"id": "diamond-gc500"
+"brand": "Diamond"
+"model": "GC500 GameCaster"
+"category": "usb_capture"
+"origin": "US brand"
+"summary": "USB 2.0 game capture box with component, composite and S-Video inputs and loopthrough; SD MPEG-2 capture."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": null
+  "passthrough": "Component loopthrough input and output for zero-delay TV display"
+  "capture_summary": "NTSC 720x480 at 30 fps; PAL 720x576 at 25 fps; MPEG-2 capture with H.264 software compression option"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "NTSC figure"
+      "source_url": "https://web.archive.org/web/20241107174151/https://www.diamondmm.com/product/diamond-usb-2-0-gc500-hd-component-pass-game-console-video-capture-device/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PAL figure"
+      "source_url": "https://web.archive.org/web/20241107174151/https://www.diamondmm.com/product/diamond-usb-2-0-gc500-hd-component-pass-game-console-video-capture-device/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-2 capture with AAC-LC; H.264 software compression option"
+  "os_support": "Windows 7, 8, 8.1 and 10"
+  "audio": "Analog audio input; still images to JPG or BMP"
+  "analog_input": "Component YPbPr, composite RCA or S-Video in; NTSC/PAL standards"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20241107174151/https://www.diamondmm.com/product/diamond-usb-2-0-gc500-hd-component-pass-game-console-video-capture-device/"
+    "title": "Archived Diamond GC500 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states USB 2.0 host, YPbPr/composite/S-Video inputs, loopthrough, MPEG-2 capture and NTSC/PAL figures."
+"notes":
+  - "The lite GC500 shares the GC1000 spec block on the vendor site; no HDMI is stated for either, so none is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

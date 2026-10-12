@@ -1,0 +1,45 @@
+"id": "ezcap-277"
+"brand": "ezcap"
+"model": "277 HDDigi Full HD Recorder"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap277"
+"summary": "Five-inch screen recorder and monitor with battery for HDMI or composite sources."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB file download only; no host streaming claimed"
+  "hdmi_input": "HDMI 1.4"
+  "analog_input": "Composite input via 3.5 mm jack"
+  "passthrough": "HDMI output stated"
+  "capture_summary": "Standalone 1080p60 H.264 MP4 up to 22 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap277"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4 up to 22 Mbps at 1080p60; 3.8 GB per file"
+  "encoded_host_output": "Live encoded USB output not established; file download stated"
+  "standalone_recording": "H.264 MP4 to SD card; FAT32 and exFAT; NTFS unsupported"
+  "audio": "HDMI plus microphone input stated"
+  "dimensions": "149 x 100 x 23 mm; 250 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap277"
+    "title": "ezcap277 HDDigi Full HD Recorder official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Interlaced timings are input and passthrough only; recording resolutions run to 1080p60."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

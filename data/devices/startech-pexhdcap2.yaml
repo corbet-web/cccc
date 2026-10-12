@@ -1,0 +1,57 @@
+"id": "startech-pexhdcap2"
+"brand": "StarTech.com"
+"model": "PEXHDCAP2"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/pexhdcap2"
+"summary": "Low/full-profile PCIe capture card for HDMI, DVI, VGA and component at 1080p30 with H.264 encoding and DirectShow support; Windows only."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCI Express with low-profile and full-profile brackets for compact or standard slots"
+  "hdmi_input": "HDMI input alongside DVI, VGA and component via included adapters and breakout cable"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p30 capture; H.264 encoding with DirectShow support"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Windows only; driver installation required; DirectShow software such as OBS supported"
+      "source_url": "https://media.startech.com/cms/pdfs/pexhdcap2_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (MPEG-4) via included software"
+  "os_support": "Windows 8 and up only; driver installation required"
+  "audio": "Stereo audio capture"
+  "dimensions": "12 x 12 x 2.0 cm; 58 g"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3367CMK-IF-170 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/pexhdcap2_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states the card will not record digitally encrypted content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/pexhdcap2_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/pexhdcap2"
+    "title": "StarTech.com PEXHDCAP2 high-definition PCIe capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/pexhdcap2_datasheet.pdf"
+    "title": "StarTech.com PEXHDCAP2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Successor layout of the PEXHDCAP with low-profile support; capture ceiling stays at 1080p30."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

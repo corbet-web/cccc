@@ -1,0 +1,91 @@
+"id": "deltacast-dvi-e-10"
+"brand": "Deltacast"
+"model": "DELTA-dvi-e 10"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "http://web.archive.org/web/20171031175647/http://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-dvi-e-10"
+"summary": "Discontinued single-input DVI capture card accepting DVI, HDMI 1.3 and analog component or RGB."
+"specs":
+  "host_interface": "PCIe Gen1 x4; standard height, half-length"
+  "dvi_input": "1 DVI-I dual-link input accepting single or dual-link DVI, HDMI 1.3 to 225MHz, analog YPrPb to 148.5MHz and analog RGB graphics to 108MHz"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Dual-link DVI to 2560x1600 at 60Hz or 1920x1080 at 120Hz; single-link to 1920x1080 at 60Hz; analog RGB and component to 1920x1080 at 60Hz"
+  "capture_modes":
+    - "width": 2560
+      "height": 1600
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Dual-link DVI stated up to 2560x1600 at 60Hz."
+      "source_url": "http://web.archive.org/web/20171031175647/http://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-dvi-e-10"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Dual-link DVI stated to 1920x1080 at 120Hz."
+      "source_url": "http://web.archive.org/web/20171031175647/http://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-dvi-e-10"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Single-link DVI or HDMI stated to 1600x1200 at 60Hz or 1920x1080 at 60Hz."
+      "source_url": "http://web.archive.org/web/20171031175647/http://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-dvi-e-10"
+      "evidence_type": "manufacturer"
+    - "width": 1600
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Analog RGB graphics stated up to 1600x1200 at 60Hz."
+      "source_url": "http://web.archive.org/web/20171031175647/http://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-dvi-e-10"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Analog RGB graphics and analog component SD/HD stated to 1920x1080 at 60Hz."
+      "source_url": "http://web.archive.org/web/20171031175647/http://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-dvi-e-10"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the archived page"
+  "input_interfaces":
+    - "dvi"
+    - "hdmi"
+    - "analog"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20171031175647/http://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-dvi-e-10"
+    "title": "DELTA-dvi-e 10 archived product page (October 2017)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.deltacast.tv/products/product-list"
+    "title": "Deltacast current product list (model absent on 2026-10-11)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived page shows an active product with no EOL banner; discontinued status rests on absence from the current vendor product list, checked 2026-10-11."
+  - "No HDCP behaviour is stated on the archived page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

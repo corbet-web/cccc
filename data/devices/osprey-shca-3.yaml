@@ -1,0 +1,30 @@
+"id": "osprey-shca-3"
+"brand": "Osprey Video"
+"model": "SHCA-3"
+"category": "converter"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/converters"
+"summary": "3G-SDI to HDMI converter with dual SDI loopout and audio de-embedding."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter"
+  "sdi_input": "1 3G-SDI input with 2 loopout outputs; 1 HDMI output with audio de-embedding"
+  "passthrough": "Dual SDI loopout of the input"
+  "capture_summary": "No capture; SDI-to-HDMI conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+  "audio": "Audio de-embedding"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/converters"
+    "title": "Video converters product page (SHCA-3, SKU 97-21213)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Converters record no capture modes; conversion direction is described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

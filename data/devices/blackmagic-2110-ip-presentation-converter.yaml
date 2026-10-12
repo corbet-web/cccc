@@ -1,0 +1,38 @@
+"id": "blackmagic-2110-ip-presentation-converter"
+"brand": "Blackmagic Design"
+"model": "2110 IP Presentation Converter"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "Podium converter taking laptop USB-C and HDMI plus microphones to 12G-SDI and SMPTE-2110 with projector HDMI out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "conversion": "USB-C and HDMI video inputs standards converted to 12G-SDI and SMPTE-2110 outputs up to 2160p60, with HDMI projector output switchable between input and 2110 return feed"
+  "max_format": "2160p60"
+  "audio": "XLR microphone inputs with phantom power and XLR audio output for PA; 16 channels embedded SDI and 8 channels embedded HDMI audio"
+  "host_interface": "Half-rack unit powered over 10G Ethernet including USB laptop charging; front panel display and controls"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "conversion"
+    "source_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (Presentation Converter section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-C video input has no matching catalogue interface label, so input_interfaces lists HDMI with USB-C covered in the conversion text."
+  - "The source also lists a SMPTE 2110 IP video input on 10G Ethernet alongside the HDMI and USB-C inputs."
+"research_status": "documented"
+"research_group": "professional_capture"

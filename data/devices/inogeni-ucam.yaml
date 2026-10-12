@@ -1,0 +1,37 @@
+"id": "inogeni-ucam"
+"brand": "INOGENI"
+"model": "U-CAM"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/ucam/"
+"summary": "USB camera and audio to HDMI converter with a parallel USB UVC output; no listed-interface video input."
+"specs":
+  "input_interfaces": []
+  "host_interface": "Standalone converter; 1x USB 2.0 Type-B UVC output up to 1080p30 MJPEG; externally powered at 12 V / 1.2 A"
+  "usb_input": "2x USB 3.0 camera/audio inputs; YUYV up to 1080p60 over USB 3.0 (1080p10 over USB 2.0), MJPEG up to 1080p30; video from input 1, audio from input 2"
+  "conversion": "USB camera and audio to 1x HDMI output at up to 4K30, 1080p60 or 720p60 with embedded audio"
+  "capture_summary": "No listed-interface capture; USB UVC output up to 1080p30 MJPEG described alongside the HDMI conversion"
+  "capture_modes": []
+  "onboard_encoding": "MJPEG on the USB output path; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "Embedded audio from the USB camera or external USB device passed to HDMI and USB outputs"
+  "uvc_uac": "UVC stated"
+  "dimensions": "7.0 x 8.3 x 2.3 cm; 140 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/ucam/"
+    "title": "INOGENI U-CAM product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/ucam/?tpl=techspecs"
+    "title": "INOGENI U-CAM technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The only video inputs are USB cameras, which the input list cannot express, so the list is left empty and the USB path is described here."
+  - "The USB UVC output (up to 1080p30 MJPEG) is documented but has no listed-interface input, so no capture mode is recorded for it."
+  - "The vendor page states no HDCP or decryption claim, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

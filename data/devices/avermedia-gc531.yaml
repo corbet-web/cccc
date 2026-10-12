@@ -1,0 +1,60 @@
+"id": "avermedia-gc531"
+"brand": "AVerMedia"
+"model": "Streamer ULTRA GC531"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC531"
+"summary": "Camera-tuned USB capture: 4K30, 1440p60, 1080p120 or 1080p60 HDR with 4K60 HDR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 Type-C, 5 Gbps; USB 2.0 not supported"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "2160p60 HDR / 1440p144 / 1080p240, with VRR and HDR"
+  "capture_summary": "2160p30 / 1440p60 / 1080p120 / 1080p60 HDR"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC531"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC531"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC531"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": true
+      "source_url": "https://www.avermedia.com/product-detail/GC531"
+      "evidence_type": "manufacturer"
+  "video_format": "RGB24 / YUY2 / NV12 / P010; per-format frame-rate limits not established"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "os_support": "Windows 10/11 x64; macOS"
+  "dimensions": "113 x 70 x 28 mm; 192 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC531"
+    "title": "Streamer ULTRA GC531 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Marketed for DSLR and mirrorless camera capture rather than gameplay."
+"research_status": "documented"
+"research_group": "professional_capture"

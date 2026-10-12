@@ -1,0 +1,35 @@
+"id": "orivision-okh901"
+"brand": "Orivision"
+"model": "OKH901"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/4k60-hdmi-kvm-optical-fiber-extender"
+"origin": "China, Nantong"
+"summary": "4K60 HDMI 2.1 KVM fiber extender to 20 km with bidirectional audio, USB2.0 and ESD protection."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX KVM kit over fiber; plug-and-play"
+  "hdmi_input": "HDMI 2.1 input to 4K at 60 Hz (YUV444)"
+  "conversion": "Extension over duplex LC fiber with single-mode SFP; Parameters Optical Fiber row states 20 km default with 40/60/80 km options; body intro text separately states up to 300 m over multimode dual-core SFP or 10 km over single-mode SFP; remote access of the HDMI source; bidirectional audio embedding and extraction; USB2.0 for keyboard, mouse, storage and printers; bidirectional RS232"
+  "audio": "Bidirectional audio transmission"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Parameters state HDMI 2.1 with HDCP 2.2/2.3 while body text states HDCP 2.2 and HDCP 1.4 compliance for the extension path."
+    "scope": "extension"
+    "status": "mixed"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/4k60-hdmi-kvm-optical-fiber-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/4k60-hdmi-kvm-optical-fiber-extender"
+    "title": "4K@60 HDMI KVM Optical Fiber Extender (OKH901)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Parameters Optical Fiber row states 20 km default with 40/60/80 km options; body intro states 300 m multimode or 10 km single-mode; page states 4K60 YUV444, HDCP 2.2/2.3, bidirectional audio, USB2.0."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "Distance conflict preserved: Parameters table defaults to 20 km single-mode with 40/60/80 km options, while body intro and Long Distance sections state 10 km single-mode / 300 m multimode."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

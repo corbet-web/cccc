@@ -1,0 +1,57 @@
+"id": "datavideo-nvs-35"
+"brand": "Datavideo"
+"model": "NVS-35"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/us/product/NVS-35"
+"summary": "Dual H.264 streaming encoder and recorder with HDMI and SDI inputs; up to 1080p60 with SRT and vertical streaming."
+"specs":
+  "host_interface": "Ethernet plus SD card recording; standalone appliance"
+  "hdmi_input": "1x HDMI with embedded audio"
+  "sdi_input": "1x SDI with embedded audio"
+  "passthrough": null
+  "capture_summary": "1080p60 H.264 dual stream and record; SRT and vertical video streaming supported"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Record-only up to 16 Mbps, stream-only up to 10 Mbps, rec-and-stream up to 36 Mbps dual stream at 1080p50/60"
+      "source_url": "https://datavideo.com/us/product/NVS-35"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Record-only up to 16 Mbps, stream-only up to 10 Mbps, rec-and-stream up to 36 Mbps dual stream at 1080p50/60"
+      "source_url": "https://datavideo.com/us/product/NVS-35"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC High Profile Level 4.1; simultaneous dual streaming to two platforms or CDNs"
+  "standalone_recording": "Direct recording to SD card; FAT32, exFAT and NTFS with continuous recording without file-size limits"
+  "os_support": "Standalone operation with web UI"
+  "audio": "HDMI/SDI embedded audio with XLR and RCA inputs; embedded, external or mixed output selectable"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://datavideo.com/us/product/NVS-35"
+    "title": "Datavideo NVS-35 H.264 Dual Streaming Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Streaming protocols include SRT, RTMP/RTMPS, RTSP, TS and HLS; pairs with dvCloud and NVD-series decoders."
+"research_status": "documented"
+"research_group": "professional_capture"

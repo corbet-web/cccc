@@ -6,22 +6,26 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-4k60-hdmi-video-capture-card-2k144-game-capture-zero-lag-passthrough-ultra-low-latency-video-capture-card-work-with-ps4-pro-ps5-xbox-one-for-obs-twitch-game-live-streaming-and-recording-ac-vs2583"
 "summary": "Manufacturer claims; hands-on verification pending."
 "specs":
-  "host_interface": "PCIe; x4/x8/x16 slots compatible; lane generation unspecified"
-  "hdmi_input": "HDMI2.0; manufacturer text ambiguously says two inputs"
-  "passthrough": "4K60; 1440p144; 1080p240 advertised"
-  "capture_summary": "4K60 advertised; format matrix missing"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe internal card; fits x4/x8/x16 slots stated; driver install with power off; up to 4 cards per machine"
+  "hdmi_input": "HDMI 2.0 input; page ambiguously says two inputs while also describing input/output interfaces"
+  "passthrough": "4K60 zero-lag pass-through stated; VRR stated; latency as low as 16 ms without DDR cache"
+  "capture_summary": "4K60 capture stated; capture format not stated; 2K144 and 1080p240 are interface transmission figures, not labelled capture"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 60
       "format": "unspecified"
       "codec": null
+      "bit_depth": null
+      "hdr": null
       "source_url": "https://www.acasis.com/products/acasis-4k60-hdmi-video-capture-card-2k144-game-capture-zero-lag-passthrough-ultra-low-latency-video-capture-card-work-with-ps4-pro-ps5-xbox-one-for-obs-twitch-game-live-streaming-and-recording-ac-vs2583"
       "evidence_type": "manufacturer"
   "vrr": "Yes"
   "onboard_encoding": "H.264/H.265 not documented"
-  "latency": "Claim as low as16ms; no DDR cache"
-  "os_support": "Driver required; Linux driver on support page"
+  "latency": "Claim as low as 16 ms; no DDR cache"
+  "os_support": "No host OS versions stated; OBS, Teams and streaming apps listed; driver required; Linux driver on support page"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -41,13 +45,14 @@
   - "url": "https://www.acasis.com/products/acasis-4k60-hdmi-video-capture-card-2k144-game-capture-zero-lag-passthrough-ultra-low-latency-video-capture-card-work-with-ps4-pro-ps5-xbox-one-for-obs-twitch-game-live-streaming-and-recording-ac-vs2583"
     "title": "ACASIS AC-VS2583"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://www.reddit.com/r/CaptureCards/comments/1tm59hg/beware_acasis_capture_cards/"
     "title": "2026 ACASIS PCIe user report"
     "kind": "forum"
     "checked_at": "2026-10-10"
-    "notes": "Exact model not named; reporter describes4K60/2K144 PCIe card. Linux driver compilation failed and Switch2 only worked at1080p60. Association withVS2583 unconfirmed."
+    "notes": "Exact model not named; reporter describes 4K60/2K144 PCIe card. Linux driver compilation failed and Switch 2 only worked at 1080p60. Association with VS2583 unconfirmed."
 "notes":
+  - "Product page re-opened 2026-10-11; 4K60 capture and 4K60 pass-through confirmed as separate claims."
   - "Forum warning retained without treating unidentified model as confirmed VS2583."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

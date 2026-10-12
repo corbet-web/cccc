@@ -1,0 +1,40 @@
+"id": "hdfury-nano-gx"
+"brand": "HDFury"
+"model": "HDF1 Nano GX"
+"category": "converter"
+"manufacturer_url": "https://hdfury.com/product/hdf1-nano-gx/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Discontinued compact HDMI to VGA converter with gamma boost and analog stereo output; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 HDMI female input; RGB 4:4:4 8-bit sources required; DVI-D sources via cable"
+  "passthrough": "No HDMI passthrough output; conversion only"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "D-SUB15 VGA RGB output up to 1920x1080 or 1920x1200 at 60 Hz, or 1280x1024 at 85 Hz; 10-bit 175 MHz triple DAC"
+  "scaling": "No scaling stated"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "EEPROM reprogrammable via graphics card for professionals"
+  "audio_extraction": "Analog stereo on mini jack; no component, SPDIF or HDMI passthrough stated"
+"notes":
+  - "Discontinued and not available anymore; the vendor points to the X3 or X4."
+  - "The page carries extra Gamma-X section claims up to 450 MHz bandwidth that conflict with the 165 MHz input section; both are preserved here as stated, not combined."
+  - "Closely related to the HDfury rev.1 and Gamma-X converter pages, which are recorded separately."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/hdf1-nano-gx/"
+    "title": "HDFury HDF1 Nano GX"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Compatible with non-HDCP or HDCP sources with embedded keys loaded; HDCP ready."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/hdf1-nano-gx/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

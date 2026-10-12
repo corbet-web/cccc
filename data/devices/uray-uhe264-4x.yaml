@@ -1,0 +1,39 @@
+"id": "uray-uhe264-4x"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-4X"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-198.html"
+"summary": "Discontinued 4-channel HDMI H.264 to IP encoder box, 1080p60 per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 x HDMI with embedded audio"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.264 over IP per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20220521215544/https://www.szuray.com/h-pd-198.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264; 2 streams per channel"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20220521215544/https://www.szuray.com/h-pd-198.html"
+    "title": "URayTech UHE264-4X product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

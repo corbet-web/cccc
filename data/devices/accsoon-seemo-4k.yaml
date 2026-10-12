@@ -1,0 +1,52 @@
+"id": "accsoon-seemo-4k"
+"brand": "Accsoon"
+"model": "SeeMo 4K"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/accsoon-seemo-4k/"
+"summary": "4K30 HDMI-to-iPhone/iPad adapter with SD card reader; app-side H.264 recording, streaming and monitoring."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C output to iPhone/iPad via Lightning or USB-C cable with USB-C power out (spec table 5V/3A; page body states 5V 2.4A for powering the phone); NP-F battery powered"
+  "hdmi_input": "HDMI input; UHD 4K up to 30fps, 1080p up to 60fps and 720p up to 60fps"
+  "capture_summary": "UHD 4K30 and 1080p60 H.264 recording in the Accsoon SEE app; output 2160p 30/25/24, 1080p 60/50/30/25/24 and 720p 60/50"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Recording by the Accsoon SEE app on the attached iPhone/iPad"
+      "source_url": "https://accsoon.com/accsoon-seemo-4k/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Recording by the Accsoon SEE app on the attached iPhone/iPad"
+      "source_url": "https://accsoon.com/accsoon-seemo-4k/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard file encoder stated; instant H.264 recording and RTMP/SRT streaming happens in the phone app"
+  "os_support": "iPhone and iPad over Lightning or USB-C; SEE app with LUT, monitoring tools and streaming"
+  "dimensions": "92 x 54 x 46.3 mm; 115.7 g"
+  "storage": "SD card reader stated for file backup"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/accsoon-seemo-4k/"
+    "title": "Accsoon SeeMo 4K product page with video input/output format tables and model comparison"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This is an interface accessory, not a standalone recorder: without a compatible iPhone/iPad and the SEE app it captures nothing."
+  - "The page lists further output rates (2160p 25/24, 1080p 50/30/25/24, 720p 60/50) recorded in the capture summary; only peak modes are recorded structurally."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

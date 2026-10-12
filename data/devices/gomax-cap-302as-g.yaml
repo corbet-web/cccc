@@ -1,0 +1,75 @@
+"id": "gomax-cap-302as-g"
+"brand": "GoMax"
+"model": "CAP-302AS-G"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/919"
+"origin": "Taiwan"
+"summary": "USB 3.1 Gen 1 3G-SDI capture device with scaler and analog audio input."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.1 Gen 1 host connection; micro USB-B power input"
+  "sdi_input": "3G/HD/SD-SDI input up to 1080p60"
+  "passthrough": "SDI loop-through stated"
+  "capture_summary": "1080p60 YUY2 / MJPEG; 720p and interlaced inputs in output table"
+  "onboard_encoding": "H.264 software compression stated alongside MJPEG/YUY2 output"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "SDI embedded audio and 3.5 mm analog stereo input"
+  "dimensions": "135 g; aluminum housing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "sdi"
+      "conditions": "USB 3.1 Gen 1 host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/919"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "USB 2.0/3.1 Gen 1 host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/919"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "720p60 listed in the SDI output table; per-format path unstated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/919"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/919"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/919"
+    "title": "GoMax CAP-302AS-G USB 3G-SDI capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output table follows SMPTE rates including 50/59.94/60 variants; 60 fps representatives are recorded here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

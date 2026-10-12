@@ -1,0 +1,34 @@
+"id": "teradek-colr"
+"brand": "Teradek"
+"model": "Colr 10-0070"
+"category": "converter"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/colr"
+"summary": "Discontinued wireless LUT box and HDMI/SDI cross-converter: applies CDL/33-point 3D LUTs in 10-bit with simultaneous HDMI and SDI outputs plus camera control bridging."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Wi-Fi, Ethernet and USB for LUT management and camera control"
+  "hdmi_input": "HDMI input (cross-converts with SDI)"
+  "sdi_input": "SDI input (cross-converts with HDMI)"
+  "passthrough": "Simultaneous HDMI and SDI outputs carrying the LUT-processed image; conversion-only path, no capture"
+  "capture_summary": "No capture; real-time LUT processing and HDMI/SDI cross-conversion"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented; CDL 1D and 33-point 3D LUT processing in 10-bit"
+  "audio": "Audio detail not stated in opened vendor sources"
+  "os_support": "Standalone operation with web UI; Pomfort LiveGrade Pro and CalMAN integration"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/colr"
+    "title": "Colr product page (LUT box, cross-converter, 10-bit, outputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The Colr Duo variant adds a second configurable SDI output with two independent 3D LUTs; it is covered here rather than a separate file."
+  - "Wireless camera control (ARRI, RED, Panasonic, Phantom) is a control path, not a video capture path."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

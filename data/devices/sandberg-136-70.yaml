@@ -3,9 +3,11 @@
 "model": "HDMI Capture Link to USB-C/A 136-70"
 "category": "usb_capture"
 "manufacturer_url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb-ca"
-"origin": "Denmark brand; Made inChina documented"
+"origin": "Denmark brand; Made in China documented"
 "summary": "MS2130-based 1080p60 capture stick with 4K30 input; no loopout."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB-C/A; USB 3.0 required for 1080p60"
   "hdmi_input": "4K30 maximum"
   "passthrough": "No HDMI loopout listed"
@@ -21,18 +23,19 @@
       "format": null
       "codec": null
       "hdr": null
+      "input": "hdmi"
       "source_url": "https://cdn.sandberg.world/products/pdf/en/136-70en.pdf"
       "evidence_type": "manufacturer"
 "notes": []
 "research_status": "documented"
 "sources":
   - "url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb-ca"
-    "title": "Sandberg HDMI Capture Link to USB-C/A136-70"
+    "title": "Sandberg HDMI Capture Link to USB-C/A 136-70"
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
     "notes": ""
   - "url": "https://cdn.sandberg.world/products/pdf/en/136-70en.pdf"
-    "title": "Sandberg136-70specificationPDF"
+    "title": "Sandberg 136-70 specification PDF"
     "kind": "manual"
     "checked_at": "2026-10-10"
     "notes": ""

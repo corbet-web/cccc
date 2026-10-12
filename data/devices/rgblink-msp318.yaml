@@ -1,0 +1,36 @@
+"id": "rgblink-msp318"
+"brand": "RGBlink"
+"model": "MSP 318 TX/RX Set 611-0014-00-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=109"
+"summary": "Discontinued HDMI 2.0 KVM fiber extender set to 4K60 RGB 4:4:4 with swappable SFP+ modules."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set; DC 12 V/1.5 A each end; TX 5.3 W, RX 5.1 W"
+  "hdmi_input": "One HDMI 2.0 input on TX to 2160p60 and 3840x2160p60/4096x2160p60 with HDCP 2.2"
+  "passthrough": "One HDMI 2.0 output on RX; external SFP+ 10G module ordered separately for 300 m to 60 km"
+  "capture_summary": "Fiber extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; fiber extension advertised at 4K60 18 Gbps RGB 4:4:4 8-bit with HDR"
+  "audio": "USB keyboard and mouse KVM with bidirectional IR and RS232 pass-through"
+  "dimensions": "115 x 93 x 24 mm; 0.27 kg per unit"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Key features state HDMI 2.0 and HDCP 2.2 support; capture behavior for protected inputs is not stated."
+    "scope": "passthrough"
+    "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202108250534125810.pdf"
+    "evidence_type": "manufacturer"
+    "status": "claimed_supported"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202108250534125810.pdf"
+    "title": "Archived RGBlink MSP 318 Specification V1.1 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the MSP 318-4/318N series; SFP options span multi-mode 300 m and single-mode 500 m, 2 km, 10 km, 20 km and 60 km."
+  - "HDR support describes extension passthrough, not HDR capture, so no HDR capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

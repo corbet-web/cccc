@@ -1,0 +1,29 @@
+"id": "feelworld-w1000h"
+"brand": "FEELWORLD"
+"model": "W1000H"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-w1000h-video-transmission-system-dual-hdmi-full-duplex-intercom-live-streaming"
+"summary": "Dual-HDMI 1080p60 wireless video transmission set with 1000ft range, intercom and OBS/VLC live streaming via adapter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Transmitter with 1 x HDMI input plus 1 x HDMI output loop for on-camera monitoring; receiver with 2 x HDMI outputs"
+  "extension": "Wireless HDMI transmission to 1080p60 (also 1080i60 and below); over 1000ft range with 0.08 s latency; 5.1-5.9 GHz; 8 Mbps data rate"
+  "capture_modes": []
+  "encoded_host_output": "Video feed out of the receiver is used for live streaming on OBS and VLC via the Type-C to Ethernet adapter accessory (optional), without a separate capture device; static IP and route IP supported; streaming protocol unstated"
+  "audio": "Wireless video and audio transmission; full-duplex intercom"
+  "latency": "0.08 s stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-w1000h-video-transmission-system-dual-hdmi-full-duplex-intercom-live-streaming"
+    "title": "FEELWORLD W1000H official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Streaming protocol, resolution and encoding are unstated, so no capture mode is recorded; the streaming path is described in specs."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

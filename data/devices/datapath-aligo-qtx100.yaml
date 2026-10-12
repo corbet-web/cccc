@@ -1,0 +1,60 @@
+"id": "datapath-aligo-qtx100"
+"brand": "Datapath"
+"model": "Aligo QTX100"
+"category": "ip_encoder"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-qtx100-quad-transmitter/"
+"summary": "Quad 4K AV-over-IP transmitter with four HDMI 2.0 inputs at 4K60 each plus SQX encoding to 1G networks."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone endpoint; 4x 10Gb SFP+ fibre streaming ports plus 1x 1Gb RJ45 control/management and 1x 1Gb RJ45 SQX media port"
+  "hdmi_input": "4x HDMI 2.0 inputs, each up to 4K60; 600 MHz maximum pixel clock"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K stream examples 3840x2160p and 4096x2160p at 60 Hz per input; HD stream examples 1920x1080p, 1920x1200p and 2048x1080p at 60 Hz"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": "DS10G/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Per HDMI 2.0 input; DS10G lossless over 10Gb plus H.264 SQX at source resolution; 4096x2160p at 60 Hz listed as the alternate 4K example."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-qtx100-quad-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": "DS10G/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "HD stream example per input; progressive scan only, interlaced not supported."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-qtx100-quad-transmitter/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "DS10G visually lossless low-latency encoding over 10Gb plus H.264 SQX streaming at source resolution per port"
+  "encoded_host_output": "Multicast-capable IP streams (IGMPv2); SQX streams over 1G or 10G; AES encryption and genlock in Direct Connect mode"
+  "os_support": "Standalone endpoint; managed over network"
+  "audio": "Stereo HDMI embedded audio per input, independently routable; up to four PCM channel pairs to 96 kHz"
+  "dimensions": "318mm x 176mm x 43mm; 1.8 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP v2.2 support on the video inputs."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-qtx100-quad-transmitter/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-qtx100-quad-transmitter/"
+    "title": "Aligo QTX100 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Quad transmitter/encoder endpoint of the Aligo 4K IP KVM system; each input can feed a full 4K stream or HD outputs via a VSN controller."
+  - "Listed stream timings are vendor-stated typical input/stream examples transported as IP, recorded here as encode modes."
+"research_status": "documented"
+"research_group": "professional_capture"

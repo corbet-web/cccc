@@ -1,0 +1,43 @@
+"id": "hdfury-matrix-44uhd"
+"brand": "HDFury"
+"model": "PCI-MATRIX 44UHD"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/pci-matrix-44uhd/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Internal 4x4 HDMI matrix card for HTPCs up to 4K30 with partial crosspoint switching; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 HDMI inputs; HDMI 1.4 core, 25 to 340 MHz TMDS"
+  "passthrough": "Up to 4K30 4:4:4 or 4K60 4:2:0"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "No scaling stated; partial 4x4 matrix with 32 viewing combinations and instant port switching"
+  "hdr_passthrough": "No HDR formats stated; Deep Color and xvYCC era features only"
+  "vrr": "Not established"
+  "edid_controls": "Remix, custom and fixed EDID modes with on-chip EDID RAM per input"
+  "audio_extraction": "Standard, DSD and HD bitstream audio including Dolby TrueHD and DTS-HD Master Audio passed over HDMI"
+"notes":
+  - "Powered by a PCI-X slot with a daughter board; controlled by a Windows command-line tool over internal USB."
+  - "Only input 2 reaches all four outputs, so this is a partial matrix rather than a full crosspoint."
+  - "An earlier 4:4 matrix product page in the web archive describes the same PCI-MX 44UHD hardware."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/pci-matrix-44uhd/"
+    "title": "HDFury PCI-MATRIX 44UHD"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20260413210332/https://hdfury.com/product/44-hdmidvi-d-to-hdmidvi-d/"
+    "title": "Archived 4:4 HDMI/DVI-D to HDMI/DVI-D PCI page (same hardware)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "On-chip HDCP repeater engines compliant with HDCP 1.4 stated; no HDCP 2.x conversion claimed."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/pci-matrix-44uhd/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

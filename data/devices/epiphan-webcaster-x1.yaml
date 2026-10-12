@@ -1,0 +1,29 @@
+"id": "epiphan-webcaster-x1"
+"brand": "Epiphan Video"
+"model": "Webcaster X1 (for YouTube / for Facebook Live)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://dl4ih61pxf6wa.cloudfront.net/wp-content/uploads/2017/01/23183109/Epiphan-Webcaster-X1_Brochure_BR134-2.pdf"
+"summary": "Discontinued compact HDMI streaming encoder sold as YouTube and Facebook Live variants."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Ethernet"
+  "hdmi_input": "HDMI camera or other HDMI video source input; HDMI output for monitoring"
+  "capture_summary": "Streams HDMI video and audio to YouTube or Facebook Live; output resolution and frame rate not established from opened sources"
+  "onboard_encoding": "Hardware streaming encoder; codec not established from opened sources"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Audio from the connected HDMI camera"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://dl4ih61pxf6wa.cloudfront.net/wp-content/uploads/2017/01/23183109/Epiphan-Webcaster-X1_Brochure_BR134-2.pdf"
+    "title": "Webcaster X1 brochure (vendor CDN)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Sold as two platform variants, Webcaster X1 for YouTube and Webcaster X1 for Facebook Live; whether they differ in hardware or only firmware is not established, so they share one record."
+  - "Vendor user-guide pages report 1280x720 default stream resolution and 30 fps default frame rate, but those pages could not be opened directly (HTTP 403/429), so no mode is recorded pending verification."
+"research_status": "partial"
+"research_group": "professional_capture"

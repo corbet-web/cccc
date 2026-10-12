@@ -1,0 +1,35 @@
+"id": "startech-st121hdwp"
+"brand": "StarTech.com"
+"model": "ST121HDWP"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdwp"
+"summary": "Wall-plate 1080p/1920x1200 HDMI-over-CAT5e/6 kit to 50 m with PoC single-side power and in-wall terminal power option."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wall-plate TX plus RX pair; CAT5e/6 RJ45 link; PoC with in-wall terminal or external adapter power"
+  "hdmi_input": "HDMI input to 1920x1200 or 1080p (720p listed)"
+  "passthrough": "Point-to-point in-wall extension only"
+  "capture_summary": "No capture; wall-plate HDMI extension appliance to 50 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio extension stated"
+  "dimensions": "4.1 x 1.8 x 1.7 in [10.5 cm x 45.0 mm x 43.0 mm]; 15.1 oz [428.0 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdwp"
+    "title": "StarTech.com ST121HDWP wall-plate HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdwp_datasheet.pdf"
+    "title": "StarTech.com ST121HDWP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "In-wall form factor variant of the 50 m HDMI extension line with power-over-cable."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

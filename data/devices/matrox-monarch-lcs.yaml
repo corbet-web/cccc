@@ -1,0 +1,62 @@
+"id": "matrox-monarch-lcs"
+"brand": "Matrox Video"
+"model": "Monarch LCS (MHLCS/I)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Dual-HDMI lecture-capture appliance with production layouts; 1080p60 single-input single-encoder."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "10/100/1000 Base-T Ethernet; standalone appliance"
+  "hdmi_input": "2x HDMI up to 1080p60 (video plus computer sources); 1x SDI input also available"
+  "passthrough": "SDI and HDMI preview outputs mappable to either input"
+  "capture_summary": "1080p60 H.264 single-input single-encoder; picture-in-picture, side-by-side and switcher layouts"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Single input, single encoder in RTMP, RTSP or recording use"
+      "source_url": "https://www.spectratech.gr/Web/Matrox/pdf/Monarch-LCS.pdf"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Single input, single encoder in RTMP, RTSP or recording use; spec lists 1080p60 SDI input"
+      "source_url": "https://www.spectratech.gr/Web/Matrox/pdf/Monarch-LCS.pdf"
+      "evidence_type": "seller"
+  "onboard_encoding": "Two independent H.264/MPEG-4 AVC encoders for stream and/or record; 16 Mbps streaming capacity shared"
+  "standalone_recording": "MP4/MOV to SD card, USB drives or network-mapped drive; up to 10 Mbps per recording channel dual-encoder"
+  "os_support": "Browser-based Command Center; finder and firmware helpers for Windows and macOS"
+  "audio": "Embedded HDMI/SDI or analog stereo in; AAC stereo out"
+  "dimensions": "5.6 x 8.5 x 1.4 in (14.2 x 21.6 x 3.6 cm)"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_monarch_lcs_webcasting_datasheet.pdf"
+    "title": "Monarch LCS webcasting datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.spectratech.gr/Web/Matrox/pdf/Monarch-LCS.pdf"
+    "title": "Monarch LCS technical specifications (Matrox-authored, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Encode frame-rate table taken from the Matrox-authored spec sheet hosted by a reseller; vendor spec page confirms the HDMI input resolutions."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

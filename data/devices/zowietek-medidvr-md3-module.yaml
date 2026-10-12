@@ -1,0 +1,74 @@
+"id": "zowietek-medidvr-md3-module"
+"brand": "Zowietek"
+"model": "MediDVR MD3 Lite 4K Endoscope Module 30621-601"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://enterprise.zowietek.com/product/4k-endoscope-medical-video-module/"
+"summary": "Medical 4K30 H.264/H.265 recorder module with HDMI/DVI inputs and NDI HX streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+  "host_interface": "Gigabit Ethernet with PoE and Wi-Fi for streaming and web control"
+  "hdmi_input": "HDMI input; DVI input with adapter; 4K2160p25/30, 1080p25/30/50/60 and 720p50/60 listed"
+  "passthrough": "HDMI loop out with zero lag"
+  "capture_summary": "4K30, 1080p60 and 720p60 H.264/H.265 local files"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/product/4k-endoscope-medical-video-module/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/product/4k-endoscope-medical-video-module/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/product/4k-endoscope-medical-video-module/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 max 50 Mbps"
+  "encoded_host_output": "RTMP/SRT/RTP/UDP/RTSP streaming plus NDI HX3/HX2/HX"
+  "standalone_recording": "USB flash drive, USB HDD, TF card and NAS"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio and analog line input; AAC/MP3"
+  "os_support": "Control via mobile phone, pad, PC web UI and RESTful API"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "300 x 211 x 97.5 mm housing stated; 2.92 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://enterprise.zowietek.com/product/4k-endoscope-medical-video-module/"
+    "title": "Zowietek 4K Endoscope Medical Video Recorder Module spec tab"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec lists 4K30/1080p60/720p60 recording, HDMI/DVI inputs, 50 Mbps max, P/N 30621-601."
+"notes":
+  - "Listed as an endoscope recorder module for integrators. Dimensions read as a housed unit; module-only dimensions are not stated. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -6,6 +6,8 @@
 "manufacturer_url": "https://www.szuray.com/h-pd-285.html"
 "summary": "30fps at 4K onboard H26x; distinguish IP from USB"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "Gigabit Ethernet"
   "hdmi_input": "HDMI UHD 4K30"
   "passthrough": "HDMI loop; exact timings unspecified"
@@ -19,11 +21,12 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
       "source_url": "https://www.szuray.com/h-pd-285.html"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265/MJPEG 32kbit–32Mbps; 4 streams per input"
   "encoded_host_output": "H26x IP; USB output not established"
-  "standalone_recording": "USBfiles TS/MP4; SMB access"
+  "standalone_recording": "USB files TS/MP4; SMB access"
   "hdr_capture": "unknown"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
@@ -32,11 +35,11 @@
   "uvc_uac": "unknown"
   "edid_controls": "unknown"
   "latency": "unknown"
-  "dimensions": "unknown"
+  "dimensions": "125 x 105 x 30 mm; 270 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer lists HDCP1.4input support; protectedstreambehavior not demonstrated"
-    "scope": "unspecified"
+  - "statement": "Manufacturer lists HDCP 1.4 input support; protected stream behavior not demonstrated"
+    "scope": "input"
     "source_url": "https://www.szuray.com/h-pd-285.html"
     "evidence_type": "manufacturer"
     "status": "unknown"
@@ -60,11 +63,7 @@
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
     "notes": ""
-  - "url": "https://www.szuray.com/h-pd-285.html"
-    "title": "URay Tech UHE265-1LR-4K"
-    "kind": "seller"
-    "checked_at": "2026-10-10"
-    "notes": ""
-"notes": []
+"notes":
+  - "Re-verified 2026-10-11: page states 4K30 maximum, HDCP 1.4 input, 4 streams plus loop-out and USB recording."
 "research_status": "documented"
 "research_group": "encoded_oem"

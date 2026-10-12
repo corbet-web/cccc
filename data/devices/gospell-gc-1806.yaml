@@ -1,0 +1,38 @@
+"id": "gospell-gc-1806"
+"brand": "Gospell"
+"model": "GC-1806"
+"category": "ip_decoder"
+"manufacturer_url": "https://web.archive.org/web/20190922012926/http://en.gospell.com/prod_view.aspx?TypeId=86&Id=316&FId=t3:86:3"
+"origin": "China"
+"summary": "Discontinued 4-channel professional SD-SDI decoder headend; DVB-S/S2, ASI and IP inputs with 4 SD-SDI outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone 1RU appliance; TS-over-IP input plus web and SNMP management over Ethernet"
+  "stream_input": "2 DVB-S/S2 RF inputs with loop-out; 1 ASI input; TS-over-IP input"
+  "video_output": "4 SD-SDI outputs (BNC, SMPTE 259M) with embedded digital audio; SD 576i output"
+  "capture_summary": "No capture; multi-channel receiver and decoder appliance"
+  "capture_modes": []
+  "decode_summary": "MPEG-2 and MPEG-4 AVC SD; 4 channels of SD video and audio decoding output"
+  "audio": "MPEG-1 Layer II and MPEG-2 decoding; stereo or mono"
+  "os_support": "Standalone operation; web browser and SNMP management"
+  "dimensions": "483 x 44.5 x 450 mm; 5 kg"
+"notes":
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued."
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "The archived page states only a 576i output timing, so no NTSC mode is recorded."
+  - "No HDCP statement was found in the archived vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/20190922012926/http://en.gospell.com/prod_view.aspx?TypeId=86&Id=316&FId=t3:86:3"
+    "title": "Archived Gospell GC-1806 4-Ch Professional SD-SDI Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20191122101819/http://en.gospell.com/products.aspx?id=69&typeid=69&fid=t3:69:3"
+    "title": "2019-11-22 headend listing snapshot showing GC-1806 among Receiver and Decoder products"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

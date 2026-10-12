@@ -1,0 +1,35 @@
+"id": "gomax-cv-509"
+"brand": "GoMax"
+"model": "CV-509"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/137"
+"origin": "Taiwan"
+"summary": "HDMI/DVI to VGA/component converter with audio and input selector."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI and DVI inputs with embedded selector switch"
+  "conversion": "Digital HDMI/DVI converted to analog VGA or component (YPbPr) with digital and analog audio"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP compliance but notes conversion from HDCP-protected signals is not supported."
+    "scope": "unspecified"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/137"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/137"
+    "title": "GoMax CV-509 HDMI/DVI converter legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Lets non-HDMI displays stay in service from HDMI or DVI sources."
+  - "Specification table is empty on the page; facts come from bullets and overview."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

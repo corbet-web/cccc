@@ -1,0 +1,43 @@
+"id": "pinnacle-dazzle-dvc-100"
+"brand": "Pinnacle"
+"model": "Dazzle DVC 100 family (100 / 101 / 103 / 107)"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "Classic USB 2.0 video capture family (DVC100/101/103/107); video inputs not established for this family in cited sources."
+"specs":
+  "input_interfaces": []
+  "host_interface": "USB 2.0 per vendor driver matrix"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "No capture resolution established for DVC100/101/103/107; related-model chart lists optimal 720x480 NTSC / 720x576 PAL for Dazzle DVD Recorder Plus / Video Creator Plus HD only"
+  "capture_modes": []
+  "onboard_encoding": "No hardware encoder documented for this family"
+  "os_support": "Windows XP / Vista / 7 via 14.0.0.162 (32-bit) and 14.0.0.166 (64-bit) per vendor driver matrix"
+  "audio": null
+  "analog_input": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://img.pinnaclesys.com/images/redesign/comparison/Dazzle.html"
+    "title": "Pinnacle Dazzle comparison chart"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor comparison chart names only Dazzle DVD Recorder Plus / Video Creator Plus HD and never mentions DVC100/101/103/107; its S-Video/composite and RCA inputs, USB 2.0 powered connection and optimal 720x480 NTSC / 720x576 PAL figures are related-model scope, not this family's specs."
+  - "url": "http://cdn.pinnaclesys.com/SupportFiles/Hardware_Installer/readmeHW10.htm"
+    "title": "Pinnacle hardware driver matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists DVC100 (DVD Recorder), DVC101 (DVD Recorder), DVC103 (Video Creator) and DVC107 (Video Creator Platinum) as USB2 with 32-bit driver 14.0.0.162 and 64-bit driver 14.0.0.166; establishes USB 2.0 and shared drivers only."
+  - "url": "https://kb.corel.com/en/126376"
+    "title": "Corel KB capture hardware supported with Pinnacle Studio"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists DVC-101, DVC-103 and DVC-107 as legacy unsupported hardware; only the new black DVC-100 (DVD Recorder HD) is listed as supported."
+"notes":
+  - "DVC101, DVC103 and DVC107 share drivers with the DVC100 per the vendor driver matrix and are recorded as one family; bundle names such as DVD Recorder and Video Creator are packaging variants."
+  - "The 2016 black Dazzle Video Capture USB re-spin and the current DVD Recorder HD box are recorded separately because their hardware differs."
+  - "Video inputs are not established for DVC100/101/103/107 in the cited sources, so the input list is left empty; S-Video/composite and RCA I/O appear only in the related-model comparison chart for DVD Recorder Plus / Video Creator Plus HD."
+  - "Correction 2026-10-11: removed the 720x480/720x576 capture modes and the S-Video/composite, RCA audio and bus-powered claims for this family because the cited comparison chart covers only Dazzle DVD Recorder Plus / Video Creator Plus HD; the driver matrix establishes USB 2.0 and shared 32/64-bit drivers for DVC100/101/103/107 but no resolutions, connectors or power figures."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

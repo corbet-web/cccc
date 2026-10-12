@@ -1,0 +1,26 @@
+"id": "atomos-connect-split-sdi"
+"brand": "Atomos"
+"model": "Connect Split SDI"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/converters"
+"summary": "SDI distribution splitter sending one 3G/HD/SD-SDI source to multiple video devices."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone splitter; locking DC power with AC adapter or USB power; removable mounting ears"
+  "sdi_input": "3G/HD/SD-SDI input"
+  "conversion": "One 3G/HD/SD-SDI source split and distributed to multiple monitors, switchers or scopes"
+  "power": "Locking DC power; AC adapter or USB power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20181230074548/https://www.atomos.com/converters"
+    "title": "Atomos Connect Converters overview listing all 15 models (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A distribution splitter rather than a format converter; kept in the converter category with the rest of the Connect family."
+"research_status": "documented"
+"research_group": "professional_capture"

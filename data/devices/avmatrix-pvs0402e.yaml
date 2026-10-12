@@ -1,0 +1,40 @@
+"id": "avmatrix-pvs0402e"
+"brand": "AVMATRIX"
+"model": "PVS0402E"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/pvs0402e/"
+"summary": "4-channel SDI/HDMI switcher sold as SHARK SERIES, with USB-C capture output, streaming and USB/SD recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C output for capture and streaming on a host PC"
+  "hdmi_input": "2 x HDMI inputs, auto-detected"
+  "sdi_input": "2 x 3G-SDI inputs, auto-detected"
+  "video_outputs": "2 x HDMI PGM outputs, 1 x HDMI multiview output, configurable AUX output"
+  "streaming": "RTMP/SRT streaming"
+  "recording": "USB disk and SD card program recording (rate unstated)"
+  "capture_summary": "USB-C capture output, streaming and recording documented without stated rates"
+  "capture_modes": []
+  "onboard_encoding": "Hardware streaming engine; program recording to USB disk and SD card"
+  "audio": "2 x HDMI plus 2 x SDI embedded audio and 2-channel MIC/line input; audio delay available"
+  "display": "10.1-inch FHD IPS LCD display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/pvs0402e/"
+    "title": "AVMATRIX PVS0402E (SHARK SERIES) official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20240224034113/https://www.avmatrix.com/products/pvs0402e/"
+    "title": "Archived AVMATRIX PVS0402E product page (2024 capture, same SHARK SERIES bullets)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page titles this model SHARK SERIES while the URL slug is PVS0402E; bullets are near-identical to the SHARK S4 page, so a rename or shared platform is possible but no merge was made."
+  - "No capture, streaming or recording rate is stated, so no capture mode is recorded; SHARK S4 family rates were not copied across."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

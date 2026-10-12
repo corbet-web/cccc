@@ -1,0 +1,47 @@
+"id": "kiloview-n40"
+"brand": "Kiloview"
+"model": "N40"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20240527054332/https://www.kiloview.com/en/ndi/4k-hdmi/"
+"summary": "Legacy 4K HDMI NDI bi-directional converter: real 4Kp60 HDMI input to NDI High Bandwidth with loop through, decode back to HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone appliance with web UI"
+  "hdmi_input": "HDMI 2.0 input; real 4Kp60 input with 4K HDMI loop through"
+  "passthrough": "4K HDMI loop through for monitoring"
+  "capture_summary": "4Kp60 HDMI to NDI High Bandwidth"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NDI High Bandwidth encode path; archived page states real 4Kp60 input converts to NDI HB"
+      "source_url": "https://web.archive.org/web/20240527054332/https://www.kiloview.com/en/ndi/4k-hdmi/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth (FULL NDI)"
+  "encoded_host_output": "NDI High Bandwidth"
+  "decode_output": "Decodes NDI High Bandwidth to 4K HDMI output; encode and decode are mutually exclusive"
+  "audio": "3.5 mm analog audio mic in/out or embedded audio"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "100 x 80 x 24 mm per parameter table (body text says 100*80*28 mm)"
+  "power": "PoE or wide DC input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240527054332/https://www.kiloview.com/en/ndi/4k-hdmi/"
+    "title": "Kiloview N40 4K HDMI/NDI Bi-Directional Converter (archived 2024-05-27)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: real 4Kp60 HDMI input to NDI HB with loop, decode back to HDMI, mutually exclusive modes."
+"notes":
+  - "Legacy product superseded by the N40 Plus, which shares the N40/N40 Plus page today with its own spec tab."
+  - "No HDCP statement was found in the opened archived source; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

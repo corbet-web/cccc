@@ -1,0 +1,53 @@
+"id": "uray-uhve265-1l"
+"brand": "URayTech/URayCoder"
+"model": "UHVE265-1L"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-223.html"
+"summary": "Discontinued HDMI plus VGA to IP encoder with loop-outs, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+  "hdmi_input": "HDMI with embedded audio"
+  "vga_input": "VGA"
+  "passthrough": "HDMI plus VGA loop-out per title; loop timing not stated in text"
+  "capture_summary": "1080p60 H.265/H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://web.archive.org/web/20250219020727/https://www.szuray.com/h-pd-223.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://web.archive.org/web/20250219020727/https://www.szuray.com/h-pd-223.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250219020727/https://www.szuray.com/h-pd-223.html"
+    "title": "URayTech UHVE265-1L product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

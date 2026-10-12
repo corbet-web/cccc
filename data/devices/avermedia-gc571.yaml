@@ -1,0 +1,39 @@
+"id": "avermedia-gc571"
+"brand": "AVerMedia"
+"model": "Live Streamer ULTRA HD GC571"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC571"
+"summary": "Entry-level PCIe card capturing 4K30 with 4K60 HDR/VRR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen 3 x1"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "2160p60 HDR/VRR; 1440p60 HDR/VRR; 1080p240 HDR/VRR"
+  "capture_summary": "2160p30"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC571"
+      "evidence_type": "manufacturer"
+  "video_format": "YUY2 / NV12 / RGB24 / P010 (HDR); per-format frame-rate limits not established"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "os_support": "Windows 10/11 x64"
+  "dimensions": "121 x 113.5 x 21.5 mm; 62 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC571"
+    "title": "Live Streamer ULTRA HD GC571 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page phrases 1080p120 as signal processing, not a recording rate, so only the stated 2160p30 maximum is recorded."
+  - "No HDCP statement was found in the retrievable page text, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

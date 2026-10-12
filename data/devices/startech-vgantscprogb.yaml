@@ -1,0 +1,34 @@
+"id": "startech-vgantscprogb"
+"brand": "StarTech.com"
+"model": "VGANTSCPROGB"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vgantscprogb"
+"summary": "Legacy mains-powered VGA to TV converter with remote control; VGA to composite, S-Video and SCART-RGB with zoom, freeze and flicker controls."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter; AC adapter included; remote control included"
+  "passthrough": "Simultaneous VGA monitor output plus composite, S-Video and SCART-RGB TV outputs"
+  "capture_summary": "No capture; VGA (to 1152x864 at 60 Hz) to TV-format conversion"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with zoom, freeze and scaling adjustments"
+  "os_support": "Standalone operation; remote-control adjustment"
+  "audio": "No audio conversion"
+  "dimensions": "16.5 x 10.5 x 2.6 cm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vgantscprogb"
+    "title": "StarTech.com VGANTSCPROGB VGA to TV converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vgantscprogb_datasheet.pdf"
+    "title": "StarTech.com VGANTSCPROGB datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Beige-era predecessor of the VGA2VID line; supported PC inputs top out at 1152x864 at 60 Hz."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

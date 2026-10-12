@@ -1,0 +1,42 @@
+"id": "startech-cpnta2hdmi"
+"brand": "StarTech.com"
+"model": "CPNTA2HDMI"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/cpnta2hdmi"
+"summary": "Mains-powered component (YPbPr/YCbCr) plus digital/analog audio to HDMI converter; output to 1080p60 with 5.1-channel audio support."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter; AC adapter included"
+  "passthrough": "Single HDMI output combining video with digital coaxial or 3.5 mm analog audio"
+  "capture_summary": "No capture; component analog to HDMI conversion to 1080p at 60 Hz"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with audio embedding"
+  "os_support": "Standalone operation"
+  "audio": "Digital coaxial plus 3.5 mm stereo inputs combined into HDMI; 5.1-channel support stated"
+  "dimensions": "11.0 x 8.0 x 3.0 cm; 350 g"
+"chipset_claims":
+  - "statement": "Datasheet names an MSTAR MST35H1-LF chip."
+    "source_url": "https://media.startech.com/cms/pdfs/cpnta2hdmi_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor lists the converter as HDCP 1.1 and DVI 1.0 compliant."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/cpnta2hdmi_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/cpnta2hdmi"
+    "title": "StarTech.com CPNTA2HDMI component to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/cpnta2hdmi_datasheet.pdf"
+    "title": "StarTech.com CPNTA2HDMI datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDCP statement covers the HDMI output compliance, so its scope is passthrough rather than capture."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

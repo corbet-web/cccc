@@ -1,0 +1,43 @@
+"id": "matrox-convertip-dsh"
+"brand": "Matrox Video"
+"model": "ConvertIP DSH ST 2110/IPMX transmitter/receiver and IP gateway"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-dsh/"
+"summary": "HDMI to ST 2110/IPMX transmitter/receiver for up to 25G workflows with dual SFP28 media and gateway modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "2x SFP28 10/25GbE media plus 1x RJ45 1GbE control; standalone appliance with PoE plus optional PSU"
+  "hdmi_input": "HDMI input and output with HDCP support"
+  "conversion": "HDMI to and from ST 2110 or IPMX; uncompressed HD/UHD via ST 2110-20, Pro AV codec to 6 Gbps, optional JPEG-XS; ST 2110-30 and AES67 audio"
+  "passthrough": "HDMI loop-out for monitoring or local distribution per product page"
+  "audio": "Transmit and receive audio over ST 2110-30 and AES67"
+  "dimensions": "7.13 x 7.53 x 1.42 in (181 x 191 x 36 mm) per series table"
+  "os_support": "Command Center web UI, ConvertIP Manager, REST API, NMOS IS-04 and IS-05"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor comparison table marks HDCP as supported on this model and the product page describes HDMI I/O with HDCP support."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-dsh/"
+    "title": "ConvertIP DSH product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+    "title": "ConvertIP series comparison datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Recorded as converter with empty capture modes because no host capture or standalone recording path is stated; ST 2110/IPMX transport is treated as conversion rather than a capture mode."
+  - "Series table states resolution up to 4Kp60 without a per-codec timing table, so no resolution plus codec plus frame-rate mode is invented."
+  - "Unique IP-to-IP gateway mode converts between uncompressed and compressed IP signals, plus dual-stream output, bridge and daisy-chain modes per the product page."
+  - "ST 2022-7 redundancy, independent control port and quad-split output distinguish this model from the single-port SRH."
+"research_status": "documented"
+"research_group": "professional_capture"

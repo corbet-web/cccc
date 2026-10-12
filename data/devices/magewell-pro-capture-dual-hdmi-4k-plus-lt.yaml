@@ -1,0 +1,54 @@
+"id": "magewell-pro-capture-dual-hdmi-4k-plus-lt"
+"brand": "Magewell"
+"model": "Pro Capture Dual HDMI 4K Plus LT 11260"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-dual-hdmi-4k-plus-lt"
+"summary": "Two-channel 4K PCIe capture with per-channel HDMI loop through; capture to 4096x2160 with frame rate unstated per format; HDR10 input support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 x8"
+  "hdmi_input": "2x HDMI (HDMI 2.0, DVI-D 1.0); 594 MHz receiver; input resolutions up to 4096x2160 per channel"
+  "passthrough": "2x HDMI loop through, HDMI 2.0 and DVI-D"
+  "capture_summary": "Capture resolutions up to 4096x2160 per channel; frame rates up to 144 fps subject to PCIe bandwidth and resolution; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "Per channel. Resolution and format stated; per-format frame rate not stated. Page gives only ceilings: resolutions up to 4096x2160, up to 144 fps subject to PCIe bandwidth and image resolution."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-dual-hdmi-4k-plus-lt"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "HDR10 input support stated; 10-bit V410/Y410 capture formats listed"
+  "os_support": "Windows, Linux and macOS"
+  "edid_controls": "Custom EDID"
+  "audio": "Up to 8-channel embedded audio streams via SDK"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-dual-hdmi-4k-plus-lt"
+    "title": "Pro Capture Dual HDMI 4K Plus LT 11260 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11260 from the vendor Pro Capture comparison list."
+  - "This page states only ceilings, not a per-format 4K timing row; no per-format frame rate is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

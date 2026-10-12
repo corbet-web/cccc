@@ -1,0 +1,44 @@
+"id": "j5create-jva01"
+"brand": "j5create"
+"model": "JVA01"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jva01"
+"summary": "Dual-purpose USB-C hub with an HDMI capture input; 1080p capture stated but no frame rate is given."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 host with USB-C PD 3.0 port; up to 60 W pass-through charging; UVC capture, no driver stated"
+  "hdmi_input": "1 x HDMI capture input; input stated up to 3840x2160 with a 1920x1080 capture/record ceiling"
+  "passthrough": "No capture loopout; the second HDMI port is a hub display output up to 4K30, not a loop of the capture input"
+  "capture_summary": "1080p capture/record stated; frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "source_url": "https://en.j5create.com/products/jva01"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG encode format stated; no H.264/H.265 output documented"
+  "os_support": "Windows 10/11, macOS X 10.10 and later, ChromeOS and Android 7 and higher for UVC capture; hub display needs DisplayPort alt mode"
+  "hdr_capture": "Vendor spec tab states HDR not supported"
+  "audio": "2.1 stereo via HDMI; 3.5 mm jack for headphones or speakers"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jva01"
+    "title": "j5create JVA01 Video Capture USB Hub - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Frame rate is not stated anywhere on the page, so fps is left null and the record stays partial."
+  - "MJPEG is listed only as USB transfer and encode format without a stated pairing to the 1080p capture, so format is left null."
+  - "The HDMI input port is capture-only; an external display connects through the separate HDMI output port."
+"research_status": "partial"
+"research_group": "root-benchmarks"

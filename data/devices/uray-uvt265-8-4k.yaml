@@ -1,0 +1,29 @@
+"id": "uray-uvt265-8-4k"
+"brand": "URayTech/URayCoder"
+"model": "UVT265-8-4K"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-214.html"
+"summary": "8-channel IP-to-IP video transcoder, 4K30 and 1080p60 H.265/H.264/MJPEG."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "Transcoded IP stream outputs; no baseband loop"
+  "capture_summary": "No capture; transcodes 8 IP stream inputs to dual IP streams per channel, 4K30 and 1080p60"
+  "capture_modes": []
+  "transcode_outputs": "Dual IP streams per channel"
+  "onboard_decoding": "H.265, H.264, MJPEG transcode inputs"
+  "onboard_encoding": "H.265, H.264, MJPEG transcode outputs"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Header and spec-table dimensions differ (170x105x30 against 120x105x30 mm); neither is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-214.html"
+    "title": "URayTech UVT265-8-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

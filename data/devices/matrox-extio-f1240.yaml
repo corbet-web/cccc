@@ -1,0 +1,38 @@
+"id": "matrox-extio-f1240"
+"brand": "Matrox Video"
+"model": "Extio F1240 fiber KVM extender (XTO-F1240F)"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Dual-display fiber KVM unit with higher-resolution DVI digital output up to 2560x1600 alongside VGA at 1920x1200."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "vga"
+  "capture_modes": []
+  "display_support": "Remote unit serves 2 displays from 2 DVI plus 2 HD-15 connectors; DVI digital up to 2560x1600 with analog up to 1920x1200 over an uncompressed bus-extension link"
+  "host_interface": "PCIe or PCI host card joined to the remote appliance by fiber; multi-mode transceivers shipped with cables sold separately"
+  "extension": "Multi-mode fiber up to 250 m (820 ft), down to 150 m (492 ft) on legacy 62.5 um spans"
+  "usb": "6 USB 2.0 HID ports"
+  "audio": "3 analog audio connectors covering output, input and microphone"
+  "management": "PowerDesk desktop management; fanless remote appliance; no FireWire ports on this model"
+  "os_support": "Windows 7, XP, Server 2008 R2 and 2003 per specification table with WHQL marks as listed; Linux marked unsupported in the table"
+  "dimensions": "30 x 2.9 x 14.2 cm remote appliance"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Legacy products index (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_extio_f1240_datasheet.pdf"
+    "title": "Extio F1240 datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Values above come from this model's column of the shared Extio series table; the higher digital resolution and missing FireWire distinguish it from the F1220, whose record is separate."
+  - "Recorded as an extender with empty capture modes because it extends the host bus over fiber instead of capturing to a host."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

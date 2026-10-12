@@ -1,0 +1,63 @@
+"id": "epiphan-vga2usb-pro"
+"brand": "Epiphan Video"
+"model": "VGA2USB Pro"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/vga2usb-pro/"
+"summary": "Discontinued high-end USB 2.0 VGA frame grabber; up to 2048x2048 at content-dependent rates up to 60 fps."
+"specs":
+  "host_interface": "USB 2.0 (USB 1.1 supported); external power adapter required"
+  "input_interfaces":
+    - "vga"
+  "vga_input": "VGA D type connector; VESA-compatible VGA sources up to 2048x2048 (2560x1600 widescreen)"
+  "capture_summary": "Resolutions up to 2048x2048; 1024x768 at up to 60 fps and 1920x1200 at up to 31 fps per brochure update-rate ranges"
+  "capture_modes":
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Upper end of vendor brochure content-dependent 15 to 60 fps update-rate range"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-vga2usb-pro-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 31
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Upper end of vendor brochure content-dependent 5.7 to 31 fps update-rate range"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-vga2usb-pro-brochure.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "On-board cropping and color-space conversion; uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP, Vista, 7, 8 (32-bit and 64-bit); Mac OS X 10.4 and up; Linux"
+  "dimensions": "90 mm x 66 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/wp-content/uploads/2015/06/epiphan-vga2usb-pro-brochure.pdf"
+    "title": "VGA2USB Pro product brochure (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/products/vga2usb-pro/"
+    "title": "VGA2USB Pro product page (discontinued notice)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20150315073801/http://www.epiphan.com/products/compare-usb-video-grabbers/"
+    "title": "Compare USB video grabbers (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists VGA2USB Pro with VGA input, video up to 1920x1200 and capture up to 60 fps as separate checklist items."
+"offers": []
+"notes":
+  - "Color resolutions (RGB24, YUY2, I420 and others) are listed separately from the update-rate rows, so format is left null."
+  - "The 2048x2048 maximum and the 60 fps maximum are stated separately; only the range-end combinations above are recorded as modes."
+"research_status": "documented"
+"research_group": "professional_capture"

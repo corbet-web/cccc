@@ -1,0 +1,39 @@
+"id": "hdfury-arcana2"
+"brand": "HDFury"
+"model": "8K Arcana 2 VRR 40Gbps"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/8k-arcana-vrr-40gbps/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "HDMI 2.1 eARC audio extractor with 40 Gbps passthrough and FRL up/downscaling; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 HDMI input; HDMI 2.1 FRL5, 40 Gbps"
+  "passthrough": "HDMI 2.1 FRL5, 40 Gbps; vendor lists 4K120 and 8K60 DSC pairings"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "Downscale 8K to 4K, 4K to 2K or 8K to 2K up to 120 Hz; upscale 2K to 4K, 4K to 8K or 2K to 8K up to 120 Hz; no upscale for VRR, 1080i, 720p or 480i/p"
+  "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision and LLDV advertised"
+  "hdr_conversion": "LLDV content playable on HDR10 displays; HLG to HDR translation and HDR brightness adjustment advertised"
+  "vrr": "FRL VRR passthrough supported; basic FreeSync/G-Sync only when source and display both support HDMI 2.1 FRL"
+  "edid_controls": "TV only, TV video plus sound-system audio, or sound-system only banks with optional LLDV block"
+  "audio_extraction": "Full HDMI audio up to Atmos/TrueHD and DTS:X to any HDMI, ARC or eARC sound system"
+"notes":
+  - "A downscaled secondary output can feed an external capture device; the unit itself does not capture."
+  - "The vendor's 8K60 444 12-bit DSC at 96 Gbps claim sits beside a 40 Gbps input ceiling; do not treat it as passthrough bandwidth."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/8k-arcana-vrr-40gbps/"
+    "title": "HDFury 8K Arcana 2 VRR 40Gbps"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDCP 2.3 to 1.4 conversion and any-to-any HDCP conversion advertised; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/8k-arcana-vrr-40gbps/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

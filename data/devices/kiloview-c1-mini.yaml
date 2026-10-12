@@ -1,0 +1,33 @@
+"id": "kiloview-c1-mini"
+"brand": "Kiloview"
+"model": "C1 Mini"
+"category": "converter"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20220119203453/https://www.kiloview.com/en/product"
+"summary": "Legacy miniature 3G-SDI to HDMI converter: 1-channel direct conversion up to 1080p60 without damage."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone miniature converter"
+  "sdi_input": "1-channel 3G-SDI input"
+  "capture_modes": []
+  "video_output": "HDMI output; direct conversion up to 1080p60 per vendor comparison"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220119203453/https://www.kiloview.com/en/product"
+    "title": "Kiloview Product Center (archived 2022-01-19)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor listing: C1 Mini converts 1 CH SDI to HDMI without damage."
+  - "url": "https://avtechltda.com/producto/hdmi-vga-cvbs-to-sdi-converter-kiloview"
+    "title": "Kiloview converter comparison (seller listing)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Republished vendor comparison row: C1 mini, 3G-SDI to HDMI, 1080P60, direct conversion."
+"notes":
+  - "Pure converter with no capture path, so capture_modes is empty. Thin record: only the conversion direction and 1080p60 ceiling are established."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"research_status": "partial"
+"research_group": "encoded_oem"

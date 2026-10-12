@@ -1,0 +1,47 @@
+"id": "osprey-840e"
+"brand": "Osprey Video"
+"model": "840e"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20171102124812/https://ospreyvideo.com/index.php/products/capture-cards/digital-series"
+"summary": "Discontinued four-channel HD-SDI PCIe capture card with ASI support; per-format frame rates not stated."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe; lane width not established"
+  "sdi_input": "4 HD-SDI inputs with ASI; embedded SDI audio; per-format frame rates not stated"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "HD-SDI capture; per-format frame rates not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "HD-SDI inputs; the vendor lists the model without per-format frame rates"
+      "source_url": "http://web.archive.org/web/20171102124812/https://ospreyvideo.com/index.php/products/capture-cards/digital-series"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP/7/8/10/11 and Server 2012/2016/2022 per the 8xx driver list; Ubuntu 11.04 (kernel 2.6.38) laboratory build"
+  "audio": "Embedded SDI audio; channel count not established for this model"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20171102124812/https://ospreyvideo.com/index.php/products/capture-cards/digital-series"
+    "title": "Digital PCIe capture cards page, archived vendor page (840e, 4x HD SDI)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 840e appears on the 2017 digital-series page but is absent from the current 8xx page, so it is treated as discontinued."
+  - "Only the HD raster is recorded; the frame rate is left null because the source states none for this model."
+"research_status": "partial"
+"research_group": "professional_capture"

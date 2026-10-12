@@ -1,0 +1,53 @@
+"id": "iodata-gv-lsbox"
+"brand": "I-O DATA"
+"model": "GV-LSBOX (LIVE ARISER)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsbox"
+"origin": "Japan"
+"summary": "Standalone 4-input HDMI streaming box recording and streaming 1080p60 H.264 without a PC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone; records to USB storage (2 TB) and streams over wired LAN; no PC needed"
+  "hdmi_input": "HDMI x4; inputs up to 1920x1080p60 with button switching and compositing"
+  "passthrough": "HDMI monitor outputs x2 up to 1080p60, not per-input loops"
+  "capture_summary": "1080p60 H.264 recording (MP4/TS/MOV) and 1080p60 streaming (RTMP/RTSP/HLS/TS)"
+  "onboard_encoding": "Hardware encoding"
+  "os_support": "No PC needed"
+  "dimensions": "248 x 121 x 41 mm; 890 g"
+  "audio": "2-channel AAC 48 kHz recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording to USB storage or network streaming; up to 3 simultaneous streams; 1-hour maximum per file"
+      "source_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsbox/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Recording and streaming share one 1080p60 maximum; still capture is 1920x1080 JPEG/BMP."
+  - "No HDR statement was found, so HDR is left unknown."
+  - "GV-LSBOX/B is a made-to-order business variant with the same capture specs plus display IP control; recorded separately."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP-protected video such as DVDs, BDs and digital broadcasts cannot be recorded or streamed."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsbox/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/streaming-box/gv-lsbox/spec.htm"
+    "title": "GV-LSBOX specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.iodata.jp/product/av/streaming-box/gv-lsbox/index.htm"
+    "title": "GV-LSBOX product overview (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

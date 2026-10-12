@@ -1,0 +1,27 @@
+"id": "lenkeng-lkv357"
+"brand": "Lenkeng"
+"model": "LKV357"
+"category": "converter"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/183/type/types"
+"summary": "3G/HD/SD-SDI to HDMI converter reaching 1080p60 with automatic input format detection."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter on DC 5 V / 1 A"
+  "sdi_input": "SD-SDI, HD-SDI and 3G-SDI input with automatic detection; ceilings 1080p60, 1080i60 and 720p60; 2.97 Gbps maximum rate"
+  "conversion": "Pure digital SDI converted to HDMI at up to 1080p60"
+  "power": "DC 5 V / 1 A"
+  "dimensions": "106 (L) x 71 (W) x 22.5 (H) mm; 190 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/183/type/types"
+    "title": "LKV357 SDI to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

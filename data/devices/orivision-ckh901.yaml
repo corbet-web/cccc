@@ -1,0 +1,37 @@
+"id": "orivision-ckh901"
+"brand": "Orivision"
+"model": "ZY-CKH901"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/4k-60hz-hdmi-usb2.0-kvm-extender-over-cat-5e-6"
+"origin": "China, Nantong"
+"summary": "4K60 HDMI 2.1 KVM extender to 120 m over CAT5e/6 with USB2.0, bidirectional audio and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX KVM kit over RJ45 (568B) gigabit link; point-to-point or point-to-many via switch; DC 12 V / 1 A"
+  "hdmi_input": "HDMI 2.1 input to 3840x2160 at 60 Hz plus lower timings to 800x600"
+  "conversion": "Extension to 120 m point-to-point; bidirectional RS232 at 115200 baud; USB2.0 for keyboard, mouse and storage"
+  "audio": "Bidirectional 3.5 mm audio at 44.1 to 192 kHz"
+  "power": "DC 12 V / 1 A; 2 W per unit"
+  "dimensions": "187 x 105 x 28 mm; 0.3 kg"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Parameters state HDMI 2.1 with HDCP 2.2/2.3 while body text states HDCP 2.2 and HDCP 1.4 compliance for the extension path."
+    "scope": "extension"
+    "status": "mixed"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/4k-60hz-hdmi-usb2.0-kvm-extender-over-cat-5e-6"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/4k-60hz-hdmi-usb2.0-kvm-extender-over-cat-5e-6"
+    "title": "4K@60HZ HDMI/USB2.0 KVM Extender over Cat 5e/6 (ZY-CKH901)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K60 extension to 120 m CAT5e/6, HDMI 2.1, HDCP 2.2/2.3, USB2.0 KVM."
+"notes":
+  - "The page header shows model CKH901 while the spec table shows ZY-CKH901; both are preserved as the same product."
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "The page describes HDR color support for the extension path without a per-mode HDR statement, so no HDR mode is recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

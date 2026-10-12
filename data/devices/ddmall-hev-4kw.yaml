@@ -1,0 +1,43 @@
+"id": "ddmall-hev-4kw"
+"brand": "DDMALL"
+"model": "HEV-4KW"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/wireless-h-265-4k-srt-hdmi-encoder"
+"summary": "Mini USB-powered wireless HDMI to IP encoder; 2160p30 input and 2160p30 H.265/H.264 output over Wi-Fi."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 5 and 2.4 GHz Wi-Fi; USB-powered; web UI and Cloud control"
+  "hdmi_input": "HDMI 1.4A; input 2160p30/25/24, 1080p60 and 720p"
+  "capture_summary": "Primary stream to 2160p30 plus 1080p60 secondary at up to 64 Mbps; H.265/HEVC and H.264/AVC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/wireless-h-265-4k-srt-hdmi-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; 128 Kbps to 64 Mbps; Baseline, Main and High profiles"
+  "encoded_host_output": "SRT, HLS, RTMP, RTMPS, RTSP, ONVIF, RTP, TCP, UDP; multicast and unicast; up to 4 streams"
+  "os_support": "Standalone operation; web UI and Cloud control"
+  "audio": "HDMI, 3.5 mm analog, microphone and line input; G.711u and AAC encoding at 32 to 256 Kbps"
+  "dimensions": "75 x 32 x 15 mm; 25 g"
+  "power": "USB-powered 5V/1A; 2.4 to 2.6 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/wireless-h-265-4k-srt-hdmi-encoder"
+    "title": "DDMALL HEV-4KW wireless encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Lower encode output resolutions (1080p60, 720p and below) are listed but only the 2160p30 ceiling is recorded as a mode."
+  - "The overview lists RTP among the streaming protocols while the specifications table omits it; both statements are preserved here."
+"research_status": "documented"
+"research_group": "encoded_oem"

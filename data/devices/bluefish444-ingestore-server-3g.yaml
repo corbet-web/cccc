@@ -1,0 +1,80 @@
+"id": "bluefish444-ingestore-server-3g"
+"brand": "Bluefish444"
+"model": "IngeSTore Server 3G"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.bluefish444.com/products/appliances/range/170013-ingestore-server/40-ingestore-server.html"
+"origin": "Australia"
+"summary": "3RU ingest server with an Epoch 4K Supernova S+ card capturing 4 HD/SD or 2 3G streams simultaneously."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone 3RU server; dual Xeon E5, 64 GB DDR, SSD system drive with redundancy, dual-port 10Gb Ethernet, Windows 10 Pro 64-bit"
+  "sdi_input": "4x SD/HD-SDI or 2x 3G-SDI via fitted Epoch 4K Supernova S+ card; Nvidia Quadro P2000 GPU"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "4 independent HD/SD streams or 2 3G streams from separate SDI sources; uncompressed, DV and DVCPRO50/HD free with licensed codec upgrades"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2K 23.98 to 60; up to 4 HD/SD streams or 2 3G streams simultaneously"
+      "source_url": "https://www.bluefish444.com/products/appliances/specifications/170013-ingestore-server/40-ingestore-server.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p/PsF 23.98 to 60; up to 4 HD/SD streams or 2 3G streams simultaneously"
+      "source_url": "https://www.bluefish444.com/products/appliances/specifications/170013-ingestore-server/40-ingestore-server.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.bluefish444.com/products/appliances/specifications/170013-ingestore-server/40-ingestore-server.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p 23.98 to 60; up to 4 HD/SD streams or 2 3G streams simultaneously"
+      "source_url": "https://www.bluefish444.com/products/appliances/specifications/170013-ingestore-server/40-ingestore-server.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed, DV and DVCPRO50/HD capture free; additional codecs via licence upgrade"
+  "encoded_host_output": "Files recorded to local and network-attached storage; no host capture driver"
+  "standalone_recording": "Local SSD and RAID storage plus 10Gb Ethernet to network-attached storage"
+  "os_support": "Windows 10 Pro 64-bit pre-configured"
+"notes":
+  - "Fitted capture card is the Epoch 4K Supernova S+, recorded separately; card-level specs were not copied here."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/appliances/range/170013-ingestore-server/40-ingestore-server.html"
+    "title": "IngeSTore Server intro page (3RU multi-channel ingest)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/appliances/specifications/170013-ingestore-server/40-ingestore-server.html"
+    "title": "IngeSTore Server specifications table (hardware, SDI I/O, formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

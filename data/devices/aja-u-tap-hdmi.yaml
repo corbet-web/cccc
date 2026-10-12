@@ -1,0 +1,61 @@
+"id": "aja-u-tap-hdmi"
+"brand": "AJA Video Systems"
+"model": "U-TAP HDMI"
+"category": "usb_capture"
+"manufacturer_url": "https://www.aja.com/products/u-tap-hdmi"
+"origin": "United States"
+"summary": "Bus-powered UVC/UAC HDMI 1.4a capture dongle to 1080p60 with driverless Mac/Windows/Linux ingest."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 (USB 3.2 Gen 1) UVC/UAC, bus-powered; USB 2.0 compatible at reduced capability"
+  "hdmi_input": "1x HDMI 1.4a input, 24/30/36-bit RGB/YUV; 2-channel embedded audio in"
+  "passthrough": "No loop output on the HDMI model"
+  "capture_summary": "HD/SD HDMI ingest to 1080p60 plus scaled USB rasters down to 176x144; host governs achievable formats"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV (UVC)"
+      "codec": null
+      "hdr": null
+      "conditions": "HDMI input; capture is 16-bit/pixel YUV with input truncated as required"
+      "source_url": "https://www.aja.com/products/u-tap-hdmi"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUV (UVC)"
+      "codec": null
+      "hdr": null
+      "conditions": "HDMI input or scaled USB raster; host-dependent"
+      "source_url": "https://www.aja.com/products/u-tap-hdmi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw UVC frames; encoded output depends on software"
+  "uvc_uac": "UVC/UAC stated; no driver install needed"
+  "audio": "2-channel HDMI embedded in (24-bit) captured as 2-channel 16-bit 48 kHz"
+  "os_support": "macOS, Windows, Linux (UVC/UAC)"
+  "dimensions": "3.3 x 2.4 x 1.0 in (83.82 x 60.96 x 25.4 mm); 0.3 lb (0.2 kg)"
+"notes":
+  - "Computer (VESA) HDMI inputs to 60 Hz and many scaled USB rasters are listed in the manual; only the two headline modes are recorded."
+  - "PsF formats are explicitly unsupported on the HDMI model."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states U-TAP does not support HDCP."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://d26ddnfpy9hzf8.cloudfront.net/aja-web/public/assets/support/files/8638/en/AJA_U-TAP_Manual_v1.5.6.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/u-tap-hdmi"
+    "title": "U-TAP HDMI product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://d26ddnfpy9hzf8.cloudfront.net/aja-web/public/assets/support/files/8638/en/AJA_U-TAP_Manual_v1.5.6.pdf"
+    "title": "U-TAP series manual v1.5.6"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

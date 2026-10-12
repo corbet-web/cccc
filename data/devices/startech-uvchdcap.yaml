@@ -1,0 +1,55 @@
+"id": "startech-uvchdcap"
+"brand": "StarTech.com"
+"model": "UVCHDCAP"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/uvchdcap"
+"summary": "Driverless UVC HDMI to USB-C/USB-A capture dongle for Windows, Mac and Linux; records 1080p60 with software encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 (USB-B device port) with included USB-C and USB-A cables; Thunderbolt 3 hosts; requires USB 3.0 or higher"
+  "hdmi_input": "HDMI input with 3.5 mm stereo line input"
+  "passthrough": "HDMI pass-through port for monitoring while capturing"
+  "capture_summary": "1080p60 UVC capture; encoding handled in software (H.264, MJPEG, MPEG-2/4 listed)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "UVC plug-and-play; capture format depends on software (OBS, StreamCatcher and others)"
+      "source_url": "https://media.startech.com/cms/pdfs/uvchdcap_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder documented; H.264/MJPEG/MPEG-2/MPEG-4 encoding handled in software"
+  "os_support": "Windows, macOS and Linux via UVC; works with third-party UVC software such as OBS"
+  "uvc_uac": "UVC stated"
+  "audio": "HDMI audio plus separate 3.5 mm stereo input"
+  "dimensions": "92.0 x 60.0 x 23.0 mm; 86 g; aluminum enclosure"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/uvchdcap_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states the device is HDCP compliant and will not capture copy protected video such as Blu-rays or Mac video output."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/uvchdcap_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/uvchdcap"
+    "title": "StarTech.com UVCHDCAP HDMI to USB-C video capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/uvchdcap_datasheet.pdf"
+    "title": "StarTech.com UVCHDCAP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The datasheet lists several software codecs without tying one to the 1080p60 timing, so format and codec are left null."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

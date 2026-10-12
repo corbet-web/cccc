@@ -1,0 +1,34 @@
+"id": "tevii-g406"
+"brand": "Tevii"
+"model": "G406"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g406.html"
+"summary": "4K ClickCast dongle pair with HDMI input and up to 2160p60 transmission."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI 2.0 input up to 2160p60 on the G406H transmitter; the G406C variant adds Type-C power and data"
+  "extension_output": "HDMI 2.0 output on the receiver up to 2160p60; multiple transmitters to one receiver"
+  "wireless_link": "WiFi 5 and WiFi 6 2T2R up to 1201 Mbps; up to 50 m in clear line of sight; about 100 ms latency; up to 70 Mbps bitrate"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 2.2 on the transmitter input and the receiver output."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/g406.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g406.html"
+    "title": "Tevii G406H and G406C 4K ClickCast Dongle"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "The G406C Type-C port is stated for power and data rather than video, so only HDMI is recorded as a video input."
+"research_status": "documented"
+"research_group": "encoded_oem"

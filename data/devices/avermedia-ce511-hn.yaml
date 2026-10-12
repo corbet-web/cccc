@@ -1,0 +1,40 @@
+"id": "avermedia-ce511-hn"
+"brand": "AVerMedia"
+"model": "CE511-HN"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"summary": "4K60 HDMI PCIe capture card without documented passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen2 x4"
+  "hdmi_input": "HDMI (4K60 video streams)"
+  "passthrough": "None documented"
+  "capture_summary": "3840x2160 at 60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=avermedia&product=ce511-hn"
+      "evidence_type": "seller"
+  "onboard_encoding": "Hardware H.265/HEVC encoder (per 2017 launch coverage; unconfirmed in distributor specs)"
+  "os_support": "Windows (DirectShow compatible)"
+  "dimensions": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=avermedia&product=ce511-hn"
+    "title": "CE511-HN distributor product listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.4gamer.net/games/234/G023421/20170602054/"
+    "title": "2017 launch coverage of the CE511 series (Japanese press)"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No live vendor spec page was found; specs rest on distributor listings, so formats and passthrough stay unknown."
+  - "2017 launch coverage describes a hardware H.265 encoder, now recorded above with its caveat; an analog-input sibling (CE511-MN) remains unconfirmed in distributor specs, so it is not recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

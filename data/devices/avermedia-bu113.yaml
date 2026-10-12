@@ -1,0 +1,58 @@
+"id": "avermedia-bu113"
+"brand": "AVerMedia"
+"model": "Live Streamer CAP 4K BU113"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/BU113"
+"summary": "Camera capture dongle recording 4K30 or 1080p60 HDR over USB 3.1 Gen 1; no loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1 Type-C (UVC, plug and play); USB 2.0 not supported"
+  "hdmi_input": "HDMI 2.0 (up to 2160p60 HDR / 1440p144)"
+  "passthrough": "None (capture output is USB only)"
+  "capture_summary": "2160p30 / 1080p60 HDR"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/BU113"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": true
+      "source_url": "https://www.avermedia.com/product-detail/BU113"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software encoding; no H.264/H.265 host output documented"
+  "os_support": "Windows; macOS; Android (4K recording stability caveats on Mac per vendor)"
+  "dimensions": "94.2 x 45.4 x 16 mm; 44.5 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes say copy-guarded (HDCP) input may fail to display, record or stream."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.co.jp/product-detail/BU113"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/BU113"
+    "title": "Live Streamer CAP 4K BU113 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/product-detail/BU113"
+    "title": "Live Streamer CAP 4K BU113 regional specifications (Japan)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/en/eol"
+    "title": "AVerMedia Japan EOL list"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Japan EOL list marks BU113 discontinued in September 2025."
+"research_status": "documented"
+"research_group": "professional_capture"

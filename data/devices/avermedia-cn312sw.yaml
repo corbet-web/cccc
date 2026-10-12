@@ -1,0 +1,43 @@
+"id": "avermedia-cn312sw"
+"brand": "AVerMedia"
+"model": "CN312SW"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CN312SW"
+"summary": "Dual-channel M.2 card with two 2K SDI inputs; records 1920x1080 at 60 on both channels."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 2280 Key M, PCIe Gen2 x4"
+  "sdi_input": "2-channel 2K SDI via BNC"
+  "passthrough": "None documented"
+  "capture_summary": "1920x1080 at 60 (2-channel)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2-channel recording"
+      "source_url": "https://professional.avermedia.com/product-detail/CN312SW"
+      "evidence_type": "manufacturer"
+  "video_format": "NV12, I420, YV12, YUY2, IYU2, BGR24, BGR32; 8-bit output with 10-bit video input supported; per-format frame-rate limits not established"
+  "onboard_encoding": "Not established"
+  "audio": "SDI embedded audio at 48 kHz"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux via V4L2 x64"
+  "dimensions": "22 x 80 x 26.3 mm; 3.3 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CN312SW"
+    "title": "CN312SW dual-channel 2K SDI M.2 frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Maximum input is 2048x1080 at 60; maximum recording is 1920x1080 at 60, so no 2048-wide capture mode is recorded."
+  - "CN312SW is the wide-temperature variant; CN312SC adds conformal coating with the same capture specs."
+"research_status": "documented"
+"research_group": "professional_capture"

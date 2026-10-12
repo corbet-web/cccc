@@ -1,0 +1,31 @@
+"id": "gomax-cv-c03s"
+"brand": "GoMax"
+"model": "CV-C03S"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/53"
+"origin": "Taiwan"
+"summary": "HDMI/DP/VGA to 3G/HD/SD-SDI scaler converter with low-jitter output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+    - "vga"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 1.3, DisplayPort 1.1 and VGA inputs with analog stereo audio"
+  "conversion": "Analog and digital inputs scaled and converted to 3G/HD/SD-SDI up to 1080p60 4:2:2"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "formats": "4:2:2 video sampling stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/53"
+    "title": "GoMax CV-C03S multi-input to SDI scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

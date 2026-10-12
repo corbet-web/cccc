@@ -1,0 +1,36 @@
+"id": "avmatrix-sc7030"
+"brand": "AVMATRIX"
+"model": "SC7030"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sc7030-multi-signal-to-sdi-hdmi-cross-converter/"
+"summary": "Multi-signal cross converter accepting SDI, HDMI, DVI-I, VGA and analog inputs with dual SDI plus HDMI outputs up to 1080p60 stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone converter; PC software control stated"
+  "hdmi_input": "HDMI input among selectable SDI/HDMI/DVI-I/VGA/CVBS/S-video/YPbPr inputs"
+  "sdi_input": "SDI input among selectable inputs; outputs 2 SDI plus 1 HDMI"
+  "passthrough": "No loop-out stated; 2 SDI outputs and 1 HDMI output from the selected input"
+  "capture_summary": "No capture; scaling cross-conversion appliance with up/down scaling and frame rate conversion to 1080p60 stated"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with 4:3/16:9 aspect conversion and analog audio embedding stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sc7030-multi-signal-to-sdi-hdmi-cross-converter/"
+    "title": "AVMATRIX SC7030 multi-signal to SDI/HDMI cross converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states up/down scaling, frame rate conversion, 4:3/16:9 aspect conversion, analog audio embedding, and DC 12V or USB-C 5V power with DIP-switch and PC software control."
+  - "Function/parameter tabs are spec images and were not transcribed; per-input timing limits not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

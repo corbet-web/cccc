@@ -1,0 +1,35 @@
+"id": "j5create-jvaw65"
+"brand": "j5create"
+"model": "JVAW65"
+"category": "extender"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jvaw65"
+"summary": "ScreenCast Mini HDMI casting kit; HDMI transmitter plus 1080p60 receiver with AirPlay and Miracast support stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "HDMI transmitter on the source device; HDMI receiver at the HDTV; plug and play"
+  "hdmi_input": "HDMI transmitter input for HDMI source devices; 1080p60 low-latency casting stated"
+  "extension_output": "Receiver HDMI output to the HDTV with dual display modes stated"
+  "wireless_link": "Dual-band 5 and 2.4 GHz wireless stated; AirPlay and Miracast casting from non-HDMI mobile devices"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "Wireless extension transport; no baseband capture or encode output"
+  "audio": "HDMI audio and video extension stated"
+"capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states DRM/HDCP compliance is only available when casting with the HDMI transmitter."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://en.j5create.com/products/jvaw65"
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jvaw65"
+    "title": "j5create JVAW65 ScreenCast Mini HDMI FHD Wireless Display Adapter - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Kit takes wired video through the HDMI transmitter; wireless casting from non-HDMI mobile devices uses cast protocols rather than a vendor-stated IP input, so only hdmi is recorded."
+"research_status": "documented"
+"research_group": "root-benchmarks"

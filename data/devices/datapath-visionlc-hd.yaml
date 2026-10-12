@@ -1,0 +1,51 @@
+"id": "datapath-visionlc-hd"
+"brand": "Datapath"
+"model": "VisionLC-HD"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd/"
+"summary": "Single-channel HDMI PCIe capture using LiveStream:Capture; spec table states 3840x2160p at 30 Hz."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen 1 x4 plug-in card, 103mm x 64mm (800 MB/s DMA)"
+  "hdmi_input": "Single HDMI channel at up to 297 Mpixel/s"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "3840x2160p at 30 Hz per spec table; page headline claims up to 4096x2160p at 30 fps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Maximum capture resolution in the spec table; RGB and YUV transfer formats listed without per-timing binding."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd/"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Page headline claim of up to 4096x2160p at 30 fps; conflicts with the 3840x2160 spec-table entry."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output with onboard colour space conversion and scaling; no H.264/H.265 output documented"
+  "os_support": "Linux, Windows 10, Windows 11, Windows Server 2019/2022"
+  "audio": "Stereo PCM audio via HDMI at 16-bit, 44.1/48/96 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd/"
+    "title": "VisionLC-HD product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page headline (4096x2160p at 30 fps) and the spec table (3840x2160p at 30 Hz) disagree; both are recorded and the conflict is flagged here."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

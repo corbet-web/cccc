@@ -1,0 +1,53 @@
+"id": "razer-ripsaw"
+"brand": "Razer"
+"model": "Ripsaw RZ20-01780"
+"category": "usb_capture"
+"manufacturer_url": "https://mysupport.razer.com/app/answers/detail/a_id/3602"
+"origin": "Brand origin not verified"
+"summary": "Original 2016 Ripsaw box: uncompressed 1080p60 capture over USB 3.0 from HDMI or component input with HDMI pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 3.0"
+  "hdmi_input": "HDMI input; capture rates not split by input in the vendor specification"
+  "analog_input": "Component video input with RCA L/R audio; capture rates not split by input in the vendor specification"
+  "passthrough": "HDMI pass-through from HDMI and component inputs; pass-through resolutions not stated"
+  "capture_summary": "1080p60 maximum (uncompressed); lower supported resolutions listed without frame rates"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "conditions": "Device-level maximum; vendor does not split the rate by HDMI or component input"
+      "source_url": "https://mysupport.razer.com/app/answers/detail/a_id/3602"
+      "evidence_type": "manufacturer"
+      "hdr": null
+  "onboard_encoding": "Uncompressed output stated; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10/8.1/7"
+  "audio": "HDMI digital audio or analog RCA L/R; 3.5 mm mic-in and aux-in mix-in inputs"
+  "dimensions": "130 x 86 x 17 mm; 183 g"
+"notes":
+  - "Only 1080p60 pairs a resolution with a frame rate in the vendor specification, so it is the only recorded mode; 1080i, 720p, 576p, 576i, 480p and 480i are listed without frame rates and are not recorded as modes."
+  - "The pixel format of the uncompressed output is not stated, so format and bit depth are left null."
+  - "The capture mode carries no input because the vendor states one device-level maximum without a per-input split."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://mysupport.razer.com/app/answers/detail/a_id/3602"
+    "title": "Razer Ripsaw RZ20-01780 support FAQ with full specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.razer.com/newsroom/product-news/enter-the-world-of-streaming-like-a-pro-with-razers-new-game-capture-card"
+    "title": "Razer 2016 launch announcement for the Ripsaw with specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://dl.razerzone.com/master-guides/Ripsaw/RipsawOMG-ENG.pdf"
+    "title": "Razer Ripsaw owner manual with technical specifications"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

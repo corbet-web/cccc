@@ -1,0 +1,41 @@
+"id": "tbs-2630asi"
+"brand": "TBS"
+"model": "2630ASI"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2630asi-professional-multi-channel-h.265-or-h.264-hdmi-encoder-to-asi-converter.html"
+"summary": "Fourteen-input HDMI encoder outputting ASI and IP simultaneously; H.265/H.264 encode to 1080p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet with web interface and front panel"
+  "hdmi_input": "14x HDMI 1.3a inputs; HDMI resolutions to 1920x1080"
+  "capture_summary": "Fourteen-channel H.265/H.264 encode to 1920x1080 with simultaneous ASI and IP output; per-size fps not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.tbsdtv.com/products/tbs2630asi-professional-multi-channel-h.265-or-h.264-hdmi-encoder-to-asi-converter.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 baseline and H.264 baseline/main/high profile encoding; 0.8 to 5 Mbps"
+  "encoded_host_output": "H.264/H.265 over UDP/RTP TS unicast and multicast; simultaneous DVB-ASI output; IP to ASI conversion"
+  "os_support": "Standalone operation with web interface"
+  "audio": "MP3 encoding"
+  "dimensions": "482 x 320.2 x 108 mm; 8 kg; 96 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2630asi-professional-multi-channel-h.265-or-h.264-hdmi-encoder-to-asi-converter.html"
+    "title": "TBS2630ASI multi-channel H.265/H.264 HDMI encoder to ASI converter specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No frame rate is stated for any encode size, so fps stays null rather than combining maxima."
+  - "No HDCP statement found on the page."
+"research_status": "partial"
+"research_group": "encoded_oem"

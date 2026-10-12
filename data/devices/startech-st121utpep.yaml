@@ -1,0 +1,34 @@
+"id": "startech-st121utpep"
+"brand": "StarTech.com"
+"model": "ST121UTPEP"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121utpep"
+"summary": "Point-to-point VGA-over-CAT5 kit to 80 m (1920x1200 at 50 m, 1280x1024 at 80 m) with single-adapter power from either end."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "TX plus RX pair; CAT5 RJ45 link; one adapter powers the pair from either end"
+  "passthrough": "Point-to-point extension to one remote display; mounting bracket included"
+  "capture_summary": "No capture; VGA extension appliance to 80 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "No audio path"
+  "dimensions": "3.9 x 5.4 x 1.0 in [100.0 mm x 13.8 cm x 25.0 mm]; 9.3 oz [263.0 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121utpep"
+    "title": "StarTech.com ST121UTPEP VGA extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121utpep_datasheet.pdf"
+    "title": "StarTech.com ST121UTPEP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Economy point-to-point member of the ST121 VGA series."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

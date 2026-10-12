@@ -1,0 +1,28 @@
+"id": "gomax-cv-147"
+"brand": "GoMax"
+"model": "CV-147"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/272"
+"origin": "Taiwan"
+"summary": "DVI direct plug-in extender over single Cat5 to 60 m."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone extender pair with direct plug-in receiver over Cat5/5e"
+  "dvi_input": "DVI 1.1 input; 1024x768 at 60 Hz extension stated"
+  "extension": "DVI transmission to 60 m at XGA 1024x768@60Hz and 25 m at UXGA 1920x1200@60Hz"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; single-Cat baseband transport"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/272"
+    "title": "GoMax CV-147 DVI extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Direct plug-in receiver needs no extra receiver supply."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

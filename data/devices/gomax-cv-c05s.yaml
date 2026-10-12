@@ -1,0 +1,37 @@
+"id": "gomax-cv-c05s"
+"brand": "GoMax"
+"model": "CV-C05S"
+"category": "converter"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/4"
+"origin": "Taiwan"
+"summary": "HDMI/DP/VGA/CVBS/YPbPr to HDMI scaler converter up to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+    - "vga"
+    - "analog"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 1.4, DisplayPort 1.1 and VGA inputs among digital and analog sources"
+  "conversion": "Analog and digital inputs scaled and converted to HDMI output up to 4K30 4:2:2 12-bit and 4K30 4:4:4 8-bit"
+  "capture_summary": "No capture; standalone video conversion appliance."
+  "onboard_encoding": "Not applicable; baseband conversion."
+  "audio": "Audio support stated for combined HDMI output"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.3 compliance; protected-content conversion policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/4"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/4"
+    "title": "GoMax CV-C05S multi-input scaler converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Multi-input scaler covering analog and digital sources in one box."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

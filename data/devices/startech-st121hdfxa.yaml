@@ -1,0 +1,40 @@
+"id": "startech-st121hdfxa"
+"brand": "StarTech.com"
+"model": "ST121HDFXA"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdfxa"
+"summary": "1080p60 HDMI-over-SC-fiber kit to 800 m (multimode) with bidirectional IR; 1080i to 1200 m on 50/125 fiber."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; SC fiber link; rack-mountable"
+  "hdmi_input": "HDMI input to 1080p60; fiber-grade reach table to 800 m at 1080p (50/125) or 350 m (62.5/125)"
+  "passthrough": "Point-to-point fiber extension with bidirectional 38 kHz IR communication"
+  "capture_summary": "No capture; 1080p HDMI fiber extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband fiber extension at 3.4 Gbps stated"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio extension stated"
+  "dimensions": "5.1 x 3.8 x 1.0 in [12.9 cm x 97.0 mm x 26.0 mm]; 16.1 oz [457.0 g]"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states an HDCP-encrypted source requires an HDCP-compliant display, and describes behaviour when a non-compliant display is detected."
+    "scope": "passthrough"
+    "status": "mixed"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121hdfxa_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdfxa"
+    "title": "StarTech.com ST121HDFXA HDMI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdfxa_datasheet.pdf"
+    "title": "StarTech.com ST121HDFXA datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Conditional HDCP handling is recorded as mixed rather than as a clean pass or block claim."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

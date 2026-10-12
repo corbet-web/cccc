@@ -1,0 +1,56 @@
+"id": "diamond-vc500se"
+"brand": "Diamond"
+"model": "VC500SE One-Touch Video Capture"
+"category": "usb_capture"
+"origin": "US brand"
+"summary": "USB 2.0 one-touch analog capture device for Windows and Mac with composite and S-Video inputs."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0, one-touch start/stop button"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "NTSC 720x480 at 30 fps; PAL 720x576 at 25 fps; MPEG-2, AVI and MOV formats"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG-2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "NTSC figure"
+      "source_url": "https://web.archive.org/web/20250116160202/https://www.diamondmm.com/product/diamond-vc500se-pc-and-mac-usb-2-0-one-touch-vhs-to-dvd-video-capture-device-with-easy-to-use-software-convert-edit-and-save-to-digital-files/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MPEG-2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PAL figure"
+      "source_url": "https://web.archive.org/web/20250116160202/https://www.diamondmm.com/product/diamond-vc500se-pc-and-mac-usb-2-0-one-touch-vhs-to-dvd-video-capture-device-with-easy-to-use-software-convert-edit-and-save-to-digital-files/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows 8/10/11 and macOS 10.15 and higher; CyberLink PowerDirector software"
+  "audio": "Analog audio input; still images to JPG or BMP"
+  "analog_input": "Composite RCA or S-Video in; NTSC and PAL standards"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250116160202/https://www.diamondmm.com/product/diamond-vc500se-pc-and-mac-usb-2-0-one-touch-vhs-to-dvd-video-capture-device-with-easy-to-use-software-convert-edit-and-save-to-digital-files/"
+    "title": "Archived Diamond VC500SE product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states USB 2.0 host, composite/S-Video inputs, NTSC/PAL figures, MPEG-2/AVI/MOV formats and Windows/Mac support."
+"notes":
+  - "Codec is left null because the listed formats are not mapped to modes."
+  - "Recorded separately from the VC500 because the bundle, software and OS support differ."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

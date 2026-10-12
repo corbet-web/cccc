@@ -1,0 +1,69 @@
+"id": "haivision-kb-mini"
+"brand": "Haivision"
+"model": "KB Mini Encoder/Transcoder (KulaByte Mini S-KB-SFF-1)"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20171110212043/https://www.haivision.com/products/kb-series/"
+"origin": "Canada"
+"summary": "Discontinued portable H.264/HEVC internet streaming appliance: baseband HD-SDI or HDMI capture to 1080p30 plus IP input, ABR cascades and local recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+    - "ip"
+  "host_interface": "Small-form-factor portable appliance; 43 x 165 x 190 mm, 2.1 kg, external 90 W fanless adapter"
+  "sdi_input": "One baseband HD-SDI input; baseband capture up to 1080i59.94 or 1080p30 with embedded audio"
+  "hdmi_input": "Baseband input is HD-SDI or HDMI (one baseband input); same 1080i/1080p30 capture limit"
+  "ip_input": "One IP H.264 or HEVC input supporting up to 1080p60"
+  "capture_summary": "H.264 ABR cascades to 1080p30 and HEVC to 720p60 for unreliable public-internet uplinks with SRT"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Baseband HD-SDI capture up to 1080p30; up to three 1080p30 encodes or one ABR cascade"
+      "source_url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Baseband HDMI capture up to 1080p30; up to three 1080p30 encodes or one ABR cascade"
+      "source_url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (High/Main/Baseline) ABR cascade 1080p down to 180p; HEVC Main up to one 720p60 encode; 4:2:2 sampling; CBR to 50 Mbps"
+  "encoded_host_output": "SRT/M2TS, RTMP, HLS and DASH to Akamai, Limelight and other CDNs; 608/708 captions"
+  "streaming_protocols": "SRT, RTMP, HLS, DASH"
+  "audio": "16 audio channels; AAC-LC/HE to 512 kbps"
+  "standalone_recording": "180 GB recording storage; H.264/HEVC MP4 file output"
+  "os_support": "Linux-based appliance with web UI; no host capture driver"
+"notes":
+  - "KulaByte heritage; the KB Mini is the portable member of the KB series alongside the KB Server and KB 4K."
+  - "HEVC 720p60 encode capability is documented but its input mapping is not separated, so no HEVC mode is recorded."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn-docs.av-iq.com/BIM/Haivision_KB_Series_Datasheet.pdf"
+    "title": "KB Series datasheet HDS16.1.5.0 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2016 Haivision Network Video datasheet mirrored on a dealer site; doc number printed in the file."
+  - "url": "https://web.archive.org/web/20171110212043/https://www.haivision.com/products/kb-series/"
+    "title": "KB Series product page (archived 2017-11-10; Mini/Server/4K lineup)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://doc.haivision.com/KB/5.9/"
+    "title": "KB Encoder/Transcoder InfoCenter documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

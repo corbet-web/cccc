@@ -1,0 +1,54 @@
+"id": "uray-uhe265-4s-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-4S-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-259.html"
+"summary": "4-channel 4K HDMI to IP encoder, 4K30 and 1080p60 per input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 x HDMI, HDCP supported without version stated"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4K30 and 1080p60 H.265/H.264/MJPEG over IP per input"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.szuray.com/h-pd-259.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.szuray.com/h-pd-259.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264, MJPEG; 4 streams per input"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Page states maximum 60fps at 1080p and below with maximum 30fps at 4K; the two modes follow that split."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support without a version; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.szuray.com/h-pd-259.html"
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-259.html"
+    "title": "URayTech UHE265-4S-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

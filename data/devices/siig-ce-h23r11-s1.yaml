@@ -1,0 +1,29 @@
+"id": "siig-ce-h23r11-s1"
+"brand": "SIIG"
+"model": "USB 3.0 HDMI Capture Adapter Plus CE-H23R11-S1"
+"category": "usb_capture"
+"origin": "US brand; TAA compliant advertised"
+"summary": "Lead-only record: USB 3.0 HDMI capture adapter named in SIIG trade listings; specs unverified."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 per product name; not verified in opened sources"
+  "hdmi_input": "HDMI input implied by product name only"
+  "passthrough": "Not documented"
+  "capture_summary": "Capture specs not established"
+  "capture_modes": []
+  "onboard_encoding": null
+  "os_support": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=siig&product=ju-av0012-s1&viewport=mobile"
+    "title": "SIIG trade directory listing naming CE-H23R11-S1"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Related-products entry names CE-H23R11-S1 as USB 3.0 HDMI Capture Adapter Plus with no specs."
+"notes":
+  - "Unverified lead: only the product name is established. No specs are copied from sibling SIIG capture boxes."
+"research_status": "unverified_lead"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,85 @@
+"id": "blackmagic-video-assist-12g-7in"
+"brand": "Blackmagic Design"
+"model": "Video Assist 7\" 12G HDR"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist"
+"summary": "7-inch Ultra HD HDR monitor-recorder with 12G-SDI and HDMI 2.0a inputs and mini XLR audio; records 10-bit ProRes, DNxHR and Blackmagic RAW across dual SD cards or USB disk."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone monitor-recorder; USB Type-C 3.1 Gen 1 for external drive recording, webcam out, setup and updates"
+  "hdmi_input": "1 x HDMI 2.0a video input; supported formats up to 2160p60"
+  "capture_summary": "2160p60 ProRes, DNxHR and Blackmagic RAW recording to dual SD cards or USB disk"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "bit_depth": 10
+      "input": "hdmi"
+      "conditions": "Recording to SD card or external USB disk with dual-slot relay; vendor describes 10-bit 4:2:2 ProRes recording in all HD, Ultra HD, 2K and 4K DCI formats up to 2160p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "bit_depth": 10
+      "input": "sdi"
+      "conditions": "Recording to SD card or external USB disk with dual-slot relay; vendor describes 10-bit 4:2:2 ProRes recording in all HD, Ultra HD, 2K and 4K DCI formats up to 2160p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "DNxHR"
+      "codec": "DNxHR"
+      "bit_depth": 10
+      "input": "hdmi"
+      "conditions": "Recording to SD card or external USB disk with dual-slot relay; vendor describes 10-bit 4:2:2 DNx recording in all HD, Ultra HD, 2K and 4K DCI formats up to 2160p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "DNxHR"
+      "codec": "DNxHR"
+      "bit_depth": 10
+      "input": "sdi"
+      "conditions": "Recording to SD card or external USB disk with dual-slot relay; vendor describes 10-bit 4:2:2 DNx recording in all HD, Ultra HD, 2K and 4K DCI formats up to 2160p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": null
+      "format": "Blackmagic RAW"
+      "codec": "Blackmagic RAW"
+      "input": "sdi"
+      "conditions": "Recording to SD card or external USB disk from supported cameras only; recorded resolution follows the camera output and is not stated per format on the spec page."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "10-bit ProRes and DNxHR plus Blackmagic RAW recording to dual UHS-II SD cards or external USB disk; USB webcam output"
+  "os_support": "Mac and Windows utility software"
+  "audio": "16 channels embedded SDI audio; 8 channels embedded HDMI audio; 2 x mini XLR analog inputs with phantom power"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicvideoassist/techspecs"
+    "title": "Video Assist technical specifications (Video Assist 7 inch 12G HDR section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists HDR10 and HLG with HDR file tagging and auto-detection on SDI and HDMI, but per-mode HDR recording is not explicit, so HDR stays null."
+  - "Dual UHS-II SD slots allow card relay for uninterrupted recording; 4K DCI recording covers 23.98/24/25/29.97/30p per the vendor format tables."
+"research_status": "documented"
+"research_group": "professional_capture"

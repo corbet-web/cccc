@@ -1,0 +1,72 @@
+"id": "aja-kona-lhe-plus"
+"brand": "AJA Video Systems"
+"model": "KONA LHe Plus"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-lhe-plus"
+"origin": "United States"
+"summary": "HD/SD PCIe card with 1.5G-SDI and analog inputs capturing 1080p to 30p and 720p to 60p."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "4-lane PCIe 1.0"
+  "sdi_input": "1.5G-SDI (SMPTE 292M) plus 270 Mbps SDI (SMPTE 259M-C) input; no 3G/12G listed"
+  "analog_input": "Composite/S-video plus HD/SD component YPbPr/RGB input"
+  "passthrough": "Matching SDI and analog outputs; loop mode not established as capture"
+  "capture_summary": "HD/SD ingest with 1080p to 30 and 720p to 60 per vendor shorthand"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1.5G-SDI input; 1080p tier per vendor shorthand to 30, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/kona-lhe-plus"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1.5G-SDI input; 720p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/kona-lhe-plus"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.aja.com/products/kona-lhe-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "audio": "8-channel SDI embedded audio plus AES/EBU via breakout"
+  "os_support": "macOS, Windows and Linux via AJA Desktop Software"
+"notes":
+  - "No HDMI input is listed on this card; do not confuse with KONA LHi."
+  - "Predates HDR; no HDR statement exists for this model."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-lhe-plus"
+    "title": "KONA LHe Plus product page (formats, SDI and analog inputs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-lhe-plus/spec-sheet.pdf"
+    "title": "KONA LHe Plus spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

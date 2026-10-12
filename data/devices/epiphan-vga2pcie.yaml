@@ -1,0 +1,27 @@
+"id": "epiphan-vga2pcie"
+"brand": "Epiphan Video"
+"model": "VGA2PCIe"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/old-pdfs/frame_grabber_install_guide.pdf"
+"summary": "PCIe VGA frame grabber card with a single VGA input; no resolution-plus-fps mode established."
+"specs":
+  "host_interface": "PCIe 1x card; installs in 1x, 4x, 8x or 16x PCIe slots"
+  "input_interfaces":
+    - "vga"
+  "vga_input": "Single VGA IN port for VESA-compatible VGA sources"
+  "capture_summary": "Captures VGA images to the workstation over PCIe; no combined capture mode established in opened sources"
+  "os_support": "Windows video capture workstation per vendor install guide"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/old-pdfs/frame_grabber_install_guide.pdf"
+    "title": "Frame grabber install guide (vendor PDF)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Covers PCIe frame grabbers including the VGA2PCIe card: 1x card, single VGA IN port, slot and workstation requirements."
+"offers": []
+"notes":
+  - "Manual describes connection without stating capture resolutions or rates, so no capture mode is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

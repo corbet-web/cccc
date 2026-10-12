@@ -1,0 +1,79 @@
+"id": "aja-ki-pro-go"
+"brand": "AJA Video Systems"
+"model": "Ki Pro GO"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/ki-pro-go"
+"origin": "United States"
+"summary": "Discontinued portable 4-channel H.264 HD/SD recorder (HEVC is GO2-only) from 4x HDMI plus 4x SDI to USB or NAS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; Gigabit Ethernet for control plus network recording"
+  "hdmi_input": "4x HDMI Type A v1.4a inputs (4:4:4 RGB 8/10-bit, 4:2:2 8/10/12-bit, 4:2:0 8-bit) plus 4x 3G-SDI inputs; deinterlacing for recording; looping reference input"
+  "passthrough": "SDI plus HDMI monitor outputs with matrix multiview; loop semantics not established as capture"
+  "capture_summary": "1-4 channels of HD/SD to 1080p60 simultaneously; multi-channel needs identical raster and rate on all sources"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264 (.MP4)"
+      "codec": "H.264/MPEG-4"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; up to 25 Mbps recorded per AJA spec sheet; up to 4 simultaneous channels with identical raster and rate"
+      "source_url": "https://www.aja.com/products/ki-pro-go/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264 (.MP4)"
+      "codec": "H.264/MPEG-4"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; up to 25 Mbps recorded per AJA spec sheet; up to 4 simultaneous channels with identical raster and rate"
+      "source_url": "https://www.aja.com/products/ki-pro-go/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "H.264 (.MP4)"
+      "codec": "H.264/MPEG-4"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; 720p tier per vendor shorthand, pixel dimensions not stated; recording converted to progressive"
+      "source_url": "https://www.aja.com/products/ki-pro-go/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "H.264 (.MP4)"
+      "codec": "H.264/MPEG-4"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; 720p tier per vendor shorthand, pixel dimensions not stated; recording converted to progressive"
+      "source_url": "https://www.aja.com/products/ki-pro-go/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 to 25 Mbps; no HEVC on this model"
+  "encoded_host_output": "File recording to USB/NAS only; no host streaming output"
+  "standalone_recording": "5x USB ports plus SMB/NAS network recording with redundant mapping"
+  "audio": "AAC-LC 2-channel per recording channel to 320 kbps"
+  "os_support": "Web UI for control; no host capture driver"
+"notes":
+  - "Replaced by Ki Pro GO2; do not attribute HEVC to this model."
+  - "The AJA spec-sheet bitrate figure is 25 Mbps and governs here."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ki-pro-go"
+    "title": "Ki Pro GO product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ki-pro-go/spec-sheet.pdf"
+    "title": "Ki Pro GO spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

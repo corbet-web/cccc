@@ -6,6 +6,8 @@
 "manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
 "summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.0 UVC"
   "hdmi_input": "HDMI 2.0, 3840x2160p60"
   "passthrough": "3840x2160p60"
@@ -19,9 +21,59 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": "Cinematic 4K24 recording also supported"
       "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Standalone high frame rate recording"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": false
+      "os": null
+      "input": "hdmi"
+      "conditions": "To PC via USB 3.0 Type-C UVC; HDR content not supported"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": false
+      "os": null
+      "input": "hdmi"
+      "conditions": "To PC via USB 3.0 Type-C UVC; HDR content not supported"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": false
+      "os": null
+      "input": "hdmi"
+      "conditions": "To PC via USB 3.0 Type-C UVC; HDR content not supported"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps with selectable 8/16/24/32/50 Mbps"
   "encoded_host_output": "NV12, YUY2 and MJPEG listed for USB host capture; onboard H.264/H.265 record local files."
   "standalone_recording": "USB storage / micro SD"
   "hdr_capture": "No HDR input support stated"
@@ -37,6 +89,11 @@
 "hdcp_claims":
   - "statement": "Manufacturer says protected sources are unsupported"
     "scope": "unspecified"
+    "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+  - "statement": "Product page states that any HDCP protected sources are not supported; spec table lists HDCP 2.2."
+    "scope": "capture"
     "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
     "evidence_type": "manufacturer"
     "status": "claimed_blocked"
@@ -58,10 +115,10 @@
   - "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro-max/"
     "title": "Cloner Alliance UHD Pro Max CA-989UPM"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Re-verified 2026-10-11: 4K30 and 1080p60 standalone, 4K60 to PC in NV12 YUY2 MJPEG, 4K60 passthrough under 100 ms, HDR not supported."
 "notes":
-  - "PC up-to-4K60 claim does not establish H26x UVC output; exact USB format matrix not extracted."
+  - "PC up-to-4K60 claim is now recorded as explicit NV12, YUY2 and MJPEG host modes; onboard H.264/H.265 record local files only."
   - "Stock conflict: product index says SOLD OUT, direct model page says IN STOCK; confirm checkout."
 "research_status": "documented"
 "research_group": "encoded_oem"

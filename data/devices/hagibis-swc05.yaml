@@ -1,0 +1,31 @@
+"id": "hagibis-swc05"
+"brand": "Hagibis"
+"model": "SWC05"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Switch 2 portable TV dock with USB-C capture port and HDMI loop-out; capture resolution not transcribed."
+"specs":
+  "host_interface": "USB-C port doubles as power supply and capture port; data cable required for capture"
+  "video_inputs_note": "Switch video enters over the USB-C dock connection; the HDMI port is an output to TV or monitor, so no enum input interface is listed"
+  "passthrough": "HDMI output to TV or monitor, including simultaneous dock with capture and loop-out mode"
+  "capture_summary": "Capture confirmed via OBS device selection; resolution table is image-only"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "OBS workflow documented"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://manuals.plus/hagibis/swc05-switch-2-video-capture-card-portable-tv-dock-manual"
+    "title": "Hagibis SWC05 Switch 2 Video Capture Card Portable TV Dock manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Third-party transcription of the vendor manual. Text covers capture/loop-out modes and OBS setup; the parameter table is image-only and could not be transcribed."
+"notes":
+  - "No capture mode is recorded because the manual text states no resolution and the parameter table image could not be opened."
+  - "No vendor storefront page was found under this model number, so manufacturer_url is left empty rather than guessed."
+  - "Do not confuse with the display-only Switch2 Portable TV Dock (ASIN B0G11V69C1), which has no capture path."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

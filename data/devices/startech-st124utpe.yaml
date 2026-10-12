@@ -1,0 +1,34 @@
+"id": "startech-st124utpe"
+"brand": "StarTech.com"
+"model": "ST124UTPE"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st124utpe"
+"summary": "4-port VGA-over-CAT5 extender/splitter chassis driving four monitors to 300 m via STUTPRXL receivers; 1920x1200 at 50 m with three-level cascading."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Transmitter/chassis only; 4 RJ45 remote ports; receivers sold separately"
+  "passthrough": "Four remote legs plus cascading to three levels for larger signage walls"
+  "capture_summary": "No capture; 4-way VGA distribution chassis to 300 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "No audio path"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st124utpe"
+    "title": "StarTech.com ST124UTPE 4-port VGA extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st124utpe_datasheet.pdf"
+    "title": "StarTech.com ST124UTPE datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "UTPE-series chassis using STUTPRXL receivers (not separately catalogued; no usable vendor source found for that receiver SKU)."
+  - "Distance table: 1920x1200 at 50 m, 1600x1200 at 100 m, 1280x1024 at 180 m, 1024x768 at 200 m, 800x600 at 300 m."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,59 @@
+"id": "diamond-vc500"
+"brand": "Diamond"
+"model": "VC500 One-Touch Video Capture"
+"category": "usb_capture"
+"origin": "US brand"
+"summary": "USB 2.0 one-touch analog capture dongle with composite and S-Video inputs; 720x480 NTSC and 720x576 PAL."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "NTSC 720x480 at 30 fps; PAL 720x576 at 25 fps; MPEG-4/MPEG capture formats"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "NTSC figure"
+      "source_url": "https://www.bhphotovideo.com/c/product/886667-REG/diamond_vc500_usb_video_capture.html"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "PAL figure"
+      "source_url": "https://www.bhphotovideo.com/c/product/886667-REG/diamond_vc500_usb_video_capture.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows 10/8/7/Vista/XP per retail spec; no Mac support stated on cited page"
+  "audio": "Composite RCA audio input; still images to JPG or BMP"
+  "analog_input": "Composite RCA video and S-Video in; NTSC and PAL standards"
+  "dimensions": "9.6 x 3.3 x 1.5 cm; 68 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/886667-REG/diamond_vc500_usb_video_capture.html"
+    "title": "Diamond VC500 retail spec page"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "States USB 2.0 host, composite/S-Video inputs, NTSC 720x480 at 30 fps, PAL 720x576 at 25 fps and MPEG-4/MPEG capture formats."
+"notes":
+  - "Codec is left null because the listed formats (MPEG 4, MPEG, MPEG) are not mapped to modes."
+  - "Diamond Multimedia gives a Canoga Park, California address on its vendor pages, supporting the US brand origin."
+  - "VC500SE, VC500MAC and legacy-chip VC500CXT variants are recorded separately."
+  - "Correction 2026-10-11: removed the Mac-support claim for this SKU because the cited B&H page is Windows-only with no Mac mention; Mac support belongs to the sibling VC500MAC page, which this record does not cite."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

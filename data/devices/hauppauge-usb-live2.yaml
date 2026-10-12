@@ -1,0 +1,48 @@
+"id": "hauppauge-usb-live2"
+"brand": "Hauppauge"
+"model": "USB-Live2 610"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_usblive2.html"
+"summary": "USB analog video digitizer with S-Video and composite input; MPEG-2 recording at 720x480 NTSC or 720x576 PAL."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 or 3.0"
+  "analog_input": "S-Video and composite video with left and right stereo audio"
+  "capture_summary": "SD MPEG-2 capture at 720x480 (NTSC) or 720x576 (PAL)"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "input": "analog"
+      "conditions": "NTSC; frame rate not stated"
+      "source_url": "https://www.hauppauge.com/pages/products/data_usblive2.html"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "input": "analog"
+      "conditions": "PAL; frame rate not stated"
+      "source_url": "https://www.hauppauge.com/pages/products/data_usblive2.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-2 video files; hardware encoder not documented"
+  "os_support": "Windows 11, 10, 8.1, 8, 7; Linux driver via Ubuntu PPA, no Linux application"
+  "audio": "Left and right stereo audio input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_usblive2.html"
+    "title": "Hauppauge USB-Live2 product page, model 00610"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page also describes 4:2:2 sampling at up to 720p; the spec table caps digitizing at 720x480 for NTSC, which is what is recorded here."
+  - "Still-image snapshot to JPEG and BMP is stated but not recorded as a capture mode."
+"research_status": "documented"
+"research_group": "root-benchmarks"

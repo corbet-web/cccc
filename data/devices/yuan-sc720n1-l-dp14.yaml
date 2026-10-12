@@ -4,14 +4,16 @@
 "category": "pcie_capture"
 "origin": "Taiwan"
 "manufacturer_url": "https://www.yuan.com.tw/product/7"
-"summary": "4K120raw capture and loop;8Kinput also advertised"
+"summary": "4K120 raw capture and loop; 8K input also advertised"
 "specs":
-  "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A"
+  "input_interfaces":
+    - "displayport"
+  "onboard_encoding": "Manufacturer built-in hardware encode N/A"
   "encoded_host_output": "Raw pixel data"
-  "host_interface": "PCIeGen2x8"
-  "hdmi_input": "DP1.4a;not HDMI"
-  "passthrough": "DP1.4a loop-through;8K30/4K120 manufacturer-listed"
-  "capture_summary": "4K120raw capture and loop;8Kinput also advertised"
+  "host_interface": "PCIe Gen2 x8"
+  "dp_input": "DP 1.4a; not HDMI"
+  "passthrough": "DP 1.4a loop-through; 8K30 / 4K120 manufacturer-listed"
+  "capture_summary": "4K120 raw capture and loop; 8K input also advertised"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -20,9 +22,9 @@
       "codec": null
       "source_url": "https://www.yuan.com.tw/product/7"
       "evidence_type": "manufacturer"
-  "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels"
-  "audio": "Stereo16bit32–48kHz"
-  "dimensions": "134.21x68.9mm"
+  "os_support": "Windows / Linux 4.8+; ARM / Jetson selected models"
+  "audio": "Stereo 16-bit 32-48 kHz"
+  "dimensions": "134.21x68.9 mm"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -45,6 +47,6 @@
     "checked_at": "2026-10-10"
     "notes": ""
 "notes":
-  - "Manufacturer resolution list explicitly includes3840x2160/4096x2160 at120fps. Maximum8K30/25;per-formatcapture limits not separately tabulated."
+  - "Manufacturer resolution list explicitly includes 3840x2160 / 4096x2160 at 120fps. Maximum 8K30 / 25; per-format capture limits not separately tabulated."
 "research_status": "partial"
 "research_group": "professional_capture"

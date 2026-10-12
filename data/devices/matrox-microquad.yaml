@@ -1,0 +1,34 @@
+"id": "matrox-microquad"
+"brand": "Matrox Video"
+"model": "Matrox MicroQuad Quad SDI to HDMI Multiviewer"
+"category": "hdmi_processor"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/#microquad"
+"summary": "Pocket multiviewer showing up to four 3G/HD/SD-SDI feeds on one HDMI display in quadrant or full-screen view."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone; no host bus; Windows remote application over mini-USB Type B"
+  "sdi_input": "Up to 4x SDI inputs (3G-SDI, HD-SDI or SD-SDI)"
+  "video_output": "Single HDMI display output; quadrant view or full-screen view of one input with labels and audio selection"
+  "capture_summary": "No capture; live multiview monitoring appliance with 10-bit scaling engine"
+  "capture_modes": []
+  "os_support": "Standalone operation; optional Windows-based remote application"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_micro-quad_datasheet.pdf"
+    "title": "MicroQuad datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/en/support/legacy/"
+    "title": "Matrox legacy products support page listing MicroQuad"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Categorized as an HDMI processor (multiviewer) rather than a converter because it composites four inputs into one monitored HDMI picture."
+  - "Datasheet states non-genlocked SDI inputs are synchronized on the HDMI output; per-input timing tables not established."
+  - "No HDCP statement found in the datasheet."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,210 @@
+"id": "umagicap-umx70"
+"brand": "UMAGICAP"
+"model": "UMX70"
+"category": "usb_capture"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/umx70"
+"summary": "USB Type-C UVC capture card; records 4K60 MJPEG or 4K30 NV12/I420 with HDR/VRR HDMI passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C, plug and play, UVC, no driver required"
+  "hdmi_input": "HDMI 2.0 input and loop output"
+  "passthrough": "2160p60 HDR, 1440p120, 1080p240; 4K and 1080p VRR pass-through"
+  "capture_summary": "4K60 MJPEG / 4K30 NV12-I420; 1440p60 NV12-I420-MJPEG / 1440p50 YUY2; 1080p120 NV12 / 1080p60 I420-YUY2-RGB24-MJPEG; 720p60 NV12-I420-YUY2-RGB24-MJPEG"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Driverless UVC; host OS list not established"
+  "hdr_capture": "HDR support claimed without a bound capture mode; no mode marked HDR"
+  "hdr_passthrough": "2160p60 HDR stated"
+  "vrr": "Yes, on passthrough (4K 48-60 Hz, 1080p 48-120 Hz; YCbCr 420 VRR unsupported)"
+  "audio": "HDMI 2.0 embedded audio; 3.5 mm line in, mic and AUX"
+  "uvc_uac": "UVC stated"
+  "edid_controls": "unknown"
+  "latency": "Ultra-low latency claimed without a figure"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "Panel display reports HDR, VRR, temperature, resolution and USB connection status in real time."
+  - "HDR and VRR are passthrough claims; no HDR capture mode is stated, so no mode carries hdr true."
+"research_status": "documented"
+"research_group": "encoded_oem"

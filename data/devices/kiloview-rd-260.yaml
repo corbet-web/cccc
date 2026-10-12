@@ -1,0 +1,33 @@
+"id": "kiloview-rd-260"
+"brand": "Kiloview"
+"model": "RD-260"
+"category": "ip_decoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/rack/rd-260/"
+"summary": "Rack HD decoding card for RU01/RU03: 4 simultaneous 1080p60 H.264/H.265 streams to dual HDMI plus 3G-SDI outputs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Ethernet on card; powered by RU01/RU03 chassis; web UI"
+  "capture_modes": []
+  "video_output": "3G-SDI plus dual HDMI outputs with simultaneous multi-interface output at 1080p60"
+  "decode_summary": "4-channel simultaneous 1080p60 H.264/H.265 decoding"
+  "stream_input": "NDI HB, NDI HX2/HX3, SRT, RTMP, HLS, UDP, RTP, RTSP"
+  "os_support": "Web UI with preview plus PVW/PGM monitoring; chassis-level management"
+  "multiview": "1/2/3/4 grids"
+  "chassis": "Kiloview RU01 or RU03 rackmount chassis; decode-only card, no baseband input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/rack/rd-260/"
+    "title": "Kiloview RD-260 HD Video Decoding Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4x 1080p60 H.264/H.265 decode with SDI plus dual HDMI outputs, RU01/RU03."
+"notes":
+  - "Decoder card with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "The spec table is shared with the RD-350; only the RD-260 HD statements are used here."
+  - "No HDR or HDCP statement was found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

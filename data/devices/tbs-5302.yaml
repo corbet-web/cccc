@@ -1,0 +1,47 @@
+"id": "tbs-5302"
+"brand": "TBS"
+"model": "5302"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs5302-1080p-usb3-0-hdmi-video-capture-card.html"
+"summary": "USB 3.0 plug-and-play HDMI capture device with 1080p60 input and output, UVC/UAC and HDMI loop out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; UVC and UAC, plug and play"
+  "hdmi_input": "HDMI 1.4 input; timings to 1920x1080p60"
+  "passthrough": "HDMI loop out for connecting another display while streaming"
+  "capture_summary": "1080p60 video output over USB"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.tbsdtv.com/products/tbs5302-1080p-usb3-0-hdmi-video-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "os_support": "Windows 10/8.1, Windows 7 SP1 with driver, Linux kernel 2.6.38 and above"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI embedded plus 3.5 mm microphone input"
+  "dimensions": "88 x 63 x 22 mm; under 2.5 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page says the card can support HDCP 1080P with 60FPS; whether that means capture or loop output is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs5302-1080p-usb3-0-hdmi-video-capture-card.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs5302-1080p-usb3-0-hdmi-video-capture-card.html"
+    "title": "TBS5302 1080P USB3.0 HDMI video capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output pixel format is not stated, so format and bit depth stay null."
+  - "1080i input timings are listed but not recorded as progressive modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,44 @@
+"id": "matrox-rt-x2"
+"brand": "Matrox Video"
+"model": "RT.X2 (analog/DV editing and capture)"
+"category": "other"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Internal NLE accelerator card with analog breakout-box capture for Adobe Premiere Pro."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Internal editing card with analog breakout box for Adobe Premiere Pro capture"
+  "analog_input": "Component, composite and S-Video through the breakout box; component for HD sequences"
+  "passthrough": "No loop-through input documented"
+  "capture_summary": "Analog capture to Matrox AVI and M2V editing codecs in Premiere Pro sequences"
+  "capture_modes":
+    - "width": 1440
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Interlaced 1080i input captured to 1440x1080i MPEG-2 I-frame HD AVI in a 1440x1080i sequence; 29.97/25 field rate follows the sequence standard"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_rtx2_user_guide.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Realtime effects acceleration; capture to Matrox DV, DVCAM, DVCPRO and MPEG-2 I-frame codecs"
+  "os_support": "Adobe Premiere Pro capture workflows"
+  "audio": "Analog audio through the breakout box to the sound-card line input; stereo or mono WAV capture"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_rtx2_user_guide.pdf"
+    "title": "RT.X2 user guide with capture settings (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy product; the guide covers RT.X2, RT.X2 LE and RT.X2 SD, with the SD model limited to SD sequences."
+  - "DV and HDV capture runs over the 1394 interface, which has no catalogue input type, so only the analog path is modelled."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,85 @@
+"id": "umagicap-uma240"
+"brand": "UMAGICAP"
+"model": "UMA240"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/uma240"
+"summary": "3-inch portable composite and S-Video recorder; records NTSC as 1080p30 or 480p30, PAL as 1080p25 or 576p25, H.264 MP4."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB to PC (UVC preview and TF card disk mode); storage via USB and TF card"
+  "analog_input": "Composite AV and S-VIDEO; NTSC 480i60, PAL 576i50"
+  "passthrough": "HDMI bypass up to 1080p60"
+  "capture_summary": "NTSC records 480p30 or 1080p30; PAL records 576p25 or 1080p25; H.264 MP4"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC 480i60 input recorded as 1080p30"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC input recorded as 480p30"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL 576i50 input recorded as 1080p25"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL input recorded as 576p25"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4"
+  "encoded_host_output": "Not established"
+  "standalone_recording": "USB flash up to 1 TB, TF card up to 1 TB; timed recordings 1 to 999 minutes"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "AUX in and out via 3.5 mm; MP3 recording from AUX at 128 / 192 / 320 kbps; 48 kHz sampling"
+  "os_support": "Not established; UVC preview with OBS / VLC stated"
+  "uvc_uac": "UVC/UAC stated; encoded UVC format unspecified"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "HDMI connector is an output (bypass) only; the inputs are composite AV and S-VIDEO."
+  - "Adapter output 5 V / 1 A."
+"research_status": "documented"
+"research_group": "encoded_oem"

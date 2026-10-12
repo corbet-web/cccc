@@ -1,0 +1,55 @@
+"id": "clearclick-4k-hd-video-capture-box-ultimate-usb-edition"
+"brand": "ClearClick"
+"model": "4K HD Video Capture Box Ultimate (USB Edition)"
+"category": "usb_capture"
+"manufacturer_url": "https://www.clearclick.com/products/4k-hd-video-capture-box-ultimate-usb-edition-record-live-stream-4k30-or-1080p-from-4k60-hdr-hdmi-gaming-systems-camcorders-dslrs"
+"origin": "Brand origin not verified"
+"summary": "Discontinued USB 3.0 host capture device with 4K30 SDR recording and 1080p60 HDR recording from 4K60 HDR sources."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 plug-and-play host capture and live streaming"
+  "hdmi_input": "HDMI sources up to 4K60 HDR accepted and passed through"
+  "passthrough": "Pass-through of sources up to 4K60 HDR"
+  "capture_summary": "4K30 SDR recording or live streaming; 1080p60 HDR recording or live streaming"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "conditions": "PC capture via included UXPlayer software; Mac capture via QuickTime"
+      "source_url": "https://www.clearclick.com/products/4k-hd-video-capture-box-ultimate-usb-edition-record-live-stream-4k30-or-1080p-from-4k60-hdr-hdmi-gaming-systems-camcorders-dslrs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "conditions": "HDR recording needs a PC with the included UXPlayer software"
+      "source_url": "https://www.clearclick.com/products/4k-hd-video-capture-box-ultimate-usb-edition-record-live-stream-4k30-or-1080p-from-4k60-hdr-hdmi-gaming-systems-camcorders-dslrs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Host-dependent recording; onboard codec unstated"
+  "os_support": "Windows 10/8/7; Mac OS X 10.10+; Linux Ubuntu 14.04+; OBS and XSplit stated; UXPlayer PC-only for 4K30 and HDR capture; QuickTime on Mac without HDR"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "Input and passthrough maxima (4K60 HDR) are kept separate from the recording maxima."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes the device will not record, live stream or pass through from copyrighted or content-protected HDMI sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/4k-hd-video-capture-box-ultimate-usb-edition-record-live-stream-4k30-or-1080p-from-4k60-hdr-hdmi-gaming-systems-camcorders-dslrs"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/4k-hd-video-capture-box-ultimate-usb-edition-record-live-stream-4k30-or-1080p-from-4k60-hdr-hdmi-gaming-systems-camcorders-dslrs"
+    "title": "4K HD Video Capture Box Ultimate (USB Edition)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

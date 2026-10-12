@@ -6,6 +6,8 @@
 "manufacturer_url": ""
 "summary": "4K30 H26x local files; 4K60 MJPEG USB host output"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.0 UVC"
   "hdmi_input": "HDMI 2.0, 3840x2160p60"
   "passthrough": "3840x2160p60"
@@ -17,8 +19,9 @@
       "format": "standalone storage"
       "codec": "H.264/H.265"
       "bit_depth": null
-      "hdr": null
+      "hdr": false
       "os": null
+      "input": "hdmi"
       "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
       "evidence_type": "seller"
     - "width": 3840
@@ -27,15 +30,16 @@
       "format": "USB UVC"
       "codec": "MJPEG"
       "bit_depth": null
-      "hdr": null
+      "hdr": false
       "os": null
+      "input": "hdmi"
       "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
       "evidence_type": "seller"
   "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
   "encoded_host_output": "MJPEG 4K60 USB; H.264/H.265 documented for local recording, not USB stream"
   "standalone_recording": "USB storage / micro SD"
-  "hdr_capture": "unknown"
-  "hdr_passthrough": "unknown"
+  "hdr_capture": "No HDR support stated; seller tech tab explicitly says the device does not support HDR"
+  "hdr_passthrough": "No HDR support stated; seller tech tab explicitly says the device does not support HDR"
   "vrr": "unknown"
   "audio": "HDMI embedded audio; analog microphone/line mixing"
   "os_support": "Windows / mac OS / Linux UVC"
@@ -68,9 +72,10 @@
   - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-e350-grabber-hdmi-4k-h-264-h-265-na-usb-lub-pc/"
     "title": "C4i E350"
     "kind": "seller"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "notes":
   - "Cannot record to PC and local USB/micro SD simultaneously, per seller."
+  - "Re-verified 2026-10-11: local recording tops out at 4K30 (H.264/H.265) while PC capture over USB reaches 4K60 MJPEG; interlaced inputs halve the recorded frame rate per the seller table."
 "research_status": "documented"
 "research_group": "encoded_oem"

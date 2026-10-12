@@ -1,0 +1,84 @@
+"id": "elgato-4k-pro"
+"brand": "Elgato"
+"model": "Game Capture 4K Pro"
+"category": "pcie_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "Internal HDMI 2.1 PCIe card with 8K pass-through and up to 4K60 HDR capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4"
+  "hdmi_input": "HDMI 2.1 input, unencrypted"
+  "passthrough": "Lag-free pass-through up to 4320p60, 2160p240, 1440p240, 1080p240 with VRR, HDR and ALLM"
+  "capture_summary": "2160p60 HDR; 2160p120 SDR on newer firmware; 1440p144; 1080p240"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "hdr_capture": "HDR10 capture up to 2160p60, Windows only"
+  "hdr_passthrough": "HDR 10-bit pass-through up to 8K60"
+  "vrr": "Yes"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "conditions": "HDR capture on Windows only"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/23479165158029-Elgato-Game-Capture-4K-Pro-Supported-Resolutions-and-Frame-Rates"
+      "evidence_type": "manufacturer"
+      "hdr": true
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://help.elgato.com/hc/en-us/articles/23479165158029-Elgato-Game-Capture-4K-Pro-Supported-Resolutions-and-Frame-Rates"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": null
+      "codec": null
+      "conditions": "Firmware 250416 and driver 1.1.0.203.5 or newer; 8-bit SDR"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/23479165158029-Elgato-Game-Capture-4K-Pro-Supported-Resolutions-and-Frame-Rates"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "A later firmware also adds native 1440p240 capture, 1080p360 capture and ultrawide formats; only the 4K120 SDR mode is recorded here pending the updated per-codec table."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications"
+    "title": "Elgato Game Capture 4K Pro technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/23479165158029-Elgato-Game-Capture-4K-Pro-Supported-Resolutions-and-Frame-Rates"
+    "title": "Elgato Game Capture 4K Pro supported resolutions, codec table and firmware note"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists unencrypted HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

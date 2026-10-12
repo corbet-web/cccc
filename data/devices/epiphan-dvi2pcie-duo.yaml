@@ -1,0 +1,106 @@
+"id": "epiphan-dvi2pcie-duo"
+"brand": "Epiphan Video"
+"model": "DVI2PCIe Duo"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+"summary": "Dual-channel PCIe 2.0 x4 frame grabber for DVI/HDMI/VGA and SDI; 1080p at 60 fps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCI Express 2.0 x4; DirectShow on Windows"
+  "hdmi_input": "DVI-I dual link, HDMI, VGA and component inputs plus SDI; HDMI audio and SDI audio capture"
+  "capture_summary": "1920x1080 and 1920x1200 at 60 fps; up to 2560x1600 at 30 fps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "source_url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "source_url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "source_url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "source_url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11 (x64)"
+  "audio": "SDI audio and HDMI audio"
+  "dimensions": "Low-profile short card, 140 mm x 64 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/products/dvi2pcie-duo/tech-specs"
+    "title": "DVI2PCIe Duo tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/company/"
+    "title": "Epiphan company page (Ottawa, Canada office)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Update-rate table states fps per resolution but does not tie a color format to each row, so format is left null; RGB16, RGB24, RGB8, grayscale, YUY2, UYVY and YV12 color resolutions are listed separately."
+  - "HDMI input is limited to 1920x1200; higher rows such as 2560x1600 are DVI/VGA modes, not HDMI capture modes."
+  - "Update-rate table covers the DVI/HDMI/VGA inputs, so each mode is repeated per those inputs; SDI-specific combinations are not established and get no mode."
+"research_status": "documented"
+"research_group": "professional_capture"

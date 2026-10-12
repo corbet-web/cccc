@@ -1,0 +1,53 @@
+"id": "matrox-mojito-max"
+"brand": "Matrox Video"
+"model": "Mojito MAX (PCIe I/O card)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Three-quarter-length PCIe I/O card with HDMI, SDI and analog capture plus MAX H.264 acceleration."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "PCIe card (three-quarter length) with breakout cable"
+  "hdmi_input": "1x HDMI HD 10-bit (YUV 4:2:2/RGB) with 8 embedded audio channels; plus SDI and analog inputs, one selected at a time"
+  "passthrough": "HDMI monitoring output with calibration utility; loop behaviour not established"
+  "capture_summary": "HDMI capture up to 1080p29.97 into host NLE codecs; optional direct-to-H.264 MAX capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI input format per manual appendix; capture codec varies by application"
+      "source_url": "https://www.manualslib.com/manual/1353175/Matrox-Mojito-Max.html?page=70"
+      "evidence_type": "manual"
+  "onboard_encoding": "MAX H.264 encoding acceleration from 64x64 up to 1920x1080; host capture to ProRes, uncompressed and editing codecs"
+  "os_support": "Mac and PC editing tools including Final Cut Pro and Adobe Premiere Pro"
+  "audio": "XLR balanced, RCA unbalanced, AES/EBU plus embedded HDMI/SDI audio"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/1353175/Matrox-Mojito-Max.html?page=70"
+    "title": "Mojito MAX installation and user manual, input formats (Matrox-authored)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/1353175/Matrox-Mojito-Max.html?page=71"
+    "title": "Mojito MAX installation and user manual, capture formats (Matrox-authored)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.spectratech.gr/Web/Matrox/pdf/MXO-I-O.pdf"
+    "title": "Matrox MXO2/Mojito I/O family comparison (Matrox-authored, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy product; only one video input usable at a time, with optional input scaling to the capture format."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,52 @@
+"id": "avermedia-cn312m"
+"brand": "AVerMedia"
+"model": "CN312M"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CN312M"
+"summary": "Dual-channel M.2 card with one HDMI and one SDI input; captures up to 1080p60 on either channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "sdi"
+  "host_interface": "PCIe Gen2 x2 (M.2 2280)"
+  "hdmi_input": "HDMI 1.4a, DVI-D 1.0 (up to 1920x1200 at 60); second channel is 2K SDI"
+  "passthrough": "None documented"
+  "capture_summary": "1920x1080 at 60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "hdmi"
+      "conditions": "HDMI channel"
+      "source_url": "https://professional.avermedia.com/product-detail/CN312M"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "conditions": "SDI channel; card maximum capturing/recording is 1920x1080 at 60"
+      "source_url": "https://professional.avermedia.com/product-detail/CN312M"
+      "evidence_type": "manufacturer"
+  "video_format": "NV12, I420, YV12, YUY2, YUYV, UYVY, IYU2, BGR24, BGR32; 8-bit"
+  "onboard_encoding": "Software encoding"
+  "audio": "HDMI and SDI embedded audio at 32/44.1/48 kHz"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux via V4L2"
+  "dimensions": "22 x 80 mm; 3.3 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CN312M"
+    "title": "CN312M dual-channel M.2 frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI and SDI channels share the card maximum capturing/recording of 1920x1080 at 60; SDI input tops out at 2048x1080 at 60. Wide-temperature (CN312MW) and coated (CN312MC) variants share the capture specs."
+"research_status": "documented"
+"research_group": "professional_capture"

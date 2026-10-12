@@ -1,0 +1,50 @@
+"id": "kiloview-u40"
+"brand": "Kiloview"
+"model": "U40"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20221126023158/https://www.kiloview.com/en/ndi/4k-hdmi-encoder/"
+"summary": "Legacy 4K HDMI to NDI encoder: real 4Kp60 HDMI2.0 input to FULL NDI, plus IP-stream to NDI|HX conversion, PoE with DC out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Dual Ethernet; standalone appliance with web UI"
+  "hdmi_input": "HDMI 2.0 input; real 4Kp60 HDMI to NDI encoder"
+  "capture_summary": "4Kp60 HDMI to FULL NDI (High Bandwidth); IP streams converted to NDI|HX"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "FULL NDI encode path; archived page states 4Kp60 HDMI converts to NDI high bandwidth with no codec named"
+      "source_url": "https://web.archive.org/web/20221126023158/https://www.kiloview.com/en/ndi/4k-hdmi-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "FULL NDI from HDMI; NDI|HX from IP streams (RTSP, RTMP, SRT, TS-UDP, HLS)"
+  "encoded_host_output": "FULL NDI plus NDI|HX"
+  "decode_output": "None stated; encode-only device with IP-to-NDI|HX protocol conversion, not an IP capture input"
+  "audio": "3.5mm analog audio line-in or embedded audio into NDI; 1x 3.5mm analog audio interface"
+  "os_support": "Standalone operation with web UI"
+  "power": "PoE with DC out for powering monitors, recorders or cameras"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221126023158/https://www.kiloview.com/en/ndi/4k-hdmi-encoder/"
+    "title": "Kiloview U40 4K P60 HDMI to NDI Encoder (archived 2022-11-26)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: 4Kp60 HDMI2.0 to full NDI, IP streams to NDI|HX, PoE with DC out, PTZ, tally."
+  - "url": "https://www.kiloview.com/en/docs/u40-user-handbook/description/overview/"
+    "title": "Kiloview U40 User Handbook Overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Live vendor docs: 4K P60 input, HDMI/USB/IP to NDI, PoE plus DC out, PTZ, tally, cold shoe mount."
+"notes":
+  - "Legacy product; the vendor handbook also mentions USB camera sources, but no USB timing is established so no USB mode is recorded."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

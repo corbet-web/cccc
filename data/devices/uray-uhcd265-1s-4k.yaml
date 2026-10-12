@@ -1,0 +1,29 @@
+"id": "uray-uhcd265-1s-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHCD265-1S-4K"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-122.html"
+"summary": "Discontinued 4K IP decoder to HDMI plus RCA and CVBS output without captured specs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI plus RCA and CVBS outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes IP streams to HDMI plus RCA and CVBS without stated timing"
+  "capture_modes": []
+  "decode_outputs": "HDMI plus RCA/CVBS per title"
+  "onboard_decoding": "Codecs not stated in captured text"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Specifications are image-only with no machine-readable text, so no decode timing is recorded and research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20231209061632/https://www.szuray.com/h-pd-122.html"
+    "title": "URayTech UHCD265-1S-4K product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

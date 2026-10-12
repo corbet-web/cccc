@@ -1,0 +1,51 @@
+"id": "blackmagic-media-player-10g"
+"brand": "Blackmagic Design"
+"model": "Media Player 10G"
+"category": "other"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagicmediaplayer"
+"summary": "Half rack Thunderbolt 3 capture and playback box with 12G-SDI capture, fill and key outputs and 10G Ethernet for Ultra HD up to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Thunderbolt 3; 10Gb/s Ethernet for network storage; Mac, Windows and Linux"
+  "sdi_input": "1 x 12G-SDI capture input with 270Mb, 1.5G, 3G, 6G and 12G rates; HD and Ultra HD standards"
+  "capture_summary": "2160p60 and 1080p60 via Desktop Video codecs"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicmediaplayer/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicmediaplayer/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264 or H.265 host output documented for this model; host capture in uncompressed, ProRes, DNxHR, DNxHD and other listed codecs"
+  "video_output": "Dual 12G-SDI fill and key playback outputs plus extended desktop and monitoring outputs over SDI and HDMI"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "16 channels embedded SDI audio in HD and Ultra HD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicmediaplayer/techspecs"
+    "title": "Media Player technical specifications (Media Player 10G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicmediaplayer"
+    "title": "Media Player model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Category is other because the host link is Thunderbolt 3, not USB video class or PCIe."
+  - "Vendor lists HDR static metadata packing with HLG and PQ transfer characteristics, but HDR capture per mode is not explicit, so no HDR flag is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,48 @@
+"id": "ddmall-avc-2k"
+"brand": "DDMALL"
+"model": "AVC-2K"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/mini-srt-hdmi-video-encoder"
+"summary": "Mini USB-powered HDMI to IP encoder; 1080p60 input, 1080p30 H.265/H.264 output with SRT and Cloud control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; wired Ethernet; USB-powered; web UI and Cloud control"
+  "hdmi_input": "HDMI 1.3; input 1080p60/50/30, 1080i and 720p"
+  "capture_summary": "Encoding output to 1080p30 at up to 12 Mbps; H.265/HEVC and H.264/AVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/mini-srt-hdmi-video-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/MPEG-4 AVC; 128 Kbps to 12 Mbps; Baseline, Main and High profiles"
+  "encoded_host_output": "SRT, HLS, RTP, RTSP, ONVIF, RTMP, RTMPS, UDP, TCP; multicast and unicast; dual-stream output"
+  "os_support": "Standalone operation; web UI and Cloud control"
+  "audio": "HDMI embedded, 3.5 mm analog, microphone and line input; G.711u and AAC encoding at 32 to 256 Kbps"
+  "dimensions": "75 x 32 x 22 mm; 32 g per overview and 60 g per parameters table"
+  "power": "USB-powered 5V/1A; 2.4 to 2.6 W consumption stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP1.4 alongside the HDMI 1.3 input standard; capture or streaming of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/mini-srt-hdmi-video-encoder"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/mini-srt-hdmi-video-encoder"
+    "title": "DDMALL AVC-2K HDMI encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An older archived vendor page presented this product as an H.264 1080p RTMP encoder; the current page adds H.265 and SRT."
+  - "The overview states 75x32x22 mm and 32 g while the parameters table states 60 g; both statements are preserved here."
+"research_status": "documented"
+"research_group": "encoded_oem"

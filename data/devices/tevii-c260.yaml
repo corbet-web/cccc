@@ -1,0 +1,54 @@
+"id": "tevii-c260"
+"brand": "Tevii"
+"model": "C260"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/c260.html"
+"summary": "Discontinued 1080p60 H.264 standalone recorder with 4K60 loop-through and PC dual-mode recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Micro USB 2.0 to Windows PC with dual-mode standalone and PC recording through OBS and XSplit"
+  "hdmi_input": "HDMI 2.0 input; page notes unusual 1080i24 Hz and 1080i50 Hz inputs"
+  "passthrough": "HDMI 2.0 loop-through at up to 4K60"
+  "capture_summary": "Standalone H.264 recording up to 1080p60 with one-button 720p60 and 1080p60 switching"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 16 Mbps; recording container not stated"
+      "source_url": "https://web.archive.org/web/20240228031148/https://tevii.com/c260.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 16 Mbps; recording container not stated"
+      "source_url": "https://web.archive.org/web/20240228031148/https://tevii.com/c260.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG4 and H.264 hardware compression at up to 16 Mbps"
+  "standalone_recording": "External USB 2.0 and 3.0 hard drive up to 6 TB and flash drive up to 512 GB; 4 GB per file on FAT32 and 16 GB per file on NTFS and exFAT"
+  "os_support": "Windows PC recording through OBS and XSplit"
+  "audio": "Microphone input with audio overlay"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240228031148/https://tevii.com/c260.html"
+    "title": "Tevii C260 HD Video Recorder (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The product is discontinued: it appeared in the February 2024 HD Video Recorder menu but is gone from the current lineup."
+  - "Record resolutions also list 1080p50, 1080p25 and 576p without enough detail for extra modes."
+"research_status": "partial"
+"research_group": "encoded_oem"

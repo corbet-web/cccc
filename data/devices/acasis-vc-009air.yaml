@@ -6,24 +6,47 @@
 "manufacturer_url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
 "summary": "Manufacturer claims pending hands-on verification."
 "specs":
-  "host_interface": "USB-C;USB3"
-  "hdmi_input": "4K60"
-  "passthrough": "4K60 HDR/VRR"
-  "capture_summary": "4K30;formats unspecified"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C; USB 3"
+  "hdmi_input": "Single HDMI input with HDMI loop-out; page title says HDMI 2.1 but body says HDMI 2.0"
+  "passthrough": "4K60, 2K144 and 1080p240 pass-through stated; pass-through is not capture"
+  "capture_summary": "4K30, 2K60 and 1080p120 capture stated; RGB format mentioned for capture without a per-mode mapping"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 30
       "format": "unspecified"
       "codec": null
+      "bit_depth": null
+      "hdr": null
       "source_url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "Output described raw;H.264/H.265 not documented"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor labels this resolution 2K; exact pixel dimensions not stated"
+      "source_url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Output described raw; H.264/H.265 not documented"
   "encoded_host_output": "Not documented"
-  "hdr_capture": "HDR10 advertised;scope unclear"
+  "hdr_capture": "HDR10 advertised without a per-mode mapping; scope unclear"
   "hdr_passthrough": "Yes"
   "vrr": "Yes"
-  "audio": "Headset on007Pro;mic/line input/output on009Air"
+  "audio": "Headset on 007Pro; mic/line input/output on 009Air"
   "os_support": "Not specified"
 "chipset_claims": []
 "hdcp_claims": []
@@ -44,9 +67,10 @@
   - "url": "https://www.acasis.com/products/acasis-4kp60-hdr-pass-through-hdmi-2-1-capture-card-with-streaming"
     "title": "ACASIS VC-009Air"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
 "notes":
-  - "URL/title saysHDMI2.1 but body saysHDMI2.0."
-  - "Body inconsistently describes1080p120 and240 capture."
+  - "Product page re-opened 2026-10-11; capture timings and pass-through timings confirmed as separate lists."
+  - "Page highlights 1080p 240 fps but the capture list says 1080p120; 240 fps belongs to pass-through, so no 1080p240 capture mode is recorded."
+  - "URL and title say HDMI 2.1 but body says HDMI 2.0."
 "research_status": "partial"
 "research_group": "Chinese consumer brands"

@@ -1,0 +1,36 @@
+"id": "startech-st121hdbtrp"
+"brand": "StarTech.com"
+"model": "ST121HDBTRP"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdbtrp"
+"summary": "HDBaseT repeater adding displays and range to ST121HDBTE/ST121HDBTPW installs; up to three repeaters per setup at 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone repeater; CAT5e/6 RJ45 in and out; AC adapter included"
+  "hdmi_input": "Receives the HDBaseT feed at 4K (4Kx2K) 30 Hz and lower timings to 720p"
+  "passthrough": "Re-transmits the HDBaseT feed onward while outputting to a local HDMI display at the repeater; HDMI input at the repeater accepts a different source with switching; up to three independent repeaters"
+  "capture_summary": "No capture; HDBaseT extension repeater appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; HDBaseT baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio carried through the repeater"
+  "dimensions": "22.0 x 11.7 x 4.3 cm; 930 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdbtrp"
+    "title": "StarTech.com ST121HDBTRP HDBaseT repeater product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbtrp_datasheet.pdf"
+    "title": "StarTech.com ST121HDBTRP datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Mid-span unit of the ST121HDBTE/ST121HDBTPW cascade system."
+  - "Corrected 2026-10-11: the repeater also drives a local HDMI display and offers an HDMI input for a different source with switching."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

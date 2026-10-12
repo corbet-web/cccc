@@ -1,0 +1,127 @@
+"id": "aja-io-4k-plus"
+"brand": "AJA Video Systems"
+"model": "Io 4K Plus"
+"category": "thunderbolt_capture"
+"manufacturer_url": "https://www.aja.com/products/io-4k-plus"
+"origin": "United States"
+"summary": "Thunderbolt 3 desktop I/O with HDMI 2.0 4K60 ingest and 12G-SDI; app-dependent HDR10/HLG/PQ/Dolby Vision support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "2x Thunderbolt 3 (compatible with later versions), daisy-chainable"
+  "hdmi_input": "1x HDMI 2.0 input plus 1x HDMI 2.0 output; 4K/UHD/2K/HD/SD with HFR to 60p (4:2:2), 10-bit"
+  "sdi_input": "12G-SDI input with 16-channel embedded audio"
+  "passthrough": "Dedicated 4K-to-2K / UHD-to-HD SDI down-conversion monitor output; HDMI loop mode not established"
+  "capture_summary": "4K/UHD/2K/HD/SD capture to 60p over HDMI 2.0 or 12G-SDI; HFR host-dependent"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; shared SDI/HDMI format table, no HDMI-only pairing; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; HFR host-dependent; HDR app-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; shared SDI/HDMI format table, no HDMI-only pairing; HFR host-dependent; HDR app-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; shared SDI/HDMI format table, no HDMI-only pairing; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 2.0 input; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "12G-SDI input; shared SDI/HDMI format table, no HDMI-only pairing; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/io-4k-plus/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "hdr_capture": "HDR10 Infoframe (2.0a/CTA-861.3) plus HLG (2.0b/CTA-861-G), PQ and Dolby Vision support; HDR metadata capture and auto playback via Control Room; app-dependent with no raster distinction"
+  "audio": "8-channel HDMI embedded audio plus 16-channel SDI embedded, 16/24-bit 48 kHz"
+  "os_support": "macOS, Windows, Linux laptops and desktops"
+"notes":
+  - "HDR support is app-dependent with no 4K-vs-UHD distinction; gaming-input capture is one stated example, not a restriction."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP is not supported on either input or output, and HDCP-bearing input sources are not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://www.aja.com/assets/support/files/8331/en/AJA_Manual_Io-4K-Plus_v16.1.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/io-4k-plus"
+    "title": "Io 4K Plus product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/io-4k-plus/spec-sheet.pdf"
+    "title": "Io 4K Plus spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/assets/support/files/8331/en/AJA_Manual_Io-4K-Plus_v16.1.pdf"
+    "title": "Io 4K Plus manual v16.1"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

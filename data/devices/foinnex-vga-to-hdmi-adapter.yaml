@@ -1,0 +1,28 @@
+"id": "foinnex-vga-to-hdmi-adapter"
+"brand": "FOINNEX"
+"model": "VGA to HDMI Adapter with Audio"
+"category": "converter"
+"manufacturer_url": "https://www.amazon.com/stores/FOINNEX/page/16617D39-7811-4456-8493-F2681F04AF86"
+"origin": "Brand origin not verified"
+"summary": "Active VGA-source to HDMI-display adapter up to 1080p with audio."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "conversion": "VGA source (PC, laptop, projector) to HDMI display (TV, monitor); up to 1080p stated; uni-directional, reverse use not supported"
+  "audio": "3.5mm aux audio input carried with the video; USB cable must be connected for power"
+  "power": "Built-in active chipset powered over USB"
+  "capture_modes": []
+"notes":
+  - "No capture, encode or record function is stated; capture_modes is empty by design."
+  - "No chipset or HDCP statement was found on the opened listing, so none is recorded."
+  - "The same listing presents a VGA to HDMI cable variant (B071SHJ1S3) and a shorter adapter (B0B1Q2DLR9) at the same 1080p rating; they are not recorded as separate records."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/FOINNEX-Converter-Computer-Projector-Portable/dp/B07121Y1Z3"
+    "title": "FOINNEX VGA to HDMI Adapter Converter with Audio Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

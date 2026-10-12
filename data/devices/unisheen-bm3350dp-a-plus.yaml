@@ -1,0 +1,41 @@
+"id": "unisheen-bm3350dp-a-plus"
+"brand": "Unisheen"
+"model": "BM3350DP-A-Plus"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3350dp-a-plus--professional-4k-displayport-to-ip-hardware-encoder-with-h265-srt--dp-loop-out"
+"summary": "4K DisplayPort hardware encoder board; H.265/H.264 IP streaming to 2160p30 with DP loopout."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "100M Ethernet; standalone, web and CGI management"
+  "capture_summary": "IP streaming to 2160p30; H.265/H.264/MJPEG at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "source_url": "https://www.unisheen.cn/bm3350dp-a-plus--professional-4k-displayport-to-ip-hardware-encoder-with-h265-srt--dp-loop-out"
+      "evidence_type": "manufacturer"
+  "passthrough": "DisplayPort loopout"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC and MJPEG; CBR/VBR; GOP 5-300; 100 ms latency"
+  "encoded_host_output": "UTP, SRT, HTTP, RTSP, RTMP(S), HLS, FLV and UDP unicast/multicast; ONVIF"
+  "audio": "HDMI embedded audio via DP adapter plus 3.5 mm analog audio; AAC/AAC+/AAC++/MP3/MP2/AC3/G711A/U/Opus encoding at 44100/48000 Hz, 24-bit, 32K to 384K"
+  "dimensions": "100x90x15 mm compact OEM board"
+"notes":
+  - "DisplayPort input and loopout at up to 2160p30 with a separately stated 2160p30 encoding ceiling."
+  - "Board-level OEM form factor rather than a cased desktop unit."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3350dp-a-plus--professional-4k-displayport-to-ip-hardware-encoder-with-h265-srt--dp-loop-out"
+    "title": "BM3350DP-A-Plus official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

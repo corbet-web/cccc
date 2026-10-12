@@ -1,0 +1,42 @@
+"id": "deltacast-3g-elp-d-20"
+"brand": "Deltacast"
+"model": "DELTA-3G-elp-d 20"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-d-20/"
+"summary": "Dual-channel 3G-SDI capture card with DIN connectors and thumbnail scalers."
+"specs":
+  "host_interface": "PCIe Gen2 x4; low-profile, half-length"
+  "sdi_input": "2 capture ports, SD to 3G-SDI; DIN 1.0/2.3"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Dual HD capture to 1080p60 with 2 thumbnail scalers"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed. No per-mode HDR statement on this page, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-d-20/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with 2 thumbnail scalers; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 16 channels per HD link or 32 per 3G link per family spec"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g-elp-d-20/"
+    "title": "DELTA-3G-elp-d 20 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page carries a banner that the card is no longer recommended for new designs."
+  - "Same scope as the BNC-connector DELTA-3G-elp 20; differs only in connectors."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

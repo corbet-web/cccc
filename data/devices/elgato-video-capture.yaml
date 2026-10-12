@@ -1,0 +1,55 @@
+"id": "elgato-video-capture"
+"brand": "Elgato"
+"model": "Video Capture"
+"category": "usb_capture"
+"manufacturer_url": "https://www.elgato.com/us/en/p/video-capture"
+"origin": "Germany brand"
+"summary": "Analog-only USB 2.0 dongle that digitises composite or S-Video sources to H.264 files; no HDMI input."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0; not a UVC device, needs the vendor driver and capture software"
+  "analog_input": "Composite RCA and S-Video inputs with SCART adapter; no HDMI input; auto-detects NTSC, SECAM, PAL and PAL/60"
+  "passthrough": "No video output (capture-only device)"
+  "capture_summary": "640x480 (4:3) or 640x360 (16:9) H.264 files"
+  "onboard_encoding": "H.264 at 1.4 Mbps on Mac and PC, with an MPEG-4 at 2.4 Mbps option in the Mac software"
+  "os_support": "Windows 7 or later; macOS 11.3 or later for the current software release, older releases for older systems"
+  "audio": "AAC at 48 kHz and 128 Kbps via RCA stereo inputs"
+  "dimensions": "14 x 114 x 35 mm; 80 g"
+  "capture_modes":
+    - "width": 640
+      "height": 480
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "source_url": "https://www.elgato.com/us/en/p/video-capture"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 640
+      "height": 360
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "source_url": "https://www.elgato.com/us/en/p/video-capture"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "Frame rate is not stated on the product page, so fps is left null; the device auto-detects NTSC, SECAM, PAL and PAL/60."
+  - "MPEG-4 at 2.4 Mbps is listed as a Mac software option without a stated resolution pairing, so no combined MPEG-4 mode is recorded."
+  - "The support manual states the hardware has no HDMI input and is not a UVC device."
+"sources":
+  - "url": "https://www.elgato.com/us/en/p/video-capture"
+    "title": "Elgato Video Capture product page with tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360028241831-Elgato-Video-Capture-Manual"
+    "title": "Elgato Video Capture manual (inputs, software, no-HDMI note)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

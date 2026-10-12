@@ -1,0 +1,62 @@
+"id": "zowietek-medidvr-pro-lite"
+"brand": "Zowietek"
+"model": "MediDVR Pro Lite 4K60 Endoscope Module 30721-401"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://enterprise.zowietek.com/product/4k60-endoscope-medical-video-recorder-module/"
+"summary": "Medical 4K60 H.264/H.265 encoder and recorder module with HDMI input and NDI HX3."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet and Wi-Fi 6 for streaming and web control"
+  "hdmi_input": "HDMI 2.0b input up to 4K60"
+  "passthrough": "4K60 HDMI loop out plus dedicated HDMI main output"
+  "capture_summary": "4K60 and 1080p60 H.264/H.265 over IP with simultaneous local recording"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/product/4k60-endoscope-medical-video-recorder-module/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://enterprise.zowietek.com/product/4k60-endoscope-medical-video-recorder-module/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 max 200 Mbps / H.265 max 120 Mbps"
+  "encoded_host_output": "NDI HX3/HX2/HX, RTSP, RTMP, SRT plus NDI Bridge join"
+  "standalone_recording": "TF card, USB flash drive, USB HDD and NAS in MP4/MOV/TS"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio with analog line and microphone inputs; up to 8-channel surround"
+  "os_support": "Control via HTTPS web UI on phone, tablet or PC; RESTful, OpenAPI and Python SDK"
+  "uvc_uac": "USB UVC input/output stated; supported codecs not specified"
+  "edid_controls": "unknown"
+  "latency": "Ultra-low LAN delay claimed; not a capture measurement"
+  "dimensions": "119 x 64 x 29.6 mm; 213 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://enterprise.zowietek.com/product/4k60-endoscope-medical-video-recorder-module/"
+    "title": "Zowietek 4K60 Endoscope Medical Video Recorder Module spec tab"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec lists 4K60 main stream, 1080p60 resolution, 4K60 loop, H.264 200 Mbps / H.265 120 Mbps, P/N 30721-401."
+"notes":
+  - "Shares the ZowieBox Pro hardware generation and bitrate tiers; only this product page was used, nothing copied from the Pro record. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

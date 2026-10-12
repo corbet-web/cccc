@@ -1,0 +1,34 @@
+"id": "feelworld-wtrh"
+"brand": "FEELWORLD"
+"model": "WTRH"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-wtrh-wireless-video-transmission-system-recording-playback-4k-hdmi--full-duplex-intercom-uvc-streaming"
+"summary": "4K30 HDMI wireless transmission set with TF-card H.264 recording and playback plus UVC streaming output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Receiver with 1 x UVC output over Type-C for driver-free streaming on OBS and similar software"
+  "hdmi_input": "Transmitter with 4K HDMI input and output; receiver with HDMI output; HDMI rows 720p, 1080p, 1080i, 2160p30/25/24"
+  "extension": "Wireless HDMI transmission to 2160p30; over 1000ft (300 m) range with 0.08 s latency; 5.1-5.9 GHz; one transmitter to up to 4 receivers"
+  "capture_modes": []
+  "onboard_encoding": "Recording in MP4 with H.264 video and AAC audio; 1080p60 at 3222 kbps and 4K30 at 5082 kbps"
+  "standalone_recording": "One-key recording and instant playback on transmitter and receiver to TF (micro SD) card; app recording for Android and iOS is stated as still developing"
+  "encoded_host_output": "UVC streaming output on the receiver; output resolution unstated"
+  "uvc_uac": "UVC output stated; no driver or extra capture card required"
+  "audio": "Wireless video and audio transmission; full-duplex intercom"
+  "latency": "0.08 s stated"
+  "power": "USB-C power input and NP-F battery slot on transmitter and receiver; 5 V/3 A USB-C or NP-F batteries"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-wtrh-wireless-video-transmission-system-recording-playback-4k-hdmi--full-duplex-intercom-uvc-streaming"
+    "title": "FEELWORLD WTRH official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording resolutions and bitrates are stated but the UVC streaming resolution is not, so capture_modes is left empty and all output paths are described in specs."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

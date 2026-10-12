@@ -6,6 +6,8 @@
 "manufacturer_url": "https://www.szuray.com/h-pd-296.html"
 "summary": "60fps at 4K onboard H26x; distinguish IP from USB"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "Gigabit Ethernet"
   "hdmi_input": "HDMI UHD 4K60"
   "passthrough": "4K HDMI loop; 4K60 input/output"
@@ -19,12 +21,13 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
       "source_url": "https://www.szuray.com/h-pd-296.html"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265/MJPEG 32kbit–32Mbps; 4 streams per input"
   "encoded_host_output": "H26x IP; USB output not established"
-  "standalone_recording": "USB3/TF TS/MP4; SMB access"
-  "hdr_capture": "10-bit4:2:0/4:2:2encoding listed; HDRmetadata unverified"
+  "standalone_recording": "USB 3.0 and TF-card TS/MP4; SMB access"
+  "hdr_capture": "10-bit 4:2:0/4:2:2 encoding listed; HDR metadata unverified"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
   "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
@@ -32,11 +35,11 @@
   "uvc_uac": "unknown"
   "edid_controls": "unknown"
   "latency": "unknown"
-  "dimensions": "170x123x38mm"
+  "dimensions": "170 x 123 x 38 mm; 610 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer lists HDCP2.2input support; protectedstreambehavior not demonstrated"
-    "scope": "unspecified"
+  - "statement": "Manufacturer lists HDCP 2.2 input support; protected stream behavior not demonstrated"
+    "scope": "input"
     "source_url": "https://www.szuray.com/h-pd-296.html"
     "evidence_type": "manufacturer"
     "status": "unknown"
@@ -60,12 +63,7 @@
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
     "notes": ""
-  - "url": "https://www.szuray.com/h-pd-296.html"
-    "title": "URay Tech UHE265-1LR-4K60"
-    "kind": "seller"
-    "checked_at": "2026-10-10"
-    "notes": ""
 "notes":
-  - "Internal source conflict: headline and specification table say 4K60 input/output, while a reused paragraph says 4K maximum 30fps. Confirm exact hardware/firmware. HDCP 2.2 input support is stated, without a protected-stream demonstration."
+  - "Re-verified 2026-10-11: header and spec table state 4K60 input and output with HDCP 2.2, while a reused description bullet still says maximum 30fps at 4K; research_status stays partial."
 "research_status": "partial"
 "research_group": "encoded_oem"

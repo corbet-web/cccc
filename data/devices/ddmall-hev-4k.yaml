@@ -1,0 +1,43 @@
+"id": "ddmall-hev-4k"
+"brand": "DDMALL"
+"model": "HEV-4K"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/4k-h-265-hdmi-encoder-ndi-encoder-live-streaming"
+"summary": "Mini USB-powered HDMI to IP encoder; 2160p30 H.265/H.264 streaming with NDI HX2 and SRT."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; wired Ethernet; USB-powered; web UI control"
+  "hdmi_input": "HDMI 1.4A; input to 3840x2160p30, 1920x1200p60, 1080p60 and 1080i"
+  "capture_summary": "Encoding output to 3840x2160p30 at up to 64 Mbps; H.265/HEVC and H.264/AVC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/4k-h-265-hdmi-encoder-ndi-encoder-live-streaming"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; 128 Kbps to 64 Mbps; Baseline, Main and High profiles"
+  "encoded_host_output": "NDI HX2, SRT, HLS, RTMP/RTMPS, RTSP, ONVIF, RTP, UDP, TCP; multicast and unicast; up to 4 destinations"
+  "os_support": "Standalone operation; web UI control"
+  "audio": "HDMI embedded audio input; 3.5 mm analog, microphone and line input; G.711u and AAC encoding"
+  "dimensions": "75 x 32 x 22 mm; 32 g"
+  "power": "USB-powered 5V/1A; 2.4 to 2.6 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/4k-h-265-hdmi-encoder-ndi-encoder-live-streaming"
+    "title": "DDMALL HEV-4K 4K HDMI encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Lower encode output resolutions (1080p60, 720p60 and below) are listed but only the 2160p30 ceiling is recorded as a mode."
+  - "An older vendor page for this product lived under a shorter product handle; the current page is the reference."
+"research_status": "documented"
+"research_group": "encoded_oem"

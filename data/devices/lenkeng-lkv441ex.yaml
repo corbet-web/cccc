@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv441ex"
+"brand": "Lenkeng"
+"model": "LKV441EX"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/199/type/types"
+"summary": "4-in-1-out 4K60 HDMI KVM extender switch kit to 70 m over CAT6 with IR, button and RS-232 control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 4-input TX with one RX; TX on DC 5 V / 1 A"
+  "hdmi_input": "Four HDMI 2.0 inputs with HDR and YUV 4:4:4; ceiling 4K60"
+  "conversion": "Four sources switched to one output and extended to 70 m over CAT6/6A/7 (40 m at 4096x2160 at 24/25/30 Hz, 3440x1440, 2560x1600 and 2560x1440); 18 Gbps path; KVM control; switching by IR remote, button or RS-232"
+  "audio": "LPCM 7.1, DTS-HD, DTS Audio, Dolby Digital Plus, Dolby TrueHD 5.1, Dolby Digital and Dolby Atmos pass-through"
+  "power": "TX on DC 5 V / 1 A; TX under 4 W, RX under 4 W"
+  "dimensions": "TX 250 (L) x 80 (W) x 25 (H) mm 542 g; RX 106 (L) x 103 (W) x 25 (H) mm 298 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and HDCP 1.4 compliance."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/199/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/199/type/types"
+    "title": "LKV441EX KVM extender switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This device both switches four inputs and extends the selected one; it is recorded as an extender because the 70 m extension leg is in scope. KVM control rides on it; USB is outside the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

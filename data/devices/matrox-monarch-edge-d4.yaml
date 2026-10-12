@@ -1,0 +1,34 @@
+"id": "matrox-monarch-edge-d4"
+"brand": "Matrox Video"
+"model": "Monarch EDGE D4 multi-HD/4K decoder (MDG4/D/I2)"
+"category": "ip_decoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/monarch-edge-d4/"
+"summary": "REMI decoder appliance receiving up to four synchronized HD streams or one 4K stream to SDI outputs over SRT, MPEG-2 TS and RTSP."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "2x RJ45 100/1000Base-T Ethernet; standalone appliance, no host bus"
+  "video_output": "1x 12G-SDI plus 3x 3G-SDI outputs; UHD over 12G-SDI; genlock input for output alignment"
+  "stream_input": "SRT, MPEG-2 TS and RTP/RTSP"
+  "decode_summary": "H.264 decode of up to four HD streams or one 4K stream; 4:2:2 and 4:2:0 in 8-bit and 10-bit"
+  "capture_modes": []
+  "os_support": "Monarch EDGE Command Center web UI and Control Hub Windows app; REST API"
+  "audio": "16 embedded SDI audio channels per output; AAC-HE/LC and PCM; balanced analog out via optional cable"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/monarch-edge-d4/"
+    "title": "Monarch EDGE D4 product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/03/en_monarch-edge-d4_datasheet-1.pdf"
+    "title": "Monarch EDGE D4 datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Decoder with no baseband video input, so capture_modes is empty and decode capability is described in specs."
+  - "Vendor pairs the decoder with the Monarch EDGE E4 encoder for synchronized multi-camera REMI reception."
+"research_status": "documented"
+"research_group": "professional_capture"

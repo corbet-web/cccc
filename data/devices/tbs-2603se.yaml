@@ -1,0 +1,46 @@
+"id": "tbs-2603se"
+"brand": "TBS"
+"model": "2603SE"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2603se_ndi_supported_h.265_or_h.264_hdmi_video_encoder.html"
+"summary": "Discontinued single-input HDMI 1.4 streaming encoder with NDI HX; dual-stream H.265/H.264 encode to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Ethernet with web control"
+  "hdmi_input": "1x HDMI 1.4 input; timings to 1920x1080p60"
+  "capture_summary": "Single-channel 1080p60 H.265/H.264 main and sub stream IP encode"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20200808062846/https://www.tbsdtv.com/products/tbs2603se_ndi_supported_h.265_or_h.264_hdmi_video_encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 main and sub streams; 0.5 to 20 Mbps, CBR/VBR/AVBR/FIXQP"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTP/UDP unicast and multicast, RTSP, RTMP/RTMPS and ONVIF, plus NDI HX"
+  "os_support": "Standalone operation with web control"
+  "audio": "HDMI embedded audio; AAC, MP3, MP2 and PCMA encoding"
+  "dimensions": "98 x 61 x 15 mm; <6 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states support for HDCP and HD Blu-ray."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20200808062846/https://www.tbsdtv.com/products/tbs2603se_ndi_supported_h.265_or_h.264_hdmi_video_encoder.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20200808062846/https://www.tbsdtv.com/products/tbs2603se_ndi_supported_h.265_or_h.264_hdmi_video_encoder.html"
+    "title": "Archived TBS2603SE NDI H.265/H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2020 archived vendor page."
+  - "1080p60 encode is stated explicitly for main and sub streams."
+"research_status": "documented"
+"research_group": "encoded_oem"

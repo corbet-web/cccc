@@ -1,0 +1,30 @@
+"id": "lontium-lt6211uxc"
+"brand": "Lontium"
+"model": "LT6211UXC HDMI 2.0 to dual-port LVDS receiver"
+"category": "reference_platform"
+"manufacturer_url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+"origin": "China, Hefei"
+"summary": "HDMI 2.0 receiver bridging to dual-port LVDS for display and capture pipelines; full specs need vendor confirmation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI 2.0 receiver at 3 Gbps with 2-port LVDS output per vendor catalog"
+  "capture_summary": "Bridge part with LVDS output toward a host processor, so no USB capture modes are recorded"
+  "onboard_encoding": "No encoding; bridge only"
+  "dimensions": "QFN-64 package per vendor catalog; pin compatible with LT6211C"
+"notes":
+  - "Only catalog-line specs were available, so input tolerance, audio and HDCP behavior are left unrecorded."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+    "title": "Lontium product catalog 2021 via distributor"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "Lontium LT6211UXC"
+    "statement": "LT6211UXC HDMI 2.0 receiver with 2-port LVDS output"
+    "source_url": "https://www.l2tek.co.uk/wp-content/uploads/2021/09/Lontium-Product-Catalog-20210705.pdf"
+    "evidence_type": "seller"
+"research_group": "root-oem-frontends"

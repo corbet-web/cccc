@@ -1,0 +1,40 @@
+"id": "startech-st121hd20v"
+"brand": "StarTech.com"
+"model": "ST121HD20V"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hd20v"
+"summary": "4K60 HDMI-over-CAT6 kit to 50 m with HDR and 4:4:4; local HDMI output on the transmitter plus IR extension."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT6 RJ45 link; two AC adapters"
+  "hdmi_input": "HDMI 2.0 input to 4K60 (3840x2160) with HDR and 4:4:4 chroma"
+  "passthrough": "Local HDMI output on the transmitter for a nearby display; IR blaster/receiver kit for source control"
+  "capture_summary": "No capture; 4K60 HDMI extension appliance to 50 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio extension stated; no channel count given"
+  "dimensions": "9.7 x 7.0 x 1.3 cm per unit"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes the extender as HDCP 2.2 compliant and backward compatible with earlier HDCP."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121hd20v_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hd20v"
+    "title": "StarTech.com ST121HD20V HDMI over CAT6 extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hd20v_datasheet.pdf"
+    "title": "StarTech.com ST121HD20V datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver output list mirrors the transmitter timing list up to 4K50/60 in 4:4:4 and 4:2:0; transport timings, not capture modes."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

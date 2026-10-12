@@ -1,0 +1,33 @@
+"id": "ddmall-hip-20"
+"brand": "DDMALL"
+"model": "HIP-20"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/4k-ip-extenders"
+"summary": "USB-powered 4K HDMI over IP extender kit; 2160p30 H.265 extension to 150 m with 1-to-253 broadcasting."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; Cat5e/6/7 RJ45; dedicated switch or powerline adapter for distribution"
+  "hdmi_input": "HDMI input to 3840x2160p30, 2560x1440p30, 1080p60 and 1080i; HDMI output to 3840x2160p60 and 1080p60"
+  "capture_summary": "No capture; 4K30 HDMI-over-IP extension and 1-to-many broadcasting appliance"
+  "capture_modes": []
+  "onboard_encoding": "H.265/HEVC distribution encoding for LAN transport"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "HDMI LPCM 2.0 plus 3.5 mm analog audio"
+  "dimensions": "75 x 32 x 22 mm per unit; 64 g kit"
+  "power": "USB-powered; TX takes power from most HDMI ports; 2.5 W consumption stated"
+  "latency": "Vendor claims 80 ms latency for 1080p in 1-to-1 direct connection"
+  "extension_range": "To 150 m over Cat5e/6 point-to-point"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/4k-ip-extenders"
+    "title": "DDMALL HIP-20 4K HDMI over IP extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Additional HIP-20RX receivers pair with the HIP-20 transmitter for 1-to-253 distribution."
+"research_status": "documented"
+"research_group": "encoded_oem"

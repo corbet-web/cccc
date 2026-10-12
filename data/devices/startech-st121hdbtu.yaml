@@ -1,0 +1,35 @@
+"id": "startech-st121hdbtu"
+"brand": "StarTech.com"
+"model": "ST121HDBTU"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/st121hdbtu"
+"summary": "HDBaseT HDMI kit with 4-port remote USB hub and IR extension; 4K30 to 90 m, 1080p to 100 m, with PoC power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link; 4-port USB hub at the receiver; PoC from either end"
+  "hdmi_input": "HDMI input; 4K (4096x2160) at 30 Hz, 1920x1200/1080p/720p at 60 Hz"
+  "passthrough": "Point-to-point video extension plus USB peripheral and IR extension to the remote end"
+  "capture_summary": "No capture; HDBaseT video/USB/IR extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; HDBaseT baseband extension"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "7.1-channel digital audio stated"
+  "dimensions": "4.0 x 3.0 x 0.9 in [10.2 cm x 75.0 mm x 24.0 mm]; 10.8 oz [306.0 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/st121hdbtu"
+    "title": "StarTech.com ST121HDBTU HDBaseT extender with USB hub product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbtu_datasheet.pdf"
+    "title": "StarTech.com ST121HDBTU datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-hub sibling in the HDBaseT family; video ceilings match the ST121HDBTPW line."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

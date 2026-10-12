@@ -1,0 +1,77 @@
+"id": "cloneralliance-flint-4kp-plus"
+"brand": "ClonerAlliance"
+"model": "Flint 4KP Plus CA-1090F4P"
+"category": "usb_capture"
+"origin": "US marketed brand; manufacturing origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-plus/"
+"summary": "USB 3.0 capture device with 4K30, 1080p120 NV12 or 1080p60 HDR capture and 4K60 HDR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C; ultra-low latency claimed"
+  "hdmi_input": "HDMI input up to 4096x2160 at 60 Hz with HDR; NTSC, PAL"
+  "passthrough": "HDMI pass-through up to 4096x2160 at 60 Hz HDR10"
+  "capture_summary": "4K30, 1080p120 NV12 or 1080p60 HDR capture to PC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Host pixel format per mode not stated"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-plus/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NV12 format stated for the 1080p120 mode"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-plus/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "HDR10 capture; host pixel format per mode not stated"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-plus/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw output formats YUY2, RGB, NV12, P010; no H.264/H.265 output established"
+  "encoded_host_output": "YUY2, RGB, NV12, P010 USB output; up to 140 Mbps supported by software"
+  "standalone_recording": "No"
+  "hdr_capture": "1080p60 HDR10 capture"
+  "hdr_passthrough": "4K60 HDR10"
+  "vrr": "unknown"
+  "audio": "Line in and mic in; line out"
+  "os_support": "Windows, Mac, Linux and Android; works with Zoom and Skype directly"
+  "uvc_uac": "Plug and play; comparison table marks UVC support; UAC not independently specified"
+  "latency": "Ultra-low latency claimed; no numerical specification"
+  "dimensions": "3.54 x 2.48 x 0.55 inches; 3.7 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-plus/"
+    "title": "ClonerAlliance Flint 4KP Plus - A Super Portable 4K HDR Game Capture Device."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Product page showed SOLD OUT on 2026-10-11."
+  - "Comparison table flattens this model to 1080p60 recording, contradicting the product page 4K30, 1080p120 and 1080p60 HDR modes; the product page takes precedence."
+  - "Host pixel formats are listed device-wide without tying one format to the 4K30 or HDR modes, so those mode formats are left null."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -6,7 +6,9 @@
 "manufacturer_url": "https://www.yuan.com.tw/ja/product/450"
 "summary": "60fps at 4K onboard H26x; distinguish IP from USB"
 "specs":
-  "host_interface": "Gigabit Ethernet +USB 3.0 UVC"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet + USB 3.0 UVC"
   "hdmi_input": "HDMI 2.0 UHD 4K60"
   "passthrough": "No HDMI output listed"
   "capture_summary": "4K60 H.264/H.265 over IP"
@@ -42,7 +44,7 @@
       "source_url": "https://www.yuan.com.tw/ja/product/450"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265 up to 64 Mbps"
-  "encoded_host_output": "Explicit H.264/H.265 UVC at2160p60; also IP"
+  "encoded_host_output": "Explicit H.264/H.265 UVC at 2160p60; also IP"
   "standalone_recording": "unknown"
   "hdr_capture": "unknown"
   "hdr_passthrough": "unknown"
@@ -83,4 +85,4 @@
 "notes":
   - "USB UVC explicitly lists H.264/H.265 at 4K60; NV12 reaches 4K30. No HDMI output listed. HDCP policy and chipset parts not published. NDI/Dante licenses differ by version."
 "research_status": "documented"
-"research_group": "encoded_oem"
+"research_group": "professional_capture"

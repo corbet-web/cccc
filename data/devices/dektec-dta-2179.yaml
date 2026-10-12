@@ -1,0 +1,69 @@
+"id": "dektec-dta-2179"
+"brand": "DekTec"
+"model": "DTA-2179"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2179/"
+"summary": "Twelve-port 3G-SDI/ASI PCIe card for high-density ingest; up to 8 simultaneous 3G-SDI channels."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe gen3 x16 with 6-pin external power connector"
+  "sdi_input": "12 bidirectional ports, software-configurable as input/output and ASI or SDI in SD/HD/3G or 4K multi-link mode; 13x 75-ohm DIN 1.0/2.3; digital genlock via port 1 plus analogue genlock port"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p single-link 3G at unstated rate; 2160p via up to 2x SMPTE 425-5 multi-links; 720p, 1080i, 1080psf and SD listed without rates"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p listed under all common formats without a per-format rate; 3G-SDI per SMPTE 424M; up to 8 simultaneous 3G-SDI channels; rate left null."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2179/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 525i input; SD-SDI per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2179/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 625i input; SD-SDI per SMPTE 259M."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2179/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame access via Matrix API with 1/4 and 1/16 hardware scaling; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Audio extraction and insertion via Matrix API"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2179/"
+    "title": "DTA-2179 product page: twelve 3G-SDI/ASI ports with 4K multi-link"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "2160p is listed only as 4K multi-link over up to 2x SMPTE 425-5 links with no stated frame rate, so no 4K mode is recorded."
+  - "The page marks the DTA-2179 obsolete but still supported with bundle stock."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

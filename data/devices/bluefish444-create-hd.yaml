@@ -1,0 +1,94 @@
+"id": "bluefish444-create-hd"
+"brand": "Bluefish444"
+"model": "Create | HD"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/support/downloads/5-video-card-documentation.html"
+"origin": "Australia"
+"summary": "Discontinued HD/SD 4:2:2 content-creation card with hardware up/down/cross-conversion during capture or playback."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCI Express"
+  "sdi_input": "HD/SD SDI input for HD or SD sources; dual SDI outputs carry original and converted signals simultaneously"
+  "passthrough": "Dual SDI outputs for original and converted signals; loopout timing not established as capture"
+  "capture_summary": "Uncompressed HD/SD 4:2:2 capture with hardware real-time up, down or cross-conversion; 2K support not established for this model"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p at 23.976/24/25/29.97/30 per range table; 1080PsF at 23.976/24"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input listed at 50/59.94/60 Hz field rates"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p at 23.976/24/50/59.94/60 per range table"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced PAL 720x576i input at 50 Hz"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 486
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced NTSC 720x486i input at 59.94 Hz"
+      "source_url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Uncompressed capture path; host-side formats not stated on the opened pages"
+"notes":
+  - "The April 2011 Create manual targets this card at uncompressed HD/SD 4:2:2 workflows connecting VTRs, cameras and monitors over HD or SD SDI."
+  - "2K rows in the range comparison table could not be attributed to this model with confidence, so no 2K modes are recorded; sibling 2K-capable models are recorded separately."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html"
+    "title": "Create range user manual (covers Create HD, Create 3D, Create 3D Ultra)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=6#manual"
+    "title": "Create manual per-model descriptions (HD, 3D, 3D Ultra feature sets)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/847921/Bluefish444-Createhd.html?page=7#manual"
+    "title": "Create manual feature comparison (video modes and signal formats)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

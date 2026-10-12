@@ -1,0 +1,34 @@
+"id": "feelworld-wt1s"
+"brand": "FEELWORLD"
+"model": "WT1S"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-wt1s-4k-wireless-video-transmission-system-sdi+dual-hdmi-full-duplex-intercom-live-streaming"
+"summary": "SDI/HDMI wireless video transmission set with 4K30 HDMI path and 1080p60 SDI path, 1000ft range and RTSP live streaming via adapter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "hdmi_input": "Transmitter with HDMI input and output; receiver with dual HDMI outputs; HDMI rows 480p60, 576p60, 720p60/59.94/50, 1080p60/59.94/50/30/29.97/25/24/23.98, 1080i60/59.94/50, 2160p30/25/24"
+  "sdi_input": "Transmitter with SDI input; receiver with SDI output; SDI rows 480p60, 576p60, 720p60/59.94/50, 1080p60/59.94/50/30/29.97/25/24/23.98, 1080i60/59.94/50"
+  "extension": "Wireless transmission to 2160p30 over HDMI and to 1080p60 over SDI; over 1000ft (300 m) range with 0.08 s latency; 5.1-5.9 GHz"
+  "capture_modes": []
+  "encoded_host_output": "Video feed out of the receiver streams on OBS and VLC over RTSP (rtsp test.264 URL) via the Type-C to Ethernet adapter accessory, without a separate capture device"
+  "standalone_recording": "Vendor advertises real-time app monitoring and recording for Android and iOS, but notes recording and scopes are still developing, so no recording mode is recorded"
+  "audio": "Wireless video and audio transmission; full-duplex intercom"
+  "latency": "0.08 s stated"
+  "power": "DC 6-16 V, NP-F battery slot and USB-C charging"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-wt1s-4k-wireless-video-transmission-system-sdi+dual-hdmi-full-duplex-intercom-live-streaming"
+    "title": "FEELWORLD WT1S official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SDI sibling of the WT1H with the same 4K30 range, latency and RTSP streaming feature set."
+  - "RTSP stream resolution and encoding are unstated, so no capture mode is recorded; the streaming path is described in specs."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

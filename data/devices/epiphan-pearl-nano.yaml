@@ -1,0 +1,88 @@
+"id": "epiphan-pearl-nano"
+"brand": "Epiphan Video"
+"model": "Pearl Nano"
+"category": "standalone_recorder"
+"origin": "Malaysia"
+"manufacturer_url": "https://www.epiphan.com/products/pearl-nano/tech-specs"
+"summary": "Portable single-channel 4K recorder/encoder; one 4K30 or one 1080p60 H.264/H.265 channel from HDMI and SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Ethernet, USB and PoE+ power option"
+  "hdmi_input": "1 4K HDMI input plus 1 12G SDI input; HDMI pass-through port up to 4K"
+  "passthrough": "Dedicated HDMI 2.0a pass-through port, 480p to 4K"
+  "capture_summary": "One 4K channel at 30 fps or one 1080p channel at 60 fps in H.264 or H.265 8-bit"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Requires 4K feature add-on; up to two 4K video sources in the channel"
+      "source_url": "https://www.epiphan.com/products/pearl-nano/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Requires 4K feature add-on; up to two 4K video sources in the channel"
+      "source_url": "https://www.epiphan.com/products/pearl-nano/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Up to two 1080p video sources in the channel"
+      "source_url": "https://www.epiphan.com/products/pearl-nano/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Up to two 1080p video sources in the channel"
+      "source_url": "https://www.epiphan.com/products/pearl-nano/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/AVC and H.265/HEVC 8-bit up to 50 Mbps"
+  "encoded_host_output": "H.264/H.265 over Ethernet (RTSP, SRT, HLS); no encoded USB host output established"
+  "standalone_recording": "User-supplied SD card up to 512 GB and SATA M.2 SSD; AVI, MOV, MP4 and MPEG-TS"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Embedded HDMI audio (mono and 2-channel supported); XLR and RCA analog inputs"
+  "dimensions": "206 mm x 150 mm x 43 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor marks the HDMI input HDCP compliant without stating protected-content capture behavior."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.epiphan.com/products/pearl-nano/tech-specs"
+"sources":
+  - "url": "https://www.epiphan.com/products/pearl-nano/tech-specs"
+    "title": "Pearl Nano tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "HDMI output port is limited to 1080p; only the separate pass-through port carries up to 4K."
+  - "Channel encodes apply to either video input, so each mode is repeated per HDMI and SDI input."
+"research_status": "documented"
+"research_group": "professional_capture"

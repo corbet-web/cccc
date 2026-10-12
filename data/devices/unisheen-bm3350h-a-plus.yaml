@@ -1,0 +1,45 @@
+"id": "unisheen-bm3350h-a-plus"
+"brand": "Unisheen"
+"model": "BM3350H-A-Plus"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3350h-a-plus--professional-4k-h265/h264-hdmi-video-encoder-with-srt-switchable-edid--ultra-low-latency"
+"summary": "4K HDMI hardware encoder; H.265/H.264 IP streaming to 2160p30 with switchable EDID and SRT."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "100M Ethernet; standalone, web and CGI management"
+  "hdmi_input": "HDMI 1.4; 3840x2160p30/25/24, 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming up to 2160p30; H.265/H.264/MJPEG at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/bm3350h-a-plus--professional-4k-h265/h264-hdmi-video-encoder-with-srt-switchable-edid--ultra-low-latency"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC and MJPEG; CBR/VBR; GOP 5-300; 100 ms latency; switchable EDID"
+  "encoded_host_output": "UTP, SRT, HTTP, RTSP, RTMP(S), HLS, FLV and UDP unicast/multicast; ONVIF"
+  "audio": "HDMI embedded plus 3.5 mm analog audio; AAC, MP3, MP2, AC3, G711 and Opus encoding"
+  "dimensions": "115x104x30 mm"
+"notes":
+  - "Encoding output ceiling (up to 2160p30) is stated separately from the input list and is the only encode mode recorded."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3350h-a-plus--professional-4k-h265/h264-hdmi-video-encoder-with-srt-switchable-edid--ultra-low-latency"
+    "title": "BM3350H-A-Plus official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Product page states HDCP on the HDMI input."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.unisheen.cn/bm3350h-a-plus--professional-4k-h265/h264-hdmi-video-encoder-with-srt-switchable-edid--ultra-low-latency"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

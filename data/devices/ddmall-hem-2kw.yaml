@@ -1,0 +1,42 @@
+"id": "ddmall-hem-2kw"
+"brand": "DDMALL"
+"model": "HEM-2KW"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/ddmall-hem-2kw-wireless-hdmi-encoding-module"
+"summary": "Wireless HDMI encoder module; 1080p60 input, 1080p30 H.265/H.264 output over Wi-Fi with USB command control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "OEM module; 5 and 2.4 GHz Wi-Fi; USB-C powered; web UI and Cloud control; USB commands for Windows, iOS, Android and Raspberry Pi"
+  "hdmi_input": "HDMI 1.4A; input 1080p60/50/30/25/24 and 720p60/50"
+  "capture_summary": "Primary stream to 1080p30 at up to 24 Mbps plus 1080p30 secondary; H.265 and H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/ddmall-hem-2kw-wireless-hdmi-encoding-module"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 and H.264; 32 Kbps to 24 Mbps"
+  "encoded_host_output": "SRT, RTMP/RTMPS, RTSP, ONVIF, UDP, HLS; multicast and unicast; up to 4 simultaneous streams"
+  "os_support": "Standalone module operation; web UI and Cloud control"
+  "audio": "HDMI embedded audio; AAC and G.711U encoding at 32 to 256 Kbps"
+  "dimensions": "76 x 36 x 14 mm; 38 g"
+  "power": "USB-C powered 5V/1A; 2.4 to 3 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/ddmall-hem-2kw-wireless-hdmi-encoding-module"
+    "title": "DDMALL HEM-2KW wireless encoder module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold with a removable semi-clear case for integration into customer systems; NTP time and frame sync for multi-camera use."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,131 @@
+"id": "hauppauge-hd-pvr-2-gaming-edition-plus"
+"brand": "Hauppauge"
+"model": "HD PVR 2 Gaming Edition Plus 1504"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+"summary": "USB H.264 game recorder for PC and Mac with optical audio; 1080p30 maximum with 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 2.0 or 3.0"
+  "hdmi_input": "HDMI in from sources without HDCP"
+  "passthrough": "HDMI in to HDMI out up to 1080p60; component video in to HDMI out up to 1080i60"
+  "capture_summary": "1080p30 H.264 maximum; 1080p60 inputs recorded as 1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "1080p60 input recorded as 1080p30 per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "1080p50 input recorded as 1080p25 per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list; Component video input"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 AVCHD; 1 to 13.5 Mbits/sec"
+  "os_support": "Windows 11, 10, 8, 7, Vista; Mac recording via bundled HDPVRCapture application"
+  "audio": "5.1-channel AC-3 recording from HDMI or optical S/PDIF on this model"
+  "dimensions": "6 in wide x 6 in deep x 1.5 in high; 0.75 lb / 0.34 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the device will not record HDMI video with HDCP copy protection."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html"
+    "title": "Hauppauge HD PVR 2 model 1504 product page for PC and Mac"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.hauppauge.co.uk/site/webstore/webstore_hdpvr2-gaming_plus.html"
+    "title": "Hauppauge UK webstore page for HD PVR 2 for PC and Mac, model 1498"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Model 1498 in the UK webstore is treated as the regional equivalent of US model 1504: both bundle Mac recording software with optical audio and 1080p30 recording; specs do not differ."
+  - "Unlike model 1512, this variant is not listed with an IR blaster for set-top-box channel changing."
+  - "Analog modes cover component-video recording only up to 1080i/720p-class timings: the per-connection table lists 1080p50/60 for HDMI while component tops out at 1080i, so 1080p modes appear with input hdmi only; composite/S-Video SD recording is not recorded here as separate modes."
+"research_status": "documented"
+"research_group": "root-benchmarks"

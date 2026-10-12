@@ -1,0 +1,56 @@
+"id": "accsoon-seemo-4k-for-android"
+"brand": "Accsoon"
+"model": "SeeMo 4K for Android"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/seemo-4k-for-android/"
+"summary": "4K30 HDMI-to-Android adapter; pocket H.264 streaming, monitoring and recording terminal for tested Android phones."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C output to Android phone/tablet with 5V/3A power out; NP-F battery powered"
+  "hdmi_input": "4K30 HDMI input with 1080p input per the spec table; 720p appears only as a supported video format on the store page, not as a stated input"
+  "capture_summary": "UHD 4K30 and 1080p60 H.264 recording/streaming in the Accsoon SEE app; output 2160p 30/25/24 and 1080p 60/50/30/25/24"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Recording/streaming by the Accsoon SEE app on a compatible Android phone"
+      "source_url": "https://accsoon.com/seemo-4k-for-android/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Recording/streaming by the Accsoon SEE app on a compatible Android phone"
+      "source_url": "https://accsoon.com/seemo-4k-for-android/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 encoder stated on the product page; RTMP streaming via the SEE app"
+  "os_support": "Android with the SEE app; vendor lists tested Xiaomi, Redmi, OPPO, OnePlus, vivo, Huawei and Samsung models"
+  "dimensions": "92 x 54 x 46.3 mm; 112.3 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/seemo-4k-for-android/"
+    "title": "Accsoon SeeMo 4K for Android product page with input/output format tables and phone compatibility list"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://store.accsoon.com/products/accsoon-seemo-4k-for-android"
+    "title": "Accsoon store listing stating 4K30 HDMI input and 1080p/720p formats"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The product page spec table gives video formats but no input port; the HDMI input claim comes from the vendor store listing, which is the same vendor."
+  - "This is an interface accessory, not a standalone recorder: without a compatible Android phone and the SEE app it captures nothing."
+  - "Only peak modes are recorded structurally; further output rates are in the capture summary."
+  - "No HDCP statement was found in the opened vendor sources."
+"research_status": "documented"
+"research_group": "encoded_oem"

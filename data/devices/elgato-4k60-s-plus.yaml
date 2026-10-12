@@ -6,10 +6,12 @@
 "origin": "Germany brand"
 "summary": "Legacy 4K60 onboard H.264/HEVC recorder, distinct from the current 4K S."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.0 Type-C plus separate Type-C power"
   "hdmi_input": "HDMI 2.0, unencrypted"
   "passthrough": "4K60"
-  "capture_summary": "4K60 H.264 SDR or HEVC HDR"
+  "capture_summary": "4K60 H.264 SDR or HEVC HDR; 1080p60 and 720p60 listed"
   "onboard_encoding": "H.264 SDR up to 200 Mbps; HEVC HDR up to 140 Mbps"
   "encoded_host_output": "Encoded USB behavior in Elgato 4K Capture Utility; generic compressed UVC not established"
   "standalone_recording": "SD card standalone recording"
@@ -35,11 +37,12 @@
       "hdr": true
 "notes":
   - "EOL status is explicitly documented; no current used/refurbished seller price established."
+  - "1080p60 and 720p60 appear only in the supported-resolutions list, with no stated codec pairing, so no combined mode is recorded for them."
 "sources":
   - "url": "https://help.elgato.com/hc/en-us/articles/360038454271-Elgato-Game-Capture-4K60-S-Technical-Specifications"
     "title": "Elgato 4K60 S+ (legacy)"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://help.elgato.com/hc/en-us/articles/360027963752-Elgato-4K-Capture-Utility-Software-Interface"
     "title": "Elgato 4K Capture Utility encoded S+ USB behavior"
     "kind": "manufacturer"

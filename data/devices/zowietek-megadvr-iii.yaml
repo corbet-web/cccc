@@ -1,0 +1,112 @@
+"id": "zowietek-megadvr-iii"
+"brand": "Zowietek"
+"model": "megaDVR III 30501-200"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+"summary": "Battery-powered dual-input 1080p60 H.264 portable recorder with HDMI and SDI inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "LAN and Wi-Fi for RTSP streaming and remote control"
+  "hdmi_input": "HDMI input; DVI via HDMI/DVI adapter or cable"
+  "sdi_input": "SD/HD/3G SDI input with SDI loop out"
+  "analog_input": "VGA, S-Video and YPbPr analog support stated; connector path not detailed"
+  "passthrough": "SDI loop out and HDMI loop out"
+  "capture_summary": "1080p60 and 1080p30 H.264 local files from HDMI or SDI with live collage switching"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Standalone MP4/MOV recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP/HP max 20 Mbps"
+  "encoded_host_output": "RTSP live streaming in LAN"
+  "standalone_recording": "USB flash drive, USB HDD and TF card; up to about 6 hours on battery"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/SDI embedded audio with microphone input; gain adjustable"
+  "os_support": "Control via touch screen, mobile phone QR remote, PC and RESTful API"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "131 x 85 x 42 mm; 556 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://zowietek.com/product/hd-portable-dual-video-megadvr-iii/"
+    "title": "Zowietek HD Portable Dual Video megaDVR III spec tab"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec lists 1080p25/30/50/60 and 720p50/60 recording, HDMI plus HD/3G SDI inputs, P/N 30501-200."
+"notes":
+  - "DVI, VGA and analog inputs are stated but their recording frame rates are not, so modes are recorded for HDMI and SDI only. Interlaced 1080i inputs are accepted; recorded frame handling is not stated. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

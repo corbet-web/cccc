@@ -1,0 +1,38 @@
+"id": "rgblink-msp326"
+"brand": "RGBlink"
+"model": "MSP 326 601-0326-01-0"
+"category": "ip_decoder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=222"
+"summary": "Discontinued H.265 decoder with HDMI, VGA and CVBS outputs to 3840x2160p30."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone; RJ45 H.265 IP input; web management; DC 12 V/1.5 A"
+  "hdmi_input": "No baseband video input; decodes H.264/H.265 IP streams with input listings to 3840x2160p30"
+  "passthrough": "HDMI 1.4 output to 3840x2160p30, VGA output and BNC CVBS output at 480i/576i"
+  "capture_summary": "Decodes IP streams to HDMI, VGA and CVBS; no host capture output"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; H.265 baseline, main and high profiles decoding"
+  "encoded_host_output": "Decodes standard protocols RTSP, HTTP TS, HTTP FLV, RTMP and UDP plus private HTTP PTE"
+  "standalone_recording": "Recording is not stated for this model"
+  "audio": "3.5 mm audio output; external audio output supported"
+  "dimensions": "130 x 122 x 26 mm; 0.5 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Key features state 4K30 YUV 4:4:4 output with HDCP 2.X; capture behavior for protected inputs is not stated."
+    "scope": "passthrough"
+    "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202111300855191246.pdf"
+    "evidence_type": "manufacturer"
+    "status": "claimed_supported"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202111300855191246.pdf"
+    "title": "Archived RGBlink MSP 326 Specification V1.0 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; superseded by MSP 326L, which decodes to 4K60 and adds transcoding."
+  - "Decode-only devices carry no capture modes by convention; decode ceilings are described here."
+"research_status": "documented"
+"research_group": "professional_capture"

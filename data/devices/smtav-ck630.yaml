@@ -1,0 +1,35 @@
+"id": "smtav-ck630"
+"brand": "SMTAV"
+"model": "CK630"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/smtav-ck630-6-channel-hd-sdi-hdmi-live-video-switcher-type-c-capture-ptz-control-chroma-key-for-obs-vmix"
+"summary": "6-channel HDMI/SDI live switcher with Type-C capture output for OBS and vMix; program output to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Type-C video capture port to PC; USB 2.0 and USB 3.0 ports; 10/100 BaseT network for software control and upgrades"
+  "hdmi_input": "4 x HDMI inputs, adapting to resolutions above 720p"
+  "sdi_input": "2 x SDI inputs"
+  "video_outputs": "2 x HDMI-A ports; program output standard to 4K30, 1080p60 and 1080p50"
+  "capture_summary": "Type-C capture output for streaming and recording software; capture rate unstated"
+  "capture_modes": []
+  "audio": "HDMI embedded plus external audio mixing; 3.5 mm audio input, 2 microphone inputs and 3.5 mm stereo output"
+  "dimensions": "230 x 115 x 37 mm; 0.65 kg"
+  "other_features": "PTZ camera control, RGB chroma key, PIP, transitions, REC/Live/DSK buttons; NDI activated and inactivated purchase options"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/smtav-ck630-6-channel-hd-sdi-hdmi-live-video-switcher-type-c-capture-ptz-control-chroma-key-for-obs-vmix"
+    "title": "SMTAV CK630 6-channel live video switcher official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture rate is stated for the Type-C output, so no capture mode is recorded; the 4K30/1080p60 figures describe the program output, not capture."
+  - "The REC recording button medium and rate are unstated, so no recording mode is recorded."
+  - "NDI activated and inactivated options are purchase variants of this record, not separate hardware."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

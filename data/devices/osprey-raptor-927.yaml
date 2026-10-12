@@ -1,0 +1,77 @@
+"id": "osprey-raptor-927"
+"brand": "Osprey Video"
+"model": "Raptor 927"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/raptor-hdmi"
+"summary": "Dual-channel PCIe capture card with one 3G-SDI and one HDMI 1.4 input plus balanced and unbalanced analog audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "PCIe 2.0 x4"
+  "hdmi_input": "1 mini HDMI 1.4 input; formats to 4K UHD 2160p30 and 4K DCI 2160p24; 8 embedded audio channels"
+  "sdi_input": "1 3G-SDI input on DIN 1.0/2.3; SMPTE 259/292/296/372/424/425/435, 3G Level A only; 1080p to 60 fps; 16 embedded audio channels"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "HDMI to 4K UHD 30 fps and 4K DCI 24 fps; SDI to 1080p60; pixel format per mode not stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.ospreyvideo.com/raptor-hdmi"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 24
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI 4K DCI tops out at 24 fps on this card"
+      "source_url": "https://www.ospreyvideo.com/raptor-hdmi"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/raptor-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7/8/10/11 and Server 2008 R2/2012/2016/2019/2022; Raptor-series Linux drivers for x64 Ubuntu, RedHat and openSUSE"
+  "audio": "Embedded SDI 16 channels and embedded HDMI 8 channels; balanced and unbalanced analog stereo via 8-pos mini XLR (optional breakout cable SKU 34-05027); 48 kHz at 24-bit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/raptor-hdmi"
+    "title": "Raptor HDMI capture cards product page (927, SKU 95-00507)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/raptor-sdi"
+    "title": "Raptor SDI capture cards product page (927, SKU 95-00507)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/drivers"
+    "title": "Osprey capture-card driver downloads (Windows and Linux model lists)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Identical 927 specifications appear on both the Raptor HDMI and Raptor SDI pages; both are cited."
+  - "The SDI section lists supported 8-bit color spaces (UYVY, YUY2, NV16, NV61, I420, NV12 and others) without tying a format to a rate row, so format is left null."
+  - "A rugged variant with extended temperature and humidity ratings is mentioned on the same pages."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,31 @@
+"id": "hauppauge-broadway"
+"brand": "Hauppauge"
+"model": "Broadway 1436"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_broadway.html"
+"summary": "Standalone network TV box with H.264 encoder; streams its S-Video/composite input or ATSC/QAM tuner over Wi-Fi/Ethernet and records to USB."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "analog_input": "S-Video and composite video with stereo audio for set-top-box or camera sources"
+  "tuner": "ATSC and clear-QAM receiver on an F-connector alongside the AV inputs"
+  "network_output": "Wi-Fi 802.11B/N or 100 Mbit Ethernet; H.264 stream to mobile apps and desktop browsers"
+  "capture_modes": []
+  "onboard_encoding": "Built-in H.264 HD video encoder"
+  "standalone_recording": "TV recording to a USB thumb drive plugged into Broadway"
+  "os_support": "Standalone operation; viewing on iOS, Android, PC and Mac"
+  "dimensions": "145 x 160 x 44 mm; 1.4 lbs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_broadway.html"
+    "title": "Hauppauge Broadway product page, model 01436"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Broadway also contains an ATSC/clear-QAM tuner; only its wired AV-input encoding and USB recording are in catalogue scope."
+  - "No explicit capture resolution or frame rate is stated, so no capture modes are recorded."
+"research_status": "partial"
+"research_group": "root-benchmarks"

@@ -1,0 +1,80 @@
+"id": "roland-v-160hd"
+"brand": "Roland"
+"model": "V-160HD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/v-160hd/"
+"origin": "Japan"
+"summary": "16-input SDI/HDMI streaming switcher with USB-C program output up to 1080p60 in YUY2 or Motion JPEG."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C for streaming output, remote control and Graphics Presenter"
+  "hdmi_input": "8 x HDMI type A, multi-format; HDCP supported"
+  "sdi_input": "8 x SDI BNC per SMPTE 424M, 292M"
+  "capture_summary": "1080p60, 720p60 and 480p60 USB program output in YUY2 or Motion JPEG at the unit frame rate"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p uncompressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-160hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p compressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-160hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 720/60p uncompressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-160hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 720/60p compressed; rate follows the unit frame-rate setting; program feed switched from HDMI and SDI inputs."
+      "source_url": "https://proav.roland.com/global/products/v-160hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed or Motion JPEG USB output; LAN port is for remote control, with no direct-streaming engine or SD recording stated"
+  "os_support": "Remote control from PC and iPad; USB output works with webcam-compatible streaming software"
+  "audio": "40-channel mixer; combo, RCA, embedded HDMI/SDI and Bluetooth audio; USB stereo audio"
+"notes":
+  - "The vendor USB list also names 640x480 and lower frame-rate variants; only the 1080p60 and 720p60 rows are recorded as modes."
+"sources":
+  - "url": "https://proav.roland.com/global/products/v-160hd/specifications/"
+    "title": "Roland V-160HD specifications (HDMI/SDI inputs, USB stream formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/v-series_video_switcher_comparison/"
+    "title": "Roland V-series switcher comparison (USB streaming column)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/v-160hd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

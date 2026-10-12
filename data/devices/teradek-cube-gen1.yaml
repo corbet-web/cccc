@@ -1,0 +1,54 @@
+"id": "teradek-cube-gen1"
+"brand": "Teradek"
+"model": "Cube first-generation encoders (105 / 155 / 205 / 255)"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "http://cdn.teradek.com/Public/Cube/Docs/Teradek_Cube_Reference_Guide_v1_0911.pdf"
+"summary": "First-generation camera-top H.264 encoders (2011): SDI models stream to 1080p30 at up to 10 Mbps with proxy recording to a remote server via NFS; HDMI and composite siblings share the platform."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Standalone appliance; 10/100BASE-T Ethernet and powered USB 2.0 host with optional 3G/4G modem (Wi-Fi and battery on x55 models only)"
+  "hdmi_input": "HDMI input on Cube 2xx HDMI encoder models per vendor reference guide"
+  "sdi_input": "1x HD/SD-SDI input on Cube 1xx SDI encoder models"
+  "capture_summary": "H.264 Baseline/Main/High stream to 1080p30 at 250 Kbps to 10 Mbps with scaler and deinterlacer (SDI models; HDMI/composite per-model maxima unconfirmed)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main, High)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI encoder models 105/155; 1080p23.98/24/25/30 inputs"
+      "source_url": "https://www.bhphotovideo.com/c/product/896376-REG/Teradek_Cube_105_HD_SDI_Encoder_OLED.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 Baseline/Main/High at 250 Kbps to 10 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "Streams to decoder or URL over Ethernet or optional USB modem; RTMP, HLS, RTP/RTSP and MPEG-TS (optional)"
+  "standalone_recording": "Proxy recording generates files on a remote server via NFS (no microSD recording stated in the opened manual); proxy recording requires a free license and is not supported on HDMI Cube models"
+  "streaming_protocols": "RTMP, HLS, RTP, RTSP and MPEG-TS (optional license)"
+  "audio": "AAC-LC and MPEG Layer 2; embedded input plus analog line/mic in and headphone output"
+  "os_support": "Standalone operation with web UI and OLED display"
+  "dimensions": "2.5 x 3.5 x 0.9 in (6.35 x 8.9 x 2.2 cm); 0.5 lb (0.22 kg)"
+  "power": "4-pin LEMO input, 6 to 28V DC; 3 W nominal"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://cdn.teradek.com/Public/Cube/Docs/Teradek_Cube_Reference_Guide_v1_0911.pdf"
+    "title": "Cube first-generation reference guide (model map, decoder use, proxy recording)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/896376-REG/Teradek_Cube_105_HD_SDI_Encoder_OLED.html"
+    "title": "Cube 105 seller specification tab (1080p30 encode, bitrates, proxy recording)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Model map per vendor manual: encoders are 1xx (SDI), 2xx (HDMI) and 5xx (PAL/NTSC composite); decoders are 3xx (SDI) and 4xx (HDMI), recorded separately."
+  - "x05 models are Ethernet-only while x55 models add Wi-Fi, OLED, microSD and battery; video specs are treated as shared only where stated, and HDMI/composite per-model encode maxima remain unconfirmed."
+  - "No HDCP statement was found in the opened sources."
+"research_status": "partial"
+"research_group": "encoded_oem"

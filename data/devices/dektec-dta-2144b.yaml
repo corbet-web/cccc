@@ -1,0 +1,58 @@
+"id": "dektec-dta-2144b"
+"brand": "DekTec"
+"model": "DTA-2144B"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2144B/"
+"summary": "Quad bidirectional ASI/SD-SDI PCIe card with per-port status LEDs and 10-bit full-frame access."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe gen1 x4"
+  "sdi_input": "4 independent ports, each software-configurable as input/output and ASI or SD-SDI; 4x 75-ohm BNC with status LEDs"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD-SDI per SMPTE 259M with 10-bit full-frame access; ASI 0 to 214 Mbps"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M; vendor claims 10-bit SDI full-frame access, left null pending per-mode confirmation."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2144B/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M; vendor claims 10-bit SDI full-frame access, left null pending per-mode confirmation."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2144B/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed frame access via DTAPI; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Not established on the product page"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2144B/"
+    "title": "DTA-2144B product page: quad ASI/SD-SDI ports for PCIe"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The legacy /products/PCIe/DTA-2144/ URL redirects to the DTA-2144B page, so no separate DTA-2144 record is created."
+  - "The vendor names the DTA-2174B as a superset adding 3G-SDI on all ports."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

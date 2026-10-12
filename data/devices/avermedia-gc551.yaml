@@ -1,0 +1,46 @@
+"id": "avermedia-gc551"
+"brand": "AVerMedia"
+"model": "Live Gamer EXTREME 2 GC551"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC551"
+"summary": "1080p60 uncompressed capture over USB 3.1 Gen 1 with 4K60 (non-HDR) passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1 Type-C; Intel chipset recommended; USB 2.0 not supported"
+  "hdmi_input": "HDMI"
+  "passthrough": "4K60 (no HDR)"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/GC551"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No hardware encoder documented; uncompressed raw transfer"
+  "os_support": "Windows 10 64-bit"
+  "dimensions": "145.3 x 97.2 x 29 mm; 182 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor documentation says protected content cannot be recorded or streamed, including with the HDCP detection option off."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.co.jp/product-detail/GC551"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC551"
+    "title": "Live Gamer EXTREME 2 GC551 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/product-detail/GC551"
+    "title": "Live Gamer EXTREME 2 regional specifications (Japan)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold in Japan under the model number GC550 PLUS; same hardware and 1080p60 capture with 4K60 non-HDR passthrough, so no separate record was created."
+"research_status": "documented"
+"research_group": "professional_capture"

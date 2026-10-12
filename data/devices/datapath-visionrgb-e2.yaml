@@ -1,0 +1,47 @@
+"id": "datapath-visionrgb-e2"
+"brand": "Datapath"
+"model": "VisionRGB-E2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"summary": "Discontinued dual-channel DVI/analogue RGB PCIe capture; DVI modes to 1920x1200 with frame rate following the source."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCIe x4 half size plug-in card, 110mm x 170mm (480 MB/s)"
+  "hdmi_input": "2x DVI-I connectors with DVI/HDMI adapter; DVI single link to 165 MHz, analogue RGB to 170 MHz (340 MHz with dual-pass sampling)"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Two channels; DVI single-link modes to 1920x1200; analogue RGB to 2048x1536; capture frame rate matches source within bandwidth"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": null
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Highest DVI single-link mode listed at 24-bit sampling; capture frame rate follows the source subject to 480 MB/s."
+      "source_url": "https://web.archive.org/web/20161215095617/http://datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-E2_capture_card_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Windows XP, Vista, Server 2003 and Server 2008, Windows 7"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet marks HD modes via the Component-DVI connector as HDCP not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://web.archive.org/web/20161215095617/http://datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-E2_capture_card_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20161215095617/http://datapath.co.uk/images/datasheets/past-datasheets/VisionRGB-E2_capture_card_datasheet.pdf"
+    "title": "VisionRGB-E2 archived vendor datasheet (December 2016 snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the VisionRGB-E2S (650 MB/s); this E2 variant runs at 480 MB/s. Sourced from the vendor datasheet via web.archive.org."
+"research_status": "documented"
+"research_group": "professional_capture"

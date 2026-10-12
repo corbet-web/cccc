@@ -1,0 +1,32 @@
+"id": "osprey-talon-g1-decoder"
+"brand": "Osprey Video"
+"model": "Talon G1 Decoder"
+"category": "ip_decoder"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20171028140318/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-g1-decoder"
+"summary": "Discontinued fanless H.264 streaming decoder with HDMI output for up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Gigabit Ethernet; standalone appliance"
+  "hdmi_input": "Not applicable; decoder outputs HDMI"
+  "passthrough": "Not applicable; decoding appliance"
+  "capture_summary": "Decodes up to 4 RTP/UDP H.264 streams to 1080p60 on HDMI"
+  "capture_modes": []
+  "onboard_encoding": "Decoding only; H.264 input over RTP/UDP unicast or multicast"
+  "encoded_host_output": "Decoded baseband output on HDMI to 1080p60 with multiple picture-in-picture options; TS file playback from USB flash drive"
+  "os_support": "Standalone appliance"
+  "audio": "Audio output details not established for this model"
+  "dimensions": "Fanless; under 6 W; 9 to 17 VDC"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20171028140318/https://ospreyvideo.com/index.php/products/talon-encoder-decoder/talon-g1-decoder"
+    "title": "Talon decoders page, archived vendor page (G1 decoder)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoders record no capture modes; decode ceilings are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

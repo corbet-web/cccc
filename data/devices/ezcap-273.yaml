@@ -1,0 +1,44 @@
+"id": "ezcap-273"
+"brand": "ezcap"
+"model": "273 HD Recorder Portable"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap273"
+"summary": "Portable game recorder with 3.5-inch screen, speaker and battery recording to microSD."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 file download only; no host streaming claimed"
+  "hdmi_input": "HDMI; up to 1080p60 input and passthrough"
+  "passthrough": "HDMI out; up to 1080p60 without delay stated"
+  "capture_summary": "Standalone 1080p60 H.264 MP4 up to 22 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap273"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP4 up to 22 Mbps at 1080p60; 3.8 GB per file"
+  "encoded_host_output": "Live encoded USB output not established; file download stated"
+  "standalone_recording": "H.264 MP4 to microSD; FAT32 and exFAT; NTFS unsupported"
+  "audio": "HDMI plus 3.5 mm microphone input"
+  "dimensions": "150 x 66.5 x 23 mm; 180 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap273"
+    "title": "ezcap273 HD Recorder Portable official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Pause recording, snapshot, schedule recording and time watermark are stated."
+  - "A sibling 273A with composite input is mentioned but not covered as a separate record."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

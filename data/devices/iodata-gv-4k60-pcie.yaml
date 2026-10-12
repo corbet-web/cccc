@@ -1,0 +1,110 @@
+"id": "iodata-gv-4k60-pcie"
+"brand": "I-O DATA"
+"model": "GV-4K60/PCIE"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie"
+"origin": "Japan"
+"summary": "Software-encode PCIe HDMI capture board recording 4K60 or 1080p240 in H.265/H.264 with 4K60 HDR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI Express 2.0 x4; Windows only"
+  "hdmi_input": "HDMI x1; inputs up to 4096x2160p60, 1440p144 and 1080p240"
+  "passthrough": "HDMI x1; 4K60 HDR passthrough and up to 1080p240 passthrough"
+  "capture_summary": "4K60, 1080p240 (H.265) / 1080p120 (H.264) and 1080p60 via bundled software"
+  "onboard_encoding": "Software encoding; HEVC path needs an H.265-capable GPU"
+  "os_support": "Windows 11/10 (64-bit) and 8.1"
+  "hdr_capture": "HDR recording explicitly unsupported"
+  "hdr_passthrough": "4K60 HDR passthrough"
+  "dimensions": "69 x 150 mm board; 150 g"
+  "audio": "AAC 48 kHz stereo recording"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 36, 24 or 16 Mbps; H.265-capable GPU required"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 36, 24 or 16 Mbps; H.265-capable GPU required"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 24, 16 or 12 Mbps; H.265-capable GPU required"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 48, 36 or 28 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 50, 40 or 30 Mbps; vendor notes the 240fps setting records at 120fps in H.264"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 30, 24 or 18 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Maximum recording resolution is stated as 4096x2160 at 60fps but the recording table lists 3840x2160p60, so modes use the table values."
+  - "HDR recording is explicitly unsupported, while the passthrough path carries 4K60 HDR."
+  - "Consoles such as PS5 require HDCP to be turned off."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP-protected video such as DVDs and digital broadcasts cannot be recorded."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/spec.htm"
+    "title": "GV-4K60/PCIE specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.iodata.jp/product/av/capture/gv-4k60pcie/index.htm"
+    "title": "GV-4K60/PCIE product overview (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

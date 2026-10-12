@@ -1,0 +1,39 @@
+"id": "matrox-maevex-6152-decoder"
+"brand": "Matrox Video"
+"model": "Maevex 6152 quad 4K decoder (MVX-D6152-42)"
+"category": "ip_decoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/maevex-6152-decoder/"
+"summary": "Quad-output H.264 decoder appliance decoding up to 4x 4K streams to four HDMI outputs over SRT, RTSP and MPEG2-TS."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "100/1000Base-T Ethernet; standalone half-rack appliance, no host bus"
+  "video_output": "4x HDMI 2.0 outputs with PiP and composite multi-screen layouts"
+  "stream_input": "MPEG2-TS, RTSP/RTP and SRT; interoperates with Maevex 6100-series and third-party H.264 encoders"
+  "decode_summary": "H.264/AVC decode; 4:2:0 up to 2x 3840x2160@60 or 4x 3840x2160@30; 4:4:4 up to 1x 3840x2160@30"
+  "capture_modes": []
+  "os_support": "PowerStream Plus software on Windows; Maevex SDK and REST API for Windows and Linux"
+  "audio": "AAC-LC/HE audio; 32, 44.1 and 48 kHz sampling"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet states HDCP support only between Maevex 61X2 encoders and the Maevex 6152 decoder; this IP-only appliance has no baseband capture input, so no protected capture is established."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-maevex-6152-decoder-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/maevex-6152-decoder/"
+    "title": "Maevex 6152 decoder product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-maevex-6152-decoder-datasheet.pdf"
+    "title": "Maevex 6152 decoder datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Decoder with no baseband video input, so capture_modes is empty and decode capability is described in specs."
+  - "Vendor pairs the decoder with Maevex 6100-series encoders for glass-to-glass latency as low as 50 ms."
+"research_status": "documented"
+"research_group": "professional_capture"

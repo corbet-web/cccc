@@ -1,0 +1,43 @@
+"id": "j5create-jva02"
+"brand": "j5create"
+"model": "JVA02"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jva02"
+"summary": "Single-HDMI live capture adapter with 60 W power pass-through; uncompressed 1080p60 capture stated over USB 3.0."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.1 Gen1 host with USB-C PD 3.0 port; up to 60 W pass-through charging"
+  "hdmi_input": "1 x HDMI input; 1920x1080 stated with 60 Hz maximum refresh"
+  "passthrough": "No loopout stated"
+  "capture_summary": "Uncompressed 1080p60 capture stated via USB 3.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 host connection"
+      "source_url": "https://en.j5create.com/products/jva02"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Vendor SPECS lists encode format MP4, MJPEG, H.264 / AVC + AAC; onboard versus host-side encoder location not stated"
+  "os_support": "Windows 7 or later (driver installation required on Windows 7), macOS X 10.10 or later, Linux and Chrome OS compatible per page header; Android 7.0 and higher listed separately for phones"
+  "hdr_capture": "HDR not addressed on the page"
+  "audio": "Embedded HDMI audio plus 3.5 mm mic in and audio out with a mixer switch"
+  "uvc_uac": "UVC stated, no driver installation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jva02"
+    "title": "j5create JVA02 Live Capture Adapter HDMI to USB-C - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Single 1080p60 mode recorded; the MJPEG/YUV 4:2:2 endpoint list carries no per-format rates so no format is paired into the mode."
+"research_status": "documented"
+"research_group": "root-benchmarks"

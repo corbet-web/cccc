@@ -1,0 +1,71 @@
+"id": "iodata-gv-lsmixer-i"
+"brand": "I-O DATA"
+"model": "GV-LSMIXER/I (LIVE ARISER)"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsmixeri"
+"origin": "Japan"
+"summary": "Discontinued PC-free 3-input HDMI streaming mixer streaming up to 1080p30 over RTMP, operated via iPad app or buttons."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone streaming over wired LAN; operated from an iPad app or front-panel buttons; no PC needed"
+  "hdmi_input": "HDMI x3; input 1 up to 4096x2160 and input 2 up to 1920x1080 at 60p; third-input limits not detailed in spec"
+  "passthrough": "HDMI-1 4K passthrough output plus switched program/source monitor outputs up to 1080p"
+  "capture_summary": "RTMP/RTMPS streaming at 1080p30, 720p30 or 480p30; no local recording file spec documented"
+  "onboard_encoding": "Encoding method not stated in vendor spec; standalone streaming without a PC"
+  "os_support": "No PC needed; iPad with LIVEACROSS app for control"
+  "dimensions": "289 x 190 x 91 mm; 2.0 kg"
+  "audio": "AAC 128 kbps at 48 kHz streaming; RCA stereo and microphone inputs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "RTMP/RTMPS streaming at 2000 to 10000 kbps; streaming codec not stated by vendor"
+      "source_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsmixeri/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "RTMP/RTMPS streaming at 2000 to 10000 kbps; streaming codec not stated by vendor"
+      "source_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsmixeri/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "RTMP/RTMPS streaming at 2000 to 10000 kbps; streaming codec not stated by vendor"
+      "source_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsmixeri/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The vendor spec documents streaming resolutions and bitrates but no local recording file format, so this is categorized as an IP encoder rather than a recorder."
+  - "Firmware updates are required for the latest features; the spec table documents only two of the three HDMI inputs in detail."
+  - "No HDR statement was found, so HDR is left unknown on all modes."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP-protected video such as DVDs, BDs and digital broadcasts cannot be recorded or streamed."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/streaming-box/gv-lsmixeri/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/streaming-box/gv-lsmixeri/spec.htm"
+    "title": "GV-LSMIXER/I specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

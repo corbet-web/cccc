@@ -1,0 +1,45 @@
+"id": "avermedia-c127"
+"brand": "AVerMedia"
+"model": "DarkCrystal HD Capture Pro (C127 model number unconfirmed)"
+"category": "other"
+"origin": "Taiwan"
+"summary": "Early HDMI capture card rated up to 1080i; identity and exact rates need a second look."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": null
+  "hdmi_input": "HDMI (plus component and analog via 9-in-1 cable)"
+  "passthrough": null
+  "capture_summary": "Up to 1080i via HDMI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i HDMI capture; exact field/frame rate not established"
+      "source_url": "https://www.manualslib.com/manual/2606434/Avermedia-Darkcrystal-Hd-Capture-Pro.html"
+      "evidence_type": "manual"
+  "onboard_encoding": "Real-time H.264 recording at 720p/1080i per manual; exact card-level spec uncertain"
+  "os_support": null
+  "dimensions": null
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual notes HDCP-protected HD content capture is not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.manualslib.com/manual/2606434/Avermedia-Darkcrystal-Hd-Capture-Pro.html"
+    "evidence_type": "manual"
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/2606434/Avermedia-Darkcrystal-Hd-Capture-Pro.html"
+    "title": "DarkCrystal HD Capture Pro manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "C127 model-number mapping is inferred from the vendor EOL list and needs confirmation against the card itself; internal-interface (PCI/PCIe) wording is not established in the retrieved manual text."
+  - "720p HDMI capture is also mentioned in the manual without an exact rate; not recorded as a mode."
+"research_status": "unverified_lead"
+"research_group": "professional_capture"

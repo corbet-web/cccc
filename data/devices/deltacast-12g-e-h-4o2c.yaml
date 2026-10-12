@@ -1,0 +1,52 @@
+"id": "deltacast-12g-e-h-4o2c"
+"brand": "Deltacast"
+"model": "DELTA-12G-e-h 4o2c"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-4o2c/"
+"summary": "Twelve-port SDI card with 8 fixed outputs and 4 bidirectional channels; capture through the bidirectional channels."
+"specs":
+  "host_interface": "PCIe Gen3 x8; standard height, shorter than half-length"
+  "sdi_input": "8 fixed outputs plus 4 bidirectional channels usable for capture; 6 ports to 12G-SDI, rest to 3G-SDI; Micro BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture via the 4 bidirectional channels; card described for up to 6x 4K capture and playout combined"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "2160p60/59.94/50 and lower listed for 3840x2160 or 4096x2160 in 8 or 10-bit; capture only through the 4 bidirectional channels. Only 6 of 12 ports reach 12G. HDR appears only as metadata in the ancillary list, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-4o2c/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed with 59.94/50, Level A and B variants, 1080i and psf variants; capture only through the 4 bidirectional channels."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-4o2c/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with scalers on each input; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Embedding or de-embedding per page"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-12g-e-h-4o2c/"
+    "title": "DELTA-12G-e-h 4o2c product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Primarily a playout card but capture-capable through 4 bidirectional channels, so it is in scope."
+  - "No 8K timing is listed on this page, so none is recorded."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

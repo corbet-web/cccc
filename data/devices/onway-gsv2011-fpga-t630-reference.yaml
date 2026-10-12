@@ -13,6 +13,8 @@
   "onboard_encoding": "H.264/H.265 not documented"
   "os_support": "Android/Windows"
   "audio": "Optional audio embedding / loopout, optical / coaxial"
+  "input_interfaces":
+    - "hdmi"
 "notes": []
 "research_status": "partial"
 "sources":

@@ -1,0 +1,42 @@
+"id": "yuan-sc710n1-12g-sdi"
+"brand": "YUAN"
+"model": "SC710N1 12G-SDI"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/14"
+"summary": "Single-channel PCIe 12G-SDI raw capture card; 4K60 over single, dual or quad link."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe x4 Gen2, full height 93.98x91.5 mm"
+  "sdi_input": "1x 12G-SDI, 1x 6G-SDI, 2x 3G-SDI; single-link 12G, dual-link 6G and quad-link 3G 4K modes"
+  "passthrough": "Video output N/A"
+  "capture_summary": "4K60 raw capture; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.yuan.com.tw/product/14"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "4x stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/14"
+    "title": "YUAN SC710N1 12G-SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page advertises native 422 / 10-bit capture and lists P210 / P010 capture / preview formats, but per-format frame rates are not tabulated, so format and bit depth stay null."
+  - "Multi-channel sub-modes (2x 6G-SDI at 4K30, 4x 3G-SDI at 1080p60) are described on the same page and not recorded as separate modes yet."
+"research_status": "partial"
+"research_group": "professional_capture"

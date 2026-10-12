@@ -1,0 +1,60 @@
+"id": "yololiv-yolobox-extreme"
+"brand": "YoloLiv"
+"model": "YoloBox Extreme"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.yololiv.com/yoloboxExtreme-spec"
+"summary": "8-HDMI all-in-one 4K60 streaming switcher with H.264/H.265 encoding, dual HDMI outputs and MP4 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone appliance; Wi-Fi 6/7, Ethernet and 4G; dual assignable HDMI outputs and USB-C"
+  "hdmi_input": "8 HDMI inputs with built-in scaler, up to 5 at 4K60; stated input and output resolution 480p/720p/1080p up to 60 fps and 4K60"
+  "ip_input": "Video over Ethernet ingest via RTMP/RTMPS/SRT/NDI/RTSP"
+  "capture_summary": "Live broadcast output 480p/720p/1080p up to 60 fps and 4K60; H.264/H.265 stream with MP4 recording"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Spec lists H.264 and H.265 encoders without per-resolution codec assignment"
+      "source_url": "https://www.yololiv.com/yoloboxExtreme-spec"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Spec lists H.264 and H.265 encoders without per-resolution codec assignment"
+      "source_url": "https://www.yololiv.com/yoloboxExtreme-spec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 video with CQ/VBR/CBR control and optional hardware acceleration; AAC audio; MP4 record files"
+  "encoded_host_output": "RTMP, RTMPS, MJPEG and SRT streaming; HDMI and UVC outputs"
+  "standalone_recording": "SD card recording in MP4; FAT32 under 128 GB, NTFS and exFAT"
+  "usb_input": "USB-A webcam/drive/dongle inputs plus a full-feature USB-C input and a charge-only USB-C port"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "3.5 mm mic and line inputs plus headphone output; USB/HDMI/RTMP/SD digital inputs; 32/44.1/48 kHz 16-bit input, AAC encoded"
+  "dimensions": "264 x 167 x 29 mm; about 1500 g"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.yololiv.com/yoloboxExtreme-spec"
+    "title": "YoloBox Extreme tech specs (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "HDMI outputs are assignable program/multiview out in 4K; passthrough timing is an output-monitor path, not a capture mode."
+  - "No deinterlacing is offered; listed aspect ratios are 16:9, 4:3 and 1:1."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,62 @@
+"id": "avmatrix-uc7018"
+"brand": "AVMATRIX"
+"model": "UC7018"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/uc7018-multi-signal-to-usb3-0-capture/"
+"summary": "Multi-signal to USB 3.1 Gen1 capture with 1080p60 stated maximum and RGB, YUY2 and NV12 support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 3.1 Gen1 Type-C output for capture, power and upgrades; UVC, driver free"
+  "hdmi_input": "HDMI input; automatic detection up to 1080p60 as shared stated maximum"
+  "sdi_input": "SDI input; automatic detection up to 1080p60 as shared stated maximum"
+  "dvi_input": "DVI-I input listed; per-input timing not enumerated"
+  "vga_input": "VGA input listed; per-input timing not enumerated"
+  "analog_input": "CVBS, S-Video and YPbPr inputs listed; per-input timing not enumerated"
+  "capture_summary": "1080p60 stated maximum; RGB, YUY2 and NV12 listed without per-format rates"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Shared stated maximum; per-format and per-input rate table not published"
+      "source_url": "https://www.avmatrix.com/products/uc7018-multi-signal-to-usb3-0-capture/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Shared stated maximum; per-format and per-input rate table not published"
+      "source_url": "https://www.avmatrix.com/products/uc7018-multi-signal-to-usb3-0-capture/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed capture stated; H.264/H.265 not documented"
+  "encoded_host_output": "RGB, YUY2 and NV12 listed; H.264/H.265 not documented"
+  "os_support": "Windows, Linux, macOS"
+  "audio": "Analog audio input; embedded audio from digital inputs"
+  "uvc_uac": "UVC/UAC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/uc7018-multi-signal-to-usb3-0-capture/"
+    "title": "UC7018 multi-signal to USB3.0 capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "RGB and NV12 capture rates and legacy analog input timings are not enumerated on the page; only the shared 1080p60 maximum is recorded."
+  - "Parameter tab is a spec-table image and was not transcribed; control software for UC7018 is listed on the vendor download page."
+"research_status": "partial"
+"research_group": "professional_capture"

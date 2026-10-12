@@ -1,0 +1,36 @@
+"id": "atomos-atomx-cast"
+"brand": "Atomos"
+"model": "AtomX CAST"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Expansion module for Ninja V/V+ adding 4-input 1080p60 HDMI switching with USB webcam output and program recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Docks to Ninja V/V+ over the AtomX expansion port; USB-C to computer as a webcam source"
+  "hdmi_input": "4 x HDMI inputs, mixed at up to 60p"
+  "capture_summary": "1080p HDMI inputs mixed at up to 60p; program output over USB as webcam at unstated resolution and rate; program recording in ProRes/DNx on the Ninja"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": null
+      "format": "UVC"
+      "codec": null
+      "conditions": "Requires a docked Ninja V/V+ host. Vendor states 4 x 1080p HDMI inputs mixed at up to 60p with USB-C webcam output, without stating the UVC output resolution or rate."
+      "source_url": "https://web.archive.org/web/20221201170103/https://www.atomos.com/accessories/atomxcast"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Program stream recording in ProRes or DNx on the docked Ninja; 10-bit 4:2:2 HDMI inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221201170103/https://www.atomos.com/accessories/atomxcast"
+    "title": "Atomos AtomX CAST accessory page (archived 2022)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold separately and also bundled as Ninja CAST with a Ninja V; the bundle's recording specs follow the Ninja V record."
+  - "Inputs accept mixed frame rates up to 60p per the vendor page; output encoding specifics beyond the webcam path are not stated."
+"research_status": "documented"
+"research_group": "professional_capture"

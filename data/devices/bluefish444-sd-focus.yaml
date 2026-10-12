@@ -1,0 +1,62 @@
+"id": "bluefish444-sd-focus"
+"brand": "Bluefish444"
+"model": "SD|Focus"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/support/downloads/5-video-card-documentation.html"
+"origin": "Australia"
+"summary": "Discontinued single-link PCIe x1 card for SD SDI capture with analogue video output monitoring."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Single-link PCI Express 1 lane"
+  "sdi_input": "12-bit digital SDI I/O up to single-link 4:2:2 YUV; genlock"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "Uncompressed SD PAL/NTSC 4:3 and 16:9 capture in 8/10-bit RGB/YUV"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced PAL 720x576 input, 4:3 and 16:9"
+      "source_url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=8#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 486
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced NTSC 720x486 input, 4:3 and 16:9"
+      "source_url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=8#manual"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Uncompressed 8/10-bit RGB/YUV and QuickTime v210 path; DV25/DV50 codec support stated (application dependent)"
+  "audio": "Balanced digital AES/EBU, embedded and unbalanced S/P DIF I/O; analogue audio output only (balanced XLR, unbalanced RCA); analogue audio inputs are a Fidelity-only feature; embedded audio capture in host software"
+"notes":
+  - "The 2008 SD manual groups Focus with Fidelity as single-link PCIe x1 SD cards; it states Focus supports analogue video output monitoring only, with analogue audio inputs a Fidelity-only feature."
+  - "Analogue video is output monitoring only on this model, so input_interfaces lists SDI and modes use the SDI input."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html"
+    "title": "SD range user manual (covers SD Fidelity, SD Focus, SD Prime)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=8#manual"
+    "title": "SD manual feature comparison (video modes and signal formats)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=6#manual"
+    "title": "SD manual introduction (Fidelity and Focus single-link PCIe x1 SD cards)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,46 @@
+"id": "uray-uhe265-1w-mini"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-1W-Mini"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-81.html"
+"summary": "Discontinued mini wireless single-HDMI H.265 and H.264 to IP encoder, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wi-Fi or LAN"
+  "hdmi_input": "1 x HDMI with stereo audio input"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.265/H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20180528124122/http://www.szuray.com:80/h-pd-81.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264; up to 4 simultaneous streams"
+  "encoded_host_output": "H.264/H.265 IP streams over Wi-Fi or LAN"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Model strings differ across the page: header UHE265-1W-Mini, description UHE265-1-Mini and spec table UHE264-1-Mini."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP support with HD Blu-ray wording; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20180528124122/http://www.szuray.com:80/h-pd-81.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20180528124122/http://www.szuray.com:80/h-pd-81.html"
+    "title": "URayTech UHE265-1W-Mini product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

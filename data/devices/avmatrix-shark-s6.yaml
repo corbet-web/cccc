@@ -1,0 +1,61 @@
+"id": "avmatrix-shark-s6"
+"brand": "AVMATRIX"
+"model": "SHARK S6"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/vs0605epro/"
+"summary": "6-channel HDMI/SDI switcher with 5-inch display, USB capture output up to 1080p60, LAN streaming and USB/SD recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C capture output (USB 3.1 Gen1) to a host computer"
+  "hdmi_input": "2 x HDMI inputs, auto-detected up to 1080p60"
+  "sdi_input": "4 x SDI inputs"
+  "video_outputs": "2 x SDI plus 1 x HDMI PGM outputs, 2 x SDI AUX outputs, 1 x HDMI multiview output"
+  "streaming": "RTMP(S)/RTSP/SRT streaming over LAN; bitrate 2-32 Mbps CBR/VBR"
+  "recording": "USB disk and SD card program recording up to 1080p60"
+  "capture_summary": "USB capture output up to 1080p60 YUY2; program recording up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB Type-C UVC capture output; input auto-detection up to 1080p60."
+      "source_url": "https://www.markertek.com/product/avmx-shark-s6/avmatrix-shark-s6-6-channel-hdmi-sdi-streaming-video-switcher-with-usb-audio-and-ptz-control"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Program recording to USB disk or SD card."
+      "source_url": "https://www.markertek.com/product/avmx-shark-s6/avmatrix-shark-s6-6-channel-hdmi-sdi-streaming-video-switcher-with-usb-audio-and-ptz-control"
+      "evidence_type": "seller"
+  "onboard_encoding": "Hardware streaming engine; program recording to USB disk and SD card"
+  "os_support": "Windows, Linux and macOS host compatibility stated for USB capture"
+  "audio": "4 x SDI plus 2 x HDMI embedded audio and 2 x MIC inputs"
+  "uvc_uac": "UVC video capture with YUY2 output and UAC audio stated"
+  "display": "5-inch LCD display"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/vs0605epro/"
+    "title": "AVMATRIX SHARK S6 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.markertek.com/product/avmx-shark-s6/avmatrix-shark-s6-6-channel-hdmi-sdi-streaming-video-switcher-with-usb-audio-and-ptz-control"
+    "title": "Markertek SHARK S6 specifications (USB format, rates and recording)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor product URL slug (vs0605epro) suggests a VS0605-series origin; no merge with VS0605/VS0605U made."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

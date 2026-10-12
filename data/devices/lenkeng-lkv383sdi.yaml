@@ -1,0 +1,30 @@
+"id": "lenkeng-lkv383sdi"
+"brand": "Lenkeng"
+"model": "LKV383SDI"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20200731043917/http://www.lenkeng.com:80/ProductDetails_LCN6383SDI_122.html"
+"summary": "Discontinued HDbitT SDI extender pair carrying 1080p60 SDI to 120 m over CAT6 with IR passback."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone TX and RX pair in aluminium wall-mount housings, with switch/router cascading and distribution"
+  "sdi_input": "SD-SDI, HD-SDI and 3G-SDI input over HDbitT; ceiling 1080p60"
+  "conversion": "HDbitT extension of SDI to 120 m on CAT6 at 1080p60; IR passback; cascading and one-to-many topologies"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200731043917/http://www.lenkeng.com:80/ProductDetails_LCN6383SDI_122.html"
+    "title": "LKV383SDI HDbitT SDI extender (vendor page archived as LCN6383SDI, 2020-07-31)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.lenkeng.com/stop"
+    "title": "Lenkeng discontinued products listing"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists LKV383SDI among discontinued products; the specifications come from an archived vendor page snapshot of 2020-07-31 titled LCN6383SDI, the older HDbitT-series name for this hardware. Power, dimensions and HDCP details are not established from the consulted text."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

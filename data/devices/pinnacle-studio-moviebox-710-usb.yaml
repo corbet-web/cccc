@@ -1,0 +1,42 @@
+"id": "pinnacle-studio-moviebox-710-usb"
+"brand": "Pinnacle"
+"model": "Studio MovieBox Plus 710-USB (700-USB / 710-USB)"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "USB 2.0 MovieBox with analog and FireWire inputs plus analog outputs; MPEG-1/2, DV and MJPEG codec support."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": null
+  "passthrough": "Analog outputs for print-to-tape and TV preview"
+  "capture_summary": "SD analog capture with MPEG-1, MPEG-2, DV and MJPEG codec support; numeric resolution not stated"
+  "capture_modes": []
+  "onboard_encoding": "No hardware encoder documented; codec list is host-side support"
+  "os_support": "Windows XP SP2 and Vista per retail spec; 32-bit and 64-bit drivers in vendor matrix (14.0.0.162 / 14.0.0.166)"
+  "audio": "Stereo audio input and output"
+  "analog_input": "Composite and S-Video input; FireWire port for DV capture and output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/586068-REG/Pinnacle_8230_10028_61_Studio_MovieBox_Plus_USB.html"
+    "title": "Pinnacle Studio MovieBox Plus retail spec page"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "States composite, S-Video and FireWire input, USB 2.0 host, NTSC/PAL/SECAM systems and MPEG-1/MPEG-2/DV/MJPEG codec support."
+  - "url": "http://cdn.pinnaclesys.com/SupportFiles/Hardware_Installer/readmeHW10.htm"
+    "title": "Pinnacle hardware driver matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists 700-USB, MovieBox Plus 710-USB and MovieBox Deluxe as USB2 with 32-bit and 64-bit drivers."
+  - "url": "https://kb.corel.com/en/126376"
+    "title": "Corel KB capture hardware supported with Pinnacle Studio"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists 710-USB and 700-USB as supported USB hardware."
+"notes":
+  - "Bundle names such as MovieBox Plus, Ultimate and HD describe software packaging of the same 710-USB class hardware."
+  - "HDV and AVCHD mentions on the retail page describe editing import support, not hardware capture, and are not recorded as modes."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

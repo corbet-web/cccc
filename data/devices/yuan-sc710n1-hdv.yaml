@@ -1,0 +1,87 @@
+"id": "yuan-sc710n1-hdv"
+"brand": "YUAN"
+"model": "SC710N1 HDV"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/15"
+"summary": "Single-channel PCIe multi-interface raw capture card with HDMI 2.0, dual-link DVI-D and DisplayPort 1.2 inputs; 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "displayport"
+  "host_interface": "PCIe x4 Gen2, full height 127x111.15 mm"
+  "hdmi_input": "1x HDMI 2.0 single link"
+  "passthrough": "Video output N/A"
+  "capture_summary": "DCI/UHD 4K60 raw capture on HDMI or DP input, 4K30 on dual-link DVI-D; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/15"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/15"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Shared HDMI2.0 / DVI-DL / DP1.2 timing table; single and multi-stream DP1.2 transport listed"
+      "source_url": "https://www.yuan.com.tw/product/15"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Shared HDMI2.0 / DVI-DL / DP1.2 timing table; single and multi-stream DP1.2 transport listed"
+      "source_url": "https://www.yuan.com.tw/product/15"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "Dual-link DVI-D input; single-link DVI-D supports up to 1080p60"
+      "source_url": "https://www.yuan.com.tw/product/15"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "Stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/15"
+    "title": "YUAN SC710N1 HDV specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "DVI-D and DisplayPort limits come from the page DVI footnotes and input-detail list; DP and DVI modes are scoped accordingly and not widened to HDMI."
+"research_status": "partial"
+"research_group": "professional_capture"

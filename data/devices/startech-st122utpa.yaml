@@ -1,0 +1,33 @@
+"id": "startech-st122utpa"
+"brand": "StarTech.com"
+"model": "ST122UTPA"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st122utpa"
+"summary": "VGA plus analog audio-over-CAT5 kit to 150 m with local and remote monitor support and mounting brackets."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Base plus remote unit pair; CAT5 RJ45 link; AC adapter included"
+  "passthrough": "Local display support plus remote display(s) with analog audio"
+  "capture_summary": "No capture; VGA/audio extension appliance to 150 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "Analog audio extended alongside VGA (1440x900 at 50 m, 1280x1024 at 100 m, 1024x768 at 150 m video table)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st122utpa"
+    "title": "StarTech.com ST122UTPA VGA/audio extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st122utpa_datasheet.pdf"
+    "title": "StarTech.com ST122UTPA datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Audio-capable sibling in the ST121/ST122 VGA-over-CAT5 family."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

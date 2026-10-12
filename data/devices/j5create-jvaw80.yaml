@@ -1,0 +1,48 @@
+"id": "j5create-jvaw80"
+"brand": "j5create"
+"model": "JVAW80"
+"category": "extender"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jvaw80"
+"summary": "Enterprise wireless extender for 4K60 HDMI plus USB cameras, microphones and speakers; HDMI 2.0 and HDCP 2.2 stated; transmitter exposes HDMI input and USB cameras to the host PC over a USB-C UVC port."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter and receiver pair with an optional Ethernet link; compatible with Windows, macOS and ChromeOS hosts"
+  "hdmi_input": "Transmitter HDMI input; HDMI 2.0 with HDCP 2.2 and resolutions to 4K60 stated"
+  "extension_output": "Receiver HDMI output to the display with IR pass-through for source control"
+  "wireless_link": "Dedicated 5 GHz wireless; overview states range up to 30 m (98 ft) while the features bullets and the specs table state up to 25 m (82 ft); flexible Ethernet connection stated to 328 ft (100 m) at 4K quality"
+  "capture_summary": "UVC capture path stated alongside extension: HDMI capture input to 4K@60 via the transmitter USB-C UVC port; USB-camera timings stated to 1080p@30 MJPEG, 1080p@60 H.264 and 4K@30 H.264"
+  "onboard_encoding": "UVC transport to the host PC stated with H.264 and MJPEG camera timings listed; encoder location not stated"
+  "audio": "HDMI audio and video plus wireless extension of USB cameras, microphones, speakers, keyboards and mice"
+"capture_modes":
+  - "width": 3840
+    "height": 2160
+    "fps": 60
+    "format": null
+    "codec": null
+    "bit_depth": null
+    "hdr": null
+    "input": "hdmi"
+    "conditions": "Stated as HDMI capture-input timing; delivered to the host PC over the transmitter USB-C UVC port"
+    "source_url": "https://en.j5create.com/products/jvaw80"
+    "evidence_type": "manufacturer"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 2.0 and HDCP 2.2 support for 4K60 extension."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://en.j5create.com/products/jvaw80"
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jvaw80"
+    "title": "j5create JVAW80 Wireless Extender for 4K60 HDMI and USB cameras - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB webcam, keyboard and mouse behaviour depends on host device support and may not work with TV boxes or DVD players."
+  - "Transmitter USB-C port to the PC is stated for UVC video plus keyboard and mouse; USB-camera timings are recorded in the capture summary, not as modes, because the camera source is a USB device rather than a listed video input."
+  - "Vendor range statements conflict: overview states up to 30 m (98 ft) for wireless video while the features bullets and the spec table state up to 25 m (82 ft); the 100 m figure is the wired CAT-5e Ethernet connection."
+"research_status": "documented"
+"research_group": "root-benchmarks"

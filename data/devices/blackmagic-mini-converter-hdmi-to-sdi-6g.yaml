@@ -1,0 +1,36 @@
+"id": "blackmagic-mini-converter-hdmi-to-sdi-6g"
+"brand": "Blackmagic Design"
+"model": "Mini Converter HDMI to SDI 6G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "HDMI to dual 6G-SDI converter for SD, HD and Ultra HD to 2160p30 with audio embedding from HDMI, AES/EBU or balanced analog."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "conversion": "HDMI input to dual 6G-SDI outputs up to 2160p30 with HD down conversion"
+  "max_format": "2160p30"
+  "audio": "SDI audio embedded from the HDMI input or from 2 channels balanced analog or 2 channels AES/EBU inputs"
+  "host_interface": "Standalone converter; USB for configuration and updates; mini switches"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "conversion"
+    "source_url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (HDMI to SDI 6G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor states 3G-SDI output supports level B only."
+"research_status": "documented"
+"research_group": "professional_capture"

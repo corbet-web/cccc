@@ -1,0 +1,51 @@
+"id": "atomos-ninja-flame"
+"brand": "Atomos"
+"model": "Ninja Flame"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "7-inch 1500-nit 4K HDMI monitor-recorder; records 4K UHD up to 30p and HD up to 120p in ProRes/DNxHR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; 2.5-inch SSD/HDD"
+  "hdmi_input": "1 x HDMI 1.4b input and loop output"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60, 1080p up to 120 and 2160p24/25/30"
+  "capture_summary": "4K UHD 24/25/30 ProRes/DNxHR; 1080p up to 120; 1080i and 720p"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20180107225812/https://www.atomos.com/ninja-flame"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20180107225812/https://www.atomos.com/ninja-flame"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Interlaced 1080i50/60 input listed as a separate record rate alongside progressive 1080p; exact recorded rate not established."
+      "source_url": "https://web.archive.org/web/20180107225812/https://www.atomos.com/ninja-flame"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT or Avid DNxHR to 2.5-inch SSD/HDD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20180107225812/https://www.atomos.com/ninja-flame"
+    "title": "Atomos Ninja Flame product page (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR input and output rows on the page describe AtomHDR monitoring, not a recorded HDR mode, so HDR is left unset."
+  - "4K UHD downscale is listed for loop-out and playback only, not as a capture path."
+"research_status": "documented"
+"research_group": "professional_capture"

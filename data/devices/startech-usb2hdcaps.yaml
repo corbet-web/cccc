@@ -1,0 +1,68 @@
+"id": "startech-usb2hdcaps"
+"brand": "StarTech.com"
+"model": "USB2HDCAPS"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/usb2hdcaps"
+"summary": "HDMI/component capture box that records 1080p30 to a PC over USB, standalone to SD card, or streams over LAN (720p standalone, 1080p via software) with H.264 encoding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 2.0 (USB-B) to PC; SD/MMC slot for standalone recording; RJ-45 LAN for standalone streaming; USB-powered"
+  "hdmi_input": "HDMI input for sources to 1080p/30/50/60"
+  "passthrough": "HDMI and component pass-through ports for real-time review while capturing or streaming"
+  "capture_summary": "1080p H.264 capture to PC or SD card (capture ceiling stated verbatim as 1080p/30); LAN streaming at 720p/30 standalone or 1080p via software"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Capture to PC over USB or push-button standalone recording to SD card (FAT32, to 64 GB, Class 10+); capture ceiling stated verbatim as 1080p/30"
+      "source_url": "https://media.startech.com/cms/pdfs/usb2hdcaps_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Component input shares the stated 1080p/30 capture ceiling; input timings stated as 1080p/30/50/60"
+      "source_url": "https://media.startech.com/cms/pdfs/usb2hdcaps_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (MPEG-4) encoding including standalone operation"
+  "standalone_recording": "Push-button recording to SD card without a PC; standalone LAN streaming at 720p/30; software streaming at 1080p (no rate stated)"
+  "os_support": "Windows-based computer per datasheet; standalone SD/LAN modes add Mac and Android-tablet workflows without a PC"
+  "audio": "HDMI or component RCA stereo audio"
+  "dimensions": "13.8 x 8.6 x 2.7 cm; 160 g"
+"chipset_claims":
+  - "statement": "Datasheet names an Analog Devices ADV7513 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/usb2hdcaps_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states the device will not record digitally encrypted content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/usb2hdcaps_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/usb2hdcaps"
+    "title": "StarTech.com USB2HDCAPS standalone video capture and streaming product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/usb2hdcaps_datasheet.pdf"
+    "title": "StarTech.com USB2HDCAPS datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 1080p/30 capture ceiling is quoted verbatim because the datasheet never resolves it to an explicit frame rate; fps is left null on both modes."
+  - "Categorised as a standalone recorder because of its PC-free SD recording and LAN streaming paths."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

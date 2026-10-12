@@ -1,0 +1,48 @@
+"id": "linkpi-enc2"
+"brand": "LinkPi"
+"model": "ENC2"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/639"
+"origin": "China"
+"summary": "Dual-input HDMI 1.4 desktop encoder up to 4K30 per input for multi-platform IP streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45; web UI"
+  "hdmi_input": "2x HDMI 1.4 up to 4K30"
+  "passthrough": "No loop or monitor output stated"
+  "capture_summary": "4K/1080P/720P/360P H.264/H.265 encode (tier counts not stated)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Two HDMI 1.4 inputs up to 4K30; 4K encode resolution stated; encode fps at 4K not explicitly stated"
+      "source_url": "https://linkpi.cn/archives/639"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 40 Mbps; SmartP/DualP; CBR/VBR/AVBR; 1-60 fps"
+  "encoded_host_output": "SRT/NDI/RTSP/RTMP/RTMPS/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "SRT, NDI, RTSP, RTMP, RTMPS, HTTP, HLS, UDP unicast/multicast, ONVIF"
+  "audio": "HDMI input; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "132x140x30 mm"
+  "power": "DC 12 V 2 A; under 15 W"
+"notes":
+  - "Capability header 4K30x2 sits under the input section (two 4K30 HDMI inputs); the encode section lists 4K resolution with 1-60 fps adjustable and no per-resolution encode fps, so fps is null rather than inferred."
+  - "Re-checked 2026-10-11: the opened vendor page contains no HDCP statement (its full HTML has no HDCP text; the generic HDCP footer seen on newer sibling pages is absent on this 2020 page), so hdcp_claims stays empty. No loop output, file recording, or NDI licence note was found either."
+"chipset_claims":
+  - "statement": "Vendor specs name the Hi3531DV100 main chip."
+    "source_url": "https://linkpi.cn/archives/639"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/639"
+    "title": "LinkPi ENC2 HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

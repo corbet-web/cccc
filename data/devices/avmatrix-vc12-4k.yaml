@@ -2,16 +2,18 @@
 "brand": "AVMATRIX"
 "model": "VC12-4K"
 "category": "pcie_capture"
-"origin": "China,Zhangzhou"
-"manufacturer_url": "https://www.avmatrix.com/"
-"summary": "UncompressedYUY2 4:2:2 8bit4K60 advertised;lower-resolution HFR limits pending"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/vc12-4k-4k-hdmi-pcie-capture-card/"
+"summary": "Uncompressed YUY2 4:2:2 8bit 4K60 advertised; lower-resolution HFR limits pending"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 host output documented"
   "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "PCIeGen2×4"
-  "hdmi_input": "HDMI2.0"
-  "passthrough": "4K60;1440p144;1080p240"
-  "capture_summary": "UncompressedYUY2 4:2:2 8bit4K60 advertised;lower-resolution HFR limits pending"
+  "host_interface": "PCIe Gen2 x4"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "4K60; 1440p144; 1080p240"
+  "capture_summary": "Uncompressed YUY2 4:2:2 8bit 4K60 advertised; lower-resolution HFR limits pending"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -21,9 +23,9 @@
       "source_url": "https://www.lilliputuk.com/product/VC12-4K/"
       "evidence_type": "seller"
       "bit_depth": 8
-  "os_support": "Windows7+;Linux18.04+"
-  "audio": "HDMI16bit48kHz"
-  "dimensions": "120.1×95.7×21.6mm"
+  "os_support": "Windows 7+; Linux 18.04+"
+  "audio": "HDMI 16bit 48kHz"
+  "dimensions": "120.1 x 95.7 x 21.6 mm"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -50,7 +52,13 @@
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.avmatrix.com/products/vc12-4k-4k-hdmi-pcie-capture-card/"
+    "title": "VC12-4K 4K HDMI PCIe capture card vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor confirms 1-channel HDMI 2.0 input with loopout, input and capture up to 4K60, YUY2 uncompressed, PCIe Gen2 x4."
 "notes":
-  - "Input and capture timing table not fully separated;lower-resolution HFR not established as measured."
-"research_status": "partial"
+  - "Input and capture timing table not fully separated; lower-resolution HFR not established as measured."
+  - "Re-verified 2026-10-11: vendor page confirms 4K60 YUY2 capture claim and PCIe Gen2 x4 host link."
+"research_status": "documented"
 "research_group": "professional_capture"

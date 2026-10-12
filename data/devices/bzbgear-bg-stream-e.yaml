@@ -1,0 +1,48 @@
+"id": "bzbgear-bg-stream-e"
+"brand": "BZBGEAR"
+"model": "BG-STREAM-E"
+"category": "ip_encoder"
+"manufacturer_url": "https://bzbgear.com/product/bg-stream-e-hdmi-to-ip-uvc-poe-encoder-supports-h-264-h-265-avc/"
+"origin": "US brand; manufacturing country not established"
+"summary": "HDMI to IP and USB-UVC encoder; 1080p60 H.265/H.264 with NDI HX and Dante AV-H options."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE plus USB 3.0 Type-B UVC output; standalone appliance with web UI"
+  "hdmi_input": "HDMI input; encode to 1080p60"
+  "passthrough": "No baseband loop-through documented"
+  "capture_summary": "1080p60 H.265/H.264 IP stream plus USB UVC output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://bzbgear.com/product/bg-stream-e-hdmi-to-ip-uvc-poe-encoder-supports-h-264-h-265-avc/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/AVC Baseline/Main/High profile hardware compression"
+  "encoded_host_output": "H.265/H.264 over RTSP, RTMP, HLS, TS, SRT; NDI HX and Dante AV-H on licensed variants"
+  "os_support": "Standalone device; control through web UI"
+  "audio": "AAC-LC 32 to 384 Kbps at 48 kHz"
+  "dimensions": "103.8 x 71.2 x 26 mm"
+"notes":
+  - "A parallel USB 3.0 UVC output is documented but its resolution is not separately stated, so only the IP-stream mode is recorded."
+  - "NDI HX and Dante AV-H support apply to specific licensed models."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP compliance described for licensed Dante AV-H operation; protected capture not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-stream-e-hdmi-to-ip-uvc-poe-encoder-supports-h-264-h-265-avc/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-stream-e-hdmi-to-ip-uvc-poe-encoder-supports-h-264-h-265-avc/"
+    "title": "BZBGEAR BG-STREAM-E"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,35 @@
+"id": "rgblink-msp318-4"
+"brand": "RGBlink"
+"model": "MSP 318-4 611-0012-01-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-318-4.html"
+"summary": "Compact HDMI fiber extender set; HDCP-compliant with EDID management, spec table to 3840x2160p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone compact TX/RX set plugging into HDMI ports; 5 V DC each end"
+  "hdmi_input": "One HDMI 1.4 input on TX to 3840x2160p30 per the spec table"
+  "passthrough": "One HDMI output on RX; integral LC fiber ports; EDID management over micro USB"
+  "capture_summary": "Fiber extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; fiber extension"
+  "dimensions": "60 x 22 x 11 mm; 0.06 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Intro states the set is HDCP compliant; version and blocking behavior are not stated."
+    "scope": "passthrough"
+    "source_url": "https://www.rgblink.com/msp-signal-extenders/msp-318-4.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-318-4.html"
+    "title": "MSP 318-4 compact 4K HDMI extender set product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The intro advertises resolutions to 3840x2160p60 while the spec table tops at 3840x2160p30; both statements are preserved and the table value is used above."
+  - "Transmission: 300 m over multi-mode or 2000 m over single-mode fiber."
+"research_status": "documented"
+"research_group": "professional_capture"

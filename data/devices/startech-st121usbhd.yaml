@@ -1,0 +1,36 @@
+"id": "startech-st121usbhd"
+"brand": "StarTech.com"
+"model": "ST121USBHD"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121usbhd"
+"summary": "1080p HDMI-over-CAT6 kit to 50 m with a 4-port USB 2.0 hub for remote peripherals; uncompressed 1920x1200/1080p video."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; CAT5e/6 RJ45 link; 4-port USB hub at the receiver for peripherals"
+  "hdmi_input": "HDMI input; uncompressed 1920x1200 or 1080p at 60 Hz to 50 m (40 m on shielded CAT6 for 1080p per details)"
+  "passthrough": "Point-to-point video extension plus USB peripheral extension to the remote hub"
+  "capture_summary": "No capture; HDMI plus USB extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; uncompressed baseband extension at 3.4 Gbps stated"
+  "os_support": "Standalone operation"
+  "audio": "Spec table states 2-channel HDMI audio; features text claims 7.1 digital audio"
+  "dimensions": "8.2 x 8.2 x 2.1 cm per unit; 460 g; steel"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121usbhd"
+    "title": "StarTech.com ST121USBHD HDMI/USB extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121usbhd_datasheet.pdf"
+    "title": "StarTech.com ST121USBHD datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Video-plus-USB KVM-style extension without KVM switching; not a KVM switch and not a USB-only extender."
+  - "Audio channel count conflicts within the datasheet (2-channel in the spec table, 7.1 in features); both figures are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

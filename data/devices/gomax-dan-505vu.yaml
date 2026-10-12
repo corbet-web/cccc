@@ -1,0 +1,35 @@
+"id": "gomax-dan-505vu"
+"brand": "GoMax"
+"model": "DAN-505VU"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1076"
+"origin": "Taiwan"
+"summary": "Dante AV HDMI 2.0 over IP multicast transceiver to 100 m at 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transceiver pair over 1 Gigabit Ethernet; PoE powered"
+  "hdmi_input": "HDMI 2.0 input; up to 4096x2160 at 60 Hz RGB/YCbCr 4:4:4 8-bit and 4:2:2 8/10/12-bit stated"
+  "extension": "4K60 4:4:4 to 100 m over copper with HDR support stated; unicast or multicast via managed IGMP switch"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Dante AV transport configurable as encoder or decoder"
+  "audio": "Dante audio over IP; audio extension and extraction"
+  "control": "Bidirectional IR, RS-232 and USB 2.0 pass-through; video wall support"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and 1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1076"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1076"
+    "title": "GoMax DAN-505VU Dante AV transceiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Device can be configured as encoder or decoder within the Dante AV system; no standalone capture path is stated."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

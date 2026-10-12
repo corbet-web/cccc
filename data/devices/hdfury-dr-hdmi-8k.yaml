@@ -1,0 +1,37 @@
+"id": "hdfury-dr-hdmi-8k"
+"brand": "HDFury"
+"model": "Dr HDMI 8K 48Gbps"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/dr-hdmi-8k/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "1-in/1-out HDMI 2.1 EDID manager and repeater with 48 Gbps passthrough, webserver and VRR support; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 HDMI input, 1 HDMI output; HDMI 2.1 FRL6, 48 Gbps / 1500 MHz"
+  "passthrough": "48 Gbps; vendor lists 8K60 444 8-bit, 8K60 422 12-bit, 4K120 444 10-bit and 8K60 420 10-bit pairings"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "No scaling; resolution limiting via EDID banks only"
+  "hdr_passthrough": "HDR, HDR10+, HLG and Dolby Vision with LLDV advertised"
+  "vrr": "VRR passthrough supported"
+  "edid_controls": "100 EDID banks across FHD, UHD and FUHD families with custom, predefined, sink-copy and mixing modes; HTPC mode"
+  "audio_extraction": "Atmos, DTS:X, TrueHD and DTS-MA passed through; no separate audio outputs"
+"notes":
+  - "Do not combine the separately listed maximum pairings into one mode."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/dr-hdmi-8k/"
+    "title": "HDFury Dr HDMI 8K 48Gbps"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDCP compliant with HDCP pass-through; no decipher-engine claim on the page."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/dr-hdmi-8k/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

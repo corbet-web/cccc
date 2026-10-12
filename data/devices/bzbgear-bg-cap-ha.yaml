@@ -1,0 +1,47 @@
+"id": "bzbgear-bg-cap-ha"
+"brand": "BZBGEAR"
+"model": "BG-CAP-HA"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-cap-ha-usb-3-0-powered-hdmi-capture-device/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Bus-powered USB 3.0 HDMI capture dongle; 1080p60 capture from inputs to 4K60 with loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-A; bus powered"
+  "hdmi_input": "HDMI 2.0 input to 4K60 4:4:4 HDR10"
+  "passthrough": "HDMI loopout to 4K60 4:4:4 HDR10"
+  "capture_summary": "1080p60 / 720p USB capture"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://bzbgear.com/product/bg-cap-ha-usb-3-0-powered-hdmi-capture-device/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software compression; YUV2/RGB USB output listed"
+  "encoded_host_output": "No onboard H.264/H.265 output documented"
+  "os_support": "Windows, Mac OS X, Linux"
+  "audio": "HDMI LPCM input; 3.5 mm stereo input and output for embedding and de-embedding"
+  "dimensions": "102 x 13 x 61 mm; 75 g"
+"notes":
+  - "The vendor capture table pairs 4K60 and 1080p60 sources with 1080p60/720p USB output; the 720p output frame rate is not separately stated so only 1080p60 is recorded as a mode."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the unit is HDCP compliant and will not capture protected content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-cap-ha-usb-3-0-powered-hdmi-capture-device/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-cap-ha-usb-3-0-powered-hdmi-capture-device/"
+    "title": "BZBGEAR BG-CAP-HA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

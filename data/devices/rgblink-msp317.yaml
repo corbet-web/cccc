@@ -1,0 +1,29 @@
+"id": "rgblink-msp317"
+"brand": "RGBlink"
+"model": "MSP 317 610-0317-01-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-317.html"
+"summary": "12G-SDI optical fiber converter to 3840x2160p60 with included 12G SFP+ for up to 10 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; spec-tab power and dimensions not rendered on the fetched page"
+  "sdi_input": "SDI to fiber conversion; resolution to 3840x2160p60 per the intro"
+  "passthrough": "Fiber to SDI conversion; 12G SFP+ included with transmission to 10 km"
+  "capture_summary": "Fiber conversion only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; optical fiber conversion advertised for 7x24 stable transmission"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-317.html"
+    "title": "MSP 317 12G SDI optical fiber converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The spec tab rendered empty in the fetched page; connector, power and dimension details come from the linked specification PDF, which was not separately extracted here, so this record stays partial."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

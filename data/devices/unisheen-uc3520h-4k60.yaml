@@ -1,0 +1,50 @@
+"id": "unisheen-uc3520h-4k60"
+"brand": "Unisheen"
+"model": "UC3520H-4K60"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/uc3520h-4k60--professional-dual-channel-4k60-hdmi-pcie-capture-card"
+"summary": "Dual-channel 4K60 HDMI PCIe x4 capture card with YUV2 8-bit output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4; compatible with x8 and x16 slots"
+  "hdmi_input": "2x HDMI 1.4; 2160p60/30, 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "2160p60 and 1080p50/60 capture; YUV2 4:2:2 8-bit output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3520h-4k60--professional-dual-channel-4k60-hdmi-pcie-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/uc3520h-4k60--professional-dual-channel-4k60-hdmi-pcie-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Windows 7, 8, 8.1 and 10, Linux kernel 2.6.38 and above, Windows Server 2008 R2"
+  "audio": "HDMI embedded"
+  "dimensions": "147x95 mm; full-height bracket"
+"notes":
+  - "Both HDMI channels share the stated timing list, which tops out at 2160p60."
+"sources":
+  - "url": "https://www.unisheen.cn/uc3520h-4k60--professional-dual-channel-4k60-hdmi-pcie-capture-card"
+    "title": "UC3520H-4K60 official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

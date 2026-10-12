@@ -1,0 +1,61 @@
+"id": "orivision-uch411"
+"brand": "Orivision"
+"model": "UCH411"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/ORIVISION-Multi-interface-to-USB3-0-Video-Capture-Card-pd568340448.html"
+"origin": "China, Nantong"
+"summary": "Multi-interface HDMI/DVI/VGA/YPbPr/AV/SDI to USB3.0 capture box with automatic input recognition at up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+    - "sdi"
+  "host_interface": "USB3.0 Type A at 300 to 350 MB/s; UVC and UAC; driver-free"
+  "hdmi_input": "1x HDMI input; HDMI timings to 1080p60"
+  "sdi_input": "1x SDI (BNC) input; SDI timings to 1080p60"
+  "passthrough": "No loop-out documented"
+  "capture_summary": "1080p60 capture with automatic input recognition; output sizes to 1920x1200 at up to 60 fps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input at up to 1080p60; automatic input recognition with adjustable output size and frame rate"
+      "source_url": "https://www.orivisiontech.com/ORIVISION-Multi-interface-to-USB3-0-Video-Capture-Card-pd568340448.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input at up to 1080p60; automatic input recognition with adjustable output size and frame rate"
+      "source_url": "https://www.orivisiontech.com/ORIVISION-Multi-interface-to-USB3-0-Video-Capture-Card-pd568340448.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed host output; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output; capture format not stated"
+  "audio": "3.5 mm stereo input; external analog audio for DVI, VGA, YPbPr and AV inputs"
+  "os_support": "Windows 7/8/10, Linux kernel 2.6.38 and above, OS X 10.8 and above"
+  "dimensions": "114 x 82 x 22 mm; 168 g; 3.9 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/ORIVISION-Multi-interface-to-USB3-0-Video-Capture-Card-pd568340448.html"
+    "title": "ORIVISION Multi-interface to USB3.0 Video Capture Card (UCH411)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states HDMI/DVI/VGA/YPbPr/AV/SDI capture at up to 1080p60 with auto input recognition."
+"notes":
+  - "Only HDMI and SDI input modes are recorded; DVI, VGA and analog timings are listed on the page but no per-input capture rate is stated."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

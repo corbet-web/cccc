@@ -1,0 +1,34 @@
+"id": "startech-cpnttos2hdmi"
+"brand": "StarTech.com"
+"model": "CPNTTOS2HDMI"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/cpnttos2hdmi"
+"summary": "Legacy mains-powered component plus Toslink digital audio to HDMI converter; output to 1080p."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter; AC adapter included"
+  "passthrough": "Single HDMI output combining component video with Toslink audio"
+  "capture_summary": "No capture; component plus Toslink to HDMI conversion to 1080p"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion with audio embedding"
+  "os_support": "Standalone operation"
+  "audio": "Toslink digital audio input combined into HDMI"
+  "dimensions": "Not stated (datasheet physical fields read zero)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/cpnttos2hdmi"
+    "title": "StarTech.com CPNTTOS2HDMI component/Toslink to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/cpnttos2hdmi_datasheet.pdf"
+    "title": "StarTech.com CPNTTOS2HDMI datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Older sibling of the CPNTA2HDMI with Toslink-only digital audio; datasheet dimensions fields are blank, so dimensions are omitted."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

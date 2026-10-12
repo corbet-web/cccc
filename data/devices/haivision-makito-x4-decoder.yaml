@@ -1,0 +1,38 @@
+"id": "haivision-makito-x4-decoder"
+"brand": "Haivision"
+"model": "Makito X4 Decoder"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-x4-video-decoder/"
+"origin": "Canada"
+"summary": "Low latency HEVC/H.264 IP decoder for one 4K UHD or up to four 1080p60 HD streams with HDR, output to SDI and ST 2110."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance or mini-blade for MB6X/MB21X chassis; Ethernet control and stream ingest"
+  "capture_modes": []
+  "decode_summary": "HEVC/H.264 decode of one 4K UHD stream or up to four simultaneous 1080p60 HD streams; 8/10-bit 4:2:0/4:2:2 with HDR"
+  "stream_input": "SRT, UDP, RTP; Stream Sync multi-camera synchronization; hitless failover over redundant SRT paths"
+  "video_output": "12G-SDI output for 4K content or up to four 3G-SDI outputs for HD; ST 2110 output"
+  "audio": "Up to 32 channels of digital audio including immersive formats such as Dolby Atmos"
+  "latency": "End-to-end latency from 100 ms claimed when paired with the Makito X4 Encoder"
+  "os_support": "Browser-based UI; no host capture driver"
+  "dimensions": "Appliance 24 x 152 x 192 mm; 1.08 kg; 12 VDC, 18 W"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty; decode capability is described in specs."
+  - "Covers the quad HD (S/B-MX4D-SDI4) and 4K UHD (S/B-MX4D-SDI4-UHD) decoder variants, appliance or blade."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-x4-video-decoder/"
+    "title": "Makito X4 Ultra-Low Latency Video Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://medyaeksper.com/wp-content/uploads/2023/11/haivision-makito-x4-series-datasheets.pdf"
+    "title": "Makito X4 Series datasheet HVS-DS-MX4S-230801 (vendor PDF hosted by reseller)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor datasheet mirrored on a reseller site; doc number printed in the file."
+"research_status": "documented"
+"research_group": "encoded_oem"

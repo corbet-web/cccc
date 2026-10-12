@@ -1,0 +1,36 @@
+"id": "gomax-ex-56o1-5t1r"
+"brand": "GoMax"
+"model": "EX-56O1-5T1R"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1091"
+"origin": "Taiwan"
+"summary": "HDMI 2.1 extender over single-mode fiber at 4K144 DSC with KVM."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone extender pair over single-mode fiber with USB and Ethernet side channels"
+  "hdmi_input": "HDMI 2.1 input up to FRL 6 (48G); uncompressed 4K60 4:4:4 and visually lossless 4K144 4:4:4 DSC stated"
+  "extension": "Single-mode fiber from 2 km to 10 km per bullets and specs; USB-C Alt Mode DP 1.4 with simultaneous HDMI/DisplayPort input stated"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; fiber baseband transport"
+  "control": "Bidirectional IR, RS-232, 1G Ethernet, USB 3.1 host/device modes, KVM, VRR/ALLM and eARC/ARC"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.3 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1091"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1091"
+    "title": "GoMax EX-56O1-5T1R HDMI 2.1 over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Latency wording is vendor marketing, not measurement."
+  - "Conflicting evidence preserved: the overview claims 8K30/8K60 DSC with 20 km reach while bullets and specs state 4K60 with 4K144 DSC to 10 km."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

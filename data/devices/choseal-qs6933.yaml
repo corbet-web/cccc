@@ -1,0 +1,29 @@
+"id": "choseal-qs6933"
+"brand": "CHOSEAL"
+"model": "QS6933"
+"category": "converter"
+"origin": "China, Guangdong"
+"manufacturer_url": "https://chosealshop.com/pd.jsp?id=606"
+"summary": "HDMI to VGA converter cable, 0.2 m, without audio or external power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI input converted to VGA output for monitors and projectors"
+  "conversion": "HDMI to VGA; 0.2 m cable; no audio and no external power in the QS6933 variant"
+  "passthrough": null
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260417052317/https://chosealshop.com/pd.jsp?id=606"
+    "title": "CHOSEAL QS6933 HDMI to VGA converter detail page, archived vendor shop page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 秋叶原, made by广东秋叶原智能科技有限公司."
+  - "The live detail page rate-limits scraping; the archived copy carries the variant, power and length details."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

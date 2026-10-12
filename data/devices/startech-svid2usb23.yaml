@@ -1,0 +1,60 @@
+"id": "startech-svid2usb23"
+"brand": "StarTech.com"
+"model": "SVID2USB23"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/svid2usb23"
+"summary": "USB 2.0 capture cable for S-Video/composite with RCA audio and TWAIN support on Mac and Windows; MPEG-1/2/4 recording to SD timings."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 (USB-A, 480 Mbps); bus-powered, no power adapter"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD capture at up to 720x480 (NTSC) or 720x576 (PAL/SECAM) with MPEG-1/2/4 encoding"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC; no frame rate stated; MPEG-1/2/4 selectable; MPEG-4 supported in included Mac software and DirectShow software"
+      "source_url": "https://media.startech.com/cms/pdfs/svid2usb23_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL/SECAM; frame rate not stated for this timing"
+      "source_url": "https://media.startech.com/cms/pdfs/svid2usb23_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time MPEG-1, MPEG-2 or MPEG-4 via software"
+  "os_support": "Mac OS 10.x and Windows 7/8/8.1/10 plus legacy Windows; TWAIN support for third-party software"
+  "audio": "2-channel RCA stereo audio inputs"
+  "dimensions": "52.7 cm cable; capture unit 80.0 x 34.0 x 14.0 mm; 66 g"
+"chipset_claims":
+  - "statement": "Datasheet names an eMPIA EM2861 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/svid2usb23_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/svid2usb23"
+    "title": "StarTech.com SVID2USB23 S-Video/composite to USB capture cable product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/svid2usb23_datasheet.pdf"
+    "title": "StarTech.com SVID2USB23 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No frame rate is stated for either timing, so both modes have null fps."
+  - "Mac- and TWAIN-capable successor of the SVID2USB2 line; the Windows-only SVID2USB232 is its newer sibling."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

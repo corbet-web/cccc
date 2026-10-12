@@ -1,0 +1,87 @@
+"id": "blackmagic-decklink-4k-extreme-12g"
+"brand": "Blackmagic Design"
+"model": "DeckLink 4K Extreme 12G"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "PCIe capture and playback card with HDMI 2.0b and dual 12G-SDI connections for SD, HD, Ultra HD and 4K DCI up to 2160p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "PCI Express 8 lane generation 2"
+  "hdmi_input": "HDMI type A connector with support for 2160p60"
+  "analog_input": "1 x Component YUV on 3 BNCs switchable to S-Video or Composite; component supports HD and SD"
+  "capture_summary": "2160p60 with static HDR metadata on HDMI; 1080p60 via SDI and HDMI; SDI-only 2Kp60 DCI"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Vendor states HDR metadata packing with HLG and PQ transfer characteristics; HDMI supports static HDR metadata only."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Dual 12G-SDI input; vendor lists 2160p60 in the shared SD/HD/UHD standards table."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "SDI-only 2K DCI standards run to 2Kp60; not listed for the HDMI input."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "hdr_capture": "HDR metadata packing with HLG and PQ; HDMI path carries static HDR metadata only."
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "16 channels embedded SDI audio; 8 channels embedded HDMI audio in SD, HD and 4K; 2 channels balanced analog audio via XLR; 2 channels AES/EBU"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (4K Extreme 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Higher HDMI frame rates marked SDI only are not recorded as HDMI capture modes."
+  - "SDI-only 1080p47.95/48, 2160p47.95/48 and 4Kp47.95/48 timings are listed but not recorded as separate capture modes here."
+"research_status": "documented"
+"research_group": "professional_capture"

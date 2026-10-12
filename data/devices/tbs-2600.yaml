@@ -1,0 +1,44 @@
+"id": "tbs-2600"
+"brand": "TBS"
+"model": "2600"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2600v1-hd-sdi-video-encoder.html"
+"summary": "Single-input SDI streaming encoder; H.265/H.264 main and high profile encode of 1080p over IP."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; Gigabit Ethernet with web control"
+  "sdi_input": "SDI input; resolutions 1920x1080 60i/60p/50i and 1280x720 60p/50p"
+  "passthrough": "SDI output which can output original data directly"
+  "capture_summary": "Single-channel 1080p H.265/H.264 IP encode with de-interlacing pretreatment; frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.tbsdtv.com/products/tbs2600v1-hd-sdi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/AVC main and high profile encoding; 16 Kbps to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "H.265/H.264 over HTTP, UDP, RTSP, RTMP and ONVIF"
+  "os_support": "Standalone Linux operation with web control"
+  "audio": "SDI embedded audio; MP3 encoding"
+  "dimensions": "170 x 160 x 85 mm; 0.65 kg; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2600v1-hd-sdi-video-encoder.html"
+    "title": "TBS2600 H.265/H.264 HD-SDI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page URL uses tbs2600v1 while the spec table names the model TBS2600; treated as one product."
+  - "Page lists resolutions without any encode-output or frame-rate pairing, so fps stays null."
+  - "No HDCP statement found on the page; bit depth is not stated."
+  - "Page states an SDI output which can output original data directly, recorded as passthrough."
+"research_status": "partial"
+"research_group": "encoded_oem"

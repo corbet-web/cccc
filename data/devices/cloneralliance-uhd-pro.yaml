@@ -6,6 +6,8 @@
 "manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
 "summary": "4K30 onboard H.264/H.265 recording; 4K60 UVC to PC advertised separately"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "USB 3.0 UVC"
   "hdmi_input": "HDMI 2.0, 3840x2160p60"
   "passthrough": "3840x2160p60"
@@ -19,10 +21,48 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": null
       "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
       "evidence_type": "manufacturer"
-  "onboard_encoding": "H.264 / H.265, up to 50 Mbps"
-  "encoded_host_output": "Not established; distinguish USB video from onboard storage encoding"
+    - "width": 3840
+      "height": 2160
+      "fps": 24
+      "format": "MP4 standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Cinematic-FPS recording; 25 fps in EU"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Standalone high frame rate recording"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "To PC via USB 3.0 Type-C UVC for live streaming; host pixel format not stated"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 / H.265, up to 50 Mbps with selectable 8/16/24/32/50 Mbps"
+  "encoded_host_output": "UVC capture to PC up to 4K60; host pixel format not stated on product page"
   "standalone_recording": "USB storage / micro SD"
   "hdr_capture": "Not established on product page"
   "hdr_passthrough": "unknown"
@@ -58,8 +98,8 @@
   - "url": "https://www.cloner-alliance.com/cloneralliance-uhd-pro/"
     "title": "Cloner Alliance UHD Pro CA-989UP"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
-    "notes": ""
+    "checked_at": "2026-10-11"
+    "notes": "Re-verified 2026-10-11: 4K30 standalone with cinematic 24 fps, 1080p60 standalone, 4K60 UVC to PC, 4K60 passthrough under 90 ms."
   - "url": "https://www.cloner-alliance.com/blog/post/cloneralliance-standalone-video-recorders-support-external-media-sticks/"
     "title": "ClonerAlliance protected-content policy"
     "kind": "manufacturer"
@@ -67,5 +107,6 @@
     "notes": ""
 "notes":
   - "H.264/H.265 encode local recordings; the UVC 4K60 claim does not establish encoded H.26x output to the host."
+  - "Re-verified 2026-10-11: microphone, line in and line out ports; storage on USB flash drive, hard drive or TF card; file formats MP4 and TS."
 "research_status": "documented"
 "research_group": "encoded_oem"

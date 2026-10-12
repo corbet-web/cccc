@@ -1,0 +1,132 @@
+"id": "acasis-ac-vs2829"
+"brand": "ACASIS"
+"model": "AC-VS2829 / AC-2HDCP"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/pages/acasis-product-manuals"
+"summary": "Discontinued driver-free USB 3.0 HDMI capture box with loop-out, rated up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C output; driver-free operation on Windows, Mac and Linux stated"
+  "hdmi_input": "Single HDMI input with HDMI loop-out"
+  "passthrough": "HDMI loop-out stated; rate not stated"
+  "capture_summary": "Up to 1080p60 capture stated; supported list spans 480p60 to 1080p60 plus 1080i inputs"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 24
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 7, 8 and 10; Mac OS X 10.9 or later; Linux desktop per system requirements table"
+  "audio": "3.5 mm audio output; stereo surround stated for USB 3.0 capture"
+  "latency": "About 60 ms stated in manual FAQ"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS2829_AC-2HDCP_User_Manual.pdf?v=1646214449"
+    "title": "ACASIS AC-VS2829 AC-2HDCP user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.acasis.com/pages/acasis-product-manuals"
+    "title": "ACASIS product manuals index"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Manual file name gives AC-VS2829 while the cover and footer give AC-2HDCP; both names recorded, identity otherwise unconfirmed."
+  - "No live acasis.com product page found; model confirmed by the vendor manuals index."
+  - "Manual support list states 1920x1080 50i and 60i; recorded as progressive 25 and 30 fps modes with interlaced conditions."
+  - "Manual OBS screenshot selects host-side video format Any; no device pixel format recorded."
+  - "No HDCP behaviour stated in the manual despite the 2HDCP name; nothing inferred."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

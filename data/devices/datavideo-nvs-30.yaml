@@ -1,0 +1,55 @@
+"id": "datavideo-nvs-30"
+"brand": "Datavideo"
+"model": "NVS-30"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.datavideo.com/product/NVS-30"
+"summary": "Single-HDMI H.264 streaming server and recorder; 1080p60 input, up to 20 Mbps stream and 30 Mbps record."
+"specs":
+  "host_interface": "10/100M Ethernet plus SD/USB/network-mapped storage; standalone appliance"
+  "hdmi_input": "1x HDMI (YUV or RGB); HDCP and SD sources not supported on the input"
+  "passthrough": "HDMI output previews the input with its first two audio channels"
+  "capture_summary": "1080p H.264 stream and/or record; output frame rate not explicitly stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "Vendor lists 1080p60 input with 20 Mbps stream-only and 30 Mbps record-only limits; output frame rate not explicitly stated and setup guide recommends half-rate for 60p sources"
+      "source_url": "https://www.datavideo.com/product/NVS-30"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High; stream-only up to 20 Mbps, record-only up to 30 Mbps, stream-and-record 10 Mbps stream within 30 Mbps total"
+  "standalone_recording": "MP4 or MOV to SD card, USB drive or network-mapped drive; FAT32 or NTFS"
+  "os_support": "Standalone operation with web UI Command Center"
+  "audio": "First two HDMI embedded channels or 3.5 mm analog stereo in; AAC recording"
+  "input_interfaces":
+    - "hdmi"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP and SD sources are not supported on the HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "http://resource.datavideo.com/Instruction_Manuals/NVS-30_E4_A5_EN.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.datavideo.com/product/NVS-30"
+    "title": "Datavideo NVS-30 H.264 Video Streaming Server product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://resource.datavideo.com/Instruction_Manuals/NVS-30_E4_A5_EN.pdf"
+    "title": "Datavideo NVS-30 instruction manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.datavideo.com/faq/360056730754"
+    "title": "Datavideo NVS series encode settings guide (NVS-30 bitrate and frame-rate guidance)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only HD signals are supported; SD input shows as no-signal per the manual."
+"research_status": "partial"
+"research_group": "professional_capture"

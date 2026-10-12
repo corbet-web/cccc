@@ -1,0 +1,94 @@
+"id": "blackmagic-decklink-8k-pro-g2"
+"brand": "Blackmagic Design"
+"model": "DeckLink 8K Pro G2"
+"category": "pcie_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/decklink"
+"summary": "PCIe capture and playback card with quad 12G-SDI and HDMI 2.1 connections for SD, HD, Ultra HD, 4K and 8K standards."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCI Express 8 lane generation 3"
+  "hdmi_input": "1 x HDMI 2.1 input; SD, HD, UHD, 4K and 8K switchable"
+  "capture_summary": "4320p60 uncompressed over HDMI 2.1 and quad 12G-SDI; 2160p60 with Dolby Vision HDR on HDMI; 1080p60 via Desktop Video codecs"
+  "capture_modes":
+    - "width": 7680
+      "height": 4320
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "conditions": "Vendor lists 4320p60 under HDMI 2.1 video standards; high frame rate 8K entries above 60p are not listed."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 7680
+      "height": 4320
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "8K over quad link 12G-SDI; vendor lists 4320p60 in the SDI video standards table."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Vendor states Dolby Vision up to Ultra HD and 4K DCI 60p plus HDR static metadata packing with HLG and PQ on HDMI."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Vendor lists 2160p60 in the SDI video standards table; Dolby Vision is stated for the HDMI path only, so HDR stays null here."
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "hdr_capture": "Dolby Vision up to Ultra HD and 4K DCI 60p; HDR static metadata packing with HLG and PQ on HDMI."
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "8 channels embedded HDMI audio in TMDS; 32 channels in FRL"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/decklink/techspecs"
+    "title": "DeckLink technical specifications (8K Pro G2 section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/decklink"
+    "title": "DeckLink model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "2160p100, 119 and 120 entries are marked uncompressed only; no 4K120 capture mode is recorded here."
+  - "HDR for the 8K mode is not established because Dolby Vision is stated only up to Ultra HD and 4K DCI 60p."
+"research_status": "documented"
+"research_group": "professional_capture"

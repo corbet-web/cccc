@@ -1,0 +1,108 @@
+"id": "hauppauge-colossus"
+"brand": "Hauppauge"
+"model": "Colossus 1414"
+"category": "pcie_capture"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+"summary": "Discontinued PCIe H.264 recorder with HDMI and component input; 1080i maximum."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "PCI Express x1, full height board"
+  "hdmi_input": "HDMI input for unencrypted sources; component and HDMI input limited to 1080i"
+  "passthrough": "Component video plus stereo and digital audio loop through"
+  "capture_summary": "1080i H.264 maximum from HDMI or component video"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Vendor lists 1080i60 recording format; inputs capped at 1080i"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Vendor lists 1080i60 recording format; inputs capped at 1080i; Component video input"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Component video input"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Vendor lists 1080i50 recording format; Interlaced 1080i input"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "analog"
+      "conditions": "Vendor lists 1080i50 recording format; Interlaced 1080i input; Component video input"
+      "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 AVCHD; 1 to 20 Mbits/sec"
+  "os_support": "Windows 8, 7, Vista, XP"
+  "audio": "Two-channel stereo or optical audio with five-channel Dolby AC-3 passthrough"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states most cable and satellite boxes encrypt HDMI output so those sources cannot be recorded; unencrypted HDMI sources can."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20160105141515/http://www.hauppauge.com/site/products/data_colossus.html"
+    "title": "Archived Hauppauge Colossus product page, model 1414"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of the Colossus 2; product page recovered via web.archive.org since the live page is gone."
+  - "Includes IR blaster and receiver cable for scheduled set-top-box recordings."
+  - "Recording formats are listed once per video input: the vendor states both HDMI and component inputs record at the same formats, so each mode appears with input hdmi and input analog; composite/S-Video SD recording is not recorded here as separate modes."
+"research_status": "documented"
+"research_group": "root-benchmarks"

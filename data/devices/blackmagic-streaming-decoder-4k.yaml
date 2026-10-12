@@ -1,0 +1,33 @@
+"id": "blackmagic-streaming-decoder-4k"
+"brand": "Blackmagic Design"
+"model": "Streaming Decoder 4K"
+"category": "ip_decoder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors"
+"summary": "Standalone H.264/H.265 stream decoder that converts encoder, switcher and camera streams back to 12G-SDI and HDMI video with return tally and control."
+"specs":
+  "host_interface": "Standalone appliance; front LCD with setup menus; USB-C and Ethernet for configuration and updates"
+  "capture_modes": []
+  "os_support": "Standalone operation; Streaming Utility on Mac and Windows"
+  "audio": "2 channels embedded live-stream audio on output; 16 channels embedded audio on the SDI reference input and output"
+  "video_output": "1 x 12G-SDI plus HDMI 2.0 with frame rate and format conversion; USB-C output stated up to 2160p60"
+  "stream_input": "RTMP H.264 and SRT H.265 streams from Streaming Encoder units, ATEM switchers and compatible cameras"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors/techspecs"
+    "title": "Streaming Processors technical specifications (Streaming Decoder 4K section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors"
+    "title": "Streaming Processors model lineup and decoder overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "The 12G-SDI reference input carries return tally, talkback and camera control back to the encoder end."
+"research_status": "documented"
+"research_group": "professional_capture"

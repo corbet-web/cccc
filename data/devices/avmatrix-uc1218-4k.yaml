@@ -2,16 +2,18 @@
 "brand": "AVMATRIX"
 "model": "UC1218-4K"
 "category": "usb_capture"
-"origin": "China, Zhangzhou"
-"manufacturer_url": "https://www.lilliputuk.com/product/UC1218-4K/"
-"summary": "Distributor table:P010/MJPEG4K60;NV12/I4204K30;YUY2 1440p60;RGB24 1440p30"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/uc1218-4ks-pro-hdmi-to-usb3-0-4k30-capture-box/"
+"summary": "Distributor table: P010/MJPEG 4K60; NV12/I420 4K30; YUY2 1440p60; RGB24 1440p30"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 output documented"
   "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established"
-  "host_interface": "USB3.0 Type-C5Gbit/s"
-  "hdmi_input": "HDMI2.0 up to4K60"
-  "passthrough": "4K60;1440p144;1080p240"
-  "capture_summary": "Distributor table:P010/MJPEG4K60;NV12/I4204K30;YUY2 1440p60;RGB24 1440p30"
+  "host_interface": "USB 3.0 Type-C 5 Gbit/s"
+  "hdmi_input": "HDMI 2.0 up to 4K60"
+  "passthrough": "4K60; 1440p144; 1080p240"
+  "capture_summary": "Distributor table: P010/MJPEG 4K60; NV12/I420 4K30; YUY2 1440p60; RGB24 1440p30"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -26,13 +28,33 @@
       "format": "NV12/I420"
       "source_url": "https://www.lilliputuk.com/product/UC1218-4K/"
       "evidence_type": "seller"
-  "audio": "Mic,line input,headphone;2ch16bit44.1kHz"
-  "os_support": "Windows7+/Linux/macOS10.8+"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
+      "evidence_type": "seller"
+  "audio": "Mic, line input, headphone; 2ch 16bit 44.1kHz"
+  "os_support": "Windows 7+/Linux/macOS 10.8+"
   "uvc_uac": "UVC/UAC"
-  "dimensions": "104×75.5×19mm"
+  "dimensions": "104 x 75.5 x 19 mm"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Seller lists two variants:noHDCPsupport /HDCPcompliant;encrypted capture behavior unproven."
+  - "statement": "Seller lists two variants: no HDCP support / HDCP compliant; encrypted capture behavior unproven."
     "scope": "unspecified"
     "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/avmatrix-uc1218-4k-grabber-hdmi-4k-60hz-pass-through-na-usb-c-3-1-gen1/"
     "evidence_type": "seller"
@@ -67,6 +89,7 @@
     "title": "UC1218-4K specifications"
     "kind": "seller"
     "checked_at": "2026-10-10"
+    "notes": ""
   - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/avmatrix-uc1218-4k-grabber-hdmi-4k-60hz-pass-through-na-usb-c-3-1-gen1/"
     "title": "C4i alternative revision/HDCP variants"
     "kind": "seller"
@@ -77,8 +100,19 @@
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.avmatrix.com/products/uc1218-4ks-pro-hdmi-to-usb3-0-4k30-capture-box/"
+    "title": "UC1218-4KS/PRO HDMI2.0 to USB 4K capture box series vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor confirms up to 4K60 capture, RGB24/P010/YUY2/NV12/I420/MJPG formats, UVC driver-free, Windows/Linux/macOS."
+  - "url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
+    "title": "Distributor capture comparison table covering UC1218-4K"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Per-format rate ceilings for the UC1218-4K column."
 "notes":
-  - "P0104K60 over5Gbit/s is suspect bandwidth claim; verify actual device descriptors, bit depth and achieved rate."
-  - "Older seller pages instead describe1080p60capture; possible revision or stale specifications."
-"research_status": "partial"
+  - "P010 4K60 over 5 Gbit/s is suspect bandwidth claim; verify actual device descriptors, bit depth and achieved rate."
+  - "Older seller pages instead describe 1080p60 capture; possible revision or stale specifications."
+  - "Re-verified 2026-10-11: vendor series page confirms the format list and 4K60 ceiling; per-format ceilings from the distributor comparison table."
+"research_status": "documented"
 "research_group": "professional_capture"

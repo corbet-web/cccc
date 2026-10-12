@@ -1,0 +1,91 @@
+"id": "velocap-hdr-tbox-3"
+"brand": "Velocap"
+"model": "HDR TBOX 3 (K982)"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Battery-ready dual-HDMI recorder with 7-inch preview recording 1080p60 H.264 to USB, SD or PC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Micro USB UVC/UAC streaming to Windows 10, Mac or Linux; USB/SD standalone recording"
+  "hdmi_input": "2x HDMI: input 1 up to 4K60 (1080p144 max), input 2 up to 4K30 (1080p60 max)"
+  "passthrough": "HDMI preview output mirroring the built-in 7-inch display"
+  "capture_summary": "1080p60/50 and 720p60/50 H.264 local files; 1280x1024 and 1024x768 options also listed"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Records the switched or multiview preview output to USB, SD or PC"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/grabber-z-ekranem-podgladowym-velocap-hdr-tbox3-grabber-hdmi-4k-wyswietlacz-lcd/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Records the switched or multiview preview output to USB, SD or PC"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/grabber-z-ekranem-podgladowym-velocap-hdr-tbox3-grabber-hdmi-4k-wyswietlacz-lcd/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Records the switched or multiview preview output to USB, SD or PC"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/grabber-z-ekranem-podgladowym-velocap-hdr-tbox3-grabber-hdmi-4k-wyswietlacz-lcd/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Records the switched or multiview preview output to USB, SD or PC"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/grabber-z-ekranem-podgladowym-velocap-hdr-tbox3-grabber-hdmi-4k-wyswietlacz-lcd/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 in MP4 with 3-step quality control; recording scheduler with 5 sessions"
+  "encoded_host_output": "UVC/UAC streaming stated; transfer codec not split from local H.264 encoding"
+  "standalone_recording": "USB flash to 512 GB / HDD to 8 TB / SD to 512 GB; battery or mains power"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI audio 16-24 bit to 192 kHz downmixed to 48 kHz PCM; mic/line-in mixing; stereo speakers"
+  "os_support": "Windows 10, Mac OS and Linux Ubuntu 14.04+ for streaming"
+  "uvc_uac": "UVC / UAC"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP support without a version; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/grabber-z-ekranem-podgladowym-velocap-hdr-tbox3-grabber-hdmi-4k-wyswietlacz-lcd/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/grabber-z-ekranem-podgladowym-velocap-hdr-tbox3-grabber-hdmi-4k-wyswietlacz-lcd/"
+    "title": "C4i Velocap HDR TBOX 3 (K982)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller brand field lists HDR and Velocap. Battery and non-battery variants listed."
+"notes":
+  - "1280x1024 and 1024x768 at 50/60 Hz are listed as further recording options but not recorded as modes here."
+  - "Seller comparison against HDR U5 (D720) positions this as the larger dual-input model."
+"research_status": "documented"
+"research_group": "encoded_oem"

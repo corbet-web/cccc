@@ -1,0 +1,26 @@
+"id": "lenkeng-lkv683matrix-4-0"
+"brand": "Lenkeng"
+"model": "LKV683Matrix-4.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/116/type/types"
+"summary": "4K30 HDMI video matrix over IP with TX and RX units switched through an off-the-shelf IGMP switch."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX units switched through an off-the-shelf IGMP switch"
+  "hdmi_input": "HDMI input; ceiling 4K30 over up to 120 m"
+  "conversion": "Distribution and switching of HDMI video and audio over IP using HDbitT technology"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/116/type/types"
+    "title": "LKV683Matrix-4.0 matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page carries specifications mainly as images, so only the title, keywords and description text are established here; power, dimensions and HDCP details are not confirmed from the consulted text."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

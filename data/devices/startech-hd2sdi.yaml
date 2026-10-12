@@ -1,0 +1,43 @@
+"id": "startech-hd2sdi"
+"brand": "StarTech.com"
+"model": "HD2SDI"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/hd2sdi"
+"summary": "HDMI to dual 3G-SDI converter for broadcast distribution; 1080p conversion with SDI runs to 230 m over coaxial cable."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; AC adapter included; pre-installed mounting brackets"
+  "hdmi_input": "HDMI audio/video input converted to two 3G-SDI outputs at 2.97 Gbps"
+  "passthrough": "Dual SDI outputs for a local SDI display plus broadcast equipment; 230 m reach over coaxial cable"
+  "capture_summary": "No capture; HDMI to 3G-SDI conversion to 1080p (1080p24/25/30/50/60, 1080i50/60, 720p rates listed)"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "HDMI audio carried to the SDI outputs"
+  "dimensions": "100.0 x 70.0 x 25.0 mm; 202 g; steel"
+"chipset_claims":
+  - "statement": "Datasheet names a Gennum GV7600 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/hd2sdi_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Vendor states digitally encrypted HDMI sources will not be converted."
+    "scope": "passthrough"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/hd2sdi_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/hd2sdi"
+    "title": "StarTech.com HD2SDI HDMI to 3G-SDI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/hd2sdi_datasheet.pdf"
+    "title": "StarTech.com HD2SDI datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Companion of the reverse-direction SDI2HD; the listed SDI rates describe conversion throughput, not capture modes."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

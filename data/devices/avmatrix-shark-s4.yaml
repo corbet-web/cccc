@@ -1,0 +1,58 @@
+"id": "avmatrix-shark-s4"
+"brand": "AVMATRIX"
+"model": "SHARK S4"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/shark-s-4-ch-sdi-hdmi-video-switcher/"
+"summary": "Compact 4-channel SDI/HDMI switcher with USB-C capture output up to 1080p60, streaming and recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C output for capture and streaming on a host PC"
+  "hdmi_input": "2 x HDMI inputs, auto-detected, up to 1080p60"
+  "sdi_input": "2 x 3G-SDI inputs, auto-detected"
+  "video_outputs": "2 x HDMI PGM outputs, 1 x HDMI multiview output, configurable AUX output"
+  "streaming": "RTMP/SRT streaming over LAN; encode bitrate 2-32 Mbps CBR/VBR"
+  "recording": "USB disk and SD card program recording as MP4/TS"
+  "capture_summary": "USB Type-C capture output up to 1080p60; PGM and multiview outputs up to 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB Type-C capture output; vendor datasheet lists USB Capture Out up to 1080p60."
+      "source_url": "https://api.syntex.cz/media/document/32113/shark-h4-h4plus-s4-s4plus.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming engine; program recording to USB disk and SD card"
+  "audio": "2 x HDMI plus 2 x SDI embedded audio and 2-channel MIC/line input; audio delay available"
+  "uvc_uac": "USB capture output for streaming software on Windows, Linux and Mac"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "B&H specs table lists HDCP Support: No; scope not explained."
+    "scope": "unspecified"
+    "source_url": "https://www.bhphotovideo.com/c/product/1809600-REG/avmatrix_shark_s4_4_ch_sdi_hdmi.html"
+    "evidence_type": "seller"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/shark-s-4-ch-sdi-hdmi-video-switcher/"
+    "title": "AVMATRIX SHARK S4 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://api.syntex.cz/media/document/32113/shark-h4-h4plus-s4-s4plus.pdf"
+    "title": "AVMATRIX SHARK H4/H4 PLUS/S4/S4 PLUS vendor datasheet (PDF via distributor mirror)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1809600-REG/avmatrix_shark_s4_4_ch_sdi_hdmi.html"
+    "title": "B&H SHARK S4 overview (1080p60 input/output, USB-C capture)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Possible related-model overlap with PVS0402E (SHARK SERIES page carries near-identical bullets); no merge made, relation recorded as an open question."
+  - "B&H specs table lists HDCP Support: No with unexplained scope; recorded as claimed_blocked."
+"research_status": "documented"
+"research_group": "professional_capture"

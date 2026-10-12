@@ -1,0 +1,30 @@
+"id": "teradek-ace-micro"
+"brand": "Teradek"
+"model": "Ace Micro TX 10-2246"
+"category": "extender"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/ace-micro-tx"
+"summary": "Current pocket USB-C zero-delay transmitter for DP-Alt cameras and iPhone: 4Kp30 video to up to six Bolt/Ace receivers at 500 ft with under 1 ms latency."
+"specs":
+  "host_interface": "Single USB-C connection carrying video, communication and power input plus a second USB-C pass-through power port; internal antennas; no host capture driver"
+  "usb_c_video": "USB-C DP-Alt Mode video input for compatible cameras (e.g. Blackmagic URSA Cine, PYXIS) and iPhone camera apps"
+  "passthrough": "Wireless transport only; up to 4Kp30 uncompressed video to Bolt/Ace receivers"
+  "capture_summary": "No capture; uncompressed zero-delay USB-C video extension to 4Kp30"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed RF transmission on shared BB3 chipset over 5/6 GHz with auto-frequency switching; no H.264/H.265 output documented"
+  "os_support": "Standalone operation; pairs with Bolt 4K, Bolt 6, Bolt 7 and Ace 750 receivers"
+  "latency": "Vendor states under 1 millisecond"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/ace-micro-tx"
+    "title": "Ace Micro TX product page (USB-C 4Kp30, 500 ft, latency, cross-compatibility)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDMI or SDI connector on this TX; input_interfaces is omitted because the catalogue input list has no USB-C video value."
+  - "Range to 500 ft (150 m); one TX to up to six receivers."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

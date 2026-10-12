@@ -1,0 +1,34 @@
+"id": "startech-st121r"
+"brand": "StarTech.com"
+"model": "ST121R"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121r"
+"summary": "Remote VGA-over-CAT5 receiver for the ST1214T/ST1218T transmitters; one receiver per display to 150 m."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Receiver only; CAT5 RJ45 input from the transmitter; AC adapter included; mounting brackets"
+  "passthrough": "VGA output to the attached remote display"
+  "capture_summary": "No capture; VGA extension receiver to 150 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "No audio path"
+  "dimensions": "3.3 x 2.6 x 0.8 in [84.2 x 65.1 x 20.6 mm]; 5.9 oz [168.0 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121r"
+    "title": "StarTech.com ST121R VGA receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121r_datasheet.pdf"
+    "title": "StarTech.com ST121R datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Distance table matches the series: 1600x1200 at 50 m, 1280x1024 at 100 m, 1024x768 at 150 m."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,40 @@
+"id": "siig-ce-h21811-s1"
+"brand": "SIIG"
+"model": "HDMI to VGA and Audio Converter CE-H21811-S1"
+"category": "converter"
+"manufacturer_url": "https://siig.com/products/hdmi-to-vga-audio-converter"
+"origin": "US brand"
+"summary": "HDMI to VGA converter with stereo audio extraction; up to 1080p input and WUXGA output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter with 5 V power adapter"
+  "hdmi_input": "HDMI input; sources up to 1080p"
+  "passthrough": "Conversion output only; no loopthrough"
+  "capture_summary": "Converter only; no capture modes"
+  "capture_modes": []
+  "onboard_encoding": null
+  "os_support": "Standalone; no PC required"
+  "audio": "2-channel stereo extraction over 3.5 mm jack"
+  "converter_output": "Analog VGA up to UXGA 1600x1200 and WUXGA 1920x1200; 6.75 Gbps bandwidth"
+"chipset_claims":
+  - "chipset": "Lontium LT8511A"
+    "statement": "Chipset Lontium LT8511A per vendor spec table."
+    "source_url": "https://siig.com/products/hdmi-to-vga-audio-converter"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "HDCP protected signals from sources such as Blu-ray players or PS3 consoles cannot pass through to non-HDCP compliant displays."
+    "scope": "passthrough"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://siig.com/products/hdmi-to-vga-audio-converter"
+"offers": []
+"sources":
+  - "url": "https://siig.com/products/hdmi-to-vga-audio-converter"
+    "title": "SIIG HDMI to VGA Audio Converter CE-H21811-S1"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States HDMI to VGA conversion, 1080p input, PC resolution output, audio extraction, LT8511A chipset and HDCP behavior."
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

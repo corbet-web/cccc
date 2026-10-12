@@ -1,0 +1,81 @@
+"id": "gomax-pcie-502r"
+"brand": "GoMax"
+"model": "PCIE-502R"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1086"
+"origin": "Taiwan"
+"summary": "PCIe 4K60 capture card with 4K144 HDMI 2.1 loopout and 4K30 HDR support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4 Gen 3 x2; up to 10 Gbps video bandwidth via PCIe"
+  "hdmi_input": "HDMI 2.1 input up to 4K144 4:4:4/4:2:2/4:2:0 (FRL 6, 48G)"
+  "passthrough": "HDMI 2.1 loopout up to 4K144"
+  "capture_summary": "4K60 / 1440p120 / 1080p240; 4K30 HDR"
+  "onboard_encoding": "Software compression stated; MJPEG/YUY2 support stated without a per-format rate matrix"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "HDMI embedded audio and stereo input; 2-channel 16-bit PCM"
+  "dimensions": "115 g; bracket form factor"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Spec table lists RGB/YUY2/NV12/I420/P010/MJPEG while bullets state MJPEG/YUY2; no per-format rate matrix"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1086"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Per-format rate matrix not published"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1086"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Per-format rate matrix not published"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1086"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "HDR variant of the 4K30 PCIe support row; pixel format not isolated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1086"
+      "evidence_type": "manufacturer"
+      "hdr": true
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and 1.4 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1086"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1086"
+    "title": "GoMax PCIE-502R 4K144 PCIe capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 4K144 headline describes input and loopout, not capture."
+  - "VRR and HDR10-to-SDR conversion are stated for the HDMI path; the 4K60, 1080p240 and 1440p120 streaming rows carry SDR colors."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

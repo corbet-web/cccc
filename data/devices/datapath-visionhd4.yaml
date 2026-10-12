@@ -1,0 +1,44 @@
+"id": "datapath-visionhd4"
+"brand": "Datapath"
+"model": "VisionHD4"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionhd4/"
+"summary": "Quad-channel DVI-I/HDMI PCIe capture; DVI single-link modes to 1920x1200 with frame rate following the source."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "Full size 8-lane PCIe Gen 3 card, 111mm x 312mm (3.2 GB/s total, 800 MB/s per capture processor)"
+  "hdmi_input": "4x DVI-I channels via two DMS59 connectors; DVI single link, HDMI 1.3, analogue RGB and component"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Four simultaneous HD channels; DVI single-link modes to 1920x1200; capture frame rate matches source within bandwidth"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": null
+      "input": "dvi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Highest DVI single-link mode listed; capture frame rate follows the source subject to per-processor bandwidth."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionhd4/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Up to Windows 10 and Linux (vendor notes to check Linux-specific features with sales)"
+  "audio": "Embedded HDMI audio capture from each channel"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionav-range/visionhd4/"
+    "title": "VisionHD4 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The spec table refers HDCP queries to the sales department, so no HDCP behaviour is recorded."
+  - "Quad-HD combinations up to 4096x2048 are described at system level, not as per-channel capture timings, so no 4K mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

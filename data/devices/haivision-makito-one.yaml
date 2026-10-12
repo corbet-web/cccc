@@ -1,0 +1,70 @@
+"id": "haivision-makito-one"
+"brand": "Haivision"
+"model": "Makito ONE Video Transport Platform"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.haivision.com/products/makito-one-video-transport-platform/"
+"origin": "Canada"
+"summary": "Configurable dual-channel blade for encoding and decoding: H.264, HEVC and JPEG XS up to 2160p60 over dual 12G-SDI or ST 2110 with HDR."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Blade for F1 desktop, F4 1RU (4 blades) or F18 4RU (18 blades) chassis; up to 36 streams per 4RU"
+  "sdi_input": "Dual 12G-SDI interfaces per blade"
+  "ip_input": "ST 2110 interfaces as the alternative blade configuration (B-M1ED2-2110)"
+  "capture_summary": "HEVC and JPEG XS encoding and decoding up to 2160p60 with 10-bit 4:2:2 and HDR (PQ/HLG); H.264 for HD"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Dual 12G-SDI blade; configurable dual-channel encoder/decoder"
+      "source_url": "https://www.haivision.com/products/makito-one-video-transport-platform/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Full HD operation on the dual 12G-SDI blade"
+      "source_url": "https://www.haivision.com/products/makito-one-video-transport-platform/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Full HD operation on the dual 12G-SDI blade"
+      "source_url": "https://www.haivision.com/products/makito-one-video-transport-platform/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and HEVC for SRT streaming plus JPEG XS (via SWO-M1-JXS license) for visually lossless contribution"
+  "encoded_host_output": "Native SRT streaming; frame-accurate multi-camera sync with genlock support"
+  "decode_summary": "Same blade decodes pristine 4K UHD and HD with 10-bit 4:2:2 and HDR; end-to-end latency under 100 ms claimed"
+  "streaming_protocols": "SRT; JPEG XS for managed networks"
+  "hdr_capture": "HDR with PQ and HLG signalling at up to 2160p60 claimed for encoding and decoding; per-mode HDR not separated"
+  "latency": "End-to-end latency under 100 ms claimed, lower with JPEG XS"
+  "os_support": "Managed appliance platform; no host capture driver"
+"notes":
+  - "Encoder and decoder in one configurable blade; categorized as ip_encoder with decode capability described in specs."
+  - "JPEG XS encode is a licensed option; no per-resolution JPEG XS mode is recorded."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.haivision.com/products/makito-one-video-transport-platform/"
+    "title": "Makito ONE Video Transport Platform product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

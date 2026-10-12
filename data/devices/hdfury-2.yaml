@@ -1,0 +1,38 @@
+"id": "hdfury-2"
+"brand": "HDFury"
+"model": "HDfury rev.2 (HDMI/DVI-D to VGA and component)"
+"category": "converter"
+"manufacturer_url": "http://www.hdfury.com/product/hdmidvi-d-to-vgargbhv-and-yuvcomponent-rev-2/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Legacy HDMI converter to VGA or component video with stereo analog and optical audio; design sold as IP after discontinuation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Digital HDMI 24-pin female; RGB 4:4:4 8-bit plus YCrCb 4:4:4 or 4:2:2 inputs"
+  "passthrough": "No HDMI passthrough output; conversion only"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "HD-15 output, RGBHV or YPbPr switch selectable; all HD/SDTV 1080p down to 480i; 11-bit 200 MHz processing"
+  "scaling": "No resolution change stated"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "Internal EEPROM with CEA-861 block, reprogrammable via graphics card for professionals"
+  "audio_extraction": "Stereo analog plus stereo digital and optical outputs; no multichannel stated"
+"notes":
+  - "The live vendor page is gone; this record uses the vendor's archived product page, which now sells the design as a virtual package rather than hardware."
+"research_status": "documented"
+"sources":
+  - "url": "https://web.archive.org/web/20260214230835/https://hdfury.com/product/hdmidvi-d-to-vgargbhv-and-yuvcomponent-rev-2/"
+    "title": "Archived HDfury rev.2 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Compatible with non-HDCP or HDCP sources; no end-user access to decrypted analog video."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20260214230835/https://hdfury.com/product/hdmidvi-d-to-vgargbhv-and-yuvcomponent-rev-2/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

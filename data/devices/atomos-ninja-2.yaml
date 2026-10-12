@@ -1,0 +1,53 @@
+"id": "atomos-ninja-2"
+"brand": "Atomos"
+"model": "Ninja 2"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "HDMI monitor-recorder recording 1080p, 1080i and 720p to ProRes or DNxHD on 2.5-inch HDD/SSD."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; removable 2.5-inch HDD/SSD; continuous battery looping for cell swaps while recording"
+  "hdmi_input": "1 x HDMI 1.4 input and loop output"
+  "passthrough": "HDMI loop output listed at 720p50, 1080i50/60 and 1080p24/25/30"
+  "capture_summary": "1080p24/25/30, 1080i50/60 and 720p50/60 in ProRes HQ/422/LT or DNxHD"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor states 220 Mbps ProRes HQ recording from the sensor; signal depth is camera-dependent so bit depth is unset."
+      "source_url": "https://web.archive.org/web/20150103045000/http://www.atomos.com/ninja/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Interlaced 1080i50/60 input listed under supported formats; exact recorded rate not established."
+      "source_url": "https://web.archive.org/web/20150103045000/http://www.atomos.com/ninja/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "720p50/60 input."
+      "source_url": "https://web.archive.org/web/20150103045000/http://www.atomos.com/ninja/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes or Avid DNxHD to 2.5-inch HDD/SSD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150103045000/http://www.atomos.com/ninja/"
+    "title": "Atomos Ninja 2 product page (archived 2015)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor format list also gives 1080p24/25, 1080pSF variants and 1080i50/720p50 alongside the recorded modes; pulldown conversion from SF and interlaced sources is described."
+  - "A truncated template line mentions 4K UHD only in a downscale context, so no 4K capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,60 @@
+"id": "inogeni-sdi2usb3"
+"brand": "INOGENI"
+"model": "SDI2USB3"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/sdi2usb3/"
+"summary": "Single-input 3G-SDI to USB 3.0 converter with active loop output; vendor claims 1080p capture at up to 60 fps."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0 Type-B; bus-powered at 5 V / 580 mA"
+  "sdi_input": "1x BNC 3G-SDI input; 3G 1080p60/59.94/50, HD 1080i/1080p/720p variants, SD NTSC/PAL"
+  "passthrough": "1x BNC 3G-SDI active loop output"
+  "capture_summary": "Vendor overview claims 1080p capture at up to 60 fps; USB 3.0 output codec stated as YUY2 4:2:2 8-bit, MJPEG over USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://inogeni.com/product/sdi2usb3/"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "USB 2.0 connection; MJPEG over USB 2.0 only on units with serial number SD2036XXX or later"
+      "source_url": "https://inogeni.com/product/sdi2usb3/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "YUY2 4:2:2 8-bit stated for the USB 3.0 path; MJPEG for USB 2.0; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "2-channel 48 kHz LPCM embedded audio from SDI"
+  "uvc_uac": "UVC stated"
+  "dimensions": "7.0 x 8.3 x 2.3 cm; 130 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/sdi2usb3/"
+    "title": "INOGENI SDI2USB3 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/sdi2usb3/?tpl=techspecs"
+    "title": "INOGENI SDI2USB3 technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 1080p60 mode records only what the overview explicitly states (1080p at up to 60 fps); no pixel format is attached because the source never states a USB-output format at a resolution."
+  - "The MJPEG mode records only the stated USB 2.0 codec path with its serial-number condition; no resolution is attached because none is stated for it."
+  - "1080i input timings are listed but no interlaced output mode is recorded; per-input rate variants below 1080p60 are kept in the input description, not as separate modes."
+  - "MJPEG frame rate over USB 2.0 is not stated, so fps is left unknown."
+  - "The vendor page states no HDCP or decryption claim for this SDI device, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

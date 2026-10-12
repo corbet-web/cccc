@@ -1,0 +1,29 @@
+"id": "bzbgear-bg-3gsh"
+"brand": "BZBGEAR"
+"model": "BG-3GSH"
+"category": "converter"
+"manufacturer_url": "https://bzbgear.com/product/bg-3gsh-1080p-fhd-3g-sdi-to-hdmi-long-distance-converter-amplifier/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Compact 3G-SDI to HDMI converter and amplifier to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; 5 to 12 V DC power"
+  "sdi_input": "3G/HD-SDI BNC input; 1080p60, 1080i60, 720p60 and SD rates listed"
+  "passthrough": "HDMI output; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI-to-HDMI conversion to 1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "Audio details not established for this model"
+  "dimensions": "80 x 41 x 25 mm; 150 g"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-3gsh-1080p-fhd-3g-sdi-to-hdmi-long-distance-converter-amplifier/"
+    "title": "BZBGEAR BG-3GSH"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

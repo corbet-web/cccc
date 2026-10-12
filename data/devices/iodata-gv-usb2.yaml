@@ -1,0 +1,42 @@
+"id": "iodata-gv-usb2"
+"brand": "I-O DATA"
+"model": "GV-USB2"
+"category": "usb_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-usb2"
+"origin": "Japan"
+"summary": "USB 2.0 analog video capture dongle for dubbing VHS and 8mm tapes to DVD via PC software."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 to a Windows PC"
+  "analog_input": "NTSC composite video x1 and S-Video x1 with stereo line input"
+  "capture_summary": "MPEG-2 up to 720x480 via bundled software; frame rate not stated"
+  "onboard_encoding": "Software encoding"
+  "os_support": "Windows 11/10 (Japanese editions) and 8.1"
+  "dimensions": "18.2 x 57.4 x 13.0 mm plus cables; 50 g"
+  "audio": "Dolby Digital AC-3 256 kbps or linear PCM 1536 kbps at 48 kHz"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": "MPEG-2"
+      "codec": "MPEG-2"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Recording via bundled LightCapture or PowerProducer software; frame rate is not stated in the vendor spec"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb2/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Smaller MPEG-2 sizes (352x480, 352x240) are also listed; only the full 720x480 size is recorded as a mode."
+  - "Differs from GV-USB2/HQ mainly in bundled software (no PowerDirector, no Blu-ray authoring); recorded separately."
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-usb2/spec.htm"
+    "title": "GV-USB2 specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "partial"
+"research_group": "root-benchmarks"

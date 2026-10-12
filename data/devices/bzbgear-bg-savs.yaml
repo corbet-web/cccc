@@ -1,0 +1,43 @@
+"id": "bzbgear-bg-savs"
+"brand": "BZBGEAR"
+"model": "BG-SAVS"
+"category": "ip_encoder"
+"manufacturer_url": "https://bzbgear.com/product/bg-savs-1080p-fhd-h-264-265-sdi-video-and-audio-streaming-encoder/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Discontinued single-channel SDI streaming encoder; 1080p60 H.264/H.265 main stream plus 720p sub-stream."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "100/1000 Mbps self-adaptive Ethernet; standalone appliance with web UI"
+  "sdi_input": "SDI input to 1080p60"
+  "passthrough": "SDI loopout for monitoring"
+  "capture_summary": "1080p60 main stream plus 720p sub-stream; H.264/H.265 to 12 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://bzbgear.com/product/bg-savs-1080p-fhd-h-264-265-sdi-video-and-audio-streaming-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 dual-stream encoding; video bitrate 16 Kbps to 12 Mbps"
+  "encoded_host_output": "H.265/H.264 over HTTP, RTSP, RTMP, RTP, UDP, SRT; unicast and multicast"
+  "os_support": "Standalone device; control through web UI"
+  "audio": "3.5 mm analog input embedded; AAC/MP3/MP2/G711 to 320 Kbps"
+  "dimensions": "104 x 76 x 25 mm; 310 g"
+"notes":
+  - "Product page is live but the unit is listed under discontinued products."
+  - "Encoding resolutions down to 640x360 are listed beneath the 1080p60 ceiling."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-savs-1080p-fhd-h-264-265-sdi-video-and-audio-streaming-encoder/"
+    "title": "BZBGEAR BG-SAVS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

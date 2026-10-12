@@ -1,0 +1,56 @@
+"id": "tbs-2605"
+"brand": "TBS"
+"model": "2605"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://web.archive.org/web/20200808063042/https://www.tbsdtv.com/products/tbs2605_ndi_supported_2_channels_4k_or_5_channels_1080p_60hz_hdmi_video_encoder.html"
+"summary": "Discontinued five-input HDMI 1.4 streaming encoder with NDI HX; 2 channels of 4K30 or 5 channels of 1080p60 H.265/H.264."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone appliance; single LAN port with web UI, Telnet and LCD display"
+  "hdmi_input": "5x HDMI 1.4 inputs; input to 3840x2160"
+  "capture_summary": "2 channels of 4K30 or 5 channels of 1080p60 H.265/H.264 IP encode with video mix and split screen"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Two-channel 4K encode mode"
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20200808063042/https://www.tbsdtv.com/products/tbs2605_ndi_supported_2_channels_4k_or_5_channels_1080p_60hz_hdmi_video_encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Five-channel 1080p encode mode"
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20200808063042/https://www.tbsdtv.com/products/tbs2605_ndi_supported_2_channels_4k_or_5_channels_1080p_60hz_hdmi_video_encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264 encoding with multi-protocol output per channel; 0.5 to 20 Mbps, CBR/VBR"
+  "encoded_host_output": "H.265/H.264 over HTTP, HLS, RTMP/RTMPS, RTSP and UDP plus NDI HX streams"
+  "os_support": "Standalone operation with web UI and Telnet"
+  "audio": "HDMI embedded audio"
+  "dimensions": "185 x 119 x 36 mm; <15 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20200808063042/https://www.tbsdtv.com/products/tbs2605_ndi_supported_2_channels_4k_or_5_channels_1080p_60hz_hdmi_video_encoder.html"
+    "title": "Archived TBS2605 NDI 2-channel 4K or 5-channel 1080p HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2020 archived vendor page."
+  - "The non-NDI live product URL returns a generic index, so manufacturer_url points at the archived NDI-variant page actually cited."
+  - "No HDCP statement found in the fetched spec section."
+"research_status": "documented"
+"research_group": "encoded_oem"

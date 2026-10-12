@@ -1,0 +1,45 @@
+"id": "iodata-gv-lsu200"
+"brand": "I-O DATA"
+"model": "GV-LSU200"
+"category": "usb_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-lsu200"
+"origin": "Japan"
+"summary": "Dual-HDMI USB capture unit that switches and composites two HDMI feeds with chroma key, outputting up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C, USB 3.2 Gen 1 / USB 2.0; separate USB-C port for Power Delivery input"
+  "hdmi_input": "HDMI x2; each input up to 1920x1080p60, scaled to 16:9 at the application resolution"
+  "passthrough": "HDMI monitor output x1 (switched/composited feed, not a loop of one input)"
+  "capture_summary": "1080p60 switched/composited output; YUV over USB 3.0, MJPEG over USB 2.0"
+  "onboard_encoding": "Software encoding"
+  "os_support": "Windows 11/10, macOS 10.14 to 15 and 26, Chrome OS for browser-based meeting apps; chroma-key app Windows-only"
+  "dimensions": "135 x 64 x 18 mm; 180 g"
+  "audio": "LPCM 48 kHz; microphone input mixed in"
+  "uvc_uac": "Not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 connection; vendor states maximum recording resolution of 1080p at 60fps for the switched/composited output"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-lsu200/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Both HDMI inputs share one capture path with button switching, picture compositing and chroma key; per-input limits are identical."
+  - "MJPEG applies on USB 2.0 connections and 30p inputs are interpolated to 60p on output, but exact resolution and frame-rate pairings for the USB 2.0 path are not stated, so no MJPEG mode is recorded."
+  - "No HDCP statement was found in the vendor spec."
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-lsu200/spec.htm"
+    "title": "GV-LSU200 specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,65 @@
+"id": "velocap-u1m-plus"
+"brand": "Velocap"
+"model": "UltraVideoCap II (U1m Plus)"
+"category": "usb_capture"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Mini USB 3.0 stick capturing up to 4K30 or 1080p60 on Windows, Mac, Linux and Android."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 to Windows, Mac, Linux or Android; UVC/UAC, driverless"
+  "hdmi_input": "HDMI input up to 4K30"
+  "passthrough": "No loop output documented"
+  "capture_summary": "4K30 and 1080p60 host capture; NV12, P10, YUY2 and RGB transfer formats listed without per-mode mapping"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/ultra-video-cap-ii-u1m-plus-mini-grabber-hdmi-4k-30hz-na-usb-3-0-do-przechwytywania-i-streamingu/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/ultra-video-cap-ii-u1m-plus-mini-grabber-hdmi-4k-30hz-na-usb-3-0-do-przechwytywania-i-streamingu/"
+      "evidence_type": "seller"
+  "onboard_encoding": "Uncompressed-style transfer formats listed; onboard H.264/H.265 not documented"
+  "encoded_host_output": "NV12, P10, YUY2 and RGB listed without per-resolution mapping"
+  "os_support": "Windows 7/8.1/10, Mac OS X 10.10+, Linux Ubuntu 14.04+, Android on USB 3.0"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "PCM 48 kHz"
+  "uvc_uac": "UVC / UAC"
+  "dimensions": "85 x 39 x 10 mm; 23 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP 1.4 support; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/ultra-video-cap-ii-u1m-plus-mini-grabber-hdmi-4k-30hz-na-usb-3-0-do-przechwytywania-i-streamingu/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/ultra-video-cap-ii-u1m-plus-mini-grabber-hdmi-4k-30hz-na-usb-3-0-do-przechwytywania-i-streamingu/"
+    "title": "C4i UltraVideoCap II (U1m Plus)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller brand field lists Velocap."
+"notes":
+  - "USB 2.0 host connection may cap capture at 720p per seller."
+  - "Seller presents the PCIe D421 card as the functional equivalent for desktop PCs."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,39 @@
+"id": "atomos-connect"
+"brand": "Atomos"
+"model": "Atomos Connect"
+"category": "ip_encoder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Expansion module for Ninja V/V+, Ninja and Ninja Ultra adding SDI input, streaming and cloud proxy workflows."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Docks to Ninja V/V+, Ninja or Ninja Ultra over the AtomX port; Wi-Fi and Gigabit Ethernet on the module"
+  "hdmi_input": "Streams the docked monitor-recorder HDMI input to RTMP/S services and cloud platforms"
+  "sdi_input": "12G-SDI input added to the docked recorder, with AirGlu wireless sync"
+  "capture_summary": "Live streaming to Facebook/Twitch/YouTube/custom RTMP; H.265 proxy record in camera-to-cloud mode"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": null
+      "format": "H.265"
+      "codec": "H.265"
+      "input": "hdmi"
+      "conditions": "Proxy recording in camera-to-cloud mode from a Ninja V/V+ HDMI input; resolution and frame rate not stated on the archived vendor page."
+      "source_url": "https://web.archive.org/web/20221228122418/https://www.atomos.com/accessories/atomos-connect"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 proxy record in C2C mode; livestream output to RTMP/S destinations"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20221228122418/https://www.atomos.com/accessories/atomos-connect"
+    "title": "Atomos Connect accessory page (archived 2022)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The module also adds a 12G-SDI input and AirGlu wireless sync to the docked recorder; streaming resolution and frame rate are not stated, so the mode keeps null dimensions."
+  - "HEVC recording outside camera-to-cloud mode needs a separate paid license per the vendor page."
+"research_status": "partial"
+"research_group": "professional_capture"

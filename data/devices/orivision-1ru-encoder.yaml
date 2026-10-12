@@ -1,0 +1,60 @@
+"id": "orivision-1ru-encoder"
+"brand": "Orivision"
+"model": "1RU Video Encoder (1-4 channels)"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/h265-1-4-channels-hdmi-sdi-vga-cvbs-video-encoder-1ru"
+"origin": "China, Nantong"
+"summary": "1RU rack chassis mixing 1 to 4 HDMI/SDI encoder modules; each module encodes to 1080p60 with per-channel loop-out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Rackmount chassis; 1000M RJ45 Ethernet with web management; input voltages 100-240 V (page writes 100-240DV)"
+  "hdmi_input": "1 to 4 HDMI inputs with audio and per-channel HDMI loop, depending on fitted modules"
+  "sdi_input": "1 to 4 SDI inputs with audio and per-channel SDI loop, depending on fitted modules"
+  "passthrough": "Per-channel HDMI or SDI loop outputs on encoder modules"
+  "capture_summary": "H.265/H.264/MJPEG to 1080p60 per fitted encoder module"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Fitted HDMI encoder module; resolution stated up to 1080p60"
+      "source_url": "https://www.orivisiontech.com/products/h265-1-4-channels-hdmi-sdi-vga-cvbs-video-encoder-1ru"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Fitted SDI encoder module; resolution stated up to 1080p60"
+      "source_url": "https://www.orivisiontech.com/products/h265-1-4-channels-hdmi-sdi-vga-cvbs-video-encoder-1ru"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264/AVC and MJPEG on encoder modules"
+  "encoded_host_output": "1 to 4 LAN port outputs depending on fitted modules"
+  "streaming_protocols": "HTTP, SRT, RTMP/RTMPS, HLS, TS over UDP/RTP, RTSP"
+  "audio": "3.5 mm analog audio per module; AAC-LC/EAAC/MP2/AC3; audio can be coded separately"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "Chassis dimensions not stated on the encoder page; 7x24 h operation claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/h265-1-4-channels-hdmi-sdi-vga-cvbs-video-encoder-1ru"
+    "title": "1~4 Channels Video Encoder 1RU"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1-4 HDMI/SDI encoder modules to 1080p60, H.265/H.264/MJPEG, per-channel loop."
+"notes":
+  - "The same chassis page also lists decoder modules; decoding belongs to the separate 1RU decoder record."
+  - "The encoder parameter table has no size or weight rows; figures resembling this chassis on the decoder page are not copied here."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

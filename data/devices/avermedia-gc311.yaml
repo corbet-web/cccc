@@ -1,0 +1,42 @@
+"id": "avermedia-gc311"
+"brand": "AVerMedia"
+"model": "Live Gamer MINI GC311"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC311"
+"summary": "1080p60 capture with onboard H.264 encoder over USB 2.0; matching 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 Micro (UVC)"
+  "hdmi_input": "HDMI 1.4"
+  "passthrough": "1080p60"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "source_url": "https://www.avermedia.com/product-detail/GC311"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware encoder; MPEG-4 (H.264+AAC) record format"
+  "os_support": "Windows 10/11; macOS 11 and later (M-series except macOS 12); iPadOS 17 and later"
+  "dimensions": "100 x 57 x 18.8 mm; 74.5 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/GC311"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC311"
+    "title": "Live Gamer MINI GC311 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor notes exclude 4K, HDR, ultrawide resolutions and high refresh rates for this model."
+"research_status": "documented"
+"research_group": "professional_capture"

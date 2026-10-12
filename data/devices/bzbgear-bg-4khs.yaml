@@ -1,0 +1,28 @@
+"id": "bzbgear-bg-4khs"
+"brand": "BZBGEAR"
+"model": "BG-4KHS"
+"category": "converter"
+"manufacturer_url": "https://bzbgear.com/product/bg-4khs-4k-uhd-hdmi-2-0-to-12g-sdi-converter-with-hdmi-loop-out-and-audio-embedding/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "HDMI 2.0 to 12G-SDI converter to 4K60 with HDMI loopout and audio embedding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; auto SD/HD/3G/6G/12G-SDI switching"
+  "hdmi_input": "HDMI 2.0 input; 4K60, 1080p60 and SD rates listed"
+  "passthrough": "HDMI loopout; SDI outputs to 12G 4K60; conversion-only path, no capture"
+  "capture_summary": "No capture; HDMI-to-SDI conversion to 4K60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "Analog audio embedding to 48 kHz 24-bit; 4:2:2 video sampling"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-4khs-4k-uhd-hdmi-2-0-to-12g-sdi-converter-with-hdmi-loop-out-and-audio-embedding/"
+    "title": "BZBGEAR BG-4KHS"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

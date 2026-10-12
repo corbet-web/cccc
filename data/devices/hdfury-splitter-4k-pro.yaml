@@ -1,0 +1,43 @@
+"id": "hdfury-splitter-4k-pro"
+"brand": "HDFury"
+"model": "Splitter 4K UHD/PRO"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/splitter-4k-uhdpro/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Discontinued 1-in/2-out DVI/HDMI splitter with per-channel 1080p/4K upscaling and downscaling; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 DVI/HDMI input; HDMI 1.4a, 25 to 340 MHz"
+  "passthrough": "Up to 4K30 4:4:4 or 4K60 4:2:0; SD 480p to UHD 2160p"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "Independent per-output upscale and downscale between 1080p24/25/30 and 4K24/25/30 via slide switch; all other formats pass through; 4K image enhancement mode"
+  "hdr_passthrough": "No HDR formats stated; 12-bit Deep Full HD and 3D supported"
+  "vrr": "Not established"
+  "edid_controls": "Custom upload, self-generated Automix or fixed basic EDID with a manual Windows utility"
+  "audio_extraction": "Standard, DSD and HD bitstream audio passed over HDMI with audio re-timing during scaling"
+"notes":
+  - "Discontinued and not available anymore."
+  - "Do not generalize the stated 1080p24/25/30 to 4K24/25/30 scaling to other frame rates."
+  - "An earlier 1:2 PRO splitter product page in the web archive describes the same hardware line."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/splitter-4k-uhdpro/"
+    "title": "HDFury Splitter 4K UHD/PRO"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20260413195425/https://hdfury.com/product/12-hdmidvi-d-to-hdmidvi-d-pro/"
+    "title": "Archived 1:2 PRO splitter page (same hardware line)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Integrated HDCP decryption and encryption engines compliant with HDCP 1.3 with repeater support; no version conversion claimed."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/splitter-4k-uhdpro/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

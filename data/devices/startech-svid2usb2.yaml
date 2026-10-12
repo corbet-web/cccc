@@ -1,0 +1,57 @@
+"id": "startech-svid2usb2"
+"brand": "StarTech.com"
+"model": "SVID2USB2"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/svid2usb2"
+"summary": "USB 2.0 capture cable for S-Video/composite with RCA stereo audio; real-time MPEG-1/2/4 recording to 720x480 NTSC or 720x576 PAL."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 (USB-A, 480 Mbps)"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD capture at up to 720x480 (NTSC) or 720x576 (PAL/SECAM) with MPEG-1/2/4 encoding"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC; up to 30 fps; MPEG-1/2/4 selectable in software; 120-minute maximum recording stated"
+      "source_url": "https://media.startech.com/cms/pdfs/svid2usb2_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "MPEG-4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL/SECAM; frame rate not stated for this timing"
+      "source_url": "https://media.startech.com/cms/pdfs/svid2usb2_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time MPEG-1, MPEG-2 or MPEG-4 via software"
+  "os_support": "Windows; USB audio input supported from Windows XP onward per datasheet"
+  "audio": "2-channel RCA stereo audio inputs"
+  "dimensions": "86.4 cm cable; 76 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/svid2usb2"
+    "title": "StarTech.com SVID2USB2 USB 2.0 S-Video/composite capture cable product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/svid2usb2_datasheet.pdf"
+    "title": "StarTech.com SVID2USB2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 30 fps figure is attached to the NTSC timing only; no PAL frame rate is stated, so the PAL mode has null fps."
+  - "Snapshot still-image function stated but not recorded as a capture mode."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

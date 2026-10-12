@@ -1,0 +1,45 @@
+"id": "yololiv-yolomax"
+"brand": "YoloLiv"
+"model": "YoloMax"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.yololiv.com/yolomax-spec"
+"summary": "Mains-powered live-selling encoder terminal with 2 HDMI inputs, HDMI output and multi-codec streaming output up to 1080p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Wi-Fi, Ethernet and 4G; HDMI output; 100-240 V mains power under 80 W"
+  "hdmi_input": "HDMI IN 1 accepts to 1080p60 and HDMI IN 2 to 1080p30; 1080i inputs also listed"
+  "capture_summary": "Encoded/streamed output 540p/720p/1080p; output fps not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Output resolution stated without fps; vendor lists MPEG-2/MPEG-4/HEVC/H.263/H.264 encoders without per-output assignment"
+      "source_url": "https://www.yololiv.com/yolomax-spec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Listed video encoders MPEG-2/MPEG-4/HEVC/H.263/H.264; audio WAV/AAC/WMA"
+  "encoded_host_output": "Network streaming terminal; HDMI output carries 540p/720p/1080p"
+  "usb_input": "3 USB-A 3.0 ports"
+  "soc": "Qualcomm Snapdragon 845 octa-core per vendor spec page"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Mic and line inputs plus headphone output; 32/44.1/48 kHz 16-bit input"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.yololiv.com/yolomax-spec"
+    "title": "YoloMax tech specs (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "No recording path is stated on the spec page, so the box is categorized as an encoder rather than a recorder."
+  - "Input fps values describe accepted HDMI timings, not the encoded output, so output fps is left null."
+"research_status": "partial"
+"research_group": "professional_capture"

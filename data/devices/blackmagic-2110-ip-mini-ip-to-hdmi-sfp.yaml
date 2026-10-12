@@ -1,0 +1,32 @@
+"id": "blackmagic-2110-ip-mini-ip-to-hdmi-sfp"
+"brand": "Blackmagic Design"
+"model": "2110 IP Mini IP to HDMI SFP"
+"category": "ip_decoder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "Pocket-size SMPTE-2110 to HDMI monitoring receiver with SFP socket for long-distance optical fiber to 2160p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "conversion": "SMPTE-2110 IP video and audio over optical fiber to HDMI output for monitors and TVs up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded audio on the 2110 IP stream"
+  "fiber": "SFP socket accepts 10G optical fiber Ethernet modules; also supports 3G, 6G and 12G optical fiber SDI modules"
+  "host_interface": "Compact receiver powered by included 12V DC supply; USB-C for configuration"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (Mini IP to HDMI SFP section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decode-only receiver, so recorded as IP decoder rather than converter."
+"research_status": "documented"
+"research_group": "professional_capture"

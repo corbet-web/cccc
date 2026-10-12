@@ -1,0 +1,36 @@
+"id": "ddmall-him10r"
+"brand": "DDMALL"
+"model": "HIM10R"
+"category": "distribution"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/him10r-receiver-matrix"
+"summary": "HDMI over IP matrix receiver only; 1080p H.265 display endpoint for HIM10 distribution systems."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone RX unit; RJ45 LAN with switch or powerline adapter; USB-powered"
+  "hdmi_input": "HDMI input on paired transmitters to 1080p60; HDMI output to 1080p per overview"
+  "capture_summary": "No capture; receiver-only endpoint for HDMI-over-IP matrix distribution"
+  "capture_modes": []
+  "onboard_encoding": "H.265 decoding of paired transmitter streams for LAN transport"
+  "os_support": "Standalone operation; web UI, device button and iOS app control"
+  "audio": "HDMI and line output; AAC encoding at 64 to 256 Kbps"
+  "dimensions": "75 x 32 x 22 mm; 32 g"
+  "power": "USB-powered 5V/1A; takes power from HDMI ports directly where supported; 2.5 W consumption stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists the paired TX signal input as HDMI 1.3 with HDCP1.4 compatibility; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/him10r-receiver-matrix"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/him10r-receiver-matrix"
+    "title": "DDMALL HIM10R matrix receiver specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only unit for expanding a HIM10 matrix system of up to 254 transmitters and 254 receivers."
+"research_status": "documented"
+"research_group": "encoded_oem"

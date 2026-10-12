@@ -1,0 +1,53 @@
+"id": "magewell-pro-convert-hdmi-plus"
+"brand": "Magewell"
+"model": "Pro Convert HDMI Plus"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-plus"
+"summary": "Standalone HD HDMI to NDI High Bandwidth encoder with loop through; typical 1080p60 and 720p120 NDI outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone, browser-based control"
+  "hdmi_input": "HDMI 1.4 and DVI-D; input and loop through 4096x2160p30 4:4:4/4:2:2 or 4K60 4:2:0"
+  "passthrough": "HDMI loop through of the input signal"
+  "capture_summary": "NDI High Bandwidth to 2048x2160 at 120 fps; typical 1080p60 and 720p120 outputs; 8-channel embedded audio"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-plus"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 120
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth real-time encoding, NDI 6.3"
+  "encoded_host_output": "NDI High Bandwidth over Ethernet; control via WebUI, Control Hub and HTTP APIs"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "edid_controls": "Custom EDID on the input port"
+  "audio": "HDMI embedded 8-channel input and NDI-embedded output"
+  "dimensions": "117.5 x 66.7 x 23.4 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-hdmi-plus"
+    "title": "Pro Convert HDMI Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 640200000 from the vendor encoder list."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,42 @@
+"id": "avermedia-cl511hn"
+"brand": "AVerMedia"
+"model": "CL511HN"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://professional.avermedia.com/product-detail/CL511HN"
+"summary": "Low-profile PCIe HDMI 2.0 frame grabber capturing up to 4096x2160 at 60 with power-off pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen2 x4 (low profile)"
+  "hdmi_input": "HDMI 2.0 Type A, one channel with embedded audio"
+  "passthrough": "Power-off pass-through documented; pass-through rate not stated"
+  "capture_summary": "4096x2160 at 60"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://professional.avermedia.com/product-detail/CL511HN"
+      "evidence_type": "manufacturer"
+  "video_format": "YUV444 / YUV422 / YUV420 / RGB variants; 8-bit and 10-bit; per-format frame-rate limits not established"
+  "onboard_encoding": "Not established"
+  "audio": "HDMI embedded PCM, 8-channel LPCM at 32/44.1/48 kHz"
+  "os_support": "Windows 7/8.1/10 (32/64-bit); Linux via V4L2 (FPGA update required per vendor note)"
+  "dimensions": "151 x 68.7 mm; 15 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://professional.avermedia.com/product-detail/CL511HN"
+    "title": "CL511HN 4Kp60 HDR HDMI frame grabber specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Product title names HDR and 10-bit colour support, but no per-mode HDR capture statement is broken out, so mode HDR stays unknown."
+  - "Hardware up/down scaling, de-interlacing and colour-space conversion run on the vendor video engine."
+"research_status": "documented"
+"research_group": "professional_capture"

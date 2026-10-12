@@ -1,0 +1,34 @@
+"id": "startech-st121utp232"
+"brand": "StarTech.com"
+"model": "ST121UTP232"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121utp232"
+"summary": "VGA plus RS232-over-CAT5 kit to 300 m with local VGA output; 1600x1200 at 85 Hz maximum."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "TX plus RX pair; single CAT5 RJ45 link carrying VGA and serial data"
+  "passthrough": "Local VGA output at the transmitter plus remote display; serial device extension alongside video"
+  "capture_summary": "No capture; VGA plus serial extension appliance to 300 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "No audio path"
+  "dimensions": "5.2 x 3.0 x 1.7 in [13.3 cm x 76 x 44 mm]; 27.4 oz [776 g]"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121utp232"
+    "title": "StarTech.com ST121UTP232 VGA/RS232 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121utp232_datasheet.pdf"
+    "title": "StarTech.com ST121UTP232 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Serial-control member of the ST121 VGA series for interactive signage and remote serial devices."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

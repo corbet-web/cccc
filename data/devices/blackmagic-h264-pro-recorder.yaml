@@ -1,0 +1,65 @@
+"id": "blackmagic-h264-pro-recorder"
+"brand": "Blackmagic Design"
+"model": "H.264 Pro Recorder"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/h264prorecorder"
+"summary": "Discontinued USB 2.0 capture box with SDI, HDMI and analog inputs and a hardware real-time H.264 encoder for SD and HD up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "USB 2.0 high speed (480Mb/s)"
+  "hdmi_input": "1 x HDMI type A connector; SD and HD switchable"
+  "capture_summary": "1080p60 and 720p60 as hardware-encoded H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": null
+      "conditions": "Applies to the SDI, HDMI and analog inputs; archived page lists all inputs switchable SD/HD without per-input caps."
+      "source_url": "https://web.archive.org/web/2015id_/https://www.blackmagicdesign.com/products/h264prorecorder/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": null
+      "conditions": "Interlaced 1080i input; applies to the SDI, HDMI and analog inputs."
+      "source_url": "https://web.archive.org/web/2015id_/https://www.blackmagicdesign.com/products/h264prorecorder/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": null
+      "conditions": "Applies to the SDI, HDMI and analog inputs; archived page lists all inputs switchable SD/HD without per-input caps."
+      "source_url": "https://web.archive.org/web/2015id_/https://www.blackmagicdesign.com/products/h264prorecorder/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware based real-time H.264 encoder with multiple profiles; capture is to H.264 files via Media Express"
+  "os_support": "Mac OS X 10.9 and 10.10; Windows 7 and 8 per archived spec page"
+  "audio": "2 channels embedded SDI and HDMI audio; 2 channels balanced analog audio"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://web.archive.org/web/2015id_/https://www.blackmagicdesign.com/products/h264prorecorder/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2015id_/https://www.blackmagicdesign.com/products/h264prorecorder/techspecs"
+    "title": "Archived H.264 Pro Recorder technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor H.264 Pro Recorder page is gone, so specifications come from a 2015 web archive capture."
+  - "The archived page lists SDI, HDMI and analog component inputs all switchable SD/HD without per-input rate caps, so modes carry no single input."
+  - "RS-422 deck control port is stated; no timecode capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

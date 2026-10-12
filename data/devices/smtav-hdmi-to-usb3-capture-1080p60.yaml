@@ -1,0 +1,43 @@
+"id": "smtav-hdmi-to-usb3-capture-1080p60"
+"brand": "SMTAV"
+"model": "4K HDMI to USB3.0 Capture 1080p60"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/capture-card-4k-video-capture-card-usb-3-0-1080p-60fps-hdmi-audio-video-capture-device-portable-video-converter"
+"summary": "HDMI USB 3.0 capture dongle with 4Kp60 loop output; captures up to 1080p60 over UVC/UAC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 with 300-350 MB/s throughput stated, USB 2.0 compatible; UVC and UAC, no driver installation"
+  "hdmi_input": "HDMI input accepting 4Kp60 sources such as consoles, computers and players"
+  "passthrough": "HDMI loop output 4Kp60 stated"
+  "capture_summary": "Maximum capture 1080p60; capture format unstated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor states 4Kp60 input and loop output with 1080p60 capture; capture format unstated."
+      "source_url": "https://www.smtav.com/products/capture-card-4k-video-capture-card-usb-3-0-1080p-60fps-hdmi-audio-video-capture-device-portable-video-converter"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Video and audio processing stated to run on the dongle without occupying the CPU"
+  "os_support": "Windows, Linux and OS X stated; OBS, XSplit, Potplayer and TikTok named for streaming"
+  "audio": "HDMI audio with MIC input and audio output stated"
+  "uvc_uac": "UVC and UAC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/capture-card-4k-video-capture-card-usb-3-0-1080p-60fps-hdmi-audio-video-capture-device-portable-video-converter"
+    "title": "SMTAV 4K HDMI to USB3.0 Capture official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K refers to the stated input and loop output only; capture is stated as 1080p60, so no 4K capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,33 @@
+"id": "bzbgear-bzb-exhd"
+"brand": "BZBGEAR"
+"model": "BZB-EXHD"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bzb-exhd-hdmi-1080p-extender-over-single-cat5e-6-up-to-165ft-with-ir-control-hdmi-loop-out-kit/"
+"origin": "US brand; manufacturing country not established"
+"summary": "Discontinued 1080p HDMI extender kit over Cat5e/6 to 50 m with IR, loopout and power over cable."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single Cat5e/6/7 to 50 m; power over cable"
+  "hdmi_input": "HDMI input to 1080p"
+  "passthrough": "HDMI receiver output to 1080p; loopout on the transmitter for local display and cascading"
+  "capture_summary": "No capture; 1080p HDMI extension appliance"
+  "capture_modes": []
+  "audio": "Stereo and 7.1 DTS-HD/Dolby TrueHD listed"
+"notes":
+  - "Product page is live but the unit is listed under discontinued products."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP compliant devices stated; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bzb-exhd-hdmi-1080p-extender-over-single-cat5e-6-up-to-165ft-with-ir-control-hdmi-loop-out-kit/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bzb-exhd-hdmi-1080p-extender-over-single-cat5e-6-up-to-165ft-with-ir-control-hdmi-loop-out-kit/"
+    "title": "BZBGEAR BZB-EXHD"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

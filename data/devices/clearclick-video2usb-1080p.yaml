@@ -1,0 +1,57 @@
+"id": "clearclick-video2usb-1080p"
+"brand": "ClearClick"
+"model": "Video2USB 1080P"
+"category": "usb_capture"
+"manufacturer_url": "https://www.clearclick.com/products/video-to-usb-audio-video-capture-live-streaming-device"
+"origin": "Brand origin not verified"
+"summary": "USB-C plug-and-play capture device for 4K HDMI, AV and S-Video sources with up to 1080p capture and streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB-C plug-and-play host capture and live streaming"
+  "hdmi_input": "HDMI input up to 4K30"
+  "passthrough": "No passthrough stated on the page"
+  "capture_summary": "Up to 1080p from HDMI, AV and S-Video; analog inputs upscaled to 1080p; frame rates unstated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.clearclick.com/products/video-to-usb-audio-video-capture-live-streaming-device"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "AV or S-Video source upscaled to 1080p"
+      "source_url": "https://www.clearclick.com/products/video-to-usb-audio-video-capture-live-streaming-device"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Host-dependent capture; onboard codec unstated"
+  "os_support": "PC, Mac and Linux host software included"
+"notes":
+  - "Capture frame rates are unstated, so fps is left null."
+  - "HDMI input maxima (4K30) are kept separate from the capture maximum (1080p)."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes the device does not support copyrighted or content-protected HDMI sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/video-to-usb-audio-video-capture-live-streaming-device"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/video-to-usb-audio-video-capture-live-streaming-device"
+    "title": "Video2USB 1080P Audio Video Capture and Live Streaming Device"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

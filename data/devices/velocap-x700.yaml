@@ -1,0 +1,77 @@
+"id": "velocap-x700"
+"brand": "Velocap"
+"model": "Advanced Streamer X700"
+"category": "usb_capture"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "USB-C streamer with 4K60 MJPEG host capture plus 1440p60 and 1080p120 modes; HDR-claimed loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen1 to Windows, Linux or Mac; UVC/UAC, driverless"
+  "hdmi_input": "HDMI up to 4K60 with HDCP 2.2; RGB and YCbCr 4:4:4 to 12-bit"
+  "passthrough": "HDMI loopout 4K60 / 1440p120 / 1080p240 with claimed HDR support"
+  "capture_summary": "4K60 MJPEG; 1440p60; 1080p120 host capture over USB"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-advanced-streamer-x700-grabber-hdmi-4k-60hz-hdr-na-pc/"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-advanced-streamer-x700-grabber-hdmi-4k-60hz-hdr-na-pc/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-advanced-streamer-x700-grabber-hdmi-4k-60hz-hdr-na-pc/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 AVC named as the recording codec in the seller features; host transfer per the MJPEG/NV12/I420/YUY2/RGB24/P010 table"
+  "encoded_host_output": "MJPEG explicitly mapped to 4K60, 1440p60 and 1080p120; further NV12/I420/YUY2/RGB24/P010 rows listed without recording here"
+  "os_support": "Windows, Linux and Mac"
+  "hdr_capture": "Seller lists HDR format support and an HDR signal indicator; HDR recording not explicitly confirmed"
+  "hdr_passthrough": "Seller claims HDR support on the loop output"
+  "vrr": "Seller display signals VRR presence; VRR capture not established"
+  "audio": "HDMI audio with microphone and line-in mixing; headphone out; 48 kHz PCM"
+  "uvc_uac": "UVC / UAC"
+  "dimensions": "95 x 95 x 20 mm; 160 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states 4K60 input with HDCP 2.2 and lists HDCP 1.4/2.2 source compatibility; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-advanced-streamer-x700-grabber-hdmi-4k-60hz-hdr-na-pc/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/velocap-advanced-streamer-x700-grabber-hdmi-4k-60hz-hdr-na-pc/"
+    "title": "C4i Velocap Advanced Streamer X700"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller brand field lists HDR and Velocap."
+"notes":
+  - "1080p240 and 1440p120 are stated as input/passthrough rates only; capture tops out at 1080p120."
+  - "Seller format table maps further rates (e.g. 1080p60/50/30/25 MJPEG, 4K30 MJPEG, 1080p120 P010) not recorded as modes here."
+  - "Polish manual (X700-QSG-PL) sits behind an access code and could not be opened; resolution table unverified."
+"research_status": "documented"
+"research_group": "encoded_oem"

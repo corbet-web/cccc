@@ -29,6 +29,8 @@
       "hdr": null
       "source_url": "https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-SX3-HDMI-4K-Capture-Card-Solution-Demo-Kit/ta-p/282512"
       "evidence_type": "manufacturer"
+  "input_interfaces":
+    - "hdmi"
 "notes":
   - "The seller page fetch failed; Infineon links it as the RDK purchase path."
 "research_status": "partial"

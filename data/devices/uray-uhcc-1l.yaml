@@ -1,0 +1,28 @@
+"id": "uray-uhcc-1l"
+"brand": "URayTech/URayCoder"
+"model": "UHCC-1L"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-229.html"
+"summary": "Single-HDMI PCIe host capture card with loop-out, stated up to 1080p without fps detail."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI input per title"
+  "passthrough": "HDMI loop-out per title; loop timing not stated in text"
+  "capture_summary": "HDMI host capture for PCIe; resolution, fps and pixel format not stated in text"
+  "capture_modes": []
+  "os_support": "Host application details not established"
+"notes":
+  - "Live page body carries no Input, Resolution or Transmission rows, so only title-established facts are recorded and no capture mode is recorded."
+  - "An archived snapshot reportedly holds more detail under an uncaptured URL; not cited."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-229.html"
+    "title": "URayTech UHCC-1L product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

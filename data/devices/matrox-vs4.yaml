@@ -1,0 +1,47 @@
+"id": "matrox-vs4"
+"brand": "Matrox Video"
+"model": "VS4 (quad SDI capture card)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Quad-input SDI capture card for multi-camera ISO recording and streaming production."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Three-quarter-length PCIe x8 card"
+  "sdi_input": "4 SD/HD SDI inputs with 8 channels of embedded audio each; BNC with cable equalization"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD/HD capture up to 1080p30 across four independent inputs via host recording software"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "1080p SDI input at up to 29.97/30 per archived tech specs; capture codec and container set by Wirecast or DirectShow host application"
+      "source_url": "https://web.archive.org/web/20130111051244/http://www.matrox.com:80/video/en/products/vs4/specs/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Host-codec capture through VS4Recorder Pro or Wirecast; no onboard encoding hardware stated"
+  "os_support": "Windows production software including Telestream Wirecast; DirectShow source filters for custom applications"
+  "audio": "Up to 8 channels of embedded audio per SDI input at 24-bit and 48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/20130111051244/http://www.matrox.com:80/video/en/products/vs4/specs/"
+    "title": "VS4 technical specifications (archived Matrox page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_vs4_datasheet.pdf"
+    "title": "VS4 datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy product; each of the four inputs is independent, so HD and SD sources can mix in one session."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

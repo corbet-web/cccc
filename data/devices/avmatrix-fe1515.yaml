@@ -1,0 +1,32 @@
+"id": "avmatrix-fe1515"
+"brand": "AVMATRIX"
+"model": "FE1515"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/12g-sdi-fiber-optic-extender/"
+"summary": "Discontinued DVI-I over fiber extender pair stated up to 1080p without audio over single-mode LC simplex fiber to 20 km."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone extender pair"
+  "dvi_input": "DVI-I input on transmitter; DVI output on receiver; resolutions up to 1080p stated without audio"
+  "passthrough": "No loop-out established from archived page text"
+  "capture_summary": "No capture; discontinued DVI-I fiber extension appliance, 20 km over single-mode LC simplex with shorter multimode reach stated"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband fiber transport"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20191207000210/https://www.avmatrix.net/products/dvi-over-fiber-extender/"
+    "title": "Archived AVMATRIX FE1515 DVI-I over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued model absent from the current avmatrix.com catalogue; the 2019-12-07 archived vendor page is the source."
+  - "manufacturer_url points at the closest live AVMATRIX fiber-extender page since the FE1515 URL is dead; the archived URL above is authoritative."
+  - "Function/parameter tabs are spec images and were not transcribed; connector counts and exact timing tables not established."
+  - "No HDCP statement found on the archived vendor page."
+"research_status": "partial"
+"research_group": "professional_capture"

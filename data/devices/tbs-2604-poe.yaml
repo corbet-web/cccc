@@ -1,0 +1,60 @@
+"id": "tbs-2604-poe"
+"brand": "TBS"
+"model": "2604 PoE"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2604-poe-video-encoder-or-decoder.html"
+"summary": "PoE-powered 4K HDMI encoder, decoder and USB recorder with NDI HX2; encodes 4K30 H.265/H.264 over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone appliance; PoE Ethernet with web GUI control"
+  "hdmi_input": "1x HDMI 1.4a input to 4K30; 1x HDMI output to 4K30 for decoder monitoring"
+  "capture_summary": "4K30 or 1080p60 H.265/H.264 IP encode from HDMI; also decodes IP/NDI streams and records to USB"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tbsdtv.com/products/tbs2604-poe-video-encoder-or-decoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.tbsdtv.com/products/tbs2604-poe-video-encoder-or-decoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 encode; 0.3 to 20 Mbps, CBR/VBR/AVBR/FIXQP"
+  "encoded_host_output": "H.264/H.265 over NDI HX2, HTTP, HLS, SRT, UDP/RTP, RTSP, RTMP/RTMPS and ONVIF"
+  "decode_capability": "Decodes HDMI, IP and NDI HX streams to 4K30 H.265 Main Level 4.1"
+  "standalone_recording": "USB recording in MP4, TS, FLV, MKV and MOV"
+  "os_support": "Standalone operation with web GUI"
+  "audio": "HDMI embedded and line-in audio; MP3, MPEG2 and PCMA encoding"
+  "dimensions": "136 x 82 x 27 mm; 360 g; 6 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec row lists HDCP 1.4."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs2604-poe-video-encoder-or-decoder.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2604-poe-video-encoder-or-decoder.html"
+    "title": "TBS2604 PoE 4K30 H.265/H.264 video encoder and decoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Both modes come from the page's explicit video-output list, not from combined maxima."
+  - "Color depth is not confirmed in the fetched spec section, so bit depth stays null."
+"research_status": "documented"
+"research_group": "encoded_oem"

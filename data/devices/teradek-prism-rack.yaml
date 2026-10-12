@@ -1,0 +1,53 @@
+"id": "teradek-prism-rack"
+"brand": "Teradek"
+"model": "Prism Rack with 4K encoder and decoder cards"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/pages/prism-ru"
+"summary": "Current 2RU rack system holding up to 9 Prism codec cards: SDI-only 4K HEVC encoder cards (4K30 DCI HDR per the model compare) alongside decoder and switchable duplex cards; H.264 4K rate unconfirmed."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "2RU rack chassis with dual Gigabit Ethernet; cards configured over web UI; 1RU holds 3 cards"
+  "sdi_input": "SD/HD/3G/6G/12G-SDI BNC input per 4K encoder card with SDI loop output"
+  "passthrough": "SDI loop output per encoder card; loop semantics not established as capture"
+  "capture_summary": "Per-card HEVC encoding to 4K30 DCI HDR 4:2:2 10-bit at 250 Kbps to 85 Mbps; an H.264 4K encode rate is not stated in opened sources"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "sdi"
+      "conditions": "Per 4K encoder card; Encode/Decode cards capped at 4K30 DCI per the model compare while the guide resolutions table states ambiguous 4Kp to 59.94; HDR stated as HDR 4:2:2 10-bit; codec row states HEVC Main while HDR row states 10-bit, conflict preserved"
+      "source_url": "https://guide.teradek.com/a/1530211-prism-4k-1ru-2ru"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High and H.265 Main, 250 Kbps to 85 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "RTMP, MPEG-TS, SRT and bonded Sputnik/Core outputs to CDNs and Core"
+  "streaming_protocols": "RTMP, MPEG-TS, SRT and Sputnik/Core bonding"
+  "audio": "AAC-LC; analog stereo line input; embedded SDI loop output"
+  "os_support": "Standalone rack operation with web UI; Core remote management"
+  "dimensions": "4K codec card 1 x 10.9 x 3.56 in (26.1 x 276.5 x 90.5 mm); 12.4 oz (352 g); chassis-powered, 15 W per card"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1530211-prism-4k-1ru-2ru"
+    "title": "Prism 4K 1RU/2RU encoder and decoder card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/pages/prism-ru"
+    "title": "Prism Rack sales page (Encode/Decode cards max 4K30 DCI, Duplex to 4K60 DCI, SDI-only Encode/Decode)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Codec conflict preserved: the codec row states HEVC Main (an 8-bit profile) while the HDR row states HDR 4:2:2 10-bit; H.264 4K encode rates are not stated, so no H.264 4K mode is recorded."
+  - "Resolution conflict preserved: the guide states 4Kp to 59.94 without a DCI/UHD qualifier while the model compare caps Encode/Decode cards at 4K30 DCI (Duplex to 4K60 DCI), so the recorded mode uses the 4K30 DCI limit."
+  - "Decoder cards (2x SDI outputs, same resolutions, codecs, bitrate and HDR) are described in specs; no capture path, so encoder function determines the category."
+  - "A software-switchable Prism 877 Duplex encoder/decoder card with HDMI-or-SDI backplate also exists; its detailed specs were not verified from opened sources and stay out of this record."
+  - "HDMI is omitted from input_interfaces: 4K encoder cards are SDI-only per the guide and the compare shows SDI-only for Encode/Decode cards (HDMI only on the Duplex backplate option)."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

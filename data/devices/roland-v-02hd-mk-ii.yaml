@@ -1,0 +1,80 @@
+"id": "roland-v-02hd-mk-ii"
+"brand": "Roland"
+"model": "V-02HD MK II"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/v-02hd_mk_ii/"
+"origin": "Japan"
+"summary": "Two-HDMI streaming mixer with USB-C program output up to 1080p60 in YUY2 or Motion JPEG."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB Type-C for streaming output, remote control and backup"
+  "hdmi_input": "2 x HDMI type A, multi-format; HDCP supported"
+  "capture_summary": "1080p60, 720p60 and 480p60 USB program output in YUY2 or Motion JPEG at the unit frame rate"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p uncompressed; rate follows the unit frame-rate setting."
+      "source_url": "https://proav.roland.com/global/products/v-02hd_mk_ii/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 1080/60p compressed; rate follows the unit frame-rate setting."
+      "source_url": "https://proav.roland.com/global/products/v-02hd_mk_ii/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "USB stream lists 720/60p uncompressed; rate follows the unit frame-rate setting."
+      "source_url": "https://proav.roland.com/global/products/v-02hd_mk_ii/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB stream lists 720/60p compressed; rate follows the unit frame-rate setting."
+      "source_url": "https://proav.roland.com/global/products/v-02hd_mk_ii/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed or Motion JPEG USB output; no hardware streaming engine or disk recording on this model"
+  "os_support": "Remote control apps for iPad, macOS and Windows; USB output works with webcam-compatible streaming software"
+  "audio": "10-channel mixer; 2 analog stereo inputs plus embedded HDMI stereo; USB stereo audio"
+  "dimensions": "160 x 108 x 51 mm; 0.6 kg"
+"notes":
+  - "The vendor USB list also names 640x480 up to 60p and lower frame-rate variants; only the 1080p60 and 720p60 rows are recorded as modes."
+  - "The original V-02HD has USB for backup and remote control only and is out of scope; only the MK II streams over USB."
+"sources":
+  - "url": "https://proav.roland.com/global/products/v-02hd_mk_ii/specifications/"
+    "title": "Roland V-02HD MK II specifications (HDMI inputs, USB stream formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/v-series_video_switcher_comparison/"
+    "title": "Roland V-series switcher comparison (USB streaming column)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and program/preview outputs list HDCP support; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/v-02hd_mk_ii/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

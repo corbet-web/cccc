@@ -1,0 +1,42 @@
+"id": "ddmall-hev-2kw"
+"brand": "DDMALL"
+"model": "HEV-2KW"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/wireless-hdmi-srt-encoder-2k-ntp"
+"summary": "Mini USB-powered wireless HDMI to IP encoder; 1080p60 input, 1080p30 H.265/H.264 output over Wi-Fi."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 5 and 2.4 GHz Wi-Fi; USB-powered; web UI and Cloud control"
+  "hdmi_input": "HDMI 1.4A; input 1080p60 and 720p60"
+  "capture_summary": "Encoding output to 1080p30 at up to 24 Mbps; H.265/HEVC and H.264/AVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/wireless-hdmi-srt-encoder-2k-ntp"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; 128 Kbps to 24 Mbps; Baseline, Main and High profiles"
+  "encoded_host_output": "SRT, HLS, RTP, RTSP, ONVIF, RTMP, RTMPS, UDP, TCP; multicast and unicast; up to 4 streams"
+  "os_support": "Standalone operation; web UI and Cloud control"
+  "audio": "HDMI, 3.5 mm analog, microphone and line input; G.711u and AAC encoding at 32 to 256 Kbps"
+  "dimensions": "75 x 32 x 15 mm; 25 g"
+  "power": "USB-powered 5V/1A; 2.6 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/wireless-hdmi-srt-encoder-2k-ntp"
+    "title": "DDMALL HEV-2KW wireless encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An archived vendor page sold the same hardware as the HEV-2KWPlus with identical 1080p60 input and 1080p30 output specifications."
+"research_status": "documented"
+"research_group": "encoded_oem"

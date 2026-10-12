@@ -1,0 +1,43 @@
+"id": "seetec-htusb"
+"brand": "SEETEC"
+"model": "HTUSB"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "http://www.seetec.cn/seetec-htusb-hdmi-to-usb-3.0-capture"
+"summary": "USB 3.0 HDMI capture dongle for up to 1080p60 with UVC/UAC and YUV 422 output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 with 300-350 MB/s throughput, compatible with USB 2.0 at 40 MB/s; bus powered"
+  "hdmi_input": "1 x HDMI interface meeting the HDMI 1.4a standard; 8-bit RGB and YUV input to 1080p60"
+  "capture_summary": "Single-channel HDMI capture with input and output video to 1080p60 and YUV 422 output"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 422"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor states input and output video to 1080p60 with YUV 422 output and automatic input format detection."
+      "source_url": "http://www.seetec.cn/seetec-htusb-hdmi-to-usb-3.0-capture"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Compressed and uncompressed video handling stated without named codecs; no H.264/H.265 output documented"
+  "uvc_uac": "UVC video capture and UAC HDMI audio capture with 48 kHz PCM audio output stated"
+  "os_support": "Windows 7, 8 and 10; Linux kernel 2.6.38 and above; OS X 10.8 and above; software list includes QuickTime Broadcaster and Player, Potplayer, XSplit, VLC, Wirecast and OBS"
+  "audio": "HDMI audio capture with automatic detection, converted to 48 kHz PCM"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.seetec.cn/seetec-htusb-hdmi-to-usb-3.0-capture"
+    "title": "SEETEC HTUSB HDMI to USB 3.0 capture official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor names the output YUV 422 without specifying a packing, so the mode uses that wording rather than a guessed YUY2."
+  - "The page lists many lower input timings that are not recorded here."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,29 @@
+"id": "osprey-og-12g-4da"
+"brand": "Osprey Video"
+"model": "OG-12G-4DA"
+"category": "distribution"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/opengear-workflow"
+"summary": "1x4 12G-SDI openGear distribution amplifier card with reclocking outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "openGear card needing a Ross Video OGx, OG3 or DFR8321 frame; Dashboard control"
+  "sdi_input": "1 HD-BNC 12G-SDI input with auto format detect; 4 reclocking non-inverting 12G-SDI outputs; metadata passed through"
+  "passthrough": "Four reclocking outputs of the single input"
+  "capture_summary": "No capture; distribution amplifier card"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution with integrated reclocker and cable equalization"
+  "os_support": "Standalone card; openGear Dashboard on Windows, Linux and macOS"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/opengear-workflow"
+    "title": "openGear workflow products page (OG-12G-4DA, SKU 95-00533)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Distribution amplifiers record no capture modes; I/O is described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,122 @@
+"id": "velocap-plus-v2"
+"brand": "Velocap"
+"model": "PLUS V2 2w1"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone 1080p30 H.264 recorder with bundled-software PC capture up to 16 Mbps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Micro USB PC capture via bundled Velocap USB Recorder software with OBS support"
+  "hdmi_input": "HDMI input up to 1080p60; 4K TVs/monitors may lose audio per seller"
+  "passthrough": "HDMI loop output listed; rate not stated"
+  "capture_summary": "1080p30/25/24, 720p60/50 and SD H.264 local files; PC capture via software"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 24
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Interlaced SD input; file rate per the seller SD format row"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+      "evidence_type": "seller"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Interlaced SD input; file rate per the seller SD format row"
+      "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/AVC hardware encoding up to 16 Mbps; AAC LC 192 kbps 48 kHz stereo"
+  "encoded_host_output": "PC capture via bundled software; transfer codec and rate table not stated"
+  "standalone_recording": "USB flash to 64 GB / HDD to 2 TB; NTFS avoids file splitting"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; microphone input for commentary"
+  "os_support": "PC capture via bundled software; OBS support after driver install"
+  "dimensions": "87 x 87 x 22 mm; 150 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states full HDCP support and compatibility; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/archiwum/velocap-plus-v2-2w1-grabber-hdmi-1080p/"
+    "title": "C4i Velocap PLUS V2 2w1"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Archived listing."
+"notes":
+  - "60p/60i inputs record as 30p and 50p/50i as 25p per the seller mapping table."
+  - "Seller points 4K-TV owners to the newer Plus 4K C260 instead."
+"research_status": "documented"
+"research_group": "encoded_oem"

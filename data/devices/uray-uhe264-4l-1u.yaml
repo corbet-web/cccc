@@ -1,0 +1,45 @@
+"id": "uray-uhe264-4l-1u"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-4L-1U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-238.html"
+"summary": "Discontinued 1U rack 4-channel HDMI H.264 to IP encoder with loop-outs, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 x HDMI, HDCP supported without version stated"
+  "passthrough": "Single-channel HDMI local output per channel for reuse; looped signal matches input without loss"
+  "capture_summary": "1080p60 H.264 over IP per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20230922115202/https://www.szuray.com/h-pd-238.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 per header and spec table"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Codec contradiction is preserved: header and table state H.264-only while description bullets add H.265 and MJPEG; modes follow the table."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support without a version; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20230922115202/https://www.szuray.com/h-pd-238.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20230922115202/https://www.szuray.com/h-pd-238.html"
+    "title": "URayTech UHE264-4L-1U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,37 @@
+"id": "acasis-sw-2302"
+"brand": "ACASIS"
+"model": "SW-2302"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-4k-dual-monitor-kvm-switch-quick-switch-between-2-pcs-with-hotkeys-ir-remote-sw-2302"
+"summary": "Dual-monitor HDMI KVM switch for two computers at 4K60 with EDID emulation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Four HDMI 2.0 inputs in two groups, one group per computer; up to 3840x2160 at 60 Hz stated"
+  "passthrough": "Two HDMI 2.0 outputs; 4K60 stated; mirror, extended and individual display modes stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "os_support": "Windows, macOS and Linux variants listed"
+  "audio": "Analog L and R audio output stated"
+  "power": "DC 12 V power adapter stated"
+  "dimensions": "74 x 107 x 29 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-4k-dual-monitor-kvm-switch-quick-switch-between-2-pcs-with-hotkeys-ir-remote-sw-2302"
+    "title": "Acasis 4K 60Hz HDMI 2 Monitors 2 Computers Type-C KVM Switch"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/SW-2302_Manual.pdf?v=1708998644"
+    "title": "ACASIS SW-2302 KVM Switch user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Shop variants SW-2302-US, SW-2302-EU and SW-2302-UK differ by mains plug; video specs shared, one record kept."
+  - "KVM switching covers HDMI video plus USB keyboard, mouse and USB 2.0 devices; USB is outside the input_interfaces vocabulary."
+  - "EDID emulation on each input port stated; panel button, hotkey and IR remote switching stated."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

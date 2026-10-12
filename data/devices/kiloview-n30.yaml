@@ -1,0 +1,48 @@
+"id": "kiloview-n30"
+"brand": "Kiloview"
+"model": "N30"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://web.archive.org/web/20210708023921/https://www.kiloview.com/en/ndi/12g-sdi/"
+"summary": "Legacy 12G-SDI NDI bi-directional converter: up to 4Kp60 SDI input to FULL NDI with loop through, decode back to SDI."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone appliance with web page management"
+  "sdi_input": "1x 12G-SDI input; up to 4Kp60, backward compatible with SD/HD/VESA"
+  "passthrough": "12G-SDI loop through for monitoring (shared loop/decoding output)"
+  "capture_summary": "4Kp60 SDI to FULL NDI (High Bandwidth)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "FULL NDI encode path; archived page states up to 12G-SDI 4Kp60 input to full NDI with no codec named"
+      "source_url": "https://web.archive.org/web/20210708023921/https://www.kiloview.com/en/ndi/12g-sdi/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "FULL NDI HD encoding; typical 250 Mbps at 4Kp60 per vendor bandwidth table"
+  "encoded_host_output": "FULL NDI; 1x NDI encoding or 1x NDI decoding"
+  "decode_output": "Decodes FULL NDI to 12G-SDI output; encode and decode are mutually exclusive"
+  "audio": "3.5 mm analog audio line in/out or embedded audio, up to 16 channels"
+  "os_support": "Standalone operation with web page management"
+  "dimensions": "110 x 95 x 23 mm"
+  "power": "PoE, DC or D-Tap, 5 to 18V wide range; 6 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20210708023921/https://www.kiloview.com/en/ndi/12g-sdi/"
+    "title": "Kiloview N30 12G-SDI/NDI Bi-Directional Converter (archived 2021-07-08)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page: up to 4Kp60 12G-SDI in to full NDI with loop, decode back, parameter table, 110x95x23 mm."
+"notes":
+  - "Legacy product superseded by the N50 12G-SDI converter."
+  - "No HDCP statement was found in the opened archived source; protected-input behavior is unknown."
+  - "Archived page says FULL NDI HD encoding with no codec named, so codec is null rather than SpeedHQ."
+"research_status": "documented"
+"research_group": "encoded_oem"

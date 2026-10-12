@@ -1,0 +1,65 @@
+"id": "cloneralliance-box-turbo"
+"brand": "ClonerAlliance"
+"model": "Box Turbo HCB-988BT"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-box-turbo/"
+"summary": "Discontinued HDMI-only standalone recorder capturing up to 1080p30 H.264 with PC recording via helper software."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PC recording and streaming via ClonerAlliance Helper on Windows; not a plug-and-play UVC device"
+  "hdmi_input": "HDMI input up to 1920 x 1080 at 60p, including 50i and 60i; NTSC, PAL"
+  "passthrough": "HDMI pass-through output; passthrough resolution and latency not stated"
+  "capture_summary": "1080p30 or 720p60 MP4 H.264 standalone recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-box-turbo/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-box-turbo/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4/H.264, up to 10 Mbps"
+  "encoded_host_output": "PC recording via ClonerAlliance Helper; host codec not established"
+  "standalone_recording": "USB flash drive or external hard drive up to 2 TB; FAT32, NTFS"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "3.5 mm mic jack for live commentary"
+  "os_support": "Windows PC or laptop for PC mode"
+  "uvc_uac": "Not UVC; Skype and Zoom not supported, OBS and XSplit via helper driver"
+  "schedule_recording": "Supported via bundled Windows software"
+  "dimensions": "4.4 x 4.4 x 1.0 inches; 5.3 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-box-turbo/"
+    "title": "ClonerAlliance Box Turbo - Standalone HDMI video recorder with To PC port."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Comparison table labels Box Turbo HCB-988BT as discontinued; the product page shows no price or buy button."
+  - "Must not be recorded as 1080p60: the spec table caps recording at 1920x1080 (30p); 60p recording exists only at 720p and below."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,63 @@
+"id": "macrosilicon-ms2131s"
+"brand": "MacroSilicon"
+"model": "MS2131S USB 3.0 HDMI capture chip with loop out"
+"category": "reference_platform"
+"manufacturer_url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=116"
+"origin": "China, Hefei"
+"summary": "Enhanced USB 3.0 HDMI capture chip with loop out, 4K60 MJPEG and 4K25 YUV422 output plus HDCP 1.4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Device with USB 2.0 compatibility; UVC video and UAC audio"
+  "hdmi_input": "HDMI receiver with RGB444, YCbCr 422/444/420 color spaces and 24/30/36-bit deep color; maximum input 4096x2160@60 (YUV420) or 4096x2160@30 (YUV444)"
+  "passthrough": "HDMI receiver to transmitter pass-through with maximum output 4096x2160@60 (YUV420) or 4096x2160@30 (YUV444)"
+  "capture_summary": "3840x2160@60 MJPEG and 3840x2160@25 YUV422 maximum USB output; RGB24 and NV12 output modes listed without rates"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows XP/7/8/10/11, Android 5.0 or higher, Linux, macOS"
+  "audio": "Three I2S inputs with mixing of any two against HDMI audio; three I2S and one S/PDIF output; USB audio 96 kHz/24-bit and 48 kHz/16-bit stereo with 5.1-channel mode; HDMI 5.1/7.1-channel audio capture"
+  "dimensions": "LQFP-100, 14 mm x 14 mm"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor maximum USB output in MJPEG mode"
+      "source_url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=116"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 25
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Chip vendor maximum USB output in YUV422 mode"
+      "source_url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=116"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Vendor page is in Chinese; field labels above are translations of the listed features."
+  - "RGB24 and NV12 are listed as output modes but without rates, so no modes are recorded for them."
+"research_status": "documented"
+"sources":
+  - "url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=116"
+    "title": "MacroSilicon MS2131S chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 1.4 support on the MS2131S page."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=116"
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2131S"
+    "statement": "MS2131S USB 3.0 HDMI capture chip with loop out and built-in MCU"
+    "source_url": "http://www.macrosilicon.com/info.asp?base_id=2&third_id=116"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

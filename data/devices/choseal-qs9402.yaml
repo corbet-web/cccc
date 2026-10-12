@@ -1,0 +1,28 @@
+"id": "choseal-qs9402"
+"brand": "CHOSEAL"
+"model": "QS9402"
+"category": "distribution"
+"origin": "China, Guangdong"
+"manufacturer_url": "https://chosealshop.com/"
+"summary": "One-in eight-out HDMI splitter listed in the vendor shop without stated rates."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "One HDMI input to eight HDMI outputs"
+  "passthrough": "Distribution throughput not stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://chosealshop.com/pr.jsp?_reqArgs=%7B%22args%22%3A%7B%22_jcp%22%3A%223_9%22%7D%2C%22type%22%3A14%7D"
+    "title": "CHOSEAL shop 3C accessories category listing QS9402 splitter"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 秋叶原, made by广东秋叶原智能科技有限公司."
+  - "Only the splitter topology and model number are established; no resolution is stated, so none is recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

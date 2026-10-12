@@ -1,0 +1,62 @@
+"id": "rgblink-mini-iso"
+"brand": "RGBlink"
+"model": "mini-ISO 230-0007-01-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/mini-series/mini-iso.html"
+"summary": "10-channel streaming switcher with 4 HDMI, 4 SDI, UVC and NDI; YUY2/MJPEG webcam output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "ip"
+  "host_interface": "USB-A 3.0 webcam/stream port; USB-C PD power; LAN for RTMP/SRT and control; 3.5-inch touchscreen"
+  "hdmi_input": "Four 4K HDMI inputs to 3840x2160p60 and 4096x2160p60; one USB-A UVC camera input at 1080p60"
+  "sdi_input": "Four BNC SDI inputs (S/HD/3G) to 1080p60"
+  "passthrough": "Two HDMI 2K outputs to 1080p60 plus portrait 1080x1920p60"
+  "capture_summary": "USB webcam program output to 1920x1080p60 and 1280x720p60; YUY2 and MJPEG named generally without per-resolution pairing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB row lists 1920x1080p at 24/25/30/50/60; the intro names YUY2 and MJPEG for USB generally without a per-resolution pairing, so no format is claimed; the program feed mixes all inputs and the page never pairs USB output with one input alone, so no single input is claimed."
+      "source_url": "https://www.rgblink.com/mini-series/mini-iso.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB row lists 1280x720p at 60; the intro names YUY2 and MJPEG for USB generally without a per-resolution pairing, so no format is claimed; the program feed mixes all inputs and the page never pairs USB output with one input alone, so no single input is claimed."
+      "source_url": "https://www.rgblink.com/mini-series/mini-iso.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "YUY2 and MJPEG webcam output; simultaneous RTMP(S) streaming to 4 platforms; NDI HX2"
+  "encoded_host_output": "USB webcam in YUY2 or MJPEG; RTMP/SRT streaming over LAN"
+  "standalone_recording": "USB-A record port exists; record format, resolution and rate not stated"
+  "audio": "Four HDMI embedded audio inputs, two 3.5 mm external audio inputs, one 3.5 mm external analog input and one 3.5 mm external analog output"
+  "dimensions": "0.6 kg device weight"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec lists HDMI 2.0 with HDCP 1.4 under supported standards; capture behavior for protected inputs is not stated."
+    "scope": "unspecified"
+    "source_url": "https://www.rgblink.com/mini-series/mini-iso.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/mini-series/mini-iso.html"
+    "title": "mini-ISO 10-channel streaming switcher product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Despite the ISO name, per-input ISO recording is not stated on the page; only a record port and streaming outputs are listed."
+  - "The UVC camera input is a USB source input, not a host capture output; USB is outside the input_interfaces vocabulary and is described here."
+  - "The USB program feed mixes all inputs and the spec rows are not split per input, so capture modes carry no single input and no per-input pairing is claimed."
+"research_status": "documented"
+"research_group": "professional_capture"

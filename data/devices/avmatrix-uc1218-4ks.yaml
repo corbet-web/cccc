@@ -2,16 +2,18 @@
 "brand": "AVMATRIX"
 "model": "UC1218-4KS"
 "category": "usb_capture"
-"origin": "China,Zhangzhou"
-"manufacturer_url": "https://www.avmatrix.com/"
-"summary": "Title4K30;tableMJPEG/P0104K60,NV12/I4204K30;RGB24max1440p30"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/uc1218-4ks-pro-hdmi-to-usb3-0-4k30-capture-box/"
+"summary": "Title 4K30; table MJPEG/P010 4K60, NV12/I420 4K30; RGB24 max 1440p30"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 host output documented"
   "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "USB3.0 Type-C5Gbit/s"
-  "hdmi_input": "HDMI2.0"
-  "passthrough": "4K60;1440p144;1080p240"
-  "capture_summary": "Title4K30;tableMJPEG/P0104K60,NV12/I4204K30;RGB24max1440p30"
+  "host_interface": "USB 3.0 Type-C 5 Gbit/s"
+  "hdmi_input": "HDMI 2.0"
+  "passthrough": "4K60; 1440p144; 1080p240"
+  "capture_summary": "Title 4K30; table MJPEG/P010 4K60, NV12/I420 4K30; RGB24 max 1440p30"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -26,6 +28,16 @@
       "format": "MJPEG"
       "codec": "MJPEG"
       "source_url": "https://www.lilliputuk.com/product/UC1218-4KS/"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
       "evidence_type": "seller"
   "uvc_uac": "UVC/UAC"
   "os_support": "Windows/Linux/macOS"
@@ -56,7 +68,18 @@
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
+  - "url": "https://www.avmatrix.com/products/uc1218-4ks-pro-hdmi-to-usb3-0-4k30-capture-box/"
+    "title": "UC1218-4KS/PRO HDMI2.0 to USB 4K capture box series vendor page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor confirms up to 4K60 capture, RGB24/P010/YUY2/NV12/I420/MJPG formats, UVC driver-free, Windows/Linux/macOS."
+  - "url": "https://www.lilliputuk.com/product/UC1218-4K-PRO/"
+    "title": "Distributor capture comparison table covering UC1218-4KS"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Per-format rate ceilings for the UC1218-4KS column."
 "notes":
-  - "Title4K30 vs table4K60MJPEG;P0104K60 over5Gbit/s suspect bandwidth claim."
-"research_status": "partial"
+  - "Title 4K30 vs table 4K60 MJPEG; P010 4K60 over 5 Gbit/s suspect bandwidth claim."
+  - "Re-verified 2026-10-11: vendor series page confirms the format list and 4K60 ceiling; per-format ceilings from the distributor comparison table."
+"research_status": "documented"
 "research_group": "professional_capture"

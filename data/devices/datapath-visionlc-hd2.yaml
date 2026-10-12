@@ -1,0 +1,50 @@
+"id": "datapath-visionlc-hd2"
+"brand": "Datapath"
+"model": "VisionLC-HD2"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd2/"
+"summary": "Dual-channel HDMI PCIe capture; channel 1 at 3840x2160p 30 Hz and channel 2 at 1920x1080p 60 Hz."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen 2 x4 plug-in card, 103mm x 64mm (1.6 GB/s DMA)"
+  "hdmi_input": "Dual HDMI channels; channel 1 at 297 Mpixel/s, channel 2 at 165 Mpixel/s"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Channel 1: 3840x2160p at 30 Hz; channel 2: 1920x1080p at 60 Hz"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Channel 1 at 297 Mpixel/s; RGB and YUV transfer formats listed without per-timing binding."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd2/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Channel 2 at 165 Mpixel/s; RGB and YUV transfer formats listed without per-timing binding."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd2/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output with onboard colour space conversion and scaling; no H.264/H.265 output documented"
+  "os_support": "Linux, Windows 10, Windows 11, Windows Server 2019/2022"
+  "audio": "Stereo PCM audio via each HDMI channel at 16-bit, 44.1/48/96 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionlc-range/visionlc-hd2/"
+    "title": "VisionLC-HD2 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

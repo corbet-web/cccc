@@ -1,0 +1,42 @@
+"id": "ddmall-hev-2k"
+"brand": "DDMALL"
+"model": "HEV-2K"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/h-265-hdmi-video-encoder-low-latency-2k"
+"summary": "Mini USB-powered HDMI to IP encoder; 1080p60 input, 1080p30 H.265/H.264 output with SRT and 80 ms LAN protocol."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; wired Ethernet; USB-powered; web UI and Cloud control"
+  "hdmi_input": "HDMI 1.3; input 1080p60/50/30, 1080i and 720p"
+  "capture_summary": "Primary stream to 1080p30 at up to 16 Mbps plus 720p30 secondary; H.265/HEVC and H.264/AVC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ddmalltech.com/products/h-265-hdmi-video-encoder-low-latency-2k"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; 128 Kbps to 16 Mbps; CBR, VBR, AVBR and FixQP; Baseline, Main and High profiles"
+  "encoded_host_output": "SRT, HLS, RTMP/RTMPS, RTSP, ONVIF, RTP, UDP, TCP; dedicated 80 ms low-latency protocol with DDMALL decoders; dual-stream output"
+  "os_support": "Standalone operation; web UI and Cloud control"
+  "audio": "HDMI, microphone and line input; G.711u and AAC encoding at 32 to 256 Kbps"
+  "dimensions": "75 x 32 x 22 mm; 32 g"
+  "power": "USB-powered 5V/1A; 2.4 to 2.6 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/h-265-hdmi-video-encoder-low-latency-2k"
+    "title": "DDMALL HEV-2K HDMI encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "80 ms latency applies to the dedicated protocol paired with DDMALL decoders in LAN, not to every streaming protocol."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,46 @@
+"id": "unisheen-bm4500h"
+"brand": "Unisheen"
+"model": "BM4500H"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm4500h--professional-4-channel-hdmi-video-encoder-with-dual-4k30-inputs-srt--ultra-low-latency"
+"summary": "Four-channel HDMI hardware encoder with dual 4K30 inputs; H.265/H.264 IP streaming to 2160p30 with SRT."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1000M Base-T Ethernet; standalone web and CGI management"
+  "hdmi_input": "4x HDMI 1.4; 4K30 on HDMI1/HDMI2 only, plus 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming to 2160p30; H.265/H.264 at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4K30 input only on HDMI1 and HDMI2"
+      "source_url": "https://www.unisheen.cn/bm4500h--professional-4-channel-hdmi-video-encoder-with-dual-4k30-inputs-srt--ultra-low-latency"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC; CBR/VBR; GOP 5-300; under 100 ms latency; switchable EDID"
+  "encoded_host_output": "SRT, HTTP, UTP low-latency protocol, RTSP, RTMPS, HLS, FLV, UDP and ONVIF"
+  "audio": "4x HDMI plus 2x 3.5 mm audio; AAC, MP3, MP2, AC3 and G.711 encoding"
+  "dimensions": "230x150x44 mm"
+"notes":
+  - "Only two of the four channels accept 4K30 input; the 2160p30 encode ceiling is conditioned on that."
+"sources":
+  - "url": "https://www.unisheen.cn/bm4500h--professional-4-channel-hdmi-video-encoder-with-dual-4k30-inputs-srt--ultra-low-latency"
+    "title": "BM4500H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Product page lists HDCP on the 4x HDMI 1.4 inputs."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.unisheen.cn/bm4500h--professional-4-channel-hdmi-video-encoder-with-dual-4k30-inputs-srt--ultra-low-latency"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,46 @@
+"id": "atomos-shogun-studio"
+"brand": "Atomos"
+"model": "Shogun Studio"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "Dual-channel rackmount recorder with independent touchscreens; records 4K30 and 1080p120 per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone 3RU rack recorder; one SSD/HDD slot per record channel; continuous channel-switch recording"
+  "hdmi_input": "1 x HDMI 1.4b input and loop output per channel"
+  "sdi_input": "12G/6G/3G/1.5G SDI per channel"
+  "capture_summary": "4K DCI/UHD 24/25/30 and 1080p up to 120 per channel; dual-codec master/proxy recording"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Per record channel; 4K DCI/UHD at 24/25/30. Vendor table does not split this rate per input."
+      "source_url": "https://web.archive.org/web/20180921065554/https://www.atomos.com/shogun-studio"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Per record channel; 1080p up to 120. Vendor table does not split this rate per input."
+      "source_url": "https://web.archive.org/web/20180921065554/https://www.atomos.com/shogun-studio"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT or Avid DNxHR; dual-codec master plus proxy/dailies"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20180921065554/https://www.atomos.com/shogun-studio"
+    "title": "Atomos Shogun Studio product page (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "RAW rows name listed Sony and Canon cameras needing RAW output, so they are not plain HDMI video modes."
+  - "A 2K row carries a vendor marker without captured explanation, so no 2K mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

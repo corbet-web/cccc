@@ -1,0 +1,32 @@
+"id": "orivision-dvi-60-tr"
+"brand": "Orivision"
+"model": "ZY-DVI-60-TR"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/dvi-60-tr-60m-1080p60-dvi-network-extender"
+"origin": "China, Nantong"
+"summary": "1080p60 DVI extender to 60 m over CAT5/6 with local DVI output, 8/10/12-bit color and optional PoE."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone TX/RX kit over RJ45; AC 100-240 V to 5 V / 1 A; PoE optional"
+  "dvi_input": "DVI input to 1080p60 with 3D; 8/10/12-bit deep color; 340 MHz TMDS clock at 3.4 Gbps"
+  "passthrough": "DVI loop output on the transmitter"
+  "conversion": "Point-to-point extension to 60 m over CAT5/6"
+  "audio": "DTS-HD, Dolby TrueHD, DTS, Dolby AC3 and DSD formats listed"
+  "power": "5 V / 1 A supply; PoE optional"
+  "dimensions": "81 x 61 x 24 mm; TX 0.1 kg, RX 0.1 kg"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/dvi-60-tr-60m-1080p60-dvi-network-extender"
+    "title": "60m 1080P@60 DVI Network Extender (ZY-DVI-60-TR)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p60 DVI extension to 60 m, loop output, deep color, PoE option."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

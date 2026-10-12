@@ -1,0 +1,43 @@
+"id": "yuan-sc410n4-hdmi"
+"brand": "YUAN"
+"model": "SC410N4 HDMI"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/16"
+"summary": "Four-channel PCIe HDMI raw capture card; DCI 4K30 per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4 Gen2, full height 111.14x101.01 mm"
+  "hdmi_input": "4x HDMI"
+  "passthrough": "Video output N/A"
+  "capture_summary": "DCI 4K30 raw capture per channel; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/16"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "4x stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/16"
+    "title": "YUAN SC410N4 HDMI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists 4096x2160p30/25 input timings plus 1080p60 and lower timings; only the DCI 4K30 maximum is recorded as a mode."
+  - "A sibling SC410N4 6G-SDI variant (product/17) is not separately recorded yet."
+"research_status": "partial"
+"research_group": "professional_capture"

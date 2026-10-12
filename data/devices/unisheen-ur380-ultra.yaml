@@ -1,0 +1,79 @@
+"id": "unisheen-ur380-ultra"
+"brand": "Unisheen"
+"model": "UR380-Ultra"
+"category": "standalone_recorder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/ur380-ultra-4k60-video-recorder-with-input-and-recording"
+"summary": "4K60 HDMI/DisplayPort standalone recorder; 4K60 MP4/H.265 recording plus 4K60 MJPEG computer output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "hdmi_input": "Switchable HDMI and DisplayPort input; 2160p60/50/30/25/24, 1080p, 1080i, 720p, 576p and 480p timings"
+  "capture_summary": "4K60 standalone recording in TS/MP4 (H.264/H.265) and 2160p60 MJPEG computer output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording; UHD resolutions from 4K24 to 4K60 stated"
+      "source_url": "https://www.unisheen.cn/ur380-ultra-4k60-video-recorder-with-input-and-recording"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MP4"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Standalone recording; switchable single-channel input"
+      "source_url": "https://www.unisheen.cn/ur380-ultra-4k60-video-recorder-with-input-and-recording"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Computer UVC mode USB output; switchable single-channel input"
+      "source_url": "https://www.unisheen.cn/ur380-ultra-4k60-video-recorder-with-input-and-recording"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "Computer UVC mode USB output; switchable single-channel input"
+      "source_url": "https://www.unisheen.cn/ur380-ultra-4k60-video-recorder-with-input-and-recording"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop out at 1080p"
+  "onboard_encoding": "H.264/H.265 recording at 8, 16, 32 and 60M video bitrates; JPG stills"
+  "encoded_host_output": "MJPEG 2160p60 USB output in computer mode"
+  "os_support": "Windows 10/11, Linux and Mac in computer mode"
+  "audio": "HDMI, external line in and microphone; audio-only recording supported"
+  "dimensions": "117x117x25 mm"
+  "display": "No screen; remote control, pause-recording, custom file names and scheduled recording"
+  "storage": "TF card to 1TB, USB flash drive to 1TB and USB HDD to 8TB; FAT32, exFAT and NTFS"
+"notes":
+  - "Standalone recording and computer-mode output are separate paths with their own stated 4K60 ceilings."
+  - "Lower standalone resolutions (1080p, 720p, SD) are described in specs rather than recorded as separate modes."
+"sources":
+  - "url": "https://www.unisheen.cn/ur380-ultra-4k60-video-recorder-with-input-and-recording"
+    "title": "UR380-Ultra official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

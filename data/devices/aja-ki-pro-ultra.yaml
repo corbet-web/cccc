@@ -1,0 +1,94 @@
+"id": "aja-ki-pro-ultra"
+"brand": "AJA Video Systems"
+"model": "Ki Pro Ultra"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/ki-pro-ultra"
+"origin": "United States"
+"summary": "Discontinued 4K/UHD/2K/HD recorder with quad 3G-SDI and HDMI inputs; ProRes 4444 to 4K30 and DNxHR to 4K/29.97."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; Ethernet for web UI control"
+  "hdmi_input": "1x HDMI Type A input (v2.0 YCbCr 4:2:0 only at 4K/UHD 50/60; v1.4b RGB or YCbCr otherwise)"
+  "sdi_input": "4x 3G-SDI inputs (SMPTE-292/296/424, 10-bit; 12-bit input supported) plus 4x fiber LC 3G-SDI via optional SFP"
+  "passthrough": "SDI and HDMI outputs for monitoring; loop semantics not established as capture"
+  "capture_summary": "Single-channel 4K/UHD/2K/HD recording; ProRes 4444 to 30 fps, DNxHR to 4K/29.97, DNxHD to 1080p59.94"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": "Apple ProRes 4444 (.MOV)"
+      "codec": "Apple ProRes 4444"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel mode; ProRes 4444 to 30 fps in 4K per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "Apple ProRes 4444 (.MOV)"
+      "codec": "Apple ProRes 4444"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Single-channel mode; ProRes 4444 to 30 fps in UHD per codec list"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; 1080p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; 1080p tier per vendor shorthand to 60, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input (50, 59.94, 60 per spec)"
+      "source_url": "https://www.aja.com/products/ki-pro-ultra"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes 4444/422 family plus Avid DNxHR and DNxHD; no H.264/H.265 stated"
+  "encoded_host_output": "File recording to media; no host streaming output"
+  "standalone_recording": "Recording media per spec sheet (Pak media family)"
+  "audio": "Embedded SDI and HDMI audio plus analog audio inputs"
+  "os_support": "Front panel plus web UI for control; no host capture driver"
+"notes":
+  - "Vendor page marks the model replaced by Ki Pro Ultra 12G and discontinued."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ki-pro-ultra"
+    "title": "Ki Pro Ultra product page (formats, inputs, codecs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ki-pro-ultra/spec-sheet.pdf"
+    "title": "Ki Pro Ultra spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

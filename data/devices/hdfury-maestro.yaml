@@ -1,0 +1,41 @@
+"id": "hdfury-maestro"
+"brand": "HDFury"
+"model": "4K Maestro 18Gbps TX/RX"
+"category": "extender"
+"manufacturer_url": "https://hdfury.com/product/maestro/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "HDMI 2.0b matrix and scaler pair extending 4K HDR over HDBaseT with full-audio extraction; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "4 HDMI inputs on TX-Central; HDMI 2.0b Level A, 600 MHz / 18 Gbps"
+  "passthrough": "18 Gbps; vendor lists 4K60 444 8-bit, 4K60 422 12-bit, 4K120 420 8-bit and 8K30 420 8-bit pairings"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "extension": "HDBaseT: 150 m at 1080p 8-bit, 100 m at 1080p 12-bit over Cat6a, up to 70 m at 4K60 4:4:4 HDR over Cat6a"
+  "scaling": "Upscale 1080p/2K to UHD/4K-DCI on TX/RX; downscale UHD/4K-DCI to 1080p/2K on RX; per-channel scaling of two 4K HDR signals"
+  "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision and LLDV advertised on TX; RX limits Dolby Vision to 300 MHz"
+  "hdr_conversion": "HDR and HLG metadata capture, edit, create, block and replace advertised"
+  "vrr": "Not established"
+  "edid_controls": "Per-input selection from 100 banks with 10 flags and 5 algorithms"
+  "audio_extraction": "Full HDMI/ARC/eARC audio up to Atmos over TrueHD via 720p/1080p stream to any AVR; analog stereo and optical 5.1 outputs; SPDIF input on RX"
+"notes":
+  - "Out of stock at the time of research but not marked discontinued."
+  - "HDBaseT extension and web control are transmission and control functions, not video capture or streaming."
+  - "Do not combine the separately listed maximum pairings into one mode."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/maestro/"
+    "title": "HDFury 4K Maestro 18Gbps TX/RX"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Any-to-any HDCP conversion advertised with per-channel HDCP 2.2 handling; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/maestro/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

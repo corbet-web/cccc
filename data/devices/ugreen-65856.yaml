@@ -1,0 +1,60 @@
+"id": "ugreen-65856"
+"brand": "UGREEN"
+"model": "65856"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "USB-C input capture card with 4K30 loop-out, up to 2K30 or 1080p60 capture and 100W PD."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "USB-A and USB-C output"
+  "usb_c_input": "USB-C male input for DisplayPort Alt Mode sources, up to 4K@30Hz"
+  "passthrough": "HDMI loop-out up to 4K@30Hz"
+  "capture_summary": "Up to 2K30; 1080p60; MJPEG/YUY2 listed"
+  "capture_modes":
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "USB-C DisplayPort Alt Mode source required"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-usb-c-video-capture-card-4k-30hz-loop-out-2k-30hz-capture-100w-pd-usb-a-usb-c-output-65856"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "displayport"
+      "conditions": "USB-C DisplayPort Alt Mode source required"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-usb-c-video-capture-card-4k-30hz-loop-out-2k-30hz-capture-100w-pd-usb-a-usb-c-output-65856"
+      "evidence_type": "seller"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG/YUY2 listed"
+  "os_support": "Windows; macOS; Linux; iPadOS; Android"
+  "hdr_capture": "Not established"
+  "audio": "Video and audio capture in one connection; up to 24-bit/48 kHz"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Distributor says HDCP-protected content cannot be captured."
+    "scope": "capture"
+    "source_url": "https://www.ugreenindia.com/products/ugreen-usb-c-video-capture-card-4k-30hz-loop-out-2k-30hz-capture-100w-pd-usb-a-usb-c-output-65856"
+    "evidence_type": "seller"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.ugreenindia.com/products/ugreen-usb-c-video-capture-card-4k-30hz-loop-out-2k-30hz-capture-100w-pd-usb-a-usb-c-output-65856"
+    "title": "UGREEN 65856 distributor page: USB-C input, 4K30 loop-out, 2K30/1080p60, 100W PD"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The USB-C video input is DisplayPort Alt Mode; it is recorded under the displayport interface."
+  - "Related SKU 25772 describes similar capture rates without a loop-out; kept separate pending hardware comparison."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

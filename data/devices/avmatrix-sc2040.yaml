@@ -1,0 +1,33 @@
+"id": "avmatrix-sc2040"
+"brand": "AVMATRIX"
+"model": "SC2040"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sc2040-3g-sdi-hdmi-bidirectional-converter/"
+"summary": "Bidirectional 3G-SDI/HDMI converter with up/down scaling, frame rate conversion, audio embedding and de-embedding, and optional SFP fiber transmission."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; USB for PC control and upgrade"
+  "hdmi_input": "HDMI input for conversion toward 3G-SDI in bidirectional operation"
+  "sdi_input": "3G-SDI input for conversion toward HDMI in bidirectional operation"
+  "passthrough": "Multiple conversion operation modes; exact connector-level loop configuration in spec-table image, not transcribed"
+  "capture_summary": "No capture; bidirectional baseband conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sc2040-3g-sdi-hdmi-bidirectional-converter/"
+    "title": "AVMATRIX SC2040 3G-SDI/HDMI Bidirectional Converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text lists bidirectional conversion, up/down scaling and frame rate conversion, optional SFP transceiver transmission, audio embedding and de-embedding, test pattern and audio tone generator, image orientation control, and dual power supply."
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables and connector counts not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

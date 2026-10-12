@@ -1,0 +1,54 @@
+"id": "gomax-cap-50ci-4k"
+"brand": "GoMax"
+"model": "CAP-50CI-4K"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/977"
+"origin": "Taiwan"
+"summary": "USB-C capture box; 4096x2160@30 and 1080p120 capture with HDMI loop-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1 Type-C"
+  "hdmi_input": "HDMI 4K60 4:4:4 input with loop-through for local monitoring"
+  "passthrough": "HDMI loop-through stated with 1080p120 signal support"
+  "capture_summary": "4096x2160@30 and 1080p120; YUY2 over USB 3.0 and MJPEG over USB 2.0/3.0 without per-rate matrix"
+  "onboard_encoding": "YUY2 over USB 3.0 and MJPEG over USB 2.0/3.0; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux and Chrome OS"
+  "audio": "HDMI embedded audio with 3.5 mm analog input and headphone output"
+  "dimensions": "135 g"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Headline bullets state 4096x2160 30fps capture while the spec table states 4K2k@30Hz output"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/977"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Headline bullets state 1080p 120fps signal capture; pixel format not isolated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/977"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/977"
+    "title": "GoMax CAP-50CI-4K USB-C 4K60 capture box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Conflicting evidence preserved: bullets state 4096x2160@30 capture while the spec table states 4K2k@30Hz output; the overview also claims up to 4K60 capture."
+  - "YUY2 and MJPEG are both listed without per-rate assignment, so pixel formats are left unknown."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

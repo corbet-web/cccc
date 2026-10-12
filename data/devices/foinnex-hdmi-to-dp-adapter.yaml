@@ -1,0 +1,27 @@
+"id": "foinnex-hdmi-to-dp-adapter"
+"brand": "FOINNEX"
+"model": "4K HDMI to DP Adapter Cable"
+"category": "converter"
+"manufacturer_url": "https://www.amazon.com/stores/FOINNEX/page/094B1B14-4B39-4AB6-8B68-EDE4E06ABD22"
+"origin": "Brand origin not verified"
+"summary": "Active HDMI-source to DisplayPort-display adapter up to 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "conversion": "HDMI source output to DisplayPort display input; HDMI 2.0 to DisplayPort 1.2; up to 3840x2160@60, also 4K30, 1440p60, 1080p60; uni-directional, reverse use not supported"
+  "power": "Active converter powered over USB 5V for stability"
+  "capture_modes": []
+"notes":
+  - "No capture, encode or record function is stated; capture_modes is empty by design."
+  - "The requested ASIN B07G796JF8 displayed as variant ASIN B0CGX85184 on the opened page; both refer to the same HDMI to DP adapter."
+  - "No audio, chipset or HDCP statement was found on the opened listing, so none is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/dp/B07G796JF8"
+    "title": "FOINNEX 4K HDMI to DP Adapter Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

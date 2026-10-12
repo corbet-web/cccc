@@ -1,0 +1,39 @@
+"id": "startech-st121whds2"
+"brand": "StarTech.com"
+"model": "ST121WHDS2"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121whds2"
+"summary": "4K60 wireless HDMI kit to 50 m over 5 GHz with local pass-through, IR extension and no line-of-sight requirement."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 5.1-5.2 GHz wireless TX plus RX pair at 18 Gbps stated"
+  "hdmi_input": "HDMI 2.1 TMDS input; 4K60 (3840x2160) plus 1440p/1600p and lower timings listed"
+  "passthrough": "Local HDMI pass-through on the transmitter; IR extension; no line of sight required"
+  "capture_summary": "No capture; 4K60 wireless extension appliance to 50 m"
+  "capture_modes": []
+  "onboard_encoding": "Wireless transmission; codec not stated"
+  "os_support": "Standalone operation; no IP configuration, software or drivers"
+  "audio": "2-channel HDMI audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 1.4 and HDCP 2.2 for the wireless extender."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121whds2_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121whds2"
+    "title": "StarTech.com ST121WHDS2 wireless 4K HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121whds2_datasheet.pdf"
+    "title": "StarTech.com ST121WHDS2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Replacement for the 1080p ST121WHDS; range varies with the installation environment per the datasheet."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

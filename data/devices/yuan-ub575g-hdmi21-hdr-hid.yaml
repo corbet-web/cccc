@@ -1,0 +1,72 @@
+"id": "yuan-ub575g-hdmi21-hdr-hid"
+"brand": "YUAN"
+"model": "UB575G HDMI2.1 HDR HID+"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/161"
+"summary": "USB 3.0 UVC capture box; 4K30 NV12 UVC output from 8K60 / 4K120 HDMI 2.1 input with loop-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type B (SuperSpeed) UVC; USB 2.0 for keyboard and mouse transfer to target PC"
+  "hdmi_input": "HDMI 2.1; max input 7680x4320@60 and 3840x2160@120"
+  "passthrough": "HDMI 2.1 loop-through"
+  "capture_summary": "4K30 NV12; 1440p60 NV12; 1080p120 NV12; 1080p60 P010 over USB 3.0 UVC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.yuan.com.tw/product/161"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.yuan.com.tw/product/161"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.yuan.com.tw/product/161"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "source_url": "https://www.yuan.com.tw/product/161"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 encoding listed"
+  "encoded_host_output": "Raw YUY2 / P010 / NV12 UVC output; no MJPEG or H.26x listed"
+  "os_support": "Windows 7/8/8.1/10, Linux and macOS listed"
+  "audio": "HDMI embedded audio and 3.5 mm analog stereo; 16-bit 48 kHz"
+  "dimensions": "114.4x79.4x23.92 mm"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/161"
+    "title": "YUAN UB575G HDMI2.1 HDR HID+ specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Spec tab lists 8K60 and 4K120 as input timings; the UVC output table peaks at 4K30 NV12 with no MJPEG mode listed."
+  - "Page notes 422 10-bit HDR and 444 8-bit HDR under video resolutions, but no UVC mode is explicitly stated as HDR capture, so hdr stays null."
+  - "HID+ denotes USB keyboard and mouse control of the target PC, not a capture path."
+"research_status": "documented"
+"research_group": "professional_capture"

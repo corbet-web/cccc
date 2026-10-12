@@ -1,0 +1,54 @@
+"id": "magewell-eco-capture-12g-sdi-4k-plus-m2"
+"brand": "Magewell"
+"model": "Eco Capture 12G SDI 4K Plus M.2"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/eco-capture-12g-sdi-4k-plus-m2"
+"summary": "Single-channel 12G-SDI M.2 capture card; 4K input to 4096x2160p60 with typical 2160p60 and 1080p120 outputs."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 2280 Type M, PCIe Gen3 x4"
+  "sdi_input": "2x SD/HD/3G plus 2x SD/HD/3G/6G/12G SDI; single, dual 6G to 12G or quad 3G to 12G link modes; max input 4096x2160p60 4:2:2 10-bit"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture up to 4096x2160 at up to 240 fps; typical 4096x2160p and 3840x2160p to 60 fps and 1920x1080p to 120 fps; NV12, I420, YUYV, UYVY, RGB24, RGB32"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUYV"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Typical output; actual rate can be limited by PCIe bandwidth and internal working frequency."
+      "source_url": "https://www.magewell.com/tech-specs/eco-capture-12g-sdi-4k-plus-m2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "YUYV"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Typical output; actual rate can be limited by PCIe bandwidth and internal working frequency."
+      "source_url": "https://www.magewell.com/tech-specs/eco-capture-12g-sdi-4k-plus-m2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "os_support": "Windows and Linux; macOS not listed"
+  "audio": "Up to 8-channel 48 kHz embedded audio"
+  "dimensions": "22 x 80 mm, M.2 2280"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/eco-capture-12g-sdi-4k-plus-m2"
+    "title": "Eco Capture 12G SDI 4K Plus M.2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The output list is headed typical outputs and is not exhaustive; only the listed 2160p60 and 1080p120 combinations are recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

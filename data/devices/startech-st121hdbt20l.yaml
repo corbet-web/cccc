@@ -1,0 +1,35 @@
+"id": "startech-st121hdbt20l"
+"brand": "StarTech.com"
+"model": "ST121HDBT20L"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st121hdbt20l"
+"summary": "18 Gbps HDBaseT HDMI kit: 4K60 (4096x2160) to 70 m, 1080p60 to 100 m over single CAT5e/6 with PoC power and IR extension."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link; one adapter powers both units via PoC"
+  "hdmi_input": "HDMI 2.0 input to 4K60 with 4:4:4 via visually lossless compression; 1080p60 and lower to 100 m"
+  "passthrough": "Point-to-point extension; IR extension for remote source control; mounting hardware included"
+  "capture_summary": "No capture; 4K60 HDBaseT extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Visually lossless compression stated for 4:4:4 at 18 Gbps; codec not named"
+  "os_support": "Standalone operation"
+  "audio": "HDMI audio extension stated"
+  "dimensions": "10.2 x 7.6 x 2.6 cm per unit; 110 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st121hdbt20l"
+    "title": "StarTech.com ST121HDBT20L HDBaseT 4K60 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121hdbt20l_datasheet.pdf"
+    "title": "StarTech.com ST121HDBT20L datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K60 flagship of the HDBaseT line; no HDCP statement found in the datasheet transcription, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

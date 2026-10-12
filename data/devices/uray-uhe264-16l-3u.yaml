@@ -1,0 +1,44 @@
+"id": "uray-uhe264-16l-3u"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-16L-3U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-175.html"
+"summary": "Discontinued 3U rack 16-channel HDMI H.264 to IP encoder with loop-outs, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "16 x HDMI"
+  "passthrough": "16 x HDMI loop-out per title; loop timing not stated in text"
+  "capture_summary": "1080p60 H.264/MJPEG over IP per channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20220523230901/https://www.szuray.com/h-pd-175.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, MJPEG; 4 streams per channel"
+  "encoded_host_output": "H.264 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; pages gone from the live site and cited via archived snapshots."
+  - "A second archived page under the same model string describes matching hardware and is kept as a second source rather than a separate record."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220523230901/https://www.szuray.com/h-pd-175.html"
+    "title": "URayTech UHE264-16L-3U product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20211130094832/https://www.szuray.com/h-pd-130.html"
+    "title": "URayTech UHE264-16L-3U second page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

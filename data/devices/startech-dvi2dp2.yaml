@@ -1,0 +1,37 @@
+"id": "startech-dvi2dp2"
+"brand": "StarTech.com"
+"model": "DVI2DP2"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/dvi2dp2"
+"summary": "USB-powered single-link DVI-D to DisplayPort 1.2 cable adapter; to 1920x1200 at 60 Hz for connecting a DVI computer to a DP monitor or projector."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Cable-form active adapter; USB-powered (built-in power cable carries power only)"
+  "passthrough": "Single DisplayPort 1.2 output; no loop-through"
+  "capture_summary": "No capture; single-link DVI-D to DisplayPort conversion to 1920x1200 at 60 Hz"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; active protocol conversion"
+  "os_support": "Driverless; stated compatible with Windows, Linux, Chrome OS and macOS"
+  "audio": "Audio handling not separately stated"
+  "dimensions": "61.5 cm cable; adapter 25.2 x 3.9 x 1.7 cm; 96 g"
+"chipset_claims":
+  - "statement": "Datasheet names an ITE IT6653FN chip."
+    "source_url": "https://media.startech.com/cms/pdfs/dvi2dp2_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/dvi2dp2"
+    "title": "StarTech.com DVI2DP2 DVI to DisplayPort adapter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/dvi2dp2_datasheet.pdf"
+    "title": "StarTech.com DVI2DP2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Cable-form adapter catalogued because the vendor lists it under Video Signal Converters with active conversion; display-adapter cables under Display Adapters are out of scope."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

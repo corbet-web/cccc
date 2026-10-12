@@ -1,0 +1,62 @@
+"id": "linkpi-vga1"
+"brand": "LinkPi"
+"model": "VGA1"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/2232"
+"origin": "China"
+"summary": "Single-input VGA encoder/decoder box with VGA output; encodes up to two 1080P60 H.264/H.265 channels for IP streaming and local recording."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone appliance; 10/100M RJ45; web UI"
+  "vga_input": "VGA input up to 1280x1024@75Hz; listed timings include 1080P, 720P, 1080i and 720i plus VESA modes"
+  "passthrough": "VGA loop-out up to 1080P60"
+  "capture_summary": "1080P60x2 / 1080P30x4 H.264/H.265 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "VGA input; up to two 1080P60 encode channels per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2232"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "VGA input; up to four 1080P30 encode channels per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2232"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps per channel; CBR/VBR/AVBR/FIXQP; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, RTMPS, HTTP, HLS, UDP unicast/multicast, SRT, NDI HX (licence required, 30-minute trial without), ONVIF send/receive, GB28181 send"
+  "standalone_recording": "USB and about 6 GB built-in space; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "No embedded VGA audio; 3.5 mm line in/out; AAC, MP3, MPEG-2, PCMA and OPUS"
+  "dimensions": "129x82x34 mm; 342 g"
+  "power": "PoE powered, DC 6-12 V; under 10 W"
+"notes":
+  - "The page also lists a 4K30 encode row, but the VGA input tops out at 1280x1024, so no 4K mode is recorded."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2232"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2232"
+    "title": "LinkPi VGA1 VGA codec product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,33 @@
+"id": "orivision-dh921"
+"brand": "Orivision"
+"model": "ZY-DH921"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/dh901-h265-4k-30-ip-to-hdmi-cvbs-vga-decoder"
+"origin": "China, Nantong"
+"summary": "4K30 H.265/H.264 IP decoder to HDMI plus VGA with audio; decodes one 4K, four 1080p or nine 720p streams."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "1x RJ45 1000M Ethernet; standalone with web UI and OLED display"
+  "capture_modes": []
+  "video_output": "1x HDMI plus 1x VGA plus audio; outputs to 3840x2160 at 30 Hz, 1080p60 and lower timings"
+  "decode_summary": "H.265/H.264 decode of 1x 4K30, 4x 1080p or 9x 720p streams"
+  "stream_input": "HTTP, HTTPS, RTSP, SRT, UDP/RTP per the DH921 column; RTMP server and protocol conversion are stated only for the DH931 column"
+  "audio": "AAC/MP3 decode with stereo output and adjustable volume"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "163 x 111 x 32 mm; 0.35 kg; under 5 W on 12 V DC / 1 A"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/dh901-h265-4k-30-ip-to-hdmi-cvbs-vga-decoder"
+    "title": "4K IP decoder page, DH921 column (ZY-DH921)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "DH921 column states HDMI plus VGA plus audio outputs; decode counts shared with DH931."
+"notes":
+  - "The DH921 has no dedicated page; its column in the shared DH921/DH931 table is the only source."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+  - "No HDCP or HDR statement was found for this model; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

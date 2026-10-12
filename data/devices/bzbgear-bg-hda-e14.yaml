@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-hda-e14"
+"brand": "BZBGEAR"
+"model": "BG-HDA-E14"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-hda-e14-1x4-1080p-4k30-hdmi-splitter-distribution-amplifier-up-to-230ft-over-category-cable/"
+"origin": "US brand; manufacturing country not established"
+"summary": "1x4 HDMI splitter and extender kit; 4K30 to 50 m and 1080p60 to 70 m over Cat6 with PoC and IR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Splitter TX plus 4 RX; Cat6 to 50 m at 4K30 and 70 m at 1080p60; power over cable"
+  "hdmi_input": "HDMI 1.4 input to 4K30 4:4:4"
+  "passthrough": "Local HDMI loopout plus 4 remote outputs over cable"
+  "capture_summary": "No capture; 4K30 splitting and extension appliance"
+  "capture_modes": []
+  "audio": "LPCM 7.1, Dolby TrueHD and DTS-HD listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 1.4 and HDCP 1.4 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-hda-e14-1x4-1080p-4k30-hdmi-splitter-distribution-amplifier-up-to-230ft-over-category-cable/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-hda-e14-1x4-1080p-4k30-hdmi-splitter-distribution-amplifier-up-to-230ft-over-category-cable/"
+    "title": "BZBGEAR BG-HDA-E14"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

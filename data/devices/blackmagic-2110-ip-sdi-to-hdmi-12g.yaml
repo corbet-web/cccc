@@ -1,0 +1,42 @@
+"id": "blackmagic-2110-ip-sdi-to-hdmi-12g"
+"brand": "Blackmagic Design"
+"model": "2110 IP SDI to HDMI 12G"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "Rack monitoring converter from 12G-SDI or SMPTE-2110 to HDMI with 3D LUT, XLR monitoring and USB webcam out."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "conversion": "12G-SDI or SMPTE-2110 IP video to HDMI output across SD, HD and Ultra HD standards up to 2160p60"
+  "max_format": "2160p60"
+  "lut": "3D LUTs for calibration of HDMI displays"
+  "audio": "16 channels embedded SDI and IP audio; 8 channels HDMI audio; 2 channels balanced analog XLR monitoring with variable gain and delay"
+  "host_interface": "Front panel LCD with video, meters and menus; USB-C webcam out up to 1080p60; Ethernet and NMOS control"
+  "capture_summary": "1080p60 monitored feed over USB webcam output; carried feed not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": null
+      "conditions": "Single USB-C output up to 1080p60; the source states no SDI-versus-2110 routing to the USB output."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+      "evidence_type": "manufacturer"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (SDI to HDMI 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "professional_capture"

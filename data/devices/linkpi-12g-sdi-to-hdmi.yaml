@@ -1,0 +1,27 @@
+"id": "linkpi-12g-sdi-to-hdmi"
+"brand": "LinkPi"
+"model": "12G-SDI to HDMI converter"
+"category": "converter"
+"manufacturer_url": "https://linkpi.cn/archives/2134"
+"origin": "China"
+"summary": "Broadcast-style converter from 12G-SDI input to HDMI 2.0 output up to 4Kp60; no capture, encode or streaming function."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "12G-SDI input"
+  "conversion": "12G-SDI input to HDMI 2.0 output up to 4Kp60"
+  "capture_modes": []
+  "power": "DC 5-12 V, 5 W (12 V 1 A recommended)"
+"notes":
+  - "No capture, encode, record or network streaming function is stated; capture_modes is empty by design."
+  - "No audio spec, dimensions, or HDCP statement were found in the opened vendor page."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2134"
+    "title": "LinkPi 12G-SDI to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

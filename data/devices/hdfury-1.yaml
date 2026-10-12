@@ -1,0 +1,39 @@
+"id": "hdfury-1"
+"brand": "HDFury"
+"model": "HDfury rev.1 (HDMI/DVI-D to VGA/RGBHV)"
+"category": "converter"
+"manufacturer_url": "http://www.hdfury.com/product/hdmidvi-d-to-vgargbhv-rev-1/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Legacy HDMI/DVI-D to VGA converter module up to 1080p60; design sold as IP after discontinuation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "DVI-D 24-pin female; HDMI sources via HDMI to DVI-D cable; RGB 4:4:4 8-bit input required"
+  "passthrough": "No HDMI passthrough output; conversion only"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "analog_output": "Male D-SUB15 RGB analog up to 1920x1080 or 1920x1200 at 60 Hz, or 1280x1024 at 85 Hz; 10-bit 175 MHz triple DAC"
+  "scaling": "No scaling stated"
+  "hdr_passthrough": "No HDR formats stated"
+  "vrr": "Not established"
+  "edid_controls": "EEPROM reprogrammable via graphics card for professionals"
+  "audio_extraction": "No audio outputs stated"
+"notes":
+  - "The live vendor page is gone; this record uses the vendor's archived product page, which now sells the design as a virtual package rather than hardware."
+  - "Closely related to the Nano GX and Gamma-X converter pages, which are recorded separately."
+"research_status": "documented"
+"sources":
+  - "url": "https://web.archive.org/web/20260413201643/https://hdfury.com/product/hdmidvi-d-to-vgargbhv-rev-1/"
+    "title": "Archived HDfury rev.1 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Compatible with non-HDCP or HDCP sources and HDCP ready; no end-user access to decrypted analog video."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20260413201643/https://hdfury.com/product/hdmidvi-d-to-vgargbhv-rev-1/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

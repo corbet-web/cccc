@@ -1,0 +1,42 @@
+"id": "matrox-convertip-dss"
+"brand": "Matrox Video"
+"model": "ConvertIP DSS ST 2110/IPMX transmitter/receiver"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-dss/"
+"summary": "12G-SDI to ST 2110/IPMX transmitter/receiver for up to 25G workflows with dual SFP28 media and genlock."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "2x SFP28 10/25GbE media plus 1x RJ45 1GbE control; standalone appliance with PoE plus optional PSU"
+  "sdi_input": "12G-SDI input and output per product page"
+  "conversion": "3G and 12G-SDI to and from ST 2110 or IPMX; uncompressed HD/UHD via ST 2110-20, Pro AV codec to 6 Gbps, optional JPEG-XS; ST 2110-30, AES67 and ST 2110-40 ancillary"
+  "audio": "Transmit and receive audio over ST 2110-30 and AES67; ancillary data including captions and timecode over ST 2110-40"
+  "dimensions": "7.13 x 7.53 x 1.42 in (181 x 191 x 36 mm) per series table"
+  "os_support": "Command Center web UI, ConvertIP Manager, REST API, NMOS IS-04 and IS-05"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor comparison table marks HDCP as not supported on this model."
+    "scope": "unspecified"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-dss/"
+    "title": "ConvertIP DSS product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+    "title": "ConvertIP series comparison datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Recorded as converter with empty capture modes because no host capture or standalone recording path is stated; ST 2110/IPMX transport is treated as conversion rather than a capture mode."
+  - "Series table states resolution up to 4Kp60 without a per-codec timing table, so no resolution plus codec plus frame-rate mode is invented."
+  - "Dual SFP28 media ports support ST 2022-7 redundancy with bridge mode, dual-stream output and daisy-chain modes; PTP-derived genlock output per page and table."
+  - "No input pass-through on this model per the series table; configurable as transmitter or receiver with scaler and quad-split output."
+"research_status": "documented"
+"research_group": "professional_capture"

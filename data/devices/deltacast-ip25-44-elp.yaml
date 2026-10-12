@@ -1,0 +1,51 @@
+"id": "deltacast-ip25-44-elp"
+"brand": "Deltacast"
+"model": "DELTA-IP25-44-elp"
+"category": "ip_decoder"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip25-44-elp/"
+"summary": "Bidirectional 25GbE ST 2110 I/O board with up to 4 HD streams each way or 2x UHD receive."
+"specs":
+  "host_interface": "PCIe Gen3 x8; low-profile, half-length"
+  "ip_input": "Dual 25GbE SFP with ST2022-7 redundancy; hardware PTP ST2059-2; in-band and out-of-band NMOS"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Up to 4 incoming plus 4 playout HD streams; UHD to 2 receive plus 2 transmit at 2160p60"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "UHD 2160p listed from 23.98 to 60; up to 2 receive streams at 2160p60 over the 25G link. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip25-44-elp/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "720p, 1080i, 1080p, 1080psf and 2048p listed from 23.98 to 60; up to 4 incoming HD streams."
+      "source_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip25-44-elp/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ST 2110-22 JPEG-XS encode and decode stated; no H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip25-44-elp/"
+    "title": "DELTA-IP25-44-elp product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Bidirectional board; recorded as ip_decoder for its receive path while the transmit path is noted here."
+  - "No baseband SDI or HDMI I/O on this card; the SDI variants are recorded separately."
+  - "No HDR or HDCP behaviour is stated on the vendor page, so neither is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

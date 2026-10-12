@@ -1,0 +1,46 @@
+"id": "yololiv-instream"
+"brand": "YoloLiv"
+"model": "Instream"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.yololiv.com/instream-spec"
+"summary": "All-in-one vertical-format multi-cam streaming studio with 2 HDMI inputs, 1080p30 H.264 streaming and MP4 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Wi-Fi and global 4G plus Ethernet; HDMI output to monitor or computer"
+  "hdmi_input": "2 HDMI inputs for vertical streaming"
+  "capture_summary": "Live broadcast 480p/720p/1080p at up to 30 fps; H.264 stream with MP4 recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Vertical-format streaming studio; frame rate up to 30 fps per spec page"
+      "source_url": "https://www.yololiv.com/instream-spec"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 video; AAC 44.1 kHz 2-channel 16-bit audio; MP4 record files"
+  "encoded_host_output": "RTMP/RTMPS streaming to vertical platforms"
+  "standalone_recording": "SD card recording in MP4; FAT32, exFAT and NTFS"
+  "usb_input": "USB-A webcam input; some webcams capture video only"
+  "soc": "Qualcomm Snapdragon 845 octa-core per vendor spec page"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Mic and line inputs plus 3.5 mm headphone output; 32/44.1/48 kHz 16-bit input, AAC encoded"
+  "dimensions": "188 x 112.5 x 25 mm; 600 g"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.yololiv.com/instream-spec"
+    "title": "Instream tech specs (vendor)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Marketed for portrait output to phone-first platforms; the recorded mode keeps landscape pixel dimensions since the vendor states no explicit portrait raster."
+"research_status": "documented"
+"research_group": "professional_capture"

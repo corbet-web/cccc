@@ -1,0 +1,34 @@
+"id": "macrosilicon-ms2106e"
+"brand": "MacroSilicon"
+"model": "MS2106E analog video capture chip"
+"category": "reference_platform"
+"manufacturer_url": "https://www.lcsc.com/product-detail/Video-Interface-ICs_Macrosilicon-MS2106E_C42374498.html"
+"origin": "China, Hefei"
+"summary": "Analog CVBS and S-Video to USB 2.0 capture chip with MJPEG and YUV422 output; vendor page not found, distributor specs only."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 Device; UVC video and UAC audio per distributor listing"
+  "analog_input": "CVBS and S-Video in NTSC/PAL variants with automatic input detection"
+  "capture_summary": "MJPEG and YUV422 output modes; distributor maximum-resolution line mixes standards so no numeric mode is recorded"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows, Android and macOS per distributor listing"
+  "audio": "USB audio 48 kHz stereo per distributor listing"
+  "dimensions": "LQFP-48, 7 mm x 7 mm"
+"notes":
+  - "No MacroSilicon product page for MS2106E was found; all claims come from the LCSC distributor listing and need vendor confirmation."
+  - "The listing's maximum-resolution line reads 720x480 at 25 Hz, which mixes the NTSC and PAL figures, so it is quoted here but not recorded as a capture mode."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.lcsc.com/product-detail/Video-Interface-ICs_Macrosilicon-MS2106E_C42374498.html"
+    "title": "LCSC MS2106E distributor listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS2106E"
+    "statement": "MS2106E USB analog video capture chip with MJPEG and YUV422 output"
+    "source_url": "https://www.lcsc.com/product-detail/Video-Interface-ICs_Macrosilicon-MS2106E_C42374498.html"
+    "evidence_type": "seller"
+"research_group": "root-oem-frontends"

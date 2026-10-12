@@ -1,0 +1,43 @@
+"id": "inogeni-toggle-rooms-xt"
+"brand": "INOGENI"
+"model": "TOGGLE ROOMS XT"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/toggle-rooms-xt/"
+"summary": "Three-host USB/HDMI presentation switcher with an HDBaseT 3.0 extension link carrying HDMI/DisplayPort video and USB between two hubs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone laptop-hub and room-PC-hub pair; no capture host connection"
+  "hdmi_input": "Host HDMI inputs on both hubs at up to 4K60 (3840/4096x2160); HDMI display and share outputs at up to 4K60"
+  "displayport_input": "Laptop-hub USB-C DisplayPort Alternate Mode input at up to 4K60 (3840/4096x2160)"
+  "extension_output": "HDBaseT 3.0 link over CAT6A U/FTP; up to 40 m at 4K60, up to 70 m at 1080p60; remote USB devices and HDMI outputs on the room-PC hub"
+  "capture_summary": "No capture; switching and extension only, so no capture modes are recorded"
+  "capture_modes": []
+  "onboard_encoding": "HDBaseT 3.0 extension transport; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed"
+  "audio": "HDMI audio passthrough from input to output; LPCM, Dolby Digital and DTS to 192 kHz"
+  "dimensions": "Laptop hub 18.4 x 11.57 x 3.26 cm, 580 g; room-PC hub 25.10 x 11.57 x 3.26 cm, 760 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states compliance with HDCP 2.3, HDCP 2.2 and HDCP 1.4 for the HDMI path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/toggle-rooms-xt/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/toggle-rooms-xt/"
+    "title": "INOGENI TOGGLE ROOMS XT product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/toggle-rooms-xt/?tpl=techspecs"
+    "title": "INOGENI TOGGLE ROOMS XT technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only one selected host is output at a time; the three hosts share the room USB devices and HDMI displays."
+  - "The crosspoint switch downscales 4K to 1080p where stated; this is a switching function, not a capture mode."
+"research_status": "documented"
+"research_group": "professional_capture"

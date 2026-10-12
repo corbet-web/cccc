@@ -1,0 +1,51 @@
+"id": "orivision-es901"
+"brand": "Orivision"
+"model": "ZY-ES901"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/h265-1080p-60-sdi-video-encode-with-lcd"
+"origin": "China, Nantong"
+"summary": "Single-channel H.265/H.264 SDI encoder with OLED status screen; encodes 1080p60 with SDI loop-out."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; 1000M Ethernet with web panel"
+  "sdi_input": "1x SDI input; listed inputs to 1920x1080; frame rate 5 to 60 Hz"
+  "passthrough": "1x SDI loop-out"
+  "capture_summary": "H.265/H.264/MJPEG to 1080p60 over IP; 4 simultaneous 1080p streams"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; up to 20 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/h265-1080p-60-sdi-video-encode-with-lcd"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/MJPEG; 16 kbps to 20 Mbps; CBR/VBR"
+  "encoded_host_output": "4 simultaneous 1080p streams to multiple destinations"
+  "streaming_protocols": "WebRTC, HTTP, RTSP, RTMP/RTMPS, SRT, HLS, FLV, ONVIF; multicast UDP/RTP"
+  "audio": "SDI embedded plus external audio input and output; intro text describes a local 3.5 mm stereo line-in; AAC/MP2/AC3 variants at 64 to 384 kbps"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "163 x 111 x 32 mm; 0.35 kg; 5 W on DC 12 V / 1 A"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 support on this encoder page, whose input is SDI."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/h265-1080p-60-sdi-video-encode-with-lcd"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/h265-1080p-60-sdi-video-encode-with-lcd"
+    "title": "H265 1080P60 SDI Video Encoder With OLED (ZY-ES901)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1080p60 SDI encode, SDI loop-out, OLED screen, SRT/WebRTC/RTMP, HDCP 1.4."
+"notes":
+  - "The HDCP 1.4 row sits in a spec table shared with the HDMI sibling layout, so its meaning for the SDI input is unclear; the statement is preserved as written."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

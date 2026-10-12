@@ -1,0 +1,74 @@
+"id": "linkpi-encsh"
+"brand": "LinkPi"
+"model": "ENCSH"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/1159"
+"origin": "China"
+"summary": "HDMI plus 3G-SDI encoder/decoder box: 4K30 HDMI input, 1080P60 SDI input, HDMI output, SDI loop and USB-drive recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45; USB WiFi/4G modules; web UI"
+  "hdmi_input": "HDMI 1.4 input up to 4K@30fps"
+  "sdi_input": "3G-SDI input up to 1080P60"
+  "passthrough": "HDMI output up to 4K60 per product page (loop not stated; HDMI input tops out at 4K30); English model table lists 1x4K30 HDMI output; SDI loop of the SDI input"
+  "capture_summary": "4K30 or 1080P30x4 H.264/H.265 over IP (English model table)"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.4 input up to 4K30; 4K30 encode per English model table"
+      "source_url": "https://linkpi.gitbook.io/encoder"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HDMI or SDI input; up to four 1080P30 encode channels per English model table"
+      "source_url": "https://linkpi.gitbook.io/encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 40 Mbps; SmartP/DualP; CBR/VBR/AVBR/FIXQP/QPMAP; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "decode_capability": "Network decode H.264/H.265/MJPEG"
+  "streaming_protocols": "RTSP, RTMP, HTTP, HLS, UDP unicast/multicast, SRT, NDI (licence notes apply), ONVIF"
+  "standalone_recording": "USB flash drive; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "HDMI, SDI and 3.5 mm line in usable simultaneously; HDMI and line out; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "170x110x30 mm"
+  "power": "DC 12 V 2 A; under 8 W"
+"notes":
+  - "Product page states HDMI output up to 4K60 while the English model table states 1x4K30 HDMI output; both are preserved and neither is widened to a capture claim."
+  - "The explicit 4K30 encode tier is stated only in the English model table, so the HDMI mode cites it; the product page lists 4K30 under its input/capability header with 4K encode resolution and 1-60 adjustable fps."
+  - "The SDI input accepts 1080P60 but the English model table caps encode at 1080P30x4, so the SDI mode is recorded at 1080P30."
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims":
+  - "statement": "Vendor specs name the Hi3521DV100 main chip with ARM Cortex-A7 at 1.3 GHz, 1 GB DDR3 and 128 MB SPI Nand Flash."
+    "source_url": "https://linkpi.cn/archives/1159"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/1159"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/1159"
+    "title": "LinkPi ENCSH SDI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://linkpi.gitbook.io/encoder"
+    "title": "LinkPi Encoder product introduction and model comparison (official English docs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

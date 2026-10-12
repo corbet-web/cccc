@@ -1,0 +1,61 @@
+"id": "rgblink-mini-pro"
+"brand": "RGBlink"
+"model": "mini-pro v3 230-0003-03-1"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/prostream/mini-pro.html"
+"summary": "Third-generation mini streaming switcher with USB capture output to 1080p60 and MP4 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A 3.0 capture and stream ports plus a USB-A record port; USB-C power; LAN"
+  "hdmi_input": "Four HDMI 2.0 inputs to 3840x2160p60 and 4096x2160p60"
+  "passthrough": "Two HDMI 2K outputs to 1080p60; a second performance block adds portrait 1080x1920p60"
+  "capture_summary": "USB program output to 1920x1080p60 and 1280x720p60; capture pixel format not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output row lists 1920x1080p at 24/25/30/50/60; the program feed mixes the HDMI inputs; format not stated."
+      "source_url": "https://www.rgblink.com/prostream/mini-pro.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output row lists 1280x720p at 60; format not stated."
+      "source_url": "https://www.rgblink.com/prostream/mini-pro.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 listed under supported standards; MP4 recording to 16 Mbps"
+  "encoded_host_output": "USB stream port; 30-plus platforms via TAO Cloud per the intro; codec pairing for the USB feed not stated"
+  "standalone_recording": "MP4 recording to 16 Mbps on FAT32 (to 32 GB) or exFAT (64 GB to 2 TB); record resolution and rate not stated"
+  "audio": "Two 3.5 mm inputs and one 3.5 mm output; PCM 2-channel 24-bit/16-bit 48 kHz"
+  "dimensions": "180.6 x 112.7 x 53 mm; packaged 1.2 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec lists HDMI 2.0 with HDCP 1.4 under video formats; capture behavior for protected inputs is not stated."
+    "scope": "unspecified"
+    "source_url": "https://www.rgblink.com/prostream/mini-pro.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/prostream/mini-pro.html"
+    "title": "mini-pro streaming switcher product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page contradicts itself on inputs: the connector table lists only 4 HDMI inputs while marketing and a second performance block claim 10 inputs (4 HDMI, 4 SDI, 1 UVC camera, 1 NDI HX); only HDMI is listed above and the conflict is preserved here."
+  - "The second performance block lists SDI (S/HD/3G), UVC 1080p60 input and NDI HX2 as standards without matching input connectors."
+  - "The pre-v3 mini-pro is a separate record; its specs were not copied here."
+"research_status": "documented"
+"research_group": "professional_capture"

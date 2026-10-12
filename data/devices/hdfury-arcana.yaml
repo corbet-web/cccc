@@ -1,0 +1,39 @@
+"id": "hdfury-arcana"
+"brand": "HDFury"
+"model": "4K Arcana 18Gbps"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/4k-arcana-18gbps/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Single-input HDMI 2.0b eARC adapter with downscaling and full-audio extraction for ARC/eARC sound systems; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "1 HDMI input; HDMI 2.0b Level A, 600 MHz / 18 Gbps"
+  "passthrough": "18 Gbps; vendor lists 4K60 444 8-bit, 4K60 422 12-bit, 4K120 420 8-bit and 8K30 420 8-bit pairings"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "Downscale UHD/4K-DCI to 1080p/2K-DCI; no upscaler stated"
+  "hdr_passthrough": "HDR10 / HDR10+ / HLG / Dolby Vision and LLDV advertised"
+  "hdr_conversion": "LLDV content playable on HDR10 displays; HLG to HDR translation and HDR brightness adjustment advertised"
+  "vrr": "Not established; 1080p120 and 1440p120 support stated without a VRR claim"
+  "edid_controls": "TV only, TV video plus sound-system audio, or sound-system only banks with optional LLDV block"
+  "audio_extraction": "Full HDMI audio up to Atmos/TrueHD to SONOS Arc/Beam or any eARC/ARC sound system; TV ARC retrieval"
+"notes":
+  - "Multi-source setups need an external switcher; the page suggests pairing with Vertex2, Diva or Maestro audio outputs."
+  - "Do not combine the separately listed maximum pairings into one mode."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/4k-arcana-18gbps/"
+    "title": "HDFury 4K Arcana 18Gbps"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 to 1.4 conversion and any-to-any HDCP conversion advertised; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/4k-arcana-18gbps/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

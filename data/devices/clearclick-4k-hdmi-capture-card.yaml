@@ -1,0 +1,43 @@
+"id": "clearclick-4k-hdmi-capture-card"
+"brand": "ClearClick"
+"model": "4K HDMI Capture Card"
+"category": "usb_capture"
+"manufacturer_url": "https://www.clearclick.com/products/4k-hdmi-capture-card-hdmi-to-usb-3-0-adapter-true-4k-or-1080p-capture-or-live-stream"
+"origin": "Brand origin not verified"
+"summary": "HDMI to USB 3.0 adapter for true 4K or 1080p capture and live streaming on a computer."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 plug-and-play host capture and live streaming"
+  "hdmi_input": "4K HDMI input; backward compatible with 1080p input"
+  "passthrough": "No passthrough stated on the page"
+  "capture_summary": "True 4K recording or live streaming; 1080p recording or streaming also stated; frame rates unstated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.clearclick.com/products/4k-hdmi-capture-card-hdmi-to-usb-3-0-adapter-true-4k-or-1080p-capture-or-live-stream"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Host-dependent capture; onboard codec unstated"
+  "os_support": "PC and Mac stated; OBS compatibility stated"
+"notes":
+  - "Capture frame rates are unstated, so fps is left null."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor notes the device does not record or live stream from HDMI sources with HDCP content protection or copyright protection."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/4k-hdmi-capture-card-hdmi-to-usb-3-0-adapter-true-4k-or-1080p-capture-or-live-stream"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/4k-hdmi-capture-card-hdmi-to-usb-3-0-adapter-true-4k-or-1080p-capture-or-live-stream"
+    "title": "4K HDMI Capture Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

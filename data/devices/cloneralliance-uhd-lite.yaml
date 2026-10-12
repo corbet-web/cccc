@@ -1,0 +1,60 @@
+"id": "cloneralliance-uhd-lite"
+"brand": "ClonerAlliance"
+"model": "UHD Lite CA-989UL"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-uhd-lite/"
+"summary": "Discontinued 4K30 H.265/H.264 standalone HDMI recorder with 1080p60 recording and HDMI pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PC-free recording positioned; no PC mode established on product page"
+  "hdmi_input": "HDMI input up to 3840 x 2160 at 60p, plus 1080p variants including 50i and 60i"
+  "passthrough": "HDMI pass-through output up to 3840 x 2160 at 30p; latency not stated"
+  "capture_summary": "4K30 or 1080p60 MP4 H.265/H.264 standalone recording"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MP4 standalone storage"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-lite/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-uhd-lite/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 with H.265/HEVC or H.264, up to 30 Mbps"
+  "encoded_host_output": "Not established; positioned as PC-free recording"
+  "standalone_recording": "USB flash drive or external hard drive; FAT32, NTFS, exFAT; GPT, MBR; maximum capacity not stated"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI, microphone in, line in and line out ports"
+  "os_support": "Not established on product page"
+  "uvc_uac": "unknown"
+  "dimensions": "4.6 x 4.6 x 1.1 inches; 8.5 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-uhd-lite/"
+    "title": "ClonerAlliance UHD Lite - Record 4K video HDMI recorder and play back instantly. H.265/H.264 Encoding."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Store navigation groups UHD Lite CA-989UL under discontinued products; the product page shows no price or buy button."
+  - "One FAQ answer on the page names the UHD Pro instead of the UHD Lite; treated as copy-paste text, not a UHD Lite claim."
+"research_status": "documented"
+"research_group": "encoded_oem"

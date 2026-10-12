@@ -1,0 +1,59 @@
+"id": "haivision-mcs-stryke-ex"
+"brand": "Haivision"
+"model": "MCS Stryke EX Rugged Video Processor"
+"category": "ip_encoder"
+"manufacturer_url": "https://haivisionmcs.com/"
+"origin": "Canada"
+"summary": "Rugged 4RU video processor for harsh ship/vehicle/aircraft installs: 32 digital plus analog inputs and dedicated H.264 IP encoding up to 16x 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+    - "dvi"
+  "host_interface": "11-slot 4RU rugged chassis, Windows 10 IoT; managed by Command 360 or CineNet software"
+  "hdmi_input": "Digital inputs: 32 sources up to 4096x2160 at 60 Hz"
+  "analog_input": "16 RGsB up to 1280x1024 at 60 Hz; 16 VGA, DVI-I or RGBHV up to 1920x1200 at 60 Hz; 32 composite up to 720x486 NTSC at 30 Hz"
+  "capture_summary": "Native H.264 IP encoding up to 16x 4K60 (separate from 16x 4K60 decodes); analog and digital inputs"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Dedicated H.264 encoding budget of up to 16x 4K60, separate from decodes"
+      "source_url": "https://haivisionmcs.com/pdf/HaivisionMCS-Stryke-EX-Video-Processor.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Dedicated H.264 encoding budget of up to 64x HD60, separate from decodes"
+      "source_url": "https://haivisionmcs.com/pdf/HaivisionMCS-Stryke-EX-Video-Processor.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Dedicated H.264 IP encoding up to 32x 4K30 or 256x HD30; H.264/H.265 sources accepted in the signal flow"
+  "encoded_host_output": "Encoded IP video for sharing a common operating picture across the network"
+  "video_output": "Up to 8x 4K60 outputs over DisplayPort 1.2"
+  "os_support": "Windows 10 IoT Enterprise; Command 360 browser-based management; no host capture driver"
+  "dimensions": "19 x 7 x 18.1 inches (4RU); 500 W max, AC and DC redundant hot-swap; minus 30 to 60 C operating"
+"notes":
+  - "Haivision MCS (formerly CineMassive) video wall division; origin recorded as Canada per task instruction."
+  - "Built to MIL-STD-901E shock, MIL-STD-167A vibration, MIL-STD-810 salt/fog and MIL-STD-461E EMI."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://haivisionmcs.com/pdf/HaivisionMCS-Stryke-EX-Video-Processor.pdf"
+    "title": "Stryke EX Rugged Video Processor datasheet HMCS-DS-StrykeEX-220606"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

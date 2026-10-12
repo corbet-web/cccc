@@ -1,0 +1,33 @@
+"id": "aja-hdp3"
+"brand": "AJA Video Systems"
+"model": "HDP3"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/hdp3"
+"origin": "United States"
+"summary": "Mini-converter taking 3G-SDI to DVI-D monitoring output with scaling to 1920x1200."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "sdi_input": "1x 3G-SDI input (Level A) plus 1.5G-SDI and 270 Mb SDI; 1920x1080p to 60, PsF and 1080i"
+  "passthrough": "1x DVI-D monitoring output auto-adapting to 1920x1200 and 1080p; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI-to-DVI-D scaling conversion for monitoring"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "SDI embedded audio to RCA analog audio output"
+"notes":
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/hdp3"
+    "title": "HDP3 product page (SDI input, DVI-D output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/hdp3/spec-sheet.pdf"
+    "title": "HDP3 spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

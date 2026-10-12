@@ -1,0 +1,72 @@
+"id": "ezcap-324b"
+"brand": "ezcap"
+"model": "324B Live Gamer RAW PCIe"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap324b"
+"summary": "HDMI 4K30 PCIe game capture card sharing the 331-class recording table."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe Gen2 x1"
+  "hdmi_input": "HDMI 1.4; up to 2160p30"
+  "passthrough": "HDMI out; up to 2160p30, 1440p60, 1080p120"
+  "capture_summary": "4K30 NV12; 1440p60 NV12; 1080p120 NV12; 1080p30 XRGB"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap324b"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap324b"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap324b"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "XRGB"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap324b"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 output listed"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows 10 x64; Mac Pro macOS 10.15 and above"
+  "dimensions": "151 x 121 x 22 mm"
+  "audio": "HDMI plus 3.5 mm line input and line output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap324b"
+    "title": "ezcap324B Live Gamer RAW PCIe official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

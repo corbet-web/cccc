@@ -1,0 +1,45 @@
+"id": "uray-uce264-1wb-mini"
+"brand": "URayTech/URayCoder"
+"model": "UCE264-1WB-Mini"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-158.html"
+"summary": "Discontinued battery and Wi-Fi mini CVBS H.264 encoder with TF-card recording, SD output."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Wi-Fi"
+  "analog_input": "CVBS"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "720x576 at 60fps H.264 over IP; header separately claims 1080p60"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Spec-table maximum; header claims 1080p60 without table support"
+      "source_url": "http://web.archive.org/web/20211028172508/https://www.szuray.com/h-pd-158.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264"
+  "encoded_host_output": "H.264 IP streams over Wi-Fi"
+  "standalone_recording": "Records streams to TF-card"
+  "power": "Battery powered"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Resolution contradiction is preserved: header claims 1080p60 while features and table cap output at 720x576; research_status is partial."
+  - "Header shows UCE264-1WB-Mini against UCE264-1WB in the overview and spec table."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20211028172508/https://www.szuray.com/h-pd-158.html"
+    "title": "URayTech UCE264-1WB-Mini product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

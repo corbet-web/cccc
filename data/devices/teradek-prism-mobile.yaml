@@ -1,0 +1,79 @@
+"id": "teradek-prism-mobile"
+"brand": "Teradek"
+"model": "Prism Mobile 5G Dual 10-2857-25Q"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/prism-mobile-5g-dual-5g-q-hevc-avc-encoder"
+"summary": "Current camera-back bonded-cellular 4K encoder with 12G-SDI and HDMI 2.0 inputs, HEVC to 4KDCI p60 10-bit HDR plus SD/USB/NFS recording; H.264 4K rate unconfirmed."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; dual Gigabit Ethernet, Wi-Fi 6 MIMO, powered LEMO and USB-A with Node modem support; Gold, Gold-26V and V-Mount battery plates"
+  "hdmi_input": "1x HDMI 2.0 Type-A receptacle"
+  "sdi_input": "1x 12G/6G/3G/HD/SD-SDI BNC with SDI loop output"
+  "passthrough": "SDI loop output; loop semantics not established as capture"
+  "capture_summary": "Single HEVC stream to 4KDCI p60 4:2:2 10-bit HDR at 250 Kbps to 85 Mbps over up to 7 bonded connections (5G Dual/Single, LTE and GOV variants per their pages); an H.264 4K encode rate is not stated in opened sources"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "sdi"
+      "conditions": "5G Dual variant; up to one 4KDCI p60 4:2:2 10-bit stream shared by the 5G Single, LTE and GOV pages; codec row states HEVC Main while streams row states 10-bit, conflict preserved"
+      "source_url": "https://guide.teradek.com/a/1908076-prism-mobile-5g-dual"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main)"
+      "bit_depth": 10
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "5G Dual variant; up to one 4KDCI p60 4:2:2 10-bit stream shared by the 5G Single, LTE and GOV pages; codec row states HEVC Main while streams row states 10-bit, conflict preserved"
+      "source_url": "https://guide.teradek.com/a/1908076-prism-mobile-5g-dual"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High and H.265 Main, 250 Kbps to 85 Mbps with scaler and deinterlacer"
+  "encoded_host_output": "Bonded-cellular stream (Teradek Bonding Protocol/TRT) plus HLS, MPEG-TS, SRT, RTMP and related protocols to Core and C2C platforms"
+  "standalone_recording": "Full-size SD card, USB drive and NFS"
+  "streaming_protocols": "HLS, MPEG-TS, RIST, RTP Push, RTMP/E-RTMP/RTMPS, RTSP, SRT, WHIP/WHEP, Teradek Cloud Protocol and TRT"
+  "audio": "AAC-LC, MPEG Layer II, OPUS and AC3; up to 8 tracks; 16 embedded SDI channels, 8 HDMI channels, analog TRS input"
+  "os_support": "Standalone operation with web UI, Prism iOS app and OLED display; Core Cloud remote management"
+  "dimensions": "5.9 x 3.9 x 1.3 in (162 x 92 x 35 mm); 23.4 oz (664 g) without plates; milled aluminum"
+  "power": "2-pin locking connector or battery plates, 6 to 28V DC; 20 W nominal, 36 W maximum"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://guide.teradek.com/a/1908076-prism-mobile-5g-dual"
+    "title": "Prism Mobile 5G Dual technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1536480-prism-mobile"
+    "title": "Original Prism Mobile technical specifications (Node II modems, differing HDR/audio/bonding specs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1908079-prism-mobile-5g-single"
+    "title": "Prism Mobile 5G Single technical specifications (single 5G modem, shared encode specs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1862548-prism-mobile-lte"
+    "title": "Prism Mobile LTE technical specifications (Node II LTE modems, shared encode specs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://guide.teradek.com/a/1908084-prism-mobile-5g-gov"
+    "title": "Prism Mobile 5G GOV technical specifications (American-made modems, shared encode specs)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Codec conflict preserved: the codec row states HEVC Main (an 8-bit profile) while the streams row states 10-bit 4:2:2; H.264 4K encode rates are not stated, so no H.264 4K mode is recorded."
+  - "Single 5G (1x internal Node 5G modem), Dual 5G (2x internal Node 5G modems), LTE (Node II LTE modems) and GOV (American-made modems) variants share the stated encode specs per their pages; V/Gold/Gold-26V mounts are covered here with cellular hardware as the difference."
+  - "The original pre-5G Prism Mobile differs (HDR Rec. 2100, stereo AAC-LC, up to 9 bonded inputs, no per-stream 4Kp60 count row) and is covered here for identity only; the recorded 4KDCI p60 modes rest on the 5G/LTE/GOV pages, not the original page."
+  - "Return-video decoding is a licensable add-on, not a second simultaneous program path."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

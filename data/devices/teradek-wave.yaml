@@ -1,0 +1,45 @@
+"id": "teradek-wave"
+"brand": "Teradek"
+"model": "Wave Monitor-Encoder 10-0264"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/wave"
+"summary": "Discontinued 7-inch touchscreen live-streaming monitor-encoder: HDMI input with H.264 encoding to 1080p60 over RTMP(S)/Airmix and Sharelink bonding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance with 7-inch 1080p touchscreen; Ethernet, Wi-Fi and USB-C power; hot-swappable battery plates"
+  "hdmi_input": "HDMI Type-A input and output"
+  "passthrough": "HDMI output; loop semantics not established as capture"
+  "capture_summary": "H.264 stream to 1080p60 with preset resolution/bitrate workflows and multi-destination bonding"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://teradek.com/products/wave"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 with event presets selecting resolution and bitrate per destination"
+  "encoded_host_output": "Simultaneous multi-platform streaming to Facebook, YouTube, Vimeo, Wowza and custom RTMP(S)"
+  "streaming_protocols": "RTMP/S and Airmix with Sharelink bonding"
+  "os_support": "Standalone operation with FlowOS touchscreen workflow"
+  "dimensions": "7-inch 1000-nit LCD touchscreen; tabletop stands and 1/4-20 camera mounting"
+  "power": "Hot-swappable batteries and USB-C wired power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/wave"
+    "title": "Wave Monitor-Encoder product page (1080p60, H.264, HDMI, bonding)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Local file recording is unconfirmed in opened sources, so this record stays an IP encoder."
+  - "The daylight-viewable monitor is integral to the product; the encode specs above are independent of the display."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "documented"
+"research_group": "encoded_oem"

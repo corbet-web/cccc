@@ -1,0 +1,28 @@
+"id": "uray-uhcc-2"
+"brand": "URayTech/URayCoder"
+"model": "UHCC-2"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-275.html"
+"summary": "Dual-HDMI PCIe host capture card, stated up to 1080p without fps or format detail."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x1, compatible with x4, x8 and x16 slots"
+  "hdmi_input": "2 x HDMI with embedded audio"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "Dual-HDMI host capture up to 1080p; fps and pixel format not stated"
+  "capture_modes": []
+  "os_support": "Host application details not established"
+"notes":
+  - "Page states maximum 1080p input and output only, with no frame-rate or pixel-format combination, so no capture mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-275.html"
+    "title": "URayTech UHCC-2 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,29 @@
+"id": "gomax-ex-36k"
+"brand": "GoMax"
+"model": "EX-36K"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/258"
+"origin": "Taiwan"
+"summary": "12G/6G/3G/HD/SD-SDI extender over single-mode SFP fiber, pathological-immune."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone transmitter/receiver pair over single-mode fiber with SFP optics"
+  "sdi_input": "12G/6G/3G/HD/SD-SDI input with auto switching; 12G 2160p60 and SD NTSC/PAL stated"
+  "extension": "Single-mode fiber to 10 km for 3G-SDI"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; fiber baseband transport"
+  "formats": "4:2:2 video sampling stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/258"
+    "title": "GoMax EX-36K SDI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Immunity to pathological patterns per SMPTE RP-198 is claimed."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

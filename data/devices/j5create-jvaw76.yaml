@@ -1,0 +1,30 @@
+"id": "j5create-jvaw76"
+"brand": "j5create"
+"model": "JVAW76"
+"category": "ip_decoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jvaw76"
+"summary": "ScreenCast 4K wireless display receiver dongle; decodes AirPlay, Miracast and Chromecast streams to up to 4K HDMI output stated."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver dongle at the TV; wireless range to 50 ft (15 m) in an open environment"
+  "stream_input": "AirPlay, Miracast and Chromecast wireless display standards over dual-band 2.4 and 5 GHz Wi-Fi stated"
+  "video_output": "HDMI output to the TV with resolutions to 4K stated; 4K needs a compatible 4K TV and content"
+  "capture_summary": "Decode-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "Wireless display decode to HDMI; no baseband capture or encode output"
+  "os_support": "Casts from phones, tablets and laptops over standard cast protocols"
+"capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jvaw76"
+    "title": "j5create JVAW76 ScreenCast 4K Wireless Display Adapter - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only dongle with no wired video input; kept as a decoder while the 4K transmitter bundles are separate extender records."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "root-benchmarks"

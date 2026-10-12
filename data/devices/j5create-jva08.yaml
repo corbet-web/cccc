@@ -1,0 +1,45 @@
+"id": "j5create-jva08"
+"brand": "j5create"
+"model": "JVA08"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jva08"
+"summary": "Quad-HDMI USB capture station with hardware multiview mixing; uncompressed 1080p60 capture stated over a 5 Gbps host link."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen1 host (5 Gbps port required on host); UVC, plug and play"
+  "hdmi_input": "4 x HDMI inputs; stated timings to 1920x1080@60 plus lower PC and SD timings"
+  "passthrough": "1080p60 HDMI PGM loopout stated"
+  "capture_summary": "Uncompressed 1080p60 capture stated; five multiview modes (single, PIP, PBP, Quad 1+3, Quad split)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "5 Gbps USB host port required"
+      "source_url": "https://en.j5create.com/products/jva08"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; USB transfer formats listed as XRGB/YUY2/NV12 on USB 3.0 and YUY2/NV12 on USB 2.0 without per-format rates"
+  "os_support": "Windows 10 and later, macOS 11 and later, Android 7.0 and higher listed"
+  "hdr_capture": "Vendor spec tab states HDR not supported"
+  "audio": "Embedded HDMI audio plus 3.5 mm mic in and speaker out; five volume knobs"
+  "uvc_uac": "UVC stated"
+  "dimensions": "151 x 76 x 47 mm; about 585 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jva08"
+    "title": "j5create JVA08 Quad HDMI Video Capture Station - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Single 1080p60 mode recorded because the page states one capture rate; the XRGB/YUY2/NV12 endpoint list carries no per-format rates so no format is paired into the mode."
+  - "External USB-C charger of 10 W or higher on the power-in port is recommended during use."
+"research_status": "documented"
+"research_group": "root-benchmarks"

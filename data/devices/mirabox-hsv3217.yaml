@@ -1,0 +1,48 @@
+"id": "mirabox-hsv3217"
+"brand": "Mirabox"
+"model": "HSV3217-4K"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://web.archive.org/web/20231208060848/https://miraboxbuy.com/collections/capture-card/products/mirabox-4k-60fps-game-capture-card-usb3-1-type-c-hdmi-capture-card-1080p-60fps-hd-audio-video-capture-device-for-ps4-switch-obs-youtube-streaming-and-recording-compatible-with-windows-mac-os-linux"
+"summary": "USB 3.1 Type-C HDMI box with 1080p60 capture and lag-free loop-out; 4K60 listed as supported."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Type-C; USB-C to USB-C and USB-C to USB-A cables included"
+  "hdmi_input": "HDMI input for consoles; vendor states unencrypted HDMI; 4K60 appears in supported-resolution list without a capture statement"
+  "passthrough": "HDMI lag-free pass-through; rate unstated"
+  "capture_summary": "1080p60 capture; pixel format unstated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20231208060848/https://miraboxbuy.com/collections/capture-card/products/mirabox-4k-60fps-game-capture-card-usb3-1-type-c-hdmi-capture-card-1080p-60fps-hd-audio-video-capture-device-for-ps4-switch-obs-youtube-streaming-and-recording-compatible-with-windows-mac-os-linux"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows 7/8/10, Mac OS Sierra and higher, and Linux claimed"
+  "audio": "3.5 mm microphone and audio ports"
+  "dimensions": "3.7 x 2.5 x 0.86 in; 3.7 oz"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor page lists game consoles as input under unencrypted HDMI."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20231208060848/https://miraboxbuy.com/collections/capture-card/products/mirabox-4k-60fps-game-capture-card-usb3-1-type-c-hdmi-capture-card-1080p-60fps-hd-audio-video-capture-device-for-ps4-switch-obs-youtube-streaming-and-recording-compatible-with-windows-mac-os-linux"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20231208060848/https://miraboxbuy.com/collections/capture-card/products/mirabox-4k-60fps-game-capture-card-usb3-1-type-c-hdmi-capture-card-1080p-60fps-hd-audio-video-capture-device-for-ps4-switch-obs-youtube-streaming-and-recording-compatible-with-windows-mac-os-linux"
+    "title": "Mirabox 4K 60FPS Game Capture Card (HSV3217-4K in box contents) vendor page (archived 2023)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Box contents on the page name the product Game Capture HSV3217-4K, which fixes the model."
+  - "Page title and supported-resolution list mention 4K60, but the explicit capture claim is 1080p60, so no 4K capture mode is recorded."
+  - "A second vendor listing with the same five feature bullets and no model number appears to describe the same hardware and is treated as a duplicate listing, not a separate product."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

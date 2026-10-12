@@ -1,0 +1,35 @@
+"id": "startech-vga2vid2"
+"brand": "StarTech.com"
+"model": "VGA2VID2"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vga2vid2"
+"summary": "USB-powered VGA to composite/S-Video scaler box; converts 1080p VGA input to SD output for legacy TVs and projectors."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone scaler box; USB-powered (Mini-B)"
+  "passthrough": "Composite RCA plus S-Video outputs with NTSC/PAL toggle; strictly one-direction VGA to AV"
+  "capture_summary": "No capture; VGA (to 1080p60/1920x1200) scaling down-conversion to SD composite/S-Video output"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; integrated video scaler circuit"
+  "os_support": "Standalone operation; NTSC/PAL switch plus scan button"
+  "audio": "No audio conversion"
+  "dimensions": "60.5 x 54.0 x 20.0 mm; 46 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vga2vid2"
+    "title": "StarTech.com VGA2VID2 VGA to RCA/S-Video converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vga2vid2_datasheet.pdf"
+    "title": "StarTech.com VGA2VID2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output is stated as 640x480 at 60 Hz in the specs table and 720x480 in the features text; both figures are quoted here."
+  - "Vendor points composite/S-Video-to-VGA users to the VID2VGATV3 for the reverse direction."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

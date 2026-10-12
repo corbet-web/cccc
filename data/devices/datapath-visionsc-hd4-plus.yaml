@@ -1,0 +1,56 @@
+"id": "datapath-visionsc-hd4-plus"
+"brand": "Datapath"
+"model": "VisionSC-HD4+"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-hd4/"
+"summary": "Quad-channel HDMI 1.4 PCIe capture; two channels at 4K60 and two at 1080p60, all independent."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x8 plug-in card"
+  "hdmi_input": "4x HDMI 1.4 (HDMI 1.4, 1.3 and DVI sources); channels 1 and 3 at 297 MHz, channels 2 and 4 at 165 MHz; DVI adapter cables on request"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Channels 1 and 3: 3840x2160p at 60 fps; channels 2 and 4: 1920x1080p at 60 fps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Channels 1 and 3 at 297 MHz; pixel transfer format for that timing not separately bound."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-hd4/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": null
+      "hdr": null
+      "conditions": "Channels 2 and 4 at 165 MHz; pixel transfer format for that timing not separately bound."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-hd4/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw frame output; no onboard H.264/H.265 output documented"
+  "os_support": "Linux, Windows 10, Windows 11, Windows Server 2019 / 2022"
+  "audio": "Embedded audio capture across all four channels"
+  "dimensions": "110mm x 177mm (incl heat sink)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes multiple HDMI/DVI video capture with HDCP support."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-hd4/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-capture-cards/visionsc-range/visionsc-hd4/"
+    "title": "VisionSC-HD4+ product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor states each channel operates independently, so both recorded modes can hold per channel pair simultaneously."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,32 @@
+"id": "blackmagic-sdi-expander-8x12g"
+"brand": "Blackmagic Design"
+"model": "SDI Expander 8x12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "1 RU bidirectional expander converting 8 channels of 12G-SDI to 2110 while returning 8 separate 2110 channels to 12G-SDI over redundant 100G."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "conversion": "8 independent 12G-SDI inputs converted to SMPTE-2110 while a separate set of 8 SMPTE-2110 channels converts back to 12G-SDI at the same time"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded SDI audio per channel and 16 channels embedded audio on each 2110 stream"
+  "host_interface": "1 RU with front LCD, menus and monitoring; USB-C plus 1G NMOS control; dual redundant AC power supplies"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (SDI Expander 8x12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 2110 side uses two 100G Ethernet links with redundancy; SD and HD standards are covered alongside Ultra HD."
+"research_status": "documented"
+"research_group": "professional_capture"

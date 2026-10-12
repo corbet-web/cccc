@@ -1,0 +1,59 @@
+"id": "kiloview-n3-s"
+"brand": "Kiloview"
+"model": "N3-S"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/ndi/n3-s/"
+"summary": "3G-SDI NDI bi-directional converter: SDI up to 1080p60 to NDI High Bandwidth with loop through, decode back to SDI."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone appliance with web UI"
+  "sdi_input": "1x 3G-SDI input up to 1920x1080p60; 1x SDI output for decoding or loop out"
+  "passthrough": "SDI loop through for monitoring during encoding"
+  "capture_summary": "1080p60 SDI to NDI High Bandwidth"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "NDI High Bandwidth encode path; page states 3G-SDI up to 1080p60 converts to NDI HB"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n3-s/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i60 input with 1080i60 output encoding stated on the spec tab; fps is the catalogue representation for interlaced input, not a progressive mode"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n3-s/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ SHQ0/SHQ2 (NDI High Bandwidth only)"
+  "encoded_host_output": "NDI High Bandwidth only"
+  "streaming_protocols": "NDI HB"
+  "decode_output": "Decodes NDI High Bandwidth to 3G-SDI"
+  "audio": "3.5 mm line in/out; 16-channel encode, 8-channel decode"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "dimensions": "100 x 80 x 28 mm; 240 g"
+  "power": "USB PD 5 to 18V or PoE; 6 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/ndi/n3-s/"
+    "title": "Kiloview N3-s 3G-SDI NDI Bi-Directional Converter"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec tab: 1080p60 SDI in/out, SpeedHQ SHQ0/SHQ2, NDI HB only, 8-bit, interlaced 1080i/576i/480i rows."
+"notes":
+  - "The spec tab lists 576i50 and 480i59.94 interlaced rows besides 1080i60; only the 1080i-derived mode is recorded."
+  - "No recording function and no HDR or HDCP statement were found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

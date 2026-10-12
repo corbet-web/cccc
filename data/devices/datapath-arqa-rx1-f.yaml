@@ -1,0 +1,33 @@
+"id": "datapath-arqa-rx1-f"
+"brand": "Datapath"
+"model": "Arqa RX1/F"
+"category": "extender"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/arqa-avoip-with-kvm/arqa-rx1-f/"
+"summary": "HD KVM-over-IP receiver/extender with fibre 1Gb network link; decodes network video to DVI-I output at up to 1920x1200 at 60 Hz."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone endpoint; 1x 1Gb KVM link via SFP+ fibre; 4x USB-A client ports; RS232 via RJ11"
+  "ip_input": "1Gb KVM network link carrying visually lossless compressed video from Arqa transmitters; up to 500 m over OM3"
+  "passthrough": "No loop-through; single DVI-I display output with analogue modes via VGA adapter"
+  "capture_summary": "Decode-only: network video to DVI-I output at up to 1920x1200 at 60 Hz 24-bit"
+  "capture_modes": []
+  "onboard_encoding": "Decode of visually lossless intra-frame Arqa streams; no baseband capture or encode output"
+  "os_support": "Standalone endpoint; Arqa Network Manager on Windows"
+  "audio": "Analogue line in and out, 16-bit 44 kHz 2-channel"
+  "dimensions": "108mm x 40mm x 98mm; 280 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/arqa-avoip-with-kvm/arqa-rx1-f/"
+    "title": "Arqa RX1/F product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Fibre-network receiver sibling of the RX1/C; video specs are identical and only the network medium and reach differ."
+  - "Decode-only endpoint with no baseband video input, so no capture modes are recorded and the output ceiling stays in specs text."
+  - "Up to 16 receivers join one workstation via OneControl; no HDCP behaviour is stated, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,31 @@
+"id": "blackmagic-mini-converter-audio-to-sdi"
+"brand": "Blackmagic Design"
+"model": "Mini Converter Audio to SDI"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "Audio embedder placing 4 channels analog or 8 channels AES/EBU into SD/HD SDI feeds up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "Analog or AES/EBU audio embedded into SD, HD or 3G-SDI video pass-through up to 1080p60"
+  "max_format": "1080p60"
+  "audio": "4 channels balanced analog and 8 channels AES/EBU inputs"
+  "host_interface": "Standalone converter; USB for configuration and updates; mini switches"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (Audio to SDI section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SD/HD model for use without the cost of the Ultra HD 4K variant; 3G-SDI level B rates apply."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,86 @@
+"id": "teradek-vidiu-go"
+"brand": "Teradek"
+"model": "VidiU Go 10-0231-1"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/vidiu-go"
+"summary": "Discontinued bonded-cellular streaming recorder with SDI and HDMI inputs, H.264/HEVC encoding to 1080p60 at up to 12 Mbps and microSD/USB recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; Ethernet, Wi-Fi and 2x USB modem ports with Core/Sharelink bonding"
+  "hdmi_input": "1x HDMI Type-A receptacle, non-HDCP sources only"
+  "sdi_input": "1x 3G-SDI BNC input"
+  "capture_summary": "H.264 (to level 4.2) or H.265 Main (to level 4.1) stream to 1080p60 at 500 Kbps to 12 Mbps with scaler, deinterlacer and frame rate converter"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main, to level 4.1)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://teradek.com/products/vidiu-go"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC (Main, to level 4.1)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://teradek.com/products/vidiu-go"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Base, Main, High, to level 4.2)"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://teradek.com/products/vidiu-go"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Base, Main, High, to level 4.2)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://teradek.com/products/vidiu-go"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 to level 4.2 and H.265 Main to level 4.1, 500 Kbps to 12 Mbps with scaler, deinterlacer and frame rate converter"
+  "encoded_host_output": "Bonded stream over 2x USB Nodes, Ethernet, Wi-Fi and phone hotspots; HEVC convertible to H.264 in Core"
+  "standalone_recording": "Micro SD/SDHC to 32 GB FAT32 and USB FAT32; recordings keep the configured resolution and bitrate"
+  "streaming_protocols": "RTMP and Live:Air"
+  "audio": "AAC-LC; 2-channel embedded HDMI/SDI plus analog line/mic in and headphone output"
+  "os_support": "Standalone operation with front panel, web UI and VidiU app"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI input is specified for non-HDCP sources only."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://cdn.teradek.com/Public/VidiUGo/Docs/Teradek_VidiU_Go_Reference_Guide_v1.0_0619.pdf"
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/vidiu-go"
+    "title": "VidiU Go product page (1080p60, SDI/HDMI, H.264/HEVC)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://cdn.teradek.com/Public/VidiUGo/Docs/Teradek_VidiU_Go_Reference_Guide_v1.0_0619.pdf"
+    "title": "VidiU Go reference guide (spec table, recording, non-HDCP HDMI)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A possible HDMI-only VidiU Go variant is unconfirmed in opened sources and is not given a separate file."
+  - "SRT, MPEG-TS and RTSP reach destinations through Core transcoding and routing, not as native device protocols: the spec table lists RTMP and Live:Air only."
+  - "Bonding needs a Core or Sharelink subscription; without it the unit streams over a single connection."
+  - "Bit depth and HDR are not stated, so both stay null."
+"research_status": "documented"
+"research_group": "encoded_oem"

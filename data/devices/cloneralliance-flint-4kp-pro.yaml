@@ -1,0 +1,65 @@
+"id": "cloneralliance-flint-4kp-pro"
+"brand": "ClonerAlliance"
+"model": "Flint 4KP Pro CA-1490F4P"
+"category": "usb_capture"
+"origin": "US marketed brand; manufacturing origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-pro/"
+"summary": "USB 3.0 capture device with 4K30 SDR or 1080p60 HDR capture and 4K60 HDR passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C with UVC standard; USB 3.0 male to Type-C cable included"
+  "hdmi_input": "HDMI 2.0 input up to 4096x2160 at 60 fps HDR10 and 3840x2160 at 60 fps HDR10; NTSC, PAL"
+  "passthrough": "HDMI pass-through up to 4K60 HDR10 with almost zero latency"
+  "capture_summary": "4K30 SDR or 1080p60 HDR capture to PC"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": false
+      "input": "hdmi"
+      "conditions": "SDR capture; host pixel format per mode not stated"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-pro/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "HDR10 capture; host pixel format per mode not stated"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-pro/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw and uncompressed output formats YUY2, RGB, NV12, P010; no H.264/H.265 output established"
+  "encoded_host_output": "YUY2, RGB, NV12, P010 USB output; up to 140 Mbps supported by software"
+  "standalone_recording": "No"
+  "hdr_capture": "1080p60 HDR10 capture; 4K capture is SDR"
+  "hdr_passthrough": "4K60 HDR10"
+  "vrr": "unknown"
+  "audio": "Line in and mic in with mixing; line out; PCM stereo capture"
+  "os_support": "Windows, Mac, Linux and Android; works with Zoom and Skype directly"
+  "uvc_uac": "UVC standard, plug and play; UAC not independently specified"
+  "latency": "Ultra-low USB latency claimed; no numerical specification"
+  "dimensions": "3.74 x 3.74 x 0.71 inches; 5.5 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-flint-4kp-pro/"
+    "title": "ClonerAlliance Flint 4KP Pro - Professional lag-free 4K@60fps HDR passthrough video game capture device."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Product page showed SOLD OUT on 2026-10-11."
+  - "Host pixel formats are listed device-wide as YUY2, RGB, NV12 and P010 without tying one format to one capture mode, so mode formats are left null."
+"research_status": "documented"
+"research_group": "encoded_oem"

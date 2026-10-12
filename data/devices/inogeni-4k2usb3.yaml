@@ -1,0 +1,70 @@
+"id": "inogeni-4k2usb3"
+"brand": "INOGENI"
+"model": "4K2USB3"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/4k2usb3/"
+"summary": "Single-input HDMI 4K to USB 3.0 converter; uncompressed capture up to 4K30 and 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-B; bus-powered at 5 V / 716 mA"
+  "hdmi_input": "HDMI 1.4a; 4K UHD (3840/4096x2160) at 30 Hz max, lower resolutions to 60 Hz"
+  "capture_summary": "Up to 4K (3840/4096x2160) at 30 fps and 1080p at 60 fps over USB 3.0; MJPEG over USB 2.0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://inogeni.com/product/4k2usb3/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://inogeni.com/product/4k2usb3/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://inogeni.com/product/4k2usb3/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+      "conditions": "USB 2.0 connection; MJPEG over USB 2.0 only on units with serial number 4K2037XXX or later"
+  "onboard_encoding": "Uncompressed YUY2/NV12 output over USB 3.0; MJPEG over USB 2.0; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "2-channel 48 kHz LPCM embedded audio from HDMI"
+  "uvc_uac": "UVC stated"
+  "dimensions": "9.7 x 7.0 x 2.3 cm; 120 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/4k2usb3/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/4k2usb3/"
+    "title": "INOGENI 4K2USB3 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/4k2usb3/?tpl=techspecs"
+    "title": "INOGENI 4K2USB3 technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.atlassian.net/wiki/spaces/TS/pages/691306545/4K2USB3+-+Overview"
+    "title": "INOGENI support center 4K2USB3 overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB 3.0 output codecs are listed as YUY2 4:2:2 and NV12/I420/YV12 4:2:0; YUY2 modes above are representative and NV12-family output is also claimed."
+  - "Hardware scaler, color space, sampling and frame rate conversion are automatic; UHD up-scaling is not supported."
+  - "Support center restates the USB paths as USB 3.0 up to 4K and USB 2.0 1080p MJPEG."
+"research_status": "documented"
+"research_group": "professional_capture"

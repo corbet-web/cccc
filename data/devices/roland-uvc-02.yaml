@@ -1,0 +1,76 @@
+"id": "roland-uvc-02"
+"brand": "Roland"
+"model": "UVC-02 Web Presentation Dock"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/uvc-02/"
+"origin": "Japan"
+"summary": "Desktop HDMI capture dock with pro-audio mixing and YUY2/MJPEG USB output up to 1080p; HDCP input not supported."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-B for video/audio streaming; bus powered, 900 mA"
+  "hdmi_input": "HDMI type A, multi-format with automatic scaling; HDCP not supported"
+  "capture_summary": "1080p, 720p and 640x480 USB output in YUY2 or Motion JPEG at up to 60 fps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Listed USB output resolution in uncompressed format; vendor states a maximum 60 fps."
+      "source_url": "https://proav.roland.com/global/products/uvc-02/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Listed USB output resolution in compressed format; vendor states a maximum 60 fps."
+      "source_url": "https://proav.roland.com/global/products/uvc-02/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Listed USB output resolution in uncompressed format; vendor states a maximum 60 fps."
+      "source_url": "https://proav.roland.com/global/products/uvc-02/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Listed USB output resolution in compressed format; vendor states a maximum 60 fps."
+      "source_url": "https://proav.roland.com/global/products/uvc-02/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed or Motion JPEG output; no onboard H.264/H.265 output documented"
+  "os_support": "Plug and play webcam/audio source with no drivers; setup tool for macOS and Windows"
+  "audio": "XLR microphone with 48 V phantom, headset, AUX in, monitor/headphone out; HDMI embedded stereo; USB stereo 48 kHz 16-bit"
+  "dimensions": "124 x 117 x 52 mm; 460 g"
+"notes":
+  - "The vendor USB resolution list also names 640x480; only the 1080p and 720p rows are recorded as modes."
+  - "Appears as a webcam and audio source in meeting software per the vendor overview."
+"sources":
+  - "url": "https://proav.roland.com/global/products/uvc-02/specifications/"
+    "title": "Roland UVC-02 specifications (HDMI input, USB output formats and resolutions)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI input does not support HDCP, so protected sources cannot be captured."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/uvc-02/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

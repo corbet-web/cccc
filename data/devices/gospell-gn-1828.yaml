@@ -1,0 +1,74 @@
+"id": "gospell-gn-1828"
+"brand": "Gospell"
+"model": "GN-1828"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=168&FId=t3:85:3"
+"origin": "China"
+"summary": "Discontinued 4-channel AVS/AVS+ SD encoder and transcoder; CVBS or SDI inputs, ASI/IP stream inputs, SD output over ASI/IP."
+"specs":
+  "input_interfaces":
+    - "analog"
+    - "sdi"
+    - "ip"
+  "host_interface": "Standalone 1RU appliance; ASI/IP stream I/O over Ethernet"
+  "analog_input": "4 CVBS inputs (BNC) with 8 RCA audio ports on the optional A/V sub-board"
+  "sdi_input": "4 SDI inputs (BNC) on the optional SDI sub-board"
+  "stream_input": "4 ASI and 2 IP inputs carrying MPEG-2/H.264/AVS/AVS+ HD/SD streams for the transcode path"
+  "capture_summary": "AVS/AVS+ SD output at 576i; transcode path also outputs 480i; 2 to 60 Mbps system output"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "IP stream"
+      "codec": "AVS/AVS+"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Interlaced 576i encode output; 480i encode input also listed without an output pairing"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=168&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "IP stream"
+      "codec": "AVS/AVS+"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 576i encode output from the SDI sub-board option"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=168&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "IP stream"
+      "codec": "AVS/AVS+"
+      "bit_depth": null
+      "hdr": null
+      "input": "ip"
+      "conditions": "Interlaced 480i transcode output from ASI/IP stream inputs; encode path outputs 576i only"
+      "source_url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=168&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "AVS/AVS+ SD video with DRA2.0 and MPEG-1 Layer II audio; VBR"
+  "encoded_host_output": "Multiplexed TS output over 2 ASI and 2 IP ports"
+  "audio": "48 kHz input sampling; DRA2.0 and MPEG-1 Layer II output"
+  "os_support": "Standalone operation; management via 1 RJ-45 10/100Base-T port"
+  "dimensions": "483 x 44.5 x 550 mm; about 5 kg"
+"notes":
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued."
+  - "No HDCP statement was found in the archived vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/2019/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=168&FId=t3:85:3"
+    "title": "Archived Gospell GN-1828 AVS+ Encoder/Transcoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Redirect-form archived URL; page content verified as the GN-1828 product page on 2026-10-11."
+  - "url": "https://web.archive.org/web/20191122101819/http://en.gospell.com/products.aspx?id=69&typeid=69&fid=t3:69:3"
+    "title": "2019-11-22 headend listing snapshot showing GN-1828 among Encoder and Transcoder products"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

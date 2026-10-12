@@ -1,0 +1,55 @@
+"id": "ugreen-25854"
+"brand": "UGREEN"
+"model": "25854 / CM716"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "Compact HDMI stick with 4K30 input and 1080p60 capture over USB-A/C."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A and USB-C, USB 2.0 480 Mbps"
+  "hdmi_input": "HDMI, up to 4K@30Hz"
+  "passthrough": "No HDMI loop-out described; preview via host software"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-full-hd-1080p-video-capture-card-4k-hdmi-to-usb-a-c-hdmi-capture-card-usb-2-0capture-video-audio-recording-compatible-with-switch-ps5-xbox-ipados-macbook-incompatible-with-dvd-player-firestick-25854"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Windows 8.1+; macOS; Linux; Android; iPadOS 17+ required for iPad; iPhone unsupported"
+  "hdr_capture": "Not established"
+  "audio": "HDMI embedded audio; 24-bit/48 kHz sampling per reseller spec table"
+  "dimensions": "About 78 x 24 x 10 mm; about 30-35 g per reseller and distributor pages"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Distributor says consoles must have HDCP disabled and protected streaming apps cannot be captured."
+    "scope": "capture"
+    "source_url": "https://www.ugreenindia.com/products/ugreen-full-hd-1080p-video-capture-card-4k-hdmi-to-usb-a-c-hdmi-capture-card-usb-2-0capture-video-audio-recording-compatible-with-switch-ps5-xbox-ipados-macbook-incompatible-with-dvd-player-firestick-25854"
+    "evidence_type": "seller"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.ugreenindia.com/products/ugreen-full-hd-1080p-video-capture-card-4k-hdmi-to-usb-a-c-hdmi-capture-card-usb-2-0capture-video-audio-recording-compatible-with-switch-ps5-xbox-ipados-macbook-incompatible-with-dvd-player-firestick-25854"
+    "title": "UGREEN 25854 distributor page: 4K input, 1080p60 capture"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://101-multimedia.com/product/ugreen-25854-hd-usb-video-capture-card/"
+    "title": "UGREEN 25854 / CM716 reseller spec table: 4K30 input, 1080p60, USB 2.0"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.amazon.com/dp/B0CFQ2BMPZ"
+    "title": "UGREEN 25854 US listing: 4K30 input, 1080p60 capture (currently unavailable)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A third-party seller spec sheet for the 15389 mixes CM716 / 40189 / CM489 identifiers in one model row; the distributor pages keep 25854/CM716 and 40189/CM489 as separate products: https://greenapplecompunet.com/product/ugreen-4k-hdmi-video-capture-card-with-usb-a-usb-c-1080p/"
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

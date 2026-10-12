@@ -1,0 +1,58 @@
+"id": "aja-kona-ip25"
+"brand": "AJA Video Systems"
+"model": "KONA IP25"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/kona-ip25"
+"origin": "United States"
+"summary": "PCIe card for SMPTE ST 2110 uncompressed IP I/O with 4Rx plus 4Tx streams to 4096x2160p."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "PCI Express Gen4 x8 with 2x SFP 10/25GigE media ports plus 1GigE control"
+  "passthrough": "Not applicable; IP essence to host application"
+  "capture_summary": "ST 2110 essence to 4096x2160p60 in 10-bit 4:2:2 and 12-bit 4:4:4; HFR host-dependent"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (SMPTE ST 2110)"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "ip"
+      "conditions": "YCbCr 4:2:2 10-bit table to 60p; up to 4 Rx plus 4 Tx streams with ST 2022-7 redundancy; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/kona-ip25"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream (SMPTE ST 2110)"
+      "codec": null
+      "bit_depth": 12
+      "hdr": null
+      "input": "ip"
+      "conditions": "RGB 4:4:4 12-bit table to 60p; up to 4 Rx plus 4 Tx streams with ST 2022-7 redundancy; HFR host-dependent"
+      "source_url": "https://www.aja.com/products/kona-ip25"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed ST 2110 essence; no H.264/H.265 stated"
+  "encoded_host_output": "ST 2110 essence over 25GigE via AJA SDK; PTP/NMOS on card"
+  "hdr_capture": "SDR/HDR transfer, colorimetry and luminance signaling via SDP file; no per-mode HDR pairing stated"
+  "audio": "Up to 16 Rx plus 16 Tx audio with up to 4 streams per video via ST 2110-30"
+  "os_support": "Desktop Software v17.6 and later (exact OS support per AJA documentation)"
+"notes":
+  - "No baseband SDI or HDMI connector on this card; do not confuse with KONA 25-series SDI cards."
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/kona-ip25"
+    "title": "KONA IP25 product page (ST 2110 streams, raster, HDR, audio)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/kona-ip25/spec-sheet.pdf"
+    "title": "KONA IP25 spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

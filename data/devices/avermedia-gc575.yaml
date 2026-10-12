@@ -4,30 +4,40 @@
 "category": "pcie_capture"
 "origin": "Taiwan"
 "manufacturer_url": "https://www.avermedia.com/uk/product-detail/GC575"
-"summary": "Up to4K144 via Streaming Center; formats YUY2/NV12/RGB24/P010/MJPEG"
+"summary": "Up to 4K144 via Streaming Center; 4K60 baseline; formats YUY2/NV12/RGB24/P010/MJPEG"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 output documented"
   "encoded_host_output": "Raw pixel formats and/or MJPEG; H.264/H.265 not established"
-  "host_interface": "PCIe Gen3 ×4"
-  "hdmi_input": "HDMI2.1"
-  "passthrough": "2160p144 HDR/VRR;1440p240;1080p360"
-  "capture_summary": "Up to4K144 via Streaming Center; formats YUY2/NV12/RGB24/P010/MJPEG"
+  "host_interface": "PCIe Gen 3 x4"
+  "hdmi_input": "HDMI 2.1"
+  "passthrough": "2160p144 HDR/VRR; 1440p240; 1080p360"
+  "capture_summary": "Up to 4K144 via Streaming Center; 4K60 baseline; formats YUY2/NV12/RGB24/P010/MJPEG"
   "capture_modes":
     - "width": 3840
       "height": 2160
       "fps": 144
-      "format": "4K144 advertised; codec confirmation pending manufacturer format matrix"
+      "format": null
       "codec": null
       "os": "Windows Streaming Center"
+      "conditions": "4K144 via Streaming Center; per-format matrix pending"
+      "source_url": "https://www.avermedia.com/uk/product-detail/GC575"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
       "source_url": "https://www.avermedia.com/uk/product-detail/GC575"
       "evidence_type": "manufacturer"
   "hdr_capture": "HDR10/P010 supported, rate limits pending"
   "hdr_passthrough": "Yes"
   "vrr": "Yes"
-  "os_support": "Windows10/11 x64"
+  "os_support": "Windows 10/11 x64"
   "edid_controls": "Merge/Copy/Internal via Assist Central Pro"
   "audio": "5.1 Windows capture; LPCM stereo only"
-  "dimensions": "121×160.5×21.5mm"
+  "dimensions": "121 x 160.5 x 21.5 mm"
 "chipset_claims": []
 "hdcp_claims":
   - "statement": "Protected Blu-ray/streaming HDMI cannot be captured even with HDCP disabled in Assist Central Pro; option changes source handshake, not protected-content bypass."
@@ -52,17 +62,18 @@
   - "url": "https://www.avermedia.com/uk/product-detail/GC575"
     "title": "Live Gamer 4K 2.1 GC575 specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
   - "url": "https://www.avermedia.com/uk/support/faq/Z71K716p"
     "title": "HDCP FAQ"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
   - "url": "https://shop-us.avermedia.com/products/avermedia-live-gamer-4k-2-1-gc575"
     "kind": "seller"
     "title": "Offer reference"
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
-"notes": []
+"notes":
+  - "Per-format 4K144 frame-rate matrix (YUY2/NV12/RGB24/P010/MJPEG) is still pending; modes carry no format."
 "research_status": "partial"
 "research_group": "professional_capture"

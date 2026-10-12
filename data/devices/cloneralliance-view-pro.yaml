@@ -1,0 +1,59 @@
+"id": "cloneralliance-view-pro"
+"brand": "ClonerAlliance"
+"model": "ViewPro CA-997VP"
+"category": "standalone_recorder"
+"origin": "Cloner Alliance Inc.; marketed as US brand; ODM origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-view-pro/"
+"summary": "Standalone 1080p60 H.264 recorder with 7-inch LCD and HDMI, VGA, AV and YPbPr inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+    - "analog"
+  "host_interface": "Micro-B to PC recording and streaming via ClonerAlliance Helper"
+  "hdmi_input": "HDMI input up to 3840 x 2160 at 30p; 1080p inputs including 50i and 60i"
+  "vga_input": "VGA input via MMI cable"
+  "analog_input": "AV composite and YPbPr component inputs via MMI cable; NTSC, PAL"
+  "passthrough": "HDMI pass-through output; output resolutions up to 1920 x 1080 at 60p; passthrough latency not stated"
+  "capture_summary": "1080p60 MP4 H.264 standalone recording"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MP4 standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Accepts 4K30 or 1080p sources; records at up to 1080p60"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-view-pro/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4/H.264, up to 18 Mbps"
+  "encoded_host_output": "PC recording via ClonerAlliance Helper or OBS Studio; host codec not established"
+  "standalone_recording": "USB flash drive up to 512 GB, external hard disk up to 8 TB or SD card up to 512 GB; FAT32, NTFS, exFAT; GPT, MBR"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio; MIC IN and LINE IN"
+  "os_support": "PC recording via bundled helper software; OS list not stated on product page"
+  "uvc_uac": "UVC standard claimed with ultra-low latency; UAC not independently specified"
+  "schedule_recording": "Supported"
+  "display": "7-inch LCD for recording without a TV"
+  "dimensions": "8.7 x 4.3 x 0.8 inches; 16 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-view-pro/"
+    "title": "ClonerAlliance ViewPro, Portable 1080p@60fps HDMI Video Recorder and Playback with 7 inch LCD, AV/VGA/YPbPr Inputs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording resolution for the VGA, AV and YPbPr inputs is not stated per input; only the HDMI path is recorded as an explicit 1080p60 mode."
+  - "Comparison table lists recorded resolution 1080p60/720p and bitrate up to 18 Mbps."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,55 @@
+"id": "yuan-sc550n1-mc-hdv"
+"brand": "YUAN"
+"model": "SC550N1 MC HDV"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/153"
+"summary": "Single-channel MiniPCIe combo capture card with HDMI, DVI-I and YPbPr wafer inputs; 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "analog"
+  "host_interface": "MiniPCIe 30x50.95 mm, PCIe x1"
+  "hdmi_input": "1x HDMI plus 1x DVI-I and 1x YPbPr through on-board wafer connection"
+  "passthrough": "Video output N/A"
+  "capture_summary": "1080p60 raw capture on HDMI/DVI and YPbPr inputs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/153"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "YPbPr input"
+      "source_url": "https://www.yuan.com.tw/product/153"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 2.6.14+ and Linux ARM including Jetson listed"
+  "audio": "HDMI embedded audio plus analog audio pair through wafer connection; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/153"
+    "title": "YUAN SC550N1 MC HDV specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Other MiniPCIe variants (SC400N1 MC, SC550N1 MC SDI/AIO, SC542N1 MC, SC540N1 MC) share the same architecture and are not separately recorded yet."
+"research_status": "partial"
+"research_group": "professional_capture"

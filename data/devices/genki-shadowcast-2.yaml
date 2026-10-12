@@ -1,0 +1,84 @@
+"id": "genki-shadowcast-2"
+"brand": "Genki"
+"model": "ShadowCast 2"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.genkithings.com/products/shadowcast-2"
+"summary": "Direct-plug HDMI capture dongle with USB-C 3.2 host link, 1440p30 and 1080p60 capture and no loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 cable included; 5 Gbps; USB-C 3.0+ port recommended on the host"
+  "hdmi_input": "HDMI input accepting up to a 4K60 source"
+  "passthrough": "No HDMI loop output described; single HDMI plug with USB-C host cable"
+  "capture_summary": "1440p30; 1080p60"
+  "capture_modes":
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Requires a USB-C 3.2 host port"
+      "source_url": "https://web.archive.org/web/20240921011225/https://www.genkithings.com/products/shadowcast-2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://web.archive.org/web/20240921011225/https://www.genkithings.com/products/shadowcast-2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "OBS walkthrough for ShadowCast 2 with a docked Switch source"
+      "source_url": "https://www.genkithings.com/blogs/blog/setting-up-the-genki-shadowcast-2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoding documented"
+  "os_support": "Windows, Linux, Mac, Android and iPadOS per vendor FAQ; Genki Arcade and Genki Studio apps offered"
+  "weight": "10 g stated"
+  "uvc_uac": "Presents as a webcam-style video and audio source; plug and play with no drivers"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor FAQ says a black feed is likely HDCP and tells PS4 and PS5 users to turn off Enable HDCP first."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20240921011225/https://www.genkithings.com/products/shadowcast-2"
+  - "statement": "Vendor guide says the HDCP handshake often prevents recording and streaming from the console with ShadowCast, so HDCP must be disabled on the source."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.genkithings.com/blogs/blog/mastering-the-art-of-hdcp-disabling-unlocking-game-console-compatibility-with-shadowcast"
+"sources":
+  - "url": "https://web.archive.org/web/20240921011225/https://www.genkithings.com/products/shadowcast-2"
+    "title": "Genki ShadowCast 2 product page (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.genkithings.com/blogs/blog/setting-up-the-genki-shadowcast-2"
+    "title": "Setting up Genki ShadowCast with OBS and Genki Arcade"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.genkithings.com/blogs/blog/mastering-the-art-of-hdcp-disabling-unlocking-game-console-compatibility-with-shadowcast"
+    "title": "Unlocking HDCP: How to Use the ShadowCast 2 (Pro) with your PS5"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued: the live vendor page is gone and the Capture and Stream collection now lists only the 3 Pro and 2 Pro."
+  - "The 4K60 figure is the maximum accepted HDMI input, not a capture mode; capture is stated only as 1440p30 and 1080p60."
+  - "Pixel format for the 1440p30 and generic 1080p60 modes is not stated, so format and bit depth stay null; the OBS walkthrough separately gives an explicit 1080p60 YUY2 combination."
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

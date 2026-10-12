@@ -1,0 +1,26 @@
+"id": "atomos-connect-repeat-sdi"
+"brand": "Atomos"
+"model": "Connect Repeat SDI"
+"category": "extender"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/converters"
+"summary": "SDI extender taking 3G/HD/SD-SDI sources beyond 200 m over coax cable."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone extender; locking DC power with AC adapter or USB power; removable mounting ears"
+  "sdi_input": "3G/HD/SD-SDI input"
+  "conversion": "SDI repeater extending 3G/HD/SD-SDI sources beyond 200 m over SDI coax cable"
+  "power": "Locking DC power; AC adapter or USB power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20181230074548/https://www.atomos.com/converters"
+    "title": "Atomos Connect Converters overview listing all 15 models (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An SDI repeater for cable-length extension rather than a format converter, so it uses the extender category."
+"research_status": "documented"
+"research_group": "professional_capture"

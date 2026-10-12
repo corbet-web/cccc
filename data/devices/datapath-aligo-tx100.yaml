@@ -1,0 +1,60 @@
+"id": "datapath-aligo-tx100"
+"brand": "Datapath"
+"model": "Aligo TX100"
+"category": "ip_encoder"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-tx100-transmitter/"
+"summary": "4K AV-over-IP transmitter with one HDMI 2.0 and three HDMI 1.4 inputs; 4K60 on input 1 and HD streams on inputs 2 to 4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone endpoint; 1x 10Gb SFP+ fibre streaming port plus 1x 1Gb RJ45 control/management/streaming port"
+  "hdmi_input": "1x HDMI 2.0 and 3x HDMI 1.4 inputs; single 4K input or 4x HD inputs; 600 MHz pixel clock on input 1, 150 MHz on inputs 2 to 4"
+  "passthrough": "Loop-through for local monitoring of a 4K workstation"
+  "capture_summary": "4K stream examples 3840x2160p and 4096x2160p at 60 Hz; HD stream examples 1920x1080p, 1920x1200p and 2048x1080p at 60 Hz"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": "DS10G/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Input 1 (HDMI 2.0) 4K stream; DS10G lossless over 10Gb plus H.264 SQX at source resolution; 4096x2160p at 60 Hz listed as the alternate 4K example."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-tx100-transmitter/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": "DS10G/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Inputs 2 to 4 (HDMI 1.4) HD stream example; progressive scan only, interlaced not supported."
+      "source_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-tx100-transmitter/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "DS10G visually lossless low-latency encoding over 10Gb plus H.264 SQX streaming at source resolution per port"
+  "encoded_host_output": "Multicast-capable IP streams (IGMPv2); SQX streams to 1G endpoints; AES encryption and genlock in Direct Connect mode"
+  "os_support": "Standalone endpoint; managed over network"
+  "audio": "Stereo HDMI embedded audio per input, independently routable; up to four PCM channel pairs to 96 kHz"
+  "dimensions": "205mm x 162mm x 34mm; 1 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP v2.2 or v1.4 on input 1 and HDCP 1.4 only on inputs 2 to 4."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-tx100-transmitter/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/video-distribution-kvm/aligo-tx100-transmitter/"
+    "title": "Aligo TX100 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter/encoder endpoint of the Aligo 4K IP KVM system; low-latency KVM per source via USB 2.0 host ports."
+  - "Listed stream timings are vendor-stated typical input/stream examples transported as IP, recorded here as encode modes."
+"research_status": "documented"
+"research_group": "professional_capture"

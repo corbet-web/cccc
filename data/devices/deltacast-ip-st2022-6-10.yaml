@@ -1,0 +1,42 @@
+"id": "deltacast-ip-st2022-6-10"
+"brand": "Deltacast"
+"model": "DELTA-ip-ST2022-6 10"
+"category": "ip_decoder"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip-st2022-6-10/"
+"summary": "Single-channel ST 2022-6 IP capture card with dual 10GbE SFP."
+"specs":
+  "host_interface": "PCIe Gen2 x8; low-profile, half-length"
+  "ip_input": "Single-channel IP ST 2022-6 capture; dual 10GbE SFP with ST2022-7 redundancy; genlock reference"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Single-channel IP ST 2022-6 capture; video transport per ST 2022-6 with ST 2022-7 redundancy; proxy capture scaler"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080i, 1080p and 1080psf listed from 23.98 to 60. No UHD stated on this page. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip-st2022-6-10/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "IP-to-host receive path with proxy capture scaler; no H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/ip-cards/delta-ip-st2022-6-10/"
+    "title": "DELTA-ip-ST2022-6 10 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page carries a discontinuation banner."
+  - "No baseband SDI or HDMI I/O on this card."
+  - "Transmit-only sibling DELTA-ip-ST2022-6 01 is out of scope and not recorded."
+  - "No HDR or HDCP behaviour is stated on the vendor page, so neither is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,30 @@
+"id": "datavideo-nvd-35-mark-ii"
+"brand": "Datavideo"
+"model": "NVD-35 MARK II"
+"category": "ip_decoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/global/product/NVD-35+MARK+II"
+"summary": "SDI IP video decoder with SRT support; decodes up to 1080p60 with real-time flip and rotate."
+"specs":
+  "host_interface": "10/100M Ethernet stream input; standalone appliance with remote control"
+  "capture_modes": []
+  "os_support": "Standalone operation with web UI plus TCP/IP socket commands"
+  "audio": "SDI embedded audio plus 2x RCA analog stereo out"
+  "video_output": "SDI (digital) plus composite (analog); decode resolution up to 1080p60/50"
+  "stream_input": "SRT caller, RTSP, RTMP pull and push, HLS, MPEG-TS, UDP raw; direct decode from YouTube Live, Twitch, Dailymotion and major CDNs"
+  "dimensions": "220 x 143 x 47 mm; 1 kg"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://datavideo.com/global/product/NVD-35+MARK+II"
+    "title": "Datavideo NVD-35 MARK II SDI IP Video Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "Distinct hardware revision from the NVD-35: decode limit rises from 1080p30 to 1080p60 and SRT support is added."
+"research_status": "documented"
+"research_group": "professional_capture"

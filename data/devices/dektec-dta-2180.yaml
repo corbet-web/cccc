@@ -1,0 +1,60 @@
+"id": "dektec-dta-2180"
+"brand": "DekTec"
+"model": "DTA-2180"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2180/"
+"summary": "Low-latency H.264/MPEG-2 HD encoder PCIe card with HD-SDI and HDMI inputs and ASI output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "PCIe x1 with 6-pin external power connector"
+  "sdi_input": "HD-SDI input port; encoded transport stream leaves via ASI output and PCIe"
+  "hdmi_input": "HDMI 1.4a input for encoding a graphics card or desktop output"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p to p30, 1080i, 720p and SD in H.264/AVC or MPEG-2 Video, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p up to p30 explicitly listed; encoder also offers MPEG-2 Video; 8-bit 4:2:0 stated."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2180/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p up to p30 explicitly listed; HDMI input intended for encoding a PC graphics output; encoder also offers MPEG-2 Video; 8-bit 4:2:0 stated."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2180/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time H.264/AVC High and Main to level 4.1 or MPEG-2 Video at 256 kbps to 80 Mbps with 150 to 650 ms latency; optional AC3, AAC and MPEG-1 Layer II audio encoding"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14; DtEnc control application Windows only"
+  "audio": "Up to 8x stereo or 2x 5.1 audio encoding; closed captions, AFD and VITC ancillary support"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2180/"
+    "title": "DTA-2180 product page: H.264 HD encoder with HD-SDI and HDMI inputs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "525i, 625i, 720p and 1080i inputs are also listed but recorded only in the capture summary, not as separate modes."
+  - "The page marks the DTA-2180 obsolete and advises against new designs."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

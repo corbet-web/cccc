@@ -1,0 +1,37 @@
+"id": "datapath-dpadapt"
+"brand": "Datapath"
+"model": "DPadapt"
+"category": "converter"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/components-accessories/components-accessories-overview/displayport-accessories/"
+"summary": "Active DisplayPort to single-link DVI-D converter module; up to 165 Mpixel/s over long input cable runs, cable-powered."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Inline module, 54mm x 56mm; 1.1 W powered from the DisplayPort cable, no external supply"
+  "displayport_input": "DisplayPort 1.1a over 4 lanes accepting long input cables (20 m Datapath cable plus 5 m DVI output cable for a 25 m run)"
+  "dvi_output": "Single-link DVI-D version 1.0 output at up to 165 Mpixel/s"
+  "passthrough": "Converts to DVI-D output; 40 m DisplayPort reach when combined with a DPextend module"
+  "capture_summary": "Conversion-only: DisplayPort input to single-link DVI-D at up to 165 Mpixel/s; no capture timing stated"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; active protocol conversion"
+  "os_support": "Passive to the host; designed for Datapath ImageDP4 graphics card outputs"
+  "audio": "Audio handling not separately stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP support for the DPadapt module."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "source_url": "https://www.datapath.co.uk/datapath-products/components-accessories/components-accessories-overview/displayport-accessories/"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/components-accessories/components-accessories-overview/displayport-accessories/"
+    "title": "DisplayPort Accessories (DPextend and DPadapt) product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold as DPadapt10/15/20 bundles differing only in included cable length (10, 15 or 20 m); this record covers the module itself."
+  - "No capture modes are recorded: the 165 Mpixel/s ceiling is a pixel rate, not a resolution timing, and the 1920x1200 at 60 fps line on the page belongs to separate passive DP-DVI/DP-VGA adapters, so combining them would invent a mode."
+"research_status": "documented"
+"research_group": "professional_capture"

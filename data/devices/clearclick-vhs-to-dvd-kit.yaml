@@ -1,0 +1,40 @@
+"id": "clearclick-vhs-to-dvd-kit"
+"brand": "ClearClick"
+"model": "VHS to DVD Kit For PC and Mac"
+"category": "usb_capture"
+"manufacturer_url": "https://www.clearclick.com/products/vhs-to-dvd-kit-for-pc-mac-convert-any-video-tape-to-digital-format"
+"origin": "Brand origin not verified"
+"summary": "Discontinued USB capture kit for composite AV tape sources with 640x480 PC capture software; not for HD or HDMI."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB capture device with 3-RCA cable; PC and Mac host software"
+  "passthrough": "No passthrough stated on the page"
+  "capture_summary": "640x480 PC capture via included software; Mac capture path resolution unstated"
+  "capture_modes":
+    - "width": 640
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "PC recording via included software"
+      "source_url": "https://www.clearclick.com/products/vhs-to-dvd-kit-for-pc-mac-convert-any-video-tape-to-digital-format"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Host-dependent capture; onboard codec unstated"
+  "os_support": "PC: Windows 10, 8, 7 or Vista with included NCH Golden Videos software; Mac: OS X 10.9 or higher using built-in capture with included Burn DVD software"
+"notes":
+  - "The page is marked sold out; the record is kept for the discontinued hardware."
+  - "Analog-only inputs carry no HDCP statement."
+  - "A legacy Mac-only VHS to DVD kit variant was listed but its page was not opened, so it is not recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/vhs-to-dvd-kit-for-pc-mac-convert-any-video-tape-to-digital-format"
+    "title": "VHS to DVD Kit For PC and Mac"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

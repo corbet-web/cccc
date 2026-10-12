@@ -1,0 +1,57 @@
+"id": "matrox-mxo2-le"
+"brand": "Matrox Video"
+"model": "MXO2 LE (HDMI/SDI/analog I/O)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Host-tethered HD/SD capture and playback box with HDMI, SDI and analog I/O plus genlock."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Tethered box via PCIe host adapter or ExpressCard/34; AC or field-battery power"
+  "hdmi_input": "1x HDMI HD 10-bit (YUV/RGB) with 8 embedded audio channels; plus SDI, component, S-Video and composite"
+  "passthrough": "Up to five simultaneous HD/SD outputs over HDMI, SDI and analog with hardware conversion"
+  "capture_summary": "HDMI capture up to 1080p30 into host NLE codecs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "1080p input up to 30 per spec table; host capture codec varies by application"
+      "source_url": "http://www.softstudio.info/mxo2/mxo2le/specyfikacjamxo2mini.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "Base model captures to host codecs; LE MAX variant adds H.264 acceleration hardware"
+  "os_support": "Mac Final Cut Studio and PC Adobe Premiere Pro workflows"
+  "audio": "XLR balanced and RCA unbalanced plus up to 8 channels of embedded HDMI/SDI audio"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Guide states HDCP sources are not supported on the HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mxo2_le_installation_and_user_guide.pdf"
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mxo2_le_datasheet.pdf"
+    "title": "MXO2 LE datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://www.softstudio.info/mxo2/mxo2le/specyfikacjamxo2mini.html"
+    "title": "MXO2 LE technical specifications (Matrox spec table, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_mxo2_le_installation_and_user_guide.pdf"
+    "title": "MXO2 installation and user guide with input tables (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy product; input format table taken from a seller mirror of the Matrox spec table, vendor datasheet confirms the HDMI/SDI/analog I/O."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,84 @@
+"id": "acasis-ac-vs041"
+"brand": "ACASIS"
+"model": "AC-VS041"
+"category": "pcie_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/pages/acasis-product-drivers"
+"summary": "M.2 PCIe HDMI 2.0 capture card with loop-out, up to 4K60 capture stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "M.2 PCIe; card states PCIe 2.0 x4, 20 Gb/s transmission bandwidth"
+  "hdmi_input": "Single HDMI 2.0 input with HDMI loop-out; adaptive resolution input stated"
+  "passthrough": "HDMI loop-out stated; rate not stated"
+  "capture_summary": "4K60, 2K144, 1080p120, 1080p144 and 1080p240 capture stated; YUY2 output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS041_Manual.pdf?v=1716257317"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 144
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Vendor labels this resolution 2K; exact pixel dimensions not stated"
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS041_Manual.pdf?v=1716257317"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS041_Manual.pdf?v=1716257317"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 144
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS041_Manual.pdf?v=1716257317"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS041_Manual.pdf?v=1716257317"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "encoded_host_output": "YUY2 host output stated"
+  "os_support": "Windows 10 and 11, 32-bit and 64-bit; Linux stated"
+  "audio": "Single HDMI embedded audio capture"
+  "power": "5.0 W or less stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS041_Manual.pdf?v=1716257317"
+    "title": "ACASIS AC-VS041 user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.acasis.com/pages/acasis-product-drivers"
+    "title": "ACASIS capture card drivers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No live acasis.com product page found; model confirmed by the vendor manuals index and driver listing AC-VS041 (2HDMI-4K60)."
+  - "Driver listing name suggests two HDMI channels while the manual describes one input plus loop-out; recorded as one input with loop-out per the manual."
+  - "Manual states 1080i hardware de-interlacing and 3D noise reduction as processing features, not capture modes."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

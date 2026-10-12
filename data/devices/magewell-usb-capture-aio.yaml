@@ -1,0 +1,58 @@
+"id": "magewell-usb-capture-aio"
+"brand": "Magewell"
+"model": "USB Capture AIO"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-capture-aio"
+"summary": "Multi-input USB 3.0 box; HDMI input to 1080p60 with 1080p60 raw capture in YUY2, UYVY, RGB24 and RGB32."
+"specs":
+  "input_interfaces":
+    - "dvi"
+    - "hdmi"
+    - "sdi"
+    - "vga"
+    - "analog"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "host_interface": "USB 3.0, compatible with USB 2.0 and USB 3.1 Gen 1"
+  "hdmi_input": "DVI-I input carrying DVI 1.0 and HDMI 1.4a signals; 225 MHz receiver, input up to 2048x1080p60 4:4:4; also SDI, VGA, component, S-video and composite inputs"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1920x1080p up to 60 fps (75 fps output timing listed); 1280x720p up to 120 fps output timing; YUY2, UYVY, RGB24, RGB32"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "HDMI input path; box also captures SDI, VGA, component, S-video and composite."
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-aio"
+      "evidence_type": "manufacturer"
+  "os_support": "Windows, Linux, macOS and ChromeOS"
+  "edid_controls": "Custom EDID"
+  "audio": "HDMI embedded up to 8-channel input; stereo capture; 3.5 mm line in"
+  "dimensions": "116 x 116 x 32 mm"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals and names this model among the affected USB Capture products."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-capture-aio"
+    "title": "USB Capture AIO specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "One channel is captured at a time from the selected input; HDMI, SDI and analog inputs were not tested together."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,44 @@
+"id": "osprey-talon-og-3g-2e"
+"brand": "Osprey Video"
+"model": "Talon OG-3G-2E"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/talon-opengear-encoders"
+"summary": "Dual-channel openGear 3G-SDI streaming encoder card for 1080p60 H.264/H.265."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Dual Gigabit Ethernet (RJ45 plus openGear frame); openGear card needing a Ross Video frame"
+  "sdi_input": "2 3G-SDI inputs on HD-BNC; 1080p to 60 fps; 16 embedded audio channels per input"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Dual 1080p60 H.264/H.265 to 100 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "source_url": "https://www.ospreyvideo.com/talon-opengear-encoders"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC) and H.265 (HEVC) to 100 Mbps, VBR and CBR"
+  "encoded_host_output": "H.264/H.265 over RTMP(S), UDP, RTP, RTSP, Zixi, SRT and WHIP; NVME and network archiving"
+  "os_support": "Standalone card; browser-based control via openGear Dashboard"
+  "audio": "Embedded SDI audio; AAC-LC and OPUS encoding; 44.1 and 48 kHz"
+  "hdr_capture": "HDR (HLG) listed under color; not tied to a specific encode mode, so mode HDR is left null"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/talon-opengear-encoders"
+    "title": "Talon openGear encoders product page (OG-3G-2E, SKU 95-00527)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Interlaced encoding is supported only HEVC point-to-point between Talon encoders/decoders and validated third-party decoders or CDNs."
+  - "The card needs a Ross Video OG-X-FR, OG-3-FR or DFR8321 frame, or the standalone Flex chassis."
+"research_status": "documented"
+"research_group": "professional_capture"

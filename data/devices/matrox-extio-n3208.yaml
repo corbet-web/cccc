@@ -1,0 +1,40 @@
+"id": "matrox-extio-n3208"
+"brand": "Matrox Video"
+"model": "Extio N3208 IP KVM extender (XTO3-N3208TX/RX)"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/ip-kvm-extenders-switches/extio-n3208/"
+"summary": "Dual-DisplayPort IP KVM pair carrying two 1920x1200 or one 2560x1600 desktop with USB and audio over standard GbE."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "capture_modes": []
+  "displayport_input": "2x DisplayPort 1.1 inputs on the transmitter appliance (mini-DisplayPort on the PCIe card variant); receiver provides 2x DisplayPort 1.1 outputs; transmitter appliance adds a DisplayPort 1.1 local output"
+  "video_support": "Up to 2560x1600 at 60 Hz on one display or 2x 1920x1200 at 60 Hz; RGB 8:8:8 and YUV 4:4:4"
+  "host_interface": "RJ45 plus SFP cage on each appliance; transmitter also ships as a PCIe x8 (x16 mechanical) card; USB-B host link"
+  "extension": "Point-to-point or KVM matrix over LAN, private WAN or internet on 1GbE; 100 m on Cat5e/6; fiber via SFP to 550 m multi-mode or 10 km single-mode"
+  "audio": "DisplayPort embedded digital audio; analog line in/out on appliances with microphone-in and headphone-out at the receiver"
+  "usb": "High-speed USB 2.0 for HID, mass storage, smart-card readers, industrial keyboards and USB audio devices"
+  "network": "1000Base-T with unicast, multicast and multi-unicast routing; IPv4/IPv6 with DHCP or static addressing; link redundancy on appliances"
+  "management": "Extio Central Manager with connection broker, OSD previews and hotkeys; aggregator and tile-view multi-system control; AES-128 hardware encryption with Active Directory, HTTPS, IPSec VPN and multi-factor authentication options"
+  "os_support": "Central Manager on 64-bit Windows 10 plus older Windows and Server releases per datasheet; no software installed on source hosts"
+  "dimensions": "Half-rack 1U appliances; external lockable PSU; rack and under-desk mounting sold separately"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/product/ip-kvm-extenders-switches/extio-n3208/"
+    "title": "Extio N3208 product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-extio-3-series-datasheet.pdf"
+    "title": "Extio 3 series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Recorded as an extender with empty capture modes because it transports desktops over IP instead of capturing to a host."
+  - "Quad-display and 4K timings belong to the N3408 sibling record, not this dual-display model."
+  - "TAA-compliant SKU is a related procurement variant; KMLync switch is a compatible sold-separately accessory."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

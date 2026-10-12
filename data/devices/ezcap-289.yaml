@@ -1,0 +1,44 @@
+"id": "ezcap-289"
+"brand": "ezcap"
+"model": "289 HD Lecture Capture"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap289"
+"summary": "Classroom and meeting recorder for HDMI and VGA with built-in microphone."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+  "host_interface": "USB host port for storage; no PC streaming claimed"
+  "hdmi_input": "HDMI"
+  "passthrough": "HDMI 1080p60 plus VGA loop-through stated"
+  "capture_summary": "Standalone 1080p30 H.264 MP4 up to 16 Mbps; upscaling unsupported"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap289"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and AAC MP4 up to 16 Mbps at 1080p30; 2 GB per file"
+  "encoded_host_output": "Live encoded USB output not established"
+  "standalone_recording": "MP4 to USB flash drive or portable HDD; FAT32 and NTFS; exFAT unsupported"
+  "audio": "Built-in microphone plus mute and gain buttons stated"
+  "dimensions": "115 x 115 x 28 mm; 185 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap289"
+    "title": "ezcap289 HD Lecture Capture official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "1080p50 and 1080p60 are input and passthrough only; capture excludes them."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

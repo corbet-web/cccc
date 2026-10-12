@@ -1,0 +1,62 @@
+"id": "deltacast-h4k-elp-20"
+"brand": "Deltacast"
+"model": "DELTA-h4k-elp 20"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://web.archive.org/web/20211203150929/https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-h4k-elp-20"
+"summary": "Discontinued dual-input HDMI 1.4b capture card; 4K 4:2:0 8-bit to 60Hz and 1080p to 120Hz."
+"specs":
+  "host_interface": "PCIe Gen2 x4; low-profile, half-length"
+  "hdmi_input": "2 HDMI inputs (Type A); spec table HDMI 1.4b 300MHz TMDS, while intro text describes HDMI 2.0 4:2:0 formats for 4K/UHD to 60Hz"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "1080p to 120Hz; 4K 4:2:0 8-bit to 60Hz or 4K to 30Hz; some modes single-channel only"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YCbCr 4:2:0"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Vendor states 3840x2160 and 4096x2160 to 60Hz in 4:2:0 8-bit, or to 30Hz; page notes only one channel for 4K60 YUV 4:2:0, 4K30 RGB 4:4:4 and 1080p120 RGB 4:4:4. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://web.archive.org/web/20211203150929/https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-h4k-elp-20"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Vendor states 1080p to 120Hz and 1080p 3D to 60Hz; page notes only one channel for 1080p120 RGB 4:4:4."
+      "source_url": "https://web.archive.org/web/20211203150929/https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-h4k-elp-20"
+      "evidence_type": "manufacturer"
+    - "width": 1600
+      "height": 1200
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Graphic resolutions stated up to 1600x1200 at 60Hz."
+      "source_url": "https://web.archive.org/web/20211203150929/https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-h4k-elp-20"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the archived page"
+  "audio": "8 audio channels per port per archived page"
+  "input_interfaces":
+    - "hdmi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20211203150929/https://www.deltacast.tv/products/developer-products/dvihdmi-cards/delta-h4k-elp-20"
+    "title": "DELTA-h4k-elp 20 archived product page (December 2021)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Manufacture discontinued with last-time-buy December 31 2021; successor is DELTA-h4k2-elp 20, recorded separately."
+  - "Absent from the current vendor catalogue, which is the basis for discontinued status."
+  - "No HDCP behaviour is stated on the archived page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,26 @@
+"id": "avedio-links-1x4-hdmi-splitter-6115"
+"brand": "Avedio Links"
+"model": "1 in 4 Out HDMI Splitter 6115"
+"category": "distribution"
+"manufacturer_url": "https://avediolinks.com/products/avedio-links-1-in-4-out-hdmi-splitter"
+"origin": "Brand origin not verified"
+"summary": "1x4 HDMI splitter copying one source to 4 identical 4K displays."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; USB powered, adapter not included"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "other_features": "1 HDMI input, 4 HDMI outputs; 4Kx2K UHD stated; does not connect HDMI audio devices"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://avediolinks.com/products/avedio-links-1-in-4-out-hdmi-splitter"
+    "title": "Avedio Links 1 in 4 Out HDMI Splitter 6115 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found on the opened brand page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

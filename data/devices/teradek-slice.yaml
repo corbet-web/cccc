@@ -1,0 +1,62 @@
+"id": "teradek-slice"
+"brand": "Teradek"
+"model": "Slice 656 / 756 rackmount encoders"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "http://cdn.teradek.com/Public/Slice/Encoder/Docs/Teradek_Slice_Encoder_Quick_Start_Guide_v2_0914.pdf"
+"summary": "Discontinued rackmount Cube-class H.264/HEVC encoders: SDI input with front-panel start/stop recording and streaming; 700-series shares Cube 1080p60-class performance."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Rackmount appliance; 10/100 Ethernet and Wi-Fi with USB port"
+  "sdi_input": "HD-SDI input with SDI loop output per quick-start guide"
+  "passthrough": "SDI loop output; loop semantics not established as capture"
+  "capture_summary": "700-series (756) shares Cube 700 performance: HEVC/H.264 streaming to 1080p60; 600-series (656) is H.264 with per-resolution maxima unconfirmed in opened sources"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/HEVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "700-series performance shared with Cube 700 per vendor announcement text"
+      "source_url": "https://www.markertek.com/product/ter-slice-756/teradek-slice-756-hevc-video-encoder"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "700-series performance shared with Cube 700 per vendor announcement text"
+      "source_url": "https://www.markertek.com/product/ter-slice-756/teradek-slice-756-hevc-video-encoder"
+      "evidence_type": "seller"
+  "onboard_encoding": "HEVC/H.264 switchable on 700-series; H.264 on 600-series; exact bitrate tables not stated in opened sources"
+  "encoded_host_output": "RTMP and Livestream internet streaming plus local monitoring on iOS devices and decoder output to monitors"
+  "standalone_recording": "Front-panel start/stop recording and broadcast controls; recording medium and format not stated in opened guide"
+  "streaming_protocols": "RTMP and Livestream internet streaming per quick-start guide"
+  "audio": "Mic audio input and headphone output per quick-start diagram"
+  "os_support": "Standalone operation with web UI and front-panel joysticks"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://cdn.teradek.com/Public/Slice/Encoder/Docs/Teradek_Slice_Encoder_Quick_Start_Guide_v2_0914.pdf"
+    "title": "Slice encoder quick-start guide (SDI input, streaming, recording controls)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.markertek.com/product/ter-slice-756/teradek-slice-756-hevc-video-encoder"
+    "title": "Slice 756 seller page quoting vendor NAB 2017 announcement (shared Cube 700 performance)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The announcement's dual HDMI-plus-SDI input bullet sits in the Cube NAB paragraph while the Slice sentence claims only shared Cube performance, and the Slice quick-start shows an HD-SDI input with SDI Out and no HDMI, so no HDMI Slice mode is recorded."
+  - "The 600-series Slice 656 per-resolution encode maxima are unconfirmed in opened sources and left out rather than borrowed from Cube 655."
+  - "Slice 676/776 decoders are noted here and not given a separate file."
+  - "No HDCP statement was found in the opened sources."
+"research_status": "partial"
+"research_group": "encoded_oem"

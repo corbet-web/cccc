@@ -1,0 +1,53 @@
+"id": "teradek-vidiu"
+"brand": "Teradek"
+"model": "VidiU"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+"summary": "Discontinued original HDMI streaming encoder: H.264 to 1080p30 at up to 5 Mbps over Ethernet, Wi-Fi or one USB modem; no bonding or local recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Ethernet, dual-band MIMO Wi-Fi and single USB modem; rechargeable battery"
+  "hdmi_input": "HDMI 1.4a full-size input"
+  "capture_summary": "H.264 Baseline/Main stream to 1080p30 at 250 Kbps to 5 Mbps; Full HD preset 5.2 Mbps at 1920x1080"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264/AVC (Baseline, Main)"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main only, 250 Kbps to 5 Mbps; HEVC not offered"
+  "encoded_host_output": "RTMP and Live:Air streaming to UStream, YouTube Live, Facebook, Livestream, Twitch, Periscope and Vimeo"
+  "streaming_protocols": "RTMP and Live:Air"
+  "audio": "AAC-LC and MPEG Layer 2; embedded input plus analog line/mic in and headphone output"
+  "os_support": "Standalone operation with VidiU app"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn.teradek.com/Public/VidiUPro/Docs/Teradek_VidiU_Reference_Guide_v3_1117.pdf"
+    "title": "VidiU and VidiU Pro reference guide (spec table)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No Sharelink bonding and no SD/USB recording are stated for the base VidiU; both are Pro-only per the manual, so this record stays an IP encoder."
+  - "The VidiU Mini is a related model without a usable spec source and is not covered by this record."
+  - "No HDCP statement was found in the opened vendor manual."
+"research_status": "documented"
+"research_group": "encoded_oem"

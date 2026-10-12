@@ -1,0 +1,126 @@
+"id": "iodata-gv-hdrec"
+"brand": "I-O DATA"
+"model": "GV-HDREC"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-hdrec"
+"origin": "Japan"
+"summary": "PC-free HDMI and analog capture box recording 1080p60 H.264 to SD or USB storage, with a UVC streaming mode to a PC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone recording to SD/SDHC/SDXC (128 GB) or USB storage (2 TB); USB 2.0 to PC in UVC streaming mode"
+  "hdmi_input": "HDMI x1; inputs up to 1920x1080p60; 4K display, recording and playback unsupported"
+  "passthrough": "HDMI x1 with CEC; pass-through on, on-while-recording, or off"
+  "capture_summary": "Standalone 1080p60/30, 720p60, 480p60 H.264 plus UVC streaming up to 1080p30 MJPEG"
+  "onboard_encoding": "Hardware encoding"
+  "os_support": "No PC needed for recording; UVC mode with Windows 10, macOS 10.13 to 10.15 and Chrome OS"
+  "dimensions": "140 x 32 x 60 mm; 160 g"
+  "audio": "AAC 48 kHz recording; headset microphone mixing and dubbing"
+  "uvc_uac": "UVC1.1 stated for USB streaming mode"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording to SD or USB storage as MP4 at 36 or 28 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-hdrec/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording to SD or USB storage as MP4 at 16 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-hdrec/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 59.94
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone recording to SD or USB storage as MP4 at 12 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-hdrec/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 59.94
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": null
+      "conditions": "Standalone recording to SD or USB storage as MP4 at 4 Mbps; the vendor lists HDMI 720x480 and AV inputs separately and does not state which input feeds this recording size"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-hdrec/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB streaming (UVC) mode to a PC; vendor states output is limited to 30p in each image size"
+      "source_url": "https://www.iodata.com/product/capture/gv-hdrec"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB streaming (UVC) mode to a PC; vendor states output is limited to 30p in each image size"
+      "source_url": "https://www.iodata.com/product/capture/gv-hdrec"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": null
+      "conditions": "USB streaming (UVC) mode to a PC; vendor states output is limited to 30p in each image size without pairing sizes to HDMI or AV inputs"
+      "source_url": "https://www.iodata.com/product/capture/gv-hdrec"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The vendor does not state which input feeds the 720x480 recording size, so its input is left null; an HDMI 720x480 input and an AV cable input are listed separately."
+  - "The export English spec lists HDMI and headset terminals only, while the Japanese spec adds the AV input terminal and cable; both are preserved here and the analog input follows the Japanese spec."
+  - "GV-HDREC/E shares the same detailed manual and is treated as a related sales variant, not a separate record; GV-HDREC1T is a bundle of this unit with a 1 TB portable hard disk, not separate hardware."
+  - "No HDR statement was found, so HDR is left unknown on all modes."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Copyright-protected video such as DVDs and digital broadcasts cannot be recorded."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-hdrec/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-hdrec/spec.htm"
+    "title": "GV-HDREC specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.iodata.com/product/capture/gv-hdrec"
+    "title": "GV-HDREC specifications in English (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.iodata.jp/product/av/capture/gv-hdrec"
+    "title": "GV-HDREC product overview (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

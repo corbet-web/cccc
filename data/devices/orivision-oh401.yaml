@@ -1,0 +1,35 @@
+"id": "orivision-oh401"
+"brand": "Orivision"
+"model": "OH401"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/oh401-uncompressed-1920x120060-hdmi-optical-fiber-extender"
+"origin": "China, Nantong"
+"summary": "Uncompressed 1920x1200 at 60 Hz HDMI fiber extender to 20 km with SFP LC optics and ESD protection."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over fiber with SFP (LC) optics at minus 3 dB; plug-and-play"
+  "hdmi_input": "HDMI input to 1920x1200 at 60 Hz"
+  "conversion": "Full digital uncompressed extension; single-mode 1-core default at 20 km with multimode dual-core module at 300 m; 40/60/80 km OEM options; SFP (LC) optics at minus 3 dB"
+  "audio": "Synchronous audio and video transmission"
+  "power": "DC 12 V / 1 A; 4 W per unit"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDMI 1.3b with HDCP 1.2 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/oh401-uncompressed-1920x120060-hdmi-optical-fiber-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/oh401-uncompressed-1920x120060-hdmi-optical-fiber-extender"
+    "title": "Uncompressed 1920x1200@60 HDMI Fiber Optic Extender (OH401)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 1920x1200 at 60 Hz extension to 20 km with SFP LC."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

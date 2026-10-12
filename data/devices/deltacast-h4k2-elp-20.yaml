@@ -1,0 +1,72 @@
+"id": "deltacast-h4k2-elp-20"
+"brand": "Deltacast"
+"model": "DELTA-h4k2-elp 20"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/hdmi-capture-card/"
+"summary": "Dual-channel HDMI 2.0b PCIe capture card with 4K60 4:4:4 8-bit on both ports."
+"specs":
+  "host_interface": "PCIe Gen2 x8; low-profile, half-length"
+  "hdmi_input": "2 HDMI 2.0b inputs (Type A, 600MHz TMDS); DisplayPort 1.2 only via third-party active converter"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K60 4:4:4 8-bit simultaneously on both ports"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "RGB 4:4:4"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Vendor states 4K 60Hz 4:4:4 8-bit simultaneously on both ports."
+      "source_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/hdmi-capture-card/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YCbCr 4:2:2"
+      "codec": null
+      "bit_depth": 12
+      "hdr": null
+      "conditions": "Signal Modes state up to 4K60 in 4:2:2 YCbCr 12-bit."
+      "source_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/hdmi-capture-card/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YCbCr 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Signal Modes state up to 4K60 in 4:2:0 YCbCr 8/10/12/16-bit, so bit depth is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/hdmi-capture-card/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "RGB/YCbCr 4:4:4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Signal Modes state up to 4K30 in 4:4:4 RGB/YCbCr 10/12/16-bit, so bit depth is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/hdmi-capture-card/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with scalers and colour converters; no onboard H.264/H.265 output documented"
+  "hdr_capture": "HDR formats mentioned only generally; no per-mode HDR capture statement, so HDR is left null."
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 8 digital audio channels per HDMI port"
+  "input_interfaces":
+    - "hdmi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/dvihdmi-cards/hdmi-capture-card/"
+    "title": "DELTA-h4k2-elp 20 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Successor of the discontinued DELTA-h4k-elp 20, recorded separately."
+  - "No HDCP or copy-protection behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

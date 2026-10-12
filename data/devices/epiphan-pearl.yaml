@@ -1,0 +1,116 @@
+"id": "epiphan-pearl"
+"brand": "Epiphan Video"
+"model": "Pearl"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/support/pearl-software-documentation"
+"summary": "Discontinued first-generation Pearl recorder/encoder; up to four 1080p30 or two 1080p60 H.264 channels."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+  "host_interface": "Standalone appliance; Ethernet, USB storage and video output ports"
+  "hdmi_input": "Capture cards for HDMI, DVI, SDI and VGA inputs; HDMI audio capture"
+  "capture_summary": "4 HD sources at 30 fps or 2 HD sources at 60 fps in H.264"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Up to four 1080p sources simultaneously"
+      "source_url": "https://www.epiphan.com/support/pearl-software-documentation"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Up to four 1080p sources simultaneously"
+      "source_url": "https://www.epiphan.com/support/pearl-software-documentation"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Up to four 1080p sources simultaneously"
+      "source_url": "https://www.epiphan.com/support/pearl-software-documentation"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Up to two 1080p sources simultaneously"
+      "source_url": "https://www.epiphan.com/support/pearl-software-documentation"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Up to two 1080p sources simultaneously"
+      "source_url": "https://www.epiphan.com/support/pearl-software-documentation"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Up to two 1080p sources simultaneously"
+      "source_url": "https://www.epiphan.com/support/pearl-software-documentation"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 default with hardware acceleration"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Audio over SDI and HDMI"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states Pearl captures HDMI audio and video provided the signal is not protected by HDCP."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.epiphan.com/support/pearl-software-documentation"
+"sources":
+  - "url": "https://www.epiphan.com/support/pearl-software-documentation"
+    "title": "Pearl drivers, software, and documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/company/"
+    "title": "Epiphan company page (Ottawa, Canada office)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Input signals up to 1920x1200 for DVI, HDMI and SDI are supported including by custom resolution or uploaded EDID."
+  - "Channel encodes apply to the DVI, HDMI and SDI inputs, so each mode is repeated per those inputs; VGA 1080p combinations are not separately established."
+  - "A streaming rule of thumb given is four 1080p outputs at 30 fps in total across channels and video output ports."
+  - "Absent from the current vendor Pearl lineup, which lists Pearl-2, Pearl Mini, Pearl Nexus and Pearl Nano."
+"research_status": "documented"
+"research_group": "professional_capture"

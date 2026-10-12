@@ -1,0 +1,77 @@
+"id": "fomako-m8"
+"brand": "FoMaKo"
+"model": "M8"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.fomako.net/product/fomako-m8-8ch-4k-hdmi-sdi-ndi-multi-cam-video-mixer-switcher.html"
+"summary": "Eight-channel 4K HDMI/SDI/NDI switcher with 10-inch touch screen, 1080p60 UVC output and ISO recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "ip"
+  "host_interface": "USB Type-C UVC streaming output; dual Gigabit LAN with PoE for streaming and control"
+  "hdmi_input": "4 x HDMI inputs to 2160p60; rows 720p, 1080i, 1080p and 2160p"
+  "sdi_input": "4 x SDI inputs to 1080p60; rows 720p, 1080i and 1080p"
+  "other_inputs": "2 x USB 3.0 and 2 x USB 2.0 webcam inputs to 1080p60; 4 x NDI-HX inputs; RTSP/RTMP/SRT pull streams; media files and browser sources"
+  "passthrough": "3 x HDMI AUX outputs with per-port configurable sources and rates"
+  "capture_summary": "USB Type-C UVC output at 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Switched UVC program output; manual states USB output 1080p60 without naming a pixel format."
+      "source_url": "https://www.fomako.net/uploads/20260831/1abc2719ac78c468a9c02be72b255dc4.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Switched UVC program output; manual states USB output 1080p60 without naming a pixel format."
+      "source_url": "https://www.fomako.net/uploads/20260831/1abc2719ac78c468a9c02be72b255dc4.pdf"
+      "evidence_type": "manual"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "ip"
+      "conditions": "Switched UVC program output; program can include the NDI-HX and pull-stream IP sources."
+      "source_url": "https://www.fomako.net/uploads/20260831/1abc2719ac78c468a9c02be72b255dc4.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "Hardware streaming engine with NDI output and per-channel configurable network streaming"
+  "encoded_host_output": "Network push streaming at 1080p rates to 60 over dual Gigabit LAN"
+  "standalone_recording": "ISO recording of up to 8 input channels plus program to USB disk, SD card or built-in SSD"
+  "os_support": "USB program output; host OS details not established"
+  "audio": "2 x stereo line inputs and 2 x stereo outputs"
+  "other_features": "10-inch touch screen; PTZ joystick; VISCA, Pelco-D/P and ONVIF control; 15 overlay layers; T-bar and AUTO/CUT"
+  "dimensions": "340 x 235 x 77 mm; 2 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.fomako.net/product/fomako-m8-8ch-4k-hdmi-sdi-ndi-multi-cam-video-mixer-switcher.html"
+    "title": "FoMaKo M8 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.fomako.net/uploads/20260831/1abc2719ac78c468a9c02be72b255dc4.pdf"
+    "title": "FoMaKo M8 user manual (English)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The product page carries no spec table, so interface and rate claims come from the vendor manual."
+  - "UVC pixel format and bit depth are unstated, so the modes carry null format."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

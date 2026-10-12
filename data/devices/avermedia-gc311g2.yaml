@@ -1,0 +1,41 @@
+"id": "avermedia-gc311g2"
+"brand": "AVerMedia"
+"model": "StreamLine MINI+ GC311G2"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/capture-card-GC311G2"
+"summary": "Compact HDMI 2.0 USB capture card recording 1080p60 while passing through 4K60 HDR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C"
+  "hdmi_input": "HDMI 2.0 in and out"
+  "passthrough": "2160p60 HDR; 1440p144 HDR; 1080p240 HDR"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.avermedia.com/product-detail/capture-card-GC311G2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "os_support": "Windows 10/11 and later; macOS 14/15 and later; iPadOS 17 and later (USB-C)"
+  "dimensions": "112.5 x 66.1 x 20.9 mm; 85 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/capture-card-GC311G2"
+    "title": "StreamLine MINI+ GC311G2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists YUY2, NV12 and MJPEG video formats without per-format rates, so mode format stays unknown."
+  - "Marketing shows 1080p60 recording with HDR off; no HDR capture statement is made."
+  - "Supported input list spans 2160p down to 480p without fps pairings, so only the stated 1080p60 maximum is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

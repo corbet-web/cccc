@@ -1,0 +1,61 @@
+"id": "avermedia-er330"
+"brand": "AVerMedia"
+"model": "EzRecorder 330 ER330"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/ER330"
+"summary": "Standalone DVR recording 1080p60 in H.264 or H.265 with 4K60 passthrough and PC-free streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone (Ethernet 10/100 Base-T for streaming)"
+  "hdmi_input": "HDMI / Composite A/V"
+  "passthrough": "4K60"
+  "capture_summary": "1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.avermedia.com/product-detail/ER330"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "input": "hdmi"
+      "source_url": "https://www.avermedia.com/product-detail/ER330"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware encoding; MPEG-4 (H.264+AAC) or (H.265+AAC)"
+  "standalone_storage": "External USB hard drive, microSD card or NAS"
+  "audio": "HDMI 2.0, composite A/V in, 4-pole 3.5 mm headset"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/ER330"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/ER330"
+    "title": "EzRecorder 330 ER330 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://storage.avermedia.com/web_release_www/user_manual/ER330_UM_20231211.pdf"
+    "title": "EzRecorder 330 user manual (vendor document)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/en/eol"
+    "title": "AVerMedia Japan EOL list"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Japan EOL list marks ER330 discontinued in September 2022."
+  - "Product page prints dimensions as 135 x 7,12 x 28 mm, apparently missing a digit, so dimensions stay unknown."
+"research_status": "documented"
+"research_group": "professional_capture"

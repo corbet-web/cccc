@@ -1,0 +1,52 @@
+"id": "matrox-mura-ipx-e4"
+"brand": "Matrox Video"
+"model": "Mura IPX 4K HDMI Capture and IP Encode/Decode (MURAIPXI-E4JF/E4JHF)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/video-walls/mura-ipx-e4jf-with-fan/"
+"summary": "Quad-mini-HDMI 4K PCIe capture card with onboard H.264 encode, stream, record and decode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x16 Gen 2 mechanical (x8 electrical); on-board network controller for IP streams"
+  "hdmi_input": "4x Mini HDMI; up to 4096x2160 at 60 Hz in YUV 4:2:0 8-bit"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K60 H.264 encode in 2-input combo; 4K30 across 4 inputs; raw pixel transfer to host"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "Encode-or-decode combo of 2x 4K60 per product page; 4-input operation at 4K30"
+      "source_url": "https://video.matrox.com/en/product/video-walls/mura-ipx-e4jf-with-fan/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG-4 AVC up to level 5.2 with matching H.264 decode engine; the datasheet footnotes SRT, RTP, RTSP and MPEG2-TS as not supported for encoding"
+  "standalone_recording": "Stream and record an entire video wall or regions of interest over the network"
+  "os_support": "Windows 10/11/LTSC management and drivers stated"
+  "audio": "Audio handling per release notes; exact HDMI audio capture options not established"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page states the card supports HDCP-protected content, with HDCP capture and display when paired with the Matrox LUMA Pro Series graphics card."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/en/product/video-walls/mura-ipx-e4jf-with-fan/"
+"sources":
+  - "url": "https://video.matrox.com/en/product/video-walls/mura-ipx-e4jf-with-fan/"
+    "title": "Mura IPX E4JF product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/04/Mura-IPX-4K-Capture-and-IP-EncodeDecode-Cards-Datasheet.pdf"
+    "title": "Mura IPX capture series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Covers the fan (E4JF) and fanless (E4JHF) variants of the same HDMI card; DisplayPort and SDI Mura IPX variants are separate hardware and not covered here."
+  - "The same product page comparison table lists HDMI maximum resolution as 4K30, conflicting with the page and datasheet 4K60 HDMI input and 2x 4K60 encode rows; the mode follows the explicit 4K60 rows."
+"research_status": "documented"
+"research_group": "professional_capture"

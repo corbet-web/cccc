@@ -1,0 +1,47 @@
+"id": "bzbgear-bg-c2ha"
+"brand": "BZBGEAR"
+"model": "BG-C2HA"
+"category": "usb_capture"
+"manufacturer_url": "https://bzbgear.com/product/bg-c2ha-usb-3-0-full-hd-video-capture-device-with-hdmi-2-0a-loopout-audio/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Discontinued USB 3.0 HDMI capture box; 1080p60 software H.264 capture from 4K60 inputs with loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; external 5 V power"
+  "hdmi_input": "HDMI input to 4K60; downscaling to 1080p"
+  "passthrough": "4K HDMI loopout"
+  "capture_summary": "1080p60 H.264 software compression"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Software compression on the host"
+      "source_url": "https://bzbgear.com/product/bg-c2ha-usb-3-0-full-hd-video-capture-device-with-hdmi-2-0a-loopout-audio/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 via software compression; no onboard encoder output documented"
+  "encoded_host_output": "H.264 via software compression"
+  "os_support": "Windows 7/8.1/10, Mac, Linux"
+  "audio": "2-channel 16-bit PCM; 3.5 mm stereo input and output"
+"notes":
+  - "Product page is live but the unit is listed under discontinued products."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the unit is HDCP compliant and will not capture protected content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-c2ha-usb-3-0-full-hd-video-capture-device-with-hdmi-2-0a-loopout-audio/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-c2ha-usb-3-0-full-hd-video-capture-device-with-hdmi-2-0a-loopout-audio/"
+    "title": "BZBGEAR BG-C2HA"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

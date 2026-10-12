@@ -1,0 +1,40 @@
+"id": "acasis-ac-tv001"
+"brand": "ACASIS"
+"model": "AC-TV001"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/pages/acasis-product-drivers"
+"summary": "USB4 40 Gbps external capture card with four HDMI inputs at 1080p60 per vendor driver listing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB4 40 Gbps external box; Windows and Mac drivers listed"
+  "hdmi_input": "Four HDMI inputs stated in vendor driver listing"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "1080p60 stated for the quad HDMI channel card"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/pages/acasis-product-drivers"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Windows and Mac drivers listed; versions not stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/pages/acasis-product-drivers"
+    "title": "ACASIS capture card drivers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only evidence is the vendor driver listing AC-TV001 (USB4 40Gbps Quad HDMI-1080P60) with Windows and Mac packages; no product page or manual found."
+  - "Related model TV004 has its own record; nothing copied from it."
+  - "Capture pixel format, per-channel simultaneity and loop-out not stated."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

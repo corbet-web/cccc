@@ -1,17 +1,17 @@
 "id": "rgblink-ystreamer"
 "brand": "RGBlink"
-"model": "Ystreamer230-0013-01-0"
+"model": "Ystreamer 230-0013-01-0"
 "category": "usb_capture"
-"origin": "China,Xiamen"
-"manufacturer_url": "https://www.rgblink.tv/en/products/ystreamer"
-"summary": "Dual4KUVC; seller4096×2160p60MJPEG/YUY2;simultaneousmode matrix unknown"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+"summary": "Desktop dual-HDMI 4K60 capture over one USB-C cable: dual UVC streams, MJPEG 4K60, raw 4K30."
 "specs":
-  "onboard_encoding": "No H.264/H.265 host output documented"
-  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "USB-C dualUVC;manufacturer overview10Gbit/s"
-  "hdmi_input": "DualHDMI2.0"
-  "passthrough": "Dualindependent 4K60HDMIloopouts"
-  "capture_summary": "Dual4KUVC; seller4096×2160p60MJPEG/YUY2;simultaneousmode matrix unknown"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Single USB-C for dual UVC streams; vendor intro states USB 3.1 10 Gbps; PD 12 V 2.5 A power"
+  "hdmi_input": "Dual HDMI 2.0 inputs; input and loop to 4096x2160 at 60 Hz"
+  "passthrough": "Two independent HDMI loop outputs to 4096x2160 at 60 Hz"
+  "capture_summary": "Dual 4K UVC; MJPEG 4K60; YUY2/NV12/I420 4K30; NV12/I420 1080p120; MJPEG 1080p240 and 1440p144"
   "capture_modes":
     - "width": 4096
       "height": 2160
@@ -19,17 +19,245 @@
       "format": "MJPEG/YUY2,seller;simultaneous limits unknown"
       "source_url": "https://www.coremicro.com/products/rgblink-ystreamer"
       "evidence_type": "seller"
-  "audio": "9channelmix:XLR/TRS48V,line,headset,Bluetooth5.2,HDMI;balancedout,speaker"
-  "os_support": "SellerWindows10x64/macOS11+"
-  "uvc_uac": "DualUVC"
-  "dimensions": "187.5×109×64.8mm"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists MJPEG 3840x2160 at 25/30/45/50/60; only MJPEG reaches 4K60; dual-UVC simultaneous limits not stated."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists YUY2 3840x2160 at 25/30."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists NV12 3840x2160 at 30."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists I420 3840x2160 at 30."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists MJPEG 1920x1080 up to 240 fps."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists NV12 1920x1080 up to 120 fps."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists I420 1920x1080 at 60/100/120."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists MJPEG 2560x1440 at 60/144."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists P010 1920x1080 at 60; no HDR capture statement accompanies it."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists RGB24 1920x1080 at 25/30/40/60."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists YUY2 2560x1440 at 60."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists YUY2 2560x1080 at 60."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists YUY2 1920x1080 at 25/30/40/60."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists NV12 2560x1440 at 60."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists NV12 2560x1080 at 60."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists NV12 1920x1080 at 25/30/40/60/100/120."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists I420 1920x1080 at 60/100/120."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists MJPEG 2560x1440 at 60/144."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists MJPEG 2560x1080 at 60."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor capture matrix lists MJPEG 1920x1080 at 25/30/40/60/100/120/144/240."
+      "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 host output not established"
+  "encoded_host_output": "Raw formats and/or MJPEG over dual UVC streams; H.264/H.265 host output not established"
+  "hdr_capture": "P010 1080p60 listed without an HDR capture statement; HDR capture unknown"
+  "uvc_uac": "Dual UVC streams; UAC stereo I/O at 48 kHz 24-bit"
+  "os_support": "Windows 10 x64 and macOS 11 plus per the earlier seller source; OS support not stated on the vendor page"
+  "audio": "9-channel mix: XLR/TRS combo with 48 V, 6.35 mm line in, TRRS headset, Bluetooth 5.2, HDMI embedded and built-in microphones; balanced out and speakers"
+  "dimensions": "187.5 x 109 x 64.8 mm; 0.45 kg"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "SellerlistsHDCP2.3inputs;encrypted capture behavior unknown."
+  - "statement": "Seller lists HDCP 2.3 inputs; encrypted capture behavior unknown."
     "scope": "unspecified"
     "source_url": "https://www.coremicro.com/products/rgblink-ystreamer"
     "evidence_type": "seller"
     "status": "unknown"
+  - "statement": "Vendor spec lists HDCP 2.3 under supported standards next to HDMI 2.0; encrypted capture behavior is not stated."
+    "scope": "passthrough"
+    "source_url": "https://www.rgblink.com/most-popular/ystreamer.html"
+    "evidence_type": "manufacturer"
+    "status": "claimed_supported"
 "offers":
   - "seller": "Coremicro"
     "seller_country": "United States"
@@ -54,7 +282,14 @@
     "kind": "seller"
     "checked_at": "2026-10-10"
     "notes": ""
+  - "url": "https://www.rgblink.com/most-popular/ystreamer.html"
+    "title": "Ystreamer dual 4K UVC capture product page with capture matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
 "notes":
-  - "8K60does not establish4K120;4K120 absent from listed modes."
-"research_status": "partial"
+  - "8K60 does not establish 4K120; 4K120 absent from listed modes."
+  - "Re-verified 2026-10-11 against the vendor product page (Specification V1.1, order code 230-0013-01-0): the earlier seller 4096x2160p60 mode is preserved above; vendor per-format modes were added next to it."
+  - "The vendor intro claims dual 4K60 over one USB 3.1 cable, but the matrix gives raw formats only to 4K30; only MJPEG reaches 4K60."
+  - "The preserved seller mode claims 4096x2160p60 capture, but the vendor matrix tops capture width at 3840 (MJPEG to 4K60, raw formats to 4K30); 4096x2160p60 appears on the vendor page only as input and loop timing."
+"research_status": "documented"
 "research_group": "professional_capture"

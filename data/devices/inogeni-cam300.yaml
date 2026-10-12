@@ -1,0 +1,61 @@
+"id": "inogeni-cam300"
+"brand": "INOGENI"
+"model": "CAM300"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/cam300/"
+"summary": "Four-input (2x HDMI plus 2x USB cameras) switcher capturing the selected source to USB 3.0 as 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; externally powered at 12 V / 1.2 A"
+  "hdmi_input": "2x HDMI at 1080p60, 1080p30, 720p60 or 480p60, plus 2x USB 2.0 camera inputs (MJPEG or H.264)"
+  "hdmi_output": "1x HDMI mixed program output up to 1080p60"
+  "capture_summary": "Selected source up to 1080p60 uncompressed over USB 3.0; MJPEG over USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://inogeni.com/product/cam300/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://inogeni.com/product/cam300/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+      "conditions": "USB 2.0 connection"
+  "onboard_encoding": "Uncompressed YUY2 4:2:2 8-bit output over USB 3.0; MJPEG over USB 2.0; H.264 from input cameras is switched, not passed through as capture output"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "Mixed embedded audio from inputs over USB"
+  "uvc_uac": "UVC stated"
+  "dimensions": "18.5 x 11.0 x 3.0 cm; 570 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/cam300/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/cam300/"
+    "title": "INOGENI CAM300 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/cam300/?tpl=techspecs"
+    "title": "INOGENI CAM300 technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI 1080p60 input only on units with serial number greater than KC2111xxx or KCM111xxx."
+  - "Simultaneous USB-camera capture is limited by hardware to one 1080p30 plus one 720p30 MJPEG stream; 1080p60 is the switched USB output maximum, not a per-input guarantee."
+  - "Only one switched source is output at a time; inputs are not captured simultaneously."
+  - "The capture modes describe the shared switched USB output and are not attributed to one input: they hold for the HDMI inputs and for the USB-camera inputs, which the input list cannot express."
+  - "MJPEG frame rate over USB 2.0 is not stated, so fps is left unknown."
+"research_status": "documented"
+"research_group": "professional_capture"

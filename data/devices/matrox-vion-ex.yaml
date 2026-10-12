@@ -1,0 +1,66 @@
+"id": "matrox-vion-ex"
+"brand": "Matrox Video"
+"model": "Vion EX multi-channel IP video gateway (VION-EXY)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/ip-video-gateways/vion-ex/"
+"summary": "Compact multi-channel 4K gateway encoding SDI/HDMI baseband and IP streams to H.264, HEVC, JPEG XS and NDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "ip"
+  "host_interface": "LAN 1 100/1000Base-T plus LAN 2 1000/2500Base-T RJ45; standalone appliance, no host bus"
+  "hdmi_input": "2x mini HDMI Type C; 3840x2160 progressive at up to 60; 1080p and 720p timings plus VESA modes"
+  "sdi_input": "2x HDBNC 12G-SDI per SMPTE ST 2082; 3840x2160 progressive at up to 60; 1080p and 720p timings"
+  "passthrough": "2x full-size HDMI outputs for single-input or multi-channel composition monitoring, not capture"
+  "capture_summary": "H.265 4Kp60 encode or decode; H.264 4Kp60; JPEG XS and NDI 4Kp60 single-channel"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "HDMI 3840x2160p input at up to 60 per input table; H.265 2x 4Kp60 encode performance per encode/decode table; at most two baseband inputs at a time"
+      "source_url": "https://video.matrox.com/en/product/ip-video-gateways/vion-ex/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "SDI 3840x2160p input at up to 60 per input table; H.265 2x 4Kp60 encode performance per encode/decode table; at most two baseband inputs at a time"
+      "source_url": "https://video.matrox.com/en/product/ip-video-gateways/vion-ex/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 to 100 Mbps; H.265 4:2:0/4:2:2/4:4:4 8/10-bit to 100 Mbps; JPEG XS to 2000 Mbps; NDI 6 and NDI HX3"
+  "encoded_host_output": "RTP/RTSP, SRT, MPEG-2 TS, NDI, IPMX and SMPTE ST 2110-22 depending on codec"
+  "os_support": "Web UI configuration; NMOS IS-04 and IS-05 API; Matrox update utility for device discovery"
+  "audio": "8 embedded audio channels per SDI/HDMI input; balanced stereo and unbalanced analog inputs"
+  "dimensions": "210 x 175 x 42 mm; about 1.5 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://video.matrox.com/en/product/ip-video-gateways/vion-ex/"
+    "title": "Vion EX product page with technical specifications (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-vion-series-datasheet.pdf"
+    "title": "Vion series datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Categorised as IP encoder because baseband inputs are encoded to streams; transcode and decode capability is described in specs."
+  - "Lower frame-rate 4K timings marked for future use in the input tables are not recorded as modes."
+  - "Vion NX is an IP-only gateway without baseband video inputs and is out of scope."
+  - "HDCP behaviour for this model is not established from an opened source."
+"research_status": "documented"
+"research_group": "professional_capture"

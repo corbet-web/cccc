@@ -1,0 +1,43 @@
+"id": "yuan-sc550n8-hdmi"
+"brand": "YUAN"
+"model": "SC550N8 HDMI"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/59"
+"summary": "Eight-channel PCIe HDMI raw capture card; 1080p60 per channel."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x4 Gen2, full height 132x100 mm"
+  "hdmi_input": "8x HDMI"
+  "passthrough": "Video output N/A"
+  "capture_summary": "1080p60 raw capture per channel; 1920x1200 inputs captured at 30/25fps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/59"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 2.6.14+ and Linux ARM including Jetson listed"
+  "audio": "8x stereo embedded audio; 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/59"
+    "title": "YUAN SC550N8 HDMI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page states 1920x1200p60/50 inputs are captured at 1920x1200p30/25, while 1080p60 inputs are captured at full rate."
+  - "Sibling SC550N8 SDI and other SC550 channel-count variants are not separately recorded yet."
+"research_status": "partial"
+"research_group": "professional_capture"

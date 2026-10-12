@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exhd-70uwp-w"
+"brand": "BZBGEAR"
+"model": "BG-EXHD-70UWP-W"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-mdp-kvm-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDMI/DisplayPort wall-plate switcher and HDBaseT extender kit with USB KVM to 70 m at 1080p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "One-gang wall-plate TX plus HDBaseT RX; Cat6/6a/7 to 70 m at 1080p and 40 m at 4K; PoE support"
+  "hdmi_input": "2x1 switched HDMI 2.0b and DisplayPort 1.2a inputs to 4K60 4:4:4 with HDR10 and HDR10+"
+  "passthrough": "HDBaseT receiver HDMI output to 4K60"
+  "capture_summary": "No capture; 4K60 wall-plate extension appliance"
+  "capture_modes": []
+  "audio": "Wide audio format support stated; USB 2.0 KVM"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.0b, HDCP 2.2 and DisplayPort 1.2a compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-mdp-kvm-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-mdp-kvm-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+    "title": "BZBGEAR BG-EXHD-70UWP-W"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

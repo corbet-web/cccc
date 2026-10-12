@@ -1,0 +1,34 @@
+"id": "bluefish444-sd-greed"
+"brand": "Bluefish444"
+"model": "SD|Greed"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/support/downloads/5-video-card-documentation.html"
+"origin": "Australia"
+"summary": "Discontinued SD card with two SDI inputs and outputs plus analogue conversion between SDI and composite, S-Video and component."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "PCI Express"
+  "sdi_input": "Two SD SDI inputs and two SDI outputs; input selectable between SDI and analogue with combined SDI and analogue outputs"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "SD SDI capture with analogue-to-digital conversion; per-model timing table not established"
+  "capture_modes": []
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Uncompressed capture path via host software"
+  "audio": "2 RCA unbalanced analogue input and output per channel; balanced XLR analogue I/O; 8-channel S/P DIF and 6-channel AES/EBU digital audio options"
+"notes":
+  - "The SD manual cable and analogue sections describe Greed with two SD SDI inputs and outputs and conversion between digital and analogue component, composite, S-Video and RGB."
+  - "The p8 feature-comparison table covers only Fidelity, Focus and Prime, so no PAL/NTSC modes are recorded for Greed; sibling timings were not copied here."
+  - "Manualslib also lists this product as SD Greed; one record covers the naming variant."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html"
+    "title": "SD range user manual (covers SD Fidelity, SD Focus, SD Prime, SD Greed sections)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

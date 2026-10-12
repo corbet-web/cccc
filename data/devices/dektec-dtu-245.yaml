@@ -1,0 +1,57 @@
+"id": "dektec-dtu-245"
+"brand": "DekTec"
+"model": "DTU-245"
+"category": "usb_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/USB/DTU-245/"
+"summary": "Bus-powered USB-2 adapter with independent ASI/SD-SDI input and output ports."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 2.0, bus powered with no separate supply"
+  "sdi_input": "1 ASI/SDI input plus 1 ASI/SDI output on 75-ohm BNC; SD-SDI per SMPTE 259M at 270 Mbps in 8 or 10 bit"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD-SDI 270 Mbps; ASI up to 160 Mbps full-duplex or 214 Mbps half-duplex"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M; page states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/USB/DTU-245/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M; page states 8 or 10 bit without a per-mode value."
+      "source_url": "https://www.dektec.com/products/USB/DTU-245/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed sample access via DTAPI; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Not established on the product page"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/USB/DTU-245/"
+    "title": "DTU-245 product page: FantASI ASI/SD-SDI input and output for USB-2"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The PCI-Express equivalent named on the page is the DTA-2145, recorded separately."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

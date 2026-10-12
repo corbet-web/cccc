@@ -1,0 +1,78 @@
+"id": "orivision-uch801"
+"brand": "Orivision"
+"model": "UCH801"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/products/uch801-4k-60-hdmi-to-type-c-video-capture-card"
+"origin": "China, Nantong"
+"summary": "HDMI to Type-C capture card with mic mix and loop-out; 4K60 output in MJPEG/YUY2/NV12/I420 plus high-refresh 1440p144/1080p240 modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB3.0 Gen 1 Type-C at 5 Gbps; UVC and UAC; driver-free with Type-C power"
+  "hdmi_input": "HDMI 2.0 input up to 4K at 60 Hz 4:4:4 plus 3.5 mm mic input; AWG26 cable to 5 m"
+  "passthrough": "4K60 HDMI loop-out"
+  "capture_summary": "4K60 plus 1440p144, 1080p240 and 720p120 streaming/recording in MJPEG/YUY2/NV12/I420"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Type-C output up to 4K60; page lists MJPEG/YUY2/NV12/I420 output modes without per-format rates"
+      "source_url": "https://www.orivisiontech.com/products/uch801-4k-60-hdmi-to-type-c-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "High-refresh streaming/recording mode; capture pixel format not stated"
+      "source_url": "https://www.orivisiontech.com/products/uch801-4k-60-hdmi-to-type-c-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "High-refresh streaming/recording mode; capture pixel format not stated"
+      "source_url": "https://www.orivisiontech.com/products/uch801-4k-60-hdmi-to-type-c-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "High-refresh streaming/recording mode; capture pixel format not stated"
+      "source_url": "https://www.orivisiontech.com/products/uch801-4k-60-hdmi-to-type-c-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG output mode listed; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output in MJPEG/YUY2/NV12/I420 modes; RGB recording mentioned"
+  "audio": "HDMI embedded audio with mic mix; earphone output"
+  "os_support": "Windows with UVC protocol support; macOS 10.12 and above"
+  "dimensions": "100 x 63 x 16 mm; 126 g; 0.7 A / 5 V DC"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/uch801-4k-60-hdmi-to-type-c-video-capture-card"
+    "title": "4K@60 HDMI to Type-C Video Capture Card (UCH801)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 4K60 in/out, MJPEG/YUY2/NV12/I420 modes, 1440p144/1080p240/720p120, loop-out."
+"notes":
+  - "The page mentions HDR10 without stating that capture records HDR, so HDR stays null."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

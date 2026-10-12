@@ -1,0 +1,48 @@
+"id": "geniatech-u900-pro"
+"brand": "Geniatech"
+"model": "U900 Pro"
+"category": "usb_capture"
+"manufacturer_url": "https://www.geniatech.com/product/u900/"
+"origin": "China, Shenzhen"
+"summary": "USB HDMI capture dongle with 4K30 input and 4K30 UVC output; higher-tier U900 variant."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Vendor spec table lists USB 2.0 and page bullets mention USB 3.0; no Pro-specific host interface stated"
+  "hdmi_input": "HDMI 1.4b, unencrypted, up to 3840x2160 at 30 Hz"
+  "passthrough": "No loop output documented"
+  "capture_summary": "4K30 input with 4K30 UVC output"
+  "onboard_encoding": "Hardware compression stated; output codec not named"
+  "os_support": "Windows 7 and Windows 10 32-bit and 64-bit; Mac OS X 10.13 and above; Ubuntu 14.0 and above"
+  "audio": "L-PCM 16-bit, 20-bit and 24-bit at 32, 44.1 and 48 kHz"
+  "dimensions": "81 x 29 x 13 mm; 10 g"
+  "uvc_uac": "UVC stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.geniatech.com/product/u900/"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The vendor presents U900 (4K input, 1080p output) and U900 Pro (4K input, 4K output) on one page; this record covers only the Pro variant."
+  - "The output codec and dimensions are not stated, so format and bit depth are left null."
+"sources":
+  - "url": "https://www.geniatech.com/product/u900/"
+    "title": "Geniatech U900/U900Pro HDMI video capture device page with spec table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor specifies the HDMI 1.4b input as unencrypted."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.geniatech.com/product/u900/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

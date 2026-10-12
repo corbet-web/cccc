@@ -1,0 +1,64 @@
+"id": "gomax-cap-502as-g"
+"brand": "GoMax"
+"model": "CAP-502AS-G"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/918"
+"origin": "Taiwan"
+"summary": "USB 3.1 Gen 1 1080p60 capture device with scaler and analog audio input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 Gen 1 host connection; micro USB-B power input"
+  "hdmi_input": "HDMI input; scaler output table up to 1080p60"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 YUY2 / MJPEG; 720p60 in output table"
+  "onboard_encoding": "H.264 software compression stated; YUY2 over USB 3.1 Gen 1 and MJPEG over USB 2.0/3.1 Gen 1 per spec table"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "HDMI embedded audio and 3.5 mm analog stereo input"
+  "dimensions": "135 g; aluminum housing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.1 Gen 1 host host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/918"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 2.0/3.1 Gen 1 host host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/918"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "720p60 listed in the output table; per-format path unstated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/918"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/918"
+    "title": "GoMax CAP-502AS-G USB Full HD capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output table also lists lower rates and VESA timings; only the 1080p60 and 720p60 video timings are recorded here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

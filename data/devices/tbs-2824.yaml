@@ -1,0 +1,56 @@
+"id": "tbs-2824"
+"brand": "TBS"
+"model": "2824"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2824-1u-24-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+"summary": "Twenty-four-input 1U rack HDMI streaming encoder with dual-LAN output; per-input 4K30 H.265 or 1080p60 H.265/H.264."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1U appliance; dual LAN ports with web UI and OLED display"
+  "hdmi_input": "24x HDMI 1.4a inputs; timings to 3840x2160p30"
+  "capture_summary": "Twenty-four-channel 4K30 H.265 or 1080p60 H.265/H.264 IP encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2824-1u-24-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2824-1u-24-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTSP, SRT, UDP multicast and RTMP/RTMPS"
+  "standalone_recording": "Page states HD content capture and encoding from the HDMI inputs"
+  "os_support": "Standalone operation with web UI"
+  "audio": "HDMI embedded audio; MP2 encoding"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs2824-1u-24-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2824-1u-24-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+    "title": "TBS2824 1U 24-channel 4K H.265/H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K30 is tagged H.265 on the page, so that mode carries H.265 only; the 1080p60 mode comes from the explicit video-output list."
+"research_status": "documented"
+"research_group": "encoded_oem"

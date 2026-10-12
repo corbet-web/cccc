@@ -1,0 +1,40 @@
+"id": "unisheen-bm3380-h"
+"brand": "Unisheen"
+"model": "BM3380-H"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3380-h--professional-hdmi-h265/h264-video-encoder-with-srt-rtmps--ultra-low-latency"
+"summary": "1080p60 HDMI hardware encoder; H.265/H.264 IP streaming up to 1080p60 with SRT and RTMPS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "100M Ethernet; standalone website and CGI management"
+  "hdmi_input": "HDMI; 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming up to 1080p60; H.265/H.264 at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/bm3380-h--professional-hdmi-h265/h264-video-encoder-with-srt-rtmps--ultra-low-latency"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264; CBR/VBR; GOP 5-300; chip latency under 100 ms; switchable EDID"
+  "encoded_host_output": "UTP, SRT, RTSP, RTMP, RTMPS, HLS push, multicast and SAP"
+  "audio": "HDMI embedded plus line in; AAC/AAC+/AAC++/MP3 encoding"
+  "dimensions": "104x103x33 mm"
+"notes":
+  - "Encoding output ceiling (up to 1080p60) is stated separately from the input list and is the only encode mode recorded."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3380-h--professional-hdmi-h265/h264-video-encoder-with-srt-rtmps--ultra-low-latency"
+    "title": "BM3380-H official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

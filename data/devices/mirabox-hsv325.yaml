@@ -1,0 +1,35 @@
+"id": "mirabox-hsv325"
+"brand": "Mirabox"
+"model": "HSV325"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "USB-C powered HDMI box with 4K30 input and 1080p60 loop-out; maximum capture rate unstated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C powered, no external supply"
+  "hdmi_input": "HDMI input claimed up to 4K@30Hz"
+  "passthrough": "HDMI loop-out; output resolution up to 1080/60Hz"
+  "capture_summary": "Maximum capture rate not stated; OBS walkthrough shows 1920x1080 without a frame rate or fixed format"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows, Linux and Mac OS X claimed"
+  "audio": "3.5 mm audio output with microphone"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/1903026/Mirabox-Hsv323.html"
+    "title": "Mirabox HSV323 manual document containing the HSV325 section"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20230930064443/https://miraboxbuy.com/collections/capture-card/products/hsv326-1080p-hdmi-to-usb-video-capture"
+    "title": "Mirabox HSV326 vendor page naming HSV325 as an OBS-dependent capture card (archived 2023)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HSV325 is documented by one manual page bound into the HSV323 manual document plus a vendor page naming 325 alongside 321, 3211 and 323 as OBS-dependent cards."
+  - "Input (4K30) and loop-out (1080p60) rates are stated, but no capture frame rate is, so no capture mode is recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

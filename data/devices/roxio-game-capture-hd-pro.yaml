@@ -1,0 +1,72 @@
+"id": "roxio-game-capture-hd-pro"
+"brand": "Roxio"
+"model": "Game Capture HD Pro"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "USB 2.0 HD game capture box with HDMI or component input and output; records up to 1080 30p/60i in H.264."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB 2.0; no external power required"
+  "hdmi_input": "HDMI input; PS3 HDMI capture blocked by HDCP, component required for PS3"
+  "passthrough": "HDMI or component output to TV"
+  "capture_summary": "1080 30p/60i, 720p, 576p and 480p/i recording in H.264; vendor states one resolution list for HDMI or component input with no per-input split"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "1080 30p recording; vendor states one resolution list for HDMI or component input with no per-input split"
+      "source_url": "https://web.archive.org/web/20201222030053/https://www.roxio.com/en/products/game-capture/hd-pro/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "Vendor lists 1080 60i with no progressive fps figure; frame rate not mapped"
+      "source_url": "https://web.archive.org/web/20201222030053/https://www.roxio.com/en/products/game-capture/hd-pro/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "720p recording; frame rate not stated; vendor states one resolution list for HDMI or component input with no per-input split"
+      "source_url": "https://web.archive.org/web/20201222030053/https://www.roxio.com/en/products/game-capture/hd-pro/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 recording with customizable bitrate and SmartEncode"
+  "os_support": "Windows 10/8/7/Vista/XP era requirements; dual-core 2.3 GHz or better recommended for 1080 recording"
+  "audio": "HDMI audio or stereo RCA audio input"
+  "analog_input": "Component video input as the alternative to HDMI"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "PS3 HDMI output cannot be captured because of HDCP protection; PS3 must connect over the component AV cable."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20201222030053/https://www.roxio.com/en/products/game-capture/hd-pro/"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20201222030053/https://www.roxio.com/en/products/game-capture/hd-pro/"
+    "title": "Archived Roxio Game Capture HD Pro product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived vendor page states 1080 30p/60i capture, HDMI/component input and output, H.264 recording, supported resolutions and the PS3 HDCP setup constraint."
+"notes":
+  - "480p/i and 576p recording resolutions are listed without frame sizes and appear in the capture summary only."
+  - "No separate non-Pro Game Capture HD product was found; HD phrasing in the wild refers to this HD Pro box."
+  - "Correction 2026-10-11: collapsed the duplicated per-input HDMI/analog modes into one set because the vendor states a single resolution list for HDMI or component input and output with no per-input split; 1080 60i is recorded with fps null because the source gives no progressive fps figure."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

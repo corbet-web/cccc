@@ -1,0 +1,57 @@
+"id": "teradek-serv-pro"
+"brand": "Teradek"
+"model": "Serv Pro 10-0654"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://teradek.com/products/serv-pro"
+"summary": "Discontinued Wi-Fi production monitor streamer: HDMI or 3G-SDI input streamed at 1080p with 2-frame delay to up to 10 iOS devices."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; 2.4/5 GHz Wi-Fi and Ethernet; no host capture driver"
+  "hdmi_input": "HDMI input from camera (in-box full-size HDMI cable)"
+  "sdi_input": "3G-SDI input from camera (in-box BNC cable)"
+  "capture_summary": "One monitoring stream at 1080p with 2-frame delay to up to 10 simultaneous iOS viewers; codec and frame rate not stated by vendor"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor states 1080p streaming with 2-frame delay; frame rate and codec not stated"
+      "source_url": "https://teradek.com/products/serv-pro"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Vendor states 1080p streaming with 2-frame delay; frame rate and codec not stated"
+      "source_url": "https://teradek.com/products/serv-pro"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Compression scheme not named in opened vendor sources"
+  "encoded_host_output": "Wi-Fi or Ethernet monitoring stream to VUER iOS app; up to 10 simultaneous connections, 4 feeds viewable at once"
+  "streaming_protocols": "Local-network monitoring stream; protocol details not stated"
+  "audio": "Stereo audio channel embedded in the stream, switchable in the VUER app"
+  "os_support": "Standalone operation; iOS viewing app, no host capture driver"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://teradek.com/products/serv-pro"
+    "title": "Serv Pro product page (discontinued)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No local file recording is stated for Serv Pro, so it is categorized as an IP encoder rather than a standalone recorder."
+  - "Reseller listings describe H.264 compression, but no reseller page was opened to verify, so codec stays null."
+  - "No HDCP statement was found in the opened vendor specs."
+"research_status": "partial"
+"research_group": "encoded_oem"

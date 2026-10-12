@@ -1,0 +1,82 @@
+"id": "aja-io-express"
+"brand": "AJA Video Systems"
+"model": "Io Express"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.aja.com/products/io-express"
+"origin": "United States"
+"summary": "Discontinued PCIe X1 card for HDMI 1.3 and SDI ingest to 1080p30 / 720p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCI Express X1"
+  "hdmi_input": "1x HDMI 1.3 input plus 1x HDMI 1.3 output; SDI plus HDMI ingest"
+  "passthrough": "Not established"
+  "capture_summary": "HD/SD HDMI or SDI ingest per vendor format shorthand: 1080p to 30, 720p to 60 (pixel dimensions not stated)"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.3 input; 1080p tier per vendor shorthand, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/io-express"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; shared SDI/HDMI format table, no HDMI-only pairing; 1080p tier per vendor shorthand, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/io-express"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.3 input; 720p tier per vendor shorthand, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/io-express"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; shared SDI/HDMI format table, no HDMI-only pairing; 720p tier per vendor shorthand, pixel dimensions not stated"
+      "source_url": "https://www.aja.com/products/io-express"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Frames delivered to host application; pixel format and encoding not stated"
+  "audio": "8-channel HDMI embedded audio, 16/24-bit 48 kHz"
+  "os_support": "Mac OS X plus 64-bit Windows era software"
+"notes":
+  - "Page marked no-longer-available; card is discontinued but still documented by the vendor."
+  - "Predates HDR; no HDR statement exists for this model."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP is not supported on either input or output, and HDCP-bearing input sources are not supported."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://www.aja.com/support/item-download/6706/AJA_Manual_Io-Express_v15.5.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/io-express"
+    "title": "Io Express product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/support/item-download/6706/AJA_Manual_Io-Express_v15.5.pdf"
+    "title": "Io Express manual v15.5"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

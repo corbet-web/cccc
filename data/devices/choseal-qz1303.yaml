@@ -1,0 +1,29 @@
+"id": "choseal-qz1303"
+"brand": "CHOSEAL"
+"model": "QZ1303 / QZ1304 / QZ1313"
+"category": "distribution"
+"origin": "China, Guangdong"
+"manufacturer_url": "https://chosealshop.com/"
+"summary": "HDMI switch series listed in the vendor shop; port configuration and rates not stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "HDMI switch; port configuration not stated"
+  "passthrough": "Switching throughput not stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://chosealshop.com/pr.jsp?_reqArgs=%7B%22args%22%3A%7B%22_jcp%22%3A%223_9%22%7D%2C%22type%22%3A14%7D"
+    "title": "CHOSEAL shop 3C accessories category listing QZ1303 switch series"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 秋叶原, made by广东秋叶原智能科技有限公司."
+  - "QZ1303, QZ1304 and QZ1313 share one shop listing and are kept in one record; per-model differences are not stated."
+  - "Only the switch function and model numbers are established; no topology or resolution is stated, so none is recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

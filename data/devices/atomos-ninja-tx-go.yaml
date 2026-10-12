@@ -1,0 +1,50 @@
+"id": "atomos-ninja-tx-go"
+"brand": "Atomos"
+"model": "Ninja TX GO"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/product/ninja-tx-go-5-hdmi-wifi-monitor-recorder/"
+"summary": "5-inch HDMI and Wi-Fi monitor-recorder; records up to 6Kp30 RAW and 4Kp60 video with NDI streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; CFexpress Type B and USB-C storage; built-in Wi-Fi 6E"
+  "hdmi_input": "1 x HDMI 2.0 input and output, up to 6Kp30"
+  "capture_summary": "RAW up to 6Kp30; 4K DCI/UHD up to 60p; 1080p up to 120p; NDI HX3 transmit and receive"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "conditions": "RAW up to 6Kp30 from compatible cameras; exact 6K raster not stated."
+      "source_url": "https://web.archive.org/web/20260519162400/https://www.atomos.com/product/ninja-tx-go-5-hdmi-wifi-monitor-recorder/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20260519162400/https://www.atomos.com/product/ninja-tx-go-5-hdmi-wifi-monitor-recorder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20260519162400/https://www.atomos.com/product/ninja-tx-go-5-hdmi-wifi-monitor-recorder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes/RAW up to 6Kp30, Avid DNx, H.265; NDI HX3 TX and RX included"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260519162400/https://www.atomos.com/product/ninja-tx-go-5-hdmi-wifi-monitor-recorder/"
+    "title": "Atomos Ninja TX GO product page with spec tables (archived 2026)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This model has HDMI input only; the step-up Ninja TX adds 12G-SDI and AirGlu timecode sync."
+  - "Simultaneous proxy recording and timelapse recording are listed as supported functions."
+"research_status": "documented"
+"research_group": "professional_capture"

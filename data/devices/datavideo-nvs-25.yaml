@@ -1,0 +1,63 @@
+"id": "datavideo-nvs-25"
+"brand": "Datavideo"
+"model": "NVS-25"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"manufacturer_url": "https://datavideo.com/us/product/NVS-25"
+"summary": "Discontinued single-channel H.264 streaming server with SDI, HDMI and composite inputs; 1080p50/60 in, 25/30p out."
+"specs":
+  "host_interface": "10/100M Ethernet plus USB 2.0 storage output; standalone appliance"
+  "hdmi_input": "1x HDMI with embedded 2-channel audio"
+  "sdi_input": "1x HD/SD-SDI with embedded 2-channel audio"
+  "passthrough": null
+  "capture_summary": "1080p25/30 H.264 stream and record from 1080p50/60, 1080i or 720p inputs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "1080p50/59.94/60 input recorded at 25/30p; encode up to 6 Mbps"
+      "source_url": "https://www.bhphotovideo.com/c/product/1368448-REG/datavideo_nvs_25_kit_cdn_kit_with_nvs_25.html"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "1080p50/59.94/60 input recorded at 25/30p; encode up to 6 Mbps"
+      "source_url": "https://www.bhphotovideo.com/c/product/1368448-REG/datavideo_nvs_25_kit_cdn_kit_with_nvs_25.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/AVC up to High Profile Level 4.0; configurable bitrate up to 6 Mbps"
+  "standalone_recording": "MP4 or TS file to USB storage while streaming"
+  "os_support": "Standalone operation with web UI; Windows and macOS browser control"
+  "audio": "SDI or HDMI embedded audio, or 2-channel analog XLR/RCA input"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/1368448-REG/datavideo_nvs_25_kit_cdn_kit_with_nvs_25.html"
+    "title": "Datavideo NVS-25 specs via B&H (discontinued listing)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.datavideo.com/faq/360056730754"
+    "title": "Datavideo NVS series encode settings guide (NVS-25 configuration)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; vendor product page is gone, so input and rate specs come from a seller spec sheet plus the vendor encode-settings guide."
+  - "Composite (CVBS) input exists for SD sources; no SD capture mode is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

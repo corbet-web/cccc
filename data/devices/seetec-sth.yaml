@@ -1,0 +1,29 @@
+"id": "seetec-sth"
+"brand": "SEETEC"
+"model": "STH"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "http://www.seetec.cn/sdi-to-hdmi-converter-sth"
+"summary": "Mini SDI to HDMI converter with one SDI input, one HDMI output and one SDI loop output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "1 x multi-rate 3G/HD/SD-SDI input; rows 3G-SDI 1080p60/59.94/50, HD-SDI 1080p30/29.97/25/24, 1080i60/59.94/50, 1080PsF24, 720p60/59.94/50/30/29.97/25/24"
+  "conversion": "3G/HD/SD-SDI to HDMI broadcast-grade conversion with 1 x HDMI output plus 1 x SDI loop output"
+  "passthrough": "HDMI output rows 1080p60/59.94/50/30/29.97/25/24, 1080i60/59.94/50, 1080PsF24, 720p60/59.94/50/30/29.97/25/24"
+  "capture_modes": []
+  "extension": "HD signal processing stated to support up to 100 m 3G-SDI transmission"
+  "power": "Wide 5-24 V input; battery plates and power adapter support"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://www.seetec.cn/sdi-to-hdmi-converter-sth"
+    "title": "SEETEC STH SDI to HDMI converter official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture, encode, record or network streaming function is stated; capture_modes is empty by design."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

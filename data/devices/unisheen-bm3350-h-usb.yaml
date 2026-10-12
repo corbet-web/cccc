@@ -1,0 +1,42 @@
+"id": "unisheen-bm3350-h-usb"
+"brand": "Unisheen"
+"model": "BM3350-H-USB"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3350-h-usb--professional-hdmi--uvc-usb-camera-video-encoder-with-h265-srt--gigabit-ethernet"
+"summary": "HDMI and UVC USB-camera hardware encoder; 1080p60 IP streaming output over Gigabit Ethernet."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1000M Ethernet; standalone, web and CGI management"
+  "hdmi_input": "HDMI 1.4 plus 1080p UVC USB camera input; 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming to 1080p60 from 1080p60 input; H.265/H.264 at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p60 output only with 1080p60 input"
+      "source_url": "https://www.unisheen.cn/bm3350-h-usb--professional-hdmi--uvc-usb-camera-video-encoder-with-h265-srt--gigabit-ethernet"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC baseline/main/high profile level 4.2; CBR/VBR; GOP 5-300; 100 ms latency"
+  "encoded_host_output": "UTP, SRT, HTTP, RTSP, RTMP(S), HLS, FLV and UDP unicast/multicast; ONVIF"
+  "audio": "HDMI embedded plus 3.5 mm analog audio; AAC, MP3, MP2, AC3 and G711 encoding"
+  "dimensions": "115x104x30 mm"
+"notes":
+  - "The UVC USB camera input is a USB source outside the video-interface list, so input interfaces stay HDMI-only with the camera input described here."
+  - "A vendor related-product link spells this model BM3350H-USB; it resolves to the same BM3350-H-USB page, so it is treated as one product."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3350-h-usb--professional-hdmi--uvc-usb-camera-video-encoder-with-h265-srt--gigabit-ethernet"
+    "title": "BM3350-H-USB official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

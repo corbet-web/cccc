@@ -1,0 +1,51 @@
+"id": "roland-sr-20hd"
+"brand": "Roland"
+"model": "SR-20HD"
+"category": "standalone_recorder"
+"manufacturer_url": "https://proav.roland.com/global/products/sr-20hd/"
+"origin": "Japan"
+"summary": "Two-HDMI direct-streaming mixer that records H.264 MP4 to SD and streams RTMP/SRT over LAN; no USB video output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "No USB video output; USB-A ports for UVC camera input and control; LAN port for streaming and SRT in/out"
+  "hdmi_input": "2 x HDMI type A, multi-format; HDCP not supported; interlaced inputs converted to progressive internally"
+  "capture_summary": "1080p60 H.264 MP4 program recording to SD with RTMP/RTMPS/SRT direct streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Stream and video recorder path lists 1080/59.94p and 1080/50p with H.264 up to 20 Mbps; MP4 recording to SDXC/SDHC and RTMP/RTMPS/SRT streaming over LAN."
+      "source_url": "https://proav.roland.com/global/products/sr-20hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.264 program encoding for streaming and recording; USB port takes video in rather than sending it out"
+  "streaming": "LAN port for RTMP, RTMPS and SRT caller/listener live streaming; AAC stereo audio"
+  "standalone_recording": "MP4 with H.264 video and AAC audio to SDXC/SDHC card; SDXC required for video recording; WAV audio recording"
+  "os_support": "Standalone operation without a computer"
+  "audio": "15-channel mixer; combo analog inputs plus embedded HDMI stereo"
+"notes":
+  - "The USB video input accepts the USB stream output of a VR-4HD or UVC-01; either USB video or USB audio can be used, and both are unavailable in high-quality and SRT-in-only modes."
+  - "Stream/record and SRT-in functions have combined format and bitrate limits per the vendor notes."
+"sources":
+  - "url": "https://proav.roland.com/global/products/sr-20hd/specifications/"
+    "title": "Roland SR-20HD specifications (inputs, stream/record formats, USB input)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://proav.roland.com/global/promos/vr-series_streaming_switcher_comparison/"
+    "title": "Roland VR-series comparison (SR-20HD LAN streaming and SD recording columns)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs do not support HDCP, so protected sources cannot be used."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/sr-20hd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

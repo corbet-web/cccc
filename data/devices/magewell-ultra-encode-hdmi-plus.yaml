@@ -1,0 +1,41 @@
+"id": "magewell-ultra-encode-hdmi-plus"
+"brand": "Magewell"
+"model": "Ultra Encode HDMI Plus"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus"
+"summary": "Standalone 4K30 HDMI streaming encoder; H.264 and H.265 to 32 Mbps over RTMP, SRT, NDI HX2/HX3, RIST and ZIXI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE, Wi-Fi and optional USB modem; standalone, browser-based control"
+  "hdmi_input": "HDMI 1.4a and DVI-D; typical 4096x2160/3840x2160 30 fps 4:4:4/4:2:2; 1080p to 60 fps"
+  "passthrough": "HDMI loop through via dedicated loop-through port"
+  "capture_summary": "Main stream 4096x2160p/3840x2160p to 30 fps plus sub stream; H.264/H.265 to 32 Mbps; NDI HX2/HX3"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 dual-stream encoding; main stream to 32 Mbps, NDI HX3 to 62 Mbps"
+  "encoded_host_output": "H.264/H.265 over RTMP, RTMPS, SRT, RTSP, HLS, UDP/RTP, TVU ISSP, ZIXI and RIST; NDI HX2/HX3"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "edid_controls": "Custom EDID"
+  "audio": "HDMI embedded 8-channel input; up to 8 encoded audio streams; 3.5 mm line in and line out"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus"
+    "title": "Ultra Encode HDMI Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "professional_capture"

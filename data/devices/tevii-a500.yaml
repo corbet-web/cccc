@@ -1,0 +1,64 @@
+"id": "tevii-a500"
+"brand": "Tevii"
+"model": "A500"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/a500.html"
+"summary": "Analog composite and S-Video standalone recorder with 480p H.264 MP4 recording."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "analog_input": "Composite RCA and S-Video input (S-Video PAL 720x576i50)"
+  "host_interface": "Standalone recorder; no computer capture path stated"
+  "capture_summary": "NTSC 720x480 at 60p, PAL 720x576 at 50p and 640x480 at 60p; MP4 H.264 at 4 Mbps"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite input"
+      "source_url": "https://www.tevii.com/a500.html"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 50
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL composite or S-Video input"
+      "source_url": "https://www.tevii.com/a500.html"
+      "evidence_type": "manufacturer"
+    - "width": 640
+      "height": 480
+      "fps": 60
+      "format": "Standalone MP4 files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite input"
+      "source_url": "https://www.tevii.com/a500.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.264 encode at 4 Mbps; MP3 at 320 kbps and WAV at 1536 kbps audio recording"
+  "standalone_recording": "Micro SD card up to 512 GB, USB flash drive up to 512 GB and USB HDD up to 2 TB"
+  "os_support": "Linux-based standalone operation"
+  "audio": "Analog stereo input; MP3 and WAV audio recording"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/a500.html"
+    "title": "Tevii A500 Analog Video and Audio Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI output at 1280x720p60 is for OSD preview and playback, not an input."
+  - "The device has a 5.0 in preview panel, a built-in speaker, an 1800 mAh battery and USB-C 5 V power."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,31 @@
+"id": "rgblink-msp318n"
+"brand": "RGBlink"
+"model": "MSP 318N 611-0318-01-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-extenders/msp-318n.html"
+"summary": "HDMI 2.0 fiber extender set to 3840x2160p60 4:4:4 with loop out, audio handling, IR and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set; DC 5 V/1 A each end; TX 3.85 W, RX 2.7 W"
+  "hdmi_input": "One HDMI 2.0 input on TX plus HDMI loop output; timings to 3840x2160p60 at 8-bit 4K60"
+  "passthrough": "One HDMI 2.0 output on RX; dual-LC SFP fiber between units; bidirectional IR and RS232 pass-through"
+  "capture_summary": "Fiber extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; fiber extension with 8/10/12-bit color to 1080p60 and 8-bit at 4K60"
+  "audio": "3.5 mm link in on TX for embedding with EDID management; 3.5 mm audio out on RX for de-embedding"
+  "dimensions": "134 x 68 x 18 mm; 0.28 kg TX, 0.278 kg RX"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-extenders/msp-318n.html"
+    "title": "MSP 318N HDMI 2.0 fiber extender set product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The intro states 1000 m over single-mode fiber while the spec table states 10 km; both statements are preserved and multi-mode is 300 m in both."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

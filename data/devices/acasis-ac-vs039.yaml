@@ -1,0 +1,46 @@
+"id": "acasis-ac-vs039"
+"brand": "ACASIS"
+"model": "AC-VS039"
+"category": "pcie_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/pages/acasis-product-drivers"
+"summary": "M.2 PCIe dual-SDI 1080p60 capture card with YUY2 output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "M.2 PCIe; card states PCI-EX4 20 Gb/s transmission bandwidth"
+  "sdi_input": "Two SDI inputs; 3G-SDI; any resolution within 1080P stated"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "1080p60 YUY2 on two SDI channels; 1080i hardware de-interlacing stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "source_url": "https://www.acasis.com/pages/acasis-product-drivers"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "encoded_host_output": "YUY2 host output stated"
+  "os_support": "Windows 7, 10 and 11, 32-bit and 64-bit"
+  "audio": "Two-channel SDI embedded audio capture"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/AC-VS039_Manual.pdf?v=1730795827"
+    "title": "ACASIS AC-VS039 user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.acasis.com/pages/acasis-product-drivers"
+    "title": "ACASIS capture card drivers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No live acasis.com product page found; model confirmed by the vendor manuals index and driver listing AC-VS039 (2SDI-1080P60)."
+  - "Capture mode cites the vendor driver listing, which states 1080P60; YUY2 output comes from the manual."
+  - "Manual says the card can sit in a Thunderbolt enclosure; host path recorded is the native M.2 PCIe interface."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,52 @@
+"id": "atomos-ninja-assassin"
+"brand": "Atomos"
+"model": "Ninja Assassin"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "7-inch 4K HDMI monitor-recorder; records 4K UHD and high-frame-rate HD to ProRes or DNxHR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; CFast 2.0, 2.5-inch SSD/HDD"
+  "hdmi_input": "1 x HDMI 1.4b input and loop output"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60, 1080p up to 120 and 2160p24/25/30"
+  "capture_summary": "4K UHD ProRes/DNxHR; 1080p up to 120; 1080i and 720p"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 2160p 24/25/30 recording to ProRes HQ or DNxHR."
+      "source_url": "https://web.archive.org/web/20180217120827/https://www.atomos.com/ninja-assassin/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "source_url": "https://web.archive.org/web/20180217120827/https://www.atomos.com/ninja-assassin/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor page marks this rate with an asterisk whose footnote was not captured; listed under record and playback formats."
+      "source_url": "https://web.archive.org/web/20180217120827/https://www.atomos.com/ninja-assassin/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ or Avid DNxHR; 4K DCI RAW conversion from listed Sony and Canon cameras"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20180217120827/https://www.atomos.com/ninja-assassin/"
+    "title": "Atomos Ninja Assassin product page (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page markets 10-bit color and 4:2:2 sampling for 4K/HD recording but the 10-bit figure is not attached to one record mode, so bit depth is left unset."
+  - "RAW-to-ProRes rows on the page name Sony FS-series and Canon C500 sources; those need a RAW camera output and are not plain HDMI video modes."
+"research_status": "documented"
+"research_group": "professional_capture"

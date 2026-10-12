@@ -1,0 +1,35 @@
+"id": "accsoon-cineview-quad"
+"brand": "Accsoon"
+"model": "CineView Quad"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineview-quad/"
+"summary": "Dual-band SDI/HDMI wireless TX/RX set with foldable antennas and group-pairing knobs; 1080p60 up to 500 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX set; NP-F battery or DC powered; group pairing knob on each unit; monitoring on receivers and iOS/Android apps"
+  "hdmi_input": "TX HDMI input 1080p up to 60fps; RX HDMI output 1080p 24/25/30/50/60"
+  "sdi_input": "TX SDI input 1080p up to 60fps Level A/B; RX SDI output 1080p 24/25/30/50/60 Level A"
+  "passthrough": "Wireless transport only; dual-band 2.4/5 GHz, 500 ft line of sight, under 60 ms latency, up to 4 monitoring devices"
+  "capture_summary": "No capture; wireless extension of SDI/HDMI up to 1080p60"
+  "capture_modes": []
+  "onboard_encoding": "Dual-band wireless transmission with adaptive bitrate; no file recording or UVC output documented"
+  "audio": "44.1/48 kHz 16/24-bit PCM embedded audio transported with video"
+  "os_support": "Standalone operation with Accsoon SEE/GO apps on iOS and Android"
+  "latency": "Under 0.06 s, camera latency not included"
+  "dimensions": "105 x 66 x 31 mm per unit, antennas excluded; 225 g per unit, antennas included"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineview-quad/"
+    "title": "CineView Quad product page with transmitter/receiver specification tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver output tables list only whole-number rates (24/25/30/50/60); input tables list fractional rates too."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -30,6 +30,8 @@
       "hdr": null
       "source_url": "https://www.thxtek.com/solution/AVtechnology/162.html"
       "evidence_type": "manufacturer"
+  "input_interfaces":
+    - "hdmi"
 "notes":
   - "The block diagram labels HDMI-TRX generically; the frontend chip is not identified."
 "research_status": "partial"

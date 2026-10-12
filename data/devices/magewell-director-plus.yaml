@@ -1,0 +1,52 @@
+"id": "magewell-director-plus"
+"brand": "Magewell"
+"model": "Director Plus"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/director-plus"
+"summary": "All-in-one 4K switching, streaming and recording appliance with four HDMI 2.0 inputs and dual HDMI outputs; program stream and recording to 2160p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "2.5 Gbps Ethernet, Wi-Fi, 5G SIM and optional USB modem; standalone appliance with touchscreen, app and browser-based control"
+  "hdmi_input": "4x HDMI 2.0 Type-A; 4096x2160p60 on inputs 1 and 2, 1080p to 120 fps; custom EDID"
+  "other_inputs": "USB AV inputs to 4K60; up to 10 simultaneous IP sources to 4K60 or 2K120; phone camera, documents, apps, media files and web pages"
+  "hdmi_output": "2x HDMI 2.0 outputs at up to 3840x2160; program, preview, multi-view, mirror or input loop display"
+  "passthrough": "No passive loop-through output documented; outputs show switched program, preview or input images"
+  "capture_summary": "Program stream and recording to 2160p; H.264/H.265 to 120 Mbps; 4 simultaneous streaming destinations"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Program stream or recording up to 2160p; per-format frame rate not stated; show quality selectable 1080p, 1440p or 2160p."
+      "source_url": "https://www.magewell.com/tech-specs/director-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 program encoding to 120 Mbps; NDI HX3 output"
+  "encoded_host_output": "RTMP, SRT, RTSP and NDI HX3 to 4 destinations simultaneously"
+  "standalone_recording": "MP4 or MOV to 128 GB local storage, SD card or USB SSD; 4-channel ISO recording; files split by time or size"
+  "os_support": "Standalone appliance; control via touchscreen, mobile app, web UI, API and Control Hub"
+  "audio": "2x mic/line in; up to 8-channel HDMI audio input; 2-channel 48 kHz AAC program audio"
+  "dimensions": "185.2 x 117.2 x 38.5 mm; about 882 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/director-plus"
+    "title": "Director Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/director-mini"
+    "title": "Director Mini product page with model comparison and SKUs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 552900000 from the vendor product comparison."
+  - "A live switcher, streamer and recorder in one box; categorized as an IP encoder as a streaming box."
+"research_status": "documented"
+"research_group": "professional_capture"

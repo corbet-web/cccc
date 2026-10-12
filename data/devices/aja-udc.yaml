@@ -1,0 +1,38 @@
+"id": "aja-udc"
+"brand": "AJA Video Systems"
+"model": "UDC"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/udc"
+"origin": "United States"
+"summary": "Up/down/cross-converter with frame sync taking 3G-SDI to 3G-SDI output at 1920x1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "sdi_input": "1x 3G-SDI BNC input (SMPTE-259/292/372/424); 1920x1080p to 60, PsF, 1080i, 720p and SD"
+  "passthrough": "Simultaneous SDI and HDMI converted outputs with frame sync; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI up/down/cross-conversion to 1920x1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "SDI embedded audio with frame-sync note for non-PCM handling"
+"notes":
+  - "Spec states the HDMI monitoring output is not HDCP-encrypted and SDI inputs are unencrypted by definition; protected-input behavior is not established beyond that."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec states the HDMI output is not encoded with HDCP and HD-SDI inputs are unencrypted by definition."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.aja.com/products/udc"
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/udc"
+    "title": "UDC product page (SDI input/output, HDCP)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/udc/spec-sheet.pdf"
+    "title": "UDC spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

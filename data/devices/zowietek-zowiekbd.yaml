@@ -1,0 +1,40 @@
+"id": "zowietek-zowiekbd"
+"brand": "Zowietek"
+"model": "ZowieKBD 30561-011"
+"category": "ip_decoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "https://zowietek.com/product/ptz-camera-keyboard-controller/"
+"summary": "PTZ keyboard controller that decodes NDI HX and RTSP to quad-view LCD and HDMI output."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Gigabit Ethernet with PoE; RS232/422/485 serial camera control"
+  "hdmi_output": "HDMI 1.4b output at 1080p/2160p for decoded video monitoring"
+  "decoder": "Real-time NDI HX1/HX2/HX3 and RTSP decoding; multiview up to 1080p, full-screen video up to 4K30; NDI full/high-bandwidth profiles not supported"
+  "capture_summary": "Decoder and controller only; no capture or recording modes"
+  "capture_modes": []
+  "onboard_encoding": "Decoding only; H.264/H.265 NDI HX decode stated"
+  "encoded_host_output": "Routes the active window NDI output onward"
+  "standalone_recording": "No recording documented"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio output and 3.5 mm line monitoring output"
+  "os_support": "Configured via keyboard, phone, tablet, PC web UI and RESTful ZowieAPI"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "297 x 208 x 110 mm; 1.83 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://zowietek.com/product/ptz-camera-keyboard-controller/"
+    "title": "Zowietek PTZ Camera Keyboard Controller spec tab"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Spec lists NDI HX/RTSP multiview up to 1080p, full screen up to 4K30, HDMI output; P/N 30561-001 non-NDI and 30561-011 NDI."
+"notes":
+  - "Primarily a PTZ controller; included because it decodes IP video to HDMI/LCD. No capture or recording path is documented, so capture modes are empty. HDCP policy is not stated."
+"research_status": "documented"
+"research_group": "encoded_oem"

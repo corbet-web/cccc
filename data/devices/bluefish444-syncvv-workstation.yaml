@@ -1,0 +1,37 @@
+"id": "bluefish444-syncvv-workstation"
+"brand": "Bluefish444"
+"model": "SyncVV Workstation"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.bluefish444.com/products/appliances/range/170010-syncvv/34-syncvv-workstation.html"
+"origin": "Australia"
+"summary": "SDI recording workstation converting up to four SDI channels to H.265 MP4 files with timecode-triggered sync."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone workstation; dual Xeon E5, 32 GB DDR, 240 GB SSD plus 8x960 GB SSD RAID, Windows 7 64-bit"
+  "sdi_input": "Epoch 4K Supernova Turbo SDI card with 8x SD/HD and 4x 3G inputs with 4x 3G outputs; Nvidia GeForce GTX 750Ti GPU"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "Up to 4 channels of SDI recorded to H.265 MP4 with zero-frame-error timecode triggering; per-timing capture table not stated"
+  "capture_modes": []
+  "onboard_encoding": "H.265 MP4 recording via Crescent SyncVV software"
+  "encoded_host_output": "MP4 files usable in post-production seconds after recording stops; no host capture driver"
+  "standalone_recording": "Internal SSD RAID storage"
+  "os_support": "Windows 7 64-bit pre-configured"
+"notes":
+  - "Recording software is Crescent SyncVV software; the fitted capture card is an Epoch 4K Supernova Turbo, recorded separately."
+  - "No per-timing capture table was stated on the opened pages, so no modes are recorded; vendor dimensions 433x228x332 mm at 13.5 kg with a 17.3 in 1920x1080 display."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/appliances/range/170010-syncvv/34-syncvv-workstation.html"
+    "title": "SyncVV Workstation intro page (H.265 MP4 multi-channel recording)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/appliances/specifications/170010-syncvv/34-syncvv-workstation.html"
+    "title": "SyncVV Workstation specifications table (hardware, SDI I/O)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,39 @@
+"id": "ddmall-hdb101"
+"brand": "DDMALL"
+"model": "HDB101"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/hdbaset-hdmi-extender-100m"
+"summary": "HDBaseT HDMI extender kit; uncompressed extension to 100 m at 1080p or 70 m at 2160p with IR and RS-232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6 cable; HDBaseT protocol"
+  "hdmi_input": "HDMI 1.4; maximum resolutions 4096x2160 at 24 Hz, 3840x2160 at 30 Hz and 1920x1200 at 60 Hz; uncompressed with zero compression and zero loss stated"
+  "capture_summary": "No capture; point-to-point uncompressed HDBaseT extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation; plug and play"
+  "audio": "7.1-channel digital stereo, LPCM, Dolby DTS-HD and Dolby TrueHD"
+  "edid_controls": "EDID management stated"
+  "power": "DC 5 V, 2 A adapters"
+  "extension_range": "To 100 m at 1080p; to 70 m at 2160p"
+  "ir_control": "Bi-directional IR, 20 to 60 kHz"
+  "serial_extension": "RS-232 extension"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 1.4 with HDCP 2.2 compatibility; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/hdbaset-hdmi-extender-100m"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/hdbaset-hdmi-extender-100m"
+    "title": "DDMALL HDB101 HDBaseT extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Maximum transmission rate of 10.2 Gbps stated; metal housing."
+  - "An older vendor page for this product used a 70 m product handle."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,32 @@
+"id": "yuan-hdmi20-to-copper"
+"brand": "YUAN"
+"model": "HDMI2.0 to Copper"
+"category": "extender"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/297"
+"summary": "HDMI 2.0 to 10G copper transmitter sending 4K60 video as network packets over RJ45."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender transmitter; 7.5-15 V DC input"
+  "hdmi_input": "1x HDMI 2.0 input to 4K60 with auto source format detection"
+  "passthrough": "No HDMI loop output listed; RJ45 AVXT packet output only"
+  "capture_summary": "No capture; 4K60 HDMI extension over copper"
+  "capture_modes": []
+  "onboard_encoding": "Packetized AVXT extension stream; encoding details not stated"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "HDMI up to 8 channels 24-bit 192 kHz in; AVXT up to 8 channels 192 kHz out"
+  "dimensions": "103.8x58x26 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/297"
+    "title": "YUAN HDMI2.0 to Copper specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Companion receiver Copper to HDMI2.0 is recorded separately; cable type and reach are not stated on this page."
+"research_status": "documented"
+"research_group": "professional_capture"

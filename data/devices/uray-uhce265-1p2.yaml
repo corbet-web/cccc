@@ -1,0 +1,42 @@
+"id": "uray-uhce265-1p2"
+"brand": "URayTech/URayCoder"
+"model": "UHCE265-1P2"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-144.html"
+"summary": "HDMI plus dual-CVBS to IP encoder with 6 simultaneous streams, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "hdmi_input": "1 x HDMI"
+  "analog_input": "2 x CVBS"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.265/H.264 over IP; 6 simultaneous streams (2 HDMI plus 4 CVBS)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-144.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264; 6 simultaneous streams"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Analog CVBS inputs are described without separate timing, so no analog mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-144.html"
+    "title": "URayTech UHCE265-1P2 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

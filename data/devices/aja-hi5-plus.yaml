@@ -1,0 +1,33 @@
+"id": "aja-hi5-plus"
+"brand": "AJA Video Systems"
+"model": "Hi5-Plus"
+"category": "converter"
+"manufacturer_url": "https://www.aja.com/products/hi5-plus"
+"origin": "United States"
+"summary": "Mini-converter taking 3G-SDI to HDMI monitoring output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; USB Mini-Config setup"
+  "sdi_input": "3G-SDI input with embedded audio (16-channel selectable)"
+  "passthrough": "1x HDMI monitoring output with up to 8-channel embedded audio; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI-to-HDMI conversion to 1080p60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "SDI embedded audio to HDMI embedded audio plus 2-channel RCA output"
+"notes":
+  - "No HDCP statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/hi5-plus"
+    "title": "Hi5-Plus product page (SDI input, HDMI output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/hi5-plus/spec-sheet.pdf"
+    "title": "Hi5-Plus spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

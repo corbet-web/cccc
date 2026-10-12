@@ -1,0 +1,31 @@
+"id": "uray-uhe265-1wr-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHE265-1WR-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-150.html"
+"summary": "Discontinued 4K-labeled single-HDMI Wi-Fi H.265 and H.264 encoder without captured specs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wi-Fi"
+  "hdmi_input": "HDMI input per title"
+  "passthrough": "No loop-out established in captured text"
+  "capture_summary": "4K HDMI encoding over IP per title; no machine-readable resolution, frame-rate or codec combination"
+  "capture_modes": []
+  "onboard_encoding": "H.265, H.264 per title"
+  "encoded_host_output": "IP streams; details not stated in captured text"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Snapshot renders title and model only without a spec table, so no capture mode is recorded and research_status is partial."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20220807225629/https://www.szuray.com/h-pd-150.html"
+    "title": "URayTech UHE265-1WR-4K product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

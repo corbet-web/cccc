@@ -1,0 +1,33 @@
+"id": "blackmagic-2110-ip-mini-bidirect-12g-sfp"
+"brand": "Blackmagic Design"
+"model": "2110 IP Mini BiDirect 12G SFP"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "Bidirectional pocket converter linking 12G-SDI cameras to SMPTE-2110 over optical fiber with program return and talkback."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "conversion": "12G-SDI camera feed to SMPTE-2110 over optical fiber with SDI program return in the same converter up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded SDI and IP audio; 5 pin XLR talkback headset with volume and push to talk"
+  "fiber": "SFP socket accepts 10G Ethernet, 3G-SDI, 6G-SDI or 12G-SDI optical modules"
+  "host_interface": "Compact converter powered by included 12V DC supply; USB-C for configuration"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (Mini BiDirect 12G SFP section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Tally indicator light stated for live use."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,43 @@
+"id": "magewell-ultra-encode-hdmi-plus-module"
+"brand": "Magewell"
+"model": "Ultra Encode HDMI Plus Module"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus-module"
+"summary": "Modator rack module for HDMI streaming; H.264 and H.265 main stream to 3840x2160p30 with NDI HX3."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Modator slot interface; hot-swappable module for the Modator 2U chassis"
+  "hdmi_input": "HDMI input and loop-through output; typical 4096x2160/3840x2160p30 4:4:4/4:2:2"
+  "passthrough": "HDMI loop through of the input signal"
+  "capture_summary": "Main stream 4096x2160p/3840x2160p to 30 fps plus sub stream; H.264/H.265 to 32 Mbps; NDI HX2/HX3"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus-module"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 dual-stream encoding; main stream to 32 Mbps"
+  "encoded_host_output": "H.264/H.265 over RTMP, SRT, RTSP, HLS and related protocols to 6 destinations; NDI HX2/HX3"
+  "standalone_recording": "Recording to 128 GB local storage, external USB drive or NAS as MP4, MOV or TS; upload to FTP, Google Drive and Dropbox"
+  "os_support": "Chassis-managed module; control through web UI and Control Hub"
+  "audio": "8-channel HDMI embedded input at 24-bit 192 kHz; up to 8 encoded audio streams"
+  "dimensions": "184.4 x 30.0 x 81.5 mm; about 307 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus-module"
+    "title": "Ultra Encode HDMI Plus Module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Module form factor of the standalone Ultra Encode HDMI Plus encoder concept; specs are recorded from the module's own page."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,74 @@
+"id": "zowietek-livev300"
+"brand": "Zowietek"
+"model": "LiveV300 Backpack 4G Bonded Encoder 30411-330 / 30411-350"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20200804132730/https://www.zowietek.com/product/backpack-4g-bonded-dual-camera-video-streaming-encoder/"
+"summary": "Discontinued backpack dual-input 1080p30 H.264 bonded encoder with HDMI and SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Bonded LAN, Wi-Fi and internal 4G modems, up to 9 links (3 or 5 internal 4G by SKU)"
+  "hdmi_input": "HDMI 1.4a input"
+  "sdi_input": "SD/HD/3G SDI input with SDI loop out"
+  "passthrough": "SDI loop out; optional HDMI loop out"
+  "capture_summary": "1080p30 H.264 over bonded IP from HDMI or SDI with live collage"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20200804132730/https://www.zowietek.com/product/backpack-4g-bonded-dual-camera-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20200804132730/https://www.zowietek.com/product/backpack-4g-bonded-dual-camera-video-streaming-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP/HP, 256 kbps to 20 Mbps, frame rate 25/30"
+  "encoded_host_output": "RTMP/RTSP via bonded aggregation, up to 9 CDN forwards via server"
+  "standalone_recording": "Live video saved as MP4 on TF while streaming"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/SDI embedded audio with analog input and output; AAC 128 kbps"
+  "os_support": "Configured via mobile phone app, web on LAN, touch LCD menu"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Bonded latency stated below 200 ms; not a capture measurement"
+  "dimensions": "104 x 82 x 55 mm aluminum; 543 g with battery"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200804132730/https://www.zowietek.com/product/backpack-4g-bonded-dual-camera-video-streaming-encoder/"
+    "title": "Archived Zowietek Backpack 4G Bonded Dual Camera Encoder page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2020-08-04 snapshot; lists LiveV300, 1080p25/30 encode, dual HDMI/SDI inputs, P/N 30411-330/350."
+  - "url": "http://web.archive.org/web/20200804140008/https://www.zowietek.com/product/backpack-usb-4g-bonded-dual-camera-video-streaming-encoder/"
+    "title": "Archived Zowietek Backpack USB 4G Bonded Dual Camera Encoder page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2020-08-04 snapshot; same LiveV300 video spec with USB-modem bonding, P/N 30411-310."
+  - "url": "http://web.archive.org/web/20211127085536/https://www.zowietek.com/product/backpack-4g-bonded-dual-video-streaming-encoder/"
+    "title": "Archived Zowietek Backpack 4G Bonded Dual Video Encoder page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2021-11-27 snapshot; LiveV2X0 backpack variant with the same 1080p25/30 video spec, 10 Mbps encoder tier, P/N 30411-2X0."
+"notes":
+  - "Discontinued backpack generation between the LiveV200 and the LiveV400. This record covers the internal-modem SKUs 30411-330 (3x 4G) and 30411-350 (5x 4G) at 104 x 82 x 55 mm and 543 g. Related variants with different specs are not covered here: the USB-modem 30411-310 (104 x 82 x 37 mm, 455 g) and the LiveV2X0 backpack 30411-2X0 (256 kbps to 10 Mbps tier, 431 g); their pages are kept as sources. Encode frame rate is 25/30 fps only."
+"research_status": "documented"
+"research_group": "encoded_oem"

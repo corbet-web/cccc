@@ -2,13 +2,15 @@
 "brand": "Tevii"
 "model": "E300"
 "category": "standalone_recorder"
-"origin": "Taiwan brand; manufacturingoriginunverified"
+"origin": "Taiwan brand; manufacturing origin unverified"
 "manufacturer_url": "https://www.tevii.com/e300.html"
 "summary": "HEVC 4K30 local recording; H.264 1080p60; UVC 1080p60"
 "specs":
-  "host_interface": "USB 3 UVC+local USB storage"
-  "hdmi_input": "HDMI 2.0up to4K60"
-  "passthrough": "HDMI 4K60"
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.0 to PC with UVC support at 1080p60"
+  "hdmi_input": "HDMI 2.0 input and output up to 4K60"
+  "passthrough": "HDMI 4K60 pass-through"
   "capture_summary": "HEVC 4K30 local recording; H.264 1080p60; UVC 1080p60"
   "capture_modes":
     - "width": 3840
@@ -19,23 +21,49 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 22 Mbps"
+      "source_url": "https://www.tevii.com/e300.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Standalone MP4 / TS files"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware recording at up to 16 Mbps"
+      "source_url": "https://www.tevii.com/e300.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "UVC output to PC over USB 3.0; stream format not stated"
       "source_url": "https://www.tevii.com/e300.html"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264 1080p60 max 16 Mbps; HEVC 4K30 max 22 Mbps"
-  "encoded_host_output": "UVC streamformat unspecified; H26x localfiles"
+  "encoded_host_output": "UVC stream format unspecified; H26x local files"
   "standalone_recording": "TF/USB/HDD MP4/TS"
   "hdr_capture": "unknown"
   "hdr_passthrough": "unknown"
   "vrr": "unknown"
-  "audio": "HDMI embedded audio and analog audio; exact port/codec/channel options vary by model."
-  "os_support": "Windows/Linux/mac OSUVC"
+  "audio": "HDMI embedded audio and analog audio; MP3 recording from HDMI and line input"
+  "os_support": "Windows, Linux and Mac through UVC"
   "uvc_uac": "UVC to computer advertised; USB video codec not specified"
   "edid_controls": "unknown"
   "latency": "unknown"
   "dimensions": "unknown"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "HDCP2.2compliance statedforpassthrough; protectedcapturenot established"
+  - "statement": "HDCP 2.2 compliance stated for pass-through; protected capture not established"
     "scope": "passthrough"
     "source_url": "https://www.tevii.com/e300.html"
     "evidence_type": "manufacturer"
@@ -45,8 +73,9 @@
   - "url": "https://www.tevii.com/e300.html"
     "title": "Tevii E300"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
-"notes": []
+"notes":
+  - "Re-verified 2026-10-11: the page is self-consistent with 4K30 H.265 and 1080p60 H.264 recording plus 1080p60 UVC; the 1080p60 H.264 and UVC modes were added."
 "research_status": "documented"
 "research_group": "encoded_oem"

@@ -1,0 +1,31 @@
+"id": "tbs-2660"
+"brand": "TBS"
+"model": "2660"
+"category": "ip_decoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2660-professional-h-265-ip-video-decoder.html"
+"summary": "Discontinued multi-channel IP video decoder with HDMI 2.0 and VGA outputs; decodes H.265/H.264 to 4K30."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; dual Gigabit Ethernet with web control and USB firmware upload"
+  "stream_input": "H.265/H.264 and other codecs over RTP, RTSP, HTTP and Sat2IP"
+  "video_output": "1x HDMI 2.0 to 3840x2160p60 plus 1x VGA to 2560x1600p60; decode to 4K30 or 1080p60"
+  "capture_modes": []
+  "decode_capability": "H.265 main Level 5.1 and H.264 baseline/main/high Level 5.0 decode; 4x 4K30, 2x 4K60, 16x 1080p30 or 8x 1080p60; picture in picture"
+  "os_support": "Standalone Linux operation with web control"
+  "dimensions": "ARM Cortex-A17 with 2 GB RAM; 3x SATA and 3x USB"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20160722205143/http://www.tbsdtv.com/products/tbs2660-professional-h-265-ip-video-decoder.html"
+    "title": "Archived TBS2660 professional H.265 IP video decoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2016 archived vendor page."
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "Decode counts are multi-channel totals, not per-output timings, so they are described, not recorded as modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

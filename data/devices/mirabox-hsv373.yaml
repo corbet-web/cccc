@@ -1,0 +1,31 @@
+"id": "mirabox-hsv373"
+"brand": "Mirabox"
+"model": "HSV373"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "HDMI over CAT5e/6 extender pair reaching 120 m and also claimed to run over a local network."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX pair; 5V DC adapters included"
+  "hdmi_input": "HDMI input on transmitter"
+  "conversion": "HDMI extension up to 120 m over one CAT5/5e/6 cable with M-JPEG protocol and up to 1080p; also claimed to transmit over switches and routers and to broadcast from one sender to multiple receivers"
+  "power": "DC 5V/1A adapters; HDMI cables up to 2 m on input and output"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/1294984/Mirabox-Hsv373.html"
+    "title": "Mirabox HSV373 HDMI over IP extender user manual (10 pages)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/1294984/Mirabox-Hsv373.html?page=3#manual"
+    "title": "Mirabox HSV373 specifications page"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for cable-length extension, not a capture device, so no capture modes are recorded."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

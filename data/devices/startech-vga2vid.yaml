@@ -1,0 +1,41 @@
+"id": "startech-vga2vid"
+"brand": "StarTech.com"
+"model": "VGA2VID"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/vga2vid"
+"summary": "High-resolution VGA to composite/S-Video converter for PC-to-TV display; accepts PC input to 1600x1200 at 60 Hz with NTSC/PAL output switching."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter; AC adapter included"
+  "passthrough": "Composite RCA plus S-Video outputs; no VGA loop-through documented"
+  "capture_summary": "No capture; VGA down-conversion to 640x480 composite/S-Video output"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation; underscan/overscan switch and NTSC/PAL mode switch"
+  "audio": "No audio conversion"
+  "dimensions": "100.0 x 64.0 x 18.5 mm; 102 g"
+"chipset_claims":
+  - "statement": "Datasheet names Mstar MST3541-LF and Analog Devices ADV7610 chips."
+    "source_url": "https://media.startech.com/cms/pdfs/vga2vid_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/vga2vid"
+    "title": "StarTech.com VGA2VID VGA to composite/S-Video converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vga2vid_datasheet.pdf"
+    "title": "StarTech.com VGA2VID datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://community.startech.com/t/latency-in-converting-from-hdmi-vga-vga-pal/1286"
+    "title": "StarTech.com community thread on converter latency (VGA2VID)"
+    "kind": "forum"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-powered successor VGA2VID2 has its own record; latency of about two frames for this path was mentioned once in vendor community discussion and is not recorded as a claim."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

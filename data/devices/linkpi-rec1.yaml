@@ -1,0 +1,62 @@
+"id": "linkpi-rec1"
+"brand": "LinkPi"
+"model": "REC1"
+"category": "standalone_recorder"
+"manufacturer_url": "https://linkpi.cn/archives/2107"
+"origin": "China"
+"summary": "HDMI screen-recording encoder box: 4K60 HDMI input and loop, records and streams up to 4K30 H.264/H.265 with an SFP network cage."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45 plus SFP cage for standard optical/electrical modules; web UI"
+  "hdmi_input": "HDMI 2.0 input up to 4K@60fps; listed timings 4K60/30, 1080P, 720P, 1080i/720i plus VESA modes"
+  "passthrough": "HDMI loop up to 4K@60fps; software-controlled HDMI output up to 4K30"
+  "capture_summary": "4K30x1 / 1080P60x2 / 1080P30x4 H.264/H.265 record and stream"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Single 4K30 encode channel per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2107"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Up to two 1080P60 encode channels per vendor encode performance"
+      "source_url": "https://linkpi.cn/archives/2107"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps per channel; CBR/VBR/AVBR/FIXQP; 1-60 fps"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams plus local/network file recording"
+  "decode_capability": "Network decode up to 4K30x1 / 1080P60x2 / 1080P30x4"
+  "streaming_protocols": "RTSP, RTMP, RTMPS, HTTP, HLS, UDP unicast/multicast, SRT, NDI HX (licence required, 30-minute trial without), ONVIF send/receive, GB28181 send"
+  "standalone_recording": "USB, eSATA and about 6 GB built-in space; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "HDMI stereo up to 48 kHz; 3.5 mm line in/out; AAC, MP3, MPEG-2, PCMA and OPUS"
+  "dimensions": "132x82x29 mm; 270 g"
+  "power": "DC 12 V 1 A; under 5 W"
+"notes":
+  - "Without an NDI licence each use is limited to 30 minutes per vendor note."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/2107"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/2107"
+    "title": "LinkPi REC1 HDMI recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv600tt"
+"brand": "Lenkeng"
+"model": "LKV600TT"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/212/type/types"
+"summary": "Type-C to Type-C video extender kit carrying 4K60 Type-C video to 60 m over CAT6/6A/7 with zero latency."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone Type-C TX and RX kit; TX powered by the source device, RX on DC 5 V / 1 A"
+  "typec_input": "Type-C video input; ceilings 4K60 and 1080p144"
+  "conversion": "Zero-latency extension of Type-C video to 60 m at 4K60 over CAT6/6A/7; EDID passthrough with auto downscaling; HDR10 support"
+  "audio": "PCM, DTS and Dolby pass-through"
+  "power": "TX source-powered under 3 W; RX on DC 5 V / 1 A under 4 W"
+  "dimensions": "TX/RX 71.5 (L) x 26.0 (W) x 15.0 (H) mm; TX 17.0 g, RX 17.0 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/212/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/212/type/types"
+    "title": "LKV600TT Type-C to Type-C extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor describes a Type-C video input without naming the alternate mode, so it is recorded under displayport as the closest vocabulary term."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

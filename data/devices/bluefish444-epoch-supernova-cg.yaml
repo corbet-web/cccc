@@ -1,0 +1,79 @@
+"id": "bluefish444-epoch-supernova-cg"
+"brand": "Bluefish444"
+"model": "Epoch | Supernova CG"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/products/professional-cards/range/6-epoch-supernova-range/29-epoch-supernova-cg.html"
+"origin": "Australia"
+"summary": "Low-cost 4x bidirectional HD/SD-SDI PCIe card for multi-channel 2K/HD/SD capture and playback; no 3G and no 4K."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "4-lane PCI Express (8 and 16 lane compatible); single slot"
+  "sdi_input": "4x bidirectional HD/SD 1.5G SDI; dual-link 1.5G; up to 4 video channels; dedicated reference input"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "2K/HD 1080p to 60p; no 3G-SDI and no 4K/UHD rows; SD PAL/NTSC also listed"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2K 23.98 to 60 per YUV SDI table; card has no 3G-SDI but supports dual-link 1.5G"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/6-epoch-supernova-range/29-epoch-supernova-cg.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p/PsF 23.98 to 60 per YUV SDI table; card has no 3G-SDI but supports dual-link 1.5G"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/6-epoch-supernova-range/29-epoch-supernova-cg.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/6-epoch-supernova-range/29-epoch-supernova-cg.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p 23.98 to 60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/6-epoch-supernova-range/29-epoch-supernova-cg.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; uncompressed pixel formats listed"
+  "encoded_host_output": "Frames delivered to host application; pixel formats listed include 2VUY, V210, ARGB and RGB48"
+  "audio": "16 channels of embedded audio per SDI input and output; Dolby Digital pass-through"
+"notes":
+  - "Bundled IngeSTore software captures up to 4 channels of SDI to QuickTime, AVI and DVCPRO codecs."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/professional-cards/range/6-epoch-supernova-range/29-epoch-supernova-cg.html"
+    "title": "Epoch Supernova CG intro page (bidirectional HD/SD I/O, IngeSTore)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/professional-cards/specifications/6-epoch-supernova-range/29-epoch-supernova-cg.html"
+    "title": "Epoch Supernova CG specifications table (video I/O and formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,33 @@
+"id": "blackmagic-atem-monitoring-rack-panel-20"
+"brand": "Blackmagic Design"
+"model": "ATEM Monitoring Rack Panel 20"
+"category": "ip_decoder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemconstellationip"
+"summary": "1 RU switcher control panel with 20 buttons and a built-in 2110 monitoring converter feeding local 12G-SDI and HDMI outputs."
+"specs":
+  "host_interface": "1 RU panel with built-in LCD, talkback headset link and emergency switching; USB-C for setup utility and updates"
+  "capture_modes": []
+  "os_support": "Standalone operation; ATEM Software Control on Mac and Windows"
+  "audio": "16 channels embedded 2110 audio in; 16 channels on SDI outputs and 8 channels on HDMI output"
+  "video_output": "2 x 12G-SDI plus HDMI monitoring outputs converted from a single 2110 stream, also shown on the built-in LCD"
+  "stream_input": "Single SMPTE-2110 video stream over redundant 10G Ethernet"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemconstellationip/techspecs"
+    "title": "ATEM Constellation IP technical specifications (Monitoring Rack Panel 20 section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemconstellationip"
+    "title": "ATEM Constellation IP model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "The techspecs table labels this panel's HDMI row as inputs while the model description states conversion to SDI and HDMI outputs; recorded as an output per the description."
+"research_status": "documented"
+"research_group": "professional_capture"

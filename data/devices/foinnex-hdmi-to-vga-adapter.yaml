@@ -1,0 +1,33 @@
+"id": "foinnex-hdmi-to-vga-adapter"
+"brand": "FOINNEX"
+"model": "HDMI to VGA Adapter"
+"category": "converter"
+"manufacturer_url": "https://www.amazon.com/stores/FOINNEX/page/16617D39-7811-4456-8493-F2681F04AF86"
+"origin": "Brand origin not verified"
+"summary": "Active HDMI-source to VGA-display adapter up to 1080p60 without audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "conversion": "HDMI source to VGA display up to 1920x1080@60; uni-directional, reverse use not supported; separate VGA cable required"
+  "audio": "No audio transmission; sound stays on the source device speakers"
+  "power": "No external power listed; incompatible with low-power HDMI ports such as PS4 and some Mac and Apple TV ports"
+  "capture_modes": []
+"notes":
+  - "No capture, encode or record function is stated; capture_modes is empty by design."
+  - "The listing showed as currently unavailable when opened; the specs above are the listed claims."
+  - "The listing names only an unspecified advanced IC chip, so no chipset claim is made."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Listing says the adapter is not compatible with DVD/Blu-ray players requiring an HDCP key."
+    "scope": "conversion"
+    "status": "claimed_blocked"
+    "evidence_type": "seller"
+    "source_url": "https://www.amazon.com/dp/B0CDZFVL62"
+"offers": []
+"sources":
+  - "url": "https://www.amazon.com/dp/B0CDZFVL62"
+    "title": "FOINNEX HDMI to VGA Adapter Amazon listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

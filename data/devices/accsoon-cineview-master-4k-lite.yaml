@@ -1,0 +1,36 @@
+"id": "accsoon-cineview-master-4k-lite"
+"brand": "Accsoon"
+"model": "CineView Master 4K Lite"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://accsoon.com/cineview-master-4k-lite/"
+"summary": "Dual-band end-to-end DCI/UHD 4K60 wireless TX/RX set with H.265 link, USB video out on both units and camera control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone TX/RX set; NP-F battery, DC or V-mount powered; USB video out to mobile devices on both TX and RX; USB-C camera control on TX"
+  "hdmi_input": "TX HDMI 2.0 input DCI 4K and UHD up to 60p, 1080p60, 1080i and 720p with identical loop out; RX HDMI 2.0 output up to DCI 4K60"
+  "sdi_input": "TX 3G SDI input 1080p60 Level A/B, 1080i, 1080PsF and 720p; RX SDI output 1080p up to 60fps Level A"
+  "passthrough": "End-to-end wireless transport up to DCI 4K60; dual-band 2.4/5 GHz with DFS on RTMS 4.0, 350 m line of sight, 1 wired plus 4 wireless connections"
+  "capture_summary": "No capture; wireless extension up to DCI 4K60 over HDMI and 1080p over SDI"
+  "capture_modes": []
+  "onboard_encoding": "H.265 wireless link; USB-C wired mobile-device video output up to 4K60 at up to 32 Mbps; C2C cloud upload via Frame.io from the phone app"
+  "audio": "Embedded HDMI and SDI audio transported with video; 48 kHz 16/20/24-bit"
+  "os_support": "Monitoring via Accsoon SEE app on iOS and Android; camera control for listed Sony and Canon models over transmitter Wi-Fi"
+  "latency": "TX to RX or iOS: 1080p60 under 35 ms, 4K60 under 65 ms, camera latency not included; 1080p60 figure measured shooting 1080p60 under low bitrate; range measured with FCC compliance in an unobstructed, interference-free environment"
+  "dimensions": "130 x 95 x 32 mm per unit, antennas excluded; TX 322 g, RX 320 g, antennas excluded"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://accsoon.com/cineview-master-4k-lite/"
+    "title": "CineView Master 4K Lite product page with transmitter/receiver specification tables"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor notes the TX displays interlaced inputs as progressive."
+  - "No USB video capture mode is recorded because the vendor states no resolution, frame rate or format for the wired mobile-device output."
+  - "No HDCP statement was found on the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

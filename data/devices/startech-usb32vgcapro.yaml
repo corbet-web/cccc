@@ -1,0 +1,48 @@
+"id": "startech-usb32vgcapro"
+"brand": "StarTech.com"
+"model": "USB32VGCAPRO"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/usb32vgcapro"
+"summary": "USB 3.0 VGA capture box with VGA pass-through and 3.5 mm audio input; records 1080p60 with H.264 software encoding or raw DirectShow output."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "USB 3.0 (USB-B host port, 5 Gbps); requires USB 3.0 or higher"
+  "passthrough": "VGA pass-through port for monitoring while capturing"
+  "capture_summary": "1080p60 VGA capture; H.264 software encode or raw DirectShow"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "H.264 encode via included StreamCatcher software, or raw video via DirectShow software such as OBS"
+      "source_url": "https://media.startech.com/cms/pdfs/usb32vgcapro_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 via included software; raw/lossless output to DirectShow software on Windows"
+  "os_support": "Windows 10 (Windows 8 and up) for StreamCatcher Pro per datasheet; live streaming on Windows"
+  "audio": "Separate 3.5 mm stereo input embedded with the capture"
+  "dimensions": "92.0 x 61.0 x 24.0 mm; 100 g; aluminum enclosure"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/usb32vgcapro_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/usb32vgcapro"
+    "title": "StarTech.com USB32VGCAPRO USB 3.0 VGA capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/usb32vgcapro_datasheet.pdf"
+    "title": "StarTech.com USB32VGCAPRO datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "VGA sibling of the HDMI USB32HDCAPRO and DVI USB32DVCAPRO capture boxes; HDCP is not applicable to its analog input."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

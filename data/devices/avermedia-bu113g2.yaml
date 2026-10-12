@@ -1,0 +1,68 @@
+"id": "avermedia-bu113g2"
+"brand": "AVerMedia"
+"model": "CamStream 4K BU113G2"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/capture-card-BU113G2"
+"summary": "Camera capture dongle with per-format matrix up to 4K60 MJPEG, 4K30 NV12 or 1080p60 HDR; no loop output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 Type-C, 5 Gbps; USB 2.0 not supported"
+  "hdmi_input": "HDMI 2.0 (up to 2160p60 HDR / 1440p144 HDR / 1080p240 HDR)"
+  "passthrough": "None (capture output is USB only)"
+  "capture_summary": "4K60 MJPEG; 4K30 NV12; 1080p60 YUY2/RGB24/P010 HDR"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://www.avermedia.com/product-detail/capture-card-BU113G2"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "NV12"
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/capture-card-BU113G2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "source_url": "https://www.avermedia.com/product-detail/capture-card-BU113G2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "hdr": true
+      "os": "Windows only"
+      "source_url": "https://www.avermedia.com/product-detail/capture-card-BU113G2"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "os": "Windows only"
+      "source_url": "https://www.avermedia.com/product-detail/capture-card-BU113G2"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; no H.264/H.265 host output documented"
+  "os_support": "Windows; macOS (no HDR capture or RGB24; M1 Ultra/M2 Ultra or above recommended for 4K60 MJPEG); iPadOS 17 and later; Android"
+  "dimensions": "80.8 x 40.8 x 14.5 mm; 26 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/capture-card-BU113G2"
+    "title": "CamStream 4K BU113G2 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Tripod-mountable body with cold-shoe mount included."
+"research_status": "documented"
+"research_group": "professional_capture"

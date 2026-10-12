@@ -1,0 +1,80 @@
+"id": "siig-ce-h28311-s1"
+"brand": "SIIG"
+"model": "4K120Hz HDMI 2.1 Capture Device for Gaming and Streaming CE-H28311-S1"
+"category": "usb_capture"
+"manufacturer_url": "https://siig.com/products/4k120hz-hdmi-2-1-capture-device-for-gaming-and-streaming"
+"origin": "US brand; TAA compliant advertised"
+"summary": "USB-C 10 Gbps HDMI 2.1 capture box with 4K60 capture, 4K30 HDR capture and 4K120/144 loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 10 Gbps; UVC/UAC; firmware update over USB-C"
+  "hdmi_input": "HDMI 2.1 input; 48 Gbps FRL stated"
+  "passthrough": "Loopout up to 4K120, 4K144 at 4:2:0, 2K144 and 1080p240"
+  "capture_summary": "Up to 4K60, 1440p120 and 1080p240; 4K30 HDR; RGB/YUY2/NV12/I420/P010/MJPEG on USB 10 Gbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 10 Gbps host; listed formats RGB/YUY2/NV12/I420/P010/MJPEG not mapped to timings"
+      "source_url": "https://siig.com/products/4k120hz-hdmi-2-1-capture-device-for-gaming-and-streaming"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 10 Gbps host; listed as 2K120 capture"
+      "source_url": "https://siig.com/products/4k120hz-hdmi-2-1-capture-device-for-gaming-and-streaming"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "USB 10 Gbps host; listed as 1080p240 capture"
+      "source_url": "https://siig.com/products/4k120hz-hdmi-2-1-capture-device-for-gaming-and-streaming"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "os": null
+      "input": "hdmi"
+      "conditions": "Listed as 4K30Hz HDR capture; macOS recording capped at 4K30"
+      "source_url": "https://siig.com/products/4k120hz-hdmi-2-1-capture-device-for-gaming-and-streaming"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Software compression recording mode; MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows and macOS with OBS, VLC, AMCap and Potplayer; macOS recording capped at 4K30"
+  "audio": "HDMI embedded audio plus mono microphone in; party chat over controller and headset jacks"
+  "vrr": "VRR supported for gameplay"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://siig.com/products/4k120hz-hdmi-2-1-capture-device-for-gaming-and-streaming"
+    "title": "SIIG 4K120Hz HDMI 2.1 Capture Device CE-H28311-S1"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States 4K60/2K120/1080p240 and 4K30 HDR capture, format list, 4K120/144 loopout and macOS cap."
+"notes":
+  - "Pixel formats are listed once for the USB 10 Gbps path and are not mapped to individual timings, so mode formats stay null."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

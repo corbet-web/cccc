@@ -1,0 +1,34 @@
+"id": "orivision-oh1201"
+"brand": "Orivision"
+"model": "OH1201"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/product/uncompressed-4k-60-hdmi-optical-firber-extender"
+"origin": "China, Nantong"
+"summary": "Uncompressed 4K60 HDMI fiber extender to 10 km over single-mode fiber (300 m multimode) with RS232 and 7.1 audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over single-mode 1-core or multimode dual-core fiber; plug-and-play"
+  "hdmi_input": "HDMI input to 3840x2160 at 60 fps; HDMI 2.0"
+  "conversion": "Uncompressed zero-delay extension to 10 km over single-mode 1-core fiber or 300 m multimode; 20 to 80 km customizable; serial data with adaptive baud rate"
+  "audio": "7.1-channel PCM surround and compressed audio plus analog stereo transmission"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 compliance for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/product/uncompressed-4k-60-hdmi-optical-firber-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/product/uncompressed-4k-60-hdmi-optical-firber-extender"
+    "title": "Uncompressed 4K@60 HDMI Firber Optic Extender (OH1201)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 4K60 extension to 10 km, HDMI 2.0, HDCP 2.2, 7.1 audio, RS232."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

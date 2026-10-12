@@ -1,0 +1,60 @@
+"id": "smtav-8-channel-live-switcher"
+"brand": "SMTAV"
+"model": "8-Channel 1080p60 Live Video Switcher (NDI HX2 optional)"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/smtav-1080p60-live-video-switcher-support-ndi-hx2-up-to-8-channels"
+"summary": "8-channel IP/HDMI live switching and streaming appliance with H.264/H.265 encoding, local recording and 10.1-inch touch display."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Network streaming over RTSP, RTMP and optional NDI HX; standalone appliance with touch screen, buttons, T-bar and tally output"
+  "hdmi_input": "1 x HDMI input plus local video file input"
+  "other_inputs": "8 x IP video streams over RTSP and RTMP"
+  "video_outputs": "1 x HDMI output plus local recording; 2 x IP video streams; output table states up to 1080p60 HDMI plus 1080p60 IP and 720p60 IP"
+  "capture_summary": "Program stream and local recording to 1080p60; H.264/H.265 at 512 Kbps to 16384 Kbps CBR"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Program stream or local recording from switched IP and HDMI scenes; output table states up to 1080p60."
+      "source_url": "https://www.smtav.com/products/smtav-1080p60-live-video-switcher-support-ndi-hx2-up-to-8-channels"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "ip"
+      "conditions": "Program stream or local recording from switched IP and HDMI scenes; output table states up to 1080p60."
+      "source_url": "https://www.smtav.com/products/smtav-1080p60-live-video-switcher-support-ndi-hx2-up-to-8-channels"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 live encoding; NDI HX output optional"
+  "encoded_host_output": "RTSP, RTMP and optional NDI HX network output"
+  "standalone_recording": "Local recording stated"
+  "audio": "RCA input, 2 x TRS 6.3 mm inputs and embedded video audio; RCA output plus embedded audio; 4 physical plus 8 digital mixer channels"
+  "dimensions": "420 x 257.52 x 121.2 mm"
+  "power": "DC 12 V, 3 A, 36 W rated; PoE optional 802.3AT"
+  "other_features": "10.1-inch full HD touch display; PTZ, focus, exposure, white balance and preset control; subtitle and logo overlay; fade transitions; USB 3.0 x 2 plus USB 2.0 x 2; DB9 tally output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/smtav-1080p60-live-video-switcher-support-ndi-hx2-up-to-8-channels"
+    "title": "SMTAV 1080p60 live video switcher official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A live switcher, streamer and recorder in one box; categorized as an IP encoder as a streaming box."
+  - "NDI HX2 support is marked optional, so NDI output depends on the ordered variant."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

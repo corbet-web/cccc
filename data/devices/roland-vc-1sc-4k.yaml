@@ -1,0 +1,37 @@
+"id": "roland-vc-1sc-4k"
+"brand": "Roland"
+"model": "VC-1SC-4K"
+"category": "converter"
+"manufacturer_url": "https://proav.roland.com/global/products/vc-1sc-4k/"
+"origin": "Japan"
+"summary": "4K/HD HDMI/SDI cross converter and scaler for LED walls and displays; no USB video output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C for remote control; USB-A for flash drive; no USB video output"
+  "hdmi_input": "HDMI 2.0 type A with HDCP 1.4 and 2.2 support; up to 2160p60 UHD and DCI 4K"
+  "sdi_input": "SDI BNC input per SMPTE ST2082, 2081, 424M and below; formats up to 2160p60 UHD and DCI 4K"
+  "conversion": "4K scaler with ROI adjustment, down conversion, frame-rate conversion, deinterlacing, color correction and HDR conversion; dual HDMI and dual SDI through outputs"
+  "max_format": "2160p60"
+  "capture_modes": []
+  "os_support": "Remote control from PC and smartphone"
+  "audio": "Embedded HDMI 8-channel and SDI 16-channel audio with patchbay and delay; analog XLR in/out"
+  "dimensions": "136 x 172 x 42 mm; 710 g"
+"notes":
+  - "A converter with no capture path, so no capture modes are recorded."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vc-1sc-4k/specifications/"
+    "title": "Roland VC-1SC-4K specifications (SDI/HDMI formats, converter functions)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI lists HDCP 1.4 and 2.2 support; protected-content conversion behavior is not stated."
+    "scope": "conversion"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vc-1sc-4k/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

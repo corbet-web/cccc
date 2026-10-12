@@ -1,0 +1,64 @@
+"id": "zowietek-livev210"
+"brand": "Zowietek"
+"model": "LiveV210 Bonding Encoder 30411-110"
+"category": "ip_encoder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20200804133956/https://www.zowietek.com/product/bonding-dual-camera-streaming-encoder/"
+"summary": "Discontinued compact dual-input 1080p30 H.264 bonded encoder with HDMI and SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Bonded LAN, Wi-Fi and 4G via two USB cellular modems, up to 4 links"
+  "hdmi_input": "HDMI 1.4a input"
+  "sdi_input": "SD/HD/3G SDI input with SDI loop out"
+  "passthrough": "SDI loop out; optional HDMI loop out"
+  "capture_summary": "1080p30 H.264 over bonded IP from HDMI or SDI with live collage"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20200804133956/https://www.zowietek.com/product/bonding-dual-camera-streaming-encoder/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "os": null
+      "source_url": "http://web.archive.org/web/20200804133956/https://www.zowietek.com/product/bonding-dual-camera-streaming-encoder/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 MP/HP, 256 kbps to 10 Mbps, frame rate 25/30"
+  "encoded_host_output": "RTMP/RTSP via bonded aggregation, up to 9 CDN forwards via server"
+  "standalone_recording": "Live video saved as MP4 on TF while streaming"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/SDI embedded audio with analog input and output; AAC 128 kbps"
+  "os_support": "Configured via mobile phone app, web on LAN, touch menu"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "Bonded latency stated below 200 ms; not a capture measurement"
+  "dimensions": "103 x 85 x 37 mm; 231 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20200804133956/https://www.zowietek.com/product/bonding-dual-camera-streaming-encoder/"
+    "title": "Archived Zowietek Bonding Dual Camera Streaming Encoder page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2020-08-04 snapshot; lists LiveV210, 1080p25/30 encode, dual HDMI/SDI inputs, P/N 30411-110."
+"notes":
+  - "Discontinued compact sibling of the LiveV200 with USB-modem bonding. Encode frame rate is 25/30 fps only."
+"research_status": "documented"
+"research_group": "encoded_oem"

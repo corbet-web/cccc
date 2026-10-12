@@ -1,0 +1,43 @@
+"id": "magewell-xi006ausb"
+"brand": "Magewell"
+"model": "XI006AUSB 20191"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/xi006ausb"
+"summary": "Discontinued six-channel composite USB 3.0 capture box; PAL and NTSC inputs with 8-bit processing."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 3.0, compatible with USB 2.0 at lower frame rates"
+  "analog_input": "6x composite video plus 6x unbalanced stereo audio on DB25 (breakout included); PAL and NTSC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "6-channel SD capture; 8-bit processing with de-interlacing and scaling; YUYV, UYVY, I420, NV12, RGB24 and RGB32"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "os_support": "Windows XP Professional/Vista/7/8/8.1/10 and Server 2003/2008/2008 R2 listed; Linux not in tech-specs Supported OS"
+  "audio": "6-channel stereo analog audio input"
+  "dimensions": "116 x 116 x 32 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/xi006ausb"
+    "title": "XI006AUSB specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/xi006ausb"
+    "title": "XI006AUSB product page, part number 20191"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/legacy-products"
+    "title": "Legacy products page with discontinued dates"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor legacy page marks this model discontinued on 2021-09-08 with no alternative product."
+  - "No output resolution or frame rate rows are stated, so no capture modes are recorded."
+  - "OS conflict: the tech-specs Supported OS lists Windows versions only with Windows-only software, while the product overview page names Windows and Linux; Linux support is not established by the tech-specs page."
+  - "Processing depth conflict: the product overview page states 8-bit video processing while the tech-specs page states 10-bit sampling precision; both are recorded as stated."
+"research_status": "partial"
+"research_group": "professional_capture"

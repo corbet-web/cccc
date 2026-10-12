@@ -1,0 +1,53 @@
+"id": "avermedia-gc570d"
+"brand": "AVerMedia"
+"model": "Live Gamer DUO GC570D"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GC570D"
+"summary": "Dual-input PCIe card: 1080p60 HDR on HDMI 2.0 input 1, 1080p60 on HDMI 1.4 input 2; 4K60 HDR passthrough on output 1."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI-Express x4 Gen 2"
+  "hdmi_input": "Input 1: HDMI 2.0; Input 2: HDMI 1.4"
+  "passthrough": "Output 1: 2160p60 HDR / 1440p144 / 1080p240"
+  "capture_summary": "Input 1: 1080p60 HDR; Input 2: 1080p60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "hdr": true
+      "conditions": "Input 1 (HDMI 2.0)"
+      "source_url": "https://www.avermedia.com/product-detail/GC570D"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "conditions": "Input 2 (HDMI 1.4)"
+      "source_url": "https://www.avermedia.com/product-detail/GC570D"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented; recording handled by host streaming software"
+  "audio": "7.1/5.1 channel LPCM surround passthrough"
+  "os_support": "Windows"
+  "dimensions": "140 x 125 x 22 mm; 209 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/product-detail/GC570D"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/product-detail/GC570D"
+    "title": "Live Gamer DUO GC570D specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only output 1 offers passthrough; input 2 has no loop output."
+"research_status": "documented"
+"research_group": "professional_capture"

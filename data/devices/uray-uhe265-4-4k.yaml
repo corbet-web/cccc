@@ -6,10 +6,12 @@
 "manufacturer_url": "https://www.szuray.com/h-pd-250.html"
 "summary": "30fps at 4K onboard H26x; distinguish IP from USB"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "Gigabit Ethernet"
-  "hdmi_input": "4HDMI; ports1/2 4K30; ports3/4 1080p60"
+  "hdmi_input": "4 x HDMI; ports 1/2 4K30; ports 3/4 1080p60"
   "passthrough": "No HDMI loop listed"
-  "capture_summary": "4K30 H.264/H.265 over IP"
+  "capture_summary": "4K30 on ports 1-2 and 1080p60 on ports 3-4, H.264/H.265 over IP"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -19,6 +21,20 @@
       "bit_depth": null
       "hdr": null
       "os": null
+      "input": "hdmi"
+      "conditions": "Ports 1 and 2"
+      "source_url": "https://www.szuray.com/h-pd-250.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Ports 3 and 4"
       "source_url": "https://www.szuray.com/h-pd-250.html"
       "evidence_type": "manufacturer"
   "onboard_encoding": "H.264/H.265/MJPEG 32kbit–32Mbps; 4 streams per input"
@@ -32,11 +48,11 @@
   "uvc_uac": "unknown"
   "edid_controls": "unknown"
   "latency": "unknown"
-  "dimensions": "unknown"
+  "dimensions": "200 x 105 x 37 mm; 355 g"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "Manufacturer lists HDCP1.4input support; protectedstreambehavior not demonstrated"
-    "scope": "unspecified"
+  - "statement": "Manufacturer lists HDCP 1.4 input support; protected stream behavior not demonstrated"
+    "scope": "input"
     "source_url": "https://www.szuray.com/h-pd-250.html"
     "evidence_type": "manufacturer"
     "status": "unknown"
@@ -60,12 +76,8 @@
     "kind": "manufacturer"
     "checked_at": "2026-10-10"
     "notes": ""
-  - "url": "https://www.szuray.com/h-pd-250.html"
-    "title": "URay Tech UHE265-4-4K"
-    "kind": "seller"
-    "checked_at": "2026-10-10"
-    "notes": ""
 "notes":
-  - "Overview says ports 1/2 capture 4K30 and ports 3/4 capture 1080p60. Separate table claims 120fps at 2K and below. No high-refresh passthrough established."
+  - "Re-verified 2026-10-11: page confirms ports 1/2 at 4K30 and ports 3/4 at 1080p60, so a ports 3/4 mode was added next to the existing 4K mode."
+  - "Separate table claims 120fps at 2K and below. No high-refresh passthrough established."
 "research_status": "documented"
 "research_group": "encoded_oem"

@@ -1,0 +1,34 @@
+"id": "blackmagic-studio-fiber-converter"
+"brand": "Blackmagic Design"
+"model": "Studio Fiber Converter"
+"category": "extender"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagicfiberconverters"
+"summary": "Studio-end SMPTE fiber extender breaking a 2 km hybrid fiber camera link out to 12G-SDI with return feeds, control, talkback and remote power."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone studio converter; single SMPTE hybrid fiber link with 304 connector to the Camera Fiber Converter"
+  "sdi_input": "3 x 12G-SDI return feeds carrying program, camera control, tally, genlock and intercom on the first return"
+  "capture_summary": "No capture; fiber extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; IP-based fiber transport"
+  "os_support": "Standalone operation; Camera Utility for firmware updates"
+  "audio": "4 x camera analog audio outputs; talkback on SDI channels plus analog production and engineering links"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicfiberconverters/techspecs"
+    "title": "Fiber Converters technical specifications (Studio Fiber Converter section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicfiberconverters"
+    "title": "Fiber Converters model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extenders record no capture modes; transport direction and reach are described in specs."
+  - "The vendor states 12G-SDI camera and return conversion with remote camera power over standard SMPTE fiber at up to 2 km."
+"research_status": "documented"
+"research_group": "professional_capture"

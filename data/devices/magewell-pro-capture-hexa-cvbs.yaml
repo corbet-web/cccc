@@ -1,0 +1,48 @@
+"id": "magewell-pro-capture-hexa-cvbs"
+"brand": "Magewell"
+"model": "Pro Capture Hexa CVBS 11250"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-hexa-cvbs"
+"summary": "Six-channel composite video PCIe capture card; NTSC, PAL and SECAM inputs to 720x576 with analog audio."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCIe Gen2 x1"
+  "analog_input": "6x composite video on DB25 (breakout cable included); NTSC, PAL and SECAM with auto detection; input to 720x576"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Capture up to 720x576 at up to 30 fps; NV12, YUY2 and BGR24"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "analog"
+      "conditions": "Page gives only ceilings: capture up to 720x576 at up to 30 fps; video standard auto-detected."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-hexa-cvbs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "os_support": "Windows and Linux listed; macOS API support not established on the page"
+  "audio": "Analog stereo per channel via the DB25 breakout"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-hexa-cvbs"
+    "title": "Pro Capture Hexa CVBS specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/products/pro-capture/list"
+    "title": "Pro Capture list page with part numbers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11250 from the vendor Pro Capture list page."
+  - "The page lists macOS under recommended operating systems but shows no macOS entry under supported APIs; macOS capture is left unestablished."
+  - "No 10-bit capture formats are listed for this card."
+"research_status": "documented"
+"research_group": "professional_capture"

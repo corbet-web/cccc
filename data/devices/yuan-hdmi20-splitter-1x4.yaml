@@ -1,0 +1,33 @@
+"id": "yuan-hdmi20-splitter-1x4"
+"brand": "YUAN"
+"model": "HDMI2.0 Splitter 1x4"
+"category": "hdmi_processor"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/192"
+"summary": "1x4 HDMI 2.0 reclocking distribution amplifier with 4K-to-1080p downscaling for legacy displays."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; USB control application; 7.5-15 V DC input"
+  "hdmi_input": "1x HDMI 2.0 input to 4K60 with 420/422/444 conversion"
+  "passthrough": "4x HDMI 2.0 outputs mirror the input format; 4:1 downscale to 1080p supported"
+  "capture_summary": "No capture; 4K60 distribution"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "HDMI 8 channels 24-bit 48 kHz in and out"
+  "dimensions": "140.81x63.6x26 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/192"
+    "title": "YUAN HDMI2.0 Splitter 1x4 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "The listed distribution rates describe splitter throughput, not capture modes."
+  - "A 12G-SDI 1x4 sibling (product/193) and an SDI 1x4 sibling (product/194) are not separately recorded yet."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,28 @@
+"id": "atomos-connect-ac-s2h"
+"brand": "Atomos"
+"model": "Connect-AC S2H"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "AC-powered SDI-to-HDMI converter; converts one 3G/HD/SD-SDI input to HDMI plus an SDI loop output up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; AC mains power; rack-mount kit holds up to 4 units"
+  "sdi_input": "1 x 3G/HD/SD-SDI input with embedded audio"
+  "conversion": "1 x 3G/HD/SD-SDI input to 1 x HDMI output plus 1 x SDI loop output, with timecode and trigger pass-through"
+  "formats": "1080p60/59.94/50/30/29.97/25/24/23.98, 1080psF, 1080i60/59.94/50, 720p60/59.94/50, 486i/480i/576i"
+  "power": "100-240 VAC mains; 2 W while converting"
+  "dimensions": "85.0 x 90.0 x 25.0 mm; 115 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20171125112824/https://www.atomos.com/connect-ac/"
+    "title": "Atomos Connect-AC converter page with specs (archived 2017)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This is the AC-powered S2H variant, distinct from the battery-powered Connect S2H."
+"research_status": "documented"
+"research_group": "professional_capture"

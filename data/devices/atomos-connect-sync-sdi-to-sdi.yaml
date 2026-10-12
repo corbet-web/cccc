@@ -1,0 +1,26 @@
+"id": "atomos-connect-sync-sdi-to-sdi"
+"brand": "Atomos"
+"model": "Connect Sync Scale SDI to SDI"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/converters"
+"summary": "SDI frame synchronizer with up-down SD/HD conversion and frame rate conversion."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; locking DC power with AC adapter or USB power; removable mounting ears"
+  "sdi_input": "SDI input"
+  "conversion": "SDI to SDI with up-down SD/HD conversion, frame rate conversion, built-in frame synchronizer and external synchronization connections"
+  "power": "Locking DC power; AC adapter or USB power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20181230074548/https://www.atomos.com/converters"
+    "title": "Atomos Connect Converters overview listing all 15 models (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor overview gives per-model function text but no per-model format table; supported rates are not established."
+"research_status": "documented"
+"research_group": "professional_capture"

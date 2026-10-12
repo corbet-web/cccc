@@ -1,0 +1,56 @@
+"id": "blackmagic-ultrastudio-express-recorder-3g"
+"brand": "Blackmagic Design"
+"model": "UltraStudio Express Recorder 3G"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/ultrastudio"
+"summary": "Pocket sized USB-C capture device with HDMI 2.0 and 3G-SDI inputs for SD and HD standards up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C supporting USB 40Gbps; works with USB4 or Thunderbolt 4 ports"
+  "hdmi_input": "1 x HDMI 2.0 type A connector; SD and HD switchable"
+  "capture_summary": "1080p60 uncompressed or compressed via Desktop Video over HDMI and SDI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Vendor lists 1080p60 in the SDI video standards table."
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD and other Desktop Video codecs"
+  "os_support": "Mac, Windows and Linux per Desktop Video driver"
+  "audio": "8 channels embedded HDMI audio in SD and HD"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "title": "UltraStudio technical specifications (Express Recorder 3G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudio"
+    "title": "UltraStudio model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "2K DCI entries are listed for the SDI path; HDMI section lists SD and HD only, so no 2K HDMI capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

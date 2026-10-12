@@ -1,0 +1,81 @@
+"id": "haivision-viper"
+"brand": "Haivision"
+"model": "Viper Recording Appliance (MAX / VF)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://web.archive.org/web/20110404003706/http://www.haivision.com/products/Viper"
+"origin": "Canada"
+"summary": "Discontinued dual-stream HD capture appliance: records and streams two synchronized H.264 channels up to 1080p60 from SDI, DVI-I, component, composite and S-Video."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "dvi"
+    - "analog"
+  "host_interface": "Compact standalone appliance with touchscreen and 2x Ethernet; stand-alone or Furnace-integrated with InStream server (MAX)"
+  "sdi_input": "SD-SDI (SMPTE 259M-C), HD-SDI (292M/274M/296M) and 3G-SDI (424M/425M) inputs"
+  "dvi_input": "2x DVI-I: component analog (Y,Pb,Pr/RGBHV) and component digital (Y,Cb,Cr/DVI); graphics capture through VGA/DVI"
+  "analog_input": "Component, composite and S-Video (NTSC/PAL) inputs"
+  "capture_summary": "Dual-channel H.264 HD encoding at full frame rate up to 15 Mbps with simultaneous local recording and streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Dual HD streams share a 60 fps total budget; SD/HD bitrates 150 kbps to 15 Mbps"
+      "source_url": "http://www.panaxvideo.com/files/Haivision%20viper.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "dvi"
+      "conditions": "DVI-I input; dual HD streams share a 60 fps total budget"
+      "source_url": "http://www.panaxvideo.com/files/Haivision%20viper.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "http://www.panaxvideo.com/files/Haivision%20viper.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Main Profile Level 4.2, I/IP framing; HiLo dual-setting streaming; de-interlacing and downscaling"
+  "encoded_host_output": "Simultaneous streaming and recording with publish to VoD; InStream multi-stream layouts stay synchronized"
+  "streaming_protocols": "Unicast and multicast MPEG-TS over UDP; AES-128/256 and FEC marked for a future release"
+  "video_output": "Local HDMI, VGA, XVGA and SXVGA outputs for monitoring"
+  "audio": "Unbalanced stereo (3.5 mm, 2x RCA), balanced stereo (XLR) and SDI embedded audio; AAC-LC, 2 channels per video channel"
+  "standalone_recording": "Local recording with direct on-demand publishing (MAX) or edge recording offload for Furnace systems (VF)"
+  "os_support": "Touchscreen plus HTTPS web UI and HTTP REST API; Linux-based appliance; no host capture driver"
+  "dimensions": "108 x 219 x 267 mm; about 10 lbs; external 100-240 VAC locking supply"
+"notes":
+  - "Covers the Viper MAX (stand-alone with InStream server) and Viper VF (Furnace-integrated) models, which share AV specs; the Viper KB source-streaming variant is noted without separate modes."
+  - "No HDCP statement was found in the opened vendor sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20110404003706/http://www.haivision.com/products/Viper"
+    "title": "Viper product page (archived 2011-04-04; page confirmed product identity, details from datasheet)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://www.panaxvideo.com/files/Haivision%20viper.pdf"
+    "title": "Viper Record Stream Publish VoD datasheet 2011 (vendor PDF hosted by dealer)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2011 Haivision Network Video datasheet mirrored on a dealer site."
+  - "url": "https://www.conference.co.th/products/haivision/viper.html"
+    "title": "Viper reseller page (dual-stream HD, MAX/VF/KB models, HDMI output)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

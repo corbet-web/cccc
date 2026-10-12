@@ -1,0 +1,49 @@
+"id": "iodata-gv-vcbox"
+"brand": "I-O DATA"
+"model": "GV-VCBOX (Ana-Roku)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-vcbox"
+"origin": "Japan"
+"summary": "PC-free analog dubbing box with LCD screen recording 720x480 H.264 to SD or USB storage and HDMI output to a TV."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone recording to SD/SDHC or USB storage; USB 2.0 host port for storage, not for PC capture"
+  "analog_input": "S-Video x1 and composite video x1 with stereo line input"
+  "hdmi_input": "No HDMI input; HDMI Type-A output to TV only"
+  "passthrough": "HDMI output to TV for monitoring and playback, not a capture loop"
+  "capture_summary": "720x480 at 60fps H.264"
+  "onboard_encoding": "Encoding method not stated in vendor spec; PC-free standalone MP4 recording"
+  "os_support": "No PC needed"
+  "dimensions": "139 x 32 x 60 mm; 160 g"
+  "audio": "AAC 48 kHz recording; separate MP3 audio-only recording"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Standalone recording to SD or USB storage as MP4 from S-Video or composite input"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-vcbox"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Successor of GV-SDREC with the same 720x480 recording spec, adding a 3-inch LCD screen; recorded separately."
+  - "Includes still-image playback, shake correction and super-resolution playback features that affect playback only, not recording."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Copyright-protected video such as DVDs and digital broadcasts cannot be recorded."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-vcbox"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-vcbox"
+    "title": "GV-VCBOX Ana-Roku product page with specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

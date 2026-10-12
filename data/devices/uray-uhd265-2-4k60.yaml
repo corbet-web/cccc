@@ -1,0 +1,29 @@
+"id": "uray-uhd265-2-4k60"
+"brand": "URayTech/URayCoder"
+"model": "UHD265-2-4K60"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-295.html"
+"summary": "Dual-HDMI IP decoder box tiling up to 32 streams at up to 4096x2160 at 60fps."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Ethernet, dual ports"
+  "passthrough": "Dual HDMI outputs; decode-only path, no capture"
+  "capture_summary": "No capture; decodes up to 32 IP streams to 2 HDMI outputs, up to 4096x2160 at 60fps"
+  "capture_modes": []
+  "decode_outputs": "2 x HDMI simultaneously; 1/4/9/16-picture layouts per output"
+  "onboard_decoding": "H.265, H.264, MJPEG; up to 4096x2160 at 60fps decode"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Header dimensions and weight differ from the spec-table values; neither is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-295.html"
+    "title": "URayTech UHD265-2-4K60 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

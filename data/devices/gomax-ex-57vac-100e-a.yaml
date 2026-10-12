@@ -1,0 +1,34 @@
+"id": "gomax-ex-57vac-100e-a"
+"brand": "GoMax"
+"model": "EX-57VAC-100E-A"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/148"
+"origin": "Taiwan"
+"summary": "4K-HDR HDBaseT HDMI extender with ARC to 100 m at 1080p and 70 m at 4K-HDR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over single Cat5/5e/6; PoC single-supply"
+  "hdmi_input": "HDMI 2.0 input; 4K60 4:4:4 8-bit extension stated"
+  "extension": "1080p to 100 m with 36-bit color; 4K-HDR to 70 m; 4K60 to 70 m on Cat5e/6 and 100 m on Cat6a"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; HDBaseT baseband transport"
+  "control": "RS-232, bidirectional IR, Ethernet and ARC"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/148"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/148"
+    "title": "GoMax EX-57VAC-100E-A HDBaseT extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "ARC plus Ethernet distinguishes this unit within the EX-57VAC line."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

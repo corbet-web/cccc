@@ -1,0 +1,67 @@
+"id": "ugreen-15389"
+"brand": "UGREEN"
+"model": "15389 / CM629"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "HDMI stick with 4K30 input and up to 2K30 or 1080p60 capture over USB-A/C."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A and USB-C, USB 3.0 5 Gbps"
+  "hdmi_input": "HDMI, up to 4K@30Hz"
+  "passthrough": "No HDMI loop-out described; preview via host software"
+  "capture_summary": "Up to 2K30; 1080p60; MJPEG/YUY2 record formats listed"
+  "capture_modes":
+    - "width": 2560
+      "height": 1440
+      "fps": 30
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://ugreenonline.com/ugreen-15389-4k60hz-hdmi-video-capture-card-4k-60hz-ycbcr-4-2-0-from-usb-type-c-and-usb-a-cm629-10015389.html"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ugreenindia.com/products/ugreen-hdmi-video-capture-card-4k-input-2k-30hz-1080p-60fps-usb-a-usb-c-15389"
+      "evidence_type": "seller"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "encoded_host_output": "MJPEG/YUY2 listed"
+  "os_support": "Windows 8.1/10/11; macOS; Linux; Android 5.0+"
+  "hdr_capture": "Not established"
+  "audio": "HDMI embedded audio; up to 24-bit/48 kHz sampling per reseller spec table"
+  "uvc_uac": "UVC stated on distributor page"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Distributor says consoles need HDCP disabled and protected streaming apps cannot be recorded."
+    "scope": "capture"
+    "source_url": "https://www.ugreenindia.com/products/ugreen-hdmi-video-capture-card-4k-input-2k-30hz-1080p-60fps-usb-a-usb-c-15389"
+    "evidence_type": "seller"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.ugreenindia.com/products/ugreen-hdmi-video-capture-card-4k-input-2k-30hz-1080p-60fps-usb-a-usb-c-15389"
+    "title": "UGREEN 15389 distributor page: 4K input, 2K30 / 1080p60"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://ugreenonline.com/ugreen-15389-4k60hz-hdmi-video-capture-card-4k-60hz-ycbcr-4-2-0-from-usb-type-c-and-usb-a-cm629-10015389.html"
+    "title": "UGREEN 15389 / CM629 reseller spec table: 4K30 input, 2K30 MJPEG/YUY2"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.amazon.com/dp/B0DT9DY312"
+    "title": "UGREEN 15389 US listing: 4K30 input, 2K30 and 1080p60 capture"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Reseller spec tables differ on input detail (4K@30Hz stated by one, plain 4K by others); capture rates agree."
+  - "No HDMI loop-out is described for this SKU; it is the loop-less sibling of the loop-out models."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

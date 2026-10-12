@@ -1,0 +1,35 @@
+"id": "blackmagic-teranex-mini-hdmi-to-sdi-12g"
+"brand": "Blackmagic Design"
+"model": "Teranex Mini HDMI to SDI 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranexmini"
+"summary": "Rack-mount HDMI to dual 12G-SDI converter with up conversion and XLR audio embedding to 2160p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "conversion": "HDMI 2.0 input to dual 12G-SDI outputs with up conversion from HD to Ultra HD up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "Audio embedded from 2 channels balanced analog or 4 channels AES/EBU via XLR with timecode input"
+  "host_interface": "Rack-mount converter; built-in AC supply with PoE+ alternate power; USB or Ethernet control; optional Smart Panel"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "conversion"
+    "source_url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+    "title": "Teranex Mini technical specifications (HDMI to SDI 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini"
+    "title": "Teranex Mini lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,35 @@
+"id": "gomax-ex-57v3k-m"
+"brand": "GoMax"
+"model": "EX-57V3K-M"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/940"
+"origin": "Taiwan"
+"summary": "HDBaseT 3.0 HDMI 2.0 extender over Cat6A to 100 m at 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over single Cat6A; PoC single-supply"
+  "hdmi_input": "HDMI 2.0 input; 4K60 4:4:4 8-bit extension stated"
+  "passthrough": "HDMI loopout at the transmitting unit stated"
+  "extension": "4K60 to 70 m on Cat5e/6 and 100 m on Cat6a; 1080p60 to 100 m"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; HDBaseT 3.0 baseband transport"
+  "control": "RS-232, bidirectional IR, USB 2.0 and PoC"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/940"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/940"
+    "title": "GoMax EX-57V3K-M HDBaseT 3.0 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Fixed TX/RX sibling of the EX-57V3K transceiver."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

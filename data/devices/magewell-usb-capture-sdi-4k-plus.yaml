@@ -1,0 +1,53 @@
+"id": "magewell-usb-capture-sdi-4k-plus"
+"brand": "Magewell"
+"model": "USB Capture SDI 4K Plus"
+"category": "usb_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-plus"
+"summary": "Single-input 6G-SDI USB 3.0 box with loop through; 4K input to 4096x2160p30 with 2160p30 and 1080p60 raw capture."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB 3.0, compatible with USB 2.0 and USB 3.1 Gen 1"
+  "sdi_input": "SD/HD/3G/6G-SDI BNC input and loop through; max 6G 4K 4096x2160p30 4:2:2 10-bit; 6G-SDI signals received up to 75 m"
+  "passthrough": "SDI loop through of the input signal"
+  "capture_summary": "Capture up to 4096x2160 at up to 120 fps; listed outputs 4096x2160p and 3840x2160p to 30 fps, 1440p60 and 1080p60; NV12, I420, YUYV, UYVY, RGB24, RGB32"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "YUYV"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-plus"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUYV"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "encoded_host_output": "Raw pixel formats only; H.264/H.265 not established"
+  "os_support": "Windows, Linux, macOS and ChromeOS"
+  "audio": "Up to 8-channel embedded input; 3.5 mm line in and SDI audio line out; 2-channel 48 kHz capture"
+  "dimensions": "110.7 x 56.8 x 17 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/usb-capture-sdi-4k-plus"
+    "title": "USB Capture SDI 4K Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Capture ceilings of 4096x2160 and 120 fps do not combine: listed 4K outputs stop at 30 fps."
+  - "The 1080p/720p output row carries rates to 90 fps without saying which resolution reaches it; only 1080p60 is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,59 @@
+"id": "blackmagic-ultrastudio-mini-replay-12g"
+"brand": "Blackmagic Design"
+"model": "UltraStudio Mini Replay 12G"
+"category": "thunderbolt_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/ultrastudiomini"
+"summary": "Compact Thunderbolt 4 capture and playback box with multi-rate 12G-SDI input for SD, HD, 2K, Ultra HD and 4K DCI up to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Thunderbolt 4 over USB-C; powered by Thunderbolt cable; Apple Silicon Macs, Windows and Linux"
+  "hdmi_input": "No HDMI connector on this model"
+  "capture_summary": "2160p60 and 1080p60 via Desktop Video codecs"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD, DNxHR and other Desktop Video codecs"
+  "os_support": "Apple Silicon Macs, Windows and Linux per Desktop Video driver"
+  "audio": "16 channels embedded audio on the SDI input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs"
+    "title": "UltraStudio Mini technical specifications (Mini Replay 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudio"
+    "title": "UltraStudio model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Category is other because the host link is Thunderbolt 4, not USB video class or PCIe."
+  - "No HDMI connector and no copy-protection statement appear in the Mini Replay 12G section, so no HDCP claim is recorded."
+  - "Fill, key and monitor SDI outputs are playback paths, not capture, and are not recorded as modes."
+"research_status": "documented"
+"research_group": "professional_capture"

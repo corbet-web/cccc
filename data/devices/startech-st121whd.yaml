@@ -1,0 +1,39 @@
+"id": "startech-st121whd"
+"brand": "StarTech.com"
+"model": "ST121WHD"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/st121whd"
+"summary": "WHDI wireless HD extender kit to 30 m at 1080p with IR remote extension and no software."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone WHDI TX plus RX pair; wireless link"
+  "hdmi_input": "HDMI input to 1080p (1080i/720p/480p and PC timings listed)"
+  "passthrough": "Point-to-point wireless extension; IR extension for remote source control"
+  "capture_summary": "No capture; 1080p wireless extension appliance to 30 m"
+  "capture_modes": []
+  "onboard_encoding": "WHDI wireless transmission; codec not stated"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "HDMI audio extension stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor describes the kit as compliant with both HDCP and WHDI standards."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/st121whd_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/st121whd"
+    "title": "StarTech.com ST121WHD wireless HD extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121whd_datasheet.pdf"
+    "title": "StarTech.com ST121WHD datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "WHDI-based predecessor of the later 5 GHz wireless kits."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

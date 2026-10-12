@@ -1,0 +1,48 @@
+"id": "iodata-gv-4khvr"
+"brand": "I-O DATA"
+"model": "GV-4KHVR"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/procapture/gv-4khvr"
+"origin": "Japan"
+"summary": "Software-encode PCIe HDMI capture board for embedded use with uncompressed 4K60 capture via vendor SDK."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI Express 2.0 x4; Windows only; application built with vendor SDK"
+  "hdmi_input": "HDMI x1; inputs up to 4096x2160p60, 1440p144 and 1080p240"
+  "passthrough": "HDMI output x1 with the same timings as input"
+  "capture_summary": "Uncompressed capture up to 4096x2160p60 via SDK in YV12, NV12, YUY2, RGB24 or RGB32"
+  "onboard_encoding": "Software encoding; uncompressed frames to the host application"
+  "os_support": "Windows 11/10 and 8.1 down to 7"
+  "dimensions": "69 x 150 mm board; 90 g"
+  "audio": "PCM stereo 16-bit at 32 to 48 kHz"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Stated maximum recording resolution of 4096x2160p60 via an application built with the vendor SDK; the vendor lists YV12, NV12, YUY2, RGB24 and RGB32 save formats without pairing any format to a resolution"
+      "source_url": "https://www.iodata.jp/product/av/procapture/gv-4khvr/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "Timing tables, bus spec and board dimensions match the consumer GV-4K60/PCIE, but this model ships SDK-only with no bundled recording app; recorded separately."
+  - "No HDR statement was found, so HDR is left unknown on all modes."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP-protected video such as DVDs and digital broadcasts cannot be recorded or streamed."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/procapture/gv-4khvr/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/procapture/gv-4khvr/spec.htm"
+    "title": "GV-4KHVR specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

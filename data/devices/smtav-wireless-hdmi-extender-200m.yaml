@@ -1,0 +1,32 @@
+"id": "smtav-wireless-hdmi-extender-200m"
+"brand": "SMTAV"
+"model": "5.8GHz 200M Wireless HDMI Extender (1TX to 4RX)"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/hdmi-wireless-transmit-200m-wireless-wifi-hdmi-extender-video-transmitter-receiver-1-to-4-1080p-screen-share-switch-for-ps4-camera-pc-to-tv"
+"summary": "5.8 GHz wireless HDMI transmitter and receiver kit at 1080p to 200 m, expandable to 4 receivers."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 5.8 GHz wireless TX plus RX pair; no driver or app"
+  "hdmi_input": "HDMI source input on transmitter; DVD, DVR, set-top box, camera, notebook and consoles named"
+  "passthrough": "Point-to-point wireless extension to 200 m barrier-free in 1TX to 1RX mode; one TX pairs with up to 4 RX"
+  "capture_summary": "No capture; 1080p wireless extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Built-in wireless transmission protocol; codec unstated"
+  "os_support": "Standalone operation; no driver or app installation"
+  "audio": "HD audio and video transmission stated"
+  "other_features": "IR extension in 1TX to 1RX mode only; added receivers shorten range and walls degrade reception"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/hdmi-wireless-transmit-200m-wireless-wifi-hdmi-extender-video-transmitter-receiver-1-to-4-1080p-screen-share-switch-for-ps4-camera-pc-to-tv"
+    "title": "SMTAV 5.8GHz wireless HDMI extender official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extra receivers are separate purchase options, not separate records."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

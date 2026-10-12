@@ -6,6 +6,8 @@
 "manufacturer_url": "https://www.yuan.com.tw/product/381"
 "summary": "60fps at 4K onboard H26x; distinguish IP from USB"
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "host_interface": "Gigabit Ethernet"
   "hdmi_input": "HDMI 2.0 UHD 4K60"
   "passthrough": "Dedicated HDMI 2.0 loop-through 4096x2160p60"
@@ -45,4 +47,4 @@
 "notes":
   - "Dedicated HDMI loop-through. USB ports are listed, but encoded USB UVC output is not established. HDCP capture policy and chip part numbers not published."
 "research_status": "documented"
-"research_group": "encoded_oem"
+"research_group": "professional_capture"

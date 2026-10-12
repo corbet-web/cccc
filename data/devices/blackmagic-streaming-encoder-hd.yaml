@@ -1,0 +1,61 @@
+"id": "blackmagic-streaming-encoder-hd"
+"brand": "Blackmagic Design"
+"model": "Streaming Encoder HD"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors"
+"summary": "Self-contained HD streaming encoder with 12G-SDI input, Ultra HD to HD downconversion, SRT/RTMP streaming to 1080p60 and USB webcam output to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB-C webcam output up to 1080p60; Ethernet for streaming, control and updates; front LCD with Streaming Utility software"
+  "sdi_input": "1 x 12G-SDI input with 1.5G, 3G, 6G and 12G rates; Ultra HD inputs downconverted to HD"
+  "capture_summary": "1080p60 USB webcam output; 1080p60 H.264 RTMP/SRT and H.265 SRT streaming"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "input": "sdi"
+      "conditions": "USB webcam output up to 1080p60 for use with any webcam-compatible software."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "sdi"
+      "conditions": "Direct live streaming over Ethernet via RTMP or SRT in H.264; vendor streaming table tops out at 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "input": "sdi"
+      "conditions": "Direct live streaming over Ethernet via SRT in H.265; vendor streaming table tops out at 1080p60."
+      "source_url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming engine for H.264 over RTMP or SRT and H.265 over SRT"
+  "monitor_out": "SDI and HDMI monitoring outputs at 1080p50, 1080p59.94 or 1080p60"
+  "os_support": "Mac, Windows, Linux and Chrome OS listed for compatible software; webcam output works with any webcam-compatible software"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors/techspecs"
+    "title": "Streaming Processors technical specifications (Streaming Encoder HD section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicstreamingprocessors"
+    "title": "Streaming Processors model lineup and encoder overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No pixel format is stated for the webcam output, so format and codec stay null on that mode."
+  - "The model copy emphasizes H.264, but the streaming section also lists SRT in H.265, so an SRT H.265 mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

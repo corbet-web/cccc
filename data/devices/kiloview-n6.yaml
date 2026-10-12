@@ -1,0 +1,61 @@
+"id": "kiloview-n6"
+"brand": "Kiloview"
+"model": "N6"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/ndi/n6/"
+"summary": "HDMI plus USB webcam to NDI converter: HDMI up to 1080p60 to NDI HB plus HX2/HX3 simultaneously with loop through, decode to HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone appliance with web UI"
+  "hdmi_input": "1x 1080p60 HDMI 2.0 input; 1x HDMI output for decoding or loop out"
+  "usb_input": "USB 3.0 Type-C supports USB webcam input (UVC cameras, laptop cameras) converted to NDI up to 1080p60"
+  "passthrough": "HDMI loop through for monitoring during encoding"
+  "capture_summary": "1080p60 HDMI to NDI High Bandwidth plus NDI HX2/HX3 simultaneously"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NDI High Bandwidth path; page states up to 1080p60 with simultaneous NDI HB and HX2/HX3 output"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n6/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI HX"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NDI HX2/HX3 path; simultaneous with NDI HB from the same HDMI source per page"
+      "source_url": "https://www.kiloview.com/en/products/ndi/n6/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ (NDI), H.264/AVC, H.265/HEVC"
+  "encoded_host_output": "NDI HB plus NDI HX2/HX3 simultaneously from HDMI; NDI from USB webcam"
+  "streaming_protocols": "NDI HB, NDI HX2/HX3"
+  "decode_output": "Decodes NDI HB, HX2 or HX3 to HDMI"
+  "audio": "3.5 mm line in/out; 2-channel encode and decode"
+  "os_support": "Standalone operation with web UI; KiloLink Server Pro centralized management"
+  "dimensions": "100 x 95 x 23 mm; 500 g"
+  "power": "DC 12V or PoE; 6 W max"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/ndi/n6/"
+    "title": "Kiloview N6 HDMI and USB to NDI Encoder/Decoder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: HDMI up to 1080p60 with loop, simultaneous NDI HB plus HX2/HX3, USB webcam to NDI up to 1080p60, 8-bit."
+"notes":
+  - "The USB webcam/UVC input is documented in specs but gets no capture mode: the page never states HB vs HX, codec or bit depth for the USB path."
+  - "Interlaced HDMI input is accepted but encoding output is progressive only; no interlaced encode mode is recorded."
+  - "No recording function and no HDR or HDCP statement were found in the opened vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

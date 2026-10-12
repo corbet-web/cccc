@@ -1,0 +1,44 @@
+"id": "ezcap-181"
+"brand": "ezcap"
+"model": "181 VHS Digitizer 2"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap181"
+"summary": "Button-box analog to digital recorder to USB or microSD with HDMI monitoring."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB and microSD storage; no PC host"
+  "analog_input": "Composite plus stereo audio via RCA"
+  "passthrough": "HDMI output for monitoring stated"
+  "capture_summary": "NTSC 720x480 at 30 fps and PAL 720x576 at 25 fps MP4; codec unstated"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC timing; PAL records 720x576 at 25 fps; container MP4, codec unstated"
+      "source_url": "https://www.ezcap.com/ezcap181"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 stated; codec and bitrate unstated"
+  "encoded_host_output": "No PC host output"
+  "standalone_recording": "To USB drive or microSD; FAT32 and NTFS; exFAT unsupported on base model"
+  "audio": "Stereo analog input stated"
+  "dimensions": "76 x 81 x 23 mm; 80 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap181"
+    "title": "ezcap181 VHS Digitizer 2 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A 181P variant footnote conflicts with the base model on frame rate and storage, so it is kept variant-scoped and not recorded."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

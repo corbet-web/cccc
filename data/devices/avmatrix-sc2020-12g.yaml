@@ -1,0 +1,33 @@
+"id": "avmatrix-sc2020-12g"
+"brand": "AVMATRIX"
+"model": "SC2020-12G"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sc2020-12g-12g-sdi-hdmi2-0-bidirectional-converter/"
+"summary": "Bidirectional 12G-SDI/HDMI2.0 converter stated up to 4K60 with SDI and HDMI loop-outs, dual converted outputs, and optional SFP transmission."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; USB for PC software control and upgrade"
+  "hdmi_input": "1 HDMI2.0 input with HDMI2.0 loop-out; conversion toward 12G-SDI up to 4K60 stated"
+  "sdi_input": "1 12G-SDI input with 12G-SDI loop-out; conversion toward HDMI2.0 up to 4K60 stated"
+  "passthrough": "12G-SDI loop and HDMI2.0 loop of the respective inputs; plus 2 12G-SDI and 2 HDMI2.0 converted outputs stated"
+  "capture_summary": "No capture; bidirectional baseband conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sc2020-12g-12g-sdi-hdmi2-0-bidirectional-converter/"
+    "title": "AVMATRIX SC2020-12G 12G-SDI/HDMI2.0 Bidirectional Converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states 12G-SDI and 4K HDMI bidirectional conversion up to 4K60, optional SFP transceiver transmission, multiple color spaces, DC 12V supply, and DIP-switch plus PC software control."
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

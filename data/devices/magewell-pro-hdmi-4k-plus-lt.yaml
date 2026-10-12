@@ -1,33 +1,50 @@
 "id": "magewell-pro-hdmi-4k-plus-lt"
 "brand": "Magewell"
-"model": "ProCapture HDMI4KPlusLT11152"
+"model": "Pro Capture HDMI 4K Plus LT 11152"
 "category": "pcie_capture"
-"origin": "China,Nanjing"
+"origin": "China, Nanjing"
 "manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt"
-"summary": "Raw4K60;8bit4:2:0/4:2:2/4:4:4;10bit4:4:4;1440p144/1080p240withEDID"
+"summary": "Single-channel 4K PCIe capture with HDMI loop through; capture to 4096x2160 with frame rate unstated per format; HDR10 input support."
 "specs":
+  "input_interfaces":
+    - "hdmi"
   "onboard_encoding": "No H.264/H.265 host output documented"
-  "encoded_host_output": "Raw formats and/or MJPEG; H.264/H.265 host output not established"
-  "host_interface": "PCIeGen2×4"
-  "hdmi_input": "HDMI2.0 594MHzreceiver"
-  "passthrough": "4K60HDMIloopthrough"
-  "capture_summary": "Raw4K60;8bit4:2:0/4:2:2/4:4:4;10bit4:4:4;1440p144/1080p240withEDID"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 x4"
+  "hdmi_input": "HDMI 2.0 and DVI-D; 594 MHz receiver, input resolutions up to 4096x2160"
+  "passthrough": "HDMI loop through, HDMI 2.0 and DVI-D"
+  "capture_summary": "Capture resolutions up to 4096x2160; frame rates up to 144 fps within PCIe and processing limits; NV12, YUY2, BGR24 and 10-bit V410/Y410"
   "capture_modes":
     - "width": 3840
       "height": 2160
-      "fps": 60
-      "format": "YUY2/BGR24"
+      "fps": null
+      "format": "YUY2"
       "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "Resolution and format stated; per-format frame rate not stated. Page gives only ceilings: resolutions up to 4096x2160, up to 144 fps subject to PCIe bandwidth and image resolution."
       "source_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt"
       "evidence_type": "manufacturer"
-  "hdr_capture": "HDR10/full10bit processing"
-  "edid_controls": "CustomEDID"
-  "os_support": "Windows/Linux/macOS driver"
-  "latency": "SDKlowlatencymode64scanlines"
-  "audio": "Up to8channelHDMI viaSDK"
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "BGR24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "conditions": "Resolution and format stated; per-format frame rate not stated. Page gives only ceilings: resolutions up to 4096x2160, up to 144 fps subject to PCIe bandwidth and image resolution."
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "HDR10 input support stated; 10-bit V410/Y410 capture formats listed"
+  "edid_controls": "Custom EDID"
+  "os_support": "Windows, Linux and macOS driver"
+  "latency": "SDK low latency mode of 64 scan lines"
+  "audio": "Up to 8-channel HDMI embedded audio via SDK"
 "chipset_claims": []
 "hdcp_claims":
-  - "statement": "GeneralMagewellcapture policy excludesHDCP signals;model-specific test not found."
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
     "scope": "capture"
     "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
     "evidence_type": "manufacturer"
@@ -47,9 +64,9 @@
     "notes": "Search result;direct page verification pending"
 "sources":
   - "url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt"
-    "title": "ProCapture HDMI4KPlusLT11152 specifications"
+    "title": "Pro Capture HDMI 4K Plus LT 11152 specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
   - "url": "https://iviewdata.com/product/pro-capture-hdmi-4k-plus-lt/"
     "kind": "seller"
@@ -62,6 +79,7 @@
     "checked_at": "2026-10-10"
     "notes": "Linked by the corresponding structured record."
 "notes":
-  - "8K60does not establish4K120;4K120 absent from listed modes."
-"research_status": "partial"
+  - "Unlike the full Pro Capture HDMI 4K Plus page, this LT page states only resolution and frame-rate ceilings, not a per-format 4K timing row; no per-format frame rate is recorded."
+  - "8K60 does not establish 4K120; 4K120 absent from listed modes."
+"research_status": "documented"
 "research_group": "professional_capture"

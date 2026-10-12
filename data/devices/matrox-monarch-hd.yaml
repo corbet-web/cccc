@@ -1,0 +1,52 @@
+"id": "matrox-monarch-hd"
+"brand": "Matrox Video"
+"model": "Monarch HD (MHD/I)"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Single-HDMI H.264 streaming and recording appliance; above-720p encodes capped at 30 fps."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "10/100/1000 Base-T Ethernet; standalone appliance"
+  "hdmi_input": "1x HDMI HD (YUV/RGB); HDCP and SD sources not supported on the input"
+  "passthrough": "HDMI preview output of the input signal"
+  "capture_summary": "1080p30 H.264 stream and/or record; lower resolutions at higher input fractions"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "conditions": "Above-720p encode capped at 30 fps per user guide; 1080p60 input encodes at half rate"
+      "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_monarch_hd_user_guide.pdf"
+      "evidence_type": "manual"
+  "onboard_encoding": "H.264/MPEG-4 AVC, Baseline/Main/High; record up to 30 Mbps, stream up to 20 Mbps stream-only"
+  "standalone_recording": "MP4/MOV to SD card, USB drives or network-mapped drive"
+  "os_support": "Browser-based Command Center; finder and firmware helpers for Windows and macOS"
+  "audio": "First two HDMI embedded channels or analog stereo in; AAC audio in recordings and streams"
+  "dimensions": "5.60 x 4.30 x 1.22 in (14.2 x 10.9 x 3.1 cm)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manual states HDCP and SD sources are not supported on the HDMI input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manual"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/08/en_monarch_hd_user_guide.pdf"
+"sources":
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_monarch_hd_user_guide.pdf"
+    "title": "Monarch HD user guide (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/08/en_monarch_hd_dev_tools_reference_guide.pdf"
+    "title": "Monarch HD dev tools reference (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy product; vendor lists its datasheet and user guide on the Matrox legacy-products page."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,35 @@
+"id": "lenkeng-lkv844"
+"brand": "Lenkeng"
+"model": "LKV844"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/192/type/types"
+"summary": "4x4 4K60 HDMI matrix extender kit reaching 70 m over CAT6/6A/7 with loop-outs and PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 4-input matrix TX with four CAT6 RX units; TX on DC 12 V / 3 A with PoC to the receivers"
+  "hdmi_input": "HDMI 2.0 input; ceilings 4K60 and 4096x2160 at 24/25 Hz; HDR10 listed"
+  "conversion": "Four HDMI inputs switched to four local loop-outs and four receivers to 70 m over CAT6/6A/7; switching by RS-232, Ethernet, buttons or remote; S/PDIF extraction on RX; EDID DIP switches; HDR10 listed"
+  "audio": "LPCM, DTS-HD, DTS Audio, Dolby Digital 5.1 and Dolby Atmos pass-through"
+  "power": "TX on DC 12 V / 3 A; TX plus RX 30 W or less"
+  "dimensions": "TX 411.0 (L) x 147.0 (W) x 29.0 (H) mm 1530 g; RX length 105.5 mm and height 20 mm with vendor width misprinted as 02.5 mm so width unknown; RX 243 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/192/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/192/type/types"
+    "title": "LKV844 matrix extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This system both switches and extends; it is recorded as an extender because the 70 m extension leg is in scope."
+  - "Vendor dimensions table misprints RX width as 02.5 mm; width left unknown rather than guessing 102.5."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

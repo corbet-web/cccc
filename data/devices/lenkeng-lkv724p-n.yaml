@@ -1,0 +1,34 @@
+"id": "lenkeng-lkv724p-n"
+"brand": "Lenkeng"
+"model": "LKV724P-N"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/350/type/types"
+"summary": "1-in-4-out 4K30 HDMI splitter extender kit: 70 m at 1080p and 40 m at 4K30 over CAT6/6A/7 with PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter TX with four RX units; TX on DC 12 V / 2 A; receivers powered over the network cable"
+  "hdmi_input": "HDMI 1.4 input; ceilings 4K30 and 1080p60"
+  "conversion": "One HDMI source split to four extended displays: 1080p to 70 m, 4K30 to 40 m over CAT6/6A/7; HDMI loop-out on TX; IR passthrough; RS-232 control"
+  "audio": "PCM, LPCM, Dolby Digital 5.1 and Dolby TrueHD 5.1 pass-through"
+  "power": "TX on DC 12 V / 2 A; TX plus RX under 15 W"
+  "dimensions": "TX 191.5 (L) x 96.5 (W) x 19.0 (H) mm 453 g; RX 75.0 (L) x 60.0 (W) x 16.5 (H) mm 115 g each"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 1.4 with HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/350/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/350/type/types"
+    "title": "LKV724P-N splitter extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This kit both splits and extends; it is recorded as an extender because the extension leg is in scope. The consulted text advertises HDR10 without an HDCP version beyond 1.4, so HDR extension stays unconfirmed here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

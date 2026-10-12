@@ -1,0 +1,61 @@
+"id": "avmatrix-de20-4k"
+"brand": "AVMATRIX"
+"model": "DE20-4K"
+"category": "ip_encoder"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/de20-4k-4k30-hdmi-encoder-decoder/"
+"summary": "Standalone 4K HDMI encoder and decoder with 4K60 HDMI I/O; IP encode/decode to 4K30 with optional NDI, USB capture and USB/SD recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone; Ethernet LAN with PoE; web and touch control; 12 V DC with DC out"
+  "hdmi_input": "4K60 HDMI input and HDMI output per vendor"
+  "passthrough": "Vendor advertises zero-latency 4K HDR loop passthrough; encode/decode ceiling is 4K30"
+  "capture_summary": "IP encode/decode to 4K30; MJPEG encode at 4096x2160p30 per seller table; optional NDI encode to 4K30 per vendor"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Seller IP-video encode line; vendor describes optional NDI encode/decode to 4K30 and 50 Mbps transfer."
+      "source_url": "https://www.bhphotovideo.com/c/product/1979447-REG/avmatrix_de20_4k_de20_4k_hdmi_encoder.html"
+      "evidence_type": "seller"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Seller RJ45 timing table lists 3840x2160 at 24/25/30; codec attribution for this timing not stated; vendor NDI option reaches 4K30."
+      "source_url": "https://www.bhphotovideo.com/c/product/1979447-REG/avmatrix_de20_4k_de20_4k_hdmi_encoder.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "IP encoding to 50 Mbps; optional NDI encode; streaming over RTMP, RTMPS, RTSP and SRT per seller table"
+  "encoded_host_output": "IP streaming over RTMP, RTMPS, RTSP and SRT; NDI optional; HDMI decode output; USB capture and USB disk/SD recording"
+  "standalone_recording": "USB disk and SD card recording per vendor; container and ceiling details not stated in consulted sources"
+  "audio": "3.5 mm switchable analog input; flexible audio mixing per vendor; HDMI/IP embedded audio per seller table"
+  "os_support": "Standalone encoder/decoder; one direction at a time; web and touch control; PTZ camera control and tally"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/de20-4k-4k30-hdmi-encoder-decoder/"
+    "title": "AVMATRIX DE20-4K 4K30 HDMI Encoder and Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/product/1979447-REG/avmatrix_de20_4k_de20_4k_hdmi_encoder.html"
+    "title": "B&H AVMATRIX DE20-4K specifications"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Encoding/decoding operates in one direction at a time, not simultaneously."
+  - "Vendor claims zero-latency 4K HDR passthrough while a seller table lists HDR Support as No; passthrough is not encode, so HDR encode stays unknown and both statements are preserved here."
+  - "Seller describes encoding USB-A sources (laptops, webcams, PTZ cameras) to IP; USB is outside the input_interfaces vocabulary and is noted here rather than listed."
+"research_status": "documented"
+"research_group": "professional_capture"

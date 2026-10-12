@@ -1,0 +1,33 @@
+"id": "atomos-shogun-2023"
+"brand": "Atomos"
+"model": "Shogun (2023, AtomOS 11)"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "2023 AtomOS 11 Shogun monitor-recorder; recording resolutions and rates not established from an archivable source."
+"specs":
+  "input_interfaces": []
+  "host_interface": "Standalone monitor-recorder; media and inputs not established"
+  "hdmi_input": "HDMI input presumed from product line but not established from an archivable source"
+  "capture_summary": "Recording resolutions and rates not established; no capture mode recorded"
+  "capture_modes": []
+  "onboard_encoding": "Recording codecs not established"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20231210054254/https://os11.atomos.com/products/shogun/"
+    "title": "Atomos Shogun product page shell (archived 2023, establishes product identity)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bhphotovideo.com/c/search?q=atomos%20shogun&sts=ma"
+    "title": "Multi-product seller results page mentioning a 6K RAW Shogun listing (not attributable, kept as lead only)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page snapshots render no specification content, so no capture mode is recorded."
+  - "No video input is established from an archivable source, so the input list is empty; the presumed HDMI input is not recorded as established."
+  - "A seller results page mentions a 6K ProRes RAW Shogun (MFR ATOMSHG002) among many models without attributable resolution, rate or input-path detail, so that maximum is not recorded as a mode."
+  - "This is the non-Ultra 2023 Shogun, distinct from Shogun Connect, Shogun Ultra and Shogun Classic."
+"research_status": "unverified_lead"
+"research_group": "professional_capture"

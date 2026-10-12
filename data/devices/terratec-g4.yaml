@@ -1,0 +1,31 @@
+"id": "terratec-g4"
+"brand": "TerraTec"
+"model": "G4"
+"category": "usb_capture"
+"origin": "Germany brand"
+"summary": "USB analog grabber with SCART, composite, S-Video and stereo audio inputs for Windows and Mac."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "SD analog capture; resolution, frame rate and codec not stated in opened sources"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows and Mac; MAGIX Video easy Terratec Edition and Terratec Video Rescue for Mac bundled"
+  "audio": "Stereo audio RCA input"
+  "analog_input": "SCART, composite RCA and S-Video in, stereo audio RCA; PAL, NTSC and SECAM"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.amazon.de/TerraTec-VideoSystem-Grabby-USB-2-0/dp/B001PA8WCW"
+    "title": "TerraTec retail listing with G4 comparison column"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor-supplied comparison table states G4 analog inputs, TV standards, Windows/Mac support and bundled software."
+"notes":
+  - "No numeric capture figures are stated for the G4 in the opened sources, so no structured mode is recorded."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

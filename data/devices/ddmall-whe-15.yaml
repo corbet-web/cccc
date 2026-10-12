@@ -1,0 +1,36 @@
+"id": "ddmall-whe-15"
+"brand": "DDMALL"
+"model": "WHE-15"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-60m"
+"summary": "Wireless HDMI extender kit; 1080p60 extension to 60 m direct with router relay and multi-pair support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; direct Wi-Fi connection or router relay; USB-powered"
+  "hdmi_input": "HDMI 1.4; TX input 1080p/1080i/720p at 60/50/30/24 Hz with auto-pairing; RX output to 1080p60"
+  "capture_summary": "No capture; wireless HDMI extension appliance to 1080p60"
+  "capture_modes": []
+  "os_support": "Standalone operation; TX button starts and stops transmission, RX button changes Wi-Fi channel; web UI and online firmware upgrade"
+  "audio": "TX: HDMI LPCM audio; RX: HDMI LPCM audio plus 3.5 mm audio"
+  "dimensions": "TX 75 x 32 x 15 mm and 25 g; RX 110 x 63 x 22 mm and 105 g"
+  "power": "USB-powered; TX 2.4 W and RX 2.5 W consumption stated"
+  "extension_range": "To 60 m line of sight in direct connection mode; longer range in router relay mode"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists the standard as HDMI 1.4 with HDCP 1.2; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-60m"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-60m"
+    "title": "DDMALL WHE-15 wireless extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Up to 6 transmitter and receiver pairs can operate simultaneously in router relay mode."
+"research_status": "documented"
+"research_group": "encoded_oem"

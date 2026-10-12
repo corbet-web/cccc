@@ -1,0 +1,58 @@
+"id": "inogeni-hd2usb3"
+"brand": "INOGENI"
+"model": "HD2USB3"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://inogeni.com/product/hd2usb3/"
+"summary": "Single-input 1080p60 HDMI to USB 3.0 converter, field-upgradable to 4K for a fee."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-B; bus-powered at 5 V / 580 mA"
+  "hdmi_input": "HDMI 1.4a; 1080p, 720p, 1080i, 480p, 576p and VESA modes to 60 Hz"
+  "capture_summary": "Up to 1200p at 60 fps over USB 3.0; MJPEG over USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "source_url": "https://inogeni.com/product/hd2usb3/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "source_url": "https://inogeni.com/product/hd2usb3/?tpl=techspecs"
+      "evidence_type": "manufacturer"
+      "conditions": "USB 2.0 connection; MJPEG over USB 2.0 only on units with serial number HD2035XXX or later"
+  "onboard_encoding": "Uncompressed YUY2 8-bit output over USB 3.0; MJPEG over USB 2.0; H.264/H.265 output not documented"
+  "os_support": "Windows 7 and above; macOS 10.10 and above; Linux; no driver needed, UVC"
+  "audio": "2-channel 48 kHz LPCM embedded audio from HDMI"
+  "uvc_uac": "UVC stated"
+  "dimensions": "7.0 x 8.3 x 2.3 cm; 110 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The INOGENI device does not decrypt BD/DVD movies, satellite/cable receivers or other encrypted sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://inogeni.com/product/hd2usb3/?tpl=techspecs"
+"offers": []
+"sources":
+  - "url": "https://inogeni.com/product/hd2usb3/"
+    "title": "INOGENI HD2USB3 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://inogeni.com/product/hd2usb3/?tpl=techspecs"
+    "title": "INOGENI HD2USB3 technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Field-upgradable to 4K for a $95 fee (currency not stated); no 4K capture mode is recorded because post-upgrade rates are not stated."
+  - "The overview additionally claims 1200p at 60 fps; it is kept in the capture summary but not as a YUY2 mode because that resolution appears only on the overview page."
+  - "MJPEG frame rate over USB 2.0 is not stated, so fps is left unknown."
+"research_status": "documented"
+"research_group": "professional_capture"

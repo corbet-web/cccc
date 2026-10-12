@@ -1,0 +1,45 @@
+"id": "orivision-uch703"
+"brand": "Orivision"
+"model": "UCH703"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/products/usb3.0-4k-60-hdmi-video-capture-card-with-audio"
+"origin": "China, Nantong"
+"summary": "HDMI to USB3.0 capture card with mic mixing and audio separation; takes 4K60 input with up to 4K60 USB output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB3.0 (USB2.0 compatible); UVC video and UAC audio; driver-free"
+  "hdmi_input": "HDMI input up to 3840x2160 at 60 Hz plus external mic mixing input"
+  "passthrough": "HDMI output plus stereo output"
+  "capture_summary": "Up to 4K60 capture from 4K60 HDMI input; page header also states 1080p60 USB output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB output stated up to 3840x2160 at 60 Hz; capture pixel format not stated"
+      "source_url": "https://www.orivisiontech.com/products/usb3.0-4k-60-hdmi-video-capture-card-with-audio"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed host output; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output; capture format not stated"
+  "audio": "HDMI audio separation with external microphone mixing input; LPCM"
+  "os_support": "Windows, Linux and macOS"
+  "dimensions": "70 x 56 x 19 mm; 56 g; 0.7 A / 5 V DC"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/usb3.0-4k-60-hdmi-video-capture-card-with-audio"
+    "title": "USB3.0 4K@60 HDMI Video Capture Card With Audio (UCH703)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page header shows ZY-UCH703 while the parameter table shows UCH703; spec table states 4K60 USB output while header text also states 1080p60 USB output."
+"notes":
+  - "The page contradicts itself on USB output rate (4K60 in the spec table against 1080p60 in the header text); both statements are preserved here."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

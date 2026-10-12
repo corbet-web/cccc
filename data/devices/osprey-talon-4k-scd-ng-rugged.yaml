@@ -1,0 +1,37 @@
+"id": "osprey-talon-4k-scd-ng-rugged"
+"brand": "Osprey Video"
+"model": "Talon 4K-SCD:NG Rugged"
+"category": "ip_decoder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/talon-decoders"
+"summary": "Rugged extended-temperature variant of the 4K-SCD:NG 4K60 streaming decoder."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Gigabit Ethernet; standalone appliance with web UI and REST API"
+  "sdi_input": "Not applicable; decoder outputs on 2x 12G-SDI"
+  "passthrough": "Not applicable; decoding appliance"
+  "capture_summary": "Decodes H.264/H.265 IP streams to 4096x2160p60 on 12G-SDI"
+  "capture_modes": []
+  "onboard_encoding": "Decoding only; H.264 (AVC) and H.265 (HEVC) input over UDP, RTP, SRT and Zixi"
+  "encoded_host_output": "Decoded baseband output on 2x 12G-SDI to 4096x2160p60 with 8-channel embedded audio; output matches input resolution"
+  "os_support": "Standalone appliance; browser-based control"
+  "audio": "AAC-LC input decoding; embedded SDI output, 8 channels"
+  "dimensions": "5.5 x 6.2 x 1.5 in; operating temperature minus 20 C to 60 C (70 C short term)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/talon-decoders"
+    "title": "Talon desktop decoders product page (4K-SCD:NG Rugged, SKU 96-02047R)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.ospreyvideo.com/talon-rugged"
+    "title": "Talon rugged encoders and decoders product page (4K-SCD:NG Rugged)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoders record no capture modes; decode ceilings are described in specs."
+  - "The rugged page lists a minus 20 C to 70 C range while the decoder page lists minus 20 C to 60 C with 70 C short term; both statements are preserved here."
+"research_status": "documented"
+"research_group": "professional_capture"

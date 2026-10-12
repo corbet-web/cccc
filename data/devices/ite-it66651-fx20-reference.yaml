@@ -1,5 +1,5 @@
 "id": "ite-it66651-fx20-reference"
-"brand": "ITE / Infineon"
+"brand": "Infineon / ITE"
 "model": "IT66651 + FX20 Computex2026demo"
 "category": "reference_platform"
 "manufacturer_url": "https://www.linkedin.com/posts/ite-tech-_computex2026-activity-7466860684270616576-9Mzp"
@@ -11,6 +11,8 @@
   "passthrough": "HDMI 2.1 loop-through advertised; exact mode matrix unknown"
   "capture_summary": "4K120 / 8K30 demo; exact host format and complete board details unknown"
   "onboard_encoding": "No H.264/H.265 documented"
+  "input_interfaces":
+    - "hdmi"
 "notes":
   - "Do not merge with the Infineon IT6626-adapter article without evidence of board identity."
 "research_status": "partial"

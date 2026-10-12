@@ -1,0 +1,29 @@
+"id": "uray-uhscc-1"
+"brand": "URayTech/URayCoder"
+"model": "UHSCC-1"
+"category": "pcie_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-121.html"
+"summary": "HDMI plus SDI PCIe host capture card, stated up to 1080p without fps or format detail."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "hdmi_input": "HDMI with embedded audio"
+  "sdi_input": "SDI with embedded audio"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "HDMI plus SDI host capture up to 1080p; fps and pixel format not stated"
+  "capture_modes": []
+  "os_support": "Host application details not established"
+"notes":
+  - "Page states maximum 1080p input and output only, with no frame-rate, codec or host-interface combination, so no capture mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-121.html"
+    "title": "URayTech UHSCC-1 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

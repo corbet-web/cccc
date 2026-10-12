@@ -1,0 +1,59 @@
+"id": "dektec-dta-2160"
+"brand": "DekTec"
+"model": "DTA-2160"
+"category": "pcie_capture"
+"origin": "Netherlands"
+"manufacturer_url": "https://www.dektec.com/products/PCIe/DTA-2160/"
+"summary": "Gigabit Ethernet plus triple bidirectional ASI/SD-SDI PCIe card for ASI to IP conversion."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "PCIe x4"
+  "sdi_input": "3 independent bidirectional BNC ports, operable in ASI or SD-SDI mode; plus RJ-45 Gigabit Ethernet for transport streams over IP"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "SD-SDI per SMPTE 259M; ASI 0 to 214 Mbps; TSoIP up to 600 Mbps with SMPTE 2022 FEC"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps in 8 or 10 bit format."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2160/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced SD-SDI input per SMPTE 259M at 270 Mbps in 8 or 10 bit format."
+      "source_url": "https://www.dektec.com/products/PCIe/DTA-2160/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed frame access via DTAPI; ASI to IP conversion with zero-jitter playout; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10, 11; Windows Server 16, 19, 22; Linux above 4.14"
+  "audio": "Not established on the product page"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.dektec.com/products/PCIe/DTA-2160/"
+    "title": "DTA-2160 product page: GigE and 3x ASI/SD-SDI ports for PCIe"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.dektec.com/dektec/profile/"
+    "title": "DekTec company profile: headquarters and production in the Netherlands"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page marks the DTA-2160 obsolete but still supported with bundle stock."
+  - "The IP interface carries MPEG transport streams, not a separate pixel capture path, so modes are recorded for the SDI input only."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

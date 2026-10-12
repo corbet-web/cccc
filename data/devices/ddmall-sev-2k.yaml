@@ -1,0 +1,42 @@
+"id": "ddmall-sev-2k"
+"brand": "DDMALL"
+"model": "SEV-2K"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/sev-2k-sdi-encoder-srt-encoder"
+"summary": "Compact USB-C powered 3G-SDI to IP encoder; 1080p60 input and 1080p60 H.264/H.265 output with SRT."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; wired Ethernet; USB-C powered; web UI and Cloud control"
+  "sdi_input": "SD/HD/3G SDI; input 1080p60/50/30/25, 1080i and 720p"
+  "capture_summary": "Primary stream to 1080p60 at up to 16 Mbps plus 720p30 secondary; H.264/H.265"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.ddmalltech.com/products/sev-2k-sdi-encoder-srt-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265; 32 Kbps to 16 Mbps"
+  "encoded_host_output": "SRT, RTMP/RTMPS, RTSP, ONVIF, RTP, TCP, UDP; dual-stream output"
+  "os_support": "Standalone operation; web UI and Cloud control"
+  "audio": "SDI embedded audio or external 3.5 mm input; AAC encoding at 32 to 256 Kbps"
+  "dimensions": "90 x 46 x 22 mm; 129 g"
+  "power": "USB-C powered 5V/1A; 2.5 W consumption stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/sev-2k-sdi-encoder-srt-encoder"
+    "title": "DDMALL SEV-2K SDI encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The only DDMALL encoder in the current lineup with an SDI input; all other encoders are HDMI input."
+"research_status": "documented"
+"research_group": "encoded_oem"

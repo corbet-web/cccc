@@ -1,0 +1,42 @@
+"id": "tevii-a486"
+"brand": "Tevii"
+"model": "A486"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/a486.html"
+"summary": "Analog composite and S-Video standalone recorder with built-in preview panel."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "analog_input": "Composite RCA and S-Video input"
+  "host_interface": "Standalone recorder; no computer capture path stated"
+  "capture_summary": "Up to 480p MPEG4 hardware recording; 576i PAL supported"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": null
+      "format": "Standalone MPEG4 files"
+      "codec": "MPEG4"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Up to 480p; 576i PAL supported; recording resolution not stated"
+      "source_url": "https://www.tevii.com/a486.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware MPEG4 encode up to 480p"
+  "standalone_recording": "SD card up to 512 GB and USB flash drive up to 512 GB; 4 GB max per file"
+  "os_support": "Linux-based standalone operation"
+  "audio": "Analog stereo input from RCA source"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/a486.html"
+    "title": "Tevii A486 Analog Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI output is for OSD preview and playback, not an input."
+  - "The device has a 3.5 in preview panel, a built-in speaker and a 5 V power adapter."
+"research_status": "partial"
+"research_group": "encoded_oem"

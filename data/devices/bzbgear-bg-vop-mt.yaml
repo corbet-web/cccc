@@ -1,0 +1,36 @@
+"id": "bzbgear-bg-vop-mt"
+"brand": "BZBGEAR"
+"model": "BG-VOP-MT"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-vop-mt-hdmi-2-0-over-ip-multicast-transceiver-system-with-video-wall-s-upport-poe-support/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4K HDMI-over-IP multicast transceiver; switchable transmitter or receiver with video wall and KVM."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "1 GbE multicast endpoints; PoE powered; BG-VOP-CB controller managed with web and app control"
+  "hdmi_input": "HDMI input to 4K60; network output to 4K30"
+  "passthrough": "HDMI decoder output to 4K30; 1-to-1, 1-to-many and multicast to 1023 groups; video wall"
+  "capture_summary": "No capture; 4K AV-over-IP extension and distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "AVoIP compression; codec not named; 1080p60 latency listed at 23 ms"
+  "os_support": "Standalone operation; Windows, macOS, iOS and Android control app"
+  "audio": "HDMI audio embedding and de-embedding; surround to 7.1 channels"
+  "dimensions": "180 x 142 x 28 mm; 664 g"
+"notes":
+  - "Transport resolution is not a capture mode."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-vop-mt-hdmi-2-0-over-ip-multicast-transceiver-system-with-video-wall-s-upport-poe-support/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-vop-mt-hdmi-2-0-over-ip-multicast-transceiver-system-with-video-wall-s-upport-poe-support/"
+    "title": "BZBGEAR BG-VOP-MT"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

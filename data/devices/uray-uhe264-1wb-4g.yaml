@@ -1,0 +1,47 @@
+"id": "uray-uhe264-1wb-4g"
+"brand": "URayTech/URayCoder"
+"model": "UHE264-1WB-4G"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-98.html"
+"summary": "Discontinued battery, Wi-Fi and 4G single-HDMI H.264 to IP encoder, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "4G, Wi-Fi and LAN with battery power"
+  "hdmi_input": "1 x HDMI"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.264 over IP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20180723044342/http://www.szuray.com:80/h-pd-98.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264"
+  "encoded_host_output": "H.264 IP streams over 4G, Wi-Fi or LAN"
+  "power": "Battery powered"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+  - "Header and table bitrate ranges differ (32 kbit/s to 32 Mbit/s against 16 kbit/s to 12 Mbit/s); neither is recorded."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP support with HD Blu-ray wording; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20180723044342/http://www.szuray.com:80/h-pd-98.html"
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20180723044342/http://www.szuray.com:80/h-pd-98.html"
+    "title": "URayTech UHE264-1WB-4G product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

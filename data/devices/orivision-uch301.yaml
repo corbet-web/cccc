@@ -1,0 +1,57 @@
+"id": "orivision-uch301"
+"brand": "Orivision"
+"model": "UCH301"
+"category": "usb_capture"
+"manufacturer_url": "https://www.orivisiontech.com/products/uch301-usb30-1080-60-hdmi-sdi-video-capture-card"
+"origin": "China, Nantong"
+"summary": "Single-channel HDMI-or-SDI to USB3.0 capture card with HDMI loop-through; captures 1080p60 in YUY2 over UVC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB3.0 (USB2.0 fallback rates listed); UVC video and UAC audio; driver-free"
+  "hdmi_input": "HDMI 1.4a input to 1080p60 8-bit (RGB, YUV)"
+  "sdi_input": "SD/HD/3G-SDI input per SMPTE 259/274/296/372/424/425/292"
+  "passthrough": "HDMI loop-through of the HDMI signal"
+  "capture_summary": "1080p60 YUY2 capture from one HDMI or SDI channel at a time"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "One HDMI or SDI channel at a time; YUY2 output color space"
+      "source_url": "https://www.orivisiontech.com/products/uch301-usb30-1080-60-hdmi-sdi-video-capture-card"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "One HDMI or SDI channel at a time; YUY2 output color space"
+      "source_url": "https://www.orivisiontech.com/products/uch301-usb30-1080-60-hdmi-sdi-video-capture-card"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed host output; no onboard H.264/H.265 output documented"
+  "encoded_host_output": "UVC output in YUY2"
+  "audio": "UAC audio capture and output from HDMI"
+  "os_support": "Windows, Linux and macOS; multiple dongles on one PC supported"
+  "dimensions": "99 x 70 x 24 mm; 0.1 kg; bus-powered"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/uch301-usb30-1080-60-hdmi-sdi-video-capture-card"
+    "title": "ORIVISION USB3.0 1080@60 HDMI/SDI Capture Card (UCH301)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page header shows ZY-UCH301 while the parameter table and model field show UCH301; single-channel HDMI-or-SDI capture at 1080p60 YUY2, HDMI loop, UVC/UAC."
+"notes":
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

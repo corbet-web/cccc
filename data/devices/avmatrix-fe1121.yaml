@@ -1,0 +1,30 @@
+"id": "avmatrix-fe1121"
+"brand": "AVMATRIX"
+"model": "FE1121"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/3g-sdi-fiber-optic-extender/"
+"summary": "3G-SDI fiber extender pair carrying up to 1080p with audio and metadata over single-mode LC simplex fiber stated to 20 km."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone extender pair"
+  "sdi_input": "3G/HD/SD-SDI input with local loop-out; dual SDI outputs on receiver; Level A and Level B stated"
+  "passthrough": "Local SDI loop-out of the input at the transmit end stated"
+  "capture_summary": "No capture; fiber extension appliance for 3G/HD/SD-SDI to 1080p stated, 20 km over single-mode LC simplex with shorter multimode reach"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband fiber transport"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/3g-sdi-fiber-optic-extender/"
+    "title": "AVMATRIX FE1121 3G-SDI fiber optic extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Function/parameter tabs are spec images and were not transcribed; exact timing tables not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

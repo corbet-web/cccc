@@ -1,0 +1,32 @@
+"id": "mirabox-hsv323"
+"brand": "Mirabox"
+"model": "HSV323"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "USB 3.0 HDMI box for sub-1080p sources with 1080p60 loop-out; maximum capture rate unstated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 powered, no external supply"
+  "hdmi_input": "HDMI input; manual lists standard HDMI sources below 1080p"
+  "passthrough": "HDMI loop-out; output resolution up to 1080/60Hz"
+  "capture_summary": "Maximum capture rate not stated; OBS walkthrough shows 1920x1080 YUY2 without a frame rate"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "os_support": "Windows, Linux and Mac OS X claimed"
+  "audio": "3.5 mm left and right channel audio output with independent microphone mixing"
+  "dimensions": "130 x 55 x 15 mm; 2.5 W working power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/1903026/Mirabox-Hsv323.html"
+    "title": "Mirabox HSV323 video capture box user manual (4 pages)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Manual gives input limits and loop-out rate but no capture frame rate, so no capture mode is recorded rather than guessing one."
+  - "The same manual document binds in a one-page HSV325 section; HSV325 is kept as a separate record."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,48 @@
+"id": "gomax-mx-3004mz2e-cf"
+"brand": "GoMax"
+"model": "MX-3004MZ2E-CF"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1011"
+"origin": "Taiwan"
+"summary": "4x2 12G-SDI/HDMI quad-view processor with USB-C 4K30 capture output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB-C capture output; RS-232/Ethernet/IR control"
+  "hdmi_input": "HDMI 2.0 inputs up to 4K60 4:4:4 8-bit"
+  "sdi_input": "12G/6G/3G/HD/SD-SDI inputs up to 4K60"
+  "passthrough": "Processed quad-view output to 4K60 4:4:4 displays"
+  "capture_summary": "4K30 over USB-C from the processed output"
+  "onboard_encoding": "Capture output format not stated"
+  "audio": "Up to 7.1-channel audio including Dolby TrueHD and DTS-HD formats"
+  "dimensions": "2.2 kg; rack-mountable metal housing"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": null
+      "conditions": "USB-C capture of the processed quad-view mix from either input with auto scale-down; page does not isolate rates per input, so input is left unset"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1011"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and 1.4 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1011"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1011"
+    "title": "GoMax MX-3004MZ2E-CF quad-view processor with USB capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The USB capture carries the processed quad-view output, not a direct input passthrough."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

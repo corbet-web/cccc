@@ -1,0 +1,32 @@
+"id": "macrosilicon-ms9331"
+"brand": "MacroSilicon"
+"model": "MS9331 HDMI retimer IC"
+"category": "reference_platform"
+"manufacturer_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=63"
+"origin": "China, Hefei"
+"summary": "HDMI retimer and equalizer for the capture signal path with 4K30 support and audio extraction; no USB capture output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "One HDMI input up to 3.0 Gbps with adaptive equalization; 4K@30 and 4K@60 YCbCr420 supported with 10/12/16-bit deep color"
+  "passthrough": "One HDMI output with pre-emphasis; on-chip EDID memory"
+  "capture_summary": "Signal-conditioning part with no USB capture output, so no capture modes are recorded"
+  "onboard_encoding": "No encoding; retimer only"
+  "audio": "I2S and SPDIF audio output at 32 to 192 kHz sample rates"
+  "dimensions": "QFN-48, 6 mm x 6 mm"
+"notes":
+  - "Recorded as a conversion part for the capture signal path rather than a capture chip."
+"research_status": "documented"
+"sources":
+  - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=63"
+    "title": "MacroSilicon MS9331 chip page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims":
+  - "chipset": "MacroSilicon MS9331"
+    "statement": "MS9331 HDMI retimer IC with equalization and audio output"
+    "source_url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=63"
+    "evidence_type": "manufacturer"
+"research_group": "root-oem-frontends"

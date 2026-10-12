@@ -1,0 +1,95 @@
+"id": "hauppauge-hd-pvr-60"
+"brand": "Hauppauge"
+"model": "HD PVR 60 1600"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+"summary": "USB bus-powered H.264 game recorder; 1080p60 maximum with lag-free HDMI passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0, bus powered"
+  "hdmi_input": "HDMI in from sources without HDCP; HDMI only, no component input"
+  "passthrough": "Lag-free HDMI in to HDMI out up to 1080p60"
+  "capture_summary": "1080p60 H.264 maximum"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 AVCHD up to 1080p60; 1 to 16 Mbits/sec"
+  "os_support": "Windows 10, 8, 7"
+  "dimensions": "6 in wide x 6 in deep x 1.5 in high; 0.75 lb / 0.34 kg"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the device will not record HDMI video with HDCP copy protection."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_hdpvr60.html"
+    "title": "Hauppauge HD PVR 60 product page, model 1600"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No longer in the current lineup on the vendor products page; the product page itself is still live."
+  - "Requires a PC; game commentary is mixed in software via Hauppauge Capture."
+  - "Listed recording formats also include SD timings (576p, 576i, 480p, 480i) not recorded here as separate modes."
+"research_status": "documented"
+"research_group": "root-benchmarks"

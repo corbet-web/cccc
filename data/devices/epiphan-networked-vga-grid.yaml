@@ -1,0 +1,88 @@
+"id": "epiphan-networked-vga-grid"
+"brand": "Epiphan Video"
+"model": "Networked VGA Grid"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+"summary": "Discontinued concentrator system recording up to 64 full-HD 30 fps channels from remote HD encoders and IP cameras."
+"specs":
+  "host_interface": "Standalone concentrator appliance; Ethernet/IP network to remote encoders"
+  "input_interfaces":
+    - "dvi"
+    - "vga"
+    - "displayport"
+    - "analog"
+    - "ip"
+  "dvi_input": "Single-link DVI and HDMI via remote VGA Grid HD Encoders at 1920x1080 and 1920x1200"
+  "vga_input": "VGA via remote HD Encoders"
+  "displayport_input": "DisplayPort listed among supported encoder sources in the vendor brochure table"
+  "analog_input": "S-Video and composite via remote HD Encoders at 640x480 and 720x576"
+  "ip_input": "IP cameras alongside encoder sources"
+  "hd_encoder": "Remote VGA Grid HD Encoders capture and encode sources and send streams to the concentrator; the concentrator has no local capture cards"
+  "capture_summary": "Up to 64 channels of full HD at 30 fps captured, encoded, streamed and recorded"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Up to 64 simultaneous full-HD channels via remote encoders or IP cameras"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Up to 64 simultaneous full-HD channels via remote encoders or IP cameras"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "ip"
+      "conditions": "Up to 64 simultaneous full-HD channels via remote encoders or IP cameras"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "displayport"
+      "conditions": "Up to 64 simultaneous full-HD channels via remote encoders or IP cameras"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Multi-channel encoding across concentrator and remote encoders; codec per channel not tied to the 1080p30 statement in opened sources"
+  "standalone_recording": "6 to 24 TB removable storage; records sources with timestamping"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Audio sources alongside video inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+    "title": "VGA Grid brochure (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "The full-HD 30 fps channel statement covers encoder and IP-camera inputs, so it is repeated per HD input; the analog encoder inputs are SD-only and get no 1080p mode."
+  - "The VGA Grid HD Encoder boxes are described here as system components; whether they were sold separately is not established in opened sources."
+"research_status": "documented"
+"research_group": "professional_capture"

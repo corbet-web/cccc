@@ -1,0 +1,42 @@
+"id": "matrox-convertip-srs"
+"brand": "Matrox Video"
+"model": "ConvertIP SRS ST 2110/IPMX transmitter/receiver"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-srs/"
+"summary": "Compact 12G-SDI to ST 2110/IPMX encoder/decoder for 1G workflows with a single-RJ45 media and control port."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "1x RJ45 1/2.5GbE for media and control; standalone appliance with PoE plus optional PSU"
+  "sdi_input": "3G and 12G-SDI input and output per product page"
+  "conversion": "SDI to and from ST 2110 or IPMX; Pro AV codec included with optional JPEG-XS license; ST 2110-30, AES67 and ST 2110-40 ancillary"
+  "audio": "Transmit and receive audio over ST 2110-30 and AES67; ancillary data including captions and timecode over ST 2110-40"
+  "dimensions": "7.13 x 5.5 x 1.42 in (181 x 138 x 36 mm) per series table"
+  "os_support": "Command Center web UI, ConvertIP Manager, REST API, NMOS IS-04 and IS-05"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor comparison table marks HDCP as not supported on this model."
+    "scope": "unspecified"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+"sources":
+  - "url": "https://video.matrox.com/en/product/encoders-decoders-converters/convertip-srs/"
+    "title": "ConvertIP SRS product page (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://video.matrox.com/wp-content/uploads/2026/09/en-convertip-series-comparison-datasheet.pdf"
+    "title": "ConvertIP series comparison datasheet (Matrox)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Recorded as converter with empty capture modes because no host capture or standalone recording path is stated; ST 2110/IPMX transport is treated as conversion rather than a capture mode."
+  - "Series table states resolution up to 4Kp60 without a per-codec timing table, so no resolution plus codec plus frame-rate mode is invented."
+  - "Single RJ45 carries both media and control; no ST 2022-7 redundancy, no independent control port and no pass-through per the series table."
+  - "Configurable as transmitter or receiver with scaler and quad-split display output per the product page."
+"research_status": "documented"
+"research_group": "professional_capture"

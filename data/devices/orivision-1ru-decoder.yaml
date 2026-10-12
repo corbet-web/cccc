@@ -1,0 +1,33 @@
+"id": "orivision-1ru-decoder"
+"brand": "Orivision"
+"model": "1RU Video Decoder (1-4 channels)"
+"category": "ip_decoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/h265-1-4-channels-hdmi-sdi-vga-cvbs-video-decoder-1ru"
+"origin": "China, Nantong"
+"summary": "1RU rack chassis mixing 1 to 4 decoder modules; HDMI/VGA modules decode 4K30, SDI modules 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Rackmount chassis; 1 to 4 LAN ports with web UI; 220 V AC with dual cooling fans"
+  "capture_modes": []
+  "video_output": "Parameters Output row gives 1~4 HDMI+VGA for the 4K30 IP to HDMI/VGA variant or 8 SDI for the HD IP to SDI variant; listed output resolutions reach 4K30 on the HDMI/VGA variant and 1080p60/720p on the SDI variant"
+  "decode_summary": "H.265/H.264 decode per channel of 1x 4K30, 4x 1080p60 or 9x 720p on HDMI/VGA modules; 1x or 4x 1080p60 or 9x 720p on SDI modules"
+  "stream_input": "HTTP, HTTPS, RTSP, SRT, UDP/RTP, RTMP; embedded RTMP server"
+  "audio": "3.5 mm audio on HDMI/SDI/VGA modules"
+  "os_support": "Standalone operation with web UI in English and Chinese"
+  "dimensions": "485 x 200 x 45 mm; 1.5 kg; 24 h operation claimed"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/h265-1-4-channels-hdmi-sdi-vga-cvbs-video-decoder-1ru"
+    "title": "H.265 1-4 Channels IP Video Decoder 1RU"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Parameters Output row states 1~4 HDMI+VGA and 8 SDI; Max Input Resolution states 4K30 (HDMI/VGA variant) and 1080p60 (SDI variant) with per-channel decode counts."
+"notes":
+  - "Decoders have no capture modes; output capabilities are described in specs."
+  - "Parameters table lists 8 SDI outputs alongside 1~4 LAN ports/modules; recorded as stated, the module-to-output mapping is not explained on the page."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

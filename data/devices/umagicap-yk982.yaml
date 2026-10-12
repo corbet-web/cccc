@@ -1,0 +1,81 @@
+"id": "umagicap-yk982"
+"brand": "UMAGICAP"
+"model": "YK982"
+"category": "standalone_recorder"
+"origin": "China; manufacturing location not independently verified"
+"manufacturer_url": "https://www.umagicap.com/product/yk982"
+"summary": "Dual-HDMI portable recorder with 7-inch panel; records up to 1080p60, container and codec unstated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB to PC (UVC preview); storage via USB and SD"
+  "hdmi_input": "Dual HDMI input; HD1 up to 4Kp60, HD2 up to 4Kp30; input timings only, recording tops out at 1080p60"
+  "passthrough": "HDMI pass-through up to 1080p60"
+  "capture_summary": "1080p60 maximum; also 720p60, 1024x768p60 and 1280x800p60; recording container and codec not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1024
+      "height": 768
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 800
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.umagicap.com/js/umagicap.js"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not established; recording container and codec unstated"
+  "encoded_host_output": "Not established"
+  "standalone_recording": "USB flash up to 1 TB, SD card up to 1 TB, HDD up to 8 TB"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Line in / line out / mic via 3.5 mm ports"
+  "os_support": "Not established; UVC preview with OBS / VLC stated"
+  "uvc_uac": "UVC stated; encoded UVC format unspecified"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "unknown"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.umagicap.com/js/umagicap.js"
+    "title": "UMAGICAP site application product specification data"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "HTML is JS-only; read static product data inside site JS."
+"notes":
+  - "PIP/PMP/POP picture-in-picture function stated; effect on recording resolution not established."
+  - "Runs on external dual Sony NP-F970 batteries; adapter output 12 V / 1 A."
+"research_status": "partial"
+"research_group": "encoded_oem"

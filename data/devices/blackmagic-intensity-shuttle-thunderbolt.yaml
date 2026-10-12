@@ -1,0 +1,45 @@
+"id": "blackmagic-intensity-shuttle-thunderbolt"
+"brand": "Blackmagic Design"
+"model": "Intensity Shuttle for Thunderbolt"
+"category": "thunderbolt_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/intensitypro4k"
+"summary": "Discontinued Thunderbolt-powered capture and playback box with HDMI and analog connections for SD and HD up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Thunderbolt; powered over the Thunderbolt cable"
+  "hdmi_input": "1 x HDMI type A connector; SD and HD switchable"
+  "capture_summary": "1080p30; capture codec list not stated on archived vendor spec page"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/2016id_/https://www.blackmagicdesign.com/products/intensity/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented on archived vendor spec page"
+  "os_support": "Mac OS X and Windows per archived spec page; exact versions not re-verified here"
+  "audio": "8 channels embedded HDMI audio"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://web.archive.org/web/2016id_/https://www.blackmagicdesign.com/products/intensity/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2016id_/https://www.blackmagicdesign.com/products/intensity/techspecs"
+    "title": "Archived Intensity technical specifications (Shuttle for Thunderbolt section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the Intensity family page now redirects, so specifications come from a 2016 web archive capture."
+  - "Category is other because the host link is Thunderbolt, not USB video class or PCIe."
+  - "1080p60 is not listed for this model; the HD list tops out at 1080p30."
+"research_status": "documented"
+"research_group": "professional_capture"

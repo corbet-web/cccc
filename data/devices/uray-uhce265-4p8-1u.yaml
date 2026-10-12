@@ -1,0 +1,43 @@
+"id": "uray-uhce265-4p8-1u"
+"brand": "URayTech/URayCoder"
+"model": "UHCE265-4P8-1U"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-86.html"
+"summary": "1U rack 4-channel HDMI plus 8-channel CVBS to IP encoder, 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "hdmi_input": "4 x HDMI"
+  "analog_input": "8 x CVBS"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.265/H.264 over IP on the HDMI path"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device-level maximum; CVBS path timing not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-86.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Header and table stream counts differ (6 per port against 8 HDMI plus 16 CVBS streams); neither count is recorded."
+  - "Analog CVBS inputs are described without separate timing, so no analog mode is recorded."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-86.html"
+    "title": "URayTech UHCE265-4P8-1U product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

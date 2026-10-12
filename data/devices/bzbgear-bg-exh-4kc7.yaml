@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exh-4kc7"
+"brand": "BZBGEAR"
+"model": "BG-EXH-4KC7"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-4kc7-4k-uhd-hdmi-usb-c-kvm-hdbaset-3-0-extender-switcher-with-usb-3-0-ethernet-ir-rs-232-poc/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDMI/USB-C KVM HDBaseT 3.0 extender and switcher over Cat6A/7 to 100 m with 100 W power delivery."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single Cat6A/7 to 100 m in HDBT Standard Mode; 1080p 8-bit to 150 m only in HDBT Long Reach Mode via MODE switch; USB 3.0 and 1G Ethernet pass-through; PoC"
+  "hdmi_input": "Auto-switched USB-C DP-alt and HDMI inputs to 4K60 4:4:4 HDR10+, Dolby Vision and HLG"
+  "passthrough": "Receiver output on HDMI only; HDMI loopout on the transmitter; receiver USB-C and USB-A ports are peripheral device ports, not video outputs"
+  "capture_summary": "No capture; 4K60 KVM extension and switching appliance"
+  "capture_modes": []
+  "audio": "Analog audio de-embedding on transmitter and receiver; USB 2.0 peripheral ports on the receiver"
+"notes":
+  - "The USB-C input carries DP-alt video; USB has no cccc input-interface value so only HDMI is listed."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 listed with a status LED for encrypted versus unencrypted transmission; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-4kc7-4k-uhd-hdmi-usb-c-kvm-hdbaset-3-0-extender-switcher-with-usb-3-0-ethernet-ir-rs-232-poc/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-4kc7-4k-uhd-hdmi-usb-c-kvm-hdbaset-3-0-extender-switcher-with-usb-3-0-ethernet-ir-rs-232-poc/"
+    "title": "BZBGEAR BG-EXH-4KC7"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

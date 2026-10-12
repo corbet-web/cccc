@@ -1,0 +1,39 @@
+"id": "acasis-ac-ph201"
+"brand": "ACASIS"
+"model": "AC-PH201"
+"category": "pcie_capture"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/pages/acasis-product-drivers"
+"summary": "PCIe capture card with two HDMI inputs at 1080p60 per vendor driver listing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe internal card; slot and generation not stated"
+  "hdmi_input": "Two HDMI inputs stated in vendor driver listing"
+  "passthrough": "No loop-out stated"
+  "capture_summary": "1080p60 stated for the 2 HDMI channel card"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "unspecified"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://www.acasis.com/pages/acasis-product-drivers"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 not documented"
+  "os_support": "Not established"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/pages/acasis-product-drivers"
+    "title": "ACASIS capture card drivers"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only evidence is the vendor driver listing AC-PH201 (2HDMI-1080P60); no product page or manual found."
+  - "Capture pixel format, per-channel simultaneity and OS support not stated."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

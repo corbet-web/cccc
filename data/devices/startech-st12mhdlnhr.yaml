@@ -1,0 +1,35 @@
+"id": "startech-st12mhdlnhr"
+"brand": "StarTech.com"
+"model": "ST12MHDLNHR"
+"category": "ip_decoder"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st12mhdlnhr"
+"summary": "Add-on 1080p HDMI-over-IP receiver for the ST12MHDLNHK kit; compressed networked HDMI to one display with IR extension."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver; RJ45 LAN port for Cat5e/6 network; IR extender included"
+  "ip_input": "Compressed HDMI-over-IP network receiver; 6-12 Mbps per kit; scales point-to-multipoint and to 99 kits multipoint-to-multipoint"
+  "passthrough": "HDMI output to the attached display; no loop-through"
+  "capture_summary": "Decode-only: 1080p HDMI-over-IP reception for the ST12MHDLNHK system"
+  "capture_modes": []
+  "onboard_encoding": "Compressed-stream decode for display output; codec not named"
+  "os_support": "Standalone operation; managed with the kit transmitter"
+  "audio": "HDMI audio to the display"
+  "dimensions": "13.0 x 9.7 x 2.4 cm; 213 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st12mhdlnhr"
+    "title": "StarTech.com ST12MHDLNHR HDMI over IP receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st12mhdlnhr_datasheet.pdf"
+    "title": "StarTech.com ST12MHDLNHR datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only endpoint of the ST12MHDLNHK system; output stated to 1920x1200 (1080p) at 60 Hz."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

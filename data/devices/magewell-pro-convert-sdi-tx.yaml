@@ -1,0 +1,47 @@
+"id": "magewell-pro-convert-sdi-tx"
+"brand": "Magewell"
+"model": "Pro Convert SDI TX"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-sdi-tx"
+"summary": "Compact standalone 3G-SDI to NDI High Bandwidth encoder; typical 1080p60 NDI outputs with no loop-through stated."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone, browser-based control"
+  "sdi_input": "SD/HD/3G-SDI BNC input; max 2048x1080p60; 3G signals received up to 180 m"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "NDI High Bandwidth to 2048x1080p60 4:2:2 8-bit; typical 1080p60 outputs; 16-channel embedded audio"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-sdi-tx"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth real-time encoding, NDI 6.3"
+  "encoded_host_output": "NDI High Bandwidth over Ethernet; control via WebUI, Control Hub and HTTP APIs"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "audio": "16-channel SDI embedded input and NDI-embedded output"
+  "dimensions": "100.9 x 60.2 x 23.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-sdi-tx"
+    "title": "Pro Convert SDI TX specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/pro-convert-encoder"
+    "title": "Pro Convert encoder list with SKUs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 640600000 from the vendor encoder list."
+  - "Vendor page states HDR HLG support; per-mode HDR capture is not established."
+"research_status": "documented"
+"research_group": "professional_capture"

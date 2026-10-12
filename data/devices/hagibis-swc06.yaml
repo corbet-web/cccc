@@ -1,0 +1,36 @@
+"id": "hagibis-swc06"
+"brand": "Hagibis"
+"model": "SWC06"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://en.hagibis.com/products/switch-dock-with-capture-card-251"
+"summary": "Switch dock with capture: 4K loop-out to monitor with 1080p recording to computer."
+"specs":
+  "video_inputs_note": "Switch video enters over the USB-C dock connection; no HDMI input is documented, so no enum input interface is listed"
+  "host_interface": "USB connection to computer; version unspecified"
+  "hdmi_output": "4K loop-out to monitor"
+  "passthrough": "Monitor 4K loop-out quality while computer records 1080p"
+  "capture_summary": "1080p recording; frame rate unspecified"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "unspecified"
+      "codec": null
+      "hdr": null
+      "source_url": "https://en.hagibis.com/products/switch-dock-with-capture-card-251"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.hagibis.com/products/switch-dock-with-capture-card-251"
+    "title": "Hagibis SWC06 Switch Dock with Capture Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Frame rate is not stated, so fps stays null rather than assuming 30 or 60."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

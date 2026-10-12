@@ -1,0 +1,32 @@
+"id": "blackmagic-teranex-mini-ip-video-12g"
+"brand": "Blackmagic Design"
+"model": "Teranex Mini IP Video 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/teranexmini"
+"summary": "Bidirectional SDI to IP video converter with TICO codec routing HD over gigabit and Ultra HD over 10G SFP."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "conversion": "SDI video to IP over Ethernet and IP back to SDI, bidirectional, with HD over built-in gigabit and Ultra HD to 2160p60 over optional 10G SFP"
+  "max_format": "2160p60 over 10G; 1080p60 over gigabit"
+  "audio": "Television standard 48 kHz 24-bit SDI audio sampling"
+  "host_interface": "Rack-mount converter; Videohub software and hardware panel control; USB or Ethernet configuration; optional Smart Panel"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini/techspecs"
+    "title": "Teranex Mini technical specifications (IP Video 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/teranexmini"
+    "title": "Teranex Mini lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "This model uses TICO codec IP transport rather than SMPTE-2110; it is recorded as a converter, not an IP decoder."
+"research_status": "documented"
+"research_group": "professional_capture"

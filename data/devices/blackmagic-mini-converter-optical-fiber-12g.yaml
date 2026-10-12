@@ -1,0 +1,32 @@
+"id": "blackmagic-mini-converter-optical-fiber-12g"
+"brand": "Blackmagic Design"
+"model": "Mini Converter Optical Fiber 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "Bidirectional SDI to optical fiber converter handling both directions at once with independent standards to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "SDI to optical fiber and optical fiber to SDI simultaneously, each direction with an independent SD, HD or Ultra HD standard up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded audio each way over fiber"
+  "fiber": "SFP socket accepts 3G, 6G or 12G-SDI optical fiber modules, sold separately"
+  "host_interface": "Standalone converter; locking DC power connector"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (Optical Fiber 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recorded as converter rather than extender: the vendor describes simultaneous two-way SDI to fiber conversion, with long-distance reach as the use case."
+"research_status": "documented"
+"research_group": "professional_capture"

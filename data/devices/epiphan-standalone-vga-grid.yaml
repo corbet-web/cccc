@@ -1,0 +1,112 @@
+"id": "epiphan-standalone-vga-grid"
+"brand": "Epiphan Video"
+"model": "Standalone VGA Grid"
+"category": "standalone_recorder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+"summary": "Discontinued 4U rackmount multi-channel mixer/recorder; up to 8 1080p30 channels from DVI, HDMI, VGA, SDI, S-Video and IP sources."
+"specs":
+  "host_interface": "Standalone 4U rackmount appliance; Ethernet"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "displayport"
+    - "dvi"
+    - "vga"
+    - "analog"
+    - "ip"
+  "dvi_input": "DVI-I ports: dual-link DVI and VGA to 2560x1600 and 2048x2048; single-link DVI, HDMI, VGA and DisplayPort at 1920x1080 and 1920x1200"
+  "sdi_input": "SD-SDI, HD-SDI and 3G-SDI ports for 480i, 576i, 720p, 1080i and 1080p"
+  "analog_input": "S-Video ports for S-Video and composite at 640x480 and 720x576"
+  "ip_input": "IP cameras alongside local HD sources"
+  "capture_summary": "Up to 8 1080p channels at 30 fps captured, encoded, switched, streamed and recorded"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "Up to 8 simultaneous 1080p channels from 8 to 12 HD sources"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "Up to 8 simultaneous 1080p channels from 8 to 12 HD sources"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "displayport"
+      "conditions": "Up to 8 simultaneous 1080p channels from 8 to 12 HD sources"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "dvi"
+      "conditions": "Up to 8 simultaneous 1080p channels from 8 to 12 HD sources"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "vga"
+      "conditions": "Up to 8 simultaneous 1080p channels from 8 to 12 HD sources"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream / recording file"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "ip"
+      "conditions": "Up to 8 simultaneous 1080p channels from 8 to 12 HD sources"
+      "source_url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Multi-channel encoding; codec per channel not tied to the 1080p30 statement in opened sources"
+  "standalone_recording": "6 to 24 TB removable storage; records all sources with timestamping"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Audio sources alongside video inputs"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/wp-content/uploads/2015/07/epiphan-vga-grid-brochure.pdf"
+    "title": "VGA Grid brochure (vendor PDF)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "The 1080p30 channel statement covers every HD input, so it is repeated per HD input; the analog S-Video/composite inputs are SD-only and get no 1080p mode."
+  - "Encoding codecs are not tied to the 1080p30 statement in opened sources, so codec is left null."
+"research_status": "documented"
+"research_group": "professional_capture"

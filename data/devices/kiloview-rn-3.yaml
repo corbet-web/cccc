@@ -1,0 +1,82 @@
+"id": "kiloview-rn-3"
+"brand": "Kiloview"
+"model": "RN-3"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/rack/rn-3/"
+"summary": "Rack NDI card for RU01/RU03: 1080p60 3G-SDI encoding to NDI High Bandwidth with loop through, decode back to SDI."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet; card powered by RU01/RU03 chassis; web UI"
+  "sdi_input": "1x 3G-SDI input; up to 1080p60 encoding/decoding with 4:2:2 sampling"
+  "passthrough": "SDI loop through for monitoring"
+  "capture_summary": "1080p60 SDI to NDI High Bandwidth"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "NDI High Bandwidth encode path; page states up to 1080p60 encoding to NDI HB with 8-bit color depth"
+      "source_url": "https://www.kiloview.com/en/products/rack/rn-3/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i60 input with 1080i60 output encoding on NDI High Bandwidth; fps is the catalogue representation for interlaced input"
+      "source_url": "https://www.kiloview.com/en/products/rack/rn-3/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 576i50 input with 576i50 output encoding on NDI High Bandwidth; fps is the catalogue representation for interlaced input"
+      "source_url": "https://www.kiloview.com/en/products/rack/rn-3/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 480i59.94 input with 480i59.94 output encoding on NDI High Bandwidth; fps is the catalogue representation for interlaced input"
+      "source_url": "https://www.kiloview.com/en/products/rack/rn-3/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ SHQ0/SHQ2 (NDI High Bandwidth)"
+  "encoded_host_output": "NDI High Bandwidth"
+  "streaming_protocols": "NDI HB"
+  "decode_output": "Decodes NDI High Bandwidth back to 3G-SDI; encode and decode switch modes"
+  "audio": "16-channel encode, 8-channel decode; NDI audio and AAC-LC"
+  "os_support": "Web UI; chassis-level management"
+  "chassis": "Kiloview RU01 or RU03 rackmount chassis"
+  "dimensions": "148.65 x 132.00 x 19.20 mm; 160 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/rack/rn-3/"
+    "title": "Kiloview RN-3 3G-SDI NDI Encoding/Decoding Card"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states up to 1080p60 SDI encoding/decoding with NDI HB, loop through, RU01/RU03 chassis."
+"notes":
+  - "The page carries a joint RN-3/RN-40 spec table; only the RN-3 SDI statements are used here."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+  - "Spec table lists 1080i60, 576i50 and 480i59.94 interlaced input/output encoding plus 148.65x132.00x19.20 mm, 160 g."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,33 @@
+"id": "magewell-pro-convert-for-ndi-to-aio-module"
+"brand": "Magewell"
+"model": "Pro Convert for NDI to AIO Module"
+"category": "ip_decoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-aio-module"
+"summary": "Modator rack module decoding IP streams to simultaneous HDMI and SDI outputs at up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Modator slot interface; hot-swappable module for the Modator 2U chassis"
+  "hdmi_output": "HDMI 1.4 output; max 1920x1080p60"
+  "sdi_output": "SD/HD/3G-SDI output; max 1920x1080p60; 3G signals transmitted over 150 m"
+  "decode_summary": "Decodes up to 2Kp60 streams of NDI High Bandwidth, NDI HX/HX2/HX3, RTSP, HTTP, HLS, RTMP and MPEG-TS over UDP/SRT/RTP plus TVU protocols with simultaneous HDMI and SDI output; H.264/H.265"
+  "capture_modes": []
+  "passthrough": "No loop-through output documented"
+  "onboard_decoding": "SpeedHQ/H.264/H.265 video decoding, NDI 6.3"
+  "os_support": "Chassis-managed module; control through web UI and Control Hub"
+  "audio": "8-channel audio output at 48 kHz"
+  "dimensions": "184.4 x 30.0 x 81.5 mm; about 300 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-aio-module"
+    "title": "Pro Convert for NDI to AIO Module specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Module form factor of the standalone Pro Convert for NDI to AIO decoder concept; specs are recorded from the module's own page."
+  - "Decoders have no capture modes; output capabilities are described in specs."
+"research_status": "documented"
+"research_group": "professional_capture"

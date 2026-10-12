@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv677e"
+"brand": "Lenkeng"
+"model": "LKV677E"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/344/type/types"
+"summary": "4K30 wireless HDMI extender kit with one transmitter to up to four receivers over 5 GHz to 50 m."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX kit on DC 5 V / 2 A"
+  "hdmi_input": "HDMI 1.4 input; ceilings 4K30, 1080p60 and 1920x1200"
+  "conversion": "ipcolor STREAM wireless extension: one-to-one to 50 m, down to 15 m one-to-four, line of sight; HDMI loop-out on TX; IR passback; SSID pairing and channel switching on 5.18 to 5.24 GHz"
+  "latency": "Vendor latency ranges 130 to 220 ms at 4K30 and 70 to 120 ms at 1080p60"
+  "power": "DC 5 V / 2 A; TX 5 W or less, RX 4 W or less"
+  "dimensions": "TX/RX 106 (W) x 103 (L) x 20.6 (H) mm; TX 299 g, RX 299 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/344/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/344/type/types"
+    "title": "LKV677E wireless extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

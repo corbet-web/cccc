@@ -1,0 +1,31 @@
+"id": "bzbgear-bg-4kbhs-pro"
+"brand": "BZBGEAR"
+"model": "BG-4KBHS-PRO"
+"category": "converter"
+"manufacturer_url": "https://bzbgear.com/product/bg-4kbhs-pro-hdmi-2-0-12g-6g-3g-hd-sdi-cross-converter-and-scaler-with-3-5-lcd-display-built-in-test-patterns-audio-embedder-de-embedder/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "Cross converter and scaler between 12G-SDI and HDMI 2.0 to 4K60 with LCD monitor and test patterns."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter with 3.5 in LCD and OSD; USB firmware updates"
+  "hdmi_input": "HDMI 2.0 input to 4K60; 18 Gbps"
+  "sdi_input": "12G/6G/3G/HD/SD-SDI input with genlock; 12G to 4K60, 6G to 4K30, 3G to 1080p60"
+  "passthrough": "2x HDMI plus SDI outputs and SDI loopout; conversion-only path, no capture"
+  "capture_summary": "No capture; SDI/HDMI cross conversion and scaling to 4K60"
+  "capture_modes": []
+  "onboard_encoding": "No H.264/H.265 output documented"
+  "audio": "TOSLINK S/PDIF embedder and de-embedder; PCM to 8 channels"
+"notes":
+  - "Built-in test-pattern generator is setup tooling, not a capture path."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-4kbhs-pro-hdmi-2-0-12g-6g-3g-hd-sdi-cross-converter-and-scaler-with-3-5-lcd-display-built-in-test-patterns-audio-embedder-de-embedder/"
+    "title": "BZBGEAR BG-4KBHS-PRO"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

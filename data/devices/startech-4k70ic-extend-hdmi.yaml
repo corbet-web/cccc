@@ -1,0 +1,40 @@
+"id": "startech-4k70ic-extend-hdmi"
+"brand": "StarTech.com"
+"model": "4K70IC-EXTEND-HDMI"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/4k70ic-extend-hdmi"
+"summary": "4K60 HDR HDMI-over-CAT5e/6 kit to 70 m with HDMI 2.0, 4:4:4, 7.1 audio, S/PDIF audio out, local loop-out and PoC power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single CAT5e/6 RJ45 link; one adapter powers both units via PoC"
+  "hdmi_input": "HDMI 2.0 input to 4K60 (3840x2160) with HDR10 and 4:4:4; 2560x1600, 1920x1200, 1080p and 720p listed"
+  "passthrough": "Local HDMI loop-out on the transmitter for a nearby display or cascade; IR blaster/receiver kit; S/PDIF optical audio out"
+  "capture_summary": "No capture; 4K60 HDR HDMI extension appliance to 70 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension with zero latency stated"
+  "os_support": "Standalone operation; no IP configuration, software or drivers"
+  "audio": "7.1-channel HDMI audio plus S/PDIF optical out; DTS and Dolby Digital stated"
+  "dimensions": "10.6 x 9.9 x 2.6 cm per unit"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDCP 2.2 for the extender kit."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://media.startech.com/cms/pdfs/4k70ic-extend-hdmi_datasheet.pdf"
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/4k70ic-extend-hdmi"
+    "title": "StarTech.com 4K70IC-EXTEND-HDMI HDMI extender kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/4k70ic-extend-hdmi_datasheet.pdf"
+    "title": "StarTech.com 4K70IC-EXTEND-HDMI datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Higher-bandwidth 4K60 successor in the PoC extender line; other resolutions and rates may also be supported per the datasheet."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

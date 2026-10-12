@@ -1,0 +1,63 @@
+"id": "magewell-pro-capture-hdmi-4k-plus"
+"brand": "Magewell"
+"model": "Pro Capture HDMI 4K Plus 11150"
+"category": "pcie_capture"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus"
+"summary": "Single-channel 4K60 PCIe capture from HDMI 2.0 with explicit YUY2 and BGR24 4K60 rows; HDR10 input support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw formats; H.264/H.265 host output not established"
+  "host_interface": "PCIe Gen2 x4"
+  "hdmi_input": "HDMI and DVI-D (HDMI 2.0); 594 MHz receiver; input up to 4096x2160p60"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "YUY2 and BGR24 at 4096x2160p60, 3840x2160p60 and 1080p144/60; NV12, YUY2, BGR24 and 10-bit V410/Y410"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 144
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "source_url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus"
+      "evidence_type": "manufacturer"
+  "hdr_capture": "HDR10 input support stated; 10-bit V410/Y410 capture formats listed"
+  "os_support": "Windows, Linux and macOS"
+  "edid_controls": "Custom EDID"
+  "audio": "Up to 8-channel embedded audio streams via SDK"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer support article says Magewell capture devices do not capture HDCP signals; it indexes older USB models, so model-specific behaviour is not established."
+    "scope": "capture"
+    "source_url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus"
+    "title": "Pro Capture HDMI 4K Plus 11150 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/kb/detail/002050002/usb-capture"
+    "title": "Magewell support article on HDCP capture behaviour"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Part number 11150 from the vendor Pro Capture comparison list."
+  - "Vendor also lists BGR24 at the same 4K60 and 1080p144 timings; HDR timing and frame-rate combinations are not separately stated."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,100 @@
+"id": "aja-ki-pro-rack"
+"brand": "AJA Video Systems"
+"model": "Ki Pro Rack"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/ki-pro-rack"
+"origin": "United States"
+"summary": "1RU HD/SD file recorder/player with HDMI 1.3 input recording ProRes or DNxHD to KiStor modules."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Standalone 1RU recorder; 10/100/1000 Ethernet with embedded web server; RS-422 machine control; REST and Python API"
+  "hdmi_input": "1x HDMI v1.3 input plus 2x software-selectable SD/HD-SDI inputs and component/composite analog"
+  "passthrough": "Up/down/cross-conversion during record and playback; HDMI loop mode not established"
+  "capture_summary": "HD/SD ProRes or DNxHD recording; 1080p to 29.97, 720p to 60"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; up/down/cross-conversion available during record"
+      "source_url": "https://www.aja.com/products/ki-pro-rack/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; up/down/cross-conversion available during record"
+      "source_url": "https://www.aja.com/products/ki-pro-rack/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; up/down/cross-conversion available during record"
+      "source_url": "https://www.aja.com/products/ki-pro-rack/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Apple ProRes 422 HQ (.MOV)"
+      "codec": "Apple ProRes 422 HQ"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; up/down/cross-conversion available during record"
+      "source_url": "https://www.aja.com/products/ki-pro-rack/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Avid DNxHD HQX (.MXF/.MOV)"
+      "codec": "Avid DNxHD HQX (220x)"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; SQ (145) and LB (36, 1080p-only) tiers also listed"
+      "source_url": "https://www.aja.com/products/ki-pro-rack/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": "Avid DNxHD HQX (.MXF/.MOV)"
+      "codec": "Avid DNxHD HQX (220x)"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input; SQ (145) and LB (36, 1080p-only) tiers also listed"
+      "source_url": "https://www.aja.com/products/ki-pro-rack/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes 422 family plus Avid DNxHD (LD 36 for 1080p only); no H.264/H.265 stated"
+  "encoded_host_output": "File recording to KiStor modules only; no host streaming output"
+  "standalone_recording": "2x KiStor module slots with rollover recording"
+  "audio": "8-channel HDMI embedded audio, 24-bit 48 kHz, plus SDI/AES"
+  "os_support": "Front-panel 2x20 display with buttons plus web UI; no host capture driver"
+"notes":
+  - "Page carries the no-longer-available badge and the Digital Recorders nav lists only Ultra 12G and GO2; unit is discontinued."
+  - "HDMI path needs 1080i, 720p or 1080p active and does not support PsF."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ki-pro-rack"
+    "title": "Ki Pro Rack product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ki-pro-rack/spec-sheet.pdf"
+    "title": "Ki Pro Rack spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

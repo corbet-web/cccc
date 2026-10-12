@@ -1,0 +1,52 @@
+"id": "avermedia-gl310"
+"brand": "AVerMedia"
+"model": "Live Gamer Portable Lite GL310"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/product-detail/GL310"
+"summary": "PC-tethered cut-down portable: 1080p30 hardware-encoded capture with 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 Mini"
+  "hdmi_input": "HDMI"
+  "passthrough": "1080p60"
+  "capture_summary": "1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "source_url": "https://www.deals499.com/products/avermedia-gl310-live-gamer-portable-lite-capture-device-pass-through-1080-60p-recording-1080-30p-ls-tva-gc311"
+      "evidence_type": "seller"
+  "onboard_encoding": "Onboard H.264 encoder; MPEG-4 (H.264+AAC) record format"
+  "audio": "HDMI plus 3.5 mm stereo input and output"
+  "os_support": "Windows 10 / 8.1 / 7; Mac OS X 10.7 and later"
+  "dimensions": "131 x 70 x 22 mm; 117 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller listing quoting vendor specs excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.deals499.com/products/avermedia-gl310-live-gamer-portable-lite-capture-device-pass-through-1080-60p-recording-1080-30p-ls-tva-gc311"
+    "evidence_type": "seller"
+"offers": []
+"sources":
+  - "url": "https://www.deals499.com/products/avermedia-gl310-live-gamer-portable-lite-capture-device-pass-through-1080-60p-recording-1080-30p-ls-tva-gc311"
+    "title": "Live Gamer Portable Lite GL310 retailer spec listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://manuzoid.com/manuals/JNKMk-Avermedia%20GL310%20User%20manual"
+    "title": "Live Gamer Portable Lite GL310 user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20260911134040/https://www.avermedia.com/product-detail/GL310"
+    "title": "Live Gamer Portable Lite GL310 vendor page (archived, spec section not retrievable)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page is discontinued; an archived copy exists but its spec section does not render, so capture specs rest on the seller listing and the user manual."
+  - "The GC311 vendor page names LGP Lite as its predecessor."
+"research_status": "partial"
+"research_group": "professional_capture"

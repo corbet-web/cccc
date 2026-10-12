@@ -1,0 +1,35 @@
+"id": "tevii-g606"
+"brand": "Tevii"
+"model": "G606"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g606.html"
+"summary": "4K60 wireless HDMI dongle pair with H.265 compression and up to 20 transmitters per receiver."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI 2.0 input on the transmitter up to 4K60"
+  "extension_output": "HDMI output on the receiver up to 4K60; up to 20 transmitters to one receiver"
+  "wireless_link": "IEEE 802.11ac 5.8 GHz 2T2R; up to 100 m in clear line of sight; about 100 ms latency; up to 70 Mbps bitrate"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "onboard_encoding": "H.265 plus proprietary compression algorithm stated"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 2.0 with HDCP 2.2 on the transmitter and the receiver."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/g606.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g606.html"
+    "title": "Tevii G606 4K60 Wireless HDMI Dongle"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+  - "The features table states 50 m while the specification table states up to 100 m; the higher figure is recorded with this conflict noted."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,29 @@
+"id": "rgblink-msp319"
+"brand": "RGBlink"
+"model": "MSP 319 621-0219-04-0"
+"category": "distribution"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-test-tools/msp-319.html"
+"summary": "1-in-4-out SDI distributor for SD/HD/3G-SDI to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone distributor; USB 5 V DC with 5-17 V input range"
+  "sdi_input": "One BNC SDI input (SD/HD/3G-SDI) from 525i/625i to 1080p60 and 1080psf"
+  "passthrough": "Four BNC SDI outputs carrying the input to 1080p60 and 1080psf"
+  "capture_summary": "Signal distribution only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; distribution"
+  "dimensions": "26 x 104 x 25 mm; 0.51 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-test-tools/msp-319.html"
+    "title": "MSP 319 SDI distributor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Maximum resolution is 1080p per the intro and the timing tables."
+"research_status": "documented"
+"research_group": "professional_capture"

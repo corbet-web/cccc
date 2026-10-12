@@ -1,0 +1,51 @@
+"id": "ezcap-292"
+"brand": "ezcap"
+"model": "292 Medical Imaging Workstation"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap292"
+"summary": "Medical cart recorder with 4.3-inch display, foot pedals and multi-interface inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB 3.0 UVC PC capture stated; streaming modes unspecified"
+  "hdmi_input": "HDMI input stated"
+  "sdi_input": "SDI input via BNC stated"
+  "passthrough": "HDMI, SDI and CVBS outputs stated"
+  "capture_summary": "Standalone 1080p H.264 up to 16 Mbps; frame rate unstated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Frame rate unstated; quality tiers High 16 Mbps, Medium 10 Mbps, Low 5 Mbps"
+      "source_url": "https://www.ezcap.com/ezcap292"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 video plus JPEG snapshots; quality tiers 16, 10 and 5 Mbps at 1080p"
+  "encoded_host_output": "PC streaming modes not specified beyond UVC"
+  "standalone_recording": "To USB flash drive, USB HDD or internal 2.5-inch HDD up to 2 TB; FAT, FAT32 and NTFS; exFAT unsupported"
+  "audio": "Audio input stated"
+  "dimensions": "262 x 172 x 120 mm; 1.6 kg"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap292"
+    "title": "ezcap292 Medical Imaging Workstation official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Marketing text also names S-Video; it is uncertain whether that is a separate input or an adapter, so it is not encoded."
+  - "DVI, VGA and component video inputs are described in specs text rather than the HDMI field."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

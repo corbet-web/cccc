@@ -1,0 +1,32 @@
+"id": "blackmagic-micro-converter-sdi-to-hdmi-12g"
+"brand": "Blackmagic Design"
+"model": "Micro Converter SDI to HDMI 12G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/microconverters"
+"summary": "Pocket-size 12G-SDI to HDMI monitoring converter with SDI loop out and 33 point 3D LUT for SD, HD and Ultra HD to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "SD, HD, 2K, Ultra HD or 4K DCI SDI input to HDMI 2.0 output with SDI loop out up to 2160p60"
+  "max_format": "2160p60"
+  "lut": "33 point 3D LUT loadable via software utility for monitor calibration"
+  "host_interface": "USB-C for power, settings and updates; AC power supply bundle sold as wPSU variant"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/microconverters/techspecs"
+    "title": "Micro Converter technical specifications (SDI to HDMI 12G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/microconverters"
+    "title": "Micro Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor describes HDR static metadata and HLG handling for the 12G Micro Converter models on the lineup page."
+  - "The wPSU bundle adds an AC power supply with international adapters; it is not a separate conversion product and is covered by this record."
+"research_status": "documented"
+"research_group": "professional_capture"

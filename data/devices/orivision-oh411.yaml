@@ -1,0 +1,36 @@
+"id": "orivision-oh411"
+"brand": "Orivision"
+"model": "OH411"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/uncompressed-1920x1200-60-hdmi-fiber-optical-extender"
+"origin": "China, Nantong"
+"summary": "Uncompressed 1920x1200 at 60 Hz HDMI fiber extender to 20 km over single-mode fiber with EDID and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX kit over single-mode 1-core fiber with LC connector; plug-and-play"
+  "hdmi_input": "HDMI input to 1920x1200 at 60 Hz, backward compatible; HDMI 1.3b"
+  "conversion": "Uncompressed zero-delay extension to 20 km over single-mode 1-core fiber or 300 m over multimode dual-core fiber; 40/60/80 km customizable; EDID and RS232 command control; external stereo audio plus RS232 data"
+  "audio": "Synchronous audio and video transmission; external stereo audio supported"
+  "power": "DC 12 V / 1 A; 4 W per unit"
+  "dimensions": "175 x 115 x 30 mm; 0.4 kg per unit"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table states HDMI 1.3b with HDCP 1.2 for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/uncompressed-1920x1200-60-hdmi-fiber-optical-extender"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/uncompressed-1920x1200-60-hdmi-fiber-optical-extender"
+    "title": "Uncompressed 1920x1200@60 HDMI Fiber Optical Extender (OH411)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states uncompressed 1920x1200 at 60 Hz extension to 20 km, HDMI 1.3b, EDID, RS232."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,33 @@
+"id": "rgblink-msp305"
+"brand": "RGBlink"
+"model": "MSP 305 621-0305-01-0"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/msp-signal-converter/msp-305.html"
+"summary": "Bidirectional 3G-SDI and HDMI converter at 2.97 Gbps with HDMI and SDI in both directions."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; DC 5-12 V input"
+  "hdmi_input": "One HDMI 1.3 Type-A input and one HDMI Type-A output"
+  "sdi_input": "One BNC SDI input and one BNC SDI output (SMPTE 425M, 424M, 292M, 259M-C)"
+  "passthrough": "Bidirectional conversion between HDMI and SDI at up to 1920x1080p60 VESA and 1080i SMPTE"
+  "capture_summary": "Protocol conversion only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; bidirectional protocol conversion"
+  "dimensions": "112 x 106 x 24 mm; 0.25 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/msp-signal-converter/msp-305.html"
+    "title": "MSP 305 bidirectional 3G SDI and HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The SMPTE rows list 720p and 1080i fully but the 1080p SMPTE line is cut off as rendered; the highest fully stated timing is 1920x1080p60 VESA, so no 1080p SMPTE conversion is claimed here."
+  - "No scaling claim is stated."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

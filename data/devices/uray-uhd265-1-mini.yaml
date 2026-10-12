@@ -1,0 +1,28 @@
+"id": "uray-uhd265-1-mini"
+"brand": "URayTech/URayCoder"
+"model": "UHD265-1-mini"
+"category": "ip_decoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-240.html"
+"summary": "Mini 4-stream IP decoder to HDMI, 1080p60, with USB MP4 play and encode function."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "passthrough": "HDMI output; decode-only path, no capture"
+  "capture_summary": "No capture; decodes up to 4 IP streams to HDMI, 1080p60"
+  "capture_modes": []
+  "decode_outputs": "1 x HDMI"
+  "onboard_decoding": "H.265, H.264, MJPEG; up to 1080p60 decode"
+  "usb_function": "Supports encoding or decoding MP4 files on a USB disk"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-240.html"
+    "title": "URayTech UHD265-1-mini product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

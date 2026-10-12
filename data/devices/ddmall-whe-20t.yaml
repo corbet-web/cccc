@@ -1,0 +1,34 @@
+"id": "ddmall-whe-20t"
+"brand": "DDMALL"
+"model": "WHE-20T"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/whe-20t-4k-wireless-hdmi-transmitter"
+"summary": "4K wireless HDMI transmitter only; 4K30 H.265 source endpoint for WHE-20 distribution systems."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX unit; pairs with WHE-20R; direct Wi-Fi connection or router relay; iOS app control"
+  "hdmi_input": "HDMI 1.4; input 2160p30, 1080p/1080i at 60/50/30/24 Hz and 720p at 60/50/30/24 Hz with H.265/HEVC encoding"
+  "capture_summary": "No capture; transmitter-only endpoint for 4K wireless HDMI extension"
+  "capture_modes": []
+  "onboard_encoding": "H.265/HEVC encoding for wireless transport"
+  "os_support": "Standalone operation; iOS app control"
+  "audio": "HDMI audio on the transmitter"
+  "dimensions": "75 x 32 x 15 mm; 25 g"
+  "power": "Takes power from most HDMI ports or USB; 3 W per overview and 2.6 W per specifications"
+  "latency": "Vendor claims 80 ms transmission latency"
+  "extension_range": "To 40 m in direct connection mode in 2160p; router relay for wider Wi-Fi coverage"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/whe-20t-4k-wireless-hdmi-transmitter"
+    "title": "DDMALL WHE-20T wireless transmitter specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter-only unit; pairs with the WHE-20R receiver for many-to-many, many-to-1 and 1-to-many layouts."
+  - "The page title and handle name this unit WHE-20T but the variant SKU reads WHE-10T and the overview names a WHE-10R receiver; the title identity is kept and the conflict preserved here."
+"research_status": "documented"
+"research_group": "encoded_oem"

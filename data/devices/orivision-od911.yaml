@@ -1,0 +1,34 @@
+"id": "orivision-od911"
+"brand": "Orivision"
+"model": "OD911"
+"category": "extender"
+"manufacturer_url": "https://www.orivisiontech.com/products/uncompressed-1920x120060-mini-dvi-fiber-optic-exte"
+"origin": "China, Nantong"
+"summary": "Mini 1920x1200 at 60 Hz DVI fiber extender to 2 km over single-mode dual-core fiber (300 m multimode)."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone mini TX/RX kit over single- or multi-mode dual-core fiber; locking power socket; plug-and-play"
+  "dvi_input": "DVI input to 1920x1200 at 60 Hz; DVI 1.0; RGB and YCbCr 4:4:4/4:2:2/4:2:0"
+  "conversion": "Extension to 2 km over single-mode dual-core fiber or 300 m multimode dual-core fiber"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states DVI 1.0 and HDCP 1.2 compliance for the extension path."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/uncompressed-1920x120060-mini-dvi-fiber-optic-exte"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/uncompressed-1920x120060-mini-dvi-fiber-optic-exte"
+    "title": "Mini 1920x1200@60 DVI Fiber Optic Extender (OD911)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1920x1200 at 60 Hz DVI extension to 2 km single-mode, DVI 1.0, HDCP 1.2."
+"notes":
+  - "Extenders have no capture modes; extension capability is described in specs."
+  - "The page carries no audio statement, so no audio is recorded."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

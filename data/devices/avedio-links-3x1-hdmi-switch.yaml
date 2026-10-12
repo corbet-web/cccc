@@ -1,0 +1,31 @@
+"id": "avedio-links-3x1-hdmi-switch"
+"brand": "Avedio Links"
+"model": "3 in 1 Out 4K@60Hz HDMI Switch"
+"category": "distribution"
+"manufacturer_url": "https://avediolinks.com/products/avedio-links-3-in-1-out-4k-60hz-hdmi-switch"
+"origin": "Brand origin not verified"
+"summary": "3x1 HDMI 2.0b switch up to 4K60 with manual switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; powered from source devices over HDMI, no extra power"
+  "capture_summary": "No capture; HDMI switching appliance"
+  "capture_modes": []
+  "other_features": "3 HDMI inputs, 1 HDMI output; HDMI 2.0b, 18 Gbps, 4K@60Hz, HDCP 2.2, HDR, 12-bit deep color; Dolby Atmos/DTS-HD audio listed; key-press switching, no auto-switching"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page lists HDCP 2.2 support for the switch."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://avediolinks.com/products/avedio-links-3-in-1-out-4k-60hz-hdmi-switch"
+"offers": []
+"sources":
+  - "url": "https://avediolinks.com/products/avedio-links-3-in-1-out-4k-60hz-hdmi-switch"
+    "title": "avedio links 3 in 1 Out 4K@60Hz HDMI Switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Switches 3 inputs to 1 output only; the reverse 1-in-3-out use is not supported."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

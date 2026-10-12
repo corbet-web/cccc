@@ -1,0 +1,51 @@
+"id": "evga-xr1"
+"brand": "EVGA"
+"model": "XR1 141-U1-CB10-LR"
+"category": "usb_capture"
+"origin": "United States"
+"manufacturer_url": "https://web.archive.org/web/20210922060505/https://www.evga.com/products/product.aspx?pn=141-U1-CB10-LR"
+"summary": "OBS-certified USB capture box: 1080p60 RAW capture with 4K60 passthrough and a no-capture 1440p120 advanced passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C"
+  "hdmi_input": "HDMI 2.0; inputs 480p / 576p / 720p / 1080p / 1440p / 2160p at up to 60fps"
+  "passthrough": "480p / 576p / 720p / 1080p / 2160p at up to 60fps; advanced passthrough 720p / 1080p / 1440p at 120fps with no capture"
+  "capture_summary": "1080p60 RAW"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "RAW"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20220921211254/https://www.evga.com/articles/01418/evga-xr1-capture-device/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "RAW output; no onboard H.264/H.265 output documented"
+  "audio": "HDMI audio input; 3.5 mm mic-in/line-out and console party link jacks with control-dial mixer"
+  "dimensions": "130 x 86.4 x 32.95 mm with control dial, 130 x 86.4 x 24.15 mm without; 159 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20220921211254/https://www.evga.com/articles/01418/evga-xr1-capture-device/"
+    "title": "EVGA XR1 Capture Device vendor article with spec table (archived)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20210922060505/https://www.evga.com/products/product.aspx?pn=141-U1-CB10-LR"
+    "title": "EVGA XR1 Capture Card vendor product page (archived)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.evga.com/support/manuals/files/141-U1-CB10-LR.pdf"
+    "title": "EVGA XR1 quick guide"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the live EVGA product page is gone, so specs rest on the archived vendor article, the archived vendor product page and the vendor quick guide."
+  - "Advanced passthrough explicitly has no capture feature; it is not a capture mode."
+  - "The article intro mentions a 144Hz refresh rate, but the spec table and feature bullet state 1440p at 120fps for advanced passthrough."
+  - "HDR is attached to advanced passthrough in the feature bullet, not to the 1080p60 capture mode, so capture HDR is left unknown."
+"research_status": "documented"
+"research_group": "root-benchmarks"

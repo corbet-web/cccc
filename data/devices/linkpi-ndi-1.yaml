@@ -1,0 +1,57 @@
+"id": "linkpi-ndi-1"
+"brand": "LinkPi"
+"model": "NDI-1 FULL-NDI"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/1577"
+"origin": "China"
+"summary": "Full NDI (NDI 5) encoder box with HDMI 4K30 and 3G-SDI inputs, SDI loop, PoE and tally/intercom features."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone appliance; 10/100/1000M RJ45 with PoE; USB 2.0 for headset/serial expansion"
+  "hdmi_input": "HDMI 1.4 input up to 4K30 with audio"
+  "sdi_input": "3G-SDI input up to 1080P60 with audio"
+  "passthrough": "SDI loop of the SDI input; no HDMI output stated"
+  "capture_summary": "Full NDI (NDI 5, backwards compatible) encode from HDMI/SDI"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "NDI"
+      "codec": "NDI"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI 1.4 input up to 4K30 with audio; Full NDI output; encode fps at 4K not explicitly stated (page frame-rate range 25-60)"
+      "source_url": "https://linkpi.cn/archives/1577"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "NDI"
+      "codec": "NDI"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input up to 1080P60 with audio; Full NDI output; encode fps not explicitly stated"
+      "source_url": "https://linkpi.cn/archives/1577"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI Full; frame rate 25-60 adjustable; quality auto/manual; H.264/H.265 rates not stated"
+  "encoded_host_output": "NDI over Ethernet (Discovery, RUDP, TCP, unicast, multicast)"
+  "streaming_protocols": "NDI with PTZ control, two-way tally LEDs and full-duplex intercom with LinkPi encoder series; RTSP/RTMP/SRT/ONVIF/GB28181 not stated"
+  "audio": "Embedded HDMI/SDI audio plus 3.5 mm 48 kHz stereo line in; -12 to +12 dB gain"
+  "dimensions": "100x94x24 mm (excluding SDI connector length)"
+  "power": "DC 12 V 1 A; average under 5 W"
+"notes":
+  - "No recording function, H.264/H.265 rates, RTSP/RTMP/SRT support, or HDCP statement were found in the opened vendor page."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/1577"
+    "title": "LinkPi FULL-NDI NDI-1 encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

@@ -1,0 +1,57 @@
+"id": "gomax-mx-5004mz2e-cf"
+"brand": "GoMax"
+"model": "MX-5004MZ2E-CF"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/971"
+"origin": "Taiwan"
+"summary": "4x2 HDMI quad-view processor with USB-C 4K30 and USB 3.0 FHD capture output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C capture output plus USB 3.0 FHD capture function; RS-232/Ethernet/IR control"
+  "hdmi_input": "4 HDMI 2.0 inputs up to 4K60 4:4:4"
+  "passthrough": "Processed quad-view output to 4K60 4:4:4 displays"
+  "capture_summary": "4K30 over USB-C; FHD over USB 3.0"
+  "onboard_encoding": "Capture output format not stated"
+  "audio": "Up to 7.1-channel audio including Dolby TrueHD and DTS-HD formats"
+  "dimensions": "2.2 kg; rack-mountable metal housing"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB-C capture path with auto scale-down of the processed output"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/971"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 FHD capture function; frame rate not stated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/971"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and 1.4 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/971"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/971"
+    "title": "GoMax MX-5004MZ2E-CF quad-view processor with USB capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The USB capture carries the processed quad-view output, not a direct input passthrough."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,45 @@
+"id": "rgblink-msp231s"
+"brand": "RGBlink"
+"model": "MSP 231S 601-0231-01-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/micro-converter-msp-series/msp-231s.html"
+"summary": "SDI to USB 2.0 capture dongle with loop output; single SDI input captured at up to 1080p60 over UVC."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB-B 2.0 for capture; standard UVC/UAC, plug and play with no drivers"
+  "sdi_input": "One SDI input plus one loop on BNC; 720p and 1080p to 1080p60; dual link, Level A"
+  "passthrough": "SDI loop output of the input signal"
+  "capture_summary": "Single SDI input captured at up to 1080p60; USB output resolutions to 1920x1080 with 5-60 fps adjustable"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Intro states a single SDI input is captured at 1080P60; the resolution table lists 1920x1080 with frame rate 5-60 adjustable; capture pixel format is not named."
+      "source_url": "https://www.rgblink.com/micro-converter-msp-series/msp-231s.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 host output documented"
+  "encoded_host_output": "Raw sampling YUV 4:2:2 8-bit; H.264/H.265 host output not established"
+  "uvc_uac": "Standard UVC/UAC stated"
+  "os_support": "Spec table states Windows, Linux and Android; the intro also names macOS X"
+  "audio": "3.5 mm microphone in; capture software named as OBS and Potplayer on Windows"
+  "dimensions": "87 x 51 x 21 mm including the BNC section; 0.1 kg; under 3 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/micro-converter-msp-series/msp-231s.html"
+    "title": "MSP 231S SDI capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The spec table lists Windows, Linux and Android while the intro lists Windows, Linux and macOS X; both statements are preserved."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

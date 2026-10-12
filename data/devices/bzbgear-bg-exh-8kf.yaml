@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exh-8kf"
+"brand": "BZBGEAR"
+"model": "BG-EXH-8KF"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-8kf-8k-uhd-hdmi-2-1-over-fiber-extender-8k60-4k120hz-with-ir-rs-232-edid-management-audio-embedding-de-embedding/"
+"origin": "US brand; manufacturing country not established"
+"summary": "8K60/4K120 HDMI 2.1 fiber extender (OM2 to 40 m, OM3 to 200 m, OM4 to 300 m) with downscaling loopouts."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; multimode fiber OM2 to 40 m, OM3 to 200 m and OM4 to 300 m"
+  "hdmi_input": "HDMI 2.1 input to 8K60 4:2:0 12-bit and 4K120 4:4:4 12-bit with VRR, ALLM, QMS, QFT and SBTM; HDR, HDR10, HDR10+, Dolby Vision and HLG pass-through listed"
+  "passthrough": "Fiber receiver output with second scaled output; 8K-to-4K and 8K/4K-to-1080p auto downscaling on outputs"
+  "capture_summary": "No capture; 8K fiber extension appliance"
+  "capture_modes": []
+  "audio": "TX line-in embedding and RX analog breakout; Dolby Atmos, TrueHD, DTS-HD and HDR pass-through listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.1 and HDCP 2.3 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-8kf-8k-uhd-hdmi-2-1-over-fiber-extender-8k60-4k120hz-with-ir-rs-232-edid-management-audio-embedding-de-embedding/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-8kf-8k-uhd-hdmi-2-1-over-fiber-extender-8k60-4k120hz-with-ir-rs-232-edid-management-audio-embedding-de-embedding/"
+    "title": "BZBGEAR BG-EXH-8KF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

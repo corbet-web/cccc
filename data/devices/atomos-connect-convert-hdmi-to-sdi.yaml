@@ -1,0 +1,26 @@
+"id": "atomos-connect-convert-hdmi-to-sdi"
+"brand": "Atomos"
+"model": "Connect Convert HDMI to SDI"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com/converters"
+"summary": "HDMI-to-SDI converter with full-size 3G/HD/SD-SDI output, lockable HDMI and rugged metal housing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter in rugged metallic housing; locking DC power with AC adapter or USB power; removable mounting ears"
+  "hdmi_input": "1 x HDMI input"
+  "conversion": "HDMI input to 3G/HD/SD-SDI output"
+  "power": "Locking DC power; AC adapter or USB power"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20181230074548/https://www.atomos.com/converters"
+    "title": "Atomos Connect Converters overview listing all 15 models (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor overview gives per-model function text but no per-model format table; supported rates are not established."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,29 @@
+"id": "clearclick-video2digital-converter-1-0"
+"brand": "ClearClick"
+"model": "Video2Digital Converter (First Generation)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/video2digital-converter"
+"origin": "Brand origin not verified"
+"summary": "Discontinued original standalone converter for RCA and AV tape sources with a small preview LCD."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone recording to memory card with USB cable transfer; no computer required for capture"
+  "passthrough": "No passthrough; small preview LCD only"
+  "capture_summary": "Recording resolution unstated on the page"
+  "capture_modes": []
+  "onboard_encoding": "Onboard file container unstated; optional Prism Plus software converts to MP4"
+"notes":
+  - "The page is sold out and points buyers to the 2.0 edition; the record is kept for the discontinued hardware."
+  - "The Deluxe edition is the same hardware with extra accessories, so it gets no separate record."
+  - "Analog-only inputs carry no HDCP statement."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/video2digital-converter"
+    "title": "Video2Digital Converter"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "root-benchmarks"

@@ -1,0 +1,47 @@
+"id": "kworld-vs-usb2800d"
+"brand": "KWorld"
+"model": "DVD Maker USB 2.0 (VS-USB2800D)"
+"category": "usb_capture"
+"origin": "Taiwan"
+"summary": "USB 2.0 analog capture box for VHS and Hi8 sources with MPEG and DivX output options."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "analog_input": "Composite and S-Video inputs"
+  "passthrough": "No video output (capture-only device)"
+  "capture_summary": "Maximum resolution 720x576; MPEG-1, MPEG-2, MPEG-4 and DivX formats listed; NTSC and PAL systems"
+  "onboard_encoding": "MPEG-1, MPEG-2, MPEG-4 and DivX formats listed by the driver entry"
+  "os_support": "Windows XP, Vista and 7 per the 5.9.721.812 driver entry"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": null
+      "format": "MPEG"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Maximum resolution per the driver entry; NTSC and PAL systems listed; fps not stated"
+      "source_url": "https://oemdrivers.com/graphics-kworld-usb2800d"
+      "evidence_type": "forum"
+"notes":
+  - "KWorld's own site is offline, so this record uses the vendor installation manual plus a driver database entry."
+  - "No fps and no NTSC frame size are stated, so fps is left null and only the stated 720x576 maximum is recorded."
+  - "The driver entry aliases the unit to the eMPIA USB 2.0 Video Devices EM28xx driver family with shared VID_EB1A and VID_1B80 IDs; that is driver-family evidence, not a per-device silicon claim, so no chipset claim is recorded."
+"sources":
+  - "url": "https://www.manua.ls/kworld/vs-usb2800d/manual"
+    "title": "KWorld VS-USB2800D DVD Maker USB 2.0 installation manual (inputs, driver and software setup)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+    "notes": "Third-party hosting of the vendor manual."
+  - "url": "https://oemdrivers.com/graphics-kworld-usb2800d"
+    "title": "oemdrivers KWorld USB2800D entry (eMPIA alias, 720x576 max, MPEG formats, XP to 7 drivers)"
+    "kind": "forum"
+    "checked_at": "2026-10-11"
+    "notes": "Third-party driver database entry used for resolution, format and chipset alias."
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "partial"
+"research_group": "root-oem-frontends"

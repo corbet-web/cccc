@@ -1,0 +1,65 @@
+"id": "unisheen-uc2500h"
+"brand": "Unisheen"
+"model": "UC2500H"
+"category": "usb_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "http://web.archive.org/web/20250813070639/https://www.unisheen.cn/uc2500h-4k60-hdmi-video-capture-box-loopout"
+"summary": "Discontinued 4K60 HDMI capture box with loopout; 4K60 input is recorded at up to 1080p60 over USB."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TYPE-C; USB 3.0 and 2.0 compatible"
+  "hdmi_input": "HDMI; 4K60, 1080p50/60, 1080i50/60, 720p50/60 and SD timings"
+  "capture_summary": "1080p50/60 recording from up to 4K60 input; YUV and MJPEG output; UVC host capture; page header also claims 2160p30 Output"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page header claims 2160p30 Output but the spec-table Record row caps at 1080p60; conflict preserved"
+      "source_url": "http://web.archive.org/web/20250813070639/https://www.unisheen.cn/uc2500h-4k60-hdmi-video-capture-box-loopout"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20250813070639/https://www.unisheen.cn/uc2500h-4k60-hdmi-video-capture-box-loopout"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "http://web.archive.org/web/20250813070639/https://www.unisheen.cn/uc2500h-4k60-hdmi-video-capture-box-loopout"
+      "evidence_type": "manufacturer"
+  "passthrough": "HDMI loop output"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; software compression on the host"
+  "os_support": "Page header claims Win7/8/10/11, Linux and Mac; spec-table detail lists Windows 7, 8.1 and 10 x86/x64, Windows Server 2008 R2, macOS 10.10 and above, Android"
+  "uvc_uac": "UVC and UAC stated"
+  "audio": "HDMI embedded plus line in and microphone in"
+  "dimensions": "63x90x14 mm"
+"notes":
+  - "Discontinued: the live vendor page is gone and the specs come from an archived vendor page."
+  - "Page header claims 2160p60 Input/Loopout with 2160p30 Output while the spec-table Record row caps at 1080p50/60; both claims are preserved with the conflict flagged on the 2160p30 mode."
+  - "Output is listed only as YUV and MJPEG without per-resolution mapping, so format and bit depth stay null."
+"sources":
+  - "url": "http://web.archive.org/web/20250813070639/https://www.unisheen.cn/uc2500h-4k60-hdmi-video-capture-box-loopout"
+    "title": "UC2500H archived official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

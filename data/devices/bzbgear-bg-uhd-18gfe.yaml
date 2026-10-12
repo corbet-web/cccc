@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-uhd-18gfe"
+"brand": "BZBGEAR"
+"model": "BG-UHD-18GFE"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-uhd-18gfe-4k-hdmi-usb-kvm-extender-kit-over-fiber-w-hdr-bi-directional-ir-rs-232/"
+"origin": "US brand; TAA compliant advertised; manufacturing country not established"
+"summary": "4K60 HDMI KVM extender over single-mode fiber to 10 km with USB 2.0, IR and RS-232; 4K60 4:4:4 8-bit, HDR at 4K60 4:2:0 10-bit."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit with SFP connection; single-mode fiber to 10 km; USB 2.0 KVM"
+  "hdmi_input": "HDMI 2.0a input to 4K60 4:4:4 8-bit at 18 Gbps; HDR at 4K60 4:2:0 10-bit; lossless zero-latency transmission stated"
+  "passthrough": "Fiber receiver HDMI output to 4K60"
+  "capture_summary": "No capture; 4K fiber KVM extension appliance"
+  "capture_modes": []
+  "audio": "Surround sound to 7.1ch or stereo audio listed"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-uhd-18gfe-4k-hdmi-usb-kvm-extender-kit-over-fiber-w-hdr-bi-directional-ir-rs-232/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-uhd-18gfe-4k-hdmi-usb-kvm-extender-kit-over-fiber-w-hdr-bi-directional-ir-rs-232/"
+    "title": "BZBGEAR BG-UHD-18GFE"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

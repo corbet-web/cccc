@@ -1,0 +1,45 @@
+"id": "ezcap-284"
+"brand": "ezcap"
+"model": "284 HD Capture All-in-1"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap284"
+"summary": "All-in-one HDMI, component and composite recorder with remote and PC capture mode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "USB to PC works as capture card with OBS per page; streaming modes unspecified"
+  "hdmi_input": "HDMI"
+  "analog_input": "Component plus composite inputs"
+  "passthrough": "HDMI 1080p60 stated"
+  "capture_summary": "Standalone 1080p30 H.264 MP4 up to 16 Mbps; upscaling unsupported"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.ezcap.com/ezcap284"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and AAC MP4 up to 16 Mbps at 1080p30; 2 GB per file"
+  "encoded_host_output": "PC streaming modes not specified beyond OBS compatibility"
+  "standalone_recording": "MP4 to USB flash drive, portable HDD or SD card; FAT32 and NTFS"
+  "audio": "HDMI plus microphone input stated"
+  "dimensions": "140 x 70 x 23 mm; 115 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap284"
+    "title": "ezcap284 HD Capture All-in-1 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-to-PC streaming resolution and frame rate are not specified, so they are not assumed to equal standalone recording."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

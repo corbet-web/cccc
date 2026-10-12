@@ -1,0 +1,35 @@
+"id": "terratec-grabster-extreme-hd"
+"brand": "TerraTec"
+"model": "Grabster Extreme HD 130653"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.terratec.de/details.php?artnr=130653&lang=en"
+"origin": "Germany brand"
+"summary": "Standalone game recorder for console and PC gameplay direct to HDD or USB flash drive, up to 1080p."
+"specs":
+  "host_interface": "Records to HDD or USB flash drive; no PC required for recording"
+  "hdmi_input": "Marketed for PlayStation 3, Xbox and PC gameplay; exact connector list not in opened text sources"
+  "passthrough": "Not documented"
+  "capture_summary": "Up to 1080p; frame rate, codec and file format not stated in opened text sources"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "standalone_recording": "Direct to HDD or USB flash drive"
+  "os_support": "Windows drivers offered (10/7); standalone use needs no PC"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.terratec.de/index.php?lang=en"
+    "title": "TERRATEC vendor front page with Grabster Extreme HD blurb"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Vendor blurb states recording console/PC gameplay direct to HDD or USB flash drive with full HD support up to 1080p."
+  - "url": "https://www.terratec.de/details.php?artnr=130653&lang=en"
+    "title": "Grabster Extreme HD product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Confirms article 130653 with datasheet, quick-start guide, firmware update and Windows drivers; spec text is image-based."
+"notes":
+  - "No input_interfaces list is recorded because the connector list (HDMI versus component) is not verified in opened text sources; check the quick-start guide before filtering by input."
+  - "Recording from a PlayStation 3 over HDMI would involve HDCP; no vendor statement on this was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

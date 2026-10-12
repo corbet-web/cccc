@@ -1,0 +1,38 @@
+"id": "hdfury-integral-300mhz"
+"brand": "HDFury"
+"model": "Integral 4K60 4:2:0 300MHz"
+"category": "hdmi_processor"
+"manufacturer_url": "https://hdfury.com/product/integral-4k60-420-300mhz/"
+"origin": "Brand / manufacturing origin not verified"
+"summary": "Discontinued bandwidth-limited Integral variant capped at 4K60 4:2:0 300 MHz; no capture function."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "2 HDMI inputs limited to 300 MHz / 10.2 Gbps"
+  "passthrough": "4K60 4:2:0 300 MHz / 10.2 Gbps"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "scaling": "No resolution upscale or downscale stated; 2x2 matrix within 300 MHz limits"
+  "hdr_passthrough": "Dolby Vision and HDR with BT.2020 advertised"
+  "hdr_conversion": "HDR and infoframe live injector and extractor; HDR on/off toggle"
+  "vrr": "Not established"
+  "edid_controls": "Selected bank of 25 tables, custom upload, self-generated Automix with 4 algorithms, fixed basic"
+  "audio_extraction": "Up to 5.1 extracted; any format including Atmos passed over HDMI; simultaneous analog stereo and optical 5.1; external audio replace via mic/line input up to 4K60 4:2:0 300 MHz on one channel"
+"notes":
+  - "Discontinued final batch; some lower page boilerplate still mentions 600 MHz, which contradicts the 300 MHz limit in the header and specs."
+"research_status": "documented"
+"sources":
+  - "url": "https://hdfury.com/product/integral-4k60-420-300mhz/"
+    "title": "HDFury Integral 4K60 4:2:0 300MHz"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "6 HDCP 1.4 and 2.2 engines for decryption and encryption with both-ways 2.2/1.4 conversion; not proof of unencrypted output."
+    "scope": "passthrough"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://hdfury.com/product/integral-4k60-420-300mhz/"
+"chipset_claims": []
+"research_group": "root-oem-frontends"

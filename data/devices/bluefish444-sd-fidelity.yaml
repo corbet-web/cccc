@@ -1,0 +1,64 @@
+"id": "bluefish444-sd-fidelity"
+"brand": "Bluefish444"
+"model": "SD|Fidelity"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/support/downloads/5-video-card-documentation.html"
+"origin": "Australia"
+"summary": "Discontinued single-link PCIe x1 card for SD digital and analogue video and audio capture."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Single-link PCI Express 1 lane"
+  "sdi_input": "SD SDI I/O including dual-link 4:4:4 RGB/YUV and single-link 4:2:2; genlock"
+  "passthrough": "Loopout timing not established as capture"
+  "capture_summary": "Uncompressed SD PAL/NTSC 4:3 and 16:9 capture in 8/10-bit RGB/YUV"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced PAL 720x576 input, 4:3 and 16:9"
+      "source_url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=8#manual"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 486
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced NTSC 720x486 input, 4:3 and 16:9"
+      "source_url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=8#manual"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "encoded_host_output": "Uncompressed 8/10-bit RGB/YUV capture path via host software"
+  "audio": "AES/EBU external audio supported; analogue audio I/O; embedded audio capture in host software"
+"notes":
+  - "The 2008 SD manual groups Fidelity with Focus as single-link PCIe x1 cards for SD digital and analogue video and audio."
+  - "Analogue input timing rows were not stated on the opened pages, so modes use the SDI input only."
+  - "Manualslib spells the manual title SD Fodelity; the product is SD Fidelity."
+  - "No HDCP statement was found in the opened sources; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html"
+    "title": "SD range user manual (covers SD Fidelity, SD Focus, SD Prime)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=8#manual"
+    "title": "SD manual feature comparison (video modes and signal formats)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.manualslib.com/manual/850872/Bluefish444-Sd-Fodelity.html?page=6#manual"
+    "title": "SD manual introduction (Fidelity and Focus single-link PCIe x1 SD cards)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,34 @@
+"id": "gomax-avx-57fc-u"
+"brand": "GoMax"
+"model": "AVX-57FC-U"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/992"
+"origin": "Taiwan"
+"summary": "HDMI 2.0 SDVoE transceiver extender to 100 m copper / 400 m fiber at 4K60 with USB 2.0."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone SDVoE transceiver extender over 10 Gigabit Ethernet, copper or fiber"
+  "hdmi_input": "HDMI 2.0 input; 4K60 4:4:4 extension stated"
+  "extension": "4K60 4:4:4 to 100 m on Cat6A, 300 m on OM3 and 400 m on OM4 with HDR 4K HDR10 at 24 Hz 4:2:0 10-bit stated; video wall support"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "SDVoE transport; codec not named"
+  "control": "Bidirectional IR, RS-232, audio extension/extraction and USB 2.0"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/992"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/992"
+    "title": "GoMax AVX-57FC-U SDVoE transceiver extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB 2.0 variant of the AVX-57FC extender."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

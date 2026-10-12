@@ -1,0 +1,30 @@
+"id": "rgblink-msp315-2"
+"brand": "RGBlink"
+"model": "MSP 315-2 611-0315-01-0"
+"category": "extender"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=185"
+"summary": "Discontinued HDMI 1.3 to HDBaseT extender set at 1080p60 over one Cat5e/6a cable to 150 m."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX/RX set; DC 12 V/1 A each end with bidirectional 12 V PoE"
+  "hdmi_input": "One HDMI 1.3 input on TX from 720p to 1080p60 plus VESA timings to 1920x1080p60"
+  "passthrough": "One HDMI 1.3 output on RX; HDBaseT over RJ45 with bidirectional IR and RS232 pass-through"
+  "capture_summary": "HDBaseT extension only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; HDBaseT extension with 2-pin DIP switch for RS232 control and firmware upgrade"
+  "dimensions": "115 x 93 x 24 mm; 0.15 kg per unit"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/2021082602212120.pdf"
+    "title": "Archived RGBlink MSP 315-2 Specification V1.0 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued predecessor of MSP 315-4; extends 1080p60 to 150 m over one Cat5e or Cat6a cable."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

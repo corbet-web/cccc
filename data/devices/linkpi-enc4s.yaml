@@ -1,0 +1,50 @@
+"id": "linkpi-enc4s"
+"brand": "LinkPi"
+"model": "ENC4S"
+"category": "ip_encoder"
+"manufacturer_url": "https://linkpi.cn/archives/1950"
+"origin": "China"
+"summary": "Four-input 3G-SDI encoder box up to 1080P60 per input with SDI/HDMI outputs and USB-drive recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; 10/100M RJ45; web UI"
+  "sdi_input": "4x 3G-SDI up to 1080P60 each"
+  "passthrough": "1x SDI output up to 1080P60 stated; loop not stated. 1x HDMI output up to 4K30 stated; loop not stated"
+  "capture_summary": "4K/1080P/720P/360P H.264/H.265 encode (tier counts not stated)"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Four 3G-SDI inputs up to 1080P60; 1080P encode resolution stated; encode fps not explicitly stated"
+      "source_url": "https://linkpi.cn/archives/1950"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 Baseline/Main/High, H.265 Main, MJPEG/JPEG Baseline; up to 20 Mbps; SmartP/DualP; CBR/VBR/AVBR/FIXQP/QPMAP; frame rate 1-60 adjustable"
+  "encoded_host_output": "RTSP/RTMP/HTTP/HLS/UDP unicast and multicast IP streams"
+  "streaming_protocols": "RTSP, RTMP, HTTP, HLS, UDP unicast/multicast, SRT, NDI (30-minute trial per power-on without licence), ONVIF, GB28181"
+  "standalone_recording": "USB flash drive; MP4, TS, FLV, MOV, MKV and AVI"
+  "audio": "SDI plus 3.5 mm line in usable simultaneously; SDI, HDMI and line out; AAC, MP3, MPEG-2, PMCA and PMCU per page"
+  "dimensions": "176x126x33 mm"
+  "power": "DC 12 V 2 A; under 15 W"
+"notes":
+  - "The 4K encode resolution row is a chip capability; all four video inputs are 1080P60 SDI and no per-resolution encode fps is stated, so only a 1080P mode with null fps is recorded."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://linkpi.cn/archives/1950"
+"offers": []
+"sources":
+  - "url": "https://linkpi.cn/archives/1950"
+    "title": "LinkPi ENC4S encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "partial"
+"research_group": "encoded_oem"

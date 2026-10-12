@@ -1,0 +1,48 @@
+"id": "startech-pexhdcap4k"
+"brand": "StarTech.com"
+"model": "PEXHDCAP4K"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-eu/audio-video-products/pexhdcap4k"
+"summary": "PCIe x4 HDMI 2.0 capture card recording DCI 4K60 with HDR10 and H.264 encoding, with an HDMI output for simultaneous watch-and-record."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI Express x4 with full-profile and low-profile brackets"
+  "hdmi_input": "HDMI 2.0 input (HDMI 2.0a for HDR10) with 2-channel audio; 16:9 and 4:3 aspect ratios"
+  "passthrough": "HDMI output port for watching the source on a separate display while recording"
+  "capture_summary": "4096x2160 at 60 fps with HDR10; H.264 encoding"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "HDR10 via HDMI 2.0a; DirectShow software such as OBS; driver installation required"
+      "source_url": "https://media.startech.com/cms/pdfs/pexhdcap4k_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (MPEG-4) via software"
+  "os_support": "Windows only; driver installation required"
+  "audio": "2-channel HDMI audio"
+  "dimensions": "13.5 x 12.0 x 1.7 cm; 58 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-eu/audio-video-products/pexhdcap4k"
+    "title": "StarTech.com PEXHDCAP4K PCIe HDMI 4K60 capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/pexhdcap4k_datasheet.pdf"
+    "title": "StarTech.com PEXHDCAP4K datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The datasheet notes additional resolutions and refresh rates may be supported, but only the explicit DCI 4K60 timing is recorded."
+  - "The datasheet says the card records unprotected 4K 60Hz content but never states that protected content is blocked, so no HDCP claim is recorded."
+  - "Bit depth is not stated, so it is left null despite the HDR10 statement."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

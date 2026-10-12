@@ -1,0 +1,53 @@
+"id": "cloneralliance-flint-lxt"
+"brand": "ClonerAlliance"
+"model": "Flint LXT CA-1080FLT"
+"category": "usb_capture"
+"origin": "US marketed brand; manufacturing origin not verified"
+"manufacturer_url": "https://www.cloner-alliance.com/cloneralliance-flint-lxt/"
+"summary": "USB 3.0 Micro-B capture device with 4K input and uncompressed 1080p60 capture, no passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Micro-B output to host"
+  "hdmi_input": "HDMI input including 4096x2160 (4K) timing; per-resolution frame rates not stated; 1080i input de-interlaced to 1080p"
+  "passthrough": "No HDMI pass-through; output is USB only"
+  "capture_summary": "1080p60 MJPEG or YUY2 capture to PC"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG / YUY2"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4K video input captured at 1080p60"
+      "source_url": "https://www.cloner-alliance.com/cloneralliance-flint-lxt/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG and YUY2 output; no H.264/H.265 output established"
+  "encoded_host_output": "MJPEG and YUY2 USB output; up to 140 Mbps supported by software"
+  "standalone_recording": "No"
+  "hdr_capture": "Not established on product page"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI embedded audio"
+  "os_support": "Mac, Windows, Linux and Android via UVC and third-party software"
+  "uvc_uac": "UVC stated; UAC not independently specified"
+  "latency": "Ultra-low latency claimed; no numerical specification"
+  "dimensions": "3.3 x 1.5 x 0.4 inches; 0.9 oz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cloner-alliance.com/cloneralliance-flint-lxt/"
+    "title": "ClonerAlliance Flint LXT - Stream, record and share your gameplay in 1080p 60fps."
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cloner-alliance.com/cloneralliance-products-comparison/"
+    "title": "ClonerAlliance Products Comparison Table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Input frame rate for the 4K timing is not stated, so no 4K capture mode is recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

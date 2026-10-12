@@ -1,0 +1,60 @@
+"id": "rgblink-streamz"
+"brand": "RGBlink"
+"model": "streamZ 970-1000-02-0"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/genai/streamz.html"
+"summary": "AI media workstation with HDMI/UVC capture, 4K60 H.264 recording, UVC output and multi-protocol streaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C UVC output (4K60 on the Pro version); USB-A storage; LAN for streaming; DC power at 12 V/3 A"
+  "hdmi_input": "One HDMI 2.0 input to 3840x2160p60 with HDCP 2.2/1.X; one USB-C and one USB-A UVC source input; phone over Wi-Fi"
+  "passthrough": "One HDMI 2.0 loop output plus a second HDMI 2.0 output to 3840x2160p60"
+  "capture_summary": "UVC output at 4K60 on the Pro version; H.264 recording with encoding resolution to 3840x2160p60 (fps pairing not stated); independent source recording per the intro"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.x row states 4K60 UVC output for the Pro version only; codec not stated."
+      "source_url": "https://www.rgblink.com/genai/streamz.html"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Record block states H.264 to 32 Mbps on built-in 128 GB or USB-A storage while a separate encoding row gives resolution to 3840x2160p60; the two rows are not paired per fps, so no frame rate is claimed."
+      "source_url": "https://www.rgblink.com/genai/streamz.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 encoding; record video H.264 to 32 Mbps with AAC audio to 48 Kbps"
+  "encoded_host_output": "Streaming over HTTP, SRT, RTMP, RTSP and NDI; 8 GB RAM with 128 GB built-in storage"
+  "standalone_recording": "H.264 recording to 32 Mbps on built-in 128 GB storage or USB-A storage; encoding resolution rows reach 3840x2160p60 without an fps pairing; independent source recording per the intro"
+  "audio": "3.5 mm line in and line out; USB-C audio path to the AI mini companion"
+  "dimensions": "186 x 107.5 x 35.6 mm; 500 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI input lists HDCP 2.2/1.X; capture behavior for protected inputs is not stated."
+    "scope": "unspecified"
+    "source_url": "https://www.rgblink.com/genai/streamz.html"
+    "evidence_type": "manufacturer"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/genai/streamz.html"
+    "title": "streamZ AI media workstation product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 4K60 UVC output holds for the Pro version only per the spec row; the tested page does not define the Pro version boundary."
+  - "The UVC inputs are USB source inputs, not host capture outputs; USB is outside the input_interfaces vocabulary and is described here."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,34 @@
+"id": "startech-vid2dvidtv"
+"brand": "StarTech.com"
+"model": "VID2DVIDTV"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vid2dvidtv"
+"summary": "Composite/S-Video/component to DVI-D scaler with OSD; HDTV outputs to 1080i plus PC timings to 1280x1024, with 48 MB frame buffer."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone scaler; wall-mount AC adapter included; plastic bracket for mounting"
+  "passthrough": "DVI-D output with OSD-selected resolution and refresh rate; no analog loop-through"
+  "capture_summary": "No capture; analog to DVI-D scaling conversion, HDTV to 1080i or PC to 1280x1024"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; scaler conversion with frame buffer and memory recall"
+  "os_support": "Standalone operation; NTSC and PAL input compatible"
+  "audio": "No audio conversion"
+  "dimensions": "14.6 x 7.7 x 3.0 cm; 280 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vid2dvidtv"
+    "title": "StarTech.com VID2DVIDTV composite/S-Video to DVI-D converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vid2dvidtv_datasheet.pdf"
+    "title": "StarTech.com VID2DVIDTV datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "DVI-output sibling of the VGA-output VID2VGATV; full PC-output refresh list lives in the product manual and is not transcribed here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

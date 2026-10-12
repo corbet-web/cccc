@@ -1,0 +1,42 @@
+"id": "avmatrix-vc41"
+"brand": "AVMATRIX"
+"model": "VC41"
+"category": "pcie_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/vc41-4ch-3g-sdi-pcie-capture-card/"
+"summary": "4-channel 3G-SDI PCIe capture card with simultaneous 1080p60 YUY2 capture stated."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe Gen2 x4"
+  "sdi_input": "4-channel 3G-SDI simultaneous input and capture up to 1080p60"
+  "capture_summary": "1080p60 YUY2 stated per channel simultaneously; lower timings not enumerated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Four channels simultaneously; lower timings not enumerated"
+      "source_url": "https://www.avmatrix.com/products/vc41-4ch-3g-sdi-pcie-capture-card/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "YUY2 uncompressed stated; H.264/H.265 not documented"
+  "encoded_host_output": "YUY2; H.264/H.265 not documented"
+  "os_support": "Windows 7 and above, Linux 18.04 and above"
+  "uvc_uac": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/vc41-4ch-3g-sdi-pcie-capture-card/"
+    "title": "VC41 4-CH 3G-SDI PCIe capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Bit rate up to 200 Mbps and portrait/landscape orientation support are stated without per-mode mapping."
+  - "Parameter tab is a spec-table image and was not transcribed; vendor download page lists a driver for VC41 and VC42."
+"research_status": "partial"
+"research_group": "professional_capture"

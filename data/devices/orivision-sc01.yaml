@@ -1,0 +1,31 @@
+"id": "orivision-sc01"
+"brand": "Orivision"
+"model": "SC01"
+"category": "converter"
+"manufacturer_url": "https://www.orivisiontech.com/products/sc01-sdi-to-hdmi-video-converter"
+"origin": "China, Nantong"
+"summary": "3G/HD/SD-SDI to HDMI converter supporting to 1080p60 with embedded audio; SDI cable runs to 100/160/260 m."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; no host connection; DC 5 V at 2.5 W"
+  "sdi_input": "1x SDI input; conversions from 1080p60, 1080i, 720p, 576i and 480i"
+  "conversion": "Real-time 3G/HD/SD-SDI to 1x HDMI output with SDI audio embedded; 3G to 100 m, HD to 160 m, SD to 260 m"
+  "audio": "SDI audio embedded into HDMI; input audio 32 to 192 kHz"
+  "os_support": "Standalone plug-and-play device; no software"
+  "dimensions": "80 x 70 x 25 mm; 0.3 kg"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/sc01-sdi-to-hdmi-video-converter"
+    "title": "SDI to HDMI Video Converter (SC01)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states 1x SDI to 1x HDMI conversion to 1080p60 with audio embedding and cable distances."
+"notes":
+  - "Converters have no capture modes; conversion capability is described in specs."
+  - "No HDCP or HDR statement was found in the opened vendor page; both behaviors are unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

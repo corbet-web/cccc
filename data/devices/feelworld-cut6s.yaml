@@ -1,0 +1,49 @@
+"id": "feelworld-cut6s"
+"brand": "FEELWORLD"
+"model": "CUT6S"
+"category": "standalone_recorder"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-cut6s-6-inch-touch-screen-monitor-recorder-fhd-ips-4k-hdmi-3g-sdi-808"
+"summary": "6-inch touch-screen SDI/HDMI monitor recorder with USB 2.0 MP4 recording to 1080p30 and SDI-to-HDMI conversion."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB 2.0 port recording to USB flash disk (FAT32); stereo earphone output"
+  "hdmi_input": "1 x HDMI 2.0 input supporting 4K60 signals; SMPTE 720p50/60, 1080i50/60, 1080p24/30/50/60 plus VESA to 4096x2160 at 60"
+  "sdi_input": "1 x 3G-SDI input; SDI rows 480i, 576i, 720p50/59.94/60, 1080i59.94/60, 1080p to 60, 1080psf"
+  "passthrough": "HDMI 1.4 output to 1080p60 with LUT loop-out; 3G-SDI output; SDI to HDMI output at the same time for multi-person monitoring"
+  "conversion": "SDI to HDMI conversion stated"
+  "capture_summary": "USB 2.0 real-time recording in MP4 at 1080p30 over HDMI, optionally with LUT effect"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MP4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB recording records video up to 1080p30 in MP4 format over HDMI to a USB flash disk."
+      "source_url": "https://www.feelworld.cn/feelworld-cut6s-6-inch-touch-screen-monitor-recorder-fhd-ips-4k-hdmi-3g-sdi-808"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 recording to USB flash disk"
+  "standalone_recording": "Real-time USB 2.0 recording in MP4 at 1080p30 with optional LUT burn-in; supports USB 3.0 flash drives at USB 2.0 speed"
+  "audio": "Records HDMI follow audio; 3.5 mm headphone jack for monitoring"
+  "preview_display": "6-inch 1920x1080 touch screen, 8-bit; HDMI/SDI switching latency about 3 frames"
+  "dimensions": "About 2.3 cm thin; 230 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-cut6s-6-inch-touch-screen-monitor-recorder-fhd-ips-4k-hdmi-3g-sdi-808"
+    "title": "FEELWORLD CUT6S official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SDI sibling of the CUT6 with the same 1080p30 USB recording feature plus SDI input, output and SDI-to-HDMI conversion."
+  - "The vendor states recording in MP4 over HDMI only, so no SDI-input recording mode is recorded."
+  - "Recording codec inside the MP4 container is unstated, so the modes carry null codec."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

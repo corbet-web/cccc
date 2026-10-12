@@ -1,0 +1,33 @@
+"id": "ezcap-180"
+"brand": "ezcap"
+"model": "180 VHS Digitizer"
+"category": "standalone_recorder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap180"
+"summary": "Battery-powered analog digitizer with 4.3-inch display for one-button VHS to MP4."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB drive and microSD storage; no PC host"
+  "analog_input": "Composite plus stereo audio via 3.5 mm jack"
+  "passthrough": "HDMI output for TV monitoring stated"
+  "capture_summary": "MP4 video plus MP3 audio-only mode; exact frame rate uncertain"
+  "capture_modes": []
+  "onboard_encoding": "MP4 video and MP3 audio modes stated; codec and bitrate unstated"
+  "encoded_host_output": "No PC host output"
+  "standalone_recording": "To USB drive or microSD up to 32 GB; FAT32 and exFAT; NTFS unsupported"
+  "audio": "Stereo analog input plus MP3 audio-only recording mode"
+  "dimensions": "116 x 78 x 18 mm; 132 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap180"
+    "title": "ezcap180 VHS Digitizer official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Quality is stated verbatim as Max 480 13fps NTSC, 720x480, PAL 720x576, which reads like a typo, so no capture mode is recorded."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

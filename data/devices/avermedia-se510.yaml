@@ -1,0 +1,45 @@
+"id": "avermedia-se510"
+"brand": "AVerMedia"
+"model": "AVerCaster SE510"
+"category": "ip_encoder"
+"origin": "Taiwan"
+"summary": "Portable standalone streaming encoder with HDMI and composite inputs; H.264 encode up to 1920x1080 over RTMP/HLS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone (wired Ethernet and Wi-Fi; web UI and mobile app control)"
+  "hdmi_input": "HDMI plus composite (CVBS) with RCA L/R audio; HDMI/CVBS pass-through for preview"
+  "passthrough": "HDMI/CVBS pass-through for real-time previewing; pass-through rate not stated"
+  "capture_summary": "Encode up to 1920x1080 H.264 at 0.5 to 8 Mbps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Encoder output; input formats top out at 1080p30 and per-input encode rates are not broken out"
+      "source_url": "https://www.bhphotovideo.com/c/product/1351405-REG/avermedia_avercaster_lite_se510_portable.html"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264 High/Main/Baseline encoder at 0.5 to 8 Mbps; AAC-LC audio at 64 to 512 kbps"
+  "encoded_host_output": "H.264 over RTMP publish and HLS pull-mode preview"
+  "os_support": "Standalone device; web UI and finder app for tablet, notebook and desktop control"
+  "audio": "Composite RCA L/R input; encoded AAC-LC mono/stereo"
+  "dimensions": "218 x 132 x 43 mm; 380 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bhphotovideo.com/c/product/1351405-REG/avermedia_avercaster_lite_se510_portable.html"
+    "title": "AVerCaster SE510 retailer listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Input format list tops out at 1080p24/25/30 with 1080i50/60 and SD modes; encode fps is unstated, so mode fps stays unknown."
+  - "Vendor product pages render as script shells with no retrievable specs; specs rest on the retailer listing."
+  - "Purported SE511/SE512 siblings could not be confirmed in the vendor sitemap or retailer listings, so no records were created."
+"research_status": "partial"
+"research_group": "professional_capture"

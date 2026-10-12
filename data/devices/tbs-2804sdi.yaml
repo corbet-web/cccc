@@ -1,0 +1,42 @@
+"id": "tbs-2804sdi"
+"brand": "TBS"
+"model": "2804SDI"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2804sdi-1080p-60fps-4-channels-sdi-video-encoder.html"
+"summary": "Four-input SDI streaming encoder; per-input H.265/H.264 encode to 1080p60 over a single LAN port."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; single Gigabit Ethernet with web Kylone GUI"
+  "sdi_input": "4x SDI BNC inputs, SD/HD/3G-SDI; 3G-SDI timings to 1920x1080p60 Level A and B"
+  "capture_summary": "Four-channel 1080p60 H.265/H.264 IP encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per SDI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs2804sdi-1080p-60fps-4-channels-sdi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 and MP2 over HTTP, HLS, UDP multicast, SRT and RTMP/RTMPS"
+  "os_support": "Standalone operation with web GUI"
+  "audio": "SDI embedded audio, up to 4 stereo tracks; MP2 encoding"
+  "dimensions": "230 x 180 x 34 mm; 1.31 kg; under 17 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2804sdi-1080p-60fps-4-channels-sdi-video-encoder.html"
+    "title": "TBS2804SDI 4-channel 1080p60 SDI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement found on the page."
+  - "Interlaced inputs are force de-interlaced and are not recorded as progressive modes."
+"research_status": "documented"
+"research_group": "encoded_oem"

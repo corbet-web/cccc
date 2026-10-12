@@ -1,0 +1,60 @@
+"id": "roland-vr-50hd"
+"brand": "Roland"
+"model": "VR-50HD"
+"category": "usb_capture"
+"manufacturer_url": "https://proav.roland.com/global/products/vr-50hd/"
+"origin": "Japan"
+"summary": "Discontinued multi-format AV mixer with uncompressed UVC USB output up to 1080p60 over USB 3.0."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "vga"
+    - "analog"
+  "host_interface": "USB Type-B device port for USB video/audio streaming; certified USB 3.0 cable needed at 720p and above"
+  "hdmi_input": "4 x HDMI type A, inputs 1-4 shared with SDI; HDCP supported with an HDCP switching mode"
+  "sdi_input": "4 x 3G/HD/SD-SDI BNC, inputs 1-4 shared with HDMI"
+  "capture_summary": "1080p60 uncompressed UVC program output over USB 3.0; 720p30 ceiling over USB 2.0"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB video lists 1080/59.94p and 1080/50p over USB 3.0; vendor describes uncompressed UVC output without naming a pixel format."
+      "source_url": "https://proav.roland.com/global/products/vr-50hd/specifications/"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "USB 3.0 path lists 720/59.94p and 720/50p; USB 2.0 path is limited to 720/29.97p; uncompressed UVC without a named pixel format."
+      "source_url": "https://proav.roland.com/global/products/vr-50hd/specifications/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed UVC USB output; recording happens on the connected computer with VR Capture software"
+  "os_support": "VR Capture recording software for Windows and Mac; USB output works with webcam-compatible streaming software"
+  "audio": "Embedded SDI/HDMI audio plus analog inputs; USB stereo audio with dedicated volume and delay"
+"notes":
+  - "Discontinued; the vendor spec page remains live under discontinued products."
+  - "Inputs 1-2 also take analog RGB on mini D-sub and composite; inputs 3-4 select SDI or HDMI; described here as hdmi, sdi, vga and analog interfaces."
+  - "In HDCP mode only HDMI output can be used, per the vendor page; commercial use of protected content needs the rights holder permission."
+"sources":
+  - "url": "https://proav.roland.com/global/products/vr-50hd/specifications/"
+    "title": "Roland VR-50HD specifications (inputs, USB video formats, HDCP mode)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "HDMI inputs and outputs list HDCP support with a dedicated HDCP switching mode; capture of protected content over USB is not stated."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://proav.roland.com/global/products/vr-50hd/specifications/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "professional_capture"

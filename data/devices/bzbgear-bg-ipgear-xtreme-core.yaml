@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-ipgear-xtreme-core"
+"brand": "BZBGEAR"
+"model": "BG-IPGEAR-XTREME-CORE"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-ipgear-xtreme-core-4k120-uhd-hdmi-2-1-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-kvm-balanced-audio-up-to-560ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K120 HDMI point-to-point extender over Cat5e/6/7 to 170 m with USB KVM, Ethernet and balanced audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX set; single Cat5e/6/7 to 170 m; USB-C peripheral and PC ports; power over cable"
+  "hdmi_input": "HDMI input to 4K120"
+  "passthrough": "Receiver HDMI output to 4K120; point-to-point set that also lists point-to-many and multicast distribution via a managed 1GbE switch with IGMP snooping"
+  "capture_summary": "No capture; 4K120 HDMI extension appliance"
+  "capture_modes": []
+  "audio": "Balanced audio input and output; Ethernet, RS-232 and IR extension"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.3 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-ipgear-xtreme-core-4k120-uhd-hdmi-2-1-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-kvm-balanced-audio-up-to-560ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-ipgear-xtreme-core-4k120-uhd-hdmi-2-1-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-kvm-balanced-audio-up-to-560ft/"
+    "title": "BZBGEAR BG-IPGEAR-XTREME-CORE"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

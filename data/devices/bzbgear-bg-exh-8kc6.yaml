@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-exh-8kc6"
+"brand": "BZBGEAR"
+"model": "BG-EXH-8KC6"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exh-8kc6-8k-60fps-4k120-hdmi-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-and-audio-embedding-de-embedding-up-to-330ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "8K30/4K120 HDMI and USB HDBaseT extender over Cat6A/7 to 90 m with eARC, Ethernet and PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single Cat6A/7 to 90 m; USB 2.0 host/device with power over cable"
+  "hdmi_input": "HDMI 2.1 input to 8K30 4:4:4 10-bit, 4K120 4:4:4 10-bit and 4K60 4:4:4; HDR, HDR10, HDR10+, Dolby Vision and HLG pass-through listed"
+  "passthrough": "HDBaseT HDMI receiver output to 8K30/4K120; uncompressed transmission stated"
+  "capture_summary": "No capture; 8K HDBaseT extension appliance"
+  "capture_modes": []
+  "audio": "eARC/ARC with pass-through and de-embedding to the transmitter output port"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.1 and HDCP 2.3 compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exh-8kc6-8k-60fps-4k120-hdmi-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-and-audio-embedding-de-embedding-up-to-330ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exh-8kc6-8k-60fps-4k120-hdmi-extender-with-ir-earc-arc-poc-rs-232-ethernet-usb-and-audio-embedding-de-embedding-up-to-330ft/"
+    "title": "BZBGEAR BG-EXH-8KC6"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

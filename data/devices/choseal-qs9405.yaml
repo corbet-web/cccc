@@ -1,0 +1,29 @@
+"id": "choseal-qs9405"
+"brand": "CHOSEAL"
+"model": "QS9405 / QY4004SR"
+"category": "distribution"
+"origin": "China, Guangdong"
+"manufacturer_url": "https://chosealshop.com/"
+"summary": "Four-in one-out HDMI switch listed in the vendor shop without stated rates."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Four HDMI inputs to one HDMI output"
+  "passthrough": "Switching throughput not stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://chosealshop.com/pr.jsp?_reqArgs=%7B%22args%22%3A%7B%22_jcp%22%3A%223_9%22%7D%2C%22type%22%3A14%7D"
+    "title": "CHOSEAL shop 3C accessories category listing QS9405 switch"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Chinese brand name is 秋叶原, made by广东秋叶原智能科技有限公司."
+  - "QS9405 and QY4004SR share one shop listing and are kept in one record; per-model differences are not stated."
+  - "Only the switch topology and model numbers are established; no resolution is stated, so none is recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

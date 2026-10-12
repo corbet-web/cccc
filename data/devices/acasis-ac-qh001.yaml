@@ -1,0 +1,34 @@
+"id": "acasis-ac-qh001"
+"brand": "ACASIS"
+"model": "AC-QH001"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.acasis.com/products/acasis-kvm-switch-hdmi-2-0-screen-cutter-two-computers-share-monitor-keyboard-and-mouse-qh001"
+"summary": "Two-computer HDMI KVM switch sharing one monitor and four USB 3.0 devices at 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "hdmi_input": "Two HDMI inputs sharing one monitor; 4K60 and stereoscopic 3D stated"
+  "passthrough": "4K60 monitor output stated"
+  "capture_summary": "No capture function"
+  "capture_modes": []
+  "onboard_encoding": "None"
+  "os_support": "Mac, Windows and Linux stated"
+  "power": "DC 5 V external power; micro USB power port stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.acasis.com/products/acasis-kvm-switch-hdmi-2-0-screen-cutter-two-computers-share-monitor-keyboard-and-mouse-qh001"
+    "title": "Acasis 2-in-1 4K 60Hz HDMI USB 3.0 KVM Switch 2 PC Share 1 Monitor"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://cdn.shopify.com/s/files/1/0587/8621/8157/files/QH001_Manual.pdf?v=1714976566"
+    "title": "ACASIS AC-QH001 HDMI KVM Switch user manual"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "KVM switching covers HDMI video plus four USB 3.0 ports; USB is outside the input_interfaces vocabulary."
+  - "One-click switching with LED indicators stated."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

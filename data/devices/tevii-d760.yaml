@@ -1,0 +1,64 @@
+"id": "tevii-d760"
+"brand": "Tevii"
+"model": "D760"
+"category": "standalone_recorder"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/d760.html"
+"summary": "HDMI standalone recorder with 4K30 H.265 recording and 4K60 pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Type-C to PC for OBS live streaming; Mac supports playback only, not OBS"
+  "hdmi_input": "HDMI 2.0 input up to 4K60"
+  "passthrough": "HDMI 2.0 4K60 pass-through and playback"
+  "capture_summary": "Standalone recording at 1280x720p60, 1920x1080p60 and 3840x2160p30 with H.265 hardware encoder"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware encoding; recording container not stated"
+      "source_url": "https://www.tevii.com/d760.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware encoding; recording container not stated"
+      "source_url": "https://www.tevii.com/d760.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Standalone hardware encoding; recording container not stated"
+      "source_url": "https://www.tevii.com/d760.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.265 encoding at 4K30"
+  "standalone_recording": "Micro SD card up to 512 GB, USB flash drive up to 512 GB and USB HDD up to 2 TB"
+  "os_support": "Linux-based standalone operation; Windows PC live streaming through OBS"
+  "audio": "3.5 mm CTIA microphone and headset input for audio overlay"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/d760.html"
+    "title": "Tevii D760 4K Video Recorder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The device has a 5 in preview panel, a built-in speaker, an 1800 mAh battery and a 5 V power adapter."
+"research_status": "documented"
+"research_group": "encoded_oem"

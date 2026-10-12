@@ -1,0 +1,58 @@
+"id": "tbs-2624"
+"brand": "TBS"
+"model": "2624"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2624-4k-60fps-hdmi-video-encoder.html"
+"summary": "Discontinued single-input HDMI 2.0 streaming encoder with HDMI loop out; 4K60 main plus 1080p60 sub stream H.264/H.265."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; dual Ethernet with web UI"
+  "hdmi_input": "1x HDMI 2.0 input; input resolutions to 4096x2160"
+  "passthrough": "HDMI loop out; loop rate not stated"
+  "capture_summary": "4K60 main stream plus 1080p60 sub stream H.264/H.265 IP encode"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20240420130937/https://www.tbsdtv.com/products/tbs2624-4k-60fps-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Sub stream alongside the 4K60 main stream"
+      "source_url": "https://web.archive.org/web/20240420130937/https://www.tbsdtv.com/products/tbs2624-4k-60fps-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/MPEG4-AVC Level 5.1 and H.265/HEVC Level 5.0 encoding; 16 Kbps to 50 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTSP, RTMP/RTMPS, RTP/UDP unicast and multicast and SRT, ONVIF"
+  "os_support": "Standalone operation with web UI"
+  "audio": "HDMI embedded and 3.5 mm line in; AAC-HE, AAC-LC and G.711 encoding"
+  "dimensions": "178 x 102 x 28 mm; 0.35 kg; 5 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states HDCP 2.2 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20240420130937/https://www.tbsdtv.com/products/tbs2624-4k-60fps-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20240420130937/https://www.tbsdtv.com/products/tbs2624-4k-60fps-hdmi-video-encoder.html"
+    "title": "Archived TBS2624 4K 60fps HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2024 archived vendor page."
+  - "Mainstream 4K60 plus 1080p60 sub stream output simultaneously is stated explicitly."
+  - "Bit depth is not stated, so it stays null."
+"research_status": "documented"
+"research_group": "encoded_oem"

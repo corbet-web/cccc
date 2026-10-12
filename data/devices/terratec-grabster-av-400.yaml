@@ -1,0 +1,31 @@
+"id": "terratec-grabster-av-400"
+"brand": "TerraTec"
+"model": "Grabster AV 400"
+"category": "usb_capture"
+"origin": "Germany brand"
+"summary": "USB-powered analog capture box with hardware DVD/MPEG processing and direct on-disc editing."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 1.1/2.0, bus-powered"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "Hardware-processed DVD, MPEG-1/2 and SVCD output; PAL/NTSC selectable; numeric resolution not stated"
+  "capture_modes": []
+  "onboard_encoding": "Hardware-powered DVD/MPEG processing for direct on-disc editing without staging to PC disk"
+  "os_support": "Windows XP/2000 per review; bundled Ulead DVD MovieFactory 3"
+  "audio": "Stereo audio RCA input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.pocket-lint.com/cameras/reviews/68701-terratec-grabster-av400-video-editing/"
+    "title": "Terratec Grabster AV400 review"
+    "kind": "forum"
+    "checked_at": "2026-10-11"
+    "notes": "Professional review publication, not a user forum. States composite, stereo RCA and S-Video inputs, USB power, hardware DVD/MPEG processing and DVD/MPEG-1/2/SVCD output formats."
+"notes":
+  - "No numeric capture resolution or frame rate is stated, so no structured mode is recorded."
+  - "Later AV 400 MX and AV 400 MKII refreshes are not covered here; no spec source for them was opened."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

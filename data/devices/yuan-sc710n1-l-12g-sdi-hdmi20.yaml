@@ -1,0 +1,75 @@
+"id": "yuan-sc710n1-l-12g-sdi-hdmi20"
+"brand": "YUAN"
+"model": "SC710N1-L 12G-SDI / HDMI2.0"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/12"
+"summary": "Single-channel low-profile PCIe combo raw capture card with one 12G-SDI and one HDMI 2.0 input; 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "PCIe x4 Gen2, low profile 126.96x68.9 mm"
+  "hdmi_input": "1x HDMI 2.0 single link"
+  "sdi_input": "1x single-link 12G-SDI"
+  "passthrough": "Video output N/A"
+  "capture_summary": "DCI 4K60 and UHD 4K60 raw capture on SDI or HDMI input; per-format limits not tabulated"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.yuan.com.tw/product/12"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.yuan.com.tw/product/12"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/12"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.yuan.com.tw/product/12"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 4.8+ and Linux ARM including Jetson listed"
+  "audio": "2x stereo embedded audio (SDI plus HDMI); 16-bit 32-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/12"
+    "title": "YUAN SC710N1-L 12G-SDI / HDMI2.0 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Page lists HDR10/HLG and HDR tone mapping as features, but no capture mode is explicitly stated as HDR capture, so hdr stays null."
+  - "Page gives separate SDI and HDMI timing tables (12G-SDI DCI/UHD 4K60, HDMI DCI/UHD 4K60, 6G-SDI 4K30, 3G-SDI 1080p60); only each input's DCI and UHD 4K60 maxima are recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

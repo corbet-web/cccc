@@ -1,0 +1,44 @@
+"id": "rgblink-msp325n"
+"brand": "RGBlink"
+"model": "MSP 325N 601-0325-04-0"
+"category": "ip_encoder"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/productsinfo.aspx?id=226"
+"summary": "Discontinued HDMI 2.0 to H.264/H.265 IP encoder with 4K60 input, multi-platform streaming and USB record port."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone; RJ45 IP output with 802.3af PoE; web management; DC 12 V/1 A; 10 W max"
+  "hdmi_input": "HDMI 2.0 input plus loop to 3840x2160p60 with embedded and 3.5 mm analog audio in"
+  "passthrough": "HDMI loop output of the input signal"
+  "capture_summary": "H.264/H.265 encode outputs to 3840x2160; encode fps not stated; SRT, RTMP, RTMPS, HLS, UDP, RTSP and ONVIF transport"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "input": "hdmi"
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Encode output list tops at 3840x2160 in H.264/H.265 with main and sub encoding; video encoding frames 24/30/40/50/60 are not paired per resolution."
+      "source_url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202111300952596628.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and H.265 main and sub encoding with image/text overlay, crop, rotate and record functions"
+  "encoded_host_output": "Video transport over SRT, RTMP, RTMPS, HLS, UDP, RTSP and ONVIF; live streaming to multiple platforms"
+  "standalone_recording": "USB-A record port with record functions stated; container, resolution and rate not stated"
+  "audio": "Embedded audio plus 3.5 mm analog in; AAC and G.711 audio encoding to 512 Kbps"
+  "dimensions": "140 x 100 x 28 mm; 0.3 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2024id_/https://www.rgblink.com/uppic/file/202111300952596628.pdf"
+    "title": "Archived RGBlink MSP 325N Specification V1.0 vendor PDF"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued; superseded by MSP 325H, which tops at 1080p encode outputs."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,53 @@
+"id": "yuan-sc330n8"
+"brand": "YUAN"
+"model": "SC330N8"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.yuan.com.tw/product/96"
+"summary": "Eight-channel PCIe SD composite capture card over 8x BNC; D1 NTSC/PAL capture."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "PCIe x1, 85x84.5 mm"
+  "passthrough": "Video output N/A"
+  "capture_summary": "D1 composite capture at up to 240/200fps aggregate; NTSC 720x480p30, PAL 720x576p25"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC composite input"
+      "source_url": "https://www.yuan.com.tw/product/96"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL composite input"
+      "source_url": "https://www.yuan.com.tw/product/96"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Built-in hardware encode N/A"
+  "encoded_host_output": "Raw pixel data"
+  "os_support": "Windows 7/8/8.1/10, Linux 2.6.14+ and Linux ARM including Jetson listed"
+  "audio": "8x RCA audio; mono 8-16-bit 8-48 kHz"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.yuan.com.tw/product/96"
+    "title": "YUAN SC330N8 specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": ""
+"notes":
+  - "Other SC3xx SD variants (SC350N16, SC350N8-L, SC330N4, SC350N4-L, SC350N1-L 3D, SC300N1-L) share the same SD architecture and are not separately recorded yet."
+"research_status": "partial"
+"research_group": "professional_capture"

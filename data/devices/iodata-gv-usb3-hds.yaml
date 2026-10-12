@@ -1,0 +1,136 @@
+"id": "iodata-gv-usb3-hds"
+"brand": "I-O DATA"
+"model": "GV-USB3/HDS"
+"category": "usb_capture"
+"manufacturer_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds"
+"origin": "Japan"
+"summary": "Software-encode USB 3.0 HDMI capture unit recording 4K30 or 1080p120 in H.265/H.264 while passing through 4K60 HDR or 1080p120."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 (USB 3.0); USB 2.0 connections not usable"
+  "hdmi_input": "HDMI x1; up to 4096x2160p60 input, 1080p120 input"
+  "passthrough": "HDMI x1; 4K60 HDR and 1080p120 play while recording; 4K60 input is output at half resolution over USB"
+  "capture_summary": "4K30 and 1080p120 / 1080p60 in H.265 or H.264 via bundled software"
+  "onboard_encoding": "Software encoding"
+  "os_support": "Windows 11/10 (64-bit); macOS 10.14 to 15 and 26 with bundled software unavailable on Mac"
+  "hdr_capture": "HDR recording supported up to 1080p60; 4K60 HDR is a play-while-recording input, not a recording mode"
+  "hdr_passthrough": "4K60 HDR play-while-recording stated"
+  "dimensions": "80 x 115 x 27 mm; 170 g"
+  "audio": "AAC 48 kHz stereo recording"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 24, 18 or 12 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 24, 18 or 12 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 24, 18 or 12 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 24, 16 or 12 Mbps; vendor states HDR support up to 1080p60"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 4096
+      "height": 2160
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 40, 32 or 24 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 40, 32 or 24 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 50, 40 or 30 Mbps"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "Recording via bundled HD Mix Capture software at 30, 24 or 18 Mbps; vendor states HDR support up to 1080p60"
+      "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+      "evidence_type": "manufacturer"
+"notes":
+  - "4K60 input is downscaled to half resolution on the USB output path, so no 4K60 recording mode is claimed."
+  - "HDR is marked true only on the 1080p60 modes covered by the vendor's up-to-1080p60 HDR statement; 4K HDR is a play-while-recording input, not capture."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP-protected video such as DVDs and digital broadcasts cannot be recorded or displayed."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+  - "statement": "Protected-content passthrough is unavailable while the capture software runs."
+    "scope": "passthrough"
+    "status": "mixed"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+"sources":
+  - "url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/spec.htm"
+    "title": "GV-USB3/HDS specifications (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.iodata.jp/product/av/capture/gv-usb3hds/index.htm"
+    "title": "GV-USB3/HDS product overview (I-O DATA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

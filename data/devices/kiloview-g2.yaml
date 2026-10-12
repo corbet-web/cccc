@@ -1,0 +1,47 @@
+"id": "kiloview-g2"
+"brand": "Kiloview"
+"model": "G2"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/encoder/h264-wifi/"
+"summary": "Legacy wireless H.264 encoder: HDMI input with loop out, up to 1080p60, Wi-Fi/Ethernet, SD/TF/USB/NAS recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Dual-band Wi-Fi plus Ethernet with USB-extended 4G; standalone appliance with web UI"
+  "hdmi_input": "HDMI input with loop out; input up to 1920x1080p60"
+  "passthrough": "HDMI loop out"
+  "capture_summary": "1080p60 H.264 over IP from HDMI"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; page states input up to 1080p60, H.264 encode, main stream up to 1080p60"
+      "source_url": "https://www.kiloview.com/en/encoder/h264-wifi/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264; main stream up to 1080p60, sub stream up to 720p60; bitrate 64 kbps to 40 Mbps"
+  "encoded_host_output": "H.264 IP streams; up to 16 platforms via main plus sub streams"
+  "streaming_protocols": "RTSP, RTMP/RTMPS, SRT, HLS, TS-UDP, Onvif"
+  "standalone_recording": "Micro SD/TF, USB or NAS; TS, MP4, MOV, MKV, AVI; simultaneous with streaming"
+  "audio": "Embedded and 3.5 mm analog audio encoding; voice intercom support"
+  "os_support": "Standalone operation with web UI"
+  "latency": "Encoding under 67 ms claimed; 1.5 Mbps at 1080p typical"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/encoder/h264-wifi/"
+    "title": "Kiloview G Series H.264 Wireless Video Encoder"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "G1 SDI in/loop, G2 HDMI in/loop; up to 1080p60, H.264, main 1080p60/sub 720p60, SD/TF/USB/NAS recording."
+"notes":
+  - "Legacy product kept on a Kiloview hub page but absent from the current product center; treat as legacy. HDMI sibling of the G1."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

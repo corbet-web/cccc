@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv455typec-v2-0"
+"brand": "Lenkeng"
+"model": "LKV455TypeC-V2.0"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/296/type/types"
+"summary": "1080p wireless HDMI extender kit with up to 16 transmitters to one receiver over 5 GHz to 20 m."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX kit on micro USB 5 V / 1 A"
+  "hdmi_input": "HDMI 1.3 input; ceilings 1080p60 and 1920x1200 at 60 Hz"
+  "conversion": "ipcolor STREAM wireless extension to 20 m line of sight with 80 to 170 ms latency; up to 16 transmitters to one receiver; SSID pairing and channel switching on 5.18 to 5.24 GHz"
+  "power": "Micro USB 5 V / 1 A; TX under 5 W, RX under 3.5 W"
+  "dimensions": "TX/RX 40.2 (W) x 230 (L) x 15.0 (H) mm; TX 47 g, RX 54 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/296/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/296/type/types"
+    "title": "LKV455TypeC-V2.0 wireless extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The TypeC suffix marks a transmitter variant while the page text describes HDMI input and resolutions, so the exact Type-C connector role is not established here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

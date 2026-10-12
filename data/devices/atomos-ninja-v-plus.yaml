@@ -1,0 +1,53 @@
+"id": "atomos-ninja-v-plus"
+"brand": "Atomos"
+"model": "Ninja V+"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "5-inch monitor-recorder recording 8Kp30 and 4Kp120 ProRes RAW over HDMI plus 4Kp60 10-bit ProRes/DNx."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone recorder; SSDmini/SSD media; optional Atomos Connect expansion for streaming and proxy record"
+  "hdmi_input": "HDMI 2.0 input; vendor specifies HDMI RAW capture at up to 8Kp30 and 4Kp120"
+  "capture_summary": "8Kp30 and 4Kp120 ProRes RAW via HDMI; 4Kp60 10-bit 4:2:2 ProRes/DNx"
+  "capture_modes":
+    - "width": null
+      "height": null
+      "fps": 30
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "conditions": "8K RAW via HDMI from compatible cameras; exact 8K raster not stated."
+      "source_url": "https://web.archive.org/web/20231122171546/https://www.atomos.com/_next/data/2aecdff2814afa04f35dd0ad83749eb3b53b62f7/products/ninja-v-plus.json"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 120
+      "format": "ProRes RAW"
+      "codec": "ProRes RAW"
+      "conditions": "4K RAW via HDMI from compatible cameras."
+      "source_url": "https://web.archive.org/web/20231122171546/https://www.atomos.com/_next/data/2aecdff2814afa04f35dd0ad83749eb3b53b62f7/products/ninja-v-plus.json"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "bit_depth": 10
+      "conditions": "Vendor states 4Kp60 in 10-bit 4:2:2 from supported cameras."
+      "source_url": "https://web.archive.org/web/20231122171546/https://www.atomos.com/_next/data/2aecdff2814afa04f35dd0ad83749eb3b53b62f7/products/ninja-v-plus.json"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes RAW, ProRes or Avid DNx; H.265 proxy optional via paid activation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20231122171546/https://www.atomos.com/_next/data/2aecdff2814afa04f35dd0ad83749eb3b53b62f7/products/ninja-v-plus.json"
+    "title": "Atomos Ninja V+ product data (archived vendor site content, 2023)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor also lists 6Kp60 and 4Kp120 RAW over SDI; those need the expansion path, so only the HDMI-stated RAW modes are recorded here."
+  - "The Pro Kit bundle adds continuous SDI RAW recording; the bundle itself is not a separate record."
+"research_status": "documented"
+"research_group": "professional_capture"

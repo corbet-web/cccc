@@ -1,0 +1,29 @@
+"id": "gomax-ex-36o1"
+"brand": "GoMax"
+"model": "EX-36O1"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1088"
+"origin": "Taiwan"
+"summary": "12G-SDI extender over single-mode fiber to 2-10 km at 4K60 with KVM side channels."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone extender pair over single-mode fiber with USB and Ethernet side channels"
+  "sdi_input": "12G/6G/3G/HD-SDI input; 3840x2160 and 4096x2160 timings to 60 Hz stated"
+  "extension": "Single-mode fiber from 2 km to more than 10 km"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; fiber baseband transport"
+  "control": "RS-232, 1G Ethernet, USB 3.1 and KVM support"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1088"
+    "title": "GoMax EX-36O1 SDI over fiber extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Latency wording is vendor marketing, not measurement."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

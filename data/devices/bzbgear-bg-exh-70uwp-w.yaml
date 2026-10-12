@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exh-70uwp-w"
+"brand": "BZBGEAR"
+"model": "BG-EXH-70UWP-W"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-usb-c-kvm-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDMI/USB-C wall-plate switcher and HDBaseT extender kit with USB KVM."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wall-plate TX plus HDBaseT RX; single CAT6/6a/7 to 230ft/70M at 1080p and 131ft/40M at 4K; USB KVM; PoE from receiver to transmitter"
+  "hdmi_input": "Switched HDMI and USB-C inputs to 4K60 4:4:4 with HDR10 and HDR10+"
+  "passthrough": "HDBaseT receiver HDMI output to 4K60; 1080p to 230ft/70M and 4K to 131ft/40M"
+  "capture_summary": "No capture; 4K60 wall-plate extension appliance"
+  "capture_modes": []
+  "audio": "Dolby Atmos, Dolby TrueHD, Dolby Digital Plus, Dolby Digital, DTS-X, DTS-HD Master Audio, DTS-HD High Resolution Audio, DTS 5.1 and PCM 2-8Ch listed"
+"notes":
+  - "The USB-C input carries alt-mode video; USB has no cccc input-interface value so only HDMI is listed."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 and DisplayPort 1.2a compliance listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-usb-c-kvm-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/4k-uhd-18gbps-hdbaset-hdmi-usb-c-kvm-wall-plate-transmitter-receiver-kit-up-to-230ft/"
+    "title": "BZBGEAR BG-EXH-70UWP-W"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

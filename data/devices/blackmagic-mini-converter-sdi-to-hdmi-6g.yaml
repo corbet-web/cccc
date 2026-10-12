@@ -1,0 +1,32 @@
+"id": "blackmagic-mini-converter-sdi-to-hdmi-6g"
+"brand": "Blackmagic Design"
+"model": "Mini Converter SDI to HDMI 6G"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/miniconverters"
+"summary": "SDI to HDMI converter for SD, HD and Ultra HD to 2160p30 with SDI loop out, down conversion, 33 point 3D LUT and HDMI instant lock."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "conversion": "SDI input to HDMI output up to 2160p30 with re-clocked SDI loop output and down conversion for monitoring Ultra HD on HD displays"
+  "max_format": "2160p30"
+  "lut": "Built-in 3D LUTs with HDMI instant lock"
+  "audio": "Audio de-embedded to HDMI plus 2 channels balanced analog and 2 channels AES/EBU"
+  "host_interface": "Standalone converter; USB for configuration and updates; mini switches"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters/techspecs"
+    "title": "Mini Converter technical specifications (SDI to HDMI 6G section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/miniconverters"
+    "title": "Mini Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor lists redundant SDI input with automatic switch over on loss of the main input."
+"research_status": "documented"
+"research_group": "professional_capture"

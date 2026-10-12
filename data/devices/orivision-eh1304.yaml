@@ -1,0 +1,61 @@
+"id": "orivision-eh1304"
+"brand": "Orivision"
+"model": "ZY-EH1304"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/eh1304-h-265-h-264-4ch-hdmi-video-encoder"
+"origin": "China, Nantong"
+"summary": "4-channel H.265/H.264 HDMI encoder with hybrid 2x 4K30 plus 2x 1080p60 encoding and 16 simultaneous streams."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 1000M Ethernet with web UI; PoE optional"
+  "hdmi_input": "4x HDMI 1.4 inputs; channels 1-2 take 4K30, channels 3-4 take 1080p60"
+  "passthrough": "No loop-out documented"
+  "capture_summary": "H.265/H.264/MJPEG to 4K30 on two channels and 1080p60 on two channels; 4 streams per channel"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Channels 1 and 2 only; up to 12 Mbps per channel"
+      "source_url": "https://www.orivisiontech.com/products/eh1304-h-265-h-264-4ch-hdmi-video-encoder"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Channels 3 and 4 only; up to 12 Mbps per channel"
+      "source_url": "https://www.orivisiontech.com/products/eh1304-h-265-h-264-4ch-hdmi-video-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/MJPEG; 16 kbps to 12 Mbps; CBR/VBR"
+  "encoded_host_output": "Up to 16 simultaneous streams (4 per channel) to multiple platforms"
+  "streaming_protocols": "SRT, HTTP, RTSP, RTMP/RTMPS, HLS, FLV; multicast UDP/RTP"
+  "audio": "HDMI embedded plus 4x external audio inputs; MP3/MP2/AAC/G711/AC3/EAAC variants"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "238 x 122 x 28 mm; 0.4 kg; DC 12 V / 1 A"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 support on this HDMI encoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/eh1304-h-265-h-264-4ch-hdmi-video-encoder"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/eh1304-h-265-h-264-4ch-hdmi-video-encoder"
+    "title": "H.265&H.264 4Channels HDMI Video Encoder (ZY-EH1304)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states hybrid 2x 4K30 plus 2x 1080p60 encoding, 16 streams, SRT/RTMP, HDCP 1.4."
+"notes":
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

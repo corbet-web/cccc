@@ -1,0 +1,61 @@
+"id": "blackmagic-ultrastudio-hd-mini"
+"brand": "Blackmagic Design"
+"model": "UltraStudio HD Mini"
+"category": "thunderbolt_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/ultrastudio"
+"summary": "Compact Thunderbolt 3 capture and playback box with 3G-SDI and analog video inputs for SD, HD and 2K DCI up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "analog"
+  "host_interface": "Thunderbolt 3; powered from the Thunderbolt host computer; Mac and Windows, plus Linux per Desktop Video driver"
+  "hdmi_input": "No HDMI video input; 1 x HDMI 1.4b output for monitoring only"
+  "capture_summary": "1080p60 and 720p60 via Desktop Video codecs; 2K DCI up to 25p"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "Uncompressed"
+      "codec": null
+      "input": "sdi"
+      "source_url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard encoder; host capture in uncompressed, ProRes, DNxHD, DNxHR and other Desktop Video codecs"
+  "os_support": "Mac and Windows; Linux per Desktop Video driver"
+  "audio": "16 channels embedded SDI audio in SD and HD; 2 x 1/4 inch analog audio inputs; 2 channels embedded HDMI audio on the monitoring output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudio/techspecs"
+    "title": "UltraStudio technical specifications (HD Mini section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/ultrastudio"
+    "title": "UltraStudio model lineup"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Category is other because the host link is Thunderbolt 3, not USB video class or PCIe."
+  - "No HDMI input and no copy-protection statement appear in the HD Mini section, so no HDCP claim is recorded."
+  - "2K DCI standards top out at 25p on this model; no UHD or 4K standard is listed."
+"research_status": "documented"
+"research_group": "professional_capture"

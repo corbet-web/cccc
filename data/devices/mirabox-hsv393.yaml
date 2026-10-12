@@ -1,0 +1,28 @@
+"id": "mirabox-hsv393"
+"brand": "Mirabox"
+"model": "HSV393 PoC"
+"category": "extender"
+"origin": "China"
+"manufacturer_url": ""
+"summary": "4K60 4:4:4 HDMI extender pair reaching 100 m over UTP with single-sided PoC power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX pair; single 12V1A adapter powers both sides over the cable"
+  "hdmi_input": "HDMI 2.0 input; resolutions up to 4096x2160@60 RGB and YCbCr 4:4:4/4:2:2/4:2:0 with EDID pass-through"
+  "conversion": "Point-to-point 4K@60Hz 4:4:4 HDMI extension up to 100 m over CAT6 or CAT5e UTP; claimed visually lossless with zero latency; bidirectional IR, RS232 and EDID pass-through"
+  "power": "12V1A DC on either side (PoC); pair totals at most 12 W"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.manualslib.com/manual/3186062/Mirabox-Hsv393.html"
+    "title": "Mirabox HSV393 PoC 4K 60Hz HDMI extender user manual (9 pages)"
+    "kind": "manual"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for cable-length extension, not a capture device, so no capture modes are recorded."
+  - "A shorter 4-page HSV393 PoC manual is also listed on the manual hosting site but was not needed beyond this 9-page manual."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

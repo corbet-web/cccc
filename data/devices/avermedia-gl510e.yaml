@@ -1,0 +1,47 @@
+"id": "avermedia-gl510e"
+"brand": "AVerMedia"
+"model": "Live Gamer HD Lite GL510E"
+"category": "pcie_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/en/product-detail/GL510E"
+"summary": "Cut-down Live Gamer HD PCIe card: 1080p30 hardware-encoded capture with 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCI-Express x1"
+  "hdmi_input": "HDMI"
+  "passthrough": "1080p60"
+  "capture_summary": "1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "source_url": "https://www.avermedia.com/en/product-detail/GL510E"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware encoder; MPEG-4 (H.264+AAC) record format"
+  "audio": "HDMI plus 3-pole 3.5 mm jack input and output"
+  "os_support": "Windows 10 / 8.1 / 7"
+  "dimensions": "123 x 104 x 22 mm; 70 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page excludes viewing, recording and streaming of HDCP protected signals."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/en/product-detail/GL510E"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/en/product-detail/GL510E"
+    "title": "Live Gamer HD Lite GL510E specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.avermedia.co.jp/product-detail/GL510E"
+    "title": "Live Gamer HD Lite regional specifications (Japan, model C985L)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold in Japan under the model number C985L; same hardware, so no separate record was created."
+"research_status": "documented"
+"research_group": "professional_capture"

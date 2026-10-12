@@ -1,0 +1,81 @@
+"id": "bluefish444-epoch-neutron"
+"brand": "Bluefish444"
+"model": "Epoch | Neutron"
+"category": "pcie_capture"
+"manufacturer_url": "https://www.bluefish444.com/products/professional-cards/range/1-epoch-neutron-range/1-epoch-neutron.html"
+"origin": "Australia"
+"summary": "Low-profile half-height PCIe card with 3x HD-SDI for 2K/HD/SD capture and playback; no 3G and no 4K."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "4-lane PCI Express (8 and 16 lane compatible); full-height and low-profile shields"
+  "sdi_input": "3x HD/SD 1.5G SDI; dual-link 1.5G for high frame rates; up to 4 video channels; bi-level/tri-level reference input"
+  "passthrough": "Bypass relays stated; loopout timing not established as capture"
+  "capture_summary": "2K/HD 1080p to 60p via dual link (single link to 30p); no 3G-SDI and no 4K/UHD rows; SD PAL/NTSC also listed"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "2K 48/50/59.94/60 marked dual-link only; single-link 2K to 30p"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/1-epoch-neutron-range/1-epoch-neutron.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "HD 1080p/PsF 48/50/59.94/60 marked dual-link only; single-link HD to 30p"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/1-epoch-neutron-range/1-epoch-neutron.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Interlaced 1080i input"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/1-epoch-neutron-range/1-epoch-neutron.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "720p 23.98 to 60 per YUV SDI table"
+      "source_url": "https://www.bluefish444.com/products/professional-cards/specifications/1-epoch-neutron-range/1-epoch-neutron.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; uncompressed pixel formats listed"
+  "encoded_host_output": "Frames delivered to host application; pixel formats listed include 2VUY, V210, ARGB and RGB48"
+  "audio": "16 channels of embedded audio per SDI input and output; Dolby Digital pass-through; AES and analogue audio on full-height variant"
+"notes":
+  - "One record covers full-height and low-profile (LP) shields; the LP variant drops the auxiliary reference, AES, analogue audio and LTC connections."
+  - "HDMI connector is 2K/HD/SD output only; it is not a capture input."
+  - "Bundled IngeSTore software captures 4 channels of SDI to QuickTime, AVI and DVCPRO codecs."
+  - "No HDCP statement was found in the opened vendor specs; protected-input behavior is unknown."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.bluefish444.com/products/professional-cards/range/1-epoch-neutron-range/1-epoch-neutron.html"
+    "title": "Epoch Neutron intro page (form factor, IngeSTore)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.bluefish444.com/products/professional-cards/specifications/1-epoch-neutron-range/1-epoch-neutron.html"
+    "title": "Epoch Neutron specifications table (video I/O, HDMI output, formats)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

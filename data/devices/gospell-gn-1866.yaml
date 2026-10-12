@@ -1,0 +1,51 @@
+"id": "gospell-gn-1866"
+"brand": "Gospell"
+"model": "GN-1866"
+"category": "ip_encoder"
+"manufacturer_url": "https://web.archive.org/web/20191205173602/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=369&FId=t3:85:3"
+"origin": "China"
+"summary": "Discontinued 1RU multi-channel HEVC/H.264 HD headend encoder; 12 HDMI 1.3 inputs with IP streaming to 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1RU appliance; MPEG TS-over-IP streaming and web management over Ethernet"
+  "hdmi_input": "12 HDMI 1.3 inputs (Type A) with S/PDIF audio across six two-channel encoding modules"
+  "capture_summary": "H.264/H.265 encode to 1080p60/59.94/50 and 720p60/59.94/50; 1 to 10 Mbps per program"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "60 fps variant stated; 59.94 and 50 fps variants also listed"
+      "source_url": "https://web.archive.org/web/20191205173602/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=369&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC) and H.265 (HEVC); CBR/VBR; 1 to 10 Mbps per program"
+  "encoded_host_output": "MPEG TS-over-UDP/RTP (SPTS) over 100/1000Base-T; unicast and multicast"
+  "audio": "MPEG-1 Layer II encoding at 48 kHz"
+  "os_support": "Standalone operation; web browser management"
+  "dimensions": "483 x 44.5 x 450 mm; about 6 kg"
+"notes":
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued and succeeded by the 4K-capable GN-1866B."
+  - "The page lists 720x480 and 720x576 output sizes without frame rates, so no SD mode is recorded."
+  - "No HDCP statement was found in the archived vendor page, so none is recorded."
+"chipset_claims":
+  - "statement": "Vendor page names the HiSilicon Hi3519V101 HD encoding chip."
+    "source_url": "https://web.archive.org/web/20191205173602/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=369&FId=t3:85:3"
+    "evidence_type": "manufacturer"
+"sources":
+  - "url": "https://web.archive.org/web/20191205173602/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=369&FId=t3:85:3"
+    "title": "Archived Gospell GN-1866 Multi-Channel HEVC Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20191122101819/http://en.gospell.com/products.aspx?id=69&typeid=69&fid=t3:69:3"
+    "title": "2019-11-22 headend listing snapshot showing GN-1866 among Encoder and Transcoder products"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

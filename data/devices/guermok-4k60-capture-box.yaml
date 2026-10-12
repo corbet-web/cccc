@@ -1,0 +1,110 @@
+"id": "guermok-4k60-capture-box"
+"brand": "Guermok"
+"model": "HDMI Capture Card 4K@60FPS 1080P@240FPS USB 3.0"
+"category": "usb_capture"
+"manufacturer_url": "https://www.amazon.com/stores/GUERMOKForYourEletronics/page/F025D2FE-672A-40C0-9703-FAC2F1EFC07B"
+"origin": "Brand origin not verified"
+"summary": "4K60 MJPEG USB capture card with 1080p240 high-frame-rate modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-A/C; plug and play, no drivers"
+  "hdmi_input": "4K@60Hz input and output stated"
+  "passthrough": "No HDMI loopout described on the opened listing"
+  "capture_summary": "MJPEG up to 4K60, 1440p144, 1080p240; YUY2/NV12 up to 1440p50, 1080p120"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows 7/8/10/11, macOS, Linux, Android 5.0 and above, iPadOS 17 and above"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 144
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 240
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 50
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+    - "width": 2560
+      "height": 1440
+      "fps": 50
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.newegg.com/p/3C6-02X3-017P4"
+      "evidence_type": "seller"
+"notes":
+  - "XRGB is named as a supported format without any resolution mapping, so no XRGB mode is recorded."
+  - "No chipset or HDCP statement was found on the opened listing, so none is recorded."
+"research_status": "partial"
+"sources":
+  - "url": "https://www.newegg.com/p/3C6-02X3-017P4"
+    "title": "Guermok HDMI Capture Card 4K@60FPS 1080P@240FPS Newegg listing"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

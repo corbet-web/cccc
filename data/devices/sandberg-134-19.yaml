@@ -1,0 +1,49 @@
+"id": "sandberg-134-19"
+"brand": "Sandberg"
+"model": "HDMI Capture Link to USB-A 134-19"
+"category": "usb_capture"
+"manufacturer_url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb"
+"origin": "Denmark brand"
+"summary": "MS2109-based USB 2.0 HDMI capture dongle with 4K30 input and 1080p30 capture; no loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A, USB 2.0 specification; bus-powered at 5 V DC"
+  "hdmi_input": "HDMI female port; 720p, 1080p or 4K input at 30 fps"
+  "passthrough": "No HDMI loopout listed"
+  "capture_summary": "1080p30 maximum"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": null
+      "source_url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows 11/10/8/7, macOS and Linux"
+  "audio": "HDMI audio signal supported"
+  "dimensions": "18.5 x 2.3 x 1.0 cm; 21 g"
+"chipset_claims":
+  - "chipset": "MS2109"
+    "statement": "Chipset MS2109 per vendor spec table."
+    "source_url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://sandberg.world/en-us/product/hdmi-capture-link-to-usb"
+    "title": "Sandberg HDMI Capture Link to USB-A 134-19"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "States HDMI input formats, USB-A 2.0 host, maximum 1080p30 capture, MS2109 chipset and OS support."
+"notes":
+  - "The smaller sibling of the 136-70 (MS2130, 1080p60); values are from this product's own page, not copied across."
+  - "Sandberg A/S is based in Birkerod, Denmark, per the vendor footer."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

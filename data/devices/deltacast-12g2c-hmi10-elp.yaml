@@ -1,0 +1,67 @@
+"id": "deltacast-12g2c-hmi10-elp"
+"brand": "Deltacast"
+"model": "DELTA-12G2c-hmi10-elp"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-hmi10-elp/"
+"summary": "Mixed HDMI 2.0b and 12G-SDI capture and playout card with triple 4K60 use cases."
+"specs":
+  "host_interface": "PCIe Gen3 x8; low-profile, half-length"
+  "hdmi_input": "1 HDMI 2.0b capture channel (Type A, 600MHz TMDS)"
+  "sdi_input": "4 bidirectional SDI I/Os; 2 to 12G-SDI, 2 to 3G-SDI; Micro BNC"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "One 4K60 HDMI capture plus two 4K60 SDI channels in reception or transmission"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor describes one 4K60 feed captured on the HDMI input. Card-level HDR workflow and metadata support stated."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-hmi10-elp/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Vendor describes two additional 4K60 channels handled in SDI in reception or transmission. Card-level HDR workflow and metadata support stated."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-hmi10-elp/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "1080p60 listed in the SDI video formats table."
+      "source_url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-hmi10-elp/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path with proxy scalers and colour converters; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "SDI embed/de-embed and up to 8 HDMI audio channels per page"
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/mixed-interface-cards/delta-12g2c-hmi10-elp/"
+    "title": "DELTA-12G2c-hmi10-elp product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Initial release under the name DELTA-12G1c-hmi10-elp with one 12G-SDI channel; two 12G-SDI channels since VideoMaster 6.24. Not a separate record."
+  - "No HDCP or copy-protection behaviour is stated on the vendor page, so none is recorded."
+  - "DisplayPort input only via a third-party active converter, so no DisplayPort input is listed."
+"research_status": "documented"
+"research_group": "professional_capture"

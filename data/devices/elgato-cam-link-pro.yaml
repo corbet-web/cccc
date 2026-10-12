@@ -1,0 +1,66 @@
+"id": "elgato-cam-link-pro"
+"brand": "Elgato"
+"model": "Cam Link Pro"
+"category": "pcie_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/360059496591-Cam-Link-Pro-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "Internal PCIe card with four independent HDMI inputs for multicam production, each up to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe 2.0 x4 (fits x4/x8/x16 slots)"
+  "hdmi_input": "Four independent HDMI inputs, unencrypted, each up to 2160p30"
+  "passthrough": "No HDMI output (capture-only device)"
+  "capture_summary": "Per input: 2160p30; 1080p60; 1080i; 720p60; 576p; 480p"
+  "onboard_encoding": "No onboard H.264/H.265 output documented"
+  "os_support": "Windows 10 (64-bit) listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "conditions": "Per HDMI input; all four inputs work independently at any listed resolution"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360059248872-Cam-Link-Pro-Supported-Resolutions"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "conditions": "Per HDMI input; 4K-capable consoles fall back to 1080p60 since 4K60 is unsupported"
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360059248872-Cam-Link-Pro-Supported-Resolutions"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "Any combination of input resolutions across the four ports is supported at the same time."
+  - "Elgato Multiview software combines the four inputs for video conferencing apps."
+  - "Elgato marks the Cam Link Pro support content as legacy (EOL)."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/360059496591-Cam-Link-Pro-Technical-Specifications"
+    "title": "Cam Link Pro technical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360059248872-Cam-Link-Pro-Supported-Resolutions"
+    "title": "Cam Link Pro supported capture resolutions"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360058672612-Cam-Link-Pro-Supported-Video-Sources"
+    "title": "Cam Link Pro supported video sources (console fallback note)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360059069552-Cam-Link-Pro-System-Requirements"
+    "title": "Cam Link Pro system requirements (OS and PCIe slot size)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists 4x HDMI input as unencrypted."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/360059496591-Cam-Link-Pro-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

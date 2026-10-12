@@ -1,0 +1,45 @@
+"id": "datapath-activesqx2"
+"brand": "Datapath"
+"model": "ActiveSQX2"
+"category": "ip_encoder"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/datapath-products/sqx-ip-capture/active-sqx2/"
+"summary": "PCIe scalable IP encode and decode card with dual Ethernet ports; encodes up to 2x 3840x2160 at 30 fps in H.264/H.265."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "PCIe x4 Gen 2 plug-in card, 167mm x 111mm"
+  "ip_input": "2x RJ45 Gigabit Ethernet ports (DHCP or static IP, IPv4 and IPv6); unicast, with multicast inside Aetria systems; HTTP, RTSP, RTP and UDP"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "Encode up to 2x 3840x2160 at 30 fps; decode up to 1x 3840x2160 at 60 fps or 3x at 30 fps; 6x 1080p60 decode"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "input": "ip"
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Encode density ceiling of two simultaneous 4K30 streams; page lists H.264 and H.265 among streaming codecs."
+      "source_url": "https://www.datapath.co.uk/datapath-products/sqx-ip-capture/active-sqx2/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Onboard SQX encode and decode; H.264 (CBP/MP/HiP, levels 3 to 5.2), H.265 Main, VC-1, MPEG2 Part 2 and MJPEG; NV12 4:2:0"
+  "encoded_host_output": "H.264/H.265 and other codec streams over HTTP, RTSP, RTP and UDP; AES encryption within Aetria systems"
+  "os_support": "Windows 10 64-bit and Windows Server 2012"
+  "audio": "Audio handling not separately stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.datapath.co.uk/datapath-products/sqx-ip-capture/active-sqx2/"
+    "title": "ActiveSQX2 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The card has no baseband video input; it encodes captured host-side video and decodes IP streams, so the encode ceiling is recorded as the capture mode and decode densities stay in specs text."
+  - "The 1080p encode line carries a dimensions typo on the page (1902 instead of 1920), so no 1080p encode mode is recorded."
+  - "Categorised as ip_encoder because the recorded mode is an encode output; decode capability is described in specs."
+  - "No HDCP behaviour is stated on the page, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

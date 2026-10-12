@@ -1,0 +1,60 @@
+"id": "atomos-shogun-inferno"
+"brand": "Atomos"
+"model": "Shogun Inferno"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.atomos.com"
+"summary": "7-inch 4Kp60 HDMI 2.0 monitor-recorder; records 10-bit 4K DCI/UHD ProRes/DNxHR plus ProRes RAW."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; 2.5-inch SSD/HDD"
+  "hdmi_input": "1 x HDMI 2.0 input and loop output"
+  "sdi_input": "Quad-link/12G SDI alongside HDMI"
+  "passthrough": "HDMI loop output listed at 720p50/60, 1080i50/60, 1080p up to 240 and 2160p up to 60"
+  "capture_summary": "4K DCI/UHD 24-60p in 10-bit ProRes/DNxHR; 1080p up to 120"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "bit_depth": 10
+      "input": "hdmi"
+      "conditions": "Vendor states recording up to 10-bit 4:2:2 ProRes or DNxHR at 4Kp60 from SDI or HDMI sources; recorded here for the HDMI path."
+      "source_url": "https://web.archive.org/web/20180921074016/https://www.atomos.com/shogun-inferno"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "bit_depth": 10
+      "input": "sdi"
+      "conditions": "Vendor states recording up to 10-bit 4:2:2 ProRes or DNxHR at 4Kp60 from SDI or HDMI sources; recorded here for the SDI path."
+      "source_url": "https://web.archive.org/web/20180921074016/https://www.atomos.com/shogun-inferno"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": "ProRes HQ"
+      "codec": "ProRes HQ"
+      "conditions": "Vendor record table lists 1080p up to 120 with no per-input split."
+      "source_url": "https://web.archive.org/web/20180921074016/https://www.atomos.com/shogun-inferno"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Apple ProRes HQ/422/LT, ProRes RAW, Avid DNxHR or CDNG to SSD/HDD"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20180921074016/https://www.atomos.com/shogun-inferno"
+    "title": "Atomos Shogun Inferno product page (archived 2018)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR input/output rows describe monitoring and loop-out, not a recorded HDR mode, so HDR is left unset."
+  - "ProRes RAW rows name SDI RAW cameras (Sony FS series, Canon, Panasonic); no HDMI RAW video mode is established, so no RAW mode is recorded."
+  - "2K DCI rows note there is no HDMI specification for 2K DCI, so no 2K HDMI capture mode is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

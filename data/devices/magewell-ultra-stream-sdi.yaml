@@ -1,0 +1,44 @@
+"id": "magewell-ultra-stream-sdi"
+"brand": "Magewell"
+"model": "Ultra Stream SDI"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/ultra-stream-sdi"
+"summary": "Standalone SDI streaming and recording encoder; 1080p H.264/HEVC streams plus MP4/MOV recording to USB, SD and phone."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Wired Ethernet, Wi-Fi and optional USB modem; standalone, app and browser-based control"
+  "sdi_input": "SD/HD/3G-SDI BNC input and loop through; max 2048x1080p60"
+  "passthrough": "SDI loop through of the input signal"
+  "capture_summary": "Main stream to 1920x1080 at 8 Mbps plus sub stream; H.264/HEVC with AAC; recording to USB drive, internal SD, phone and FTP"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Supported resolutions and frame rates are listed separately with no explicit 1080p60 row; input and loop-through max 2048x1080p60."
+      "source_url": "https://www.magewell.com/tech-specs/ultra-stream-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/HEVC dual-stream encoding; main stream to 8 Mbps, sub stream to 2 Mbps"
+  "encoded_host_output": "H.264/HEVC over RTMP, RTMPS and RTSP to two destinations; MP4/MOV recording"
+  "standalone_recording": "USB flash drive, 32 GB internal SD, paired phone and FTP/Dropbox/Google Drive upload"
+  "os_support": "Standalone device; control through app, web UI and Control Hub"
+  "audio": "16-channel SDI embedded input; 2-channel AAC; 3.5 mm microphone in and headphone out"
+  "dimensions": "94.2 x 94.2 x 22.3 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/ultra-stream-sdi"
+    "title": "Ultra Stream SDI specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Videos are encoded after de-interlacing."
+"research_status": "documented"
+"research_group": "professional_capture"

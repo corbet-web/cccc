@@ -1,0 +1,32 @@
+"id": "smtav-pvs0403u"
+"brand": "SMTAV"
+"model": "PVS0403U"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.smtav.com/products/video-switcher-10-1-inch-portable-4ch-hdmi-sdi-multi-format-streaming-video-switcher"
+"summary": "Portable 4-channel HDMI/SDI streaming switcher with 10.1-inch monitor and USB Type-C capture output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "USB Type-C output for capturing and streaming on PC"
+  "hdmi_input": "2 x HDMI inputs, auto-detected"
+  "sdi_input": "2 x SDI inputs, auto-detected"
+  "video_outputs": "2 x HDMI PGM outputs, 1 x HDMI multiview output; AUX output configurable and assignable"
+  "capture_summary": "USB capture and streaming output; capture rate unstated"
+  "capture_modes": []
+  "audio": "HDMI embedded audio and 2-channel MIC/line input with audio mixer and delay"
+  "other_features": "10.1-inch FHD monitor; luma key, chroma key, 2 x PIP/POP; T-bar, Auto and Cut with WIPE, MIX and DIP effects; downstream key and logo overlay; FTB, MUTE, STILL and GPIO tally; PC software"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.smtav.com/products/video-switcher-10-1-inch-portable-4ch-hdmi-sdi-multi-format-streaming-video-switcher"
+    "title": "SMTAV PVS0403U 10.1-inch portable switcher official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture rate is stated for the USB output, so no capture mode is recorded."
+  - "No HDCP statement was found, so no HDCP claim is recorded."
+"research_status": "partial"
+"research_group": "professional_capture"

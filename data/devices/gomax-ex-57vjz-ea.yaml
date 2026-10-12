@@ -1,0 +1,34 @@
+"id": "gomax-ex-57vjz-ea"
+"brand": "GoMax"
+"model": "EX-57VJZ-EA"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/651"
+"origin": "Taiwan"
+"summary": "HDBaseT HDMI 2.0 extender with ARC/eARC to 70 m at 1080p and 40 m at 4K-HDR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extender pair over single Cat5/5e/6; PoC single-supply"
+  "hdmi_input": "HDMI 2.0 input; 4K60 4:4:4 8-bit extension stated"
+  "extension": "1080p 36-bit to 70 m per bullets and 60 m per spec table; 4K-HDR to 40 m; 4K60 to 40 m on Cat5e/6 and 70 m on Cat6a"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; HDBaseT baseband transport"
+  "control": "Full-duplex RS-232, bidirectional IR plus ARC/eARC audio return"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2/1.4 compliance; protected-content extension policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/651"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/651"
+    "title": "GoMax EX-57VJZ-EA HDBaseT extender with ARC product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "ARC/eARC distinguishes this unit from the ARC-less EX-57VJZ."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,59 @@
+"id": "elgato-cam-link"
+"brand": "Elgato"
+"model": "Cam Link"
+"category": "usb_capture"
+"manufacturer_url": "https://help.elgato.com/hc/en-us/articles/360027963012-Cam-Link-Technical-Specifications"
+"origin": "Germany brand"
+"summary": "Original Full HD USB stick capture device for cameras; discontinued and replaced by Cam Link 4K."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 stick with female HDMI port (UVC webcam output)"
+  "hdmi_input": "HDMI input, unencrypted; no HDMI output"
+  "passthrough": "No HDMI output (capture-only device)"
+  "capture_summary": "1080p; 720p; device maximum 60 fps (per-resolution rates not stated)"
+  "onboard_encoding": "No onboard H.264/H.265 standalone recording documented"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360027962132-Cam-Link-Supported-Video-Sources"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1280
+      "height": 720
+      "fps": null
+      "format": null
+      "codec": null
+      "source_url": "https://help.elgato.com/hc/en-us/articles/360027962132-Cam-Link-Supported-Video-Sources"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"notes":
+  - "Source lists 720p and 1080p support with a separate device maximum of 60 fps; per-resolution frame rates are not stated."
+  - "Discontinued in November 2018 with end-of-life status; remaining stock only at some stores."
+  - "Different hardware from Cam Link 4K; it cannot be upgraded to Cam Link 4K features."
+"sources":
+  - "url": "https://help.elgato.com/hc/en-us/articles/360027963012-Cam-Link-Technical-Specifications"
+    "title": "Cam Link technical specifications (legacy EOL)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360027962132-Cam-Link-Supported-Video-Sources"
+    "title": "Cam Link supported video sources and frame rates"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://help.elgato.com/hc/en-us/articles/360027964192-Cam-Link-is-different-hardware-from-Cam-Link-4K"
+    "title": "Cam Link is different hardware from Cam Link 4K (discontinuation note)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Manufacturer describes unencrypted HDMI camera input."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://help.elgato.com/hc/en-us/articles/360027963012-Cam-Link-Technical-Specifications"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-benchmarks"

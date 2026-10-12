@@ -1,0 +1,62 @@
+"id": "gospell-gn-1854"
+"brand": "Gospell"
+"model": "GN-1854"
+"category": "ip_encoder"
+"manufacturer_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3"
+"origin": "China"
+"summary": "Modular 1RU MPEG-4 AVC SD/HD/FHD headend encoder; HDMI or 3G-SDI input modules with IP and ASI output to 1080p59.94."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone 1RU appliance; MPEG TS-over-IP streaming plus web and SNMP management over Ethernet"
+  "hdmi_input": "4 HDMI 1.3 inputs per encoding module (Type A) with S/PDIF audio; alternative to the SDI option"
+  "sdi_input": "4 3G-SDI inputs per encoding module (BNC); SMPTE 259M, 292M and 424M; alternative to the HDMI option"
+  "capture_summary": "MPEG-4 AVC encode to 1080p50/59.94, 1080i, 720p and SD 576i/480i; 1 to 20 Mbps per program"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "59.94 fps variant stated; 50 fps also listed"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 59.94
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input module option; 59.94 fps variant stated, 50 fps also listed"
+      "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4 AVC (SD MP@L3.0, HD HP@L4.0, FHD HP@L4.2); CBR/VBR; 1 to 20 Mbps per program"
+  "encoded_host_output": "MPEG TS-over-UDP/RTP (SPTS/MPTS) over 100/1000Base-T plus mirrored DVB-ASI outputs; multiplexing and re-multiplexing"
+  "audio": "MPEG-1 Layer II encoding; embedded AC-3 passthrough; audio embedded in SDI"
+  "os_support": "Standalone operation; web browser and SNMP management"
+  "dimensions": "483 x 44.5 x 450 mm; about 6 kg"
+"notes":
+  - "The page overview and ordering table reuse GN-1846 wording and EM-1846 module codes; the FHD/HD/SD encoding specifications tabulated on the page are recorded as stated."
+  - "The archived 2019 GN-1848 listing shares the video specifications but adds an AAC-LC audio license option absent from the GN-1854 page, so it is retained as related-model evidence rather than claimed identical."
+  - "No HDCP statement was found on the opened vendor pages, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3"
+    "title": "Gospell GN-1854 Universal MPEG-2 and MPEG-4 AVC SD/HD Encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20191205173602/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=367&FId=t3:85:3"
+    "title": "Archived Gospell GN-1848 product page with identical specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Archived URL resolving to the nearest capture; page content verified as the GN-1848 High-Density H.264 Encoder on 2026-10-11."
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

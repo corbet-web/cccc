@@ -1,0 +1,45 @@
+"id": "unisheen-bm3350cu3-h-plus-oled"
+"brand": "Unisheen"
+"model": "BM3350CU3-H-Plus-Oled"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.unisheen.cn/bm3350cu3-h-plus-oled--professional-4k-hdmi-h265-wireless-video-encoder-with-oled-display-dual-band-wifi--srt"
+"summary": "4K HDMI wireless hardware encoder with OLED display; H.265/H.264 IP streaming to 2160p30 over WiFi or Ethernet."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "100M Ethernet plus 2.4G and 5.8G dual-band WiFi; standalone, web and CGI management"
+  "hdmi_input": "HDMI 1.4; 3840x2160p30/25/24, 1080p60/50, 1080i, 720p and SD timings"
+  "capture_summary": "IP streaming up to 2160p30; H.265/H.264/MJPEG at 0.16 to 32 Mbps"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.unisheen.cn/bm3350cu3-h-plus-oled--professional-4k-hdmi-h265-wireless-video-encoder-with-oled-display-dual-band-wifi--srt"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC, H.264/AVC and MJPEG; CBR/VBR; GOP 5-300; 100 ms latency; switchable EDID"
+  "encoded_host_output": "WebRTC, UTP, SRT, HTTP, RTSP, RTMP(S), HLS, FLV and UDP; ONVIF"
+  "audio": "HDMI embedded plus 3.5 mm analog audio; AAC, MP3, MP2, AC3, G711 and Opus encoding"
+  "dimensions": "112x98x33 mm; OLED status display; dual antennas"
+"notes":
+  - "Distinguished by dual-band WiFi networking and the OLED display; encoding ceiling matches the wired 4K HDMI encoder line."
+"sources":
+  - "url": "https://www.unisheen.cn/bm3350cu3-h-plus-oled--professional-4k-hdmi-h265-wireless-video-encoder-with-oled-display-dual-band-wifi--srt"
+    "title": "BM3350CU3-H-Plus-Oled official specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Product page states HDCP support on the HDMI input."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.unisheen.cn/bm3350cu3-h-plus-oled--professional-4k-hdmi-h265-wireless-video-encoder-with-oled-display-dual-band-wifi--srt"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

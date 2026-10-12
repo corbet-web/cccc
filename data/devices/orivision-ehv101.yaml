@@ -1,0 +1,63 @@
+"id": "orivision-ehv101"
+"brand": "Orivision"
+"model": "ZY-EHV101"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.orivisiontech.com/products/ehv101-h265-1080p-60-hdmi-cvbs-video-encoder-with-loop-out"
+"origin": "China, Nantong"
+"summary": "Dual-input H.265/H.264 encoder for HDMI or VGA sources with loop-out; encodes 1080p60 over IP."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "vga"
+  "host_interface": "Standalone appliance; 1000M Ethernet with web panel"
+  "hdmi_input": "1x HDMI 1.4 input (HDCP 1.4 noted) plus 1x VGA input; listed inputs to 1920x1080; frame rate 5 to 60 Hz"
+  "passthrough": "1x HDMI and VGA loop-out"
+  "capture_summary": "H.265/H.264/MJPEG to 1080p60 over IP from HDMI or VGA input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; up to 20 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/ehv101-h265-1080p-60-hdmi-cvbs-video-encoder-with-loop-out"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "VGA input; up to 20 Mbps"
+      "source_url": "https://www.orivisiontech.com/products/ehv101-h265-1080p-60-hdmi-cvbs-video-encoder-with-loop-out"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/H.264/MJPEG; 16 kbps to 20 Mbps; CBR/VBR"
+  "encoded_host_output": "IP stream output over Ethernet"
+  "streaming_protocols": "HTTP (TS/FLV), RTMP/RTMPS, RTSP (ES/TS), FLS, SRT, HLS; multicast UDP/RTP"
+  "audio": "HDMI/VGA embedded plus external audio input; AAC/EAAC/MP2/AC3 variants at 64 to 384 kbps"
+  "os_support": "Standalone operation with web UI"
+  "dimensions": "217 x 112 x 25 mm; 0.35 kg; 5 W on DC 12 V / 1 A"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Input row notes HDCP 1.4 next to the HDMI/VGA input on this encoder."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.orivisiontech.com/products/ehv101-h265-1080p-60-hdmi-cvbs-video-encoder-with-loop-out"
+"offers": []
+"sources":
+  - "url": "https://www.orivisiontech.com/products/ehv101-h265-1080p-60-hdmi-cvbs-video-encoder-with-loop-out"
+    "title": "H.265 1080P@60 HDMI/VGA Video Encoder With Loop Out (ZY-EHV101)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page states HDMI plus VGA inputs with loop-out, 1080p60 H.265/H.264, SRT/RTMP, HDCP 1.4 input note."
+"notes":
+  - "The page URL names CVBS but the spec table states HDMI plus VGA inputs; the table is followed here."
+  - "No HDR statement was found in the opened vendor page; HDR behavior is unknown."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,33 @@
+"id": "startech-st121rgb"
+"brand": "StarTech.com"
+"model": "ST121RGB"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-gb/audio-video-products/st121rgb"
+"summary": "VGA-over-CAT5 receiver for the ST121 series to 150 m (1024x768 at full reach) with pure-hardware operation."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Receiver only; CAT5 RJ45 input; AC adapter included"
+  "passthrough": "VGA output to the attached remote display (VGA/SVGA/Multisync)"
+  "capture_summary": "No capture; VGA extension receiver to 150 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation; no software or drivers"
+  "audio": "No audio path"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-gb/audio-video-products/st121rgb"
+    "title": "StarTech.com ST121RGB VGA receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st121rgb_datasheet.pdf"
+    "title": "StarTech.com ST121RGB datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only counterpart within the ST121 VGA family; maximum stated as 1024x768 at 150 m."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

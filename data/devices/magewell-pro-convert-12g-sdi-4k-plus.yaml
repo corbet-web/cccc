@@ -1,0 +1,47 @@
+"id": "magewell-pro-convert-12g-sdi-4k-plus"
+"brand": "Magewell"
+"model": "Pro Convert 12G SDI 4K Plus"
+"category": "ip_encoder"
+"origin": "China, Nanjing"
+"manufacturer_url": "https://www.magewell.com/tech-specs/pro-convert-12g-sdi-4k-plus"
+"summary": "Standalone 12G-SDI to NDI High Bandwidth encoder with loop through; 4K60 input and 4K60 NDI output."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Gigabit Ethernet with PoE; standalone, browser-based control"
+  "sdi_input": "SD/HD/3G/6G/12G-SDI BNC input and loop through; max 4096x2160p60; 12G signals received up to 30 m"
+  "passthrough": "SDI loop through of the input signal"
+  "capture_summary": "NDI High Bandwidth to 4096x2160p60 4:2:2 8-bit; 16-channel embedded audio"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "NDI High Bandwidth"
+      "codec": "NDI"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "source_url": "https://www.magewell.com/tech-specs/pro-convert-12g-sdi-4k-plus"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "NDI High Bandwidth real-time encoding, NDI 6.3"
+  "encoded_host_output": "NDI High Bandwidth over Ethernet; control via WebUI, Control Hub and HTTP APIs"
+  "os_support": "Standalone device; control through web UI and Control Hub"
+  "audio": "16-channel SDI embedded input and NDI-embedded output"
+  "dimensions": "117.5 x 66.7 x 23.4 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.magewell.com/tech-specs/pro-convert-12g-sdi-4k-plus"
+    "title": "Pro Convert 12G SDI 4K Plus specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.magewell.com/pro-convert-encoder"
+    "title": "Pro Convert encoder list with SKUs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU 640900000 from the vendor encoder list."
+  - "Vendor page states HDR HLG support; per-mode HDR capture is not established."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,33 @@
+"id": "avmatrix-sc2030"
+"brand": "AVMATRIX"
+"model": "SC2030"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/cross-converter-sc2030/"
+"summary": "HDMI/SDI scaling cross converter taking one HDMI or SDI input plus analog audio to dual 3G-SDI and HDMI outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone converter; USB for PC software control and power"
+  "hdmi_input": "1 HDMI input (alternate to SDI input) with analog audio embedding stated"
+  "sdi_input": "1 SDI input (alternate to HDMI input); outputs 2 3G-SDI plus 1 HDMI"
+  "passthrough": "No loop-out stated; input is scaled and converted to 2 3G-SDI plus 1 HDMI outputs"
+  "capture_summary": "No capture; scaling cross-conversion appliance with up/down scaling and frame rate conversion stated"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/cross-converter-sc2030/"
+    "title": "AVMATRIX SC2030 HDMI/SDI scaling cross converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states dual threaded locking power for redundant supply, DIP-switch control, and detachable wall-mount bracket."
+  - "Function/parameter tabs are spec images and were not transcribed; maximum transported resolution not stated in page text."
+  - "No HDCP statement found on the vendor page."
+"research_status": "partial"
+"research_group": "professional_capture"

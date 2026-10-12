@@ -1,0 +1,35 @@
+"id": "ddmall-whe-10"
+"brand": "DDMALL"
+"model": "WHE-10"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-40m"
+"summary": "Wireless HDMI extender kit; 1080p60 H.265 extension to 40 m direct or longer via router with app control."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; direct Wi-Fi connection or router relay; USB-powered; web UI, button and iOS app control"
+  "hdmi_input": "HDMI 1.4; input 1080p/1080i at 60/50/30/24 Hz and 720p at 60/50/30/24 Hz; HDMI output to 1080p60"
+  "capture_summary": "No capture; wireless HDMI extension appliance with many-to-many distribution"
+  "capture_modes": []
+  "onboard_encoding": "H.265/HEVC codec for wireless transport"
+  "os_support": "Standalone operation; web UI, device button and iOS app control"
+  "audio": "TX: HDMI audio; RX: HDMI or 3.5 mm analog audio"
+  "dimensions": "75 x 32 x 15 mm; 25 g per unit"
+  "power": "USB-powered; 2.6 W consumption stated"
+  "latency": "Vendor claims 80 ms transmission latency"
+  "extension_range": "To 40 m in direct connection mode; longer range in router relay mode"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/wireless-hdmi-extender-40m"
+    "title": "DDMALL WHE-10 wireless extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Multiple pairs can operate simultaneously; many-to-many, many-to-1 and 1-to-many layouts supported."
+  - "Custom text and image OSD overlay on the transmitted video is stated."
+  - "The kit page states no HDCP version, so no HDCP claim is recorded here; the separate TX and RX pages each state HDCP 1.2."
+"research_status": "documented"
+"research_group": "encoded_oem"

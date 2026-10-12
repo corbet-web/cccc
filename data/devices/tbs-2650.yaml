@@ -1,0 +1,56 @@
+"id": "tbs-2650"
+"brand": "TBS"
+"model": "2650"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2650_8_channels_4k_or_20_channels_1080p_hd_hdmi_video_encoder.html"
+"summary": "Discontinued twenty-input HDMI 1.4 streaming encoder; 8 channels of 4K30 or 20 channels of 1080p H.265/H.264."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "ip"
+  "host_interface": "Standalone 1U appliance; four Gigabit Ethernet ports with web UI, Telnet and LCD display"
+  "hdmi_input": "20x HDMI 1.4 inputs; input resolutions to 3840x2160"
+  "capture_summary": "8 channels of 4K30 or 20 channels of 1080p H.265/H.264 IP encode with video mix and split screen"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Eight-channel 4K encode mode"
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20200928111336/https://www.tbsdtv.com/products/tbs2650_8_channels_4k_or_20_channels_1080p_hd_hdmi_video_encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Twenty-channel 1080p encode mode; per-channel fps not stated"
+      "input": "hdmi"
+      "source_url": "https://web.archive.org/web/20200928111336/https://www.tbsdtv.com/products/tbs2650_8_channels_4k_or_20_channels_1080p_hd_hdmi_video_encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 baseline/main/high and H.265 main profile encoding; 0.5 to 20 Mbps, CBR/VBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTMP, RTSP and UDP"
+  "os_support": "Standalone operation with web UI and Telnet"
+  "audio": "HDMI embedded audio; AAC, MP3, PCMA and MPEG2 encoding"
+  "dimensions": "1U 482 x 281 x 44.4 mm; under 60 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20200928111336/https://www.tbsdtv.com/products/tbs2650_8_channels_4k_or_20_channels_1080p_hd_hdmi_video_encoder.html"
+    "title": "Archived TBS2650 8-channel 4K or 20-channel 1080p HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2020 archived vendor page."
+  - "Network stream input for video mix is described but has no listed video interface details beyond IP."
+  - "No HDCP statement found in the fetched spec section."
+"research_status": "partial"
+"research_group": "encoded_oem"

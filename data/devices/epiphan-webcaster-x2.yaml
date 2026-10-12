@@ -1,0 +1,49 @@
+"id": "epiphan-webcaster-x2"
+"brand": "Epiphan Video"
+"model": "Webcaster X2"
+"category": "ip_encoder"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/support/webcaster-x2-documentation"
+"summary": "Discontinued compact HDMI streaming encoder for YouTube/Facebook/Twitch; streams up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; Ethernet and Wi-Fi"
+  "hdmi_input": "HDMI IN accepting 720p30/60 and 1080p30/60; interlaced and PAL signals not supported"
+  "capture_summary": "Streams up to 1080p (1920x1080) at 30 fps with bit rates up to 8 Mb/s"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://www.epiphan.com/support/webcaster-x2-documentation"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware streaming encoder with platform-tuned bit rate; codec not established from opened sources"
+  "os_support": "Standalone operation; no host OS needed"
+  "audio": "Embedded HDMI audio streamed with video; USB webcam audio via beta feature"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/support/webcaster-x2-documentation"
+    "title": "Webcaster X2 documentation"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "http://web.archive.org/web/20210125051821/https://www.epiphan.com/products/webcaster-x2/"
+    "title": "Webcaster X2 product page (archived vendor page)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.epiphan.com/company/"
+    "title": "Epiphan company page (Ottawa, Canada office)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "One device streams to a choice of platforms (Facebook Live, YouTube, Twitch and others per the archived product page); picture-in-picture and USB-webcam layouts are offered."
+  - "Encoding codec is not stated in opened vendor sources, so codec is left null."
+"research_status": "documented"
+"research_group": "professional_capture"

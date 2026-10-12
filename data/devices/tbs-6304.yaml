@@ -1,0 +1,45 @@
+"id": "tbs-6304"
+"brand": "TBS"
+"model": "6304"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6304-quad-hd-hdmi-capture-card.html"
+"summary": "Discontinued quad-input HDMI 1.4a PCIe capture card with H.264 hardware compression; encodes to 1080p30 TS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x1; H.264 transport stream output"
+  "hdmi_input": "HDMI 1.4a inputs, four per product title; input timings to 1080p60 with 1080p30 encode ceiling"
+  "capture_summary": "1080p30 H.264 hardware-compressed capture as TS"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MPEG-TS"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "conditions": "Page states encode maximum is 1080 30P"
+      "source_url": "https://web.archive.org/web/20190715174132/https://www.tbsdtv.com/products/tbs6304-quad-hd-hdmi-capture-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 hardware compression, real-time recording mode"
+  "os_support": "Windows XP through 10; Linux"
+  "audio": "HDMI embedded audio"
+  "dimensions": "Card 144 x 104.5 mm; 500 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states quad HDMI/HDCP inputs and a built-in H.264 encoder with HDCP supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20190715174132/https://www.tbsdtv.com/products/tbs6304-quad-hd-hdmi-capture-card.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20190715174132/https://www.tbsdtv.com/products/tbs6304-quad-hd-hdmi-capture-card.html"
+    "title": "Archived TBS6304 quad HD HDMI capture card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2019 archived vendor page."
+"research_status": "documented"
+"research_group": "encoded_oem"

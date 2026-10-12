@@ -1,0 +1,54 @@
+"id": "uray-uhse265-5g-msc"
+"brand": "URayTech/URayCoder"
+"model": "UHSE265-5G-MSC"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-230.html"
+"summary": "Discontinued HDMI plus SDI multi-SIM 5G bonding encoder, 4K30 on HDMI and 1080p60 on SDI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "5G multi-SIM bonding"
+  "hdmi_input": "HDMI with embedded audio, up to 4K30"
+  "sdi_input": "SDI with embedded audio, up to 1080p60"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4K30 on HDMI and 1080p60 on SDI, H.265/H.264 over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input only"
+      "source_url": "https://web.archive.org/web/20230610120115/https://www.szuray.com/h-pd-230.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI input only"
+      "source_url": "https://web.archive.org/web/20230610120115/https://www.szuray.com/h-pd-230.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264"
+  "encoded_host_output": "H.264/H.265 IP streams over 5G bonding"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Discontinued product; page gone from the live site and cited via archived snapshot."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20230610120115/https://www.szuray.com/h-pd-230.html"
+    "title": "URayTech UHSE265-5G-MSC product page (archived snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

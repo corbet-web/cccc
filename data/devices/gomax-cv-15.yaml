@@ -1,0 +1,28 @@
+"id": "gomax-cv-15"
+"brand": "GoMax"
+"model": "CV-15"
+"category": "extender"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/158"
+"origin": "Taiwan"
+"summary": "Passive DVI-to-HDMI extender over single CatX to 40 m."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Transmitter and receiver pair over single Cat5/5e"
+  "dvi_input": "DVI input converted to remote HDMI display; 720p or 1080i extension stated"
+  "extension": "DVI-to-HDMI transmission to 40 m at 720p/1080i, 25 m at XGA 1024x768 and Full HD 1080p, and 15 m at WUXGA 1920x1200@60Hz with embedded EDID"
+  "capture_summary": "No capture; standalone video extension appliance."
+  "onboard_encoding": "Not applicable; passive baseband transport"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/158"
+    "title": "GoMax CV-15 passive DVI to HDMI extender legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Combines DVI-to-HDMI conversion with passive CatX extension."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

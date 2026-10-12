@@ -1,0 +1,31 @@
+"id": "avmatrix-vp51"
+"brand": "AVMATRIX"
+"model": "VP51"
+"category": "pcie_capture"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/vp51-5-ch-sdi-pcie-captureplayback-card/"
+"summary": "5-channel SDI PCIe card with SDI input and configurable input/output channels plus output up to 1080p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "PCIe capture and playback card"
+  "sdi_input": "1-channel SDI input and 3-channel SDI input/output; 1-channel SDI output; output up to 1080p60"
+  "capture_summary": "Capture timing not stated separately from output; output up to 1080p60"
+  "capture_modes": []
+  "onboard_encoding": "Not documented"
+  "encoded_host_output": "Not documented"
+  "os_support": "Windows, Linux"
+  "uvc_uac": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/vp51-5-ch-sdi-pcie-captureplayback-card/"
+    "title": "VP51 5-CH SDI PCIe capture and playback card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture modes recorded because the page states only HD output up to 1080p60 and does not give a separate capture timing or format; output rate is not treated as capture."
+  - "Parameter tab is a spec-table image and was not transcribed; vendor download page lists a driver and patch for VP51 and VP30."
+"research_status": "partial"
+"research_group": "professional_capture"

@@ -1,0 +1,54 @@
+"id": "rgblink-msp231"
+"brand": "RGBlink"
+"model": "MSP 231 601-0231-00-1"
+"category": "usb_capture"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/capture-nodes/msp-231.html"
+"summary": "HDMI to USB 3.0 capture dongle with loop output; USB capture tops at 1080p60 in YUY2 or MJPEG."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-A 3.0 for capture; powered over USB at 5 V/1 A"
+  "hdmi_input": "HDMI 2.0, one input plus one loop; inputs to 2160p30, 1080p60 and 720p120 per the input table"
+  "passthrough": "HDMI loop of the input signal"
+  "capture_summary": "YUY2 or MJPEG to 1920x1080p60; lower PC resolutions at 60 fps"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor USB capture list tops at 1920x1080p60; 2160p input timings are input-only."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-231.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor USB capture list tops at 1920x1080p60; 2160p input timings are input-only."
+      "source_url": "https://www.rgblink.com/capture-nodes/msp-231.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 host output not established"
+  "encoded_host_output": "YUY2 or MJPEG; H.264/H.265 host output not established"
+  "audio": "3.5 mm audio in and out; linear audio mix"
+  "dimensions": "100 x 60 x 11 mm; 0.01 kg"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/capture-nodes/msp-231.html"
+    "title": "MSP 231 HDMI to USB 3.0 capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "No UVC version or OS list is stated on the page; the intro claims plug and play with no driver."
+"research_status": "documented"
+"research_group": "professional_capture"

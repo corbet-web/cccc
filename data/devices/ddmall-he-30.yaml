@@ -1,0 +1,35 @@
+"id": "ddmall-he-30"
+"brand": "DDMALL"
+"model": "HE-30"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.ddmalltech.com/products/4k-hdmi-extender-70m"
+"summary": "USB-powered 4K HDMI over Cat extender kit; 4K60 HDR extension to 70 m with POC and auto-EDID."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat6/7 cable; USB-powered with power over cable"
+  "hdmi_input": "HDMI 2.0; 3840x2160p60/30, 1080p60/50/30, 1080i and 720p; 4:4:4, 4:2:2 and 4:2:0 chroma; auto-EDID"
+  "capture_summary": "No capture; point-to-point 4K60 HDR HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation; plug and play"
+  "audio": "Full range of HD audio including Dolby TrueHD, DTS-HD Master Audio, LPCM, DTS, Dolby-AC3 and DSD"
+  "power": "USB-powered with power over cable; transmitter 2.5 W and receiver 2 W stated"
+  "extension_range": "To 70 m at 4K60; to 90 m at 1080p"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists compliance with HDMI 2.0, HDCP 2.2 and HDCP 1.4; capture of protected content is not established."
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ddmalltech.com/products/4k-hdmi-extender-70m"
+"offers": []
+"sources":
+  - "url": "https://www.ddmalltech.com/products/4k-hdmi-extender-70m"
+    "title": "DDMALL HE-30 4K HDMI extender specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR is stated for extension to the display; there is no capture path so no HDR capture mode is recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

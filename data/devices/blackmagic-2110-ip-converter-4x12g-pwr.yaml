@@ -1,0 +1,32 @@
+"id": "blackmagic-2110-ip-converter-4x12g-pwr"
+"brand": "Blackmagic Design"
+"model": "2110 IP Converter 4x12G PWR"
+"category": "converter"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "1RU rack converter with 4 independent bidirectional 12G-SDI to SMPTE-2110 channels and PoE++ camera power to 2160p60."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "conversion": "4 independent bidirectional 12G-SDI to SMPTE-2110 conversions over RJ-45 10G Ethernet with shared 12G-SDI program return up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded SDI and IP audio per channel; front panel speaker and headphone monitoring"
+  "host_interface": "1RU with LCD control panel; configuration Ethernet plus USB-C; NMOS discovery and connection management"
+  "power": "Dual internal AC supplies; 90W PoE++ output per 10G port for cameras and converters"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (Converter 4x12G PWR section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "professional_capture"

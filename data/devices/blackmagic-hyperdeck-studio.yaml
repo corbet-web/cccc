@@ -1,0 +1,54 @@
+"id": "blackmagic-hyperdeck-studio"
+"brand": "Blackmagic Design"
+"model": "HyperDeck Studio"
+"category": "standalone_recorder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/hyperdeckstudio"
+"summary": "Discontinued original 1RU HD deck with HDMI and 3G-SDI inputs; recorded ProRes and DNxHD to dual SSDs in formats up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; USB 2.0 type B for setup, software updates and utility control"
+  "hdmi_input": "1 x HDMI type A video input"
+  "capture_summary": "1080p30 ProRes recording to SSD"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "hdmi"
+      "conditions": "Recording to SSD; archived vendor page describes all SD and HD formats up to 1080p30 with compressed or uncompressed 10-bit 4:2:2 recording and lists ProRes 422 HQ, 422, LT and Proxy."
+      "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "ProRes 422"
+      "codec": "ProRes 422"
+      "input": "sdi"
+      "conditions": "Recording to SSD; archived vendor page describes all SD and HD formats up to 1080p30 with compressed or uncompressed 10-bit 4:2:2 recording and lists ProRes 422 HQ, 422, LT and Proxy."
+      "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed, ProRes and Avid DNxHD recording to dual SSDs"
+  "os_support": "Mac and Windows software (2019 driver revisions)"
+  "audio": "16 channels embedded audio on SDI inputs; 8 channels embedded audio on the HDMI input; 2 channels on HDMI outputs"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the HDMI input cannot capture from copy protected HDMI sources."
+    "scope": "capture"
+    "source_url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+    "evidence_type": "manufacturer"
+    "status": "claimed_blocked"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20191118021346/https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs"
+    "title": "Archived HyperDeck Studio technical specifications, 2019 capture (base Studio section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued base model absent from the current lineup; all claims come from the 2019 archived vendor page."
+  - "The archive caps the DNxHD codec line at 1080i60 while the description claims HD up to 1080p30, so only ProRes modes are recorded; contradiction preserved for review."
+"research_status": "documented"
+"research_group": "professional_capture"

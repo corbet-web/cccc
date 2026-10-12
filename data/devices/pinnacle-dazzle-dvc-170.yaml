@@ -1,0 +1,35 @@
+"id": "pinnacle-dazzle-dvc-170"
+"brand": "Pinnacle"
+"model": "Dazzle Video Creator Platinum DVC 170"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"summary": "USB 2.0 analog capture unit of the DVC100 generation with 32-bit-only drivers."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "hdmi_input": null
+  "passthrough": "No loopout documented"
+  "capture_summary": "Analog capture; numeric resolution and codec not established in opened sources"
+  "capture_modes": []
+  "onboard_encoding": "Not documented in opened sources"
+  "os_support": "32-bit drivers only (14.0.0.162); no 64-bit driver per vendor matrix and Corel KB"
+  "audio": "Stereo audio input expected for the line; not separately verified in opened sources"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://cdn.pinnaclesys.com/SupportFiles/Hardware_Installer/readmeHW10.htm"
+    "title": "Pinnacle hardware driver matrix"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists Dazzle Video Creator Platinum DVC170 as USB2 with 32-bit drivers only."
+  - "url": "https://kb.corel.com/en/126376"
+    "title": "Corel KB capture hardware supported with Pinnacle Studio"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Lists DVC-170 as unsupported with no 64-bit drivers."
+"notes":
+  - "Connector list and capture specs are not stated in the opened sources, so no structured mode is recorded and no values are copied from sibling Dazzle models."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

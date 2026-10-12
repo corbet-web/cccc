@@ -1,0 +1,64 @@
+"id": "zowietek-1ch-micro-dvr-ii"
+"brand": "Zowietek"
+"model": "1CH Micro DVR II 30141-211"
+"category": "standalone_recorder"
+"origin": "Shanghai, China"
+"manufacturer_url": "http://web.archive.org/web/20170325233340/http://www.zowietek.com/product/1ch-micro-dvr-ii/"
+"summary": "Discontinued pocket single-channel Full D1 analog recorder with MPEG-4/2 encoding."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "10/100 Ethernet as video server; RS232 optional"
+  "analog_input": "Analog video input on 6-pin lock connector (RCA 1Vpp); S-Video optional; PAL/NTSC/SECAM"
+  "passthrough": "Analog RCA video output for preview"
+  "capture_summary": "Full D1 MPEG-4/2 local files: 720x576 at 25 fps PAL, 720x480 at 30 fps NTSC"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "Standalone recording file"
+      "codec": "MPEG-4"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL Full D1 input"
+      "os": null
+      "source_url": "http://web.archive.org/web/20170325233340/http://www.zowietek.com/product/1ch-micro-dvr-ii/"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": "Standalone recording file"
+      "codec": "MPEG-4"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC Full D1 input"
+      "os": null
+      "source_url": "http://web.archive.org/web/20170325233340/http://www.zowietek.com/product/1ch-micro-dvr-ii/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-4/2 hardware encoder, 1 to 10 Mbps in six levels"
+  "encoded_host_output": "Ethernet video server streaming stated; protocol not specified"
+  "standalone_recording": "Compact Flash card 512 MB to 32 GB; replaceable battery"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "Two-channel audio/microphone input; PCM/ADPCM"
+  "os_support": "Files read on PC via card reader or PCMCIA; record triggers include button, LANC, LAN, GPS and motion"
+  "uvc_uac": "unknown"
+  "edid_controls": "unknown"
+  "latency": "unknown"
+  "dimensions": "87 x 70 x 23.5 mm; 220 g with battery and card"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20170325233340/http://www.zowietek.com/product/1ch-micro-dvr-ii/"
+    "title": "Archived Zowietek 1CH Micro DVR II page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "2017-03-25 snapshot; lists Full D1 PAL/NTSC recording at 25/30 fps, MPEG-4/2, variants 30141-211 to 30141-521."
+"notes":
+  - "Discontinued SD-era product; documented from the vendor page via web archive. Not an HD device; kept because it records a wired analog signal."
+"research_status": "documented"
+"research_group": "encoded_oem"

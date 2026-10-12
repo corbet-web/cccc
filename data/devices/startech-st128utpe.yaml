@@ -1,0 +1,33 @@
+"id": "startech-st128utpe"
+"brand": "StarTech.com"
+"model": "ST128UTPE"
+"category": "extender"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/st128utpe"
+"summary": "8-port VGA-over-CAT5 extender/splitter chassis driving eight monitors to 300 m via STUTPRXL receivers; 1280x1024 at 60 Hz maximum."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Transmitter/chassis only; 8 RJ45 remote ports; receivers sold separately"
+  "passthrough": "Eight remote legs plus cascading to three levels for larger signage walls"
+  "capture_summary": "No capture; 8-way VGA distribution chassis to 300 m"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband extension"
+  "os_support": "Standalone operation"
+  "audio": "No audio path"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/st128utpe"
+    "title": "StarTech.com ST128UTPE 8-port VGA extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/st128utpe_datasheet.pdf"
+    "title": "StarTech.com ST128UTPE datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "UTPE-series chassis using STUTPRXL receivers (not separately catalogued; no usable vendor source found for that receiver SKU)."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

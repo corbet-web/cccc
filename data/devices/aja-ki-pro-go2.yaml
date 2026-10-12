@@ -1,0 +1,98 @@
+"id": "aja-ki-pro-go2"
+"brand": "AJA Video Systems"
+"model": "Ki Pro GO2"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.aja.com/products/ki-pro-go2"
+"origin": "United States"
+"summary": "Portable 4-channel HD/SD recorder: H.265 to 15 Mbps or H.264 to 25 Mbps from 4x HDMI plus 4x SDI to USB or NAS."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone recorder; Gigabit Ethernet for control plus SMB network recording"
+  "hdmi_input": "4x HDMI Type A v1.4a inputs (4:4:4 RGB 8/10-bit, 4:2:2 8/10/12-bit, 4:2:0 8-bit) plus 4x 3G-SDI inputs; per-input frame syncs and deinterlacers"
+  "passthrough": "SDI plus HDMI monitor outputs with matrix multiview; loop semantics not established as capture"
+  "capture_summary": "1-4 channels of HD/SD to 1080p60 simultaneously; multi-channel needs identical raster and rate on all sources"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265/HEVC (.MP4)"
+      "codec": "H.265/HEVC"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; up to 15 Mbps recorded; up to 4 simultaneous channels with identical raster and rate"
+      "source_url": "https://www.aja.com/products/ki-pro-go2/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.265/HEVC (.MP4)"
+      "codec": "H.265/HEVC"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; up to 15 Mbps recorded; up to 4 simultaneous channels with identical raster and rate"
+      "source_url": "https://www.aja.com/products/ki-pro-go2/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264 (.MP4)"
+      "codec": "H.264/MPEG-4"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; up to 25 Mbps recorded; up to 4 simultaneous channels with identical raster and rate"
+      "source_url": "https://www.aja.com/products/ki-pro-go2/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264 (.MP4)"
+      "codec": "H.264/MPEG-4"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; up to 25 Mbps recorded; up to 4 simultaneous channels with identical raster and rate"
+      "source_url": "https://www.aja.com/products/ki-pro-go2/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "H.265/HEVC (.MP4)"
+      "codec": "H.265/HEVC"
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI input; 720p tier per vendor shorthand, pixel dimensions not stated; up to 15 Mbps recorded; H.264 recording to 25 Mbps also listed"
+      "source_url": "https://www.aja.com/products/ki-pro-go2/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": null
+      "height": null
+      "fps": 60
+      "format": "H.265/HEVC (.MP4)"
+      "codec": "H.265/HEVC"
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; 720p tier per vendor shorthand, pixel dimensions not stated; up to 15 Mbps recorded; H.264 recording to 25 Mbps also listed"
+      "source_url": "https://www.aja.com/products/ki-pro-go2/spec-sheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC to 15 Mbps plus H.264/MPEG-4 to 25 Mbps, 5 VBR levels, .MP4 container"
+  "encoded_host_output": "File recording to USB/NAS only; no host streaming output"
+  "standalone_recording": "5x USB 3.2 Gen 1 ports plus real-time SMB network recording with redundant mapping"
+  "audio": "AAC-LC 2-channel per recording channel to 320 kbps"
+  "os_support": "Web UI for control; single-channel H.265/H.264 playback; no host capture driver"
+"notes":
+  - "Half-rack 2RU portable chassis usable rack-mounted."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ki-pro-go2"
+    "title": "Ki Pro GO2 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ki-pro-go2/spec-sheet.pdf"
+    "title": "Ki Pro GO2 spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

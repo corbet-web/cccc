@@ -1,0 +1,53 @@
+"id": "matrox-mxo2-mini"
+"brand": "Matrox Video"
+"model": "MXO2 Mini (HDMI/analog I/O)"
+"category": "pcie_capture"
+"origin": "Canada"
+"manufacturer_url": "https://video.matrox.com/en/support/legacy/"
+"summary": "Host-tethered HDMI and analog HD/SD capture and playback box; no SDI; no copy-protected HDMI capture."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Tethered box via PCIe host adapter or ExpressCard/34; external power supply"
+  "hdmi_input": "1x HDMI HD 10-bit; 1080p at 25/29.97, 720p and 1080i at 50/59.94, plus SD analog inputs"
+  "passthrough": "HDMI plus analog outputs live simultaneously; 10-bit hardware scaling on capture and output"
+  "capture_summary": "HDMI capture up to 1080p29.97 into host NLE codecs"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 29.97
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "1080p input at 25/29.97 per datasheet; host capture codec varies by application"
+      "source_url": "https://www.spectratech.gr/Web/Matrox/pdf/MXO2-MINI-MAX-D.pdf"
+      "evidence_type": "seller"
+  "onboard_encoding": "Base model captures to host codecs; MAX variants add H.264 acceleration hardware"
+  "os_support": "Mac and PC editing tools including Final Cut Pro and Adobe Premiere Pro"
+  "audio": "Stereo RCA plus up to 8 channels of embedded HDMI audio in and out"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Datasheet states the unit cannot capture copy-protected HDMI sources and the user must confirm copyright ownership first."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "seller"
+    "source_url": "https://www.spectratech.gr/Web/Matrox/pdf/MXO2-MINI-MAX-D.pdf"
+"sources":
+  - "url": "https://www.spectratech.gr/Web/Matrox/pdf/MXO2-MINI-MAX-D.pdf"
+    "title": "MXO2 Mini datasheet (Matrox-authored, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.spectratech.gr/Web/Matrox/pdf/MXO-I-O.pdf"
+    "title": "Matrox MXO2/Mojito I/O family comparison (Matrox-authored, seller-hosted)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Legacy product; vendor datasheet survives only as Matrox-authored copies on reseller sites."
+  - "Unlike its MXO2 LE/MXO2/Rack siblings this model has no SDI input and no genlock or RS-422 control."
+"research_status": "documented"
+"research_group": "professional_capture"

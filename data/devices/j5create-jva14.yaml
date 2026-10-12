@@ -1,0 +1,66 @@
+"id": "j5create-jva14"
+"brand": "j5create"
+"model": "JVA14"
+"category": "usb_capture"
+"origin": "Taiwan"
+"manufacturer_url": "https://en.j5create.com/products/jva14"
+"summary": "4K HDMI game capture station; 4K30 and 1080p120 capture with 4K60 HDR pass-through stated."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.2 Gen1 host with 60 W Power Delivery 3.0; bus-powered"
+  "hdmi_input": "1 x HDMI input"
+  "passthrough": "4K60 HDMI loopout stated; features row lists HDR pass-through up to 4K@60, 1440p@144 and 1080p@240 while the spec table lists 4K60 HDR, 2K144 HDR and 1080p240 HDR"
+  "capture_summary": "4K30 capture stated on USB 3.x; 1080p120 capture stated in the refresh-rate row; 2K60 lacks stated dimensions so no mode is recorded for it; USB 2.0 ceiling 720p30"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.x host connection"
+      "source_url": "https://en.j5create.com/products/jva14"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://en.j5create.com/products/jva14"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 2.0 host connection"
+      "source_url": "https://en.j5create.com/products/jva14"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No onboard H.264/H.265 output documented; USB transfer listed as RGB/YUV 4:2:2/YUV 4:2:0 on USB 3.0 and YUV 4:2:0 on USB 2.0 without per-mode rates"
+  "os_support": "Windows 7 and later, macOS 10.12 and later, Android 8.1 and later listed"
+  "hdr_capture": "Page states HDR support but only the pass-through path is explicitly HDR; capture HDR left null"
+  "hdr_passthrough": "4K60 HDR pass-through stated"
+  "audio": "Embedded HDMI audio plus 3.5 mm audio-out and mic-in ports"
+  "uvc_uac": "No driver installation required stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://en.j5create.com/products/jva14"
+    "title": "j5create JVA14 4K Game Capture Station - official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The 1080p120 mode is explicitly stated in the refresh-rate row, with 1920x1080 following the standard 1080p size; 2K60 has no stated dimensions so no mode is recorded for it; the 720p30 USB 2.0 ceiling keeps format null because the page scopes YUV 4:2:0 to USB 2.0 without per-mode rates."
+  - "Vendor page names this model as the newer version of the discontinued JVA04."
+"research_status": "documented"
+"research_group": "root-benchmarks"

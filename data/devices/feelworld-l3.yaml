@@ -1,0 +1,63 @@
+"id": "feelworld-l3"
+"brand": "FEELWORLD"
+"model": "L3"
+"category": "usb_capture"
+"origin": "China"
+"manufacturer_url": "https://www.feelworld.cn/feelworld-l3-multiple-camera-video-switcher-mixer-4k-hdmi-uvc-rtmp-streaming-ptz-uvc-camera-control"
+"summary": "Five-plus-one-input 4K HDMI switcher with 1080p60 UVC streaming, 4-channel RTMP streaming and MP4 recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.X UVC streaming output; USB 2.0 port for recording, UVC camera input, media files, firmware and logo/RTMP import; Ethernet network port for RTMP streaming"
+  "hdmi_input": "2 x HDMI 2.0 (4K, to 2160p60) plus 2 x HDMI 1.3 (2K, to 1080p60); HDMI input rows 720p, 1080i, 1080p, 3840x2160p30/50/60, 4096x2160p30/50/60"
+  "other_inputs": "1 x UVC/MEDIA input for UVC cameras, playback and media library"
+  "passthrough": "2 x HDMI 1.3 outputs (HDMI A multi-view preview, HDMI B independent PGM); output rows 720p60, 1080p30/60"
+  "capture_summary": "UVC streaming at 1080p60 in YUY2 and MJPEG; RTMP(S) network streaming on 4 channels at CBR 16 Mbps; ProRes/H.264 recording to USB disk"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB streaming row states 1080p60 and the stream row names YUY2 and MJPEG over UVC 1.0; program feed switches the HDMI and UVC inputs."
+      "source_url": "https://www.feelworld.cn/feelworld-l3-multiple-camera-video-switcher-mixer-4k-hdmi-uvc-rtmp-streaming-ptz-uvc-camera-control"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB streaming row states 1080p60 and the stream row names YUY2 and MJPEG over UVC 1.0; program feed switches the HDMI and UVC inputs."
+      "source_url": "https://www.feelworld.cn/feelworld-l3-multiple-camera-video-switcher-mixer-4k-hdmi-uvc-rtmp-streaming-ptz-uvc-camera-control"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ITU-T H.265 (ISO/IEC 23008-2) network streaming; native ProRes and H.264 recording files with an MP4 record-format row"
+  "encoded_host_output": "RTMP(S) streaming to 4 platforms simultaneously at CBR 16 Mbps; landscape 16:9 and portrait 9:16 network output"
+  "standalone_recording": "One-key recording with ProRes and H.264 files to USB disk (FAT32 to 64 GB, exFAT 64 GB to 2 TB) with playback of MP4/AVI video and BMP/PNG pictures"
+  "uvc_uac": "UVC 1.0 and UAC 1.0 stated; YUY2 and MJPEG; Windows, Android, Linux and macOS"
+  "os_support": "Windows, Android, Linux and macOS listed for the UVC stream; NexSwitch PC control software for Mac and Windows"
+  "audio": "Mixing of all HDMI sources, media library and 2 MIC/LINE inputs (up to 7 channels); headphone monitoring with synchronized or independent program volume"
+  "other_features": "PTZ and UVC camera control (up to 4 PTZ units); chroma key, logo overlay, 16 transitions, T-bar, 6 script keys; dual DC 12 V and Type-C PD power inputs"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 2.2 on HDMI 2.0 inputs and HDCP 1.4 on HDMI 1.4 inputs."
+    "scope": "input"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.feelworld.cn/feelworld-l3-multiple-camera-video-switcher-mixer-4k-hdmi-uvc-rtmp-streaming-ptz-uvc-camera-control"
+"offers": []
+"sources":
+  - "url": "https://www.feelworld.cn/feelworld-l3-multiple-camera-video-switcher-mixer-4k-hdmi-uvc-rtmp-streaming-ptz-uvc-camera-control"
+    "title": "FEELWORLD L3 official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The HDCP rows describe the HDMI input ports; they do not state whether protected content is captured or streamed, so no capture blocking is inferred."
+  - "RTMP stream resolution and recording resolution/bitrate are unstated, so only the UVC output is recorded as modes."
+"research_status": "documented"
+"research_group": "professional_capture"

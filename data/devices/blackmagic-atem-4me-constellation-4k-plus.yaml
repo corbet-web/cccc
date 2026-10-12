@@ -1,0 +1,42 @@
+"id": "blackmagic-atem-4me-constellation-4k-plus"
+"brand": "Blackmagic Design"
+"model": "ATEM 4 M/E Constellation 4K Plus"
+"category": "usb_capture"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/atemconstellation"
+"summary": "80-input 12G-SDI 4 M/E Ultra HD live switcher with USB webcam output; no built-in streaming engine or disk recording."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "USB-C for webcam out, software control and updates; Ethernet for control"
+  "sdi_input": "80 x 12G-SDI, 10-bit HD and Ultra HD switchable, with re-sync and format converters on every input"
+  "capture_summary": "1080p USB webcam output at program frame rate"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": null
+      "codec": null
+      "conditions": "USB webcam output of the program feed; supports 720p or 1080p at the program frame rate."
+      "source_url": "https://www.blackmagicdesign.com/products/atemconstellation/techspecs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "No hardware streaming engine or direct disk recording on this model; capture path is the USB webcam output"
+  "os_support": "ATEM Software Control on Mac and Windows; webcam output works with any webcam-compatible software"
+  "audio": "Embedded SDI audio plus balanced analog, MADI digital and talkback audio"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/atemconstellation/techspecs"
+    "title": "ATEM Constellation technical specifications (4 M/E Constellation 4K Plus section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/atemconstellation"
+    "title": "ATEM Constellation model lineup and webcam output details"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+  - "No streaming engine, recording, or 2110 IP output section is listed for this model in the vendor tech specs."
+"research_status": "documented"
+"research_group": "professional_capture"

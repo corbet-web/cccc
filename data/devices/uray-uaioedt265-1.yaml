@@ -1,0 +1,60 @@
+"id": "uray-uaioedt265-1"
+"brand": "URayTech/URayCoder"
+"model": "UAIOEDT265-1"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-246.html"
+"summary": "Multi-input encoder, decoder and transcoder box; encode path is 1080p60 H.265/H.264."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "vga"
+    - "dvi"
+    - "analog"
+  "hdmi_input": "HDMI input per title"
+  "sdi_input": "SDI input per title"
+  "vga_input": "VGA and YPbPr inputs per spec table"
+  "analog_input": "CVBS input per spec table"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "1080p60 H.265/H.264 over IP from the encode path"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-246.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "vga"
+      "conditions": "Device-level maximum; per-input limits not separately stated"
+      "source_url": "https://www.szuray.com/h-pd-246.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264; also decodes and transcodes IP streams"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Title claims HDMI, SDI, VGA, DVI, CVBS and YPbPr inputs while the spec table names only HDMI, VGA, YPbPr and CVBS."
+  - "Spec table shows the model string as UHVAYE265-1 against the page model UAIOEDT265-1."
+  - "Record-setting dashboard items are shown without a storage medium in text, so recording is not established."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-246.html"
+    "title": "URayTech UAIOEDT265-1 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

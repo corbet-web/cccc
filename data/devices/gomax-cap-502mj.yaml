@@ -1,0 +1,53 @@
+"id": "gomax-cap-502mj"
+"brand": "GoMax"
+"model": "CAP-502MJ"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/262"
+"origin": "Taiwan"
+"summary": "Compact USB 3.0 1080p60 HDMI capture device without loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-A host connection; USB-A powered"
+  "hdmi_input": "HDMI input; 1080p60 capture stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 YUY2 / MJPEG"
+  "onboard_encoding": "H.264 software compression stated alongside MJPEG/YUY2 output"
+  "os_support": "Windows 7, 8 and 10, Mac OS X 10.9 or above, Linux"
+  "audio": "HDMI embedded audio; stereo output format stated"
+  "dimensions": "80 g; metal housing"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.0 host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/262"
+      "evidence_type": "manufacturer"
+      "hdr": null
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 2.0/3.0 host"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/262"
+      "evidence_type": "manufacturer"
+      "hdr": null
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/262"
+    "title": "GoMax CAP-502MJ USB Full HD capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states 1080p60 output with YUY2 over USB 3.0 and MJPEG over USB 2.0/3.0."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

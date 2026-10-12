@@ -1,0 +1,60 @@
+"id": "datapath-visionhd2-sqx"
+"brand": "Datapath"
+"model": "VisionHD2-SQX"
+"category": "pcie_capture"
+"origin": "United Kingdom"
+"manufacturer_url": "https://www.datapath.co.uk/legacy-products/visionhd2-sqx/"
+"summary": "Discontinued triple-channel PCIe capture with onboard SQX H.264 encoding; two 1920x1200 inputs encoded at 60 fps singly or 30 fps jointly."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "dvi"
+    - "vga"
+    - "analog"
+  "host_interface": "PCIe x8 plug-in card (800 MB/s DMA)"
+  "hdmi_input": "2x DVI-I inputs with HDMI 1.3 capture to 225 MHz plus VGA/component triple-ADC capture; 1x composite SD input"
+  "passthrough": "Analogue stereo line-out passthrough of selected input; no video loop-through documented"
+  "capture_summary": "Two 1920x1200p inputs; onboard H.264 encode at 60 fps single-channel or 30 fps dual-channel"
+  "capture_modes":
+    - "width": 1920
+      "height": 1200
+      "fps": 60
+      "input": "hdmi"
+      "format": null
+      "codec": "H.264"
+      "hdr": null
+      "conditions": "Single-channel onboard H.264 encode at 60 fps; dual-channel encode runs at 30 fps."
+      "source_url": "https://web.archive.org/web/20161215135449/http://datapath.co.uk/images/datasheets/VisionHD2_SQX_datasheet.pdf"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1200
+      "fps": 30
+      "input": "hdmi"
+      "format": null
+      "codec": "H.264"
+      "hdr": null
+      "conditions": "Dual-channel onboard H.264 encode; single channel encodes at 60 fps."
+      "source_url": "https://web.archive.org/web/20161215135449/http://datapath.co.uk/images/datasheets/VisionHD2_SQX_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Onboard SQX H.264 (Baseline, Main and High profiles; levels 4.1/4.2; up to 50 Mbps BP/MP, 62.5 Mbps HiP)"
+  "encoded_host_output": "H.264 to disk or RTSP unicast/multicast via media server"
+  "os_support": "Windows Vista, 7, 8, 8.1 and 10; Windows Server 2003, 2008 and 2012"
+  "audio": "Stereo line-in and balanced inputs; digital audio from both HDMI channels"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20161215135449/http://datapath.co.uk/images/datasheets/VisionHD2_SQX_datasheet.pdf"
+    "title": "VisionHD2-SQX archived vendor datasheet (December 2016 snapshot)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.datapath.co.uk/legacy-products/visionhd2-sqx/"
+    "title": "VisionHD2-SQX legacy product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Listed as a legacy product on the vendor site; detailed specs come from the archived datasheet."
+  - "Raw capture to graphics or system buffers is described without explicit raw timings, so only the H.264 encode combinations are recorded as modes."
+  - "No HDCP behaviour is stated in either source, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

@@ -1,0 +1,33 @@
+"id": "lenkeng-lkv762"
+"brand": "Lenkeng"
+"model": "LKV762"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/214/type/types"
+"summary": "1080p60 HDMI over-IP optical extender kit to 40 km over single-mode fiber with loop-out and S/PDIF extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX kit on DC 5 V / 2 A"
+  "hdmi_input": "HDMI 1.4 input with HDR10; ceilings 1080p60 and 1920x1200 at 60 Hz"
+  "conversion": "Extension to 40 km over single-mode fiber with 16 to 33 ms latency; one-to-one, one-to-many and switch cascading; HDMI loop-out; unidirectional IR passback; RS-232 passthrough; S/PDIF and 3.5 mm audio extraction on RX"
+  "audio": "LPCM 2.0, DTS Audio 5.1 and Dolby Digital 5.1 over HDMI and S/PDIF; PCM stereo over 3.5 mm"
+  "power": "DC 5 V / 2 A; TX and RX under 5 W each"
+  "dimensions": "106 (L) x 103 (W) x 25 (H) mm; TX/RX 310 g"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDMI 1.4 with HDR10 and HDCP 1.4 compatibility."
+    "scope": "extension"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.lenkeng.com/p_detail/214/type/types"
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/214/type/types"
+    "title": "LKV762 optical extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

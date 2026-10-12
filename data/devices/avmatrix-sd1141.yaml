@@ -1,0 +1,30 @@
+"id": "avmatrix-sd1141"
+"brand": "AVMATRIX"
+"model": "SD1141"
+"category": "distribution"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/sdi-reclocking-distribution-amplifier/"
+"summary": "Miniature 1x4 SDI re-clocking distribution amplifier with automatic input detection, re-clocking, and cable equalization."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone distribution amplifier"
+  "sdi_input": "1 SDI input with automatic detection stated; 3G/HD/SD-SDI rates named on the page"
+  "passthrough": "1x4 distribution with 4 separately buffered SDI outputs stated"
+  "capture_summary": "No capture; 1x4 SDI distribution appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband distribution with re-clocking and cable equalization stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/sdi-reclocking-distribution-amplifier/"
+    "title": "AVMATRIX SD1141 1x4 SDI distribution amplifier product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Function/parameter tabs are spec images and were not transcribed; cable-reach figures and exact timing tables not established."
+  - "No HDCP statement found on the vendor page."
+"research_status": "documented"
+"research_group": "professional_capture"

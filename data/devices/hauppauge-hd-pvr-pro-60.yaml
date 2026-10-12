@@ -1,0 +1,97 @@
+"id": "hauppauge-hd-pvr-pro-60"
+"brand": "Hauppauge"
+"model": "HD PVR Pro 60 1684"
+"category": "standalone_recorder"
+"origin": "United States"
+"manufacturer_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+"summary": "USB 4K-input recorder that downconverts to 1080p60 H.264; standalone SD-card recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C, bus powered"
+  "hdmi_input": "HDMI in from sources without HDCP; 4K60 accepted and downconverted in hardware"
+  "passthrough": "4K60 HDMI in to HDMI out, lag free"
+  "capture_summary": "1080p60 H.264 maximum; 4K inputs downconverted in hardware"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 50
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i60 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 25
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i50 input per vendor recording-format list"
+      "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 AVCHD up to 1080p60; PC-connected datarate 8 to 50 Mbits/sec, standalone 8, 12 or 20 Mbits/sec"
+  "standalone_recording": "H.264 MOV to SD card, FAT32 or exFAT; specs section states 4 GB to 512 GB tested while the overview states up to 256 GB currently supported"
+  "os_support": "Windows 11, 10, 8, 7"
+  "audio": "Stereo only; vendor FAQ says 5.1-channel sources record without audio"
+  "dimensions": "5.5 in wide x 3.25 in deep x 1.15 in high; 5 oz / 150 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states the device will not record HDMI video with HDCP copy protection."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+"offers": []
+"sources":
+  - "url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+    "title": "Hauppauge HD PVR Pro 60 product page, model 1684"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "4K60 is an input and passthrough capability only; recording tops out at 1080p60 after hardware downconversion."
+  - "No component video input; listed recording formats also include SD timings (576p, 576i, 480p, 480i) not recorded here as separate modes."
+  - "Vendor page contradicts itself on maximum SD-card size: the overview states up to 256 GB currently supported while the specs section states 4 GB to 512 GB tested with Sandisk SD cards; both statements are preserved in standalone_recording."
+"research_status": "documented"
+"research_group": "root-benchmarks"

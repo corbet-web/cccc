@@ -1,0 +1,37 @@
+"id": "gospell-g8000"
+"brand": "Gospell"
+"model": "G8000"
+"category": "ip_decoder"
+"manufacturer_url": "https://web.archive.org/web/20190922020713/http://en.gospell.com/prod_view.aspx?TypeId=86&Id=174&FId=t3:86:3"
+"origin": "China"
+"summary": "Discontinued cost-effective satellite IRD and decoder; L-band input with CVBS, YPbPr component, HDMI 1.3 and SDI outputs to 1080p."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone 1RU appliance; TS-over-IP output plus web management over Ethernet"
+  "stream_input": "1 L-band DVB-S/S2 input; TS output over 2 ASI and IP with multiplexing"
+  "video_output": "3 CVBS, 1 YPbPr component, 1 HDMI 1.3 and 1 SDI (SD/HD/3G) outputs; output timings 480i, 576i, 720p, 1080i and 1080p"
+  "capture_summary": "No capture; integrated receiver and decoder appliance"
+  "capture_modes": []
+  "decode_summary": "MPEG-2, MPEG-4 ASP/AVC and AVS SD/HD/FHD; dual DVB-CI slots descrambling up to 16 programs at 72 Mbps per CAM"
+  "audio": "Balanced (XLR) and unbalanced stereo pairs; AES coaxial and optical digital audio; MPEG-1/2 decoding with AAC, AC-3 and E-AC-3 license options"
+  "os_support": "Standalone operation; web management and control; front-panel LCD and USB upgrade"
+  "dimensions": "483 x 44.5 x 300 mm; 3.5 kg"
+"notes":
+  - "Absent from the current vendor product list, checked 2026-10-11; treated as discontinued and succeeded by the G8000B with fewer analog outputs."
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "No HDCP statement was found in the archived vendor page, so none is recorded."
+"chipset_claims": []
+"sources":
+  - "url": "https://web.archive.org/web/20190922020713/http://en.gospell.com/prod_view.aspx?TypeId=86&Id=174&FId=t3:86:3"
+    "title": "Archived Gospell G8000 Integrated Receiver and Decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://web.archive.org/web/20191122101819/http://en.gospell.com/products.aspx?id=69&typeid=69&fid=t3:69:3"
+    "title": "2019-11-22 headend listing snapshot showing G8000 among Receiver and Decoder products"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"research_status": "documented"
+"research_group": "encoded_oem"

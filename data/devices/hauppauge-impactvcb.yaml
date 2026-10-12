@@ -1,0 +1,36 @@
+"id": "hauppauge-impactvcb"
+"brand": "Hauppauge"
+"model": "ImpactVCB (PCI family)"
+"category": "other"
+"origin": "United States"
+"manufacturer_url": "http://web.archive.org/web/20150109213609/http://www.hauppauge.com/site/products/data_impactvcb.html"
+"summary": "Discontinued PCI analog capture boards with composite and S-Video inputs for live display and AVI capture."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Bus-mastering PCI bus slot"
+  "analog_input": "Up to four composite inputs (RCA or BNC depending on model) plus S-Video depending on model; audio mostly via the sound card"
+  "capture_summary": "Still and motion video capture stated without explicit recording resolutions; typical 15 to 30 fps depending on system"
+  "capture_modes": []
+  "onboard_encoding": "Not documented; bundled application creates AVI movies"
+  "os_support": "Windows XP and older; third-party Linux drivers"
+"chipset_claims":
+  - "chipset": "Conexant 878A"
+    "statement": "Vendor states the PCI boards use the Conexant 878A video digitizer chip."
+    "evidence_type": "manufacturer"
+    "source_url": "http://web.archive.org/web/20150109213609/http://www.hauppauge.com/site/products/data_impactvcb.html"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "http://web.archive.org/web/20150109213609/http://www.hauppauge.com/site/products/data_impactvcb.html"
+    "title": "Archived Hauppauge ImpactVCB family page, PCI models 00166, 00558 and 00188 plus PCIe model 01381"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued family; page recovered via web.archive.org since the live page now covers only the ImpactVCB-e."
+  - "Family covers model 00166 (three composite plus S-Video, low profile), model 00558 (three composite plus S-Video, full height) and model 00188 (four BNC composite, full height), all dual-crystal PAL/NTSC."
+  - "No explicit recording resolution is stated for the PCI models, so no capture modes are recorded."
+  - "The page's 32-bit wording describes Windows XP driver support, not the PCI bus width, so the host interface is recorded only as a bus-mastering PCI slot."
+  - "Category is other because the host link is classic PCI, not PCIe; the PCIe successor is recorded separately as hauppauge-impactvcb-e."
+"research_status": "partial"
+"research_group": "root-benchmarks"

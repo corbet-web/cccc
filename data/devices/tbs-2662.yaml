@@ -1,0 +1,31 @@
+"id": "tbs-2662"
+"brand": "TBS"
+"model": "2662"
+"category": "ip_decoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2662-hdmi-cvbs-h.265-h.264-video-decoder.html"
+"summary": "Standalone IP video decoder with HDMI or CVBS output; decodes H.265/H.264 streams to 1080p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance; 100/1000M Ethernet stream input with browser configuration"
+  "stream_input": "H.264/H.265 over RTMP, RTSP, RTP, HTTP, HLS, UDP and SLK"
+  "video_output": "1x HDMI or 1x CVBS plus audio; decode resolution to 1920x1080p60"
+  "capture_modes": []
+  "decode_capability": "H.264 baseline/main/high and H.265 main profile decode to 1080p60; 1 or 4 screen split"
+  "os_support": "Standalone operation with browser configuration"
+  "audio": "HDMI embedded and 3.5 mm audio out; MP3 and G.711"
+  "dimensions": "100 x 118 x 40 mm; 0.3 kg; 4 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2662-hdmi-cvbs-h.265-h.264-video-decoder.html"
+    "title": "TBS2662 HDMI/CVBS H.265/H.264 video decoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decoder with no capture path, so capture_modes is empty and output capability is described in specs."
+  - "No HDCP statement found on the page."
+"research_status": "documented"
+"research_group": "encoded_oem"

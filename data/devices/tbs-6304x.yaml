@@ -1,0 +1,56 @@
+"id": "tbs-6304x"
+"brand": "TBS"
+"model": "6304X"
+"category": "pcie_capture"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs6304x-4k-30hz-4-hdmi-input-encoding-card.html"
+"summary": "PCIe hardware-encoding card with four HDMI 1.4 inputs; per-input H.265/H.264 encode to 4K30 or 1080p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PCIe x1; H.264/H.265 transport stream output, works like a DVB tuner card"
+  "hdmi_input": "4x HDMI 1.4 inputs; timings to 3840x2160p30"
+  "capture_summary": "Four-channel 4K30 or 1080p60 H.265/H.264 hardware encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "MPEG-TS"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs6304x-4k-30hz-4-hdmi-input-encoding-card.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MPEG-TS"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "conditions": "Per HDMI input"
+      "source_url": "https://www.tbsdtv.com/products/tbs6304x-4k-30hz-4-hdmi-input-encoding-card.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265/HEVC and H.264/AVC hardware encoding, 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 transport stream over PCIe for DVB software such as Tvheadend and DVBlast"
+  "os_support": "Windows and Linux, 64-bit and 32-bit drivers"
+  "audio": "HDMI embedded audio; MP2 encoding"
+  "dimensions": "13.8 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Input row states HDCP 1.4 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs6304x-4k-30hz-4-hdmi-input-encoding-card.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs6304x-4k-30hz-4-hdmi-input-encoding-card.html"
+    "title": "TBS6304X 4K30 4-HDMI input encoding card specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Both modes come from the page's explicit video-output list, not from combined maxima."
+"research_status": "documented"
+"research_group": "encoded_oem"

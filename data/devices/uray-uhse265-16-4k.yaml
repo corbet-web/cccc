@@ -1,0 +1,58 @@
+"id": "uray-uhse265-16-4k"
+"brand": "URayTech/URayCoder"
+"model": "UHSE265-16-4K"
+"category": "ip_encoder"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.szuray.com/h-pd-233.html"
+"summary": "Rack 16-channel HDMI plus SDI to IP encoder, 4K30 on HDMI and 1080p60 on SDI and HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "hdmi_input": "16 x HDMI with HDCP support, up to 4K"
+  "sdi_input": "16 x SDI, up to 1080p"
+  "passthrough": "No loop-out listed"
+  "capture_summary": "4K30 on HDMI and 1080p60 on HDMI and SDI, H.265/H.264/MJPEG over IP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI inputs; page maximum is 4K for HDMI and 1080p for SDI"
+      "source_url": "https://www.szuray.com/h-pd-233.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "Page maximum is 1080p for SDI"
+      "source_url": "https://www.szuray.com/h-pd-233.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264, MJPEG"
+  "encoded_host_output": "H.264/H.265 IP streams"
+  "os_support": "Web dashboard control; no host capture driver"
+"notes":
+  - "Page states maximum 60fps at 1080p and below with maximum 30fps at 4K; the two modes follow the HDMI and SDI input split."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Manufacturer lists HDCP input support for the HDMI inputs; protected-stream behavior not demonstrated"
+    "scope": "input"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.szuray.com/h-pd-233.html"
+"offers": []
+"sources":
+  - "url": "https://www.szuray.com/h-pd-233.html"
+    "title": "URayTech UHSE265-16-4K product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "encoded_oem"

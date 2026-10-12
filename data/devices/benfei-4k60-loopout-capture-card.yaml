@@ -1,0 +1,40 @@
+"id": "benfei-4k60-loopout-capture-card"
+"brand": "BENFEI"
+"model": "4K@60Hz HDMI to USB-C Video Capture Card with Loop Out"
+"category": "usb_capture"
+"manufacturer_url": "https://www.benfei.com/products/benfei-4k-60hz-hdmi-to-usb-c-video-capture-card-with-loop-out-1080p-60fps-low-latency-game-capture-device-for-streaming-gaming-switch-ps4-5-xbox-mac-laptop"
+"origin": "China"
+"summary": "1080p60 USB-C capture box with 4K60 HDMI loopout and microphone input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C; plug and play, no drivers"
+  "hdmi_input": "4K@60Hz input stated"
+  "passthrough": "4K@60Hz loopout while recording 1080p60"
+  "capture_summary": "1080p60 recording"
+  "onboard_encoding": "No H.264/H.265 documented"
+  "os_support": "Windows, Mac OS, Linux, iOS 17 and Android"
+  "audio": "Dedicated 3.5mm microphone port; aluminum alloy casing as heat sink"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.benfei.com/products/benfei-4k-60hz-hdmi-to-usb-c-video-capture-card-with-loop-out-1080p-60fps-low-latency-game-capture-device-for-streaming-gaming-switch-ps4-5-xbox-mac-laptop"
+      "evidence_type": "manufacturer"
+"notes":
+  - "No capture format, chipset or HDCP statement was found on the opened brand page, so none is recorded."
+"research_status": "documented"
+"sources":
+  - "url": "https://www.benfei.com/products/benfei-4k-60hz-hdmi-to-usb-c-video-capture-card-with-loop-out-1080p-60fps-low-latency-game-capture-device-for-streaming-gaming-switch-ps4-5-xbox-mac-laptop"
+    "title": "BENFEI 4K@60Hz HDMI to USB-C Video Capture Card with Loop Out product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims": []
+"chipset_claims": []
+"research_group": "Chinese consumer brands"

@@ -1,0 +1,32 @@
+"id": "bzbgear-bg-udaic-e14"
+"brand": "BZBGEAR"
+"model": "BG-UDAIC-E14"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-udaic-e14-1x4-4k60-uhd-18gbps-hdmi-splitter-distribution-amplifier-up-to-230ft-over-category-cable/"
+"origin": "US brand; manufacturing country not established"
+"summary": "1x4 4K60 HDMI splitter and extender kit over Cat6/6A/7 to 70 m with ARC, IR, RS-232 and loopout."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Splitter TX plus 4 RX; Cat6/6A/7 to 70 m; zero-latency transmission stated"
+  "hdmi_input": "HDMI 2.0 input with HDCP 2.2 to 4K60 (3840x2160@60) and 4096x2160@24/25; bandwidth figure not stated"
+  "passthrough": "HDMI loopout plus 4 remote outputs over cable"
+  "capture_summary": "No capture; 4K60 splitting and extension appliance"
+  "capture_modes": []
+  "audio": "ARC audio return and TOSLINK audio de-embedding on receivers"
+"notes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDCP 2.2 support listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-udaic-e14-1x4-4k60-uhd-18gbps-hdmi-splitter-distribution-amplifier-up-to-230ft-over-category-cable/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-udaic-e14-1x4-4k60-uhd-18gbps-hdmi-splitter-distribution-amplifier-up-to-230ft-over-category-cable/"
+    "title": "BZBGEAR BG-UDAIC-E14"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "tevii-g444"
+"brand": "Tevii"
+"model": "G444"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g444.html"
+"summary": "4K wireless HDMI extender with 4K60 HDR10 pass-through and 16 ms latency."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI 2.0 input with HDR support; pass-through timings 4K60, 4K30, 4K24, 1080p, 1080i, 720p and 480p"
+  "extension_output": "HDMI output on the receiver up to 4K60 with HDR10"
+  "wireless_link": "5 GHz 802.11ac 2T2R MIMO; up to 100 m in clear line of sight; latency as low as 16 ms; automatic pairing and channel selection"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 2.0 with HDCP 2.2 compliance."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/g444.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g444.html"
+    "title": "Tevii G444 4K Wireless HDMI Extender"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

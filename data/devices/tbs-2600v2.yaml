@@ -1,0 +1,44 @@
+"id": "tbs-2600v2"
+"brand": "TBS"
+"model": "2600V2"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2600v2-hd-sdi-video-encoder.html"
+"summary": "Discontinued single-input SDI streaming encoder; dual-stream H.265/H.264 encode to 1080p."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone appliance; 100/1000M Ethernet with web UI and Android app"
+  "sdi_input": "1x SDI input; input resolution to 1920x1080p60"
+  "passthrough": "Direct SDI output which can output original data"
+  "capture_summary": "Single-channel H.265/H.264 dual-stream IP encode to 1920x1080; per-size fps not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.265/H.264"
+      "bit_depth": null
+      "hdr": null
+      "source_url": "https://web.archive.org/web/20231216205937/https://www.tbsdtv.com/products/tbs2600v2-hd-sdi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265 main and H.264 baseline/main/high profile dual-stream encoding; 16 Kbps to 12 Mbps, CBR/VBR"
+  "encoded_host_output": "H.265/H.264 TS streams over HTTP, RTSP, RTMP, ONVIF, HLS and UDP multicast/unicast"
+  "os_support": "Standalone operation with web UI"
+  "audio": "SDI embedded and 3.5 mm audio with gain; AAC, MP3 and G.711 encoding"
+  "dimensions": "100 x 118 x 40 mm; 0.3 kg; 5 W"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20231216205937/https://www.tbsdtv.com/products/tbs2600v2-hd-sdi-video-encoder.html"
+    "title": "Archived TBS2600V2 HD-SDI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Live product page is gone; specs come from the 2023 archived vendor page."
+  - "Page gives a 5 to 60 fps range, a 1080p60 input ceiling and a 1920x1080 encode size without pairing them, so fps stays null."
+  - "No HDCP statement found in the fetched spec section."
+  - "Page states a direct SDI output which can output original data, recorded as passthrough."
+"research_status": "partial"
+"research_group": "encoded_oem"

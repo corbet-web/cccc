@@ -1,0 +1,36 @@
+"id": "blackmagic-studio-converter-10g"
+"brand": "Blackmagic Design"
+"model": "Studio Converter"
+"category": "extender"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagicstudiocamera"
+"summary": "Studio-end 10G copper Ethernet extender breaking a single Cat 6A camera link out to SDI with return feeds, talkback and remote camera power."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "ip"
+  "host_interface": "Standalone studio converter; 10G PoE RJ-45 camera link over Cat 6A plus 1G Ethernet for control and updates; USB-C for software"
+  "sdi_input": "2 x SDI return and program inputs with 1.5G, 3G, 6G and 12G rates; HD and Ultra HD to 2160p60"
+  "capture_summary": "No capture; copper extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband Ethernet IP-link transport"
+  "os_support": "Standalone operation; Camera Utility for firmware updates"
+  "audio": "Analog program audio in with headphone monitoring; talkback on SDI channels 13 to 16 plus analog talkback link"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicstudiocamera/techspecs"
+    "title": "Studio Camera technical specifications (Studio Converter section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagicstudiocamera"
+    "title": "Studio Camera lineup and Studio Converter overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Extenders record no capture modes; transport direction and reach are described in specs."
+  - "Exact product name is Blackmagic Studio Converter; the 10G suffix in the id distinguishes the copper Ethernet model."
+  - "The camera feed arrives over the 10G Ethernet IP link, so input_interfaces lists ip alongside sdi for the copper SDI inputs."
+"research_status": "documented"
+"research_group": "professional_capture"

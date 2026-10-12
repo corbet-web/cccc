@@ -1,0 +1,85 @@
+"id": "kiloview-fn-60"
+"brand": "Kiloview"
+"model": "FN-60"
+"category": "ip_encoder"
+"origin": "Changsha, China"
+"manufacturer_url": "https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/"
+"summary": "Rack 4K conversion card for RF02: 4Kp60 HDMI input to NDI HB/HX and SRT/RTMP/RTSP with loop out, decode back to HDMI, NAS recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Dual Gigabit Ethernet (second port internal to RF02); card powered by RF02; KiloLink Server Pro management"
+  "hdmi_input": "1x 4Kp60 HDMI input up to 3840x2160p60 plus 4096x2160p input support; 1x HDMI output for decoding or loop out"
+  "passthrough": "HDMI loop through for monitoring during encoding"
+  "capture_summary": "4Kp60 HDMI to NDI High Bandwidth, NDI HX2/HX3, SRT, RTMP or RTSP"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NDI High Bandwidth encode path; page states 4Kp60 HDMI input encoding to NDI HB with SpeedHQ; HDR, color space and color depth rows are device-global and not tied to this mode"
+      "source_url": "https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/"
+      "evidence_type": "manufacturer"
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "NDI HX2/HX3 or SRT/RTMP/RTSP encode path; page states 4Kp60 HDMI encoding with AVC/H.264 and HEVC/H.265 to those full-protocol streams"
+      "source_url": "https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "NDI"
+      "codec": "SpeedHQ"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i60 input with 1080i60 output encoding on NDI High Bandwidth; fps is the catalogue representation for interlaced input"
+      "source_url": "https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Interlaced 1080i60 input with 1080i60 output encoding on H.265; fps is the catalogue representation for interlaced input"
+      "source_url": "https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "SpeedHQ (NDI), AVC/H.264, HEVC/H.265"
+  "encoded_host_output": "NDI HB, NDI HX2/HX3 (encode and decode); SRT/RTSP/RTMP/HLS/UDP/RTP for encoding only"
+  "streaming_protocols": "NDI HB, NDI HX2/HX3, SRT, RTSP, RTMP, HLS, UDP, RTP"
+  "standalone_recording": "NAS network remote recording"
+  "decode_output": "Decodes 4K NDI streams to 4K HDMI output"
+  "audio": "NDI audio, AAC-LC"
+  "os_support": "KiloLink Server Pro centralized management via RF02"
+  "chassis": "Kiloview Cradle Series RF02 media center; not for RU01/RU03"
+  "power": "16 W max"
+  "dimensions": "328.90 x 76.84 x 8 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/"
+    "title": "Kiloview FN-50/FN-60 4K Bi-Directional Conversion Cards"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+    "notes": "Page: FN-50 12G-SDI, FN-60 4Kp60 HDMI; 4K encode to NDI HB/HX/SRT/RTMP/RTSP, decode back, HDR support row, NAS recording, RF02."
+"notes":
+  - "Only the FN-60 HDMI statements are used here; the FN-50 SDI sibling is recorded separately."
+  - "No HDCP statement was found in the opened vendor page; protected-input behavior is unknown."
+  - "SpeedHQ applies to the NDI High Bandwidth path; NDI HX2/HX3 use AVC/H.264 and HEVC/H.265. HDR, color space and color depth rows are device-global and not tied to 4Kp60 SpeedHQ."
+  - "Spec table lists 4096x2160p input support and 328.90x76.84x8 mm card dimensions; encoded output tops at 3840x2160p60, so no DCI-wide capture mode is recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

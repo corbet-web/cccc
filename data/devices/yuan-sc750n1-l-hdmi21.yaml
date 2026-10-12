@@ -4,14 +4,16 @@
 "category": "pcie_capture"
 "origin": "Taiwan"
 "manufacturer_url": "https://www.yuan.com.tw/product/6"
-"summary": "4K120raw capture and loop;8Kinput also advertised"
+"summary": "4K120 raw capture and loop; 8K input also advertised"
 "specs":
-  "onboard_encoding": "Manufacturerbuilt-in hardware encode N/A"
+  "input_interfaces":
+    - "hdmi"
+  "onboard_encoding": "Manufacturer built-in hardware encode N/A"
   "encoded_host_output": "Raw pixel data"
-  "host_interface": "PCIeGen3×8"
-  "hdmi_input": "HDMI2.1"
-  "passthrough": "8K60/4K120HDMI2.1loopthrough"
-  "capture_summary": "4K120raw capture and loop;8Kinput also advertised"
+  "host_interface": "PCIe Gen3 x8"
+  "hdmi_input": "HDMI 2.1"
+  "passthrough": "8K60 / 4K120 HDMI 2.1 loop-through"
+  "capture_summary": "4K120 raw capture and loop; 8K input also advertised"
   "capture_modes":
     - "width": 3840
       "height": 2160
@@ -20,9 +22,9 @@
       "codec": null
       "source_url": "https://www.yuan.com.tw/product/6"
       "evidence_type": "manufacturer"
-  "os_support": "Windows/Linux4.8+;ARM/Jetsonselectedmodels"
-  "audio": "Stereo16bit32–48kHz"
-  "dimensions": "120×68.9mm"
+  "os_support": "Windows / Linux 4.8+; ARM / Jetson selected models"
+  "audio": "Stereo 16-bit 32-48 kHz"
+  "dimensions": "120x68.9 mm"
 "chipset_claims": []
 "hdcp_claims": []
 "offers":
@@ -42,9 +44,10 @@
   - "url": "https://www.yuan.com.tw/product/6"
     "title": "SC750N1-L HDMI2.1 specifications"
     "kind": "manufacturer"
-    "checked_at": "2026-10-10"
+    "checked_at": "2026-10-11"
     "notes": ""
 "notes":
-  - "Manufacturer resolution list includes3840x2160 and4096x2160 at120fps. Per-format120fps limits are not separately tabulated."
+  - "Manufacturer resolution list includes 3840x2160 and 4096x2160 at 120fps. Per-format 120fps limits are not separately tabulated."
+  - "Spec tab re-checked 2026-10-11: 7680x4320 at up to 60fps input timings, HDMI 2.1 loop-through, 4:4:4 8-bit RGB and 10-bit P010 capture / preview formats listed."
 "research_status": "partial"
 "research_group": "professional_capture"

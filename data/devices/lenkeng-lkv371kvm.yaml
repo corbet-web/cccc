@@ -1,0 +1,26 @@
+"id": "lenkeng-lkv371kvm"
+"brand": "Lenkeng"
+"model": "LKV371KVM"
+"category": "extender"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.lenkeng.com/p_detail/98/type/types"
+"summary": "1080p60 HDMI KVM extender pair over a single CAT5/5e/6 cable with HDMI loop-out."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX and RX pair for uncompressed extension"
+  "hdmi_input": "HDMI input; ceiling uncompressed 1080p60"
+  "conversion": "Uncompressed point-to-point extension over a single CAT5/5e/6 cable; transmitter loop-out for a local display; USB keyboard and mouse control at the receiver"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.lenkeng.com/p_detail/98/type/types"
+    "title": "LKV371KVM KVM extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor product page carries specifications mainly as images and the description text is truncated, so distance, power, dimensions and HDCP details are not confirmed from the consulted text; the title advertises 120M while the keywords mention 60 m and 50 m reaches."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

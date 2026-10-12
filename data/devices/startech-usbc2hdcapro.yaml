@@ -1,0 +1,50 @@
+"id": "startech-usbc2hdcapro"
+"brand": "StarTech.com"
+"model": "USBC2HDCAPRO"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/usbc2hdcapro"
+"summary": "USB 3.0 HDMI capture box bundled with USB-C and USB-A host cables; records 1080p60 with Windows/macOS software or raw DirectShow output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 device (USB-B port) with included USB-C to USB-B and USB-A to USB-B cables; Thunderbolt 3 hosts supported"
+  "hdmi_input": "HDMI input with 3.5 mm stereo line input for voice-over audio"
+  "passthrough": "HDMI pass-through port for monitoring while capturing"
+  "capture_summary": "1080p60 capture; H.264 software encode or raw DirectShow"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "H.264 encode via included software, or raw video via DirectShow software such as OBS"
+      "source_url": "https://media.startech.com/cms/pdfs/usbc2hdcapro_datasheet.pdf"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 via included software; raw/lossless output to DirectShow software"
+  "os_support": "Windows and macOS software included; macOS software does not support video streaming"
+  "audio": "HDMI audio plus separate 3.5 mm stereo input"
+  "dimensions": "92 x 58 x 28 mm; 88 g; aluminum enclosure"
+"chipset_claims":
+  - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
+    "source_url": "https://media.startech.com/cms/pdfs/usbc2hdcapro_datasheet.pdf"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/usbc2hdcapro"
+    "title": "StarTech.com USBC2HDCAPRO HDMI to USB-C capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/usbc2hdcapro_datasheet.pdf"
+    "title": "StarTech.com USBC2HDCAPRO datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Functionally the USB-C-cabled sibling of the USB32HDCAPRO; the capture unit itself is a USB 3.0 (USB-B) device."
+  - "No HDCP statement found in the datasheet, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

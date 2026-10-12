@@ -1,0 +1,140 @@
+"id": "velocap-hdr-tbox-sdi"
+"brand": "Velocap"
+"model": "HDR TBox SDI (D650)"
+"category": "standalone_recorder"
+"origin": "Polish seller brand; OEM hardware origin not independently verified"
+"manufacturer_url": ""
+"summary": "Standalone 1080p30 H.264 recorder with HDMI, 3G/HD/SD-SDI and composite inputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+    - "analog"
+  "host_interface": "Micro USB 2.0 PC capture via bundled software up to 1080p30"
+  "hdmi_input": "HDMI input accepting 4K30 sources; records scaled to 1080p/720p"
+  "sdi_input": "SD-SDI 480i/576i, HD-SDI 720p60/1080i60/1080p30, 3G-SDI 1080p50/60; records scaled to 1080p/720p"
+  "passthrough": "HDMI loop output with 720x480, 720x576, 720p/1080p, 2560x1040p30 and 4096x2160p30 timings listed"
+  "capture_summary": "1080p30 and 720p60 H.264 local files from any input; matching PC rates via software"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "SDI input scaled to the two recording formats"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "SDI input scaled to the two recording formats"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Composite AV input scaled up to the two recording formats"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "standalone storage"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "analog"
+      "conditions": "Composite AV input scaled up to the two recording formats"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture via bundled software; rate from the device-level PC table, which is not split per input; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "hdmi"
+      "conditions": "PC capture via bundled software; rate from the device-level PC table, which is not split per input; transfer codec not stated"
+      "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+      "evidence_type": "seller"
+  "onboard_encoding": "H.264/MPEG-4 AVC with AAC in MP4; up to 16 Mbps local and 17.5 Mbps PC rates stated"
+  "encoded_host_output": "PC capture 1080p30, 720p60/30, 640x480p60, 480p60 and 576p50 via bundled software; transfer codec not split from local encoding"
+  "standalone_recording": "USB storage to 2 TB; loop and scheduled recording modes"
+  "hdr_capture": "unknown"
+  "hdr_passthrough": "unknown"
+  "vrr": "unknown"
+  "audio": "HDMI/SDI/AV audio with microphone input; AAC"
+  "os_support": "PC capture on Windows via bundled software"
+  "dimensions": "115 x 110 x 25 mm; 180 g"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Seller states HDCP 2.0 support; protected-capture behavior not established"
+    "scope": "unspecified"
+    "source_url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+    "evidence_type": "seller"
+    "status": "unknown"
+"offers": []
+"sources":
+  - "url": "https://c4i.com.pl/produkt/grabbery-hdmi-ybpbr-cv-usb-wideo/hdr-tbox-sdi-grabber-3g-hd-sd-sdi-hdmi-av/"
+    "title": "C4i HDR TBox SDI (D650)"
+    "kind": "seller"
+    "checked_at": "2026-10-11"
+    "notes": "Seller brand field lists HDR and Velocap."
+"notes":
+  - "Only SDI recorder in the Velocap/HDR house lineup; HDMI 4K30 and all SDI rates funnel into 1080p30 or 720p60 files."
+  - "PC modes use the seller device-level PC table, which also lists 720p30, 640x480p60, 480p60 and 576p50; those rates are kept in the encoded_host_output text only."
+"research_status": "documented"
+"research_group": "encoded_oem"

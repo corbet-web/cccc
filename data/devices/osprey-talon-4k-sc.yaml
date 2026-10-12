@@ -1,0 +1,65 @@
+"id": "osprey-talon-4k-sc"
+"brand": "Osprey Video"
+"model": "Talon 4K-SC"
+"category": "ip_encoder"
+"origin": "United States"
+"manufacturer_url": "https://www.ospreyvideo.com/talon-encoders"
+"summary": "Single-channel 12G-SDI and HDMI 2.0 streaming encoder; 4K DCI 60 H.264/H.265 with non-HDCP HDMI input."
+"specs":
+  "input_interfaces":
+    - "sdi"
+    - "hdmi"
+  "host_interface": "Gigabit Ethernet; standalone appliance with web UI and REST API"
+  "hdmi_input": "1 HDMI 2.0 input, non-HDCP; 8 embedded audio channels"
+  "sdi_input": "1 12G-SDI input with loopout; 16 embedded audio channels"
+  "passthrough": "12G-SDI loopout of the SDI input"
+  "capture_summary": "4K DCI to 60 fps H.264/H.265 to 100 Mbps; 1080p to 60 fps"
+  "capture_modes":
+    - "width": 4096
+      "height": 2160
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": null
+      "conditions": "Encoder-level ceiling; the page does not split 4K rates per input"
+      "source_url": "https://www.ospreyvideo.com/talon-encoders"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": null
+      "conditions": "Encoder-level ceiling; the page does not split HD rates per input"
+      "source_url": "https://www.ospreyvideo.com/talon-encoders"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 (AVC) and H.265 (HEVC) to 100 Mbps, VBR and CBR"
+  "encoded_host_output": "H.264/H.265 over RTMP(S), UDP, RTP, RTSP, Zixi, SRT and WHIP; simultaneous MP4 file save"
+  "os_support": "Standalone appliance; browser-based control"
+  "audio": "Embedded SDI and HDMI audio; AAC-LC and OPUS encoding; 44.1 and 48 kHz"
+  "hdr_capture": "HDR (HLG) listed for SDI only with REC 2020 and REC 709; not tied to a specific encode mode, so mode HDR is left null"
+  "dimensions": "5.5 x 5.5 x 1.5 in"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "The vendor lists the HDMI 2.0 input as non-HDCP."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.ospreyvideo.com/talon-encoders"
+"offers": []
+"sources":
+  - "url": "https://www.ospreyvideo.com/talon-encoders"
+    "title": "Talon desktop encoders product page (4K-SC, SKU 96-02025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Mode inputs are left null because the page states encoder-level format ceilings for a single concurrent input channel without per-input splits; the SDI/HDMI input list is preserved in specs."
+  - "Interlaced encoding is supported only HEVC point-to-point between Talon encoders/decoders and validated third-party decoders or CDNs."
+"research_status": "documented"
+"research_group": "professional_capture"

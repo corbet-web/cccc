@@ -1,0 +1,31 @@
+"id": "blackmagic-2110-ip-mini-ip-to-hdmi"
+"brand": "Blackmagic Design"
+"model": "2110 IP Mini IP to HDMI"
+"category": "ip_decoder"
+"origin": "Australia"
+"manufacturer_url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+"summary": "Pocket-size SMPTE-2110 to HDMI monitoring receiver powered over 10G Ethernet for displays to 2160p60."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "conversion": "SMPTE-2110 IP video and audio to HDMI output for monitors and TVs up to 2160p60"
+  "max_format": "2160p60"
+  "audio": "16 channels embedded audio on the 2110 IP stream"
+  "host_interface": "Compact receiver powered via 10G Ethernet PoE with DC supply included; USB-C for configuration"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter/techspecs"
+    "title": "2110 IP Converter technical specifications (Mini IP to HDMI section)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.blackmagicdesign.com/products/blackmagic2110ipconverter"
+    "title": "2110 IP Converters lineup and model overview"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Decode-only receiver, so recorded as IP decoder rather than converter."
+"research_status": "documented"
+"research_group": "professional_capture"

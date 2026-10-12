@@ -1,0 +1,34 @@
+"id": "startech-vid2vgatv2"
+"brand": "StarTech.com"
+"model": "VID2VGATV2"
+"category": "converter"
+"origin": "Canada"
+"manufacturer_url": "https://www.startech.com/en-us/audio-video-products/vid2vgatv2"
+"summary": "Composite/S-Video to VGA/component scan converter with scaler, OSD and dip switches; outputs to 1080p50/60 or PC to 1600x1200 with 50/60 Hz conversion."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone scaler; AC adapter included"
+  "passthrough": "VGA output, or component RCA via included breakout cable; no analog loop-through"
+  "capture_summary": "No capture; composite/S-Video scaling conversion to VGA/component, HDTV to 1080p or PC to 1600x1200"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; scaler conversion with 50/60 Hz frame-rate conversion"
+  "os_support": "Standalone operation; NTSC and PAL input"
+  "audio": "No audio conversion"
+  "dimensions": "11.2 x 6.4 x 2.6 cm; 86 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.startech.com/en-us/audio-video-products/vid2vgatv2"
+    "title": "StarTech.com VID2VGATV2 composite/S-Video to VGA scan converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://media.startech.com/cms/pdfs/vid2vgatv2_datasheet.pdf"
+    "title": "StarTech.com VID2VGATV2 datasheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-powered successor VID2VGATV3 has its own record; output list includes 480p/576p/720p/1080p HDTV plus 1600x1200-class PC timings."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

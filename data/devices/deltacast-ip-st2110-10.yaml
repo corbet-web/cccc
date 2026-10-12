@@ -1,0 +1,51 @@
+"id": "deltacast-ip-st2110-10"
+"brand": "Deltacast"
+"model": "DELTA-ip-ST2110 10"
+"category": "ip_decoder"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/ip-cards/smpte-st-2110-capture-card/"
+"summary": "4-channel SMPTE ST 2110 IP capture card with dual 10GbE and UHD to 2160p50."
+"specs":
+  "host_interface": "PCIe Gen2 x8; low-profile, half-length"
+  "ip_input": "4-channel IP capture; dual 10GbE SFP (media plus ST2022-7 redundancy); PTP AES67 and SMPTE 2059-2"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "ST 2110-20 video to 4 streams, 2110-21 wide receiver, 2110-30 audio, 2110-40 ancillary; UHD to 2160p50"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 50
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "UHD 3840x2160 and 4096x2160 listed to 2160p50; 59.94 and 60 not stated. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/ip-cards/smpte-st-2110-capture-card/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080i, 1080p and 1080psf listed from 23.98 to 60."
+      "source_url": "https://www.deltacast.tv/products/developer-products/ip-cards/smpte-st-2110-capture-card/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "IP-to-host receive path; no H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "input_interfaces":
+    - "ip"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/ip-cards/smpte-st-2110-capture-card/"
+    "title": "DELTA-ip-ST2110 10 product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No baseband SDI or HDMI I/O on this card."
+  - "Transmit-only sibling DELTA-ip-ST2110 01 is out of scope and not recorded."
+  - "No HDR or HDCP behaviour is stated on the vendor page, so neither is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

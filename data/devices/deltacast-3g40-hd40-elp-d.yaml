@@ -1,0 +1,51 @@
+"id": "deltacast-3g40-hd40-elp-d"
+"brand": "Deltacast"
+"model": "DELTA-3G40-hd40-elp-d"
+"category": "pcie_capture"
+"origin": "Belgium"
+"manufacturer_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g40-hd40-elp-d/"
+"summary": "8-channel mixed SDI capture card with DIN connectors; 4K 3840 to 2160p60 listed."
+"specs":
+  "host_interface": "PCIe Gen2 x4; low-profile, half-length"
+  "sdi_input": "8-channel SDI capture; DIN 1.0/2.3; interfaces 3G Level A and B-DL, HD-SDI, Dual-Link HD-SDI and SD-SDI with no per-port split stated"
+  "passthrough": "No loop-through output documented"
+  "capture_summary": "4K 3840x2160 to 2160p60 listed; 1080p60 listed"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "4K 3840x2160 listed to 2160p60; no 4096x2160 line. Interfaces are 3G Level A and B-DL, HD, Dual-Link HD and SD with no Quad-Link, teaming, 2SI or Square Division statement. No per-mode HDR statement, so HDR is left null."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g40-hd40-elp-d/"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "conditions": "1080p60 listed with 59.94/50 Level A and B variants."
+      "source_url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g40-hd40-elp-d/"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Raw ingest path; no onboard H.264/H.265 output documented"
+  "os_support": "Not stated on the product page"
+  "audio": "Up to 16 channels per HD link or 32 per 3G link per family spec"
+  "input_interfaces":
+    - "sdi"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.deltacast.tv/products/developer-products/sdi-capture-cards/delta-3g40-hd40-elp-d/"
+    "title": "DELTA-3G40-hd40-elp-d product page and specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page carries a banner that the card is no longer recommended for new designs."
+  - "No HDCP behaviour is stated on the vendor page, so none is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

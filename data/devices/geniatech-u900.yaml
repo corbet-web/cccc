@@ -1,0 +1,48 @@
+"id": "geniatech-u900"
+"brand": "Geniatech"
+"model": "U900"
+"category": "usb_capture"
+"manufacturer_url": "https://www.geniatech.com/product/u900/"
+"origin": "China, Shenzhen"
+"summary": "USB HDMI capture dongle with 4K30 input and compressed 1080p30 UVC output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 per the spec table and the store comparison table; page bullets also mention USB 3.0"
+  "hdmi_input": "HDMI 1.4b, unencrypted, up to 3840x2160 at 30 Hz"
+  "passthrough": "No loop output documented"
+  "capture_summary": "4K30 input with compressed 1080p30 UVC video and UAC audio output"
+  "onboard_encoding": "Hardware compression stated; output codec not named"
+  "os_support": "Windows 7 and Windows 10 32-bit and 64-bit; Mac OS X 10.13 and above; Ubuntu 14.0 and above"
+  "audio": "L-PCM 16-bit, 20-bit and 24-bit at 32, 44.1 and 48 kHz"
+  "dimensions": "81 x 29 x 13 mm; 10 g"
+  "uvc_uac": "UVC stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.geniatech.com/product/u900/"
+      "evidence_type": "manufacturer"
+"notes":
+  - "The page headline promises capture up to 4K30, but the spec table limits the U900 itself to compressed 1080p30 output; 4K output belongs to the U900 Pro variant recorded separately."
+  - "The vendor address footer places Geniatech in Shenzhen International Innovation Valley, Shenzhen."
+"sources":
+  - "url": "https://www.geniatech.com/product/u900/"
+    "title": "Geniatech U900/U900Pro HDMI video capture device page with spec table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"hdcp_claims":
+  - "statement": "Vendor specifies the HDMI 1.4b input as unencrypted."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.geniatech.com/product/u900/"
+"chipset_claims": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "tevii-g400"
+"brand": "Tevii"
+"model": "G400"
+"category": "extender"
+"origin": "Taiwan brand; manufacturing origin unverified"
+"manufacturer_url": "https://www.tevii.com/g400.html"
+"summary": "4K wireless HDMI extender with 4K60 output on the receiver and up to 150 m transmission."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless TX and RX pair; no computer required"
+  "hdmi_input": "HDMI 2.0 input with HDR support; pass-through timings 4K60, 4K50, 4K30, 4K24, 1080p60, 1080p50, 720p60 and 720p50"
+  "extension_output": "HDMI output on the receiver up to 4K60; one transmitter multicasts to up to 4 receivers"
+  "wireless_link": "5 GHz 802.11ac 2T2R MIMO; up to 150 m in clear line of sight; about 100 ms latency; automatic pairing and channel selection"
+  "capture_summary": "Extension-only: no capture path, so no capture modes are recorded"
+  "capture_modes": []
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor lists HDMI 2.0 with HDCP 2.2 compliance."
+    "scope": "unspecified"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tevii.com/g400.html"
+"offers": []
+"sources":
+  - "url": "https://www.tevii.com/g400.html"
+    "title": "Tevii G400 4K Wireless HDMI Extender"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "An extender pair for wireless display extension, not a capture device, so no capture modes are recorded."
+"research_status": "documented"
+"research_group": "encoded_oem"

@@ -1,0 +1,60 @@
+"id": "tbs-2640v2"
+"brand": "TBS"
+"model": "2640V2"
+"category": "ip_encoder"
+"origin": "China, Shenzhen"
+"manufacturer_url": "https://www.tbsdtv.com/products/tbs2640v2-8-or-16-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+"summary": "Multi-channel HDMI or SDI streaming encoder; HDMI inputs encode 4K30 and SDI inputs 1080p60 in H.265/H.264."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone 2U appliance; Ethernet with web GUI"
+  "hdmi_input": "8 or 16x HDMI 1.4 inputs; timings to 3840x2160p30"
+  "sdi_input": "16x SDI variant; SD/HD/3G-SDI timings to 1920x1080p60 Level A and B; SDI loop out"
+  "capture_summary": "HDMI variant 4K30 or SDI variant 1080p60 H.264/H.265 IP encode, 8-bit 4:2:0"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "HDMI-input variant"
+      "source_url": "https://www.tbsdtv.com/products/tbs2640v2-8-or-16-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": 8
+      "hdr": null
+      "input": "sdi"
+      "conditions": "SDI-input variant"
+      "source_url": "https://www.tbsdtv.com/products/tbs2640v2-8-or-16-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264/H.265 encoding; 0.3 to 20 Mbps, CBR/VBR/EVBR"
+  "encoded_host_output": "H.264/H.265 over HTTP, HLS, RTSP, SRT, RTP/UDP and RTMP/RTMPS"
+  "os_support": "Standalone operation with web GUI"
+  "audio": "HDMI or SDI embedded audio plus 3.5 mm line in; MP2 encoding"
+  "dimensions": "2U rack; under 90 W"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI input row states HDCP 1.4 supported."
+    "scope": "capture"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.tbsdtv.com/products/tbs2640v2-8-or-16-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+"offers": []
+"sources":
+  - "url": "https://www.tbsdtv.com/products/tbs2640v2-8-or-16-channels-4k-h.265-or-h.264-hdmi-video-encoder.html"
+    "title": "TBS2640V2 8/16-channel 4K H.265/H.264 HDMI video encoder specifications"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDMI and SDI are separate product variants sharing one page; each mode carries its variant input."
+"research_status": "documented"
+"research_group": "encoded_oem"

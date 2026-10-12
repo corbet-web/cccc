@@ -1,0 +1,32 @@
+"id": "ezcap-328"
+"brand": "ezcap"
+"model": "328 QUADA Live Switch"
+"category": "usb_capture"
+"origin": "Shenzhen, China"
+"manufacturer_url": "https://www.ezcap.com/ezcap328"
+"summary": "Four-HDMI live switch presenting program output as a USB webcam."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.1 Gen1 webcam output"
+  "hdmi_input": "4x HDMI"
+  "passthrough": "HDMI program output stated"
+  "capture_summary": "1080p-class USB output; resolutions and formats listed separately without combinations"
+  "capture_modes": []
+  "os_support": "Not stated"
+  "dimensions": "240 x 129 x 35 mm; 450 g"
+  "audio": "Audio mixing stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.ezcap.com/ezcap328"
+    "title": "ezcap328 QUADA Live Switch official product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page lists output resolutions up to 1080p60 and USB formats NV12, YUY2 and RGB separately, so no capture mode is combined from them."
+  - "Operating system support is not stated on the page."
+  - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

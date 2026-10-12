@@ -1,0 +1,35 @@
+"id": "rgblink-msp405"
+"brand": "RGBlink"
+"model": "MSP 405 601-0405-01-1"
+"category": "converter"
+"origin": "China, Xiamen"
+"manufacturer_url": "https://www.rgblink.com/most-popular/msp-405-1.html"
+"summary": "12G-SDI, 4K HDMI and fiber converter: any one input converts to the other two outputs at up to 2160p60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "sdi"
+  "host_interface": "Standalone; USB-C power at 12 V/1.5 A; RJ45 LAN for control; 2.4-inch touch LCD; DIP switch"
+  "hdmi_input": "One HDMI 2.0b input and one HDMI output to 2160p60; DVI and VGA conversion via included adapter cables"
+  "sdi_input": "One BNC SDI input and one BNC output (multiplexed with input) in HD/3G/6G/12G-SDI to 2160p60"
+  "passthrough": "One LC fiber input and one LC fiber output; any one of HDMI, SDI or fiber converts to the other two"
+  "capture_summary": "Zero-delay FPGA protocol conversion only; no capture, recording or streaming"
+  "capture_modes": []
+  "onboard_encoding": "No encoding; high-performance FPGA pure-hardware protocol conversion"
+  "audio": "3.5 mm line in and line out with audio playback and embedding"
+  "dimensions": "147.9 x 98.4 x 53.8 mm; 500 g"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.rgblink.com/most-popular/msp-405-1.html"
+    "title": "MSP 405 12G SDI, 4K HDMI and fiber signal converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The fiber path is outside the input_interfaces vocabulary (hdmi, sdi, displayport, dvi, vga, analog, ip) and is described here: single-mode fiber to 50000 m, multi-mode to 700 m; 12G-SDI cable to 70 m."
+  - "No scaling claim is stated; conversion is protocol-only at up to 3840x2160p60."
+  - "Battery-case, 4-unit rack (pro) and 2-unit rack (premier) mechanical variants share the same conversion specs."
+  - "No HDCP statement was found for this model, so no HDCP claim is recorded."
+"research_status": "documented"
+"research_group": "professional_capture"

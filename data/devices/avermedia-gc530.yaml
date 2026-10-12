@@ -1,0 +1,46 @@
+"id": "avermedia-gc530"
+"brand": "AVerMedia"
+"model": "Game Recorder HD II GC530"
+"category": "standalone_recorder"
+"origin": "Taiwan"
+"manufacturer_url": "https://www.avermedia.com/tw/product-detail/C285"
+"summary": "Standalone TV/game recorder box: 1080p30 H.264 capture to USB or SATA storage with 1080p60 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone (Ethernet 10/100 Base-T)"
+  "hdmi_input": "HDMI / Component plus RCA audio; 3.5 mm microphone"
+  "passthrough": "1080p60 (max input and pass-through)"
+  "capture_summary": "1080p30"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "input": "hdmi"
+      "source_url": "https://www.avermedia.com/tw/product-detail/C285"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware encoding; MP4 (H.264, AAC)"
+  "standalone_storage": "USB 2.0/3.0 drive or 2.5 inch SATA drive (NTFS with MBR table; no NAS, hubs, FAT or drives over 2 TB)"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor spec table notes HDCP protected content cannot be recorded."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.avermedia.com/tw/product-detail/C285"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.avermedia.com/tw/product-detail/C285"
+    "title": "Game Recorder GC530 specifications (Taiwan)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.4gamer.net/games/234/G023421/20170602054/"
+    "title": "2017 Computex coverage mapping AVT-C285 to overseas GC530 (Japanese press)"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Sold in Japan as Game Recorder HD II AVT-C285; same hardware, so no separate record was created."
+"research_status": "documented"
+"research_group": "professional_capture"

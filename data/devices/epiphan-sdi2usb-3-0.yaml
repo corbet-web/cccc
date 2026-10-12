@@ -1,0 +1,103 @@
+"id": "epiphan-sdi2usb-3-0"
+"brand": "Epiphan Video"
+"model": "SDI2USB 3.0"
+"category": "usb_capture"
+"origin": "Canada"
+"manufacturer_url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+"summary": "USB 3.0 frame grabber for SDI up to 1920x1200; 1080p at 60 fps in YUV 4:2:0 or 30 fps in RGB24."
+"specs":
+  "host_interface": "USB 3.0, USB 2.0"
+  "input_interfaces":
+    - "sdi"
+  "sdi_input": "3G-SDI, HD-SDI and SD-SDI; video modes up to 1920x1200 with custom resolutions"
+  "capture_summary": "Up to 1920x1200 input; 1920x1080 at 60 fps in YUV 4:2:0 or 30 fps in RGB24"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "YUV 4:2:0"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 60
+      "format": "RGB24"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "os": null
+      "input": "sdi"
+      "conditions": "USB 3.0 connection"
+      "source_url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed output to host; no onboard H.264/H.265 output documented"
+  "os_support": "Windows 10"
+  "audio": "16-bit PCM input at 32 kHz, 44.1 kHz and 48 kHz sampling rates"
+  "dimensions": "90 mm x 60 mm x 23 mm"
+"chipset_claims": []
+"hdcp_claims": []
+"sources":
+  - "url": "https://www.epiphan.com/products/sdi2usb-3-0/tech-specs"
+    "title": "SDI2USB 3.0 tech specs"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"offers": []
+"notes":
+  - "Spec table gives one frame rate per resolution for each of two color spaces, so each recorded mode keeps its stated color space."
+  - "Vendor states the update rate is independent of video content on a USB 3.0 connection."
+"research_status": "documented"
+"research_group": "professional_capture"

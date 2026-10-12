@@ -1,0 +1,59 @@
+"id": "aja-ipt-10g2-sdi"
+"brand": "AJA Video Systems"
+"model": "IPT-10G2-SDI"
+"category": "ip_encoder"
+"manufacturer_url": "https://www.aja.com/products/ipt-10g2-sdi"
+"origin": "United States"
+"summary": "Standalone bridge taking 3G-SDI input with embedded audio to uncompressed SMPTE ST 2110 over 10 GigE."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone Mini-Converter; 2x SFP+ 10 GigE media cages plus USB eMini-Setup"
+  "sdi_input": "1x 3G-SDI BNC input (single source, with loop-through) to 1080 60p, 4:2:2 10-bit YCbCr"
+  "passthrough": "1x SDI loop output; conversion-only path to IP"
+  "capture_summary": "SDI essence encapsulated to SMPTE ST 2110 with ST 2022-7 hitless redundancy; HD to 60p"
+  "capture_modes":
+    - "width": 2048
+      "height": 1080
+      "fps": 60
+      "format": "SMPTE ST 2110 (uncompressed)"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input; 2K to 60p per vendor format table"
+      "source_url": "https://www.aja.com/products/ipt-10g2-sdi"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "SMPTE ST 2110 (uncompressed)"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "sdi"
+      "conditions": "3G-SDI input to 1080 60p"
+      "source_url": "https://www.aja.com/products/ipt-10g2-sdi"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "ST 2110 encapsulation of uncompressed essence; no H.264/H.265 stated"
+  "encoded_host_output": "SMPTE ST 2110 over 10 GigE (2x SFP+, SFPs not included)"
+  "audio": "Up to 16-channel SDI embedded audio into the ST 2110 stream, or stereo from dual RCA inputs"
+  "os_support": "eMini-Setup on macOS/Windows for network setup; no host capture driver"
+"notes":
+  - "SDI counterpart of IPT-10G2-HDMI, which is recorded separately."
+  - "1080i, 720p and SD timings are listed in the specs but not recorded as modes."
+  - "No HDCP or HDR statement was found in the opened vendor specs."
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.aja.com/products/ipt-10g2-sdi"
+    "title": "IPT-10G2-SDI product page (SDI input, ST 2110 output)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.aja.com/products/ipt-10g2-sdi/spec-sheet.pdf"
+    "title": "IPT-10G2-SDI spec sheet"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "professional_capture"

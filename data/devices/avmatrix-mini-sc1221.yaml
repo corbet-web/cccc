@@ -1,0 +1,31 @@
+"id": "avmatrix-mini-sc1221"
+"brand": "AVMATRIX"
+"model": "Mini SC1221"
+"category": "converter"
+"origin": "China"
+"manufacturer_url": "https://www.avmatrix.com/products/hdmi-to-3g-sdi-mini-converter/"
+"summary": "Pocket-size HDMI to dual SDI mini converter with full-size connectors."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI input converted to dual SDI outputs stated"
+  "passthrough": "No loop-out stated; one HDMI input to dual SDI outputs"
+  "capture_summary": "No capture; one-way HDMI to SDI mini conversion appliance"
+  "capture_modes": []
+  "onboard_encoding": "Not applicable; baseband conversion"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.avmatrix.com/products/hdmi-to-3g-sdi-mini-converter/"
+    "title": "AVMATRIX Mini SC1221 HDMI to SDI mini converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Vendor page text states no maximum resolution; 3G-SDI naming alone is not recorded as a 1080p60 timing."
+  - "Function/parameter tabs are spec images and were not transcribed."
+  - "No HDCP statement found on the vendor page."
+"research_status": "partial"
+"research_group": "professional_capture"

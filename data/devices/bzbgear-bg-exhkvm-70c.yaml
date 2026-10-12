@@ -1,0 +1,33 @@
+"id": "bzbgear-bg-exhkvm-70c"
+"brand": "BZBGEAR"
+"model": "BG-EXHKVM-70C"
+"category": "extender"
+"manufacturer_url": "https://bzbgear.com/product/bg-exhkvm-70c-4k-uhd-hdmi-and-kvm-extender-with-zero-latency-up-to-230ft-support-hdr-and-arc/"
+"origin": "US brand; manufacturing country not established"
+"summary": "4K60 HDR10 HDMI and USB KVM extender over Cat6/6a/7 to 70 m with zero latency, loopout and S/PDIF audio de-embedding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "TX plus RX kit; single Cat6/6a/7 to 70 m; USB 2.0 KVM"
+  "hdmi_input": "HDMI input to 4K60 HDR10"
+  "passthrough": "HDMI receiver output to 4K60; HDMI loopout on the transmitter for an additional display; zero-latency transmission stated"
+  "capture_summary": "No capture; 4K60 HDMI and KVM extension appliance"
+  "capture_modes": []
+  "audio": "S/PDIF audio de-embedding; LPCM, DTS-HD, DTS-Audio and Dolby Digital 5.1CH listed"
+"notes":
+  - "The product page title mentions ARC but the page body and tech specs describe S/PDIF and optical audio de-embedding only, with no ARC function; ARC is not claimed here."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "HDMI 2.0a with HDCP 2.2 and HDCP 1.4 compatibility listed; protected transport not demonstrated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://bzbgear.com/product/bg-exhkvm-70c-4k-uhd-hdmi-and-kvm-extender-with-zero-latency-up-to-230ft-support-hdr-and-arc/"
+"offers": []
+"sources":
+  - "url": "https://bzbgear.com/product/bg-exhkvm-70c-4k-uhd-hdmi-and-kvm-extender-with-zero-latency-up-to-230ft-support-hdr-and-arc/"
+    "title": "BZBGEAR BG-EXHKVM-70C"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-oem-frontends"

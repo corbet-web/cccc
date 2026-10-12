@@ -1,0 +1,60 @@
+"id": "clearclick-hd-video-capture-box-ultimate-2-0"
+"brand": "ClearClick"
+"model": "HD Video Capture Box Ultimate 2.0 (Second Generation)"
+"category": "standalone_recorder"
+"manufacturer_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-2-0-record-and-stream-video-from-hdmi-and-av-video-sources-no-computer-required"
+"origin": "Brand origin not verified"
+"summary": "Standalone recorder with 7-inch LCD for HDMI sources up to 4K30 input and 1080p60 recording plus AV sources at SD resolution."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+    - "vga"
+  "host_interface": "Standalone recording to USB drive or SD card; PC streaming stated"
+  "hdmi_input": "HDMI input up to 4K30; 4K60 sources not supported"
+  "vga_input": "YPbPr and VGA recording stated; recording resolution unstated"
+  "passthrough": "Pass-through mentioned only in the HDCP exclusion; no passthrough resolution stated"
+  "capture_summary": "Up to 1080p60 from HDMI; up to 720x480 from AV and SD sources"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-2-0-record-and-stream-video-from-hdmi-and-av-video-sources-no-computer-required"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": null
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "AV or SD source"
+      "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-2-0-record-and-stream-video-from-hdmi-and-av-video-sources-no-computer-required"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 files; video codec unstated"
+  "audio": "Microphone input for overlaying extra audio"
+  "os_support": "PC streaming with OBS only; Mac and XSplit not supported"
+"notes":
+  - "Input maxima (4K30) are kept separate from the recording maxima (1080p60)."
+  - "YPbPr is covered by the analog interface in the catalogue vocabulary; VGA is listed separately. No YPbPr or VGA recording resolution is stated, so no further modes are recorded."
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor says the device does not display, record or stream from content-protected or copyrighted HDMI sources and does not handle HDCP-enabled sources."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "source_url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-2-0-record-and-stream-video-from-hdmi-and-av-video-sources-no-computer-required"
+    "evidence_type": "manufacturer"
+"offers": []
+"sources":
+  - "url": "https://www.clearclick.com/products/hd-video-capture-box-ultimate-2-0-record-and-stream-video-from-hdmi-and-av-video-sources-no-computer-required"
+    "title": "HD Video Capture Box Ultimate 2.0"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"research_status": "documented"
+"research_group": "root-benchmarks"

@@ -1,0 +1,137 @@
+"id": "gomax-cap-52cr-pt-5g"
+"brand": "GoMax"
+"model": "CAP-52CR-PT-5G"
+"category": "usb_capture"
+"manufacturer_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+"origin": "Taiwan"
+"summary": "USB-C 4K60 capture box with attached pigtail cable and no loopout; 1080p60 HDR also listed."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.2 Gen 1 Type-C with attached pigtail cable; UVC 1.0/1.1/1.5 stated"
+  "hdmi_input": "HDMI 2.0 input up to 4K60"
+  "passthrough": "No HDMI loopout documented"
+  "capture_summary": "4K60 RGB/YUY2/NV12/I420/P010/MJPEG SDR; 1440p120 and 1080p120 SDR; 1080p60 HDR"
+  "onboard_encoding": "Software compression stated; USB format matrix as recorded in modes"
+  "latency": "5-6 frames at 4K60 vendor claim"
+  "os_support": "Windows 7, 8, 10 and 11, Mac OS X 10.9 or above, Linux"
+  "audio": "HDMI embedded audio"
+  "dimensions": "216 g"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "RGB"
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 matrix (RGB/YUY2/NV12/I420/P010/MJPEG) captures up to 4K60; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 matrix captures up to 4K60; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "NV12"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 matrix captures up to 4K60; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "I420"
+      "codec": null
+      "bit_depth": 8
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 matrix captures up to 4K60; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "P010"
+      "codec": null
+      "bit_depth": 10
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 matrix captures up to 4K60; recorded with SDR quality, so HDR is false despite 10-bit pixel format"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 3840
+      "height": 2160
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "USB 3.2 Gen 1 matrix captures up to 4K60; recorded with SDR quality"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 2560
+      "height": 1440
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Overview states 1440p120 SDR recording; UAC table lists output up to 1080p120"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "Recorded with SDR quality; per-format rate table not published for this rate"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": false
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "input": "hdmi"
+      "conditions": "1080p60 HDR listed in the USB-C video-stream row; pixel format not isolated"
+      "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+      "evidence_type": "manufacturer"
+      "hdr": true
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Vendor states HDCP 2.2 and 1.4 compliance; protected-content capture policy not stated."
+    "scope": "unspecified"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.gomax-electronics.com.tw/products/view/1043"
+"offers": []
+"sources":
+  - "url": "https://www.gomax-electronics.com.tw/products/view/1043"
+    "title": "GoMax CAP-52CR-PT-5G USB-C 4K60 capture box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "UAC output table states up to 4K60 and 1080p120; the 1440p120 claim appears only in the overview text."
+  - "Headline bullets give the per-format USB matrix used for the 4K60 modes; 1080p120 and 1080p60 HDR have no stated pixel format."
+"research_status": "documented"
+"research_group": "root-oem-frontends"
