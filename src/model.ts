@@ -1,6 +1,6 @@
 export interface Mode {
   width?: number|null; height?: number|null; fps?: number|null; format?: string|null; codec?: string|null;
-  bit_depth?: number|null; hdr?: boolean|null; os?: string|null; source_url?: string; evidence_type?: string;
+  bit_depth?: number|null; hdr?: boolean|null; os?: string|null; conditions?: string|null; input?: string|null; source_url?: string; evidence_type?: string;
   [key: string]: unknown;
 }
 export interface Offer {
@@ -23,7 +23,13 @@ export interface Device {
 export interface Dataset {metadata: Record<string,unknown>; devices: Device[]; suppliers: unknown[]; search_log: unknown[]}
 export const categoryLabels: Record<string,string> = {
   usb_capture:'USB capture',pcie_capture:'PCIe capture',ip_encoder:'IP encoder',
-  standalone_recorder:'Standalone recorder',reference_platform:'Reference / OEM',hdmi_processor:'HDMI processor',other:'Other'
+  standalone_recorder:'Standalone recorder',reference_platform:'Reference / OEM',hdmi_processor:'HDMI processor',
+  thunderbolt_capture:'Thunderbolt / FireWire capture',ip_decoder:'IP decoder',converter:'Signal converter',
+  distribution:'Distribution amplifier / splitter',extender:'Extender / KVM',other:'Other'
+};
+/** Video input interfaces, used by specs.input_interfaces and a mode's input. */
+export const inputLabels: Record<string,string> = {
+  hdmi:'HDMI',sdi:'SDI',displayport:'DisplayPort',dvi:'DVI',vga:'VGA',analog:'Analog (composite / S-Video / component)',ip:'Network (IP)'
 };
 export function text(v: unknown): string {
   return v == null ? 'Not established' : typeof v === 'string' ? v : JSON.stringify(v);

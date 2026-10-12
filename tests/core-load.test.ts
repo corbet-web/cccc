@@ -9,14 +9,14 @@ import {publicDatasetPrices, publicPricesSnapshot} from '../src/core/prices.ts';
 import type {Dataset} from '../src/model.ts';
 import type {PriceObservation, PriceSnapshot} from '../src/prices.ts';
 import {VERSION} from '../src/version.ts';
+import {currentSnapshot, originalCatalogue} from './snapshots.ts';
 
-function originalCatalogue(): Dataset {
-  return JSON.parse(readFileSync(new URL('../snapshots/07f49fd5d6ea4777f6ffc36d235cf8336f52b9e532e037d7e8d49781c601f0e2.json', import.meta.url), 'utf8'));
-}
 
 test('local catalogue loading preserves evidence and reports unknown provenance honestly', async t => {
-  const expected = originalCatalogue(), loaded = await loadCatalogue('data');
+  const {data: expected} = await currentSnapshot(), loaded = await loadCatalogue('data');
   assert.deepEqual(loaded.data, expected);
+  const ids = new Set(loaded.data.devices.map(d => d.id));
+  for (const d of originalCatalogue().devices) assert.ok(ids.has(d.id), `original record ${d.id} is missing`);
   assert.equal(loaded.provenance.source_revision, null);
   assert.equal(loaded.provenance.dataset_sha256, null);
   assert.match(loaded.provenance.content_sha256!, /^[a-f0-9]{64}$/);

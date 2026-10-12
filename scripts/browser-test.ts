@@ -1,5 +1,8 @@
 import {mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {loadCatalogue} from '../src/core/load.ts';
+const catalogue=(await loadCatalogue('data')).data;
+const total=catalogue.devices.length,ezcap401Modes=catalogue.devices.find(d=>d.id==='ezcap-401')!.specs.capture_modes!.length;
 const endpoint=process.env.CCCC_CDP??'http://127.0.0.1:9340';
 const pageURL=process.env.CCCC_PREVIEW??'http://127.0.0.1:4173';
 const target=await (await fetch(endpoint+'/json/new?'+encodeURIComponent('about:blank'),{method:'PUT'})).json();
@@ -49,7 +52,7 @@ try{
  await evaluate('document.getElementById("countryPreference").value="all";document.getElementById("countryPreference").dispatchEvent(new Event("change",{bubbles:true}))');await settle();
  assert.equal(await evaluate('document.getElementById("languagePreference").value'),'de-DE');
  assert(await evaluate('document.getElementById("localeHelp").textContent.includes("all markets")'));
- assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
+ assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),total);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
  await shot('desktop');
  assert((await set({resolution:'2160',fps:'120',format:'mjpeg'})).includes('ezcap-401'));
@@ -59,7 +62,7 @@ try{
  await shot('encoded-usb');await reset();
  await click('[data-device="ezcap-401"]');
  assert(await evaluate('document.getElementById("detailDialog").open'));
- await click('#tab-modes');assert.equal(await evaluate('document.querySelectorAll("#modalContent tbody tr").length'),5);
+ await click('#tab-modes');assert.equal(await evaluate('document.querySelectorAll("#modalContent tbody tr").length'),ezcap401Modes);
  await shot('device-modes');
  await evaluate('location.hash="device=ezcap-406"');
  await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.getElementById("detailDialog").open&&document.getElementById("modalTitle").textContent.includes("406")?resolve(true):++n>100?reject(new Error("Modal hash navigation failed")):setTimeout(check,20);check()})');
@@ -92,7 +95,7 @@ try{
  await evaluate('document.getElementById("sort").value="price";document.getElementById("sort").dispatchEvent(new Event("change",{bubbles:true}))');
  await set({currency:''});assert(await evaluate('document.getElementById("f-maxPrice").disabled&&document.getElementById("f-maxPrice").value===""&&document.getElementById("sort").value==="evidence"'));
  await reset();await set({resolution:'2160',fps:'240',format:'rgb24'});assert(await evaluate('!document.getElementById("empty").hidden'));
- await click('[data-reset]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
+ await click('[data-reset]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),total);
  assert.deepEqual(errors,[]);
  console.log('Browser checks passed: filters, details, comparison, reset, price controls, independent country/language persistence, 1440/375/320px layouts; no runtime exceptions.');
 }finally{if(originalPreferences!==undefined){try{await evaluate(originalPreferences===null?'localStorage.removeItem("cccc.preferences.v1")':`localStorage.setItem("cccc.preferences.v1",${JSON.stringify(originalPreferences)})`)}catch{/* Target may already be unavailable. */}}ws.close();await fetch(endpoint+'/json/close/'+target.id)}

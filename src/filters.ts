@@ -5,10 +5,10 @@ export interface State {
  format:string; path:string; bitDepth:string; modeHDR:string; unknownModes:boolean;
  passthrough:string; loopKind:string; unknownLoop:boolean; matchingLoop:boolean;
  encoding:string; hdrCapture:string; hdrPassthrough:string; hdcp:string; os:string;
- uvc:boolean; vrr:boolean; chipset:boolean; status:string;
+ uvc:boolean; vrr:boolean; chipset:boolean; status:string; input:string;
  currency:string; priceType:string; minPrice:string; maxPrice:string; sort:string;
 }
-export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,status:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'evidence'};
+export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,status:'',input:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'evidence'};
 export interface Entry {device:Device; facets:Facets; search:string; modes:Mode[]; peak4k:number|null}
 export interface Match {entry:Entry; matchingModes:Mode[]; possible:boolean; matchingOffers:Offer[]}
 export function prepare(devices:Device[]):Entry[]{return devices.map(device=>({device,facets:deriveFacets(device),search:normalize(JSON.stringify(device)),modes:device.specs.capture_modes??[],peak4k:peak(device.specs.capture_modes??[])}))}
@@ -48,6 +48,8 @@ export function modeFormats(m:Mode):string[]{
  return [...new Set(formats)];
 }
 type Verdict='yes'|'no'|'unknown';
+/** The input a mode applies to: its own input, or the device's only input. Null when not established. */
+export function modeInput(m:Mode,e:Entry):string|null{return m.input??(e.facets.inputs.length===1?e.facets.inputs[0]:null)}
 function testMode(m:Mode,e:Entry,s:State):Verdict{
  let unknown=false;
  const test=(known:boolean,yes:boolean)=>{if(!known)unknown=true;return !known||yes};
@@ -60,6 +62,7 @@ function testMode(m:Mode,e:Entry,s:State):Verdict{
  if(s.path){const paths=modePaths(m,e);if(!test(!paths.includes('unknown'),paths.includes(s.path)))return 'no'}
  if(s.bitDepth){const depth=m.bit_depth??(String(m.format).toLowerCase()==='p010'?10:null);if(!test(depth!=null,(depth??0)>=Number(s.bitDepth)))return 'no'}
  if(s.modeHDR){const hdr=m.hdr===true?true:m.hdr===false?false:null;if(!test(hdr!=null,hdr===(s.modeHDR==='yes')))return 'no'}
+ if(s.input){const input=modeInput(m,e);if(!test(input!=null,input===s.input))return 'no'}
  return unknown?'unknown':'yes';
 }
 export function eligibleOffers(d:Device,s:State):Offer[]{return d.offers.filter(o=>{
@@ -85,6 +88,7 @@ export function matchEntry(e:Entry,s:State):Match|null{
  if(s.hdcp&&!f.hdcp.includes(s.hdcp)||s.os&&!f.hostOS.includes(s.os)||s.uvc&&!f.uvc||s.vrr&&f.vrr!=='claimed'||s.chipset&&!f.chipset)return null;
  if(s.loopKind&&f.passthroughKind!==s.loopKind)return null;
  let possible=false;
+ if(s.input&&!f.inputs.includes(s.input)){if(f.inputs.length||!s.unknownModes)return null;possible=true}
  if(s.passthrough){if(f.passthrough4k==null){if(!s.unknownLoop)return null;possible=true}else if(f.passthrough4k<Number(s.passthrough))return null}
  const modeFilter=!!(s.resolution||s.fps||s.format||s.path||s.bitDepth||s.modeHDR);
  const tested=e.modes.map(m=>({m,v:testMode(m,e,s)}));

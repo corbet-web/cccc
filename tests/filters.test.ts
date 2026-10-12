@@ -48,9 +48,11 @@ test('negated encoding and silicon capability are not product encoding',()=>{
  assert(!has(find({encoding:'h26'}),'sparkle-ej525dx'));
 });
 test('unknown capture modes remain distinguishable and opt-in',()=>{
- assert(!has(find({resolution:'2160'}),'acasis-catalogue-8166263423205'));
- const row=find({resolution:'2160',unknownModes:true}).find(r=>r.entry.device.id==='acasis-catalogue-8166263423205');
- assert(row?.possible);
+ const device=structuredClone(data.devices.find(d=>d.id==='acasis-catalogue-8166263423205')!);
+ device.specs.capture_modes=[];
+ const records=prepare([device]);
+ assert.equal(query(records,{...defaults,resolution:'2160'}).length,0);
+ assert(query(records,{...defaults,resolution:'2160',unknownModes:true})[0]?.possible);
 });
 test('HDR passthrough and device-level HDR never manufacture 4K60 HDR modes',()=>{
  assert(!has(find({resolution:'2160',fps:'60',modeHDR:'yes'}),'ezcap-364'));
@@ -86,3 +88,25 @@ test('8K capture cannot fabricate a published 4K refresh rate',()=>assert.equal(
 
 test('8K modes keep their actual resolution label',()=>assert.equal(modeLabel({width:7680,height:4320,fps:30}),'8K 30 fps'));
 test('displayed price reference agrees with the lowest matching sort reference',()=>{const d=data.devices.find(d=>d.id==='zowietek-zowiebox')!;assert.match(priceSummary(d.offers.filter(o=>o.currency==='USD')),/USD 189/)});
+test('input interface and capture conditions must hold for the same mode',()=>{
+ const device=structuredClone(data.devices.find(d=>d.id==='ezcap-401')!), url=device.sources[0].url;
+ device.specs.input_interfaces=['hdmi','sdi'];
+ device.specs.capture_modes=[{width:3840,height:2160,fps:60,format:'NV12',input:'hdmi',source_url:url},{width:1920,height:1080,fps:60,format:'NV12',input:'sdi',source_url:url}];
+ const records=prepare([device]);
+ assert.equal(query(records,{...defaults,input:'sdi'}).length,1);
+ assert.equal(query(records,{...defaults,input:'displayport'}).length,0);
+ assert.equal(query(records,{...defaults,input:'sdi',resolution:'2160'}).length,0);
+ assert.equal(query(records,{...defaults,input:'hdmi',resolution:'2160'}).length,1);
+ assert.deepEqual(query(records,{...defaults,input:'sdi',resolution:'1080'})[0].matchingModes.map(m=>m.input),['sdi']);
+});
+test('records without an input list keep HDMI from their HDMI field, and unknown inputs stay possible leads',()=>{
+ const device=structuredClone(data.devices.find(d=>d.id==='ezcap-401')!);
+ delete device.specs.input_interfaces;
+ for(const m of device.specs.capture_modes??[])delete m.input;
+ assert.deepEqual(prepare([device])[0].facets.inputs,['hdmi']);
+ delete device.specs.hdmi_input;
+ const records=prepare([device]);
+ assert.deepEqual(records[0].facets.inputs,[]);
+ assert.equal(query(records,{...defaults,input:'hdmi'}).length,0);
+ assert.equal(query(records,{...defaults,input:'hdmi',unknownModes:true})[0].possible,true);
+});
