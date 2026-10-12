@@ -1,0 +1,29 @@
+"id": "j-tech-bs31"
+"brand": "J-Tech Digital"
+"model": "BS31 (JTECH-BS31 / JTD-372)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/j-tech-digital-4k-60hz-4-4-4-3x1-hdmi-switch-three-inputs-and-one-output-4k-3x1-1x3-hdmi-switch-combo-jtech-bs31"
+"summary": "Discontinued 4K60 4:4:4 3x1/1x3 HDMI switch combo."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch combo"
+  "hdmi_input": "HDMI inputs at 4K at 60 Hz 4:4:4 stated in the title"
+  "passthrough": "3x1 switching plus 1x3 distribution combo"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/j-tech-digital-4k-60hz-4-4-4-3x1-hdmi-switch-three-inputs-and-one-output-4k-3x1-1x3-hdmi-switch-combo-jtech-bs31"
+    "title": "J-Tech Digital discontinued BS31 switch page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; specs rest on the title and model code."
+  - "Re-verified 2026-10-11: the page lists SKU JTD-372 and Model JTECH-BS31."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

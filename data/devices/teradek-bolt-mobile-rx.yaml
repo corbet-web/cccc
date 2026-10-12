@@ -6,6 +6,7 @@
 "manufacturer_url": "https://teradek.com/products/bolt-mobile-rx"
 "summary": "Current pocket wireless receiver that turns an iPad or iPhone into a monitor: fast, reliable color-accurate video to 4Kp30 from Bolt 4K/6 or Ace transmitters over dedicated RF via USB-C."
 "specs":
+  "input_interfaces": []
   "host_interface": "USB-C connection to iOS device running the Teradek TV app; no network or Wi-Fi configuration; no HDMI/SDI video outputs"
   "passthrough": "Wireless reception only; color-accurate video to 4Kp30 from Bolt 4K, Bolt 6 or Ace transmitters"
   "capture_summary": "No capture; wireless monitoring endpoint for iOS devices (vendor states fast, reliable monitoring; no zero-delay claim in the opened page)"
@@ -24,5 +25,6 @@
   - "Available in 750 ft (228 m) and 1500 ft (450 m) models; each transmitter supports up to six Bolt Mobile receivers, while the 1500 model paired with a compatible MAX transmitter unlocks Broadcast Mode for unlimited receivers."
   - "No wired video input exists, so input_interfaces is omitted."
   - "No HDCP statement was found in the opened vendor specs."
+  - "Correction 2026-10-11: specs input_interfaces is now set to an empty list to state explicitly that this wireless receiver has no wired video input."
 "research_status": "documented"
 "research_group": "encoded_oem"

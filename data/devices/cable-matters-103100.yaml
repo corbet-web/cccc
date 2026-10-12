@@ -1,0 +1,33 @@
+"id": "cable-matters-103100"
+"brand": "Cable Matters"
+"model": "103100"
+"category": "distribution"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1510-140-1x2-8k-hdmi-switch.aspx"
+"summary": "2-port HDMI 2.1 switch with 8K60 or 4K120 support, auto-switching and HDCP 2.3 compliance."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch with manual push button and auto-switching; optional 5 V USB power"
+  "hdmi_input": "2x HDMI inputs at 7680x4320 at 60 Hz, 3840x2160 at 120 Hz, 2560x1600 or 1920x1080 stated"
+  "passthrough": "1x HDMI output to a TV, monitor or projector"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "5.1 or 7.1 audio with DTS-HD Master Audio, Dolby Atmos and Dolby TrueHD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.3 compliance for viewing protected video."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-1510-140-1x2-8k-hdmi-switch.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1510-140-1x2-8k-hdmi-switch.aspx"
+    "title": "Cable Matters 103100 1x2 8K HDMI switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

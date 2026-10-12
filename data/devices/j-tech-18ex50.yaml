@@ -1,0 +1,34 @@
+"id": "j-tech-18ex50"
+"brand": "J-Tech Digital"
+"model": "18EX50 (JTD-190)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-18ex50-jtd-190-hdmi-splitter-extender-4k-60hz-1x8-hdmi-splitter-extender-over-ethernet-with-poc"
+"summary": "1x8 HDMI 2.0 extender-splitter with 4K60 to 114 ft, HDR10+/HLG/Dolby Vision, loopout and PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1 TX plus 8 PoC RX kit; single Cat6 links; IR passthrough; EDID management"
+  "hdmi_input": "HDMI 2.0 input to 4K at 60 Hz 4:4:4 with HDR10, HDR10+, HLG and Dolby Vision stated"
+  "passthrough": "Local HDMI 2.0 loopout for a 9th display; 4K60 to 114 ft, 4K30 to 164 ft or 1080p60 to 196 ft"
+  "capture_summary": "No capture; HDMI extension plus distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "HDMI LPCM, Dolby Digital/Plus/EX, Dolby TrueHD, DTS, DTS-EX and DTS-HD Master stated; coaxial RCA and 3.5 mm stereo outputs with LPCM 2.0/5.1 and Dolby Digital 2/5.1CH stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.0 and HDCP 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-18ex50-jtd-190-hdmi-splitter-extender-4k-60hz-1x8-hdmi-splitter-extender-over-ethernet-with-poc"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-18ex50-jtd-190-hdmi-splitter-extender-4k-60hz-1x8-hdmi-splitter-extender-over-ethernet-with-poc"
+    "title": "J-Tech Digital 18EX50 extender-splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the LPCM 2.0/2.1/5.1/6.1 and DTS-ES/HRA/X wording is unsupported; the page states the HDMI and coaxial format lists recorded here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

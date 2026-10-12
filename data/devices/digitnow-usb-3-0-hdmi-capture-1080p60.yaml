@@ -1,0 +1,42 @@
+"id": "digitnow-usb-3-0-hdmi-capture-1080p60"
+"brand": "DIGITNOW"
+"model": "USB 3.0 HDMI Video Capture Device 1080p60 (Silver)"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/usb-3-0-hdmi-video-capture-device-4k-1080p-60fps-works-with-ps4-ps5-xsilver"
+"summary": "USB 3.0 HDMI capture dongle recording 1080p at 60 fps from consoles, cameras and set-top boxes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0"
+  "hdmi_input": "HDMI input; 4K 60 FPS input stated in body with 4K HD Capture wording"
+  "passthrough": "HDMI loopout to 3840x2160 at 60 Hz stated"
+  "capture_summary": "1080p capture at 60 fps stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page states recording in 1080p at 60 fps; pixel format not stated"
+      "source_url": "https://digitnow.com/products/usb-3-0-hdmi-video-capture-device-4k-1080p-60fps-works-with-ps4-ps5-xsilver"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Windows and Mac OS stated; About table names Mac OS while the body names both"
+  "audio": "3.5 mm Mic-in port for adding external commentary alongside HDMI audio"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/usb-3-0-hdmi-video-capture-device-4k-1080p-60fps-works-with-ps4-ps5-xsilver"
+    "title": "DIGITNOW USB 3.0 HDMI video capture device 1080p 60 fps product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page body carries third-party OEM copy naming other brands; the store vendor field names Digitnow."
+  - "The feature heading covers HDMI loopout with maximum input and output resolution 3840x2160 at 60 Hz, recorded as passthrough; this is not a capture mode."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

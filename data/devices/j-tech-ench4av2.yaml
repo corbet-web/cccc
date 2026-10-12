@@ -1,0 +1,43 @@
+"id": "j-tech-ench4av2"
+"brand": "J-Tech Digital"
+"model": "ENCH4AV2 (JTD-3218)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ench4av2-jtd-3218-4k-60hz-h-264-iptv-livestream-encoder-with-audio-embedding"
+"summary": "HDMI IPTV encoder with 4K60 4:4:4 input, 1080p H.264/H.265 output and analog audio embedding."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; TCP/IP over LAN; web GUI"
+  "hdmi_input": "HDMI input to 4K at 60 Hz 4:4:4 stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 H.264/H.265 IP output stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4K at 60 Hz 4:4:4 input with 1080p at 60 Hz output stated"
+      "source_url": "https://jtechdigital.com/products/jtech-ench4av2-jtd-3218-4k-60hz-h-264-iptv-livestream-encoder-with-audio-embedding"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.265, H.264 and MJPEG stated; CBR/VBR 32 Kbps to 32 Mbps"
+  "encoded_host_output": "Bullets list RTSP, RTP, RTMP, RTMPS, HTTP, UDP, TS and ONVIF; specs table lists UDP, HTTP, RTSP, RTMP, SRT, HLS, FLV and ONVIF"
+  "streaming_protocols": "Bullets list RTSP, RTP, RTMP, RTMPS, HTTP, UDP, TS and ONVIF; specs table lists UDP, HTTP, RTSP, RTMP, SRT, HLS, FLV and ONVIF"
+  "audio": "3.5 mm analog audio embedding stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ench4av2-jtd-3218-4k-60hz-h-264-iptv-livestream-encoder-with-audio-embedding"
+    "title": "J-Tech Digital ENCH4AV2 HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page title, bullets and spec table state 4K at 60 Hz 4:4:4 input with 1080p at 60 Hz output."
+  - "Re-verified 2026-10-11: the bullets and the specs table give different protocol lists, so no single page list supports their union; both lists are recorded separately."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

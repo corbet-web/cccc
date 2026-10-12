@@ -1,0 +1,27 @@
+"id": "iogear-gve200"
+"brand": "IOGEAR"
+"model": "GVE200"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gve200"
+"summary": "DVI-D mini extender over a single Cat5e/6 cable to 65 ft with no power adapter."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Mini TX plus RX pair; single solid Cat5e/6 link; no power adapter"
+  "dvi_input": "Single-link DVI-D input to 1920x1200 with DDC stated"
+  "passthrough": "Point-to-point extension to 65 ft"
+  "capture_summary": "No capture; DVI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gve200"
+    "title": "IOGEAR GVE200 DVI mini extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

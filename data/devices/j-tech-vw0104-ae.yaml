@@ -1,0 +1,28 @@
+"id": "j-tech-vw0104-ae"
+"brand": "J-Tech Digital"
+"model": "VW0104-AE (JTD-3256)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-vw0104-ae-jtd-3256-2x2-video-wall-processor-4k30-in-1080p-out-with-audio-extraction"
+"summary": "2x2 video-wall processor with 4K30 input, fixed 1080p60 outputs and 8 display modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone processor; manual, IR remote and RS232 control; OSD; power-off memory"
+  "hdmi_input": "1x HDMI input to 4K at 30 Hz stated"
+  "passthrough": "4x HDMI outputs fixed at 1080p at 60 Hz; 8 modes including splitter; 180-degree rotation limited to Mode 1 and edge masking stated; 1x1 splitter mode supports neither rotation nor edge masking"
+  "capture_summary": "No capture; video-wall processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "SPDIF optical 5-channel and 3.5 mm 2-channel extraction; LPCM, AC3 and DTS stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-vw0104-ae-jtd-3256-2x2-video-wall-processor-4k30-in-1080p-out-with-audio-extraction"
+    "title": "J-Tech Digital VW0104-AE video-wall processor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

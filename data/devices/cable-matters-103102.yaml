@@ -1,0 +1,33 @@
+"id": "cable-matters-103102"
+"brand": "Cable Matters"
+"model": "103102"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1648-140-4k-1x2-hdmi-extender-and-splitter.aspx"
+"summary": "4K60 4:4:4 1x2 HDMI extender-splitter with HDR10+/HLG/Dolby Vision, local loopout and HDCP 2.2."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX kit; Ethernet link; IR receiver; surface mountable metal housing"
+  "hdmi_input": "HDMI input with 4K at 60 Hz 4:4:4 video and HDR10+, HLG and Dolby Vision stated"
+  "passthrough": "Local HDMI loopout mirroring video on an extra monitor; 4K60 to 115 ft or 1080p to 197 ft"
+  "capture_summary": "No capture; HDMI extension plus distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, Dolby TrueHD and DTS-HD Master Audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 support for secure transmission of protected content across all connected displays."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-1648-140-4k-1x2-hdmi-extender-and-splitter.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1648-140-4k-1x2-hdmi-extender-and-splitter.aspx"
+    "title": "Cable Matters 103102 4K 1x2 HDMI extender and splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

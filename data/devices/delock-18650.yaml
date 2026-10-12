@@ -1,0 +1,33 @@
+"id": "delock-18650"
+"brand": "Delock"
+"model": "18650"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/18650/merkmale.html"
+"summary": "1x2 HDMI splitter to 4K60 with integrated 4K-to-1080p downscaler and USB power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; USB powered with cable included"
+  "hdmi_input": "HDMI-A male input to 3840x2160 at 60 Hz with 3D and HDR stated"
+  "passthrough": "2x HDMI-A female outputs with 4K-to-1080p downscaling; video bandwidth to 600 MHz / 6 Gbps per channel, 18 Gbps max. stated"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, Dolby Digital and DTS 2.0/5.1 stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 and 2.2 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18650/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18650/merkmale.html"
+    "title": "Delock 18650 HDMI splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

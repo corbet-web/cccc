@@ -1,0 +1,29 @@
+"id": "digitnow-usb-video-grabber"
+"brand": "DIGITNOW"
+"model": "USB Video Grabber for PC Users"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/digitnow-usb-2-0-video-capture-card-digital-video-converter"
+"summary": "USB 2.0 analog video grabber for RCA and S-Video sources; captures to H.264/AVI/MPEG variants with bundled software."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "capture_summary": "Analog capture stated without an explicit capture resolution; H.264/AVI/MPEG2/MPEG4 output formats stated"
+  "capture_modes": []
+  "onboard_encoding": "H.264, AVI, MPEG2 and MPEG4 output formats stated; hardware versus software path not established"
+  "os_support": "Windows XP/Vista/7/8/10 (32 and 64 bit); Mac except OS 10.14 and above"
+  "audio": "Audio capture from analog sources stated; MP3 audio-only output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/digitnow-usb-2-0-video-capture-card-digital-video-converter"
+    "title": "DIGITNOW VHS to Digital Converter USB grabber for PC users product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture resolution or frame rate is stated, so no capture mode is recorded."
+  - "The page also mentions LP and audio-cassette conversion; those audio-only functions are not recorded as video modes."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

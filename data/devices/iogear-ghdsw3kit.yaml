@@ -1,0 +1,33 @@
+"id": "iogear-ghdsw3kit"
+"brand": "IOGEAR"
+"model": "GHDSW3KIT"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghdsw3kit"
+"summary": "3-port 1080p HDMI switch starter kit with remote, power adapter and HDMI cables."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; front-panel pushbutton or IR remote; power adapter included"
+  "hdmi_input": "3x HDMI inputs at 480i and 480p to 1080p with PC VGA-to-WUXGA support stated"
+  "passthrough": "1x HDMI output with front-panel LEDs; DVI backward compatible via adapter"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghdsw3kit"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghdsw3kit"
+    "title": "IOGEAR GHDSW3KIT HDMI switch kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Kit bundles the switch with 2x 2 m and 2x 3 m High Speed HDMI cables."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

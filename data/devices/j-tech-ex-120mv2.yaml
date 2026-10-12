@@ -1,0 +1,28 @@
+"id": "j-tech-ex-120mv2"
+"brand": "J-Tech Digital"
+"model": "EX-120MV2 (JTD-3176)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex-120mv2-jtd-3176-1080p-60hz-hdmi-extender-over-ethernet-cat5e-6-7-400ft-one-to-many-function-via-hdmi-over-ip"
+"summary": "1080p60 HDMI-over-IP extender to 400 ft with transmitter loopout and one-to-many LAN distribution."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6/7 link or LAN; 38 kHz IR"
+  "hdmi_input": "HDMI input at 480p, 720p, 1080i and 1080p stated"
+  "passthrough": "HDMI loopout on the transmitter; 1080p to 400 ft or 720p to 660 ft; one-to-many over LAN"
+  "capture_summary": "No capture; HDMI over IP extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "TCP/IP conversion at 4.95 Gbps stated; codec details not stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex-120mv2-jtd-3176-1080p-60hz-hdmi-extender-over-ethernet-cat5e-6-7-400ft-one-to-many-function-via-hdmi-over-ip"
+    "title": "J-Tech Digital EX-120MV2 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

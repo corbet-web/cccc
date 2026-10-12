@@ -1,0 +1,27 @@
+"id": "j-tech-uhc-4k30"
+"brand": "J-Tech Digital"
+"model": "UHC-4K30 (JTD-3268)"
+"category": "converter"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-uhc-4k30-jtd-3268-4k-30hz-uvc-to-hdmi-converter-adapter"
+"summary": "UVC USB-camera to HDMI converter to 4K30 with on-screen mouse control and simultaneous camera charging."
+"specs":
+  "host_interface": "Standalone converter; USB-C powered; dual USB ports for camera plus mouse"
+  "usb_input": "UVC USB camera input to 3840x2160 at 30 Hz stated; downward compatible"
+  "hdmi_output": "HDMI output matching the UVC input resolution to 3840x2160 at 30 Hz stated"
+  "capture_summary": "No capture; UVC-to-HDMI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation; no software installation"
+  "audio": "On-screen audio settings stated; UVC camera audio implied"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-uhc-4k30-jtd-3268-4k-30hz-uvc-to-hdmi-converter-adapter"
+    "title": "J-Tech Digital UHC-4K30 UVC to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The input is a UVC USB camera feed, which has no value in the input_interfaces vocabulary, so the list is omitted and the USB input is described in specs text."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

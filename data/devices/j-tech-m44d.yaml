@@ -1,0 +1,33 @@
+"id": "j-tech-m44d"
+"brand": "J-Tech Digital"
+"model": "M44D (JTD-620)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-m44d-jtd-620-hdmi-matrix-switch-4k-60hz-4x4-hdmi-matrix-switch-with-4k-1080p-downscaling"
+"summary": "4x4 HDMI 2.0 matrix to 4K60 4:4:4 with HDR, per-output 4K-to-1080p downscaling and EDID dips."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; EDID DIP switches"
+  "hdmi_input": "4x HDMI inputs to 4K at 60 Hz 4:4:4 with HDR/HDR10/HDR10+ and Dolby Vision stated"
+  "passthrough": "4x HDMI outputs each with 4K60-to-1080p60 downscaling"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM 7.1, Dolby TrueHD and DTS-HD Master stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page lists HDCP 2.2/1.4 compliance in the spec table."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-m44d-jtd-620-hdmi-matrix-switch-4k-60hz-4x4-hdmi-matrix-switch-with-4k-1080p-downscaling"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-m44d-jtd-620-hdmi-matrix-switch-4k-60hz-4x4-hdmi-matrix-switch-with-4k-1080p-downscaling"
+    "title": "J-Tech Digital M44D matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

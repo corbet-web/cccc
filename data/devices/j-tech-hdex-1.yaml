@@ -1,0 +1,35 @@
+"id": "j-tech-hdex-1"
+"brand": "J-Tech Digital"
+"model": "HDEX-1 (JTD-146)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-hdex-1-jtd-146-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-200ft"
+"summary": "1080p60 HDMI extender balun over Cat5e/6 to 200 ft with EDID copy and 36-bit deep color."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6 link"
+  "hdmi_input": "HDMI 1.4 input to 1080p at 60 Hz with 36-bit deep color stated"
+  "passthrough": "Title, bullets and specs state point-to-point extension to 200 ft over a single Cat5e/6 cable; the description body states extension up to 150ft"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Lossless compressed digital audio; Dolby Digital with copied EDID stated; specs table lists DTS-HD Master Audio and Dolby True-HD"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance; the word passthrough never appears."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtd-hdex-1-jtd-146-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-200ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-hdex-1-jtd-146-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-200ft"
+    "title": "J-Tech Digital HDEX-1 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the title, bullets and specs state 200 ft while the description body states up to 150ft over a single ethernet cable; both wordings are preserved because they contradict."
+  - "Re-verified 2026-10-11: the HDCP statement is a device compliance claim, so the scope is device, not passthrough."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

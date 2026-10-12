@@ -1,0 +1,30 @@
+"id": "iogear-gwhd11"
+"brand": "IOGEAR"
+"model": "GWHD11"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwhd11"
+"summary": "WHDI 1080p wireless kit to 30 ft with under 1 ms latency; superseded by the GW4KHDCKIT."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless TX plus RX pair on WHDI; up to 4 transmitters per receiver"
+  "hdmi_input": "HDMI input at 480p to 1080p with 3D stated"
+  "passthrough": "Uncompressed wireless extension to 30 ft line-of-sight under 1 ms latency"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed WHDI transmission stated"
+  "os_support": "Standalone operation; plug and play"
+  "audio": "5.1-channel digital audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwhd11"
+    "title": "IOGEAR GWHD11 wireless kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The vendor points to the GW4KHDCKIT as the replacement product."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

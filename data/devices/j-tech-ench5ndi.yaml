@@ -1,0 +1,43 @@
+"id": "j-tech-ench5ndi"
+"brand": "J-Tech Digital"
+"model": "ENCH5NDI (JTD-657)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ench5ndi-jtd-657-1080p-hdmi-h-264-h-264-livestream-encoder-w-audio-embed-ndi-hx-support"
+"summary": "1080p60 HDMI encoder with H.264/H.265/MJPEG output, analog audio embedding and NDI HX2 support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 100M full-duplex network interface; web interface"
+  "hdmi_input": "HDMI input to 1080p at 60 Hz stated"
+  "passthrough": "1x HDMI output port plus 1x LAN port stated in the specs table"
+  "capture_summary": "1080p60 IP output with NDI HX2 and 4 simultaneous streams stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p60 broadcast with 4 simultaneous streams; NDI HX2 output available"
+      "source_url": "https://jtechdigital.com/products/jtech-ench5ndi-jtd-657-1080p-hdmi-h-264-h-264-livestream-encoder-w-audio-embed-ndi-hx-support"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 stated with CBR/VBR 16 Kbps to 16 Mbps and MPEG-1 Audio Layer 2; H.265 and MJPEG are title and bullet mentions with less detail"
+  "encoded_host_output": "Bullets list NDI HX/HX2, TS, HLS, FLV, RTSP, RTMP, multicast and SRT; Description detail lists H.264 with UDP, HTTP, RTSP, RTMPS, RTMP and ONVIF; specs table lists UDP, HTTP, RTSP, RTMP, ONVIF and NDI HX2"
+  "streaming_protocols": "Bullets list NDI HX/HX2, TS, HLS, FLV, RTSP, RTMP, multicast and SRT; Description detail lists UDP, HTTP, RTSP, RTMPS, RTMP and ONVIF; specs table lists UDP, HTTP, RTSP, RTMP, ONVIF and NDI HX2"
+  "audio": "Analog audio embedder stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ench5ndi-jtd-657-1080p-hdmi-h-264-h-264-livestream-encoder-w-audio-embed-ndi-hx-support"
+    "title": "J-Tech Digital ENCH5NDI HDMI encoder with NDI HX product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the bitrate range and MPEG-1 Audio Layer 2 detail are linked only to H.264, so the bitrate is scoped to H.264; H.265 and MJPEG are less documented."
+  - "Re-verified 2026-10-11: the specs Output Ports row states 1x HDMI plus 1x LAN, so the HDMI output is recorded as a loopout; the bullets, Description and specs protocol lists differ and are recorded separately."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,30 @@
+"id": "delock-11403"
+"brand": "Delock"
+"model": "11403"
+"category": "extender"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/11403/merkmale.html"
+"summary": "HDMI repeater for 4K30 connections to 30 m with LT86101SX chip and no external power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone in-line repeater; no external power"
+  "hdmi_input": "HDMI-A female input to 3840x2160 at 30 Hz with High Speed HDMI plus Ethernet stated"
+  "passthrough": "In-line enhancement for 20 m input plus 10 m output cable runs"
+  "capture_summary": "No capture; HDMI repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims":
+  - "statement": "Page names LT86101SX as the chipset."
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/11403/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/11403/merkmale.html"
+    "title": "Delock 11403 HDMI repeater page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

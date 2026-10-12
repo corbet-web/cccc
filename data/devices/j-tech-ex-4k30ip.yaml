@@ -1,0 +1,28 @@
+"id": "j-tech-ex-4k30ip"
+"brand": "J-Tech Digital"
+"model": "EX-4K30IP (JTD-3183)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex-4k30ip-jtd-3183-4k-30hz-hdmi-extender-over-ethernet-w-audio-extraction-ir-poc"
+"summary": "4K30 HDMI extender over Cat6/7 to 132 ft with loopout, PoC, EDID switch and 3.5 mm audio extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat6/7 link; PoC; IR"
+  "hdmi_input": "HDMI input at 4K at 30 Hz to 132 ft or 1080p to 230 ft stated"
+  "passthrough": "Local HDMI loopout on the transmitter stated"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "3.5 mm audio extraction on the receiver; stereo input required"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex-4k30ip-jtd-3183-4k-30hz-hdmi-extender-over-ethernet-w-audio-extraction-ir-poc"
+    "title": "J-Tech Digital EX-4K30IP HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

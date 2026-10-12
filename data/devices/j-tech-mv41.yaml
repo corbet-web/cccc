@@ -1,0 +1,33 @@
+"id": "j-tech-mv41"
+"brand": "J-Tech Digital"
+"model": "MV41 (JTD-1579)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-mv41-jtd-1579-hdmi-switch-1080p-60hz-4x1-hdmi-quad-multi-viewer"
+"summary": "4x1 quad multiviewer and switch to 1080p60 with 5 display modes and per-source audio select."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone multiviewer; front-panel Audio button"
+  "hdmi_input": "4x HDMI 1.4b inputs at 1080p at 60 Hz, 720p or 480p stated"
+  "passthrough": "1x HDMI output with 5 viewing modes showing 1, 2 or 4 sources"
+  "capture_summary": "No capture; multiview processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, Dolby Digital/Plus/TrueHD, DTS variants, Atmos and DTS:X stated; audio assignable per input"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4b, HDCP 1.4 and DVI compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-mv41-jtd-1579-hdmi-switch-1080p-60hz-4x1-hdmi-quad-multi-viewer"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-mv41-jtd-1579-hdmi-switch-1080p-60hz-4x1-hdmi-quad-multi-viewer"
+    "title": "J-Tech Digital MV41 multiviewer product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

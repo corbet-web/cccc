@@ -1,0 +1,32 @@
+"id": "delock-18685"
+"brand": "Delock"
+"model": "18685"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/18685/merkmale.html"
+"summary": "5x1 HDMI switch to 4K60 with HDR, CEC, HDCP 1.4/2.2 and automatic/button/IR switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; 5 V power; automatic, button or IR remote switching with LEDs"
+  "hdmi_input": "5x HDMI-A female inputs to 3840x2160 at 60 Hz with 3D, HDR and CEC stated"
+  "passthrough": "1x HDMI-A female output at 600 MHz/6 Gbps, 18 Gbps max"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 and 2.2 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18685/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18685/merkmale.html"
+    "title": "Delock 18685 HDMI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

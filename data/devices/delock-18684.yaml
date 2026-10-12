@@ -1,0 +1,32 @@
+"id": "delock-18684"
+"brand": "Delock"
+"model": "18684"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/18684/merkmale.html"
+"summary": "1x4 HDMI splitter to 4K60 with HDR, HDCP 1.4/2.2 and 18 Gbps bandwidth."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; 5 V wall supply"
+  "hdmi_input": "HDMI-A female input to 3840x2160 at 60 Hz with 3D and HDR stated"
+  "passthrough": "4x HDMI-A female outputs at 600 MHz/6 Gbps per channel, 18 Gbps max. stated"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 and 2.2 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18684/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18684/merkmale.html"
+    "title": "Delock 18684 HDMI splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

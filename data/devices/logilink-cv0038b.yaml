@@ -1,0 +1,29 @@
+"id": "logilink-cv0038b"
+"brand": "LogiLink"
+"model": "CV0038B"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/Mini_DisplayPort_12_zu_VGA_Adapter.htm"
+"summary": "Mini DisplayPort 1.2 to VGA adapter to 1920x1200 at 60 Hz with DDC speed control."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone adapter; powered over Mini DisplayPort"
+  "displayport_input": "Mini DisplayPort 1.2 20-pin input stated"
+  "vga_output": "VGA output to 1920x1200 at 60 Hz or 1080p stated"
+  "capture_summary": "No capture; DisplayPort conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150317152301/http://logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/Mini_DisplayPort_12_zu_VGA_Adapter.htm"
+    "title": "LogiLink CV0038B adapter page (archived 2015-03-17)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0038B on-page; identity confirmed on the archived page."
+  - "Spec bullets state VGA output to 1920x1200 at 60 Hz or 1080p, but the description copy invokes the DVI-I standard and a maximum HDMI resolution of 1080p; contradiction preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -6,7 +6,9 @@
 "manufacturer_url": "https://en.hagibis.com/products/ga10"
 "summary": "Wireless USB-C transmitter to HDMI receiver extender kit with signal display."
 "specs":
-  "video_inputs_note": "Transmitter takes the source device USB-C video output; casting requires the source interface to support the DP protocol (white indicator means castable, red means the interface lacks DP support and cannot cast); receiver outputs HDMI, so no enum input interface is listed"
+  "input_interfaces":
+    - "displayport"
+  "displayport_input": "Transmitter takes the source device USB-C video output; casting requires the source interface to support the DP protocol (white indicator means castable, red means the interface lacks DP support and cannot cast); receiver outputs HDMI"
   "host_interface": "Standalone wireless TX and RX pair; no computer required"
   "conversion": "Wireless USB-C to HDMI extension with 1080p/60Hz mirroring; point-to-point plug and play plus a transmitter-only software mode with mirror and extended modes; horizontal and vertical screen switching; up to 8 transmitters to one receiver"
   "power": "5V/2A power port on transmitter; charging the source device while casting"

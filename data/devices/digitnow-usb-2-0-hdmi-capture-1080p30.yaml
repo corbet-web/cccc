@@ -1,0 +1,41 @@
+"id": "digitnow-usb-2-0-hdmi-capture-1080p30"
+"brand": "DIGITNOW"
+"model": "USB 2.0 HDMI Video Capture 1080p30"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/usd2-0-audio-video-capture-cards-hdmi-video-capture-hdmi-to-usb"
+"summary": "USB HDMI capture dongle with 4K30 input and 1080p30 output; UVC/UAC standard device."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB; plug and play, no external power; UVC/UAC stated"
+  "hdmi_input": "HDMI input to 3840x2160 at 30 Hz stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1920x1080 at 30 Hz output stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page states 4K30 HDMI input with 1080p30 USB output; pixel format not stated"
+      "source_url": "https://digitnow.com/products/usd2-0-audio-video-capture-cards-hdmi-video-capture-hdmi-to-usb"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Windows, Android and Mac OS stated; VLC, OBS and Amcap mentioned"
+  "audio": "UAC audio stated"
+  "uvc_uac": "UVC/UAC stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/usd2-0-audio-video-capture-cards-hdmi-video-capture-hdmi-to-usb"
+    "title": "DIGITNOW USB 2.0 HDMI video capture product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

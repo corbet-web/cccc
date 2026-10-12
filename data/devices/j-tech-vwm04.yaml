@@ -1,0 +1,33 @@
+"id": "j-tech-vwm04"
+"brand": "J-Tech Digital"
+"model": "VWM04 (JTD-593)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-vwm04-jtd-593-video-wall-controller-4k-2x2-video-wall-controller-seamless-matrix-multi-viewer"
+"summary": "Combined 4x4 seamless matrix, 2x2 video-wall controller and multiviewer with 4K60 4:2:0 input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone processor; 8 routing presets; 17.25 x 8.07 x 1.73 in, 5.97 lbs"
+  "hdmi_input": "4x HDMI 1.4 inputs from 480p to 4K at 60 Hz 4:2:0 stated"
+  "passthrough": "4x HDMI outputs; matrix, 2x2 wall and multiviewer modes; output scaling to 4K30 and below"
+  "capture_summary": "No capture; matrix, video-wall and multiview processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "PCM with per-output delay to 250 ms stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 with HDCP 1.4 and 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-vwm04-jtd-593-video-wall-controller-4k-2x2-video-wall-controller-seamless-matrix-multi-viewer"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-vwm04-jtd-593-video-wall-controller-4k-2x2-video-wall-controller-seamless-matrix-multi-viewer"
+    "title": "J-Tech Digital VWM04 processor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

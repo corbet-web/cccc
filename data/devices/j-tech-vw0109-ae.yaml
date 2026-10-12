@@ -1,0 +1,29 @@
+"id": "j-tech-vw0109-ae"
+"brand": "J-Tech Digital"
+"model": "VW0109-AE (JTD-3260)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-vw0109-ae-jtd-3260-3x3-video-wall-processor-4k30-in-1080p-out-with-audio-extraction"
+"summary": "3x3 video-wall processor with 4K30 input, 1080p outputs and 13 display modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone processor; front panel, IR remote and RS232 control"
+  "hdmi_input": "1x HDMI input to 4K at 30 Hz stated"
+  "passthrough": "Spec table lists 8x HDMI outputs at 1080p while the description states up to 9 displays; 13 modes including splitter; 180-degree rotation and edge masking limited to modes 1-12; 1x1 splitter mode supports neither rotation nor edge masking"
+  "capture_summary": "No capture; video-wall processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "SPDIF optical 5.1-channel and 3.5 mm stereo extraction stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-vw0109-ae-jtd-3260-3x3-video-wall-processor-4k30-in-1080p-out-with-audio-extraction"
+    "title": "J-Tech Digital VW0109-AE video-wall processor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output-count figures conflict: the description states up to 9 displays while the spec table lists 8x HDMI outputs; both statements are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

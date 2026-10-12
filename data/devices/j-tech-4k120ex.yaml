@@ -1,0 +1,33 @@
+"id": "j-tech-4k120ex"
+"brand": "J-Tech Digital"
+"model": "4K120EX (JTD-3023)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4k120ex-jtd-3023-hdmi-extender-4k-120hz-hdmi-extender-over-ethernet-120ft"
+"summary": "4K120 4:4:4 HDR extender over Cat6a/7 to 120 ft with HDCP 2.3, bi-directional IR and EDID toggle."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat6a/7 link; bi-directional IR; STD/TV EDID toggle"
+  "hdmi_input": "HDMI input at 4K at 120 Hz 4:4:4 to 120 ft with HDR stated"
+  "passthrough": "Point-to-point extension; 4K120 4:4:4 to 120 ft and 4K60 to 200 ft; Acer XV282K excluded for 4K120"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, Dolby Digital, DTS and DTS-HD Master stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.3 compliance backwards compatible with 2.2 and 1.4."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4k120ex-jtd-3023-hdmi-extender-4k-120hz-hdmi-extender-over-ethernet-120ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4k120ex-jtd-3023-hdmi-extender-4k-120hz-hdmi-extender-over-ethernet-120ft"
+    "title": "J-Tech Digital 4K120EX extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,48 @@
+"id": "j-tech-h264-n2n-t"
+"brand": "J-Tech Digital"
+"model": "H264-N2N-T (JTD-210)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-h264-n2n-t-jtd-210-hdmi-extender-1080p-av-over-ip-h-264-hdmi-encoder"
+"summary": "PoE 1080p60 H.264 HDMI encoder for AV-over-IP extension, paired with the H264-N2N-R decoder; bullets state up to 400 ft while the Description states up to 120m (394ft)."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone encoder; PoE; point-to-point, point-to-many and many-to-many over LAN with IGMP switch"
+  "hdmi_input": "Bullets state HDMI input with 1080p/1080i at 60 Hz, 720p/720i at 60 Hz and SD timings; the specs Supported Video Format row lists 480i/p, 576i/p, 720p and 1080i/p at 60 Hz, omitting 720i"
+  "passthrough": "Bullets state extension to 400 ft via the paired decoder with HDMI loop output while the Description states up to 120m (394ft); VLC multicast playback stated"
+  "capture_summary": "1080p60 H.264 IP output stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Works with the JTD-H264-N2N-R decoder; interlaced timings listed but not recorded as progressive modes"
+      "source_url": "https://jtechdigital.com/products/jtd-h264-n2n-t-jtd-210-hdmi-extender-1080p-av-over-ip-h-264-hdmi-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 compression over TCP/IP stated; streaming bit rate up to 15Mbps stated"
+  "encoded_host_output": "Multicast IP stream playable in VLC stated"
+  "os_support": "Standalone operation; PC software switching stated"
+  "audio": "LPCM audio at 48 kHz sampling stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Specs table states HDCP Compliant and Description bullets state HDCP compliance; the word passthrough never appears."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtd-h264-n2n-t-jtd-210-hdmi-extender-1080p-av-over-ip-h-264-hdmi-encoder"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-h264-n2n-t-jtd-210-hdmi-extender-1080p-av-over-ip-h-264-hdmi-encoder"
+    "title": "J-Tech Digital JTD-H264-N2N-T HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Listed 1080i/720i/SD timings are not recorded as progressive capture modes."
+  - "Re-verified 2026-10-11: the bullets state up to 400ft while the Description states up to 120m (394ft), and the bullets list 720p/720i while the specs Supported Video Format row lists 720p only; both contradictions are preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

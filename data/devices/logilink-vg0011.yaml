@@ -1,0 +1,51 @@
+"id": "logilink-vg0011"
+"brand": "LogiLink"
+"model": "VG0011"
+"category": "usb_capture"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Eingabegeraete_Multimedia/Video_Grabber/Audio_und_Video_Grabber_mit_Snapshot_USB_20_fuer_MAC_PC_LogiLink.htm"
+"summary": "USB 2.0 analog grabber for Mac and PC with snapshot; PAL/NTSC input with MPEG-1/2/4 formats listed."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0 Type-A plug"
+  "capture_summary": "PAL 720x576 at 25 fps or NTSC 720x480 at 30 fps input stated; page separately lists formats MPEG 1, 2 and 4 with no per-format linkage"
+  "capture_modes":
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL input timing stated; page separately lists formats MPEG 1, 2 and 4 with no per-format linkage, so no format is asserted for this mode"
+      "source_url": "https://web.archive.org/web/20140619103908/http://www.logilink.com:80/Produkte_LogiLink/Eingabegeraete_Multimedia/Video_Grabber/Audio_und_Video_Grabber_mit_Snapshot_USB_20_fuer_MAC_PC_LogiLink.htm"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC input timing stated; page separately lists formats MPEG 1, 2 and 4 with no per-format linkage, so no format is asserted for this mode"
+      "source_url": "https://web.archive.org/web/20140619103908/http://www.logilink.com:80/Produkte_LogiLink/Eingabegeraete_Multimedia/Video_Grabber/Audio_und_Video_Grabber_mit_Snapshot_USB_20_fuer_MAC_PC_LogiLink.htm"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MPEG-1/2/4 formats stated; hardware versus software path not established"
+  "os_support": "Mac and PC stated"
+  "audio": "Analog audio digitizing stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20140619103908/http://www.logilink.com:80/Produkte_LogiLink/Eingabegeraete_Multimedia/Video_Grabber/Audio_und_Video_Grabber_mit_Snapshot_USB_20_fuer_MAC_PC_LogiLink.htm"
+    "title": "LogiLink VG0011 grabber page (archived 2014-06-19)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr VG0011 on-page; identity confirmed on the archived page."
+  - "Re-verified 2026-10-11: the page lists input timings and formats MPEG 1, 2 and 4 separately with no per-format linkage, so the earlier per-format modes were removed and no format is asserted per timing."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

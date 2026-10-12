@@ -1,0 +1,28 @@
+"id": "delock-18751"
+"brand": "Delock"
+"model": "18751"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/18751/merkmale.html"
+"summary": "Manual bidirectional DVI 2-1 switch to 4K30."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone manual switch; button port selection; no external power supply needed"
+  "dvi_input": "2x DVI 24+5 female inputs to 3840x2160 at 30 Hz with DVI-D Single Link, VGA not wired, stated"
+  "passthrough": "1x DVI output, or 1x input to 2x outputs without simultaneous output"
+  "capture_summary": "No capture; DVI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18751/merkmale.html"
+    "title": "Delock 18751 bidirectional switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Romanian-language snapshot."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,50 @@
+"id": "delock-61894"
+"brand": "Delock"
+"model": "61894"
+"category": "usb_capture"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/61894/merkmale.html"
+"summary": "Nano USB 2.0 analog video grabber with capture button for VHS, V8 and Hi8 sources."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0"
+  "capture_summary": "NTSC 720x480 at 30 fps or PAL 720x576 at 25 fps capture stated"
+  "capture_modes":
+    - "width": 720
+      "height": 480
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "NTSC timing stated"
+      "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/61894/merkmale.html"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "PAL timing stated"
+      "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/61894/merkmale.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Real-time MPEG-4 / MPEG-2 / MPEG-1 encoding claimed; hardware versus software path not established"
+  "os_support": "Windows Vista/7/8/8.1 32-bit and Mac OS 10.5/10.6 stated"
+  "audio": "Analog audio digitizing stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/61894/merkmale.html"
+    "title": "Delock 61894 video grabber Nano page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Snapshot stills in JPEG or BMP are stated but not recorded as a capture mode."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

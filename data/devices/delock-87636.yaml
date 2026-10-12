@@ -1,0 +1,28 @@
+"id": "delock-87636"
+"brand": "Delock"
+"model": "87636"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87636/merkmale.html"
+"summary": "Manual 4-port VGA switch with audio to 1600x1280 at 250 MHz and no external power."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone manual switch; 4 buttons; no external power"
+  "vga_input": "4x VGA male inputs to 1600x1280 at 250 MHz stated"
+  "passthrough": "1x VGA female plus 3.5 mm stereo output"
+  "capture_summary": "No capture; VGA switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "4x 3.5 mm stereo inputs with one output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87636/merkmale.html"
+    "title": "Delock 87636 VGA switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

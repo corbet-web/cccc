@@ -1,0 +1,33 @@
+"id": "j-tech-mv41a"
+"brand": "J-Tech Digital"
+"model": "MV41A (JTD-2996)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-mv41a-jtd-2996-hdmi-switch-4k-60hz-4x1-hdmi-seamless-switch-multi-viewer-with-video-aspect-ratio-change"
+"summary": "4x1 seamless multiviewer to 4K60 with 8 display modes, aspect-ratio control and RCA/optical extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone multiviewer; front panel, IR remote, OSD and RS232 PC software"
+  "hdmi_input": "4x HDMI inputs to 4K at 60 Hz stated"
+  "passthrough": "1x HDMI output with 8 modes including PiP, PBP and Quad plus aspect-ratio adjustment"
+  "capture_summary": "No capture; multiview processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "RCA and optical extraction; Dolby Digital/DD+/DTS/DTS-HD to 7.1 stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page lists HDMI 2.0b with HDCP 2.2/1.4 compliance in the spec table."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-mv41a-jtd-2996-hdmi-switch-4k-60hz-4x1-hdmi-seamless-switch-multi-viewer-with-video-aspect-ratio-change"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-mv41a-jtd-2996-hdmi-switch-4k-60hz-4x1-hdmi-seamless-switch-multi-viewer-with-video-aspect-ratio-change"
+    "title": "J-Tech Digital MV41A multiviewer product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

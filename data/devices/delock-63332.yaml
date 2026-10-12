@@ -1,0 +1,34 @@
+"id": "delock-63332"
+"brand": "Delock"
+"model": "63332"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/63332/merkmale.html"
+"summary": "4K60 HDMI HD-audio extractor to a second HDMI port with eARC/ARC, CEC and EDID management."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extractor; USB Micro-B 5 V power, supply not included"
+  "hdmi_input": "HDMI-A female input to 3840x2160 at 60 Hz with 3D, HDR and HDCP 1.4/2.2 stated"
+  "passthrough": "2x HDMI-A female outputs at 600 MHz/18 Gbps; dedicated 720p audio-only port; eARC/ARC and CEC"
+  "capture_summary": "No capture; HDMI audio extraction appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Full HDMI HD audio to 7.1 including DTS:X and 192 kHz sampling stated; EDID management"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states High Speed HDMI, 3D and HDCP 1.4/2.2 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/63332/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/63332/merkmale.html"
+    "title": "Delock 63332 HDMI audio extractor page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Operation on a soundbar HDMI ARC connector is not possible; the extractor needs a normal HDMI input."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

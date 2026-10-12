@@ -1,0 +1,33 @@
+"id": "iogear-ghms8044"
+"brand": "IOGEAR"
+"model": "GHMS8044"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghms8044"
+"summary": "4x4 1080p matrix with 3D, RS232/IR/front-panel control and mirror mode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; front-panel pushbutton, IR remote or RS232"
+  "hdmi_input": "4x HDMI inputs at 1080p with 3D stated"
+  "passthrough": "4x HDMI outputs with cross-switching or mirror mode"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby TrueHD and DTS Master Audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghms8044"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghms8044"
+    "title": "IOGEAR GHMS8044 matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

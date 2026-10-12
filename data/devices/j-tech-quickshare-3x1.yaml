@@ -1,0 +1,27 @@
+"id": "j-tech-quickshare-3x1"
+"brand": "J-Tech Digital"
+"model": "JTECH-QS100"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/quickshare-3x1-wireless-presentation-system-the-best-tool-for-wireless-conference-solution"
+"summary": "Discontinued 3x1 wireless presentation system for conference rooms."
+"specs":
+  "video_inputs_note": "Page description is empty; no wired video input is stated, so no enum input interface is listed"
+  "host_interface": "Wireless presentation system with multiple senders"
+  "passthrough": "3x1 wireless presentation switching"
+  "capture_summary": "No capture; wireless presentation appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/quickshare-3x1-wireless-presentation-system-the-best-tool-for-wireless-conference-solution"
+    "title": "J-Tech Digital discontinued QuickShare 3x1 page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the page body holds no specs beyond the title, so resolution and range are unknown."
+  - "SKU JTD-396 per source page."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

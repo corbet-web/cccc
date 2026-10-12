@@ -1,0 +1,33 @@
+"id": "j-tech-4kmvm"
+"brand": "J-Tech Digital"
+"model": "4KMVM (JTD-3182)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4kmvm-jtd-3182-video-wall-controller-4k-60hz-4x4-seamless-hdmi-matrix-video-wall-controller-multiviewer"
+"summary": "Combined 4x4 seamless matrix, video-wall controller and multiviewer to 4K60 with audio routing."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone processor; compact chassis"
+  "hdmi_input": "4x HDMI inputs to 4K at 60 Hz YUV 4:4:4 8-bit stated"
+  "passthrough": "4x HDMI outputs; 7 video-wall modes to 2x2 with rotation; 12 multiviewer modes"
+  "capture_summary": "No capture; matrix, video-wall and multiview processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "3.5 mm plus SPDIF extraction with audio routing stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page lists HDCP 2.2 and 1.4 compliance in the spec table."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4kmvm-jtd-3182-video-wall-controller-4k-60hz-4x4-seamless-hdmi-matrix-video-wall-controller-multiviewer"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4kmvm-jtd-3182-video-wall-controller-4k-60hz-4x4-seamless-hdmi-matrix-video-wall-controller-multiviewer"
+    "title": "J-Tech Digital 4KMVM processor product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

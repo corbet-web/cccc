@@ -1,0 +1,28 @@
+"id": "j-tech-4k60-unr"
+"brand": "J-Tech Digital"
+"model": "4K60-UNR (JTECH-4K60-UNR)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/av-over-ip-4k-60hz-4-2-0-receiver-400ft"
+"summary": "Discontinued 4K60 4:2:0 AV-over-IP receiver to 400 ft."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver; IP distribution"
+  "hdmi_input": "Receives 4K at 60 Hz 4:2:0 to 400 ft stated in the title"
+  "passthrough": "Receiver endpoint for AV-over-IP distribution"
+  "capture_summary": "No capture; AV-over-IP receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/av-over-ip-4k-60hz-4-2-0-receiver-400ft"
+    "title": "J-Tech Digital discontinued 4K60 AV-over-IP receiver page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title and model code."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "iogear-ghsp8822"
+"brand": "IOGEAR"
+"model": "GHSP8822"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghsp8822"
+"summary": "2-port HDMI 2.1 splitter with 8K60, 4K120, HDR and RGB 4:4:4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter"
+  "hdmi_input": "HDMI 2.1 input at 8K at 60 Hz or 4K at 120 Hz with HDR and RGB 4:4:4 stated"
+  "passthrough": "2x mirrored HDMI outputs"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby Digital, DTS-HD and Linear PCM stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.3, 2.1 and 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghsp8822"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghsp8822"
+    "title": "IOGEAR GHSP8822 splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

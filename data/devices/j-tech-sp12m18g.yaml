@@ -1,0 +1,34 @@
+"id": "j-tech-sp12m18g"
+"brand": "J-Tech Digital"
+"model": "SP12M18G (JTD-3181)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-sp12m18g-jtd-3181-hdmi-splitter-4k-60hz-hdmi-splitter-1x2-1-input-2-outputs-w-4k-1080-downscaling"
+"summary": "1x2 splitter with 4K60 4:4:4, 4K-to-1080p downscaling and 3 EDID settings."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; front-panel downscale switch"
+  "hdmi_input": "HDMI 2.0 input to 4K at 60 Hz 4:4:4 with HDCP 2.2 stated"
+  "passthrough": "2x mirrored outputs with 4K-to-1080p downscaling; EDID auto, copy and downscale"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Compressed and uncompressed digital audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.0 standard with HDCP 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-sp12m18g-jtd-3181-hdmi-splitter-4k-60hz-hdmi-splitter-1x2-1-input-2-outputs-w-4k-1080-downscaling"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-sp12m18g-jtd-3181-hdmi-splitter-4k-60hz-hdmi-splitter-1x2-1-input-2-outputs-w-4k-1080-downscaling"
+    "title": "J-Tech Digital SP12M18G splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Downscaling excludes 4K/1080p to 720p and HDR metadata downscaling."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

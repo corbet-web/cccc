@@ -1,0 +1,33 @@
+"id": "cable-matters-103094"
+"brand": "Cable Matters"
+"model": "103094"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1301-141-8k-active-audiovideo-repeater.aspx"
+"summary": "Portable 8K60 HDMI repeater with HDR for extended cable runs; 1080p60 to 75 ft depending on length."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone in-line repeater with labeled input and output; optional Micro-USB power"
+  "hdmi_input": "HDMI input to 8K 7680x4320 at 60 Hz with HDR stated; 1080p at 60 Hz to 75 ft stated"
+  "passthrough": "In-line signal extension; 8K at 60 Hz to 26 ft total, 4K at 60 Hz to 35 ft, HD 1080 at 60 Hz to 75 ft stated; not for active fiber optic HDMI cable"
+  "capture_summary": "No capture; HDMI repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DTS and Dolby stereo surround sound stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI feature support including HDCP 2.2 and 1.4."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-1301-141-8k-active-audiovideo-repeater.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1301-141-8k-active-audiovideo-repeater.aspx"
+    "title": "Cable Matters 103094 8K active audio/video repeater product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

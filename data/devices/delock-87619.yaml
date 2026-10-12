@@ -1,0 +1,32 @@
+"id": "delock-87619"
+"brand": "Delock"
+"model": "87619"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87619/merkmale.html"
+"summary": "Manual bidirectional HDMI switch for 3-source/1-display or 1-source/3-display use to 4K30."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone manual switch; button port selection with LEDs; no external power"
+  "hdmi_input": "3x HDMI-A female inputs to 2560x1440 at 60 Hz or 3840x2160 at 30 Hz stated"
+  "passthrough": "1x HDMI-A male output, or 1x input to 3x outputs without simultaneous output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP pass-through."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87619/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87619/merkmale.html"
+    "title": "Delock 87619 bidirectional switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

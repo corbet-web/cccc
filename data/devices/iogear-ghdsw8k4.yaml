@@ -1,0 +1,33 @@
+"id": "iogear-ghdsw8k4"
+"brand": "IOGEAR"
+"model": "GHDSW8K4"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghdsw8k4"
+"summary": "4-port 8K switch with 8K60 4:2:0, 4K120, HDR+ and 48 Gbps bandwidth with power-on detection."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; front-panel pushbutton or IR remote; power-on auto-switching; requires USB-C DC5V/1A power"
+  "hdmi_input": "4x HDMI inputs at 7680x4320 at 60 Hz 4:2:0 or 30 Hz 4:4:4 with HDR+ stated"
+  "passthrough": "1x HDMI 2.1 output; 4K120 for gaming stated"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DSD, Dolby TrueHD and DTS-HD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghdsw8k4"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghdsw8k4"
+    "title": "IOGEAR GHDSW8K4 HDMI switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

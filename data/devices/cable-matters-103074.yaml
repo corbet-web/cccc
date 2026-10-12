@@ -1,0 +1,28 @@
+"id": "cable-matters-103074"
+"brand": "Cable Matters"
+"model": "103074"
+"category": "distribution"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-680-140-8-port-4k-hdmi-splitter.aspx"
+"summary": "1x8 HDMI splitter mirroring one source to eight displays at up to 4K30 with EDID sync."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; AC powered with on/off switch"
+  "hdmi_input": "HDMI input to 3840x2160 at 30 Hz including 1080p with 3D pass-through stated"
+  "passthrough": "8x mirrored HDMI outputs; ARC and HEC not supported"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby Digital, DTS and 5.1/7.1 surround stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-680-140-8-port-4k-hdmi-splitter.aspx"
+    "title": "Cable Matters 103074 8-port 4K HDMI splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

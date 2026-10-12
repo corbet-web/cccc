@@ -1,0 +1,51 @@
+"id": "cable-matters-usb-3-0-hd-capture"
+"brand": "Cable Matters"
+"model": "202076-BLK"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1367-138-usb-30-hd-video-capture-device.aspx"
+"summary": "Discontinued USB 3.0 HDMI capture card recording 1080p60 with HDMI passthrough and headset audio jacks."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 at 5 Gbps; USB-A with included USB-A to USB-C adapter for USB-C/Thunderbolt ports"
+  "hdmi_input": "HDMI input for consoles, DSLR cameras and camcorders"
+  "passthrough": "Built-in HDMI OUT port splitting video between computer and TV/monitor"
+  "capture_summary": "1080p capture at up to 60 Hz stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Archived page states recording or livestreaming up to 1080p at 60 Hz; pixel format not stated"
+      "source_url": "https://web.archive.org/web/20250428214153/https://www.cablematters.com/pc-1367-138-usb-30-hd-video-capture-device.aspx"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Compatible software required; OBS Studio mentioned"
+  "audio": "Built-in 3.5 mm microphone and headphone jacks for headset audio capture"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Archived page states the card does not support streaming or recording HDCP copy-protected content."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20250428214153/https://www.cablematters.com/pc-1367-138-usb-30-hd-video-capture-device.aspx"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20250428214153/https://www.cablematters.com/pc-1367-138-usb-30-hd-video-capture-device.aspx"
+    "title": "Cable Matters USB 3.0 HD Video Capture Device product page (archived 2025-04-28)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://www.cablematters.com/Blog/HDMI/how-to-use-a-usb-capture-card-for-streaming"
+    "title": "Cable Matters blog on USB capture cards naming its HD Video Capture Card with 1080p60 and passthrough"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The product is discontinued: its page is gone from the live site and sitemap, so an archived vendor page is cited."
+  - "Product ID 202076-BLK stated on the archived page; descriptive title retained in summary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

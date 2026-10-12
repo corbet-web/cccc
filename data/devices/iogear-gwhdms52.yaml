@@ -1,0 +1,36 @@
+"id": "iogear-gwhdms52"
+"brand": "IOGEAR"
+"model": "GWHDMS52"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwhdms52"
+"summary": "Wireless 5x2 matrix sending uncompressed 1080p to 2 HDTVs to 100 ft with under 1 ms latency."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Wireless TX plus RX pair; HDMI plus component inputs; local loop-through; USB PC control"
+  "hdmi_input": "5x HD inputs with uncompressed 1080p and 3D stated"
+  "analog_input": "1x component input stated"
+  "passthrough": "2-zone wireless distribution to 100 ft; independent source per TV"
+  "capture_summary": "No capture; wireless matrix appliance"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed transmission stated"
+  "os_support": "Standalone operation"
+  "audio": "Digital 6Mbps AC3/DTS audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.0 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gwhdms52"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwhdms52"
+    "title": "IOGEAR GWHDMS52 wireless matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

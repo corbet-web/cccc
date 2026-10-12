@@ -1,0 +1,34 @@
+"id": "j-tech-exbt460"
+"brand": "J-Tech Digital"
+"model": "EXBT460"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbaset-hdmi-extender-18gbps-with-arc"
+"summary": "Discontinued 18 Gbps HDBaseT extender with 4K60 4:4:4 to 130 ft, ARC, upscaling and bi-directional PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6/7 link; bi-directional PoC, IR and RS232"
+  "hdmi_input": "HDMI 2.0 input at 4K at 60 Hz 4:4:4 to 130 ft or 1080p to 230 ft with HDR10 stated"
+  "passthrough": "Point-to-point extension; 1080p-to-4K upscaling and 4K/1080p test patterns"
+  "capture_summary": "No capture; HDBaseT extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "ARC from HDMI or Toslink/SPDIF; PCM, Dolby Digital 5.1, DTS, DTS-X and Dolby TrueHD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDR10 and HDCP 2.2/1.4 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/hdbaset-hdmi-extender-18gbps-with-arc"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbaset-hdmi-extender-18gbps-with-arc"
+    "title": "J-Tech Digital discontinued EXBT460 extender page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; specs survive in the page body."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

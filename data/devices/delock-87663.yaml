@@ -1,0 +1,29 @@
+"id": "delock-87663"
+"brand": "Delock"
+"model": "87663"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87663/merkmale.html"
+"summary": "Manual 2-port HDMI switch to 1080p with two selection buttons."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone manual switch; two buttons"
+  "hdmi_input": "2x HDMI-A female inputs to 1080p stated"
+  "passthrough": "1x HDMI-A female output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Audio and video signals stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87663/merkmale.html"
+    "title": "Delock 87663 HDMI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Romanian-language snapshot."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

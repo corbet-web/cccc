@@ -1,0 +1,38 @@
+"id": "j-tech-vw09"
+"brand": "J-Tech Digital"
+"model": "VW09 (JTD-658)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-vw09-jtd-658-video-wall-controller-4k-30hz-3x3-video-wall-controller-with-hdmi-vga-dp-usb-c-inputs"
+"summary": "3x3 video-wall controller with HDMI, VGA, DisplayPort and USB-C inputs to 4K30 and cascadable 10x10 walls."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+    - "vga"
+  "host_interface": "Standalone controller; front panel, IR remote, RS232 and web GUI; cascadable"
+  "hdmi_input": "HDMI input to 4K at 30 Hz stated"
+  "displayport_input": "DisplayPort input stated"
+  "vga_input": "VGA input stated"
+  "passthrough": "9x HDMI plus 1x HDMI loop outputs; 180-degree rotation and edge correction"
+  "capture_summary": "No capture; video-wall processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "SPDIF coaxial and 3.5 mm analog extraction stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 and 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-vw09-jtd-658-video-wall-controller-4k-30hz-3x3-video-wall-controller-with-hdmi-vga-dp-usb-c-inputs"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-vw09-jtd-658-video-wall-controller-4k-30hz-3x3-video-wall-controller-with-hdmi-vga-dp-usb-c-inputs"
+    "title": "J-Tech Digital VW09 video-wall controller product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-C input is also stated; it is not in the input_interfaces vocabulary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,41 @@
+"id": "digitpro-vhs-to-digital-converter-2-0"
+"brand": "DigitPro"
+"model": "VHS to Digital Converter 2.0"
+"category": "standalone_recorder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/vhs-to-digital-converter-2-0-hd-video-to-digital-converter-recorder-with-remote-convert-record-analog-video-audio-from-vhs-vcr-dvr-dvd-hi8-mini-dv-players-camcorder-to-digitalplayers-needed"
+"summary": "Standalone analog recorder with 3.5-inch preview screen; records AV/S-Video sources to MP4 on USB/TF media at up to 1080p30."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone appliance; Type-C power; remote control included"
+  "capture_summary": "Analog recording to 1080p at 30 Hz MP4 stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MP4"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "One-touch recording from AV/RCA or S-Video input; NTSC/PAL auto-detected"
+      "source_url": "https://digitnow.com/products/vhs-to-digital-converter-2-0-hd-video-to-digital-converter-recorder-with-remote-convert-record-analog-video-audio-from-vhs-vcr-dvr-dvd-hi8-mini-dv-players-camcorder-to-digitalplayers-needed"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MP4 video and MP3/WAV audio recording stated"
+  "standalone_recording": "MP4 to USB flash or TF card to 512 GB; 1080p or auto resolution; scheduled recording and time watermark stated"
+  "os_support": "Standalone operation, no computer required"
+  "audio": "Built-in stereo speakers; separate video/audio recording stated"
+  "av_output": "HDMI output for display on a larger screen stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/vhs-to-digital-converter-2-0-hd-video-to-digital-converter-recorder-with-remote-convert-record-analog-video-audio-from-vhs-vcr-dvr-dvd-hi8-mini-dv-players-camcorder-to-digitalplayers-needed"
+    "title": "DigitPro VHS to Digital Converter 2.0 standalone recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Recording codec details beyond the MP4 container are not stated, so codec is left null."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

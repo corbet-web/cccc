@@ -6,7 +6,9 @@
 "manufacturer_url": "https://en.hagibis.com/products/video-capture-cable-for-switch-333"
 "summary": "Switch capture cable with 2K30 and 1080p60 recording, MS2130 chip and 100W PD."
 "specs":
-  "video_inputs_note": "Console video enters over the Switch-side connection (DP video protocol devices); no HDMI input is documented, so no enum input interface is listed"
+  "input_interfaces":
+    - "displayport"
+  "displayport_input": "Console video enters over the Switch-side connection from DP video protocol devices (Switch 2, Switch, Switch OLED, computers, tablets, phones); no HDMI input is documented"
   "host_interface": "USB 3.0 5 Gbps"
   "passthrough": "Doubles as portable-screen display connection; loop-out rate unspecified"
   "capture_summary": "2K@30Hz (dimensions unstated) and 1080p60 recording; manual corroborates 1080p60"

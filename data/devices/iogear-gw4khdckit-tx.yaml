@@ -1,0 +1,34 @@
+"id": "iogear-gw4khdckit-tx"
+"brand": "IOGEAR"
+"model": "GW4KHDCKIT-TX"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gw4khdckit-tx"
+"summary": "Extra 4K60 USB-C wireless transmitter for the GW4KHDCKIT system with 16-unit switch mode."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone wireless transmitter; USB-C DP Alt Mode source; SSID pairing"
+  "displayport_input": "USB-C/Thunderbolt DP Alt Mode video input to 3840x2160 at 60 Hz stated"
+  "passthrough": "Up to 16 transmitters switched to one receiver; 65 ft line-of-sight; HDMI output only on the separately sold receiver"
+  "capture_summary": "No capture; extender transmitter appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page spec table lists HDMI 2.0 display output with HDCP 1.4/2.2."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gw4khdckit-tx"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gw4khdckit-tx"
+    "title": "IOGEAR GW4KHDCKIT-TX transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter-only listing for the GW4KHDCKIT system."
+  - "The transmitter takes USB-C DP Alt Mode input, recorded under displayport as the closest vocabulary term; HDMI exists only on the separately sold receiver output."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

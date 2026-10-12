@@ -1,0 +1,47 @@
+"id": "digitnow-usb-video-capture-4k30"
+"brand": "DIGITNOW"
+"model": "USB Video Capture Card 4K30"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/digitnow-usb-video-capture-card-4k-60hz-hdr10-zero-lag-passthrough-ultra-low-latency-full-hd-video-recording-for-ps5-ps4-pro-xbox-series-x-s-xbox-one-x-s-real-usb3-0"
+"summary": "USB 3.0 HDMI capture card with 4K60 input, 4K30 capture in NV12/YUV2/MJPEG and zero-lag 4K60 HDR10 passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 Type-C; UVC/UAC stated; plug and play"
+  "hdmi_input": "HDMI input to 4K at 60 Hz stated"
+  "passthrough": "4K at 60 Hz HDR10 zero-lag passthrough stated"
+  "capture_summary": "4K30 capture stated with NV12/YUV2/MJPEG support; per-resolution format mapping not stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page states 4K60 input with 4K30 maximum capture and lists NV12/YUV2/MJPEG without a per-resolution mapping"
+      "source_url": "https://digitnow.com/products/digitnow-usb-video-capture-card-4k-60hz-hdr10-zero-lag-passthrough-ultra-low-latency-full-hd-video-recording-for-ps5-ps4-pro-xbox-series-x-s-xbox-one-x-s-real-usb3-0"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG listed among output formats; H.264/H.265 not documented"
+  "hdr_capture": "HDR10 is stated for passthrough only; HDR capture not stated"
+  "os_support": "Windows, Android, Linux and Mac OS stated; VLC, OBS and Amcap mentioned"
+  "audio": "3.5 mm microphone input and stereo output; microphone and HDMI audio overlay capture stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/digitnow-usb-video-capture-card-4k-60hz-hdr10-zero-lag-passthrough-ultra-low-latency-full-hd-video-recording-for-ps5-ps4-pro-xbox-series-x-s-xbox-one-x-s-real-usb3-0"
+    "title": "DIGITNOW USB video capture card 4K60 HDR10 passthrough product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://digitnow.com/products/digitnow-usb-video-capture-card-4k-60hz-hdr10-zero-lag-passthrough-ultra-low-latency-full-hd-video-recording-for-ps5-ps4-pro-xbox-series-x-s-xbox-one-x-s-real-usb3-1"
+    "title": "DIGITNOW USB video capture card duplicate listing SKU U601 BLACK with differing OS table"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "A second store listing (SKU U601 BLACK) differs from the primary (SKU U601 RED): its About table names Mac OS only while the primary names Linux, Windows, Mac OS and Android, and it omits the UVC/UAC standards block; preserved as a related-model difference, not a separate record."
+  - "HDR10 in the title describes the passthrough; no HDR capture claim is made for the recorded output."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

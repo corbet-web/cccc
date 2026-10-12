@@ -1,0 +1,28 @@
+"id": "delock-61788"
+"brand": "Delock"
+"model": "61788"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/61788/merkmale.html"
+"summary": "High Speed HDMI 3x1 switch to 1080p with automatic, Select-button or remote switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; automatic, Select-button or remote switching with LEDs; no external power"
+  "hdmi_input": "3x HDMI-A female inputs to 1080p with VGA-to-UXGA modes and 8/10/12-bit color stated"
+  "passthrough": "1x HDMI-A female output with 20 m cable support"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/61788/merkmale.html"
+    "title": "Delock 61788 HDMI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Romanian-language snapshot."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

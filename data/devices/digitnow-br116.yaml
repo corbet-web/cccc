@@ -1,0 +1,39 @@
+"id": "digitnow-br116"
+"brand": "DIGITNOW"
+"model": "BR116"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/br116-usb-2-0-video-capture-device"
+"summary": "USB 2.0 analog video grabber for RCA composite and S-Video sources with stereo audio; vendor states 720p USB output."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0; plug and play, no external power"
+  "capture_summary": "Analog RCA/S-Video capture to 720p at 25 Hz USB output stated; NTSC/PAL supported"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 25
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Vendor states 720p at 25 Hz output from RCA or S-Video input; NTSC and PAL supported"
+      "source_url": "https://digitnow.com/products/br116-usb-2-0-video-capture-device"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Windows XP/Vista/7/8/10 and Mac OS 10.15 stated; OBS Studio, PotPlayer or QuickTime suggested"
+  "audio": "Stereo RCA audio input"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/br116-usb-2-0-video-capture-device"
+    "title": "DIGITNOW BR116 USB 2.0 video capture device product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output pixel format is not stated, so format and bit depth are left null."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

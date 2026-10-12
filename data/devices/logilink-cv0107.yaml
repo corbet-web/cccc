@@ -1,0 +1,35 @@
+"id": "logilink-cv0107"
+"brand": "LogiLink"
+"model": "CV0107"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/HDMI_zu_VGA_Konverter_CV0107.htm"
+"summary": "HDMI 1.3 to VGA converter with AG6200 chipset, 3.5 mm audio and 1080p30 maximum."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter"
+  "hdmi_input": "HDMI 1.3 Type-A plug input stated"
+  "vga_output": "VGA HDB15 output to 1080p at 30 Hz with 3.5 mm audio stated"
+  "capture_summary": "No capture; HDMI-to-VGA conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims":
+  - "statement": "Page states built-in conversion by the AG6200 chipset without reducing the digital-to-analog signal."
+    "source_url": "https://web.archive.org/web/20180505104000/http://www.logilink.com:80/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/HDMI_zu_VGA_Konverter_CV0107.htm"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.0/1.1/1.2 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20180505104000/http://www.logilink.com:80/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/HDMI_zu_VGA_Konverter_CV0107.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20180505104000/http://www.logilink.com:80/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/HDMI_zu_VGA_Konverter_CV0107.htm"
+    "title": "LogiLink CV0107 HDMI to VGA converter page (archived 2018-05-05)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

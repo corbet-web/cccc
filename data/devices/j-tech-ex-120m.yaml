@@ -1,0 +1,30 @@
+"id": "j-tech-ex-120m"
+"brand": "J-Tech Digital"
+"model": "EX-120M (JTD-87)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-ex-120m-jtd-87-hdmi-extender-1080p-hdmi-extender-over-ethernet-cat5e-6-7-cable-400ft"
+"summary": "1080p60 HDMI extender over Cat5e/6/7 to 400 ft with TCP/IP one-to-many networking and IR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6/7 link or network switch; IR 38 to 56 kHz"
+  "hdmi_input": "HDMI input at 480i to 1080p60 stated; 24/30/36-bit color"
+  "passthrough": "Point-to-point to 120 m plus one-to-many over LAN; output to 1080p60; 1080p 8-bit 120 m maximum over single CAT5E/6/24AWG/solid stated"
+  "capture_summary": "No capture; HDMI over Ethernet extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Motion JPEG 2000 compression stated"
+  "os_support": "Standalone operation"
+  "audio": "PCM stereo stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-ex-120m-jtd-87-hdmi-extender-1080p-hdmi-extender-over-ethernet-cat5e-6-7-cable-400ft"
+    "title": "J-Tech Digital EX-120M HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the 120 m maximum is conditioned on 1080p 8-bit over single CAT5E/6/24AWG/solid cable."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

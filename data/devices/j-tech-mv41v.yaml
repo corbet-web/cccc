@@ -1,0 +1,33 @@
+"id": "j-tech-mv41v"
+"brand": "J-Tech Digital"
+"model": "MV41V (JTD-440)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-mv41v-jtd-440-hdmi-switch-1080p-60hz-4x1-hdmi-vga-multi-viewer"
+"summary": "4x1 multiviewer to 1080p60 with simultaneous HDMI and VGA outputs and 5 display modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone multiviewer; micro USB service port"
+  "hdmi_input": "4x HDMI inputs at 1080p at 60 Hz, 720p or 480p stated"
+  "passthrough": "Simultaneous HDMI and VGA outputs with zero latency claimed; 5 viewing modes"
+  "capture_summary": "No capture; multiview processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "HDMI pass-through LPCM 2.0; 3.5 mm stereo for VGA stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 with HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-mv41v-jtd-440-hdmi-switch-1080p-60hz-4x1-hdmi-vga-multi-viewer"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-mv41v-jtd-440-hdmi-switch-1080p-60hz-4x1-hdmi-vga-multi-viewer"
+    "title": "J-Tech Digital MV41V multiviewer product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

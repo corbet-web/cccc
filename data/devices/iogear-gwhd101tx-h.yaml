@@ -1,0 +1,33 @@
+"id": "iogear-gwhd101tx-h"
+"brand": "IOGEAR"
+"model": "GWHD101TX-H"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwhd101tx-h"
+"summary": "Extra Share Pro 1080p60 push-button HDMI transmitter expanding the system to 10 presenters."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone push-button wireless transmitter; no software or network configuration"
+  "hdmi_input": "HDMI input at 1080p at 60 Hz stated"
+  "passthrough": "Wireless presentation to 120 ft on a dedicated AV network"
+  "capture_summary": "No capture; presentation transmitter appliance"
+  "capture_modes": []
+  "os_support": "Windows and Mac stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gwhd101tx-h"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwhd101tx-h"
+    "title": "IOGEAR GWHD101TX-H transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter-only listing for the Share Pro system."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

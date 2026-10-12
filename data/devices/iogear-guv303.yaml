@@ -1,0 +1,59 @@
+"id": "iogear-guv303"
+"brand": "IOGEAR"
+"model": "GUV303"
+"category": "standalone_recorder"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/guv303"
+"summary": "UpStream Pro 6-in-1 production switch with 4K/1080p HDMI capture, dual-platform streaming and USB-drive recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "PC-free appliance with iPad UpStream Studio app; AC powered; 4 lbs"
+  "hdmi_input": "1x 4K HDMI input to 4K at 60 Hz plus 2x HDMI inputs to 1080p at 60 Hz with switching stated"
+  "passthrough": "1x 4K loop-through plus 1x 1080p program HDMI outputs stated"
+  "capture_summary": "Built-in capture, switching and streaming stated; H.264 encoding at 1080p30 and 720p30 with 480p30 also listed; MP4 recording to 1080p30 stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "H.264 video encoding stated; MP4 recording to 1080p30 stated"
+      "source_url": "https://iogear.com/products/guv303"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": "H.264"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "H.264 video encoding stated"
+      "source_url": "https://iogear.com/products/guv303"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Integrated video encoder streaming to two platforms simultaneously stated"
+  "standalone_recording": "Rough footage or final cut saved to an external drive on the USB-A 3.1 port with a firmware upgrade"
+  "encoded_host_output": "YouTube, Facebook, Twitch and Vimeo streaming stated"
+  "os_support": "Standalone operation with iPad app; 8 preset scene buttons"
+  "audio": "HDMI stereo, 6.5 mm microphone and RCA line inputs; 3.5 mm line output stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states no HDCP support on the 4K and 1080p HDMI inputs and the program output."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/guv303"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/guv303"
+    "title": "IOGEAR GUV303 UpStream Pro video production switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "480p30 encoding is listed without a stated frame width, so only the 1080p30 and 720p30 combinations are recorded as modes."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

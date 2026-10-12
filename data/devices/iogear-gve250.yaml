@@ -1,0 +1,33 @@
+"id": "iogear-gve250"
+"brand": "IOGEAR"
+"model": "GVE250"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gve250"
+"summary": "DVI-D extender with stereo audio over two Cat5e/6 cables to 130 ft at 1080p or 200 ft at 720p."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Sender plus receiver pair; two solid Cat5e/6 links; power adapters included"
+  "dvi_input": "DVI-D input at 1080p to 130 ft or 720p to 200 ft with widescreen formats stated"
+  "passthrough": "Point-to-point extension with stereo audio"
+  "capture_summary": "No capture; DVI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Stereo audio extension stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gve250"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gve250"
+    "title": "IOGEAR GVE250 DVI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

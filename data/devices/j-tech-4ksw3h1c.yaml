@@ -1,0 +1,35 @@
+"id": "j-tech-4ksw3h1c"
+"brand": "J-Tech Digital"
+"model": "4KSW3H1C (JTD-3005)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4ksw3h1c-jtd-3005-hdmi-switch-4k-60hz-4x1-hdmi-switch-with-usb-c-input"
+"summary": "4x1 switch with 3x HDMI plus USB-C Alt Mode inputs to 4K60 4:4:4 with HDR/Dolby Vision."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "displayport"
+  "host_interface": "Standalone switch; auto and manual switching; Thunderbolt 3 and DP 1.4 Alt Mode on USB-C stated"
+  "hdmi_input": "3x HDMI inputs to 4K at 60 Hz 4:4:4 with HDR and Dolby Vision stated"
+  "displayport_input": "1x USB-C input with Thunderbolt 3 and DP 1.4 Alt Mode stated, to 4K at 60 Hz 4:4:4 with HDR and Dolby Vision stated"
+  "passthrough": "1x HDMI output plus 1x USB-A output listed (data/power use; no video claimed)"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby Digital, DTS and DTS-HD Master stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 and 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4ksw3h1c-jtd-3005-hdmi-switch-4k-60hz-4x1-hdmi-switch-with-usb-c-input"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4ksw3h1c-jtd-3005-hdmi-switch-4k-60hz-4x1-hdmi-switch-with-usb-c-input"
+    "title": "J-Tech Digital 4KSW3H1C switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

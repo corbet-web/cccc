@@ -1,0 +1,33 @@
+"id": "delock-87531"
+"brand": "Delock"
+"model": "87531"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkte/gruppen/Multimedia/Delock_High_Speed_HDMI_Splitter_1_in_8_out_87531.html"
+"summary": "High Speed HDMI 1x8 splitter to 1080p with HDCP support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone powered splitter; external 5 V / 2 A supply included; 1.7 A consumption; LED indicator; wall-mountable"
+  "hdmi_input": "HDMI input to 1080p Full HD with 8/10/12-bit per-channel deep colour and 2.25 Gb/s stated"
+  "passthrough": "8x mirrored HDMI outputs"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Czech-language page states HDCP support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2015/http://delock.com/produkte/gruppen/Multimedia/Delock_High_Speed_HDMI_Splitter_1_in_8_out_87531.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2015/http://delock.com/produkte/gruppen/Multimedia/Delock_High_Speed_HDMI_Splitter_1_in_8_out_87531.html"
+    "title": "Delock 87531 HDMI splitter page (archived 2015)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states a powered device with 1.7 A consumption, LED indicator, wall-mount option and an external supply in the package."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

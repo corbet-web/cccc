@@ -1,0 +1,35 @@
+"id": "j-tech-wex200v3r"
+"brand": "J-Tech Digital"
+"model": "WEX200V3R (JTD-628)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wex200v3r-jtd-628-wireless-hdmi-extender-1080p-wireless-hdmi-extender-receiver-only-for-jtd-611v3"
+"summary": "Extra 1080p wireless receiver for the WEX200V3 system."
+"specs":
+  "video_inputs_note": "Receiver-only wireless HDMI endpoint with HDMI output to the display over a wireless link; no wired video input is stated, so no enum input interface is listed"
+  "host_interface": "Standalone wireless receiver for the WEX200V3 system"
+  "hdmi_input": "Receives 480p, 720p, 1080i or 1080p to 200 ft through walls stated"
+  "passthrough": "Second-receiver endpoint; up to 2 receivers per transmitter"
+  "ir": "Bullets state IR Extension Function 0 to 60 kHz; Description states wide frequency IR control 20 to 60kHz"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page shows an HDMI 1.4 HDCP 1.4 badge; the word passthrough never appears."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-wex200v3r-jtd-628-wireless-hdmi-extender-1080p-wireless-hdmi-extender-receiver-only-for-jtd-611v3"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wex200v3r-jtd-628-wireless-hdmi-extender-1080p-wireless-hdmi-extender-receiver-only-for-jtd-611v3"
+    "title": "J-Tech Digital WEX200V3R receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only listing for the WEX200V3 kit."
+  - "Re-checked 2026-10-11: receiver-only wireless endpoint whose HDMI port feeds the display over the wireless link; the page shows no IP/RJ45 port, so no enum input interface is listed. The page needs no line of sight and works through walls."
+  - "Re-verified 2026-10-11: the HDCP badge is device compliance wording, so the scope is device, not passthrough. Bullets state IR 0 to 60 kHz while the Description states 20 to 60kHz; both wordings are preserved because they contradict."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

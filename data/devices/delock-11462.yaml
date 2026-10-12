@@ -1,0 +1,32 @@
+"id": "delock-11462"
+"brand": "Delock"
+"model": "11462"
+"category": "extender"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/11462/merkmale.html"
+"summary": "HDMI repeater for 4K60 connections to 30 m with HDR, HDCP 2.2 and 18 Gbps bandwidth."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone in-line repeater; no external power"
+  "hdmi_input": "HDMI-A female input to 3840x2160 at 60 Hz with High Speed HDMI plus Ethernet stated"
+  "passthrough": "In-line enhancement for 20 m input plus 10 m output cable runs"
+  "capture_summary": "No capture; HDMI repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 support with an HDCP 1.4/2.2 and HDMI 2.0 spec table."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/11462/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/11462/merkmale.html"
+    "title": "Delock 11462 HDMI repeater page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

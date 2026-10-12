@@ -1,0 +1,30 @@
+"id": "logilink-cv0110"
+"brand": "LogiLink"
+"model": "CV0110"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/4K_Mini_DisplayPort_auf_DVI_HDMI_VGA_Adapter_CV0110.htm"
+"summary": "Mini DisplayPort 1.2 multi-adapter with DVI, HDMI and VGA outputs to 4Kx2K at 30 Hz."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone adapter; powered over Mini DisplayPort"
+  "displayport_input": "Mini DisplayPort 1.2 input stated"
+  "hdmi_output": "HDMI 1.4 output stated"
+  "vga_output": "VGA output stated"
+  "capture_summary": "No capture; DisplayPort conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20180428194025/http://www.logilink.com:80/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/4K_Mini_DisplayPort_auf_DVI_HDMI_VGA_Adapter_CV0110.htm"
+    "title": "LogiLink CV0110 mini DisplayPort adapter page (archived 2018-04-28)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Outputs to Full HD and 4Kx2K at 30 Hz stated; DVI 1.0 compatible."
+  - "Page states only one of the DVI, HDMI and VGA outputs can be used at a time."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

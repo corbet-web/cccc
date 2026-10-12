@@ -1,0 +1,28 @@
+"id": "delock-87664"
+"brand": "Delock"
+"model": "87664"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87664/merkmale.html"
+"summary": "Manual bidirectional DVI-D single-link 2-port switch to 1920x1200."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone manual switch; 2-button port selection; no external power supply needed"
+  "dvi_input": "2x DVI 24+5 female inputs to 1920x1200 with DVI-D single link, VGA unwired, stated"
+  "passthrough": "1x DVI female output, or 1x input to 2x outputs without simultaneous output"
+  "capture_summary": "No capture; DVI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87664/merkmale.html"
+    "title": "Delock 87664 DVI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Romanian-language snapshot."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

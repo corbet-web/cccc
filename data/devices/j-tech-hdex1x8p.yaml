@@ -1,0 +1,33 @@
+"id": "j-tech-hdex1x8p"
+"brand": "J-Tech Digital"
+"model": "HDEX1X8P (JTD-3198)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-hdex1x8p-jtd-3198-1080p-60hz-1x8-hdmi-extender-over-ethernet-164ft-copy"
+"summary": "1x8 1080p60 HDMI extender over Cat5e/6 to 164 ft per receiver with loopout, PoC and IR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1 TX plus 8 RX kit; Cat5e/6 links; PoC; IR passthrough; EDID management"
+  "hdmi_input": "HDMI 1.4 input to 1080p at 60 Hz with 30/36-bit deep color and 3D stated"
+  "passthrough": "Local HDMI loopout plus 8 remote outputs to 164 ft each"
+  "capture_summary": "No capture; HDMI extension plus distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby TrueHD, Dolby Digital Plus and DTS-HD Master Audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-hdex1x8p-jtd-3198-1080p-60hz-1x8-hdmi-extender-over-ethernet-164ft-copy"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-hdex1x8p-jtd-3198-1080p-60hz-1x8-hdmi-extender-over-ethernet-164ft-copy"
+    "title": "J-Tech Digital HDEX1X8P extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

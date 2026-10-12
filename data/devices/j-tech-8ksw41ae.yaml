@@ -1,0 +1,33 @@
+"id": "j-tech-8ksw41ae"
+"brand": "J-Tech Digital"
+"model": "8KSW41AE (JTD-3226)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-8ksw41ae-jtd-3226-8k-60hz-hdmi-switch-4-in-1-out-with-audio-extraction"
+"summary": "4x1 HDMI 2.1 switch with 8K60 4:4:4, optical/3.5 mm audio extraction and 15-setting EDID."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; EDID DIP switch with 15 modes; CEC"
+  "hdmi_input": "4x HDMI inputs at 8K at 60 Hz 4:4:4, 4K at 120 Hz or 1080p at 240 Hz with HDR10/HDR10+ and Dolby Vision stated"
+  "passthrough": "1x HDMI 2.1 output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Optical and 3.5 mm extraction; Dolby TrueHD, DTS-HD Master Audio, Dolby Digital and LPCM stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.1 with HDCP 2.3 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-8ksw41ae-jtd-3226-8k-60hz-hdmi-switch-4-in-1-out-with-audio-extraction"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-8ksw41ae-jtd-3226-8k-60hz-hdmi-switch-4-in-1-out-with-audio-extraction"
+    "title": "J-Tech Digital 8KSW41AE switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

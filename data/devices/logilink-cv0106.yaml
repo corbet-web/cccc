@@ -1,0 +1,33 @@
+"id": "logilink-cv0106"
+"brand": "LogiLink"
+"model": "CV0106"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/4Kx2K_HDMI_Audio_Extractor_Converter_CV0106.htm"
+"summary": "4K30 HDMI audio extractor converter with HDMI passthrough plus SPDIF and 3.5 mm outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; optional Micro-USB power not included"
+  "hdmi_input": "HDMI 1.4 input to 4K at 30 Hz 8-bit, 1080p60 12-bit or 720p/1080i 12-bit with 3D to 300 MHz stated"
+  "passthrough": "HDMI output plus digital SPDIF and analog 3.5 mm audio outputs"
+  "capture_summary": "No capture; HDMI audio extraction appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Uncompressed LPCM plus 2.0/5.1 Dolby Digital and DTS stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 specification compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20170621141145/http://www.logilink.com:80/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/4Kx2K_HDMI_Audio_Extractor_Converter_CV0106.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170621141145/http://www.logilink.com:80/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/4Kx2K_HDMI_Audio_Extractor_Converter_CV0106.htm"
+    "title": "LogiLink CV0106 audio extractor page (archived 2017-06-21)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

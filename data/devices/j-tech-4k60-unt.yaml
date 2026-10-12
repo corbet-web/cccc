@@ -1,0 +1,28 @@
+"id": "j-tech-4k60-unt"
+"brand": "J-Tech Digital"
+"model": "4K60-UNT (JTECH-4K60-UNT)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/av-over-ip-4k-60hz-4-2-0-transmitter-400ft"
+"summary": "Discontinued 4K60 4:2:0 AV-over-IP transmitter to 400 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter; IP distribution"
+  "hdmi_input": "4K at 60 Hz 4:2:0 per product title; input interface details not stated in body"
+  "passthrough": "AV-over-IP transmitter, 400 ft per title; topology not stated"
+  "capture_summary": "No capture; AV-over-IP transmitter appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/av-over-ip-4k-60hz-4-2-0-transmitter-400ft"
+    "title": "J-Tech Digital discontinued 4K60 AV-over-IP transmitter page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title and model code."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

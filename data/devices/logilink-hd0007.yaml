@@ -1,0 +1,33 @@
+"id": "logilink-hd0007"
+"brand": "LogiLink"
+"model": "HD0007"
+"category": "distribution"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Umschalter/Video_Switch_HDMI_3-Port_mit_Verstaerker_HD0007.htm"
+"summary": "3-port HDMI switch with built-in amplifier, manual or remote switching and HDCP pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch with built-in amplifier; manual or included remote"
+  "hdmi_input": "3x HDMI inputs at 480i to 1080p and 640x480 to 1920x1200 stated"
+  "passthrough": "1x HDMI output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI plus HDCP pass-through with High Speed HDMI and HDCP 1.0/1.1 specification."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20150317163342/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Umschalter/Video_Switch_HDMI_3-Port_mit_Verstaerker_HD0007.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150317163342/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Umschalter/Video_Switch_HDMI_3-Port_mit_Verstaerker_HD0007.htm"
+    "title": "LogiLink HD0007 3-port switch page (archived 2015-03-17)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Specs as stated match the HD0003/HD0006 3-port switch; the separate article code is preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

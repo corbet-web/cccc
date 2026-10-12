@@ -1,0 +1,33 @@
+"id": "delock-63276"
+"brand": "Delock"
+"model": "63276"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/63276/merkmale.html"
+"summary": "Compact 4K60 HDMI audio extractor with HDR, audio pass-through and auto stereo switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extractor; USB Micro-B 5 V power with cable"
+  "hdmi_input": "HDMI-A male input to 3840x2160 at 60 Hz with 3D, HDR and HDCP 1.4/2.2 stated"
+  "passthrough": "HDMI-A female output at 600 MHz/18 Gbps; HDMI audio routed to the output (pass-through) stated"
+  "capture_summary": "No capture; HDMI audio extraction appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "3.5 mm stereo with auto-switching and digital muting; LPCM, Dolby Digital and DTS to 96 kHz stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states High Speed HDMI, 3D and HDCP 1.4/2.2 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/63276/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/63276/merkmale.html"
+    "title": "Delock 63276 HDMI audio extractor page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

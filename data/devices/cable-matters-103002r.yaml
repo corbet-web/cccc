@@ -1,0 +1,40 @@
+"id": "cable-matters-103002r"
+"brand": "Cable Matters"
+"model": "103002R"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-676-140-receiver-box-for-hdmi-extender-over-single-cat6-ethernet-cable.aspx"
+"summary": "Extra 1080p60 receiver box for the 103002 HDMI extender system with repeater chips and IR control."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver for the 103002 system; Cat5/6 link; AC powered; IR cable included"
+  "hdmi_input": "Pairs with the 103002 transmitter; 1080p at 60 Hz stated"
+  "passthrough": "Receiver endpoint for up to 8-display distribution through a dedicated switch"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, DTS Digital and Dolby Digital with DTS-HD Master Audio and Dolby TrueHD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states compatibility with HDCP-compliant equipment."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-676-140-receiver-box-for-hdmi-extender-over-single-cat6-ethernet-cable.aspx"
+  - "statement": "Receiver page states the extender is not compatible with HDMI capture cards or streaming mixers due to HDCP compatibility issues."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-676-140-receiver-box-for-hdmi-extender-over-single-cat6-ethernet-cable.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-676-140-receiver-box-for-hdmi-extender-over-single-cat6-ethernet-cable.aspx"
+    "title": "Cable Matters 103002R receiver box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The receiver only works with the 103002 transmitter; it is not a standalone extender."
+  - "Receiver page carries both the HDCP-compliant equipment statement and the capture-side incompatibility with HDMI capture cards, preserved as separate scoped claims."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

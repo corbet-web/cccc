@@ -1,0 +1,29 @@
+"id": "j-tech-ex-120m-l4k"
+"brand": "J-Tech Digital"
+"model": "EX-120M-L4K"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbitt-hdmi-extender-4k-30hz-up-to-400-ft"
+"summary": "Discontinued 4K30 HDbitT extender to 400 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": null
+  "hdmi_input": "HDMI input at 4K at 30 Hz stated in the title"
+  "passthrough": "Extension to 400 ft stated in the title; topology and cable not stated"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbitt-hdmi-extender-4k-30hz-up-to-400-ft"
+    "title": "J-Tech Digital discontinued EX-120M-L4K extender page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title and model code."
+  - "Re-verified 2026-10-11: only the title states HDbitT, 4K at 30 Hz and 400 ft (SKU JTD-293, Model JTECH-EX-120M-L4K); the TX plus RX kit and point-to-point topology wording is unsupported and was nulled."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

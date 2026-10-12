@@ -1,0 +1,50 @@
+"id": "digitnow-usb-video-capture-card-pro"
+"brand": "DIGITNOW"
+"model": "USB Video Capture Card Pro Version"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/usb-2-0-video-capture-card-pro-version-vhs-to-1080p-30hz"
+"summary": "USB 2.0 analog capture card for RCA/CVBS/S-Video with MJPEG 1080p30 or YUV422 576p25 output."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0; automatic driver setup stated"
+  "capture_summary": "MJPEG 1920x1080 at 30 Hz or YUV422 720x576 at 25 Hz output from RCA/CVBS/S-Video input"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Pro-version output timing stated as MJPEG 1920x1080 at 30 Hz"
+      "source_url": "https://digitnow.com/products/usb-2-0-video-capture-card-pro-version-vhs-to-1080p-30hz"
+      "evidence_type": "manufacturer"
+    - "width": 720
+      "height": 576
+      "fps": 25
+      "format": "YUV422"
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Pro-version output timing stated as YUV422 720x576 at 25 Hz"
+      "source_url": "https://digitnow.com/products/usb-2-0-video-capture-card-pro-version-vhs-to-1080p-30hz"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG output stated; hardware versus software path not established"
+  "os_support": "Windows XP/7/8/10, Mac OS, iPad, Android and OBS stated; NTSC/PAL auto-detected"
+  "audio": "Analog audio capture stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/usb-2-0-video-capture-card-pro-version-vhs-to-1080p-30hz"
+    "title": "DIGITNOW VHS to Digital Converter Pro-version USB video capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "YUV422 bit depth is left null because the page does not fix it."
+"research_status": "documented"
+"research_group": "Chinese consumer brands"

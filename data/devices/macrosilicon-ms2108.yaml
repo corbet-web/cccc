@@ -6,6 +6,7 @@
 "origin": "China, Hefei"
 "summary": "USB 2.0 capture chip for parallel digital video inputs with YUV and MJPEG output up to 1080p30."
 "specs":
+  "input_interfaces": []
   "host_interface": "USB 2.0 Device with USB 1.1 compatibility; UVC video and UAC audio"
   "parallel_input": "8-bit and 16-bit YUV digital video in BT.601, BT.709, BT.656 and BT.1120 formats; maximum input 1080p60"
   "capture_summary": "1080p30 maximum USB output in YUV and MJPEG modes"
@@ -36,6 +37,7 @@
       "evidence_type": "manufacturer"
 "notes":
   - "The input is a parallel digital video bus, which has no matching value in the input_interfaces list, so that field is omitted and the input is described in specs text."
+  - "Correction 2026-10-11: specs input_interfaces is now set to an empty list to state explicitly that the parallel digital input falls outside the catalogue input vocabulary."
 "research_status": "documented"
 "sources":
   - "url": "http://en.macrosilicon.com/info.asp?base_id=2&third_id=74"

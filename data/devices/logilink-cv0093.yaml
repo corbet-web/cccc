@@ -1,0 +1,33 @@
+"id": "logilink-cv0093"
+"brand": "LogiLink"
+"model": "CV0093"
+"category": "distribution"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_DisplayPort_12_zu_2x_HMDI_Splitter.htm"
+"summary": "DisplayPort 1.2 to dual-HDMI splitter to 4K with HDCP repeater support."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone splitter; DC 5 V input"
+  "displayport_input": "DisplayPort 1.2 input stated; HDMI 1.4 outputs"
+  "passthrough": "2x HDMI outputs to 4K with 3D; HDCP repeater support"
+  "capture_summary": "No capture; DisplayPort distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP repeater support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20160414123430/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_DisplayPort_12_zu_2x_HMDI_Splitter.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20160414123430/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_DisplayPort_12_zu_2x_HMDI_Splitter.htm"
+    "title": "LogiLink CV0093 DisplayPort to HDMI splitter page (archived 2016-04-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0093 on-page. The body text inconsistently mentions up to four devices while the spec bullets state 2x HDMI outputs."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

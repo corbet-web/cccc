@@ -1,0 +1,30 @@
+"id": "delock-83278"
+"brand": "Delock"
+"model": "83278"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkte/F_440_Switch_83278/merkmale.html"
+"summary": "High Speed HDMI cable switch with 3 inputs, Select-button switching and 1080p support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone cable switch with HDMI male connector; Select-button switching; no power supply"
+  "hdmi_input": "3x HDMI-A inputs to 1080p with 8/12-bit deep color stated"
+  "passthrough": "1x HDMI-A output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims":
+  - "statement": "Page names PI3HDMI301 as the chipset."
+    "source_url": "https://web.archive.org/web/2016/http://www.delock.com/produkte/F_440_Switch_83278/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2016/http://www.delock.com/produkte/F_440_Switch_83278/merkmale.html"
+    "title": "Delock 83278 HDMI cable switch page (archived 2016)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,28 @@
+"id": "j-tech-14exp"
+"brand": "J-Tech Digital"
+"model": "14EXP (JTD-3021)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-14exp-jtd-3021-hdmi-extender-splitter-1080p-60hz-1x4-hdmi-extender-splitter-over-ethernet-164ft"
+"summary": "1x4 1080p60 extender-splitter over Cat5e/6 to 164 ft with loopout, PoC, IR and EDID switch."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1 TX plus 4 PoC RX kit; single Cat5e/6 links; IR control; EDID toggle"
+  "hdmi_input": "HDMI input at 1080p at 60 Hz stated"
+  "passthrough": "Local HDMI loopout for a 5th display; 4 remote displays to 164 ft each"
+  "capture_summary": "No capture; HDMI extension plus distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Digital audio formats stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-14exp-jtd-3021-hdmi-extender-splitter-1080p-60hz-1x4-hdmi-extender-splitter-over-ethernet-164ft"
+    "title": "J-Tech Digital 14EXP extender-splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

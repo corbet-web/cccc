@@ -1,0 +1,29 @@
+"id": "delock-87637"
+"brand": "Delock"
+"model": "87637"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87637/merkmale.html"
+"summary": "Manual bidirectional 4-port RCA audio/video switch with 12x RCA-female in and 3x RCA-female out, reversible."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone manual switch; 4 mechanical buttons; metal housing; no external power supply"
+  "analog_input": "12x RCA female (red, white, yellow) in reversible use; 3x RCA female out, or 3 in and 12 out; video 50 Hz to 5.5 MHz, audio 10 Hz to 20 kHz"
+  "passthrough": "Bidirectional RCA switching; simultaneous output to multiple screens not possible"
+  "dimensions": "136 x 88 x 33 mm"
+  "capture_summary": "No capture; audio/video switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87637/merkmale.html"
+    "title": "Delock 87637 audio/video switch item page (archived 2025-04-21)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Item page records the reversible 12x RCA in / 3x RCA out layout, 4 buttons, video 50 Hz to 5.5 MHz, audio 10 Hz to 20 kHz and no external power."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

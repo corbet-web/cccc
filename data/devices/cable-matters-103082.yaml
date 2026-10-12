@@ -1,0 +1,35 @@
+"id": "cable-matters-103082"
+"brand": "Cable Matters"
+"model": "103082"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1156-140-wall-mount-hdmi-20-extender-balun-up-to-200-feet.aspx"
+"summary": "Wall-mount HDMI 2.0 extender balun over a single Cat6 cable to 200 ft with 4K60 HDR and local passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat6 UTP/STP link; IR forwarding over DDC; surface mountable"
+  "hdmi_input": "HDMI input to 4K at 60 Hz with HDR and HD audio stated"
+  "passthrough": "Local passthrough display mirroring the remote display stated"
+  "capture_summary": "No capture; HDMI over Cat6 extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Encoding not stated; chipset auto-adjusts signal feedback, equalization and amplification stated"
+  "os_support": "Standalone operation"
+  "audio": "HDMI high-definition audio including SACD, DVD-Audio, DTS-HD Master Audio and Dolby TrueHD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states compatibility with HDCP-compliant equipment for viewing copy-protected content."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-1156-140-wall-mount-hdmi-20-extender-balun-up-to-200-feet.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1156-140-wall-mount-hdmi-20-extender-balun-up-to-200-feet.aspx"
+    "title": "Cable Matters 103082 wall-mount HDMI 2.0 extender balun product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page title tag says 164 feet while the body states up to 200 feet; the body figure is recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

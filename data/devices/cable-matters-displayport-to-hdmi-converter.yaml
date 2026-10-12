@@ -1,0 +1,34 @@
+"id": "cable-matters-displayport-to-hdmi-converter"
+"brand": "Cable Matters"
+"model": "102027"
+"category": "converter"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-436-154-displayport-to-hdmi-converter.aspx"
+"summary": "Pocket DisplayPort-to-HDMI converter to 1920x1200 at 60 Hz with multi-channel audio; HDCP compatible."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone converter; HDMI cable sold separately"
+  "displayport_input": "DisplayPort computer input stated"
+  "hdmi_output": "HDMI output to 1920x1200 at 60 Hz including 1080p stated"
+  "capture_summary": "No capture; DisplayPort-to-HDMI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "2, 5.1 and 7.1 channel audio support stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compatibility for protected content."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-436-154-displayport-to-hdmi-converter.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-436-154-displayport-to-hdmi-converter.aspx"
+    "title": "Cable Matters DisplayPort to HDMI Converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Product ID 102027 stated on the page; descriptive title retained in summary."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,29 @@
+"id": "j-tech-w6"
+"brand": "J-Tech Digital"
+"model": "W6 (JTD-522)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-w6-jtd-522-4k-30hz-wireless-hdmi-usb-c-extender-w-zero-latency-fast-charging-80ft"
+"summary": "60 GHz wireless HDMI/USB-C extender with zero-latency 4K30 or 1080p120 to 80 ft line-of-sight plus USB hub."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless TX plus RX pair on the 60 GHz band; 2x USB-A hub ports and USB-C fast charging on the transmitter"
+  "hdmi_input": "HDMI 1.4 or USB-C input with uncompressed 4K at 30 Hz or 1080p at 120 Hz stated"
+  "passthrough": "Point-to-point wireless extension to 80 ft with direct line of sight and zero latency claimed"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed transmission claimed"
+  "os_support": "Standalone operation"
+  "audio": "Dolby Digital, Dolby TrueHD, DTS-HD Master Audio and 7.1 LPCM stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-w6-jtd-522-4k-30hz-wireless-hdmi-usb-c-extender-w-zero-latency-fast-charging-80ft"
+    "title": "J-Tech Digital W6 wireless extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

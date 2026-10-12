@@ -1,0 +1,36 @@
+"id": "delock-87685"
+"brand": "Delock"
+"model": "87685"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87685/merkmale.html"
+"summary": "Mini DisplayPort MST hub splitting to DisplayPort, HDMI and VGA outputs with VMM2322 chip."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone active converter hub; USB to Micro-USB power cable included"
+  "displayport_input": "Mini DisplayPort female input with DisplayPort 1.2a specification stated"
+  "passthrough": "DisplayPort plus HDMI outputs to 1440p60/4K30 plus VGA to 1920x1200 at 60 Hz; MST extend or mirror"
+  "capture_summary": "No capture; DisplayPort distribution appliance"
+  "capture_modes": []
+  "os_support": "Extended desktop on Windows; mirrored on Mac OS stated"
+  "audio": "Audio over DisplayPort or HDMI with 7.1-channel input to 192 kHz stated"
+"chipset_claims":
+  - "statement": "Page names VMM2322 as the chipset."
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87685/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.3 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87685/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87685/merkmale.html"
+    "title": "Delock 87685 DisplayPort splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

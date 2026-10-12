@@ -1,0 +1,35 @@
+"id": "j-tech-18gsp14m"
+"brand": "J-Tech Digital"
+"model": "18GSP14M (JTD-365)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-18gsp14m-jtd-365-hdmi-splitter-4k-60hz-1x8-hdmi-splitter-with-multi-resolution-output-mro-function-1"
+"summary": "1x4 MRO scaler-splitter with 4K60 4:4:4, HDR10/Dolby Vision and mixed-resolution EDID modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; 3 EDID settings including Mixed"
+  "hdmi_input": "HDMI 2.0/1.4 input to 4K at 60 Hz 4:4:4 at 18 Gbps with HDR10 and Dolby Vision stated"
+  "passthrough": "4x outputs mixing 4K and 1080p via scaler; highest-standard TV on output 4 in Mixed mode"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "PCM and LPCM 7.1, Dolby TrueHD/Digital Plus and DTS-HD Master stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page lists HDCP 2.2 and 1.4 compliance in the spec table."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-18gsp14m-jtd-365-hdmi-splitter-4k-60hz-1x8-hdmi-splitter-with-multi-resolution-output-mro-function-1"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-18gsp14m-jtd-365-hdmi-splitter-4k-60hz-1x8-hdmi-splitter-with-multi-resolution-output-mro-function-1"
+    "title": "J-Tech Digital 18GSP14M splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The handle mentions 1x8 but the page describes 4 HDMI outputs; the page body is recorded."
+  - "MRO downscaling excludes 720p, scan-type changes and HDR metadata downscaling."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

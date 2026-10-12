@@ -1,0 +1,28 @@
+"id": "j-tech-ex230v2"
+"brand": "J-Tech Digital"
+"model": "EX230V2 (JTD-3020)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex230v2-jtd-3020-hdmi-extender-4k-60hz-hdmi-extender-over-ethernet-w-downscaling-poc-230ft"
+"summary": "4K60 4:4:4 HDR HDMI extender over Cat5e/6 to 230 ft with loopout, 4K-to-1080p downscaling and PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6 link; PoC; bi-directional IR"
+  "hdmi_input": "HDMI input to 4K at 60 Hz 4:4:4 with HDR stated"
+  "passthrough": "Local HDMI loopout; downscales to 1080p at the receiver when the loopout feeds a 4K display"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Digital audio to Dolby Digital stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex230v2-jtd-3020-hdmi-extender-4k-60hz-hdmi-extender-over-ethernet-w-downscaling-poc-230ft"
+    "title": "J-Tech Digital EX230V2 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

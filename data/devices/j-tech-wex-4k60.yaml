@@ -1,0 +1,28 @@
+"id": "j-tech-wex-4k60"
+"brand": "J-Tech Digital"
+"model": "WEX-4K60 (JTECH-WEX-4K60)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbitt-1x2-wireless-transmitter-hdmi-extender-4k-60hz-660ft-transmitter-receiver-set"
+"summary": "Discontinued 4K60 1x2 wireless extender set to 660 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless transmitter plus receiver set; 1x2 distribution"
+  "hdmi_input": "HDMI input at 4K at 60 Hz stated in the title"
+  "passthrough": "1x2 wireless extension to 660 ft"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbitt-1x2-wireless-transmitter-hdmi-extender-4k-60hz-660ft-transmitter-receiver-set"
+    "title": "J-Tech Digital discontinued WEX-4K60 wireless set page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title and model code."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

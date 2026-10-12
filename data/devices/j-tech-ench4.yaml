@@ -1,0 +1,41 @@
+"id": "j-tech-ench4"
+"brand": "J-Tech Digital"
+"model": "ENCH4 (JTD-3217)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ench4-jtd-3217-hdmi-encoder-4k-60hz-h-264-iptv-encoder-for-livestream-broadcast"
+"summary": "HDMI IPTV encoder with 4K60 4:4:4 input and 1080p60 H.264/H.265 output; one main plus three substreams."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; TCP/IP over LAN; web GUI"
+  "hdmi_input": "HDMI input to 4K at 60 Hz 4:4:4 stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 H.264/H.265 IP output with one main and three substreams stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4K60 4:4:4 input downscaled to a 1080p60 main stream plus lower-resolution substreams"
+      "source_url": "https://jtechdigital.com/products/jtech-ench4-jtd-3217-hdmi-encoder-4k-60hz-h-264-iptv-encoder-for-livestream-broadcast"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, H.265 and MJPEG stated; CBR/VBR 32 Kbps to 32 Mbps; OSD text and logos"
+  "encoded_host_output": "RTMP/RTMPS, HLS, FLV, TS, MP4, RTSP, UDP, SRT and TRTC stated"
+  "streaming_protocols": "RTMP, RTMPS, HLS, FLV, TS, MP4, RTSP, UDP, SRT, TRTC, HTTP, ONVIF"
+  "audio": "MPEG-1 Audio Layer 2 stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ench4-jtd-3217-hdmi-encoder-4k-60hz-h-264-iptv-encoder-for-livestream-broadcast"
+    "title": "J-Tech Digital ENCH4 4K60 to 1080p60 HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

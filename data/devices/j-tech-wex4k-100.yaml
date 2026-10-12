@@ -1,0 +1,30 @@
+"id": "j-tech-wex4k-100"
+"brand": "J-Tech Digital"
+"model": "WEX4K-100 (JTD-3276)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wex4k-100-jtd-3276-4k-30hz-wireless-hdmi-extender-with-splitter-switch-modes-328ft"
+"summary": "4K30 wireless extender kit to 328 ft line of sight with loopout, analog audio embedding and 1-to-N/N-to-1 modes."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless TX plus RX pair; 1-to-N splitter and N-to-1 switch modes; IR extension"
+  "hdmi_input": "HDMI input at 480p, 720p, 1080p or 2160p at 60/50/30/25/24 Hz stated"
+  "passthrough": "HDMI loopout follows the input with no latency stated; wireless output at 480p, 720p or 1080p to 60 Hz, or 4K at 30 Hz when fed 4K, to 328 ft (100 m) line of sight"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Analog audio embedding input and AUX output stated"
+  "latency": "Wireless transmission under 80 ms stated; loopout stated with no latency"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wex4k-100-jtd-3276-4k-30hz-wireless-hdmi-extender-with-splitter-switch-modes-328ft"
+    "title": "J-Tech Digital WEX4K-100 wireless extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-checked 2026-10-11: the page lists a broad HDMI input table but a narrower wireless output table (480p/720p/1080p to 60 Hz, 4K at 30 Hz when fed 4K); the no-latency statement covers the transmitter loopout only, while wireless transmission is stated under 80 ms and the 328 ft range is line of sight."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

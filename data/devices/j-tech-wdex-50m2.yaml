@@ -1,0 +1,28 @@
+"id": "j-tech-wdex-50m2"
+"brand": "J-Tech Digital"
+"model": "WDEX-50M2 (JTD-2867)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wdex-50m2-jtd-2867-1080p-wireless-hdmi-extender-w-airplay-smart-view-screen-mirroring-miracast-98ft"
+"summary": "1080p wireless presentation extender to 98 ft with HDMI/VGA outputs and AirPlay/Miracast/Smart View casting."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless TX plus RX pair on 5 GHz; web interface"
+  "hdmi_input": "HDMI input with 1080p wireless transmission and 4K upscaling stated"
+  "passthrough": "HDMI plus VGA outputs on the receiver; 98 ft range"
+  "capture_summary": "No capture; wireless presentation appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation; no drivers"
+  "audio": "3.5 mm audio output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wdex-50m2-jtd-2867-1080p-wireless-hdmi-extender-w-airplay-smart-view-screen-mirroring-miracast-98ft"
+    "title": "J-Tech Digital WDEX-50M2 wireless extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

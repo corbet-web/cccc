@@ -1,0 +1,35 @@
+"id": "j-tech-exc900"
+"brand": "J-Tech Digital"
+"model": "EXC900 (JTD-2860)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-exc900-jtd-2860-hdmi-extender-1080p-60hz-hdmi-extender-over-coax-with-daisy-chain-function-900ft"
+"summary": "1080p60 HDMI extender over RG6/RG7/RG11 coax with local loopout and receiver daisy-chaining; bullets and Description state 900 ft while the specs table states up to 1640 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; 75-ohm coax link; DC 12 V"
+  "hdmi_input": "Description states an HDMI 1.4 source signal to 1080p at 60 Hz; the specs table states HDMI Standard HDMI 2.0"
+  "passthrough": "Bullets and Description state extension to 900 ft over RG6/RG7/RG11 coax; the specs table states transmission distance Up to 1640ft over RG6/RG7/RG11; local HDMI loopout on the transmitter; daisy-chain coax output on the receiver"
+  "capture_summary": "No capture; HDMI over coax extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "PCM audio at 48 kHz stated"
+  "latency": "No signal loss or latency stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-exc900-jtd-2860-hdmi-extender-1080p-60hz-hdmi-extender-over-coax-with-daisy-chain-function-900ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-exc900-jtd-2860-hdmi-extender-1080p-60hz-hdmi-extender-over-coax-with-daisy-chain-function-900ft"
+    "title": "J-Tech Digital EXC900 coax extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the Description states an HDMI 1.4 source signal while the specs table states HDMI Standard HDMI 2.0, and the bullets/Description state 900 ft while the specs table states Up to 1640ft over RG6/RG7/RG11; both contradictions are preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

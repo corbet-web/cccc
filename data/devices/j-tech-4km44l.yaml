@@ -1,0 +1,33 @@
+"id": "j-tech-4km44l"
+"brand": "J-Tech Digital"
+"model": "4KM44L (JTD-3324)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4km44l-jtd-3324-4k-60hz-4x4-hdmi-matrix-switch-with-4k-to-1080p-downscaling"
+"summary": "4x4 HDMI 2.0 matrix to 4K60 4:4:4 with HDR, per-output 4K-to-1080p downscaling and EDID."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; preset and display-copy EDID"
+  "hdmi_input": "4x HDMI inputs to 4K at 60 Hz YUV 4:4:4 8-bit at 18 Gbps with HDR/HDR10/Dolby Vision stated"
+  "passthrough": "4x HDMI outputs with 4K60-to-1080p downscaling"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM 7.1 to 24-bit/96 kHz, Dolby Atmos and DTS:X stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2/1.4 compatibility."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4km44l-jtd-3324-4k-60hz-4x4-hdmi-matrix-switch-with-4k-to-1080p-downscaling"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4km44l-jtd-3324-4k-60hz-4x4-hdmi-matrix-switch-with-4k-to-1080p-downscaling"
+    "title": "J-Tech Digital 4KM44L matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

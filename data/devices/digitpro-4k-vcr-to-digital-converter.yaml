@@ -1,0 +1,32 @@
+"id": "digitpro-4k-vcr-to-digital-converter"
+"brand": "DigitPro"
+"model": "4K VCR to Digital Converter"
+"category": "standalone_recorder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/digitpro-vhs-to-digital-converter-3-0-5-convert-vhs-to-digital-4k-vcr-hi8-8mm-tapes-vhs-player-dvd-camcorder-mini-dv-cassette-tape-analog-video-to-digital-converters"
+"summary": "Standalone HDMI-source recorder with 4K/1080p/720p MP4 recording to SD/USB, live-commentary mic jack and built-in speakers."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone appliance with built-in 2000 mAh battery; no computer, drivers or software required"
+  "hdmi_input": "HDMI source recording stated"
+  "capture_summary": "4K, 1080p or 720p MP4 recording stated; per-setting frame rates not stated"
+  "capture_modes": []
+  "onboard_encoding": "MP4 recording stated"
+  "standalone_recording": "MP4 to SD card or USB flash drive; 4K/1080p/720p settings; real-time preview and playback stated"
+  "os_support": "Standalone operation, no computer required"
+  "audio": "3.5 mm microphone jack for live commentary; built-in stereo speakers and headphone output"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/digitpro-vhs-to-digital-converter-3-0-5-convert-vhs-to-digital-4k-vcr-hi8-8mm-tapes-vhs-player-dvd-camcorder-mini-dv-cassette-tape-analog-video-to-digital-converters"
+    "title": "DigitPro 4K VCR to Digital Converter standalone recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Frame rates are not stated for any recording setting, so no capture mode is recorded."
+  - "This is a different product from the 1080p60 3.0 recorder despite the similar listing handle."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

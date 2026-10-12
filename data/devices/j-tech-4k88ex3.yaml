@@ -1,0 +1,35 @@
+"id": "j-tech-4k88ex3"
+"brand": "J-Tech Digital"
+"model": "4K88EX3 (JTD-2980)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4k88ex3-jtd-2980-hdmi-matrix-switch-4k-60hz-8x8-hdmi-matrix-extender-over-ethernet-213ft"
+"summary": "8x8 matrix extender over Ethernet with 4K60 4:4:4 to 213 ft, 4K-to-1080p downscaling and phoenix audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Matrix with 8 HDMI inputs, 8 Ethernet plus 8 local HDMI outputs; front panel, IR, RS232 and TCP/IP"
+  "hdmi_input": "8x HDMI inputs to 4K at 60 Hz 4:4:4 with HDR10 and Dolby Vision stated"
+  "passthrough": "8 Ethernet outputs mirroring HDMI outputs to 213 ft over Cat5e/6; 4K-to-1080p downscaling"
+  "capture_summary": "No capture; matrix extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Analog audio extraction plus audio-in over phoenix ports stated; LPCM up to 7.2/24-bit/96kHz with Dolby Atmos and DTS-X Atmos stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 and 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4k88ex3-jtd-2980-hdmi-matrix-switch-4k-60hz-8x8-hdmi-matrix-extender-over-ethernet-213ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4k88ex3-jtd-2980-hdmi-matrix-switch-4k-60hz-8x8-hdmi-matrix-extender-over-ethernet-213ft"
+    "title": "J-Tech Digital 4K88EX3 matrix extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the LPCM 2.0/2.1/5.1/6.1 and DTS-ES/HRA/X wording with coaxial and 3.5 mm outputs is unsupported and was removed."
+  - "The page Description describes a JTECH-4K88-EX2B variant with 4K60 extension to 131 ft over HDBaseT, which conflicts with the bullets and specs recorded here (213 ft over Ethernet); the record follows the bullets and specs."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

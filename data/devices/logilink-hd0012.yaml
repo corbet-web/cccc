@@ -1,0 +1,33 @@
+"id": "logilink-hd0012"
+"brand": "LogiLink"
+"model": "HD0012"
+"category": "distribution"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Umschalter/4K_HDMI_Switch_3-Port.htm"
+"summary": "4K 3-port HDMI 1.4 switch with button or remote switching and uncompressed audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; button or remote switching"
+  "hdmi_input": "3x HDMI 1.4 inputs at 4K, 1080p or 3D with HDCP 1.3 stated"
+  "passthrough": "1x HDMI output with standard and uncompressed audio"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states 4K, 1080p, 3D and HDCP 1.3 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20160413192921/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Umschalter/4K_HDMI_Switch_3-Port.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20160413192921/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Umschalter/4K_HDMI_Switch_3-Port.htm"
+    "title": "LogiLink HD0012 4K switch page (archived 2016-04-13)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr HD0012 on-page; identity confirmed on the archived page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,27 @@
+"id": "delock-93251"
+"brand": "Delock"
+"model": "93251"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/93251/merkmale.html"
+"summary": "3G-SDI 4x1 switch for SD 480i to 1080p60 sources with button and RS232 control."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone switch; button plus RS232 configuration; 5 V 1 A Euro supply"
+  "sdi_input": "4x 3G-SDI BNC inputs at SD 480i/525i/625i, 720p variants, 1080i or 1080p variants stated"
+  "passthrough": "1x 3G-SDI BNC output"
+  "capture_summary": "No capture; SDI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/93251/merkmale.html"
+    "title": "Delock 93251 3G-SDI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,41 @@
+"id": "j-tech-ench6"
+"brand": "J-Tech Digital"
+"model": "ENCH6 (JTD-3202)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ench6-jtd-3202-4k-30hz-h-264-h-265-livestream-hdmi-encoder-with-ndi-poe"
+"summary": "PoE 4K30 HDMI encoder with H.264/H.265/MJPEG/NDI HX2 output, HDMI loopout and USB stream recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 100M full-duplex network interface; PoE; LCD panel and stream button"
+  "hdmi_input": "HDMI input to 4K at 30 Hz stated; EDID set to 3840x2160 at 30 for 4K support"
+  "passthrough": "HDMI loopout stated"
+  "capture_summary": "4K30 H.264/H.265 main-stream IP output to 4 platforms stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "4K30 input, loopout and main encoded stream; webGUI EDID set to 3840x2160 at 30"
+      "source_url": "https://jtechdigital.com/products/jtech-ench6-jtd-3202-4k-30hz-h-264-h-265-livestream-hdmi-encoder-with-ndi-poe"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, H.265, MJPEG and NDI HX2 stated"
+  "encoded_host_output": "NDI HX2, UDP, HTTP, RTSP, RTMP and ONVIF stated; USB port records live streams to storage"
+  "streaming_protocols": "NDI HX2, UDP, HTTP, RTSP, RTMP, ONVIF"
+  "audio": "Analog audio embedding stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ench6-jtd-3202-4k-30hz-h-264-h-265-livestream-hdmi-encoder-with-ndi-poe"
+    "title": "J-Tech Digital ENCH6 4K30 HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

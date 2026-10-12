@@ -1,0 +1,33 @@
+"id": "iogear-gvc311"
+"brand": "IOGEAR"
+"model": "GVC311"
+"category": "converter"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gvc311"
+"summary": "HDMI-to-VGA adapter to 1080p or 1600x1200 with 3.5 mm stereo audio output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone adapter; optional 5 V Micro-USB power below 200 mA source current"
+  "hdmi_input": "HDMI source input stated"
+  "vga_output": "VGA output to 1600x1200 or 1080p stated"
+  "capture_summary": "No capture; HDMI-to-VGA conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "2-channel audio via 3.5 mm stereo output stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gvc311"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gvc311"
+    "title": "IOGEAR GVC311 HDMI to VGA adapter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

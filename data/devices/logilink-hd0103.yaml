@@ -1,0 +1,34 @@
+"id": "logilink-hd0103"
+"brand": "LogiLink"
+"model": "HD0103"
+"category": "extender"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_HDMI_Repeater.htm"
+"summary": "4K HDMI repeater bridging 30 m runs with 1080p, 3D and uncompressed audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone in-line repeater"
+  "hdmi_input": "HDMI 1.4 input at 4K, 1080p or 3D with HDCP 1.1 stated"
+  "passthrough": "In-line extension bridging runs to 30 m"
+  "capture_summary": "No capture; HDMI repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Standard and uncompressed audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4, 4K, 1080p, 3D and HDCP 1.1 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20160414173335/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_HDMI_Repeater.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20160414173335/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_HDMI_Repeater.htm"
+    "title": "LogiLink HD0103 4K HDMI repeater page (archived 2016-04-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr HD0103 with EAN 4052792033984 on-page; identity confirmed on the archived page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

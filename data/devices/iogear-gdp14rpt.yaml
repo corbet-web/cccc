@@ -1,0 +1,30 @@
+"id": "iogear-gdp14rpt"
+"brand": "IOGEAR"
+"model": "GDP14RPT"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gdp14rpt"
+"summary": "DisplayPort 1.4 8K repeater doubling cable reach to 65 ft, cascadable to 130 ft with MST."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone in-line repeater; feature text states male connectors at both ports while spec table states DisplayPort Female input/output; USB power cable included"
+  "displayport_input": "DisplayPort 1.4 input to 8K at 60 Hz at 32.4 Gbps with MST stated"
+  "passthrough": "Feature text states 65 ft per repeater (32.5 ft cable input plus 32.5 ft cable output), 130 ft with 3 cascaded; spec table states up to 30 ft input and output"
+  "capture_summary": "No capture; DisplayPort repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "8K video and audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gdp14rpt"
+    "title": "IOGEAR GDP14RPT DisplayPort repeater product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Feature text states male connectors at both ports while the spec table lists DisplayPort Female input and output; both statements are preserved here."
+  - "Feature text states 65 ft per repeater (32.5 ft in plus 32.5 ft out) and 130 ft with 3 repeaters while the spec table states up to 30 ft input and output; both figures are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

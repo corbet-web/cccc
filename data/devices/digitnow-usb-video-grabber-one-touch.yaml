@@ -1,0 +1,39 @@
+"id": "digitnow-usb-video-grabber-one-touch"
+"brand": "DIGITNOW"
+"model": "USB Video Grabber One-Touch"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/digitnow-usb-2-0-video-grabber-one-touch-vhs-vcr-tv-to-dvd-converter"
+"summary": "USB analog video grabber for VHS/VCR sources with one-touch capture to MP4/AVI/MPEG variants."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB connection; software disc for Windows included"
+  "capture_summary": "720p output at 30 Hz stated; RCA composite and S-Video input"
+  "capture_modes":
+    - "width": 1280
+      "height": 720
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Spec table states output resolution 720p at 30 Hz; pixel format not stated; RCA composite and S-Video input"
+      "source_url": "https://digitnow.com/products/digitnow-usb-2-0-video-grabber-one-touch-vhs-vcr-tv-to-dvd-converter"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Spec table output video formats DVD, ISO, MPEG2 and AVC (H.264) with output disc formats DVD and Mini DVD; body also names AVI, MPEG2, MPEG4 and MP4; hardware versus software path not established"
+  "os_support": "Windows XP/Vista/7/8/10/11 and Mac OS 10.15 stated in spec table; body names Windows 7/8/10 and Mac OS X 10.7 or above; VLC, OBS and QuickTime mentioned"
+  "audio": "Analog audio capture stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/digitnow-usb-2-0-video-grabber-one-touch-vhs-vcr-tv-to-dvd-converter"
+    "title": "DIGITNOW VHS to Digital Converter one-touch USB video grabber product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Spec table states output resolution 720p at 30 Hz with RCA composite and S-Video input, recorded as a 1280x720 at 30 fps capture mode."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

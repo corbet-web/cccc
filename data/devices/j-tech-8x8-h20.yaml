@@ -1,0 +1,33 @@
+"id": "j-tech-8x8-h20"
+"brand": "J-Tech Digital"
+"model": "8X8-H20 (JTD-3002)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-8x8-h20-jtd-3002-hdmi-matrix-switch-4k-60hz-8x8-hdmi-matrix-switch"
+"summary": "Industrial 8x8 HDMI 2.0 matrix to 4K60 4:4:4 at 18 Gbps with per-output SPDIF and HDR10."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; panel buttons, RS232, Ethernet and IR; Control4 driver; micro USB firmware port"
+  "hdmi_input": "8x HDMI inputs to 4K at 60 Hz 4:4:4 at 18 Gbps with HDR10 stated"
+  "passthrough": "8x HDMI outputs each with independent coaxial SPDIF"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "SPDIF per output; Dolby TrueHD and DTS-HD Master stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 input and output plus HDCP 1.4 input and output."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-8x8-h20-jtd-3002-hdmi-matrix-switch-4k-60hz-8x8-hdmi-matrix-switch"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-8x8-h20-jtd-3002-hdmi-matrix-switch-4k-60hz-8x8-hdmi-matrix-switch"
+    "title": "J-Tech Digital 8X8-H20 matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

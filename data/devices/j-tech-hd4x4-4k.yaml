@@ -1,0 +1,34 @@
+"id": "j-tech-hd4x4-4k"
+"brand": "J-Tech Digital"
+"model": "HD4X4-4K (JTD-908)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-hd4x4-4k-jtd-908-hdmi-matrix-switch-4k-30hz-4x4-hdmi-matrix"
+"summary": "4x4 HDMI matrix to 4K30 with RS232/IR control and equalization; Description states HDMI 1.4a with up to 48-bit deep color while the specs table states HDMI 1.4 with 30 bit and 36 bit."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; RS232 and IR remote control"
+  "hdmi_input": "Description states 4x HDMI 1.4a inputs to 4K at 30 Hz, 1080p120 or 1080p 3D with up to 48-bit deep color per pixel; the specs table states HDMI 1.4 with 30 bit and 36 bit deep color"
+  "passthrough": "4x HDMI outputs with automatic equalization and amplification"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Description states LPCM to 192 kHz, compressed IEC 61937, DSD, DST, DTS and HBR; specs table states HBR, LPCM7.1, AC3, DTS and DSD"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 input and output protocol compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtd-hd4x4-4k-jtd-908-hdmi-matrix-switch-4k-30hz-4x4-hdmi-matrix"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-hd4x4-4k-jtd-908-hdmi-matrix-switch-4k-30hz-4x4-hdmi-matrix"
+    "title": "J-Tech Digital HD4X4-4K matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the Description states HDMI 1.4a with up to 48-bit deep color per pixel while the specs table states HDMI 1.4 with 30 bit and 36 bit; both contradictions are preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,34 @@
+"id": "iogear-ghsp8424bkit"
+"brand": "IOGEAR"
+"model": "GHSP8424BKIT"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghsp8424bkit"
+"summary": "4-port Cinema 4K splitter kit bundling the GHSP8424B with 5 High Speed HDMI cables."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter with power adapter; 1 input plus 2x 3 ft and 2x 6 ft HDMI cables included"
+  "hdmi_input": "HDMI input at 4096x2160 at 60 Hz 4:2:0 with 3D and 12-bit deep color stated"
+  "passthrough": "4x mirrored outputs to 49 ft at 10.2 Gbps"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby TrueHD and DTS-HD Master Audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 compatibility."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghsp8424bkit"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghsp8424bkit"
+    "title": "IOGEAR GHSP8424BKIT splitter kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Kit variant of the GHSP8424B with bundled HDMI cables."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

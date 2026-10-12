@@ -1,0 +1,28 @@
+"id": "cable-matters-103004"
+"brand": "Cable Matters"
+"model": "103004"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-640-155-vga-extender-over-single-cat6-cable-with-audio-up-to-1000-feet.aspx"
+"summary": "VGA extender with audio over a single Cat6 cable to 1000 ft with a local monitor output."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone TX plus RX balun pair; single UTP/STP Ethernet cable; AC powered; surface mountable sender"
+  "vga_input": "VGA computer input stated"
+  "passthrough": "Local VGA display mirroring the remote display stated"
+  "capture_summary": "No capture; VGA extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Local and remote speaker audio support stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-640-155-vga-extender-over-single-cat6-cable-with-audio-up-to-1000-feet.aspx"
+    "title": "Cable Matters 103004 VGA extender over Cat6 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "partial"
+"research_group": "root-oem-frontends"

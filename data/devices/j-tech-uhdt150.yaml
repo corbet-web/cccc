@@ -1,0 +1,33 @@
+"id": "j-tech-uhdt150"
+"brand": "J-Tech Digital"
+"model": "UHDT150 (JTD-614)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-uhdt150-jtd-614-hdmi-extender-4k-60hz-hdmi-hdbaset-extender-over-ethernet-492ft"
+"summary": "4K60 4:4:4 HDR HDBaseT extender to 394 ft with transmitter loopout, PoC and Dolby Vision."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6 link; PoC either end; EDID passthrough"
+  "hdmi_input": "HDMI 1.4/2.0 input at 4K at 60 Hz 4:4:4 to 394 ft or 1080p to 492 ft with HDR and Dolby Vision stated"
+  "passthrough": "Local HDMI loopout on the transmitter stated"
+  "capture_summary": "No capture; HDBaseT extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "PCM, Dolby Digital 5.1/Plus, DTS 5.1, Dolby TrueHD and DTS-HD Master stated; stereo de-embedded output on receiver"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4/2.0 and HDCP 1.4/2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-uhdt150-jtd-614-hdmi-extender-4k-60hz-hdmi-hdbaset-extender-over-ethernet-492ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-uhdt150-jtd-614-hdmi-extender-4k-60hz-hdmi-hdbaset-extender-over-ethernet-492ft"
+    "title": "J-Tech Digital UHDT150 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

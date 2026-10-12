@@ -1,0 +1,29 @@
+"id": "cable-matters-displayport-repeater-8k"
+"brand": "Cable Matters"
+"model": "102039"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1212-154-active-displayport-repeater-8k-ready.aspx"
+"summary": "USB-powered DisplayPort 1.4 signal booster for passive-cable runs to 32 ft; 8K with DSC-capable endpoints."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone in-line repeater; Micro-USB external power required; 16 ft in plus 16 ft out"
+  "displayport_input": "DisplayPort 1.4 input; 8K at 30/60 Hz, 4K at 120 Hz or 2K at 240 Hz with DSC-capable graphics card and monitor stated"
+  "passthrough": "In-line signal extension over passive DisplayPort cables; active cables and adapters unsupported"
+  "capture_summary": "No capture; DisplayPort repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1212-154-active-displayport-repeater-8k-ready.aspx"
+    "title": "Cable Matters Active DisplayPort Repeater product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Product ID 102039 stated on the page; descriptive title retained in summary."
+  - "The repeater is uni-directional with fixed input and output ends."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

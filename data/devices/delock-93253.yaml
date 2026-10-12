@@ -1,0 +1,27 @@
+"id": "delock-93253"
+"brand": "Delock"
+"model": "93253"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/93253/merkmale.html"
+"summary": "3G-SDI 1x8 splitter for SD 480i to 1080p60 cameras, DVRs and monitors."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone splitter; 5 V 1 A Euro supply"
+  "sdi_input": "3G-SDI BNC input at SD 480i/525i/625i, 720p variants, 1080i or 1080p variants stated"
+  "passthrough": "8x 3G-SDI BNC outputs"
+  "capture_summary": "No capture; SDI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/93253/merkmale.html"
+    "title": "Delock 93253 3G-SDI splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

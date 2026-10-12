@@ -1,0 +1,28 @@
+"id": "j-tech-sdi0102"
+"brand": "J-Tech Digital"
+"model": "SDI0102 (JTD-178)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-sdi0102-jtd-178-sdi-splitter-1-2-supports-sd-sdi-hd-sdi-3g-sdi-up-to-1320ft"
+"summary": "1x2 SDI splitter and repeater for SD/HD/3G-SDI with re-clocking to 1320 ft on Belden 1694A."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone splitter; DC 5 to 30 V; metal enclosure; auto signal detection"
+  "sdi_input": "SD-SDI 270 Mbps, HD-SDI 1.485 Gbps and 3G-SDI 2.97 Gbps stated"
+  "passthrough": "2x BNC outputs; SD to 1320 ft, HD to 660 ft or 3G to 330 ft with equalized re-clocking"
+  "capture_summary": "No capture; SDI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-sdi0102-jtd-178-sdi-splitter-1-2-supports-sd-sdi-hd-sdi-3g-sdi-up-to-1320ft"
+    "title": "J-Tech Digital SDI0102 splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Supported timings span SD 525i/625i, 720p variants, 1080i and 1080p variants with 8/10/12-bit depth."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

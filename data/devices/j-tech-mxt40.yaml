@@ -1,0 +1,34 @@
+"id": "j-tech-mxt40"
+"brand": "J-Tech Digital"
+"model": "MXT40 (JTD-3000)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-mxt40-jtd-3000-hdmi-matrix-switch-4k-60hz-4x4-hdmi-hdbaset-extender"
+"summary": "4x4 HDBaseT matrix extender with 4K60 to 130 ft, 12-display fanout via dual-output receivers and PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Matrix with 4 HDMI inputs, 4 local outputs and 4 HDBaseT outputs with dual-HDMI receivers; PoC; front panel, RS232, web GUI and IR"
+  "hdmi_input": "4x HDMI inputs; local outputs to 4K at 60 Hz 4:4:4 with Dolby Vision, HDBaseT outputs to 4K at 60 Hz 4:2:0"
+  "passthrough": "12 displays total; 4K to 130 ft or 1080p to 230 ft over Cat5e/6"
+  "capture_summary": "No capture; matrix extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "PCM, Dolby Digital 5.1/Plus and DTS 5.1 stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4/2.0 and HDCP 1.4/2.2 compliance with HDR/HDR10."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-mxt40-jtd-3000-hdmi-matrix-switch-4k-60hz-4x4-hdmi-hdbaset-extender"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-mxt40-jtd-3000-hdmi-matrix-switch-4k-60hz-4x4-hdmi-hdbaset-extender"
+    "title": "J-Tech Digital MXT40 matrix extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Dolby Vision is supported by the local HDMI outputs only."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "logilink-cv0054a"
+"brand": "LogiLink"
+"model": "CV0054A"
+"category": "distribution"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_Audio-und_Video-Splitter_CV0054A.htm"
+"summary": "HDMI splitter separating video to HDMI plus analog and digital audio to Toslink, coaxial and 3.5 mm."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter"
+  "hdmi_input": "HDMI Type-A input at 720p, 1080i or 1080p stated"
+  "passthrough": "HDMI output plus Toslink/coaxial SPDIF and 3.5 mm stereo outputs; 36-bit deep color"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Uncompressed and compressed audio splitting stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states 3D, uncompressed/compressed audio and HDCP support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20170315120822/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_Audio-und_Video-Splitter_CV0054A.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170315120822/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_Audio-und_Video-Splitter_CV0054A.htm"
+    "title": "LogiLink CV0054A audio/video splitter page (archived 2017-03-15)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

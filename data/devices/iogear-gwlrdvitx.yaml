@@ -1,0 +1,28 @@
+"id": "iogear-gwlrdvitx"
+"brand": "IOGEAR"
+"model": "GWLRDVITX"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwlrdvitx"
+"summary": "Ultra-long-range wireless DVI transmitter to 600 ft for DVI or HDMI receivers."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone wireless transmitter; pairs with GWLRHDRX or GWLRDVIRX receivers"
+  "dvi_input": "DVI input to 1080p stated"
+  "passthrough": "Wireless extension to 600 ft line-of-sight"
+  "capture_summary": "No capture; extender transmitter appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwlrdvitx"
+    "title": "IOGEAR GWLRDVITX transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Only video is transmitted with DVI endpoints; IR needs HDMI endpoints."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

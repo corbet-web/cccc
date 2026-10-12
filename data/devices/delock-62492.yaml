@@ -1,0 +1,33 @@
+"id": "delock-62492"
+"brand": "Delock"
+"model": "62492"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/62492/merkmale.html"
+"summary": "HDMI audio extractor to 1080p with HDMI repeater output plus stereo/5.1 SPDIF and analog audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone extractor; 5 V 1 A wall supply"
+  "hdmi_input": "HDMI-A female input to 1080p with High Speed HDMI, 3D and HDCP 1.4 stated"
+  "passthrough": "HDMI output with repeater function and CEC at 225 MHz/6.75 Gbps"
+  "capture_summary": "No capture; HDMI audio extraction appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "3.5 mm stereo or S/PDIF 2.0/5.1 output, switchable; LPCM, Dolby Digital and DTS to 96 kHz stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states High Speed HDMI, 3D and HDCP 1.4 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/62492/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/62492/merkmale.html"
+    "title": "Delock 62492 HDMI audio extractor page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

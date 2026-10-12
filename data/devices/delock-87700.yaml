@@ -1,0 +1,33 @@
+"id": "delock-87700"
+"brand": "Delock"
+"model": "87700"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87700/merkmale.html"
+"summary": "1x2 HDMI splitter to 4K30 with HDMI-A male input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter"
+  "hdmi_input": "HDMI-A male input to 3840x2160 at 30 Hz stated"
+  "passthrough": "2x HDMI-A female outputs at 340 MHz video bandwidth stated"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.3 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87700/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87700/merkmale.html"
+    "title": "Delock 87700 HDMI splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Romanian-language snapshot; video bandwidth stated as 340 MHz."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

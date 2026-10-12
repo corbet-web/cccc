@@ -1,0 +1,33 @@
+"id": "delock-87590"
+"brand": "Delock"
+"model": "87590"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87590/merkmale.html"
+"summary": "Bus-powered active 1x2 High Speed HDMI splitter to 1080p with 3D, LED, Reset button and HDCP compliance."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone active splitter without a separate power supply in the package; LED indicator and Reset button"
+  "hdmi_input": "HDMI-A female input to 1080p with 3D and VGA-to-UXGA modes stated"
+  "passthrough": "2x HDMI-A female outputs"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87590/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87590/merkmale.html"
+    "title": "Delock 87590 HDMI splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states operation without a power supply, but the LED indicator and Reset button show a bus-powered active device rather than a passive splitter."
+"research_status": "documented"
+"research_group": "root-oem-frontends"
