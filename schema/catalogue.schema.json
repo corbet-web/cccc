@@ -117,6 +117,21 @@
         "specs": {
           "type": "object",
           "properties": {
+            "input_interfaces": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "hdmi",
+                  "sdi",
+                  "displayport",
+                  "dvi",
+                  "vga",
+                  "analog",
+                  "ip"
+                ]
+              }
+            },
             "capture_modes": {
               "type": "array",
               "items": {
@@ -197,6 +212,24 @@
           "type": [
             "boolean",
             "null"
+          ]
+        },
+        "conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "input": {
+          "enum": [
+            "hdmi",
+            "sdi",
+            "displayport",
+            "dvi",
+            "vga",
+            "analog",
+            "ip",
+            null
           ]
         },
         "source_url": {

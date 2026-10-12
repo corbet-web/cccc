@@ -1,5 +1,5 @@
 import {type State} from './filters.ts';
-import {categoryLabels, type Device} from './model.ts';
+import {categoryLabels, inputLabels, type Device} from './model.ts';
 export interface Control {key:keyof State;label:string;options?:[string,string][];type?:'check'|'number';help?:string}
 export interface Group {title:string;open?:boolean;help?:string;controls:Control[]}
 const any=(items:[string,string][],label='Any'):[string,string][]=>[['',label],...items];
@@ -8,7 +8,7 @@ export function groups(devices:Device[]):Group[]{
  const brands=[...new Set(devices.map(d=>d.brand))].sort().map(x=>[x,x] as [string,string]);
  const currencies=[...new Set(devices.flatMap(d=>d.offers.map(o=>o.currency).filter((x):x is string=>!!x)))].sort().map(x=>[x,x] as [string,string]);
  return [
- {title:'Device & origin',open:true,controls:[{key:'category',label:'Device category',options:any(Object.entries(categoryLabels),'All categories')},{key:'brand',label:'Brand',options:any(brands,'All brands')},{key:'origin',label:'Origin stated in research',options:any([['china','China'],['taiwan','Taiwan'],['other','Other origin'],['unknown','Unknown / mixed origin']]),help:'Brand or supplier origin as recorded; not seller country or proof of manufacturing location.'}]},
+ {title:'Device & origin',open:true,controls:[{key:'category',label:'Device category',options:any(Object.entries(categoryLabels),'All categories')},{key:'input',label:'Input interface',options:any(Object.entries(inputLabels),'Any input'),help:'Together with capture-mode conditions, the same mode must use this input.'},{key:'brand',label:'Brand',options:any(brands,'All brands')},{key:'origin',label:'Origin stated in research',options:any([['china','China'],['taiwan','Taiwan'],['other','Other origin'],['unknown','Unknown / mixed origin']]),help:'Brand or supplier origin as recorded; not seller country or proof of manufacturing location.'}]},
  {title:'Capture mode',open:true,help:'These conditions must match one published mode. Unknown modes are possible leads, not confirmed matches.',controls:[
  {key:'resolution',label:'Minimum resolution',options:any([['2160','4K / 2160p'],['1440','1440p'],['1080','1080p']])},
  {key:'fps',label:'Minimum frame rate',options:any([['30','30 fps'],['60','60 fps'],['61','Above 60 fps'],['120','120 fps'],['144','144 fps'],['240','240 fps']])},

@@ -3,10 +3,7 @@ import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import {draftContribution, parseYaml, queryDevices, schemaValue, searchFiltered, selectedDevices, validateContribution, validateData} from '../src/core/catalogue.ts';
 import type {Dataset} from '../src/model.ts';
-
-function originalCatalogue(): Dataset {
-  return JSON.parse(readFileSync(new URL('../snapshots/07f49fd5d6ea4777f6ffc36d235cf8336f52b9e532e037d7e8d49781c601f0e2.json', import.meta.url), 'utf8'));
-}
+import {currentSnapshot, originalCatalogue} from './snapshots.ts';
 
 const source = 'https://example.org/spec';
 function fixture(): Dataset {
@@ -72,7 +69,7 @@ test('query and structured filters keep capture and price constraints within the
   assert.deepEqual(selectedDevices(data, ['card', 'card']), [data.devices[0], data.devices[0]]);
 });
 
-test('contribution drafting returns sourced YAML and a canonical diff without modifying the baseline', () => {
+test('contribution drafting returns sourced YAML and a canonical diff without modifying the baseline', async () => {
   const data = fixture(), before = JSON.stringify(data), candidate = structuredClone(data.devices[0]);
   candidate.notes.push('Retain exact variant and contradictory source observations.');
   const draft = draftContribution(data, candidate, {source_revision: null});
@@ -86,7 +83,7 @@ test('contribution drafting returns sourced YAML and a canonical diff without mo
   candidate.offers[0].url = 'https://example.org/unlinked';
   assert.throws(() => draftContribution(data, candidate), /absent from device sources/);
   assert.equal(validateContribution(data, 'id: one\nid: two').valid, false);
-  assert.deepEqual(parseYaml(readFileSync('data/devices/ezcap-401.yaml', 'utf8')), originalCatalogue().devices.find(d => d.id === 'ezcap-401'));
+  assert.deepEqual(parseYaml(readFileSync('data/devices/ezcap-401.yaml', 'utf8')), (await currentSnapshot()).data.devices.find(d => d.id === 'ezcap-401'));
 });
 
 test('credential-bearing evidence URLs are rejected without echoing credentials', () => {

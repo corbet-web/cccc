@@ -1,6 +1,6 @@
 # cccc — Capture Card Comparison Catalogue
 
-A public, sourced catalogue of capture cards, OEM platforms and related HDMI hardware. Compare capture modes, passthrough, encoding, HDR, HDCP evidence, chipset claims and dated seller offers.
+A public, sourced catalogue of video capture hardware: HDMI, SDI, DisplayPort, DVI and analog capture cards and recorders, OEM platforms, encoders, decoders and related video I/O hardware. Compare capture modes, passthrough, encoding, HDR, HDCP evidence, chipset claims and dated seller offers.
 
 [Explore the catalogue](https://cccc.corbet.ch) · [Canonical repository](https://git.corbet.ch/corbet-web/cccc) · [Contribute on GitLab](https://gitlab.com/corbet-web/cccc)
 

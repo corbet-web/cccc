@@ -23,14 +23,14 @@ export interface Facets {
   h264: boolean; h265: boolean; encodingPaths: EncodingPath[];
   raw: boolean; mjpeg: boolean; hostOS: string[]; uvc: boolean;
   vrr: ClaimState; originGroup: 'china' | 'taiwan' | 'other' | 'unknown';
-  hdcp: string[]; chipset: boolean; reasons: Record<string, string>;
+  hdcp: string[]; chipset: boolean; inputs: string[]; reasons: Record<string, string>;
 }
 
 const text = (value: unknown): string => typeof value === 'string' ? value : '';
 // Research imports contain compressed spacing (e.g. "HDCPinput", "notdocumented").
 const flat = (value: unknown): string => text(value).toLowerCase().replace(/[^a-z0-9]/g, '');
 const clauses = (value: unknown): string[] => text(value).split(/;|\.(?!\d)/).map(s => s.trim()).filter(Boolean);
-const uncertain = (s: string): boolean => /unknown|unverified|unspecified|unconfirmed|scopeunclear|scopeundefined|not(?:yet|separately|confidently|independently)?(?:established|verified|specified|listed|documented|confirmed|provided)|needsverification|requiresverification|pending|implied/.test(flat(s));
+const uncertain = (s: string): boolean => /unknown|unverified|unspecified|unconfirmed|scopeunclear|scopeundefined|not(?:yet|separately|confidently|independently|explicitly)?(?:established|verified|specified|listed|documented|confirmed|provided|stated|mentioned|published|disclosed|given)|without(?:an?)?explicit|noexplicit|needsverification|requiresverification|pending|implied/.test(flat(s));
 const negative = (s: string): boolean => /^(?:no|none|na|unsupported)$|doesnotsupport|notsupported|unsupported|notavailable|excluded/.test(flat(s));
 const quote = (name: string, value: unknown): string => text(value) ? `${name}: “${text(value)}”.` : `${name} is not documented in this record.`;
 
@@ -60,7 +60,7 @@ function feature(value: unknown, token: RegExp): ClaimState {
   if (uncertain(s)) {
     // Timing limitations do not negate a stated HDR mode; uncertainty in HDR scope does.
     if (/scopeunclear|scopeunconfirmed|hdrmetadat[a-z]*unverified|hdrbehaviorpending|hdrcapturenotestablished|exacthdrcapturemodesunspecified/.test(f)) return 'unknown';
-    if (!/hdr10|hlg|p010|hdr.*supported|hdr.*listed|hdr.*claimed|hdr.*advertised/.test(f)) return 'unknown';
+    if (!/hdr10|hlg|p010|hdr.*supported|hdr.*listed|hdr.*claimed|hdr.*advertised|hdr.*stated/.test(f)) return 'unknown';
   }
   if (clauses(s).some(c => flat(c) === 'yes')) return 'claimed';
   if (positive(s, token).length) return 'claimed';
@@ -137,7 +137,7 @@ function encoding(d: ResearchDevice, reasons: Record<string, string>): Pick<Face
     }
     // Hardware encoding plus affirmative local storage recording establishes the local path.
     const storage = text(s.standalone_recording);
-    if (storage && !uncertain(storage) && !negative(storage) && /storage|sd|tf|hdd|ssd|usb|nas|record|mp4|mov|ts/i.test(storage)) paths.add('local');
+    if (clauses(storage).some(c => !uncertain(c) && !negative(c) && /storage|sd|tf|hdd|ssd|usb|nas|record|mp4|mov|ts/i.test(c))) paths.add('local');
     // Protocol-only host descriptions can affirm IP when onboard codecs are already explicit.
     if (clauses(host).some(c => !uncertain(c) && !negative(c) && /rtsp|rtmp|\bsrt\b|rtp\/udp/i.test(c))) paths.add('ip');
     if (!paths.size) paths.add('unspecified');
@@ -231,6 +231,10 @@ export function deriveFacets(device: ResearchDevice): Facets {
   const hdcp = hdcpFacet(device, reasons);
   const chipset = (device.chipset_claims ?? []).some(c => text(c.chipset) && !/^(?:unknown|unspecified|notestablished)$/.test(flat(c.chipset)));
   reasons.chipset = chipset ? `An attributable chip/family claim is recorded: ${(device.chipset_claims ?? []).map(c => c.chipset).filter(Boolean).join('; ')}. This does not verify every board revision or product codec exposure.` : 'No attributable chipset identification is recorded.';
-  return { ...loop, hdrCapture, hdrPassthrough, ...enc, hostOS, uvc, vrr, originGroup, hdcp, chipset, reasons };
+  const listed = Array.isArray(specs.input_interfaces) ? specs.input_interfaces.filter((i): i is string => typeof i === 'string') : null;
+  const hdmiField = text(specs.hdmi_input), inputs = listed ?? (hdmiField && !/^(?:no|none|not|unknown)/i.test(hdmiField.trim()) ? ['hdmi'] : []);
+  reasons.inputs = listed ? `Input interfaces listed in the record: ${listed.join(', ') || 'none'}.`
+    : inputs.length ? `No input list is recorded; the HDMI input field establishes HDMI. ${quote('HDMI input', specs.hdmi_input)}` : 'No input interface is established.';
+  return { ...loop, hdrCapture, hdrPassthrough, ...enc, hostOS, uvc, vrr, originGroup, hdcp, chipset, inputs, reasons };
 }
 

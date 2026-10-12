@@ -5,7 +5,7 @@ Use your existing GitLab identity to fork [corbet-web/cccc](https://gitlab.com/c
 ## Correct or add a device
 
 1. Find the exact device/revision in `data/devices/`. Edit its YAML file; for a new record, copy a similar existing record and change every value that differs or is unknown. The filename must equal its unique `id`.
-2. Record URLs in `sources`, then reference those URLs from modes, offers and chipset/HDCP claims. Include observation dates and variant, OS, app or firmware conditions where known. Describe the claim in your own words rather than copying a whole vendor page.
+2. Record URLs in `sources`, then reference those URLs from modes, offers and chipset/HDCP claims. Include observation dates and variant, OS, app or firmware conditions where known; a limit that applies to one capture mode belongs in that mode's `conditions` text. List the device's video inputs in `specs.input_interfaces`, and give each mode an `input` when the device has more than one. Describe the claim in your own words rather than copying a whole vendor page.
 3. Preserve unknowns using `null` or omission. Do not invent dimensions, frame rates, prices, encoding paths or defaults. A product's independent maxima do not establish simultaneous capture. A successful observation belongs to its exact device, revision, input and recording path.
 4. Run `deno task cli validate --source data`. For code/filter changes, run `deno task verify` as well. Explain the changed evidence in the request. If you cannot run checks, say so; the maintainer must validate before publication.
 
