@@ -4,6 +4,15 @@ export interface Control {key:keyof State;label:string;options?:[string,string][
 export interface Group {title:string;open?:boolean;help?:string;controls:Control[]}
 const any=(items:[string,string][],label='Any'):[string,string][]=>[['',label],...items];
 const tri=any([['claimed','Claimed support'],['no','Explicitly unsupported'],['unknown','Unestablished / ambiguous']]);
+export const presets:{id:string;label:string;changes:Partial<State>}[]=[
+ {id:'all',label:'All records',changes:{}},
+ {id:'baseline',label:'4K60 HDMI loop',changes:{passthrough: '60', loopKind: 'hdmi'}},
+ {id:'4k60',label:'4K60 capture',changes:{resolution: '2160', fps: '60'}},
+ {id:'high',label:'High refresh 4K',changes:{resolution: '2160', fps: '61'}},
+ {id:'usb',label:'Encoded USB',changes:{path: 'usb', encoding: 'h26', format: 'h26'}},
+ {id:'local',label:'Local H.265',changes:{path: 'local', format: 'h265'}},
+ {id:'hdcp',label:'HDCP observations',changes:{hdcp: 'forum'}},
+];
 export function groups(devices:Device[]):Group[]{
  const brands=[...new Set(devices.map(d=>d.brand))].sort().map(x=>[x,x] as [string,string]);
  const currencies=[...new Set(devices.flatMap(d=>d.offers.map(o=>o.currency).filter((x):x is string=>!!x)))].sort().map(x=>[x,x] as [string,string]);

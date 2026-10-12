@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {loadCatalogue} from '../src/core/load.ts';
 import {run} from './export.ts';
+import {buildIndex} from '../src/slim.ts';
 
 const {data} = await loadCatalogue('data'); // Validate before replacing published files.
 const json = JSON.stringify(data, null, 2) + '\n';
@@ -24,6 +25,21 @@ mkdirSync('static/api/v1/snapshots', {recursive: true});
 for (const file of existsSync('snapshots') ? readdirSync('snapshots') : []) copyFileSync(`snapshots/${file}`, `static/api/v1/snapshots/${file}`);
 writeFileSync(`static/api/v1/snapshots/${sha256}.json`, json);
 writeFileSync('static/devices.json', json);
+// First visits load only the compact index; full records are fetched per device. Both are
+// content-addressed (index by its own hash, device files by the dataset hash) and immutable.
+const indexJson = JSON.stringify(buildIndex(data, sha256));
+const indexSha256 = createHash('sha256').update(indexJson).digest('hex');
+const devicesDir = sha256.slice(0, 16);
+for (const dir of ['index', 'devices']) {
+  rmSync(`static/api/v1/${dir}`, {recursive: true, force: true});
+  mkdirSync(`static/api/v1/${dir}`, {recursive: true});
+}
+writeFileSync(`static/api/v1/index/${indexSha256}.json`, indexJson);
+mkdirSync(`static/api/v1/devices/${devicesDir}`);
+for (const device of data.devices) {
+  if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(device.id)) throw new Error(`Device id is not a safe file name: ${device.id}`);
+  writeFileSync(`static/api/v1/devices/${devicesDir}/${device.id}.json`, JSON.stringify(device));
+}
 copyFileSync('schema/catalogue.schema.json', 'static/api/v1/schema.json');
 const dirty = !!execFileSync('git', ['status', '--porcelain', '--untracked-files=normal'], {encoding: 'utf8'}).trim();
 writeFileSync('static/api/v1/manifest.json', JSON.stringify({
@@ -34,6 +50,9 @@ writeFileSync('static/api/v1/manifest.json', JSON.stringify({
   worktree_base_revision: revision,
   dataset_sha256: sha256,
   dataset_url: `/api/v1/snapshots/${sha256}.json`,
+  index_sha256: indexSha256,
+  index_url: `/api/v1/index/${indexSha256}.json`,
+  devices_url: `/api/v1/devices/${devicesDir}/`,
   research_checked_at: data.metadata.checked_at,
   records: data.devices.length,
 }, null, 2) + '\n');

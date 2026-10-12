@@ -11,7 +11,7 @@ export interface State {
 export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,status:'',input:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'evidence'};
 export interface Entry {device:Device; facets:Facets; search:string; modes:Mode[]; peak4k:number|null}
 export interface Match {entry:Entry; matchingModes:Mode[]; possible:boolean; matchingOffers:Offer[]}
-export function prepare(devices:Device[]):Entry[]{return devices.map(device=>({device,facets:deriveFacets(device),search:normalize(JSON.stringify(device)),modes:device.specs.capture_modes??[],peak4k:peak(device.specs.capture_modes??[])}))}
+export function prepare(devices:Device[],searchOf:(d:Device,f:Facets)=>string=d=>normalize(JSON.stringify(d))):Entry[]{return devices.map(device=>{const facets=deriveFacets(device);return {device,facets,search:searchOf(device,facets),modes:device.specs.capture_modes??[],peak4k:peak(device.specs.capture_modes??[])}})}
 export function peak(modes:Mode[]):number|null {const fps=modes.filter(m=>((m.width??0)===3840||(m.width??0)===4096)&&(m.height??0)===2160).map(m=>m.fps).filter((fps):fps is number=>typeof fps==='number'&&Number.isFinite(fps)&&fps>0);return fps.length?Math.max(...fps):null}
 export function normalize(s:string):string {return s.toLowerCase().replace(/h\.?26([45])/g,'h26$1').replace(/hevc/g,'h265').replace(/\bavc\b/g,'h264').replace(/\bmjpg\b/g,'mjpeg').replace(/mac\s*os/g,'macos')}
 export function modePaths(m:Mode,e:Entry):string[]{
