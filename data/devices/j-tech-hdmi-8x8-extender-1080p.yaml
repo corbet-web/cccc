@@ -1,0 +1,28 @@
+"id": "j-tech-hdmi-8x8-extender-1080p"
+"brand": "J-Tech Digital"
+"model": "HDMI 8X8 Extender 1080p"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdmi-8x8-extender-1080p-with-8-receivers-control4-driver-available"
+"summary": "Discontinued 1080p 8x8 HDMI extender system with 8 receivers and Control4 driver."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Matrix extender system with 8 receivers; Control4 driver available"
+  "hdmi_input": "HDMI inputs at 1080p stated in the title"
+  "passthrough": "8x8 extension with 8 receivers"
+  "capture_summary": "No capture; matrix extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdmi-8x8-extender-1080p-with-8-receivers-control4-driver-available"
+    "title": "J-Tech Digital discontinued 8x8 extender page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; specs rest on the title."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,29 @@
+"id": "delock-87750"
+"brand": "Delock"
+"model": "87750"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87750/merkmale.html"
+"summary": "DisplayPort 1.4 2x2-to-1x2 switch to 8K30 with DP++ output, button or IR remote switching."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone switch; 5 V power; button or infrared remote switching"
+  "displayport_input": "2x dual DisplayPort female inputs to 7680x4320 at 30 Hz stated in Overview and Specification"
+  "passthrough": "Dual DisplayPort female output with DP++ for HDMI/DVI adapters; 2 m source and 10 m display limits at 8K30; Features table lists 7680x4320 at 60 Hz"
+  "capture_summary": "No capture; DisplayPort switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Audio and video transmission stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87750/merkmale.html"
+    "title": "Delock 87750 DisplayPort switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Overview and Specification state up to 7680x4320 at 30 Hz while the Features maximum-resolution table lists 7680x4320 at 60 Hz; both values are preserved as a vendor contradiction."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

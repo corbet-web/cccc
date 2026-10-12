@@ -1,0 +1,28 @@
+"id": "cable-matters-103202r"
+"brand": "Cable Matters"
+"model": "103202R"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1694-140-receiver-box-for-hdmi-extender-over-ethernet-103202.aspx"
+"summary": "Extra 1080p receiver box for the 103202 HDMI-over-IP extender system, supporting up to 255 units per transmitter."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver for the 103202 system; Cat6 or higher cable to 492 ft"
+  "hdmi_input": "Pairs with the 103202 transmitter; 1080p full HD stated; 4K not supported"
+  "passthrough": "Receiver endpoint for up to 255 units per transmitter"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1694-140-receiver-box-for-hdmi-extender-over-ethernet-103202.aspx"
+    "title": "Cable Matters 103202R receiver box product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The receiver must be paired with the 103202 transmitter; it is not a standalone extender."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

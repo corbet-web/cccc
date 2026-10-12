@@ -1,0 +1,36 @@
+"id": "j-tech-exw30"
+"brand": "J-Tech Digital"
+"model": "EXW30 (JTD-2987)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-exw30-jtd-2987-4k-60hz-wall-plate-hdmi-extender-over-ethernet-w-hdmi-usb-c-inputs-usb-c-charging-poc"
+"summary": "Wall-plate extender with HDMI and USB-C inputs to 4K60 at 115 ft over Cat5e/6/7, with USB-C charging."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wall-plate transmitter plus receiver; bullets state a single Cat5e/6/7 link while the specs distance rows state over CAT5e/6; PoC from receiver; one-way IR; auto/manual switching"
+  "hdmi_input": "HDMI 2.0 input to 4K at 60 Hz at 115 ft or 4K at 24 Hz at 164 ft with HDR10 and Dolby Vision stated"
+  "usb_c_input": "USB-C input with 5.4Gbps video bandwidth and DP 1.2a compliance stated; page states extension of HDMI or USB-C signals"
+  "passthrough": "Point-to-point extension; USB-C input with device charging via Power In port"
+  "capture_summary": "No capture; wall-plate extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Digital audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.0 and HDCP 2.2 support with digital audio."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-exw30-jtd-2987-4k-60hz-wall-plate-hdmi-extender-over-ethernet-w-hdmi-usb-c-inputs-usb-c-charging-poc"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-exw30-jtd-2987-4k-60hz-wall-plate-hdmi-extender-over-ethernet-w-hdmi-usb-c-inputs-usb-c-charging-poc"
+    "title": "J-Tech Digital EXW30 wall-plate extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the bullets state Cat5e/6/7 while the specs distance rows state over CAT5e/6; both wordings are preserved because they contradict."
+  - "Re-verified 2026-10-11: the transmitter also takes a USB-C video input (5.4Gbps, DP 1.2a compliance); no input_interfaces enum covers a USB-C video input, so input_interfaces stays hdmi with the USB-C path described here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

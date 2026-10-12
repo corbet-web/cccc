@@ -1,0 +1,34 @@
+"id": "iogear-ghsw8241"
+"brand": "IOGEAR"
+"model": "GHSW8241"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghsw8241"
+"summary": "4-port 4K switch with Cinema 4K60 4:4:4, HDR, CEC and bi-directional RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; IR remote, front-panel pushbuttons or bi-directional RS232; auto-switching modes"
+  "hdmi_input": "4x HDMI inputs at 4096x2160 at 60 Hz 4:4:4 with HDR stated; 4K30 in feature list"
+  "passthrough": "1x HDMI output with CEC and IR extension support"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby TrueHD and DTS-HD for uncompressed 7.1 digital surround sound stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghsw8241"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghsw8241"
+    "title": "IOGEAR GHSW8241 switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The body claims 4K60 4:4:4 while the feature list claims 4K at 30 fps; both figures are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

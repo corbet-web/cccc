@@ -1,0 +1,33 @@
+"id": "delock-18645"
+"brand": "Delock"
+"model": "18645"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/18645/merkmale.html"
+"summary": "2x1 HDMI 2.1 switch to 8K60 / 4K144 with VRR, HDR, HDCP 2.3 and integrated 50 cm cable."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch with integrated 50 cm cable; USB powered; automatic or Select-button switching"
+  "hdmi_input": "2x HDMI-A female inputs to 7680x4320 at 60 Hz / 3840x2160 at 144 Hz with HDR, CEC and VRR Game Mode stated"
+  "passthrough": "1x HDMI-A male output at 1200 MHz/12 Gbps to 48 Gbps"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby TrueHD and DTS-HD Master Audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 and 2.3 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18645/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18645/merkmale.html"
+    "title": "Delock 18645 HDMI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

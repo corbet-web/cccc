@@ -1,0 +1,34 @@
+"id": "iogear-gw4khdckit"
+"brand": "IOGEAR"
+"model": "GW4KHDCKIT"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gw4khdckit"
+"summary": "4K60 wireless kit from USB-C/Thunderbolt sources to HDMI displays to 65 ft on 5 GHz."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Wireless TX plus RX pair on 5 GHz with SSID pairing; USB-C DP Alt Mode source"
+  "displayport_input": "USB-C/Thunderbolt DP Alt Mode video input to 3840x2160 at 60 Hz stated"
+  "passthrough": "Point-to-point wireless extension to 65 ft line-of-sight; HDMI output on the receiver"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page spec table lists HDMI 2.0 display output with HDCP 1.4/2.2."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gw4khdckit"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gw4khdckit"
+    "title": "IOGEAR GW4KHDCKIT wireless kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The transmitter takes USB-C DP Alt Mode input; the receiver outputs HDMI."
+  - "USB-C DP Alt Mode is recorded under displayport as the closest vocabulary term."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

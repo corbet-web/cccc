@@ -1,0 +1,34 @@
+"id": "j-tech-wex4k-50"
+"brand": "J-Tech Digital"
+"model": "WEX4K-50 (JTD-3080)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wex4k-50-jtd-3080-wireless-hdmi-extender-4k-60hz-wireless-hdmi-extender-w-local-hdmi-loop-out-196ft"
+"summary": "4K60 wireless extender kit to 196 ft line-of-sight with loopout, IR passthrough and 0.2 s latency."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless TX plus RX pair on 5 GHz with SSID pairing; IR passthrough"
+  "hdmi_input": "HDMI 2.0 input to 4K at 60 Hz at 18 Gbps, 1080p or 720p stated"
+  "passthrough": "Local HDMI loopout; 1 transmitter to 1 receiver; bullets state 196 ft line-of-sight while the Specs Communications table states up to 50 m (about 164 ft); 0.2 to 0.25 s latency"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Ipcolor Stream low-latency transmission stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Specs Video table states HDCP 1.4 and HDCP 2.2 with HDMI 2.0 at 18 Gbps."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-wex4k-50-jtd-3080-wireless-hdmi-extender-4k-60hz-wireless-hdmi-extender-w-local-hdmi-loop-out-196ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wex4k-50-jtd-3080-wireless-hdmi-extender-4k-60hz-wireless-hdmi-extender-w-local-hdmi-loop-out-196ft"
+    "title": "J-Tech Digital WEX4K-50 wireless extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Range figures conflict: bullets state 196 ft line-of-sight while the Specs Communications table states up to 50 m (about 164 ft); both figures are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

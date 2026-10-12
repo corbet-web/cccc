@@ -1,0 +1,27 @@
+"id": "digitnow-rca-to-hdmi-converter"
+"brand": "DIGITNOW"
+"model": "RCA to HDMI Converter 1080p"
+"category": "converter"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/rca-to-hdmi-converter-av-to-hdmi-converter-audio-video-converter"
+"summary": "Analog-to-HDMI converter taking RCA composite input to HDMI 1080p or 720p output with USB power."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter; USB power cable included for 5 V supply"
+  "analog_input": "RCA composite input stated"
+  "hdmi_output": "HDMI 1080p at 60 Hz or 720p output stated"
+  "capture_summary": "No capture; analog-to-HDMI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/rca-to-hdmi-converter-av-to-hdmi-converter-audio-video-converter"
+    "title": "DIGITNOW RCA to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

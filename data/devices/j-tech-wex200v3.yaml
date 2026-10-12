@@ -1,0 +1,28 @@
+"id": "j-tech-wex200v3"
+"brand": "J-Tech Digital"
+"model": "WEX200V3 (JTD-611)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wex200v3-jtd-611-wireless-hdmi-extender-1080p-wireless-hdmi-extender-kit-200ft"
+"summary": "1080p wireless extender kit to 200 ft with 1x2 dual-receiver support, loopout and 0.1 to 0.3 s latency."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless TX plus RX pair on customizable 5 GHz SSID/channel; web interface; lockable DC plugs"
+  "hdmi_input": "HDMI input from 480p to 1080p60 stated"
+  "passthrough": "HDMI loopout on the transmitter; 1x2 broadcast to 2 receivers; up to 4 pairs per environment"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wex200v3-jtd-611-wireless-hdmi-extender-1080p-wireless-hdmi-extender-kit-200ft"
+    "title": "J-Tech Digital WEX200V3 wireless extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Latency of 0.1 to 0.3 s makes it unsuitable for real-time shooting or PC gaming per vendor."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

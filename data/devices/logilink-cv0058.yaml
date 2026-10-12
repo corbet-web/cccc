@@ -1,0 +1,30 @@
+"id": "logilink-cv0058"
+"brand": "LogiLink"
+"model": "CV0058"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_zu_VGA_mit_Audio-Wandler.htm"
+"summary": "HDMI to VGA converter with stereo audio to UXGA or 1080p and power-saving mode."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; mains power only if the HDMI source cannot supply power"
+  "hdmi_input": "High Speed HDMI input stated"
+  "vga_output": "VGA output to UXGA 1600x1200 or 1080p with 2-channel stereo stated"
+  "capture_summary": "No capture; HDMI-to-VGA conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "2-channel stereo output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150314053918/http://logilink.com:80/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_zu_VGA_mit_Audio-Wandler.htm"
+    "title": "LogiLink CV0058 HDMI to VGA converter page (archived 2015-03-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0058 on-page; identity confirmed on the archived page."
+  - "Spec bullets describe an HDMI to VGA converter, but the description reverses direction and speaks of turning VGA signals into HDMI signals with jack audio; contradiction preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

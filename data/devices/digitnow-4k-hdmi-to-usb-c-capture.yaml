@@ -1,0 +1,43 @@
+"id": "digitnow-4k-hdmi-to-usb-c-capture"
+"brand": "DIGITNOW"
+"model": "4K HDMI to USB-C Video Capture Device (Silver)"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/4k-hdmi-to-usb-c-video-capture-device-with-usb-3-0-adaptersilver"
+"summary": "USB-C/USB 3.0 HDMI capture dongle with 1080p output for streaming and recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C/USB 3.0 stated in title with USB 3.0 adapter; body also describes a USB 2.0 cable connection and USB 2.0 capture card; plug and play, no external power"
+  "hdmi_input": "HDMI input up to 4K at 60 Hz High Definition Input stated; maximum input resolution 4K at 60 Hz; input video format 8/10/12bit color depth stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p capture at 30 fps stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page states maximum output resolution 1920x1080 at 30 Hz; output video modes YUV420 and JPEG stated without a per-mode linkage; pixel format for this mode not asserted"
+      "source_url": "https://digitnow.com/products/4k-hdmi-to-usb-c-video-capture-device-with-usb-3-0-adaptersilver"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Output video modes YUV420 and JPEG stated; hardware versus software path not established"
+  "os_support": "Windows, Mac OS and Linux stated; OBS, PotPlayer and QuickTime mentioned"
+  "audio": "Supported audio format L-PCM stated; body describes HD audio and video broadcast"
+  "dimensions": "51 x 20 x 10 mm stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/4k-hdmi-to-usb-c-video-capture-device-with-usb-3-0-adaptersilver"
+    "title": "DIGITNOW 4K HDMI to USB-C video capture device (silver) product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states maximum output resolution 1920x1080 at 30 Hz, recorded as a 1080p30 capture mode."
+  - "Page states maximum input resolution 4K at 60 Hz alongside a 1080p30 output limit; the USB 2.0 cable and USB 2.0 card wording contradicts the USB-C/USB 3.0 title, preserved as a vendor contradiction."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

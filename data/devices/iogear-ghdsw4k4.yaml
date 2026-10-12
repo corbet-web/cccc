@@ -1,0 +1,33 @@
+"id": "iogear-ghdsw4k4"
+"brand": "IOGEAR"
+"model": "GHDSW4K4"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghdsw4k4"
+"summary": "4-port 4K switch with front HDMI port, IR remote, CEC and source-powered operation."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch powered by HDMI sources; micro-USB fallback; front-panel and IR remote"
+  "hdmi_input": "4x HDMI inputs at 4K with 12-bit deep color and 3D stated"
+  "passthrough": "1x HDMI output with 480p to 2160p support and CEC"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby TrueHD and DTS-HD for uncompressed 7.1 digital surround sound stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghdsw4k4"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghdsw4k4"
+    "title": "IOGEAR GHDSW4K4 HDMI switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

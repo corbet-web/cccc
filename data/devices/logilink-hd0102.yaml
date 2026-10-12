@@ -1,0 +1,33 @@
+"id": "logilink-hd0102"
+"brand": "LogiLink"
+"model": "HD0102"
+"category": "extender"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/Video_Extender_HDMI_ueber_CAT5_bis_30_Meter.htm"
+"summary": "HDMI extender pair over 2x Cat5e/6 to 30 m with 1080i/p, 5.1 audio and automatic equalization."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2 extender units joined by 2x Cat5e/6 patch cables to 30 m with automatic feedback, equalization and gain"
+  "hdmi_input": "HDMI input at 480i to 1080p stated"
+  "passthrough": "Point-to-point extension to 30 m"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "5.1 audio transmission stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP pass-through support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20150317143506/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/Video_Extender_HDMI_ueber_CAT5_bis_30_Meter.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150317143506/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/Video_Extender_HDMI_ueber_CAT5_bis_30_Meter.htm"
+    "title": "LogiLink HD0102 video extender page (archived 2015-03-17)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

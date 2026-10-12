@@ -1,0 +1,29 @@
+"id": "cable-matters-103099-hdmi-to-displayport"
+"brand": "Cable Matters"
+"model": "103099"
+"category": "converter"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1339-141-uni-directional-hdmi-to-displayport-adapter-upc-818707021514.aspx"
+"summary": "Uni-directional HDMI-to-DisplayPort converter to 4K60 with optional USB power; consoles and HDR not supported."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter with optional USB power"
+  "hdmi_input": "HDMI 2.0 computer input stated; Blu-ray players and game consoles not supported"
+  "displayport_output": "DisplayPort 1.2 output at 3840x2160 at 60 Hz, 2560x1440 at 144 Hz or 1920x1080 at 240 Hz stated"
+  "capture_summary": "No capture; HDMI-to-DisplayPort conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DisplayPort audio support stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1339-141-uni-directional-hdmi-to-displayport-adapter-upc-818707021514.aspx"
+    "title": "Cable Matters 103099 uni-directional HDMI to DisplayPort adapter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "HDR is explicitly not supported; the page also excludes consoles as sources."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

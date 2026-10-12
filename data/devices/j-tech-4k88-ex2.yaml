@@ -1,0 +1,34 @@
+"id": "j-tech-4k88-ex2"
+"brand": "J-Tech Digital"
+"model": "4K88-EX2 (JTD-3001)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4k88-ex2-jtd-3001-hdmi-matrix-switch-4k-60hz-8x8-hdmi-hdbaset-matrix-extender"
+"summary": "8x8 HDBaseT matrix extender with 4K60 4:4:4 HDR to 131 ft, local output and PoC receivers."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Matrix with 8 HDMI inputs, 7 HDBaseT outputs with dual-HDMI receivers and 1 local output; front panel, IR, RS232 and web GUI"
+  "hdmi_input": "8x HDMI inputs to 4K at 60 Hz 4:4:4 with HDR stated"
+  "passthrough": "7 HDBaseT outputs to 131 ft at 4K60 or 230 ft at 1080p plus 1 local HDMI output; 8 routing presets"
+  "capture_summary": "No capture; matrix extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Optical SPDIF and analog RCA extraction stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 2.2 and 1.4 compliance; page also states HDMI 2.0 features with HDR/HDR10/Dolby Vision support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4k88-ex2-jtd-3001-hdmi-matrix-switch-4k-60hz-8x8-hdmi-hdbaset-matrix-extender"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4k88-ex2-jtd-3001-hdmi-matrix-switch-4k-60hz-8x8-hdmi-hdbaset-matrix-extender"
+    "title": "J-Tech Digital 4K88-EX2 matrix extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Dolby Vision is supported via the local HDMI output only."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

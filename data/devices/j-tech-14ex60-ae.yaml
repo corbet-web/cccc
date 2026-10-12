@@ -1,0 +1,33 @@
+"id": "j-tech-14ex60-ae"
+"brand": "J-Tech Digital"
+"model": "14EX60-AE (JTD-3145)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-14ex60-ae-jtd-3145-4k-60hz-1x4-hdmi-extender-splitter-over-ethernet-w-audio-extraction-poc-4k-downscalin"
+"summary": "1x4 4K60 extender-splitter to 196 ft with loopout, 4K-to-1080p downscaling, PoC and optical/3.5 mm extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1 TX plus 4 PoC RX kit; single Cat5e/6 links; EDID DIP switch; bi-directional IR"
+  "hdmi_input": "HDMI 2.0 input at 4K at 60 Hz with HDR10 and HLG stated"
+  "passthrough": "Local HDMI loopout; 4K60 to 196 ft per receiver; 4K-to-1080p downscaling on the receiver end"
+  "capture_summary": "No capture; HDMI extension plus distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Optical and 3.5 mm extraction on transmitter and receiver stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.0 and HDCP 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-14ex60-ae-jtd-3145-4k-60hz-1x4-hdmi-extender-splitter-over-ethernet-w-audio-extraction-poc-4k-downscalin"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-14ex60-ae-jtd-3145-4k-60hz-1x4-hdmi-extender-splitter-over-ethernet-w-audio-extraction-poc-4k-downscalin"
+    "title": "J-Tech Digital 14EX60-AE extender-splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

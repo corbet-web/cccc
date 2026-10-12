@@ -1,0 +1,30 @@
+"id": "iogear-gwhdstxb"
+"brand": "IOGEAR"
+"model": "GWHDSTXB"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwhdstxb"
+"summary": "Long-range 1080p wireless transmitter to 30 ft with under 1 ms latency for gaming."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless transmitter; up to 4 transmitters per receiver; mini USB power"
+  "hdmi_input": "HDMI input at 480p to 1080p with 3D stated"
+  "passthrough": "Uncompressed WHDI wireless extension to 30 ft under 1 ms latency"
+  "capture_summary": "No capture; wireless transmitter appliance"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed transmission stated"
+  "os_support": "Standalone operation"
+  "audio": "5.1-channel digital audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwhdstxb"
+    "title": "IOGEAR GWHDSTXB transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "GWHD11 owners must verify hardware compatibility with support before purchase."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,30 @@
+"id": "j-tech-wex4k-100r"
+"brand": "J-Tech Digital"
+"model": "WEX4K-100R (JTD-3278)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wex4k-100r-jtd-3278-4k-30hz-wireless-hdmi-extender-receiver-only-works-with-jtech-wex4k-100t-transmitter"
+"summary": "Extra 4K30 wireless receiver for the WEX4K-100 system with analog audio output."
+"specs":
+  "video_inputs_note": "Receiver-only wireless HDMI endpoint with HDMI output over a wireless link; no wired video input is stated, so no enum input interface is listed"
+  "host_interface": "Standalone wireless receiver for the WEX4K-100T transmitter"
+  "hdmi_input": "Receives 480p, 720p or 1080p at 60 Hz, or 4K at 30 Hz when fed 4K, to 328 ft (100 m) line of sight stated"
+  "passthrough": "HDMI output plus IR extension; 1-to-N and N-to-1 modes"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Analog AUX audio output stated"
+  "latency": "Wireless transmission under 80 ms stated; no loopout is listed on this receiver page (loopout appears only on the transmitter page)"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wex4k-100r-jtd-3278-4k-30hz-wireless-hdmi-extender-receiver-only-works-with-jtech-wex4k-100t-transmitter"
+    "title": "J-Tech Digital WEX4K-100R receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only listing for the WEX4K-100 kit and WEX4K-100T transmitter."
+  - "Re-checked 2026-10-11: the 328 ft range is line-of-sight; the kit page's no-latency statement covers the transmitter loopout only, while wireless transmission is stated under 80 ms. No loopout is listed on this receiver page; that is an absence in the port list, not a stated absence."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

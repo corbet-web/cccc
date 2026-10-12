@@ -1,0 +1,35 @@
+"id": "j-tech-wex4k-100t"
+"brand": "J-Tech Digital"
+"model": "WEX4K-100T (JTD-3277)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wex4k-100t-jtd-3277-4k-30hz-wireless-hdmi-extender-transmitter-only-works-with-jtech-wex4k-100r-receiver"
+"summary": "Extra 4K30 wireless transmitter for the WEX4K-100 system with loopout and analog audio input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless transmitter for the WEX4K-100R receiver"
+  "hdmi_input": "HDMI input at 480p, 720p, 1080p or 2160p at 60/50/30/25/24 Hz stated"
+  "passthrough": "HDMI loopout follows the input with no latency stated, to 328 ft (100 m) line of sight; wireless output resolutions are not tabulated on this transmitter page"
+  "capture_summary": "No capture; extender transmitter appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Analog audio embedding input stated"
+  "latency": "Wireless transmission under 80 ms stated; loopout stated with no latency"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wex4k-100t-jtd-3277-4k-30hz-wireless-hdmi-extender-transmitter-only-works-with-jtech-wex4k-100r-receiver"
+    "title": "J-Tech Digital WEX4K-100T transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://jtechdigital.com/products/jtech-wex4k-100r-jtd-3278-4k-30hz-wireless-hdmi-extender-receiver-only-works-with-jtech-wex4k-100t-transmitter"
+    "title": "J-Tech Digital WEX4K-100R receiver product page (wireless output resolution table)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter-only listing for the WEX4K-100 kit and WEX4K-100R receiver."
+  - "Re-checked 2026-10-11: the no-latency statement covers the loopout only, while wireless transmission is stated under 80 ms and the 328 ft range is line of sight. This transmitter page states the input table and loopout but has no wireless HDMI Output Resolution row; the receiver page tabulates wireless output at 480p/720p/1080p to 60 Hz and 4K at 30 Hz when fed 4K, cited as the second source."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

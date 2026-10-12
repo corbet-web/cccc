@@ -1,0 +1,33 @@
+"id": "cable-matters-103095"
+"brand": "Cable Matters"
+"model": "103095"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-1437-140-1x4-4k-hdmi-extender-splitter-4k60hz164ft-4k30hz196ft.aspx"
+"summary": "1x4 4K HDMI extender-splitter over Cat5/6 with 4K60 to 164 ft, 4K30 to 196 ft or 1080p to 229 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1 TX plus 4 RX kit; Cat5/6 links; IR receiver; locking power cords"
+  "hdmi_input": "HDMI input to 4K at 60 Hz, 4K at 30 Hz or 1080p and lower with HDR10, HDR10+, HLG and Dolby Vision stated"
+  "passthrough": "Optional local display mirroring the remote displays; 4 remote 4K displays"
+  "capture_summary": "No capture; HDMI extension plus distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM 7.1, Dolby TrueHD and DTS-HD Master Audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states compatibility with HDCP-compliant equipment."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-1437-140-1x4-4k-hdmi-extender-splitter-4k60hz164ft-4k30hz196ft.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-1437-140-1x4-4k-hdmi-extender-splitter-4k60hz164ft-4k30hz196ft.aspx"
+    "title": "Cable Matters 103095 1x4 4K HDMI extender splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

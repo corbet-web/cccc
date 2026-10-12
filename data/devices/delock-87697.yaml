@@ -1,0 +1,29 @@
+"id": "delock-87697"
+"brand": "Delock"
+"model": "87697"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87697/merkmale.html"
+"summary": "DisplayPort 1.2 2x1 switch with button or IR remote switching to 4K60."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone switch; 5 V power; button or infrared remote switching"
+  "displayport_input": "2x DisplayPort female inputs to 3840x2160 at 60 Hz stated"
+  "passthrough": "1x DisplayPort female output with dual-mode DP++ for HDMI/DVI adapters"
+  "capture_summary": "No capture; DisplayPort switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "7.1-channel audio input formats to 192 kHz sample rate stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87697/merkmale.html"
+    "title": "Delock 87697 DisplayPort switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The archived snapshot mixes Romanian and English text; cable-length limits by resolution are stated."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

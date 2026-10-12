@@ -1,0 +1,29 @@
+"id": "j-tech-hdbaset-4k60-444"
+"brand": "J-Tech Digital"
+"model": "HDBaseT 4K60 4:4:4 HDR 230ft (JTECH-EX-HDBT219, JTD-219)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbaset-4k-60hz-4-4-4-hdmi-extender-hdr-230ft"
+"summary": "Discontinued 4K60 4:4:4 HDR HDBaseT extender to 230 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone HDBaseT extender; kit makeup and link cable not stated on the docs-only page"
+  "hdmi_input": "HDMI input at 4K at 60 Hz 4:4:4 with HDR stated in the title"
+  "passthrough": "Extension to 230 ft stated in the title; topology not stated"
+  "capture_summary": "No capture; HDBaseT extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbaset-4k-60hz-4-4-4-hdmi-extender-hdr-230ft"
+    "title": "J-Tech Digital discontinued HDBaseT 4K60 extender page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title."
+  - "Re-verified 2026-10-11: the page gives SKU JTD-219 and Model JTECH-EX-HDBT219; the point-to-point topology and TX plus RX kit wording is unsupported and was nulled. The linked JTD-219 manual was not consulted."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

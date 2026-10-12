@@ -1,0 +1,35 @@
+"id": "j-tech-ex-120m-un-t"
+"brand": "J-Tech Digital"
+"model": "EX-120M-UN-T (JTD-791)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex-120m-un-t-jtd-791-hdmi-extender-1080p-av-over-ip-hdmi-extender-400ft-transmitter"
+"summary": "1080p60 AV-over-IP HDMI transmitter to 400 ft for one-to-one, one-to-many and many-to-many setups."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter; Cat5e/6 link; IP repacketing with web GUIs; pairs with EX-120M-UN-R"
+  "hdmi_input": "HDMI 1.4b input to 1080p at 60 Hz stated"
+  "passthrough": "Extension to 120 m over Cat5e/6; cascadable many-layer networks"
+  "capture_summary": "No capture; AV-over-IP transmitter appliance"
+  "capture_modes": []
+  "onboard_encoding": "HDMI repacked into IP packets stated; codec details not stated"
+  "os_support": "Standalone operation"
+  "audio": "LPCM, Dolby 5.1, Dolby TrueHD and DTS-HD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4b, HDCP 1.4 and DVI compliance; the word passthrough never appears."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-ex-120m-un-t-jtd-791-hdmi-extender-1080p-av-over-ip-hdmi-extender-400ft-transmitter"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex-120m-un-t-jtd-791-hdmi-extender-1080p-av-over-ip-hdmi-extender-400ft-transmitter"
+    "title": "J-Tech Digital EX-120M-UN-T transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the HDCP statement is a device compliance claim, so the scope is device, not passthrough."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

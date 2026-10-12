@@ -1,0 +1,33 @@
+"id": "j-tech-rpt48g"
+"brand": "J-Tech Digital"
+"model": "RPT48G (JTD-3285)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-rpt48g-jtd-3285-8k-60hz-hdmi-2-1-repeater"
+"summary": "8K60 HDMI 2.1 repeater regenerating 48 Gbps signals to 49 ft at 8K or 66 ft at 4K60."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone in-line repeater regenerating the HDMI signal"
+  "hdmi_input": "HDMI 2.1 input at 8K at 60 Hz or 4K at 120 Hz with HDR10, DSC and CEC stated"
+  "passthrough": "In-line extension to 49 ft at 8K60 4:4:4 or 66 ft at 4K60"
+  "capture_summary": "No capture; HDMI repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "7.1-channel DTS-HD, TrueHD, LPCM, AC3, DTS and DSD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDR10, HDCP, DSC and CEC support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-rpt48g-jtd-3285-8k-60hz-hdmi-2-1-repeater"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-rpt48g-jtd-3285-8k-60hz-hdmi-2-1-repeater"
+    "title": "J-Tech Digital RPT48G HDMI repeater product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,34 @@
+"id": "j-tech-ex-4kaeir"
+"brand": "J-Tech Digital"
+"model": "EX-4KAEIR (JTD-3139)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex-4kaeir-jtd-3139-4k-60hz-hdmi-extender-balun-over-ethernet-230ft-w-audio-extraction-poc-ir"
+"summary": "4K60 4:4:4 HDR10 HDMI extender over Cat5e/6 to 230 ft with loopout, PoC and SPDIF/3.5 mm extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6 link; bi-directional PoC and wide-band IR; EDID DIP switch"
+  "hdmi_input": "HDMI input at 4K at 60 Hz 4:4:4 to 230 ft or 4K30/1080p to 295 ft with HDR10 and 18 Gbps stated"
+  "passthrough": "HDMI loopout on the transmitter stated"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "SPDIF optical and 3.5 mm analog extraction stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2/1.4 compliance with 18 Gbps bandwidth; the word passthrough never appears."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-ex-4kaeir-jtd-3139-4k-60hz-hdmi-extender-balun-over-ethernet-230ft-w-audio-extraction-poc-ir"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex-4kaeir-jtd-3139-4k-60hz-hdmi-extender-balun-over-ethernet-230ft-w-audio-extraction-poc-ir"
+    "title": "J-Tech Digital EX-4KAEIR HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the HDCP statement is a device compliance claim, so the scope is device, not passthrough."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

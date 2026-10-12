@@ -1,0 +1,34 @@
+"id": "j-tech-4ksp2"
+"brand": "J-Tech Digital"
+"model": "4KSP2 (JTD-3009)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4ksp2-jtd-3009-hdmi-splitter-4k-60hz-1x2-hdmi-splitter-with-multi-resolution-output-mro-function-1"
+"summary": "1x2 MRO scaler-splitter with 4K60 4:4:4, HDR10/Dolby Vision, HDCP 2.3 and 4K-to-1080p downscaling."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; DC 5 V 1 A; front-panel downscale switch; firmware upgrades"
+  "hdmi_input": "HDMI 2.0 input to 4K at 60 Hz 4:4:4 at 18 Gbps with HDR10 and Dolby Vision stated"
+  "passthrough": "2x outputs with mixed resolutions via MRO downscaling; EDID copy priority output 1 over 2"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "PCM, Dolby Digital/Plus/TrueHD/Atmos and DTS variants stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.3 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4ksp2-jtd-3009-hdmi-splitter-4k-60hz-1x2-hdmi-splitter-with-multi-resolution-output-mro-function-1"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4ksp2-jtd-3009-hdmi-splitter-4k-60hz-1x2-hdmi-splitter-with-multi-resolution-output-mro-function-1"
+    "title": "J-Tech Digital 4KSP2 splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "MRO downscaling excludes 720p, scan-type changes and HDR metadata downscaling."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

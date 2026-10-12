@@ -1,0 +1,70 @@
+"id": "iogear-guv302g"
+"brand": "IOGEAR"
+"model": "GUV302G"
+"category": "usb_capture"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/guv302g"
+"summary": "UpStream 4K30 HDR game capture card with 1440p60/1080p120 capture, high-rate passthrough and party-chat mixer."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C host to USB-A 3.1 computer port; UVC; bus powered; USB 3.1 required for 4K capture"
+  "hdmi_input": "HDMI input to 4K at 60 Hz with HDR stated"
+  "passthrough": "Passthrough at 4K at 60 Hz, 1440p at 144 Hz or 1080p at 240 Hz stated"
+  "capture_summary": "4K30 HDR, 1440p60 or 1080p120 UVC capture stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": 30
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": true
+      "input": "hdmi"
+      "conditions": "4K at 30 Hz HDR recording stated; USB 3.1 connection required"
+      "source_url": "https://iogear.com/products/guv302g"
+      "evidence_type": "manufacturer"
+    - "width": 2560
+      "height": 1440
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1440p at 60 Hz capture size stated in the UVC capture table"
+      "source_url": "https://iogear.com/products/guv302g"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 120
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p at 120 Hz capture size stated in the UVC capture table"
+      "source_url": "https://iogear.com/products/guv302g"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Windows 10/11 and Mac OS X with UVC stated; desktop and laptop CPU/GPU/RAM minimums stated"
+  "audio": "Party-chat mixer capturing headset and in-game audio from Xbox, PS5 and Switch; 3.5 mm cable included"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states compliance with the HDCP specification and separately notes that macOS and MacBook sources carry HDCP protection and cannot be captured."
+    "scope": "capture"
+    "status": "unknown"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/guv302g"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/guv302g"
+    "title": "IOGEAR GUV302G UpStream 4K game capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Optimized for game consoles and PC use; DSLR camera compatibility is not guaranteed per vendor."
+  - "The UVC capture table lists further SD timings not recorded here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

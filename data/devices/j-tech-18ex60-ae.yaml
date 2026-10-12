@@ -1,0 +1,33 @@
+"id": "j-tech-18ex60-ae"
+"brand": "J-Tech Digital"
+"model": "18EX60-AE (JTD-3308)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-18ex60-ae-jtd-3308-4k-60hz-1x8-hdmi-extender-splitter-over-cat5e-6-w-audio-extraction"
+"summary": "1x8 4K60 extender-splitter to 196 ft with loopout, auto downscaling, PoC and TX/RX audio extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone 1 TX plus 8 PoC RX kit; single Cat5e/6 links; bi-directional wide-band IR; 3-pin EDID control"
+  "hdmi_input": "HDMI input to 4K at 60 Hz at 18 Gbps stated"
+  "passthrough": "HDMI loopout for a local display; 4K60 to 196 ft or 1080p to 295 ft; automatic 4K-to-1080p downscaling"
+  "capture_summary": "No capture; HDMI extension plus distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Analog and Toslink/SPDIF extraction on transmitter and receiver; LPCM, DTS, Dolby Digital/Plus/TrueHD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDR10, HLG and HDCP 2.2/1.4 support with EDID copy from the loopout display."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-18ex60-ae-jtd-3308-4k-60hz-1x8-hdmi-extender-splitter-over-cat5e-6-w-audio-extraction"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-18ex60-ae-jtd-3308-4k-60hz-1x8-hdmi-extender-splitter-over-cat5e-6-w-audio-extraction"
+    "title": "J-Tech Digital 18EX60-AE extender-splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

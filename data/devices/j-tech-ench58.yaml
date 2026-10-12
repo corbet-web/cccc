@@ -1,0 +1,47 @@
+"id": "j-tech-ench58"
+"brand": "J-Tech Digital"
+"model": "ENCH58 (JTD-673)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ench58-jtd-673-8-port-h-264-h-265-mjpeg-hdmi-livestream-encoder-8-x-1080p-60hz-for-youtube-facebook"
+"summary": "8-port 1080p60 HDMI livestream encoder with H.264/H.265/MJPEG output and 8 simultaneous livestreams."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; 1000M network interface in full-duplex mode; web GUI"
+  "hdmi_input": "8x HDMI 1.4 inputs at 1080p at 60 Hz stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 H.264/H.265/MJPEG IP output with 8 simultaneous livestreams stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "8x 1080p60 inputs, each with one main and 3 substreams for 32 streams total"
+      "source_url": "https://jtechdigital.com/products/jtech-ench58-jtd-673-8-port-h-264-h-265-mjpeg-hdmi-livestream-encoder-8-x-1080p-60hz-for-youtube-facebook"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, H.265 and MJPEG stated; OSD text and logos"
+  "encoded_host_output": "Bullets list UDP, HTTP, RTSP, RTMP, ONVIF, FLV, HLS and SRT; Description lists UDP, HTTP, RTSP, RTMP, FLV and ONVIF; specs table lists SRT, RTSP, RTMPS, RTMP, ONVIF, TS, HLS and FLV"
+  "streaming_protocols": "Bullets list UDP, HTTP, RTSP, RTMP, ONVIF, FLV, HLS and SRT; Description lists UDP, HTTP, RTSP, RTMP, FLV and ONVIF; specs table lists SRT, RTSP, RTMPS, RTMP, ONVIF, TS, HLS and FLV"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states the inputs accept 1080p at 60 Hz signals over HDMI 1.4 with HDCP 1.4 compliance; it never states that HDCP-encrypted content is captured."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-ench58-jtd-673-8-port-h-264-h-265-mjpeg-hdmi-livestream-encoder-8-x-1080p-60hz-for-youtube-facebook"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ench58-jtd-673-8-port-h-264-h-265-mjpeg-hdmi-livestream-encoder-8-x-1080p-60hz-for-youtube-facebook"
+    "title": "J-Tech Digital ENCH58 8-port HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: device compliance does not establish protected capture; the HDCP scope is device, not capture."
+  - "Re-verified 2026-10-11: the bullets, Description and specs table give different protocol lists, so no single page list supports their union; each list is recorded separately."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

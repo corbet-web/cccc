@@ -1,0 +1,40 @@
+"id": "logilink-ua0269"
+"brand": "LogiLink"
+"model": "UA0269"
+"category": "standalone_recorder"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Eingabegeraete_Multimedia/Video_Grabber/GameCinema_Lite_HD_Game_Capture_Lite_UA0269.htm"
+"summary": "Business-card-size GameCinema Lite recorder with hardware H.264 Full-HD MP4 recording to USB media."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; records to USB storage without a PC; Micro USB port"
+  "hdmi_input": "HDMI input with HDMI output stated"
+  "capture_summary": "Full-HD H.264 MP4 recording to 1920x1080 at 18 Mbps stated; frame rate not stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": null
+      "format": "MP4"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page states 1920x1080 maximum at 18 Mbps with hardware H.264 encoding; frame rate not stated"
+      "source_url": "https://web.archive.org/web/20160525234041/http://www.logilink.com:80/Produkte_LogiLink/Eingabegeraete_Multimedia/Video_Grabber/GameCinema_Lite_HD_Game_Capture_Lite_UA0269.htm"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Hardware H.264 video with AAC audio stated"
+  "standalone_recording": "MP4 to USB storage without a PC stated"
+  "os_support": "Standalone operation"
+  "audio": "Microphone input and AAC audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20160525234041/http://www.logilink.com:80/Produkte_LogiLink/Eingabegeraete_Multimedia/Video_Grabber/GameCinema_Lite_HD_Game_Capture_Lite_UA0269.htm"
+    "title": "LogiLink UA0269 GameCinema Lite page (archived 2016-05-25)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

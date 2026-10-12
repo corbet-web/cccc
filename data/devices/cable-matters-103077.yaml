@@ -1,0 +1,33 @@
+"id": "cable-matters-103077"
+"brand": "Cable Matters"
+"model": "103077"
+"category": "distribution"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-700-140-4x2-4k-hdmi-matrix-switch.aspx"
+"summary": "4x2 HDMI matrix switch to 4K30 with remote, manual switching and any-combination splitting."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; AC powered; handheld remote and manual switching"
+  "hdmi_input": "4x HDMI inputs to 3840x2160 at 30 Hz including 1080p stated"
+  "passthrough": "2x HDMI outputs in any 4x2 switching or splitting combination"
+  "capture_summary": "No capture; HDMI matrix distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Digital multi-channel HDMI audio with SACD, DVD-Audio, DTS-HD Master Audio and Dolby TrueHD stated; additional audio output to 3.5mm stereo jack and optical Toslink"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Features state compatibility with HDCP compliant equipment for viewing copy protected content."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-700-140-4x2-4k-hdmi-matrix-switch.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-700-140-4x2-4k-hdmi-matrix-switch.aspx"
+    "title": "Cable Matters 103077 4x2 4K HDMI matrix switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

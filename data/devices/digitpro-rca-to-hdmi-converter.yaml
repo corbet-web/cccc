@@ -1,0 +1,28 @@
+"id": "digitpro-rca-to-hdmi-converter"
+"brand": "DigitPro"
+"model": "RCA to HDMI Converter 1080p"
+"category": "converter"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/digitpro-rca-to-hdmi-converter-1080p-av-to-hdmi-converter-mini-composite-cvbs-analog-audio-video-adapter-connector-with-cable-for-vcr-vhs-xbox-ps3-stb-n64-wii-tv-pc"
+"summary": "Mini analog composite/STB converter upscaling RCA CVBS input with audio to an HDMI 1080p output."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone converter with cable included"
+  "analog_input": "RCA composite CVBS input with analog audio"
+  "hdmi_output": "HDMI output at 720p or 1080p at 60 Hz stated"
+  "capture_summary": "No capture; analog-to-HDMI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/digitpro-rca-to-hdmi-converter-1080p-av-to-hdmi-converter-mini-composite-cvbs-analog-audio-video-adapter-connector-with-cable-for-vcr-vhs-xbox-ps3-stb-n64-wii-tv-pc"
+    "title": "DigitPro RCA to HDMI converter 1080p product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states HDMI output at 720p or 1080p at 60 Hz with full HD 1080p output."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

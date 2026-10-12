@@ -1,0 +1,32 @@
+"id": "j-tech-mxt60"
+"brand": "J-Tech Digital"
+"model": "MXT60 (JTD-318)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-mxt60-jtd-318-hdmi-matrix-switch-4k-60hz-4x4-hdmi-matrix-extender-over-ethernet"
+"summary": "4x4 matrix extender over Ethernet with 4K60 4:4:4 to 130 ft, per-port 4K-to-1080p downscaling and PoC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Matrix with 4 HDMI inputs, 4 HDMI outputs and 4 mirrored CAT outputs with receivers; 12 V PoC; 21 EDID modes"
+  "hdmi_input": "4x HDMI 2.0b inputs to 4K at 60 Hz 4:4:4 with HDR/HDR10+/Dolby Vision/HLG stated"
+  "passthrough": "8 displays total; 4K to 130 ft or 1080p to 230 ft; 4K60-to-1080p downscaling per output"
+  "capture_summary": "No capture; matrix extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.0b and HDCP 2.2/1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-mxt60-jtd-318-hdmi-matrix-switch-4k-60hz-4x4-hdmi-matrix-extender-over-ethernet"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-mxt60-jtd-318-hdmi-matrix-switch-4k-60hz-4x4-hdmi-matrix-extender-over-ethernet"
+    "title": "J-Tech Digital MXT60 matrix extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

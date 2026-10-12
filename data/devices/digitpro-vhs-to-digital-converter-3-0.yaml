@@ -1,0 +1,39 @@
+"id": "digitpro-vhs-to-digital-converter-3-0"
+"brand": "DigitPro"
+"model": "VHS to Digital Converter 3.0"
+"category": "standalone_recorder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/digitpro-vhs-to-digital-converter-3-0-5-hd-video-to-digital-recorder-convert"
+"summary": "Standalone analog-to-digital recorder with 5-inch preview screen and battery; records AV/S-Video sources to 1080p60."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "Standalone appliance with built-in 1800 mAh battery; no PC or software required"
+  "capture_summary": "Analog recording in up to 1080p at 60 Hz stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "analog"
+      "conditions": "Page states recording in up to 1080p at 60 Hz from AV/S-Video input"
+      "source_url": "https://digitnow.com/products/digitpro-vhs-to-digital-converter-3-0-5-hd-video-to-digital-recorder-convert"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Digital recording storing files in MP4, MP3 and WAV stated"
+  "standalone_recording": "Records to removable media with a 5-inch preview screen; cannot play tapes by itself"
+  "os_support": "Standalone operation, no PC required"
+  "audio": "Analog audio recording stated; files stored in MP4, MP3 and WAV"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/digitpro-vhs-to-digital-converter-3-0-5-hd-video-to-digital-recorder-convert"
+    "title": "DigitPro VHS to Digital Converter 3.0 standalone recorder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

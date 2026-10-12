@@ -1,0 +1,33 @@
+"id": "logilink-cv0058b"
+"brand": "LogiLink"
+"model": "CV0058B"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_auf_DVI_Adapter_Aktiv.htm"
+"summary": "Active DisplayPort 1.2 to DVI adapter to 1080p60 with HDCP 1.3 and MST."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone active adapter; powered over DisplayPort"
+  "displayport_input": "20-pin DisplayPort input stated"
+  "dvi_output": "DVI-I output to 1920x1080 at 60 Hz stated"
+  "capture_summary": "No capture; DisplayPort conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.3 support with MST function."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20150317101651/http://logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_auf_DVI_Adapter_Aktiv.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150317101651/http://logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_auf_DVI_Adapter_Aktiv.htm"
+    "title": "LogiLink CV0058B active adapter page (archived 2015-03-17)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0058B on-page; identity confirmed on the archived page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

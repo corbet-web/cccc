@@ -1,0 +1,28 @@
+"id": "j-tech-wex-5d4k"
+"brand": "J-Tech Digital"
+"model": "WEX-5D4K (JTECH-WEX-5D4K)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbitt-1x2-wireless-transmitter-hdmi-extender-supports-4k-30hz-164-ft"
+"summary": "Discontinued 4K30 1x2 wireless extender to 164 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless transmitter with 1x2 distribution"
+  "hdmi_input": "HDMI input at 4K at 30 Hz stated in the title"
+  "passthrough": "1x2 wireless extension to 164 ft"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbitt-1x2-wireless-transmitter-hdmi-extender-supports-4k-30hz-164-ft"
+    "title": "J-Tech Digital discontinued WEX-5D4K wireless page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title and model code."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

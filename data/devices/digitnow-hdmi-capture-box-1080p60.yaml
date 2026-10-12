@@ -1,0 +1,40 @@
+"id": "digitnow-hdmi-capture-box-1080p60"
+"brand": "DIGITNOW"
+"model": "HDMI Video Capture Recording Box 1080p60"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/hdmi-video-capture-card-hdmi-to-usb-3-0-device-full-hd-1080p-60fps-live-game-capture-recording-box-with-hdmi-loop-out-support-windows-7-8-10-linux-twitch-for-ps3-4-switch-xbox-streaming-and-recording"
+"summary": "Metal USB 3.0 HDMI capture box recording 1080p at 60 fps with an HDMI loopout port."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 at 5 Gbps; plug and play"
+  "hdmi_input": "HDMI input for 1080p and 720p sources stated"
+  "passthrough": "HDMI loopout stated with no delay, crash or freeze claimed"
+  "capture_summary": "1080p capture at 60 fps stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Page states 1080p at 60 fps capture; pixel format not stated"
+      "source_url": "https://digitnow.com/products/hdmi-video-capture-card-hdmi-to-usb-3-0-device-full-hd-1080p-60fps-live-game-capture-recording-box-with-hdmi-loop-out-support-windows-7-8-10-linux-twitch-for-ps3-4-switch-xbox-streaming-and-recording"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Windows 7/8/10 and Linux stated; Twitch, OBS, PotPlayer and VLC mentioned"
+  "audio": "Audio and video capture stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/hdmi-video-capture-card-hdmi-to-usb-3-0-device-full-hd-1080p-60fps-live-game-capture-recording-box-with-hdmi-loop-out-support-windows-7-8-10-linux-twitch-for-ps3-4-switch-xbox-streaming-and-recording"
+    "title": "DIGITNOW HDMI video capture recording box 1080p60 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

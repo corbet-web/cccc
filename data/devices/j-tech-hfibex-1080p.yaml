@@ -1,0 +1,28 @@
+"id": "j-tech-hfibex-1080p"
+"brand": "J-Tech Digital"
+"model": "HDbitT Fiber HDMI Extender 1080p 20km"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbitt-1080p-fiber-hdmi-extender-kit-up-to-12-4-miles"
+"summary": "Discontinued 1080p fiber HDMI extender kit reaching 12.4 miles."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; fiber link"
+  "hdmi_input": "HDMI input at 1080p stated in the title"
+  "passthrough": "Point-to-point fiber extension to 12.4 miles"
+  "capture_summary": "No capture; fiber extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbitt-1080p-fiber-hdmi-extender-kit-up-to-12-4-miles"
+    "title": "J-Tech Digital discontinued 1080p fiber extender page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; specs rest on the title. A separate refurbished listing covers the same product."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

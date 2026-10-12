@@ -1,0 +1,28 @@
+"id": "delock-61713"
+"brand": "Delock"
+"model": "61713"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/61713/merkmale.html"
+"summary": "High Speed HDMI 2x1 switch to 1080p with automatic, Select-button switching and 50 cm cable."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; automatic or Select-button switching with LEDs; 50 cm HDMI cable included"
+  "hdmi_input": "2x HDMI-A female inputs to 1080p with VGA-to-UXGA modes and 8/10/12-bit color stated"
+  "passthrough": "1x HDMI-A female output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/61713/merkmale.html"
+    "title": "Delock 61713 HDMI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Romanian-language snapshot."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

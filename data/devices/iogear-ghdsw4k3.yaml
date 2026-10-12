@@ -1,0 +1,33 @@
+"id": "iogear-ghdsw4k3"
+"brand": "IOGEAR"
+"model": "GHDSW4K3"
+"category": "distribution"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/ghdsw4k3"
+"summary": "3-port True 4K switch to 4096x2160 at 60 Hz 4:4:4 with HDR, EDID and 18 Gbps bandwidth."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; front-panel pushbutton or IR remote with LEDs; requires Micro-USB DC5V/500mA power cable"
+  "hdmi_input": "3x HDMI inputs to 4096x2160 at 60 Hz 4:4:4 with HDR stated"
+  "passthrough": "1x HDMI output with EDID auto-resolution and 4K/1080p mixed outputs"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DSD and HBR Dolby TrueHD/DTS-HD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/ghdsw4k3"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/ghdsw4k3"
+    "title": "IOGEAR GHDSW4K3 HDMI switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

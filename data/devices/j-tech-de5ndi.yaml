@@ -1,0 +1,30 @@
+"id": "j-tech-de5ndi"
+"brand": "J-Tech Digital"
+"model": "DE5NDI (JTD-623)"
+"category": "ip_decoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-de5ndi-jtd-623-hdmi-decoder-1080p-h-264-h-265-livestream-decoder-with-audio-output-ndi-hx-support"
+"summary": "H.264/H.265/MJPEG livestream decoder with NDI HX to HDMI/VGA/CVBS outputs, 4-stream multiview and 4K30 support."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance with remote web-interface management"
+  "hdmi_output": "HDMI output; 4K at 30 Hz decode support with 4 simultaneous streams and picture-in-picture stated"
+  "vga_output": "VGA output stated"
+  "analog_output": "CVBS output stated"
+  "capture_summary": "No capture; IP livestream decoder appliance"
+  "capture_modes": []
+  "decode_capability": "H.264/H.265/MJPEG decode of NDI HX, RTSP, RTMP, HTTP, HLS, UDP, RTP and SRT to HDMI/VGA/CVBS"
+  "os_support": "Standalone operation"
+  "audio": "3.5 mm analog audio output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-de5ndi-jtd-623-hdmi-decoder-1080p-h-264-h-265-livestream-decoder-with-audio-output-ndi-hx-support"
+    "title": "J-Tech Digital DE5NDI livestream decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

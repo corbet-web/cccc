@@ -1,0 +1,28 @@
+"id": "delock-87635"
+"brand": "Delock"
+"model": "87635"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87635/merkmale.html"
+"summary": "Manual bidirectional 4-port VGA switch to 1920x1080 without simultaneous output."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone manual switch; button port selection"
+  "vga_input": "4x VGA 15-pin female inputs to 1920x1080 stated"
+  "passthrough": "1x VGA female output, or 1x input to 4x outputs without simultaneous output"
+  "capture_summary": "No capture; VGA switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87635/merkmale.html"
+    "title": "Delock 87635 VGA switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Romanian-language snapshot."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

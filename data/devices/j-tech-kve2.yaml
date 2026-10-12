@@ -1,0 +1,29 @@
+"id": "j-tech-kve2"
+"brand": "J-Tech Digital"
+"model": "KVE2 (JTD-677)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-kve2-jtd-677-4k-30hz-hdmi-kvm-extender-over-ethernet-w-dual-hdmi-outputs-audio-extraction"
+"summary": "4K30 HDMI and USB KVM extender over Cat6 to 328 ft with dual receiver HDMI outputs and audio extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; Cat6 link; 2x USB-A receiver ports for keyboard and mouse; 5 V 2 A"
+  "hdmi_input": "HDMI input to 4K at 30 Hz with near-zero latency claimed"
+  "passthrough": "Local HDMI loopout plus dual HDMI outputs on the receiver"
+  "capture_summary": "No capture; HDMI plus KVM extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation; plug and play USB"
+  "audio": "3.5 mm extraction on transmitter and receiver; PCM, LPCM, Dolby Digital and DTS stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-kve2-jtd-677-4k-30hz-hdmi-kvm-extender-over-ethernet-w-dual-hdmi-outputs-audio-extraction"
+    "title": "J-Tech Digital KVE2 HDMI KVM extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "KVM peripheral extension is included alongside HDMI extension; it is not a KVM switch."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

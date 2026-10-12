@@ -1,0 +1,28 @@
+"id": "j-tech-hdmi-4x4-matrix-extender-1080p"
+"brand": "J-Tech Digital"
+"model": "HDMI 4X4 Matrix Extender 1080p"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdmi-4x4-matrix-extender-1080p"
+"summary": "Discontinued 1080p 4x4 HDMI matrix extender."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Matrix extender system"
+  "hdmi_input": "4x HDMI inputs at 1080p stated in the title"
+  "passthrough": "4x4 matrix extension"
+  "capture_summary": "No capture; matrix extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdmi-4x4-matrix-extender-1080p"
+    "title": "J-Tech Digital discontinued 4x4 matrix extender page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; specs rest on the title."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

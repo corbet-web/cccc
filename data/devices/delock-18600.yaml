@@ -1,0 +1,32 @@
+"id": "delock-18600"
+"brand": "Delock"
+"model": "18600"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/18600/merkmale.html"
+"summary": "3x1 HDMI switch to 4K60 with HDR, HDCP 1.4/2.2, 18 Gbps bandwidth and 50 cm pigtail cable."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch with integrated 50 cm cable; automatic or button switching"
+  "hdmi_input": "3x HDMI-A female inputs to 3840x2160 at 60 Hz with 3D and HDR stated"
+  "passthrough": "1x HDMI-A male output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 and 2.2 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18600/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/18600/merkmale.html"
+    "title": "Delock 18600 HDMI switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

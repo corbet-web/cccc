@@ -1,0 +1,35 @@
+"id": "j-tech-8k42a"
+"brand": "J-Tech Digital"
+"model": "8K42A (JTD-2930)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-8k42a-jtd-2930-hdmi-matrix-switch-8k-60hz-4x2-hdmi-matrix-with-audio-extraction-and-hdmi-arc-function"
+"summary": "4x2 HDMI 2.1 matrix with 8K60/4K120, ARC and SPDIF/RCA extraction; single 8K output at a time."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; audio EDID mode selector with Pass/2Ch/5.1Ch"
+  "hdmi_input": "4x HDMI 2.1 inputs at 8K at 50/60 Hz or 4K at up to 120 Hz with HDR10/Dolby Vision stated"
+  "passthrough": "2x HDMI outputs; one 8K plus one 4K simultaneously; ARC on output B via optical only"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "SPDIF optical and RCA extraction; Dolby HD, DTS-HD, Atmos, AC3, DTS and LPCM stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.1 with HDCP 2.3 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-8k42a-jtd-2930-hdmi-matrix-switch-8k-60hz-4x2-hdmi-matrix-with-audio-extraction-and-hdmi-arc-function"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-8k42a-jtd-2930-hdmi-matrix-switch-8k-60hz-4x2-hdmi-matrix-with-audio-extraction-and-hdmi-arc-function"
+    "title": "J-Tech Digital 8K42A matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Dual 8K output is not supported; in matrix mode one output shows 8K while the other shows 4K."
+  - "Rate figures conflict: bullets claim 8K at 60 Hz and 4K at 120 Hz while the spec table lists video format up to 4K 50/60 Hz; both statements are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

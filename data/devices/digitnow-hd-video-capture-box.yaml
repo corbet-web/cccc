@@ -1,0 +1,32 @@
+"id": "digitnow-hd-video-capture-box"
+"brand": "DigitPro"
+"model": "HD Video Capture Box with 5-inch Screen"
+"category": "standalone_recorder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/hd-video-capture-box-1080p-60fps-usb-2-0-with-5-oled-screen-white"
+"summary": "Standalone recorder with 5-inch OLED preview and battery; records HDMI and composite AV sources to MOV on SD/USB."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+    - "analog"
+  "host_interface": "Standalone appliance with built-in 1800 mAh battery; 5 V power adapter included"
+  "hdmi_input": "HDMI input stated"
+  "capture_summary": "1080p HD recording stated; frame rate not stated for the recorded file"
+  "capture_modes": []
+  "onboard_encoding": "MOV recording stated"
+  "standalone_recording": "MOV to micro SD card or USB flash drive to 128 GB (FAT32/exFAT); no computer required"
+  "os_support": "Standalone operation; transfers to Windows PC or Mac stated"
+  "audio": "Analog audio recording stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/hd-video-capture-box-1080p-60fps-usb-2-0-with-5-oled-screen-white"
+    "title": "DIGITNOW HD video capture box with 5-inch screen product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The title mentions 1080p60, but the page body only establishes 1080p HD recording without a frame rate, so no capture mode is recorded."
+  - "Spec table names the brand DigitPro while the storefront vendor is DIGITNOW; id and filename stay unchanged."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

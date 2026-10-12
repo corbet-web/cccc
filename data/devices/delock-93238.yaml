@@ -1,0 +1,31 @@
+"id": "delock-93238"
+"brand": "Delock"
+"model": "93238"
+"category": "converter"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/93238/merkmale.html"
+"summary": "HDMI to 3G-SDI converter with GV7600 chip, dual BNC outputs and 8-channel PCM audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; 5 V 1 A Euro supply"
+  "hdmi_input": "HDMI-A female input; SD 480i, 525i and 625i; HD 720p at 24, 25, 30, 50 and 60 Hz; 1080i at 50 and 60 Hz; 1080p at 24, 25, 30, 50 and 60 Hz"
+  "sdi_output": "2x BNC SDI outputs over 75-ohm coax stated"
+  "capture_summary": "No capture; HDMI-to-SDI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "8 channels of 48 kHz PCM stated"
+"chipset_claims":
+  - "statement": "Page names GV7600 as the chipset and 3G-SDI Level A support."
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/93238/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/93238/merkmale.html"
+    "title": "Delock 93238 HDMI to SDI converter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

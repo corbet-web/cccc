@@ -1,0 +1,29 @@
+"id": "j-tech-2x2-video-wall-matrix"
+"brand": "J-Tech Digital"
+"model": "JTECH-SMX44"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/2x2-hdmi-video-wall-seamless-4-4-matrix-switch-control4"
+"summary": "Discontinued 2x2 video-wall matrix with seamless 4x4 switching and Control4 support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Physical interface details not stated in the available source; Control4 support stated in the title"
+  "hdmi_input": "HDMI inputs stated in the title context"
+  "passthrough": "2x2 video-wall outputs with seamless switching stated in the title"
+  "capture_summary": "No capture; video-wall processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/2x2-hdmi-video-wall-seamless-4-4-matrix-switch-control4"
+    "title": "J-Tech Digital discontinued 2x2 video-wall matrix page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the page body holds no specs beyond the title, so resolution is unknown."
+  - "SKU JTD-795 per source page."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

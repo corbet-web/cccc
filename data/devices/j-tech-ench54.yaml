@@ -1,0 +1,43 @@
+"id": "j-tech-ench54"
+"brand": "J-Tech Digital"
+"model": "ENCH54 (JTD-671)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ench54-jtd-671-hdmi-encoder-4k-30hz-hdmi-h-264-h-265-livestream-encoder"
+"summary": "4-channel HDMI livestream encoder for 2x 4K30 or 4x 1080p inputs with H.264/H.265/MJPEG output to 4K."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; TCP/IP over LAN; web interface"
+  "hdmi_input": "4x HDMI inputs accepting 2x 4K at 30 Hz or 4x 1080p stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "Encoded output to 4K stated; output frame rate not stated"
+  "capture_modes":
+    - "width": 3840
+      "height": 2160
+      "fps": null
+      "format": "IP stream"
+      "codec": "H.264/H.265"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "2x 4K30 or 4x 1080p inputs with encoded output to 4K; output frame rate not stated"
+      "source_url": "https://jtechdigital.com/products/jtech-ench54-jtd-671-hdmi-encoder-4k-30hz-hdmi-h-264-h-265-livestream-encoder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264, H.265 and MJPEG stated; one main plus 3 substreams per source, 16 livestreams total"
+  "encoded_host_output": "Bullets list UDP, HTTP, RTSP, RTMP, ONVIF, FLV, HLS and SRT; specs table lists SRT, RTSP, RTMPS, RTMP, ONVIF, TS, HLS and FLV"
+  "streaming_protocols": "Bullets list UDP, HTTP, RTSP, RTMP, ONVIF, FLV, HLS and SRT; specs table lists SRT, RTSP, RTMPS, RTMP, ONVIF, TS, HLS and FLV"
+  "audio": "Analog audio embedding via 3.5 mm inputs stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ench54-jtd-671-hdmi-encoder-4k-30hz-hdmi-h-264-h-265-livestream-encoder"
+    "title": "J-Tech Digital ENCH54 4-channel HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Output frame rate is not stated, so the 4K mode has null fps."
+  - "Re-verified 2026-10-11: the bullets lack RTMPS and TS while the specs table lacks UDP and HTTP, so no single page list supports their union; both lists are recorded separately."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

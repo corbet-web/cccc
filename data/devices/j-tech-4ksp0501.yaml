@@ -1,0 +1,28 @@
+"id": "j-tech-4ksp0501"
+"brand": "J-Tech Digital"
+"model": "4KSP0501 (JTD4KSP0501)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdmi-5-1-switch-w-ir-wireless-remote-and-power-adapter"
+"summary": "Discontinued 5x1 HDMI switch with IR wireless remote and power adapter."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; IR wireless remote"
+  "hdmi_input": "5x HDMI inputs stated in the title context"
+  "passthrough": "1x HDMI output"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdmi-5-1-switch-w-ir-wireless-remote-and-power-adapter"
+    "title": "J-Tech Digital discontinued 5x1 switch page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; resolution is not stated, so only the switching layout is recorded."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

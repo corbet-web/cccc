@@ -1,0 +1,32 @@
+"id": "delock-93237"
+"brand": "Delock"
+"model": "93237"
+"category": "converter"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/93237/merkmale.html"
+"summary": "3G-SDI to HDMI converter with GV7601 chip, SDI passthrough and 8-channel PCM audio."
+"specs":
+  "input_interfaces":
+    - "sdi"
+  "host_interface": "Standalone converter; 5 V 1 A Euro supply"
+  "sdi_input": "BNC SDI input over 75-ohm coax; SD 480i, 525i and 625i; HD 720p at 24, 25, 30, 50 and 60 Hz; 1080i at 50 and 60 Hz; 1080p at 24, 25, 30, 50 and 60 Hz"
+  "hdmi_output": "HDMI-A female output stated"
+  "passthrough": "BNC SDI pass-through output stated"
+  "capture_summary": "No capture; SDI-to-HDMI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "8 channels of 48 kHz PCM stated"
+"chipset_claims":
+  - "statement": "Page names GV7601 as the chipset and 3G-SDI Level A support."
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/93237/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/93237/merkmale.html"
+    "title": "Delock 93237 SDI to HDMI converter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

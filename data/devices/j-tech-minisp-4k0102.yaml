@@ -1,0 +1,33 @@
+"id": "j-tech-minisp-4k0102"
+"brand": "J-Tech Digital"
+"model": "MINISP-4K0102 (JTD-3287)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-minisp-4k0102-jtd-3287-4k-60hz-4-2-0-1x2-hdmi-splitter-duplicate-dual-displays"
+"summary": "Compact 1x2 splitter duplicating one source to two displays at 4K60 4:2:0 with HDR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone compact splitter; plug and play"
+  "hdmi_input": "HDMI input to 4K at 60 Hz 4:2:0 with HDR and 3D stated"
+  "passthrough": "2x mirrored HDMI outputs"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby, DTS and LPCM 7.1 stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-minisp-4k0102-jtd-3287-4k-60hz-4-2-0-1x2-hdmi-splitter-duplicate-dual-displays"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-minisp-4k0102-jtd-3287-4k-60hz-4-2-0-1x2-hdmi-splitter-duplicate-dual-displays"
+    "title": "J-Tech Digital MINISP-4K0102 splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

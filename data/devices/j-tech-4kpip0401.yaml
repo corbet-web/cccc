@@ -1,0 +1,33 @@
+"id": "j-tech-4kpip0401"
+"brand": "J-Tech Digital"
+"model": "4KPIP0401 (JTD-123)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4kpip0401-jtd-123-hdmi-switch-4k-30hz-4x1-hdmi-switch-with-pip"
+"summary": "4x1 HDMI 1.4b switch to 4K30 with auto-switching and 1080p picture-in-picture preview."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; front-panel button or IR remote"
+  "hdmi_input": "4x HDMI 1.4b inputs to 4K at 30 Hz with deep color and 3D stated"
+  "passthrough": "1x HDMI 1.4b output; PiP preview to 1080p"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DTS-HD, Dolby TrueHD, LPCM 7.1, DTS, Dolby AC3 and DSD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4b and HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4kpip0401-jtd-123-hdmi-switch-4k-30hz-4x1-hdmi-switch-with-pip"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4kpip0401-jtd-123-hdmi-switch-4k-30hz-4x1-hdmi-switch-with-pip"
+    "title": "J-Tech Digital 4KPIP0401 switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

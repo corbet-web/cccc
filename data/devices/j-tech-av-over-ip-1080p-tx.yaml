@@ -1,0 +1,29 @@
+"id": "j-tech-av-over-ip-1080p-tx"
+"brand": "J-Tech Digital"
+"model": "AV over IP 1x4 Transmitter Splitter 1080p (JTD-212 / JTECH-EXUN-1X4-T)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/av-over-ip-1-4-transmitter-splitter-1080p-up-to-400ft-transmitter"
+"summary": "Discontinued 1080p AV-over-IP transmitter-splitter feeding 4 displays to 400 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone transmitter; IP distribution to 4 receivers"
+  "hdmi_input": "HDMI input at 1080p stated in the title"
+  "passthrough": "1x4 distribution to 400 ft"
+  "capture_summary": "No capture; AV-over-IP transmitter appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/av-over-ip-1-4-transmitter-splitter-1080p-up-to-400ft-transmitter"
+    "title": "J-Tech Digital discontinued AV-over-IP 1080p transmitter page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; specs rest on the title."
+  - "Re-verified 2026-10-11: the page lists SKU JTD-212 and Model JTECH-EXUN-1X4-T."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

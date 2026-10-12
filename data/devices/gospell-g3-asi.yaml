@@ -6,6 +6,7 @@
 "origin": "China"
 "summary": "ASI multi-picture monitoring appliance; 16 ASI inputs decoded to an HDMI mosaic output with up to 30 monitored screens."
 "specs":
+  "input_interfaces": []
   "host_interface": "Standalone appliance; web interface in English and Chinese; USB upgrade"
   "asi_input": "16 ASI inputs (BNC, 75 ohm, 800 mV); 270 Mbps physical bandwidth stated"
   "ip_data_interface": "16 RJ-45 ports stated at 1000 Mbps with at least 20 m reach over Cat 5e/6; use for video-over-IP input not established"
@@ -21,6 +22,7 @@
   - "Multiviewers record no capture modes; I/O is described in specs."
   - "ASI inputs fall outside the input_interfaces vocabulary, so the list is omitted rather than mislabelled; inputs are described in specs text. The page IP Data Interface section is preserved verbatim in specs because its role as a video input is not established."
   - "No HDCP statement was found on the opened vendor page, so none is recorded."
+  - "Correction 2026-10-11: specs input_interfaces is now set to an empty list to state explicitly that none of the wired inputs (ASI, IP data) falls in the catalogue input vocabulary; the ASI and IP interfaces remain described in specs text."
 "chipset_claims": []
 "sources":
   - "url": "http://en.gospell.com/prod_view.aspx?TypeId=99&Id=212&FId=t3:99:3"

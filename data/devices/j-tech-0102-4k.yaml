@@ -1,0 +1,34 @@
+"id": "j-tech-0102-4k"
+"brand": "J-Tech Digital"
+"model": "0102-4K (JTD-150)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd0102-4k-jtd-150-hdmi-splitter-4k-30hz-1x2-hdmi-splitter"
+"summary": "HDMI 1.4-certified 1x2 splitter to 4K30 with 36-bit deep color and 5 V power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; 5 V 1 A adapter"
+  "hdmi_input": "HDMI 1.4b input to 3840x2160 at 30 Hz with 8/10/12-bit deep color stated"
+  "passthrough": "2x mirrored HDMI outputs; AWG26 input up to 10 m and output up to 15 m, or 5 m in and 10 m out for 4K stated"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DTS-HD, Dolby TrueHD, LPCM 7.1, AC3, DTS and DSD over HDMI stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 standards with HDCP 1.2/1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtd0102-4k-jtd-150-hdmi-splitter-4k-30hz-1x2-hdmi-splitter"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd0102-4k-jtd-150-hdmi-splitter-4k-30hz-1x2-hdmi-splitter"
+    "title": "J-Tech Digital 0102-4K splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the page lists only DTS-HD, Dolby TrueHD, LPCM 7.1, AC3, DTS and DSD over HDMI; no coaxial or 3.5 mm audio outputs are stated."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

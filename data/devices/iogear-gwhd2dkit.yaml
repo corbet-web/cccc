@@ -1,0 +1,33 @@
+"id": "iogear-gwhd2dkit"
+"brand": "IOGEAR"
+"model": "GWHD2DKIT"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwhd2dkit"
+"summary": "Share Pro Mini 1080p60 wireless kit to 40 ft on business-class 5 GHz; progressive modes only."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Mini wireless TX plus RX pair on 5 GHz; TX powered from laptop USB-A"
+  "hdmi_input": "HDMI input at 1080p at 60 Hz; progressive modes only stated"
+  "passthrough": "Point-to-point wireless extension to 40 ft in-room"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "os_support": "Windows and Mac stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI and HDCP 1.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gwhd2dkit"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwhd2dkit"
+    "title": "IOGEAR GWHD2DKIT wireless kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page title tag was not captured; the model comes from the page body."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

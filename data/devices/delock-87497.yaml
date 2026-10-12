@@ -1,0 +1,35 @@
+"id": "delock-87497"
+"brand": "Delock"
+"model": "87497"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87497/merkmale.html"
+"summary": "High Speed HDMI 1x4 splitter to 4K30 with Lontium LT86104SX chip and HDCP 1.4."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter with power supply"
+  "hdmi_input": "HDMI input to 3840x2160 at 30 Hz with 8/10/12-bit deep color and 3D stated"
+  "passthrough": "4x HDMI outputs"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims":
+  - "statement": "Page names Lontium LT86104SX as the chipset."
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87497/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87497/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87497/merkmale.html"
+    "title": "Delock 87497 HDMI splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

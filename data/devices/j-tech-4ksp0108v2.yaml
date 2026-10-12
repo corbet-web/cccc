@@ -1,0 +1,36 @@
+"id": "j-tech-4ksp0108v2"
+"brand": "J-Tech Digital"
+"model": "JTD-4KSP0108V2"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/4k-60hz-4-2-0-1x8-hdmi-splitter-copy"
+"summary": "1x8 splitter with 4K60 4:2:0, 12-bit deep color, 3D and HDCP 1.4 compliance."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; Description states DC 5 V 3 A while the Specifications table states 5 V DC 2 A; LED signal and power indicators"
+  "hdmi_input": "HDMI 1.4 input to 4K at 60 Hz 4:2:0 with 12-bit deep color and 3D stated"
+  "passthrough": "8x mirrored HDMI outputs; 480i to 4K60 and DVI compatibility stated"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Standard, DSD and HBR (HD) audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance with EDID management."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/4k-60hz-4-2-0-1x8-hdmi-splitter-copy"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/4k-60hz-4-2-0-1x8-hdmi-splitter-copy"
+    "title": "J-Tech Digital 4KSP0108V2 splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "SKU JTD-3189 per source page."
+  - "Power figures conflict: the Description states DC 5V/3A while the Specifications table states 5V DC 2A; both figures are preserved here."
+  - "Rate figures conflict: bullets and spec table state 4Kx2K at 60 Hz 4:2:0 while the Description paragraph states up to 4Kx2K at 30 Hz; both figures are preserved here."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

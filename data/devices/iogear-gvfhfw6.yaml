@@ -1,0 +1,28 @@
+"id": "iogear-gvfhfw6"
+"brand": "IOGEAR"
+"model": "GVFHFW6"
+"category": "converter"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gvfhfw6"
+"summary": "TAA-compliant VGA-plus-audio to HDMI converter to 1920x1200 or 1080p with manual alignment."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter; bus powered or included adapter; LED signal detection"
+  "vga_input": "VGA computer input with manual screen adjustments memorized stated"
+  "hdmi_output": "HDMI output to 1920x1200 or 1080p with digital audio stated"
+  "capture_summary": "No capture; VGA-to-HDMI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Stereo input with high-quality digital audio output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gvfhfw6"
+    "title": "IOGEAR GVFHFW6 VGA to HDMI converter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

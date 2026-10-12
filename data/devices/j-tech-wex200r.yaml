@@ -1,0 +1,28 @@
+"id": "j-tech-wex200r"
+"brand": "J-Tech Digital"
+"model": "WEX200R (JTD-2744)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-wex200r-jtd-2744-wireless-hdmi-extender-1080p-wireless-hdmi-extender-receiver-only-for-jtech-wex200-v2"
+"summary": "Extra 1080p wireless receiver for the WEX200 V2 system with IR extension and 0.1 to 0.3 s latency."
+"specs":
+  "video_inputs_note": "Receiver-only wireless HDMI endpoint with HDMI output over a 5 GHz wireless link; no wired video input is stated, so no enum input interface is listed"
+  "host_interface": "Standalone wireless receiver for the WEX200 V2 system; HDbitT; IR extension 20 to 60 kHz"
+  "hdmi_input": "Receives 1080p to 200 ft through walls stated"
+  "passthrough": "Second-receiver endpoint; up to 2 receivers per transmitter"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "PCM stereo pass-through; Dolby Digital and multi-channel not supported"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-wex200r-jtd-2744-wireless-hdmi-extender-1080p-wireless-hdmi-extender-receiver-only-for-jtech-wex200-v2"
+    "title": "J-Tech Digital WEX200R receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only listing for the WEX200 V2 transmitter."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

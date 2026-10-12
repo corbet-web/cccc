@@ -1,0 +1,28 @@
+"id": "j-tech-hfibex-4k"
+"brand": "J-Tech Digital"
+"model": "HFIBEX-20KM-4K"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbitt-4k-fiber-hdmi-extender-kit-up-to-12-4-miles"
+"summary": "Discontinued 4K fiber HDMI extender kit reaching 12.4 miles."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; fiber link"
+  "hdmi_input": "HDMI input at 4K stated in the title"
+  "passthrough": "Point-to-point fiber extension to 12.4 miles"
+  "capture_summary": "No capture; fiber extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbitt-4k-fiber-hdmi-extender-kit-up-to-12-4-miles"
+    "title": "J-Tech Digital discontinued 4K fiber extender page (model JTECH-HFIBEX-20KM-4K)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title and model code."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

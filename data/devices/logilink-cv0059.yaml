@@ -1,0 +1,30 @@
+"id": "logilink-cv0059"
+"brand": "LogiLink"
+"model": "CV0059"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_zu_YPbPr_mit_Audio-Wandler.htm"
+"summary": "HDMI to YPbPr component converter with stereo audio; output timing wording uses VGA/UXGA terms."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; mains power only if the HDMI source cannot supply power"
+  "hdmi_input": "High Speed HDMI input stated"
+  "analog_output": "YPbPr component output with 2-channel stereo stated; bullets use VGA output wording to UXGA 1600x1200 4:3 or 1080p, so YPbPr timing limits are not established"
+  "capture_summary": "No capture; HDMI-to-component conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "2-channel stereo output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150314053309/http://logilink.com:80/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_zu_YPbPr_mit_Audio-Wandler.htm"
+    "title": "LogiLink CV0059 HDMI to YPbPr converter page (archived 2015-03-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0059 on-page; identity confirmed on the archived page."
+  - "Spec bullets on this HDMI to YPbPr page use VGA output wording up to UXGA 1600x1200 or 1080p; YPbPr output with VGA/UXGA timing wording combined is never stated, so no output timing is asserted."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

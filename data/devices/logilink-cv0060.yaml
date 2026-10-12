@@ -1,0 +1,29 @@
+"id": "logilink-cv0060"
+"brand": "LogiLink"
+"model": "CV0060"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/VGA_mit_Audio_zu_HDMI_Wandler.htm"
+"summary": "VGA-plus-audio to HDMI converter supporting PC resolutions to 1080p."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone converter"
+  "vga_input": "VGA input from 640x480 to 1080p stated"
+  "hdmi_output": "High Speed HDMI output to 1080p with digital audio stated"
+  "capture_summary": "No capture; VGA-to-HDMI conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Digital audio interface; 2-channel 192 kHz and virtual 5.1-channel 192 kHz stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150314054333/http://logilink.com:80/Produkte_LogiLink/HDMI/HDMI_Konverter/VGA_mit_Audio_zu_HDMI_Wandler.htm"
+    "title": "LogiLink CV0060 VGA to HDMI converter page (archived 2015-03-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0060 on-page; identity confirmed on the archived page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

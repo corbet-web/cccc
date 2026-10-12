@@ -6,6 +6,8 @@
 "manufacturer_url": "https://teradek.com/products/ace-micro-tx"
 "summary": "Current pocket USB-C zero-delay transmitter for DP-Alt cameras and iPhone: 4Kp30 video to up to six Bolt/Ace receivers at 500 ft with under 1 ms latency."
 "specs":
+  "input_interfaces":
+    - "displayport"
   "host_interface": "Single USB-C connection carrying video, communication and power input plus a second USB-C pass-through power port; internal antennas; no host capture driver"
   "usb_c_video": "USB-C DP-Alt Mode video input for compatible cameras (e.g. Blackmagic URSA Cine, PYXIS) and iPhone camera apps"
   "passthrough": "Wireless transport only; up to 4Kp30 uncompressed video to Bolt/Ace receivers"
@@ -26,5 +28,6 @@
   - "No HDMI or SDI connector on this TX; input_interfaces is omitted because the catalogue input list has no USB-C video value."
   - "Range to 500 ft (150 m); one TX to up to six receivers."
   - "No HDCP statement was found in the opened vendor specs."
+  - "Correction 2026-10-11: the USB-C DP Alt Mode video input is listed as displayport in specs input_interfaces, so the omission note above no longer applies."
 "research_status": "documented"
 "research_group": "encoded_oem"

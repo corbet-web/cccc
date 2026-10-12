@@ -1,0 +1,29 @@
+"id": "j-tech-d1mini"
+"brand": "J-Tech Digital"
+"model": "D1Mini (JTD-3289)"
+"category": "ip_decoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-d1mini-jtd-3289-4k-30hz-input-1080p-output-h-265-h-264-ip-video-network-decoder-with-usb-playback"
+"summary": "H.265/H.264 IP video decoder taking 4K30 network streams to 1080p60 HDMI with 4-channel layout and USB playback."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone appliance with browser-based web interface"
+  "hdmi_output": "HDMI 1.4b output at 1080p at 60 Hz from network streams to 4K at 30 Hz stated"
+  "capture_summary": "No capture; IP video decoder appliance"
+  "capture_modes": []
+  "decode_capability": "H.265/H.264 decode of RTSP, RTMP, RTMPS, HLS, SRT, RTP and UDP to 4K30 input with 1080p60 HDMI output; 4 independent channels with layout"
+  "standalone_recording": "No recording; USB media player plays MP4, MOV, WMV, MPEG and FLV from USB drives"
+  "streaming_protocols": "RTSP, RTMP, RTMPS, HLS, SRT, RTP, UDP, HTTP, ONVIF"
+  "audio": "3.5 mm analog audio output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-d1mini-jtd-3289-4k-30hz-input-1080p-output-h-265-h-264-ip-video-network-decoder-with-usb-playback"
+    "title": "J-Tech Digital D1Mini IP video decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

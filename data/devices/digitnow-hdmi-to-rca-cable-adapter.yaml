@@ -1,0 +1,28 @@
+"id": "digitnow-hdmi-to-rca-cable-adapter"
+"brand": "DIGITNOW"
+"model": "HDMI to RCA Cable Adapter"
+"category": "converter"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/hdmi-to-rca-converter-hdmi-to-rca-cable-adapter"
+"summary": "Cable-style HDMI-to-RCA converter with integrated chipset; 1080p HDMI input to analog output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone cable adapter with integrated chipset"
+  "hdmi_input": "1080p HDMI input stated"
+  "analog_output": "Composite RCA CVBS output at standard-definition 480i and 576i stated"
+  "capture_summary": "No capture; HDMI-to-analog conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/hdmi-to-rca-converter-hdmi-to-rca-cable-adapter"
+    "title": "DIGITNOW HDMI to RCA cable adapter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states HDMI input converted to 3RCA composite CVBS at standard-definition 480i and 576i."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

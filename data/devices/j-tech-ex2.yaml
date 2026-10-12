@@ -1,0 +1,28 @@
+"id": "j-tech-ex2"
+"brand": "J-Tech Digital"
+"model": "EX2 (JTD-229)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex2-jtd-229-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-with-poc-160ft"
+"summary": "1080p60 HDMI extender over a single Ethernet cable to 160 ft with PoC and 3D support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Ethernet link; PoC powers the receiver"
+  "hdmi_input": "HDMI input to 1080p at 60 Hz with 3D stated"
+  "passthrough": "Point-to-point extension to 160 ft with zero signal loss claimed"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DTS-HD Master Audio and Dolby TrueHD stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex2-jtd-229-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-with-poc-160ft"
+    "title": "J-Tech Digital EX2 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

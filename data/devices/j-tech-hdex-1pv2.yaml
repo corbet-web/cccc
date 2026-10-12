@@ -1,0 +1,33 @@
+"id": "j-tech-hdex-1pv2"
+"brand": "J-Tech Digital"
+"model": "HDEX-1PV2 (JTD-3192)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-hdex-1pv2-jtd-3192-1080p-60hz-hdmi-extender-over-ethernet-w-poc-165ft"
+"summary": "1080p60 HDMI extender over Cat5e/6/7 to 165 ft with PoC and 6.75 Gbps throughput."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6/7 link; PoC powers the receiver"
+  "hdmi_input": "HDMI 1.4 input to 1080p at 60 Hz with 36-bit deep color stated"
+  "passthrough": "Point-to-point extension to 165 ft stated"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby TrueHD and Dolby Digital with copied EDID stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtd-hdex-1pv2-jtd-3192-1080p-60hz-hdmi-extender-over-ethernet-w-poc-165ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-hdex-1pv2-jtd-3192-1080p-60hz-hdmi-extender-over-ethernet-w-poc-165ft"
+    "title": "J-Tech Digital HDEX-1PV2 HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

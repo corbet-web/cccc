@@ -1,0 +1,29 @@
+"id": "iogear-gwavrd"
+"brand": "IOGEAR"
+"model": "GWAVRD"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwavrd"
+"summary": "Mini 1080p60 wireless screen-sharing receiver with dedicated 2.4/5 GHz network to 30 ft."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone wireless receiver with dedicated 2.4/5 GHz network; HDMI 1.4 output"
+  "hdmi_input": "Receives laptop, phone or tablet screens at 1080p at 60 Hz stated"
+  "passthrough": "1x HDMI output to TV, projector or monitor to 30 ft"
+  "capture_summary": "No capture; screen-sharing receiver appliance"
+  "capture_modes": []
+  "os_support": "Windows 10 and later, Mac OS 10.14 and later with Metal, Android 10 and above stated"
+  "audio": "2-channel 16-bit AAC audio stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwavrd"
+    "title": "IOGEAR GWAVRD screen-sharing receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Some online providers may block iOS video streaming to the receiver per vendor."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

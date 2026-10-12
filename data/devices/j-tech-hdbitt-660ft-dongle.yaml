@@ -1,0 +1,29 @@
+"id": "j-tech-hdbitt-660ft-dongle"
+"brand": "J-Tech Digital"
+"model": "HDbitT 1X2 Wireless Transmitter Dongle 660ft (JTECH-WEX-200M, JTD-837)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbitt-series-1x2-wireless-transmitter-hdmi-extender-adapter-dongle-660ft"
+"summary": "Discontinued 1x2 wireless HDMI extender dongle set to 660 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless transmitter dongle; receiver kit makeup not stated on the docs-only page"
+  "hdmi_input": "HDMI input stated in the title"
+  "passthrough": "1x2 wireless extension to 660 ft stated in the title; topology not stated"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbitt-series-1x2-wireless-transmitter-hdmi-extender-adapter-dongle-660ft"
+    "title": "J-Tech Digital discontinued 660 ft wireless dongle page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; resolution is not stated, so only the distribution layout and range are recorded."
+  - "Re-verified 2026-10-11: the page gives SKU JTD-837 and Model JTECH-WEX-200M; the receiver-set kit wording is unsupported and was nulled. The linked JTD-837 manual was not consulted."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

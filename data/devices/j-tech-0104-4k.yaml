@@ -1,0 +1,34 @@
+"id": "j-tech-0104-4k"
+"brand": "J-Tech Digital"
+"model": "0104-4K (JTD-101)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd0104-4k-jtd-101-hdmi-splitter-4k-30hz-1x4-hdmi-splitter"
+"summary": "HDMI 1.4-certified 1x4 splitter to 4K30 with retiming and independent outputs."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter with HDMI signal retiming"
+  "hdmi_input": "HDMI 1.4a input to 4K at 30 Hz with 30/36-bit deep color stated"
+  "passthrough": "4x independent mirrored HDMI outputs; 4K30, 1080p120 and 1080p 3D stated; input up to 80 ft and output up to 50 ft on AWG26 with retiming stated"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "DTS-HD, Dolby TrueHD, LPCM 7.1, DTS, Dolby AC3 and DSD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 standards with HDCP 1.2/1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtd0104-4k-jtd-101-hdmi-splitter-4k-30hz-1x4-hdmi-splitter"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd0104-4k-jtd-101-hdmi-splitter-4k-30hz-1x4-hdmi-splitter"
+    "title": "J-Tech Digital 0104-4K splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the description intro caps deep color at 36-bit and the specs table lists 30bit and 36bit only; one description bullet also names 48-bit per pixel, which the specs table does not support."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

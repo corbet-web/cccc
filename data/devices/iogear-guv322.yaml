@@ -1,0 +1,57 @@
+"id": "iogear-guv322"
+"brand": "IOGEAR"
+"model": "GUV322"
+"category": "usb_capture"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/guv322"
+"summary": "UpStream Pro dual-input capture adapter mixing two unencrypted 4K HDMI sources to 1080p UVC with app effects."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.1 to streaming desktop, laptop or mobile device; Bluetooth smartphone app control; Thunderbolt 3 compatible"
+  "hdmi_input": "2x HDMI inputs accepting unencrypted live 4K video with 4:4:4 sampling stated"
+  "passthrough": "1x HDMI program output stated"
+  "capture_summary": "Dual 4K inputs mixed to 1080p60 and 720p60 uncompressed UVC output with YUY2/RGB color stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Two unencrypted 4K HDMI inputs mixed to 1080p60 UVC output"
+      "source_url": "https://iogear.com/products/guv322"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Two unencrypted 4K HDMI inputs mixed to 720p60 UVC output"
+      "source_url": "https://iogear.com/products/guv322"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2/RGB output stated; H.264/H.265 not documented"
+  "os_support": "Windows 7 and above with UVC v1.1 stated; iOS/Android UpStream Essentials app for scenes and effects"
+  "audio": "HDMI, RCA and XLR microphone inputs with mixer and chroma-key scenes stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states capture mixes unencrypted live 4K video inputs."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/guv322"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/guv322"
+    "title": "IOGEAR GUV322 UpStream Pro dual video capture adapter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

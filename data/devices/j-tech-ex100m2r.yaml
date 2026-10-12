@@ -1,0 +1,35 @@
+"id": "j-tech-ex100m2r"
+"brand": "J-Tech Digital"
+"model": "EX100M2R (JTD-2995)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex100m2r-jtd-2995-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-328ft-receiver-only"
+"summary": "Extra H.265 1080p60 receiver for the EX100M2 extender kit with one-to-many TCP/IP distribution."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver for the EX100M2 system; Cat5e/6 link; IR cables included"
+  "hdmi_input": "Receives 1080p at 60 Hz to 328 ft stated; specs table lists 1080p at 60/50/30 Hz, 720p at 60/50 Hz and 1080i at 60 Hz; bullets add backwards compatibility with 720p and 480p"
+  "passthrough": "Receiver endpoint for point-to-point or one-to-many setups"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "onboard_encoding": "H.265 encoding for lower bandwidth stated"
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance; the word passthrough never appears."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-ex100m2r-jtd-2995-hdmi-extender-over-ethernet-328ft-receiver-only"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex100m2r-jtd-2995-hdmi-extender-over-ethernet-328ft-receiver-only"
+    "title": "J-Tech Digital EX100M2R receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Additional receiver that works with the JTECH-EX100M2 HDMI extender kit; the page only states kit compatibility, not a separate transmitter listing."
+  - "Re-verified 2026-10-11: the page loads live with full Description, Specs and Manual (SKU JTD-2995, Model JTECH-EX100M2R); the earlier 404 note is withdrawn. 480p appears only in the bullets, not the specs table. The HDCP statement is device compliance wording, so the scope is device, not passthrough."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

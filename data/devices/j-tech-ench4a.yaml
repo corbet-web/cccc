@@ -1,0 +1,41 @@
+"id": "j-tech-ench4a"
+"brand": "J-Tech Digital"
+"model": "ENCH4A (JTD-497)"
+"category": "ip_encoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ench4a-jtd-497-hdmi-encoder-1080p-60hz-hdmi-h-264-livestream-encoder-with-audio-embedder"
+"summary": "1080p60 HDMI livestream encoder with H.264/MJPEG compression, analog audio embedding and 4-platform output."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone appliance; TCP/IP over LAN; web GUI"
+  "hdmi_input": "HDMI input to 1080p at 60 Hz stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 H.264/MJPEG IP output to 4 platforms stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "IP stream"
+      "codec": "H.264"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "1080p60 input and output; simultaneous broadcast to 4 platforms"
+      "source_url": "https://jtechdigital.com/products/jtech-ench4a-jtd-497-hdmi-encoder-1080p-60hz-hdmi-h-264-livestream-encoder-with-audio-embedder"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "H.264 and MJPEG stated; OSD and custom no-signal image"
+  "encoded_host_output": "RTSP, RTP, RTMPS, RTMP, HTTP, UDP, TS, HLS and ONVIF stated"
+  "streaming_protocols": "RTSP, RTP, RTMPS, RTMP, HTTP, UDP, TS, HLS, ONVIF"
+  "audio": "Analog audio embedder stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ench4a-jtd-497-hdmi-encoder-1080p-60hz-hdmi-h-264-livestream-encoder-with-audio-embedder"
+    "title": "J-Tech Digital ENCH4A 1080p60 HDMI encoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

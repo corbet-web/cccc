@@ -1,0 +1,32 @@
+"id": "delock-11506"
+"brand": "Delock"
+"model": "11506"
+"category": "extender"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/11506/merkmale.html"
+"summary": "HDMI repeater for 8K60 connections to 20 m with 4K144, HDR, HDCP 2.3 and optional USB-C power."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone in-line repeater; no external power needed with optional USB-C supply and cable"
+  "hdmi_input": "HDMI-A female input to 8K at 60 Hz or 4K at 144 Hz with Ultra High Speed HDMI stated"
+  "passthrough": "In-line enhancement for 15 m input plus 5 m output cable runs"
+  "capture_summary": "No capture; HDMI repeater appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 and 2.3 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/11506/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/11506/merkmale.html"
+    "title": "Delock 11506 HDMI repeater page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

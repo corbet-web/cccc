@@ -1,0 +1,35 @@
+"id": "j-tech-h264-n2n-r"
+"brand": "J-Tech Digital"
+"model": "H264-N2N-R (JTD-211)"
+"category": "ip_decoder"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-h264-n2n-r-jtd-211-hdmi-extender-1080p-av-over-ip-h-264-hdmi-decoder"
+"summary": "PoE 1080p60 H.264 HDMI decoder for AV-over-IP extension, paired with the H264-N2N-T encoder; bullets state up to 400 ft while the Description states up to 120m (394ft)."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone decoder; PoE; point-to-point, point-to-many and many-to-many over LAN with IGMP switch"
+  "hdmi_output": "HDMI output with 1080p/1080i at 60 Hz, 720p/720i at 60 Hz and SD timings stated; HDMI looping output stated"
+  "capture_summary": "No capture; H.264 AV-over-IP decoder appliance"
+  "capture_modes": []
+  "decode_capability": "H.264 decode to 1080p60 over TCP/IP; bullets state up to 400 ft while the Description states up to 120m (394ft); source switching from the receiver side"
+  "os_support": "Standalone operation; PC software switching stated"
+  "audio": "LPCM audio at 48 kHz sampling stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Description bullets state HDCP compliance; the word passthrough never appears."
+    "scope": "device"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtd-h264-n2n-r-jtd-211-hdmi-extender-1080p-av-over-ip-h-264-hdmi-decoder"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-h264-n2n-r-jtd-211-hdmi-extender-1080p-av-over-ip-h-264-hdmi-decoder"
+    "title": "J-Tech Digital JTD-H264-N2N-R HDMI decoder product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the bullets state up to 400ft while the Description states up to 120m (394ft); both wordings are preserved because they contradict."
+  - "Re-verified 2026-10-11: the Description bullets state HDCP compliance with no passthrough wording, so the HDCP scope is device."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

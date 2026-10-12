@@ -1,0 +1,34 @@
+"id": "j-tech-4k-ex-hdbaset"
+"brand": "J-Tech Digital"
+"model": "4K-EX-HDBaseT (JTD-931)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4k-ex-hdbaset-jtd-931-hdmi-extender-4k-60hz-4-2-0-hdbaset-hdmi-extender-over-ethernet-with-poc"
+"summary": "Uncompressed HDBaseT extender with 4K60 4:2:0 to 130 ft or 1080p to 230 ft, PoC and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6 UTP link; PoC; bi-directional IR and Phoenix RS232"
+  "hdmi_input": "HDMI 2.0 input at 4K at 60 Hz 4:2:0 to 130 ft or 1080p to 230 ft; no 4K 4:4:4 stated"
+  "passthrough": "Point-to-point uncompressed HDBaseT extension stated"
+  "capture_summary": "No capture; HDBaseT extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed HDBaseT transmission stated"
+  "os_support": "Standalone operation"
+  "audio": "LPCM, DTS-HD, Dolby TrueHD and Dolby Digital stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.0 and HDCP 2.2/1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4k-ex-hdbaset-jtd-931-hdmi-extender-4k-60hz-4-2-0-hdbaset-hdmi-extender-over-ethernet-with-poc"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4k-ex-hdbaset-jtd-931-hdmi-extender-4k-60hz-4-2-0-hdbaset-hdmi-extender-over-ethernet-with-poc"
+    "title": "J-Tech Digital 4K-EX-HDBaseT extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

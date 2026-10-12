@@ -1,0 +1,34 @@
+"id": "j-tech-4kmx256a"
+"brand": "J-Tech Digital"
+"model": "4KMX256A (JTD-2956)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-4kmx256a-jtd-2956-4k-60hz-16x16-hdmi-matrix-w-4k-1080p-downscaling-analog-audio-matrix"
+"summary": "16x16 HDMI matrix to 4K60 with HDR, 4K-to-1080p downscaling and 16-port analog audio matrix."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix; front panel, IR, RS232 and TCP/IP web interface; LCD per-signal toggle"
+  "hdmi_input": "16x HDMI inputs to 4K at 60 Hz with HDR/HDR10/Dolby Vision stated"
+  "passthrough": "16x HDMI outputs with 4K-to-1080p downscaling and smart EDID"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "16 analog phoenix audio-matrix ports with Dolby Digital, Dolby Digital Plus and ARC stated; LPCM up to 7.1 with Dolby Atmos and DTS-X Atmos stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Spec table lists HDCP 1.4 and 2.2 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-4kmx256a-jtd-2956-4k-60hz-16x16-hdmi-matrix-w-4k-1080p-downscaling-analog-audio-matrix"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-4kmx256a-jtd-2956-4k-60hz-16x16-hdmi-matrix-w-4k-1080p-downscaling-analog-audio-matrix"
+    "title": "J-Tech Digital 4KMX256A matrix product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the LPCM 2.0/2.1/5.1/6.1/7.1 and DTS-ES/HD Master/HRA/X wording with coaxial and 3.5 mm outputs is unsupported and was removed."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

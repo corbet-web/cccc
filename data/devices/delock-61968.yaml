@@ -1,0 +1,27 @@
+"id": "delock-61968"
+"brand": "Delock"
+"model": "61968"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/61968/merkmale.html"
+"summary": "2-port VGA data splitter to 2048x1536 at 450 MHz over 55 m, USB bus powered."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone splitter; USB bus powered with male-female pass-through"
+  "vga_input": "VGA male input at SVGA to QXGA and Multi-Sync to 2048x1536 stated"
+  "passthrough": "2x VGA female outputs to 55 m at 450 MHz"
+  "capture_summary": "No capture; VGA distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/61968/merkmale.html"
+    "title": "Delock 61968 VGA splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

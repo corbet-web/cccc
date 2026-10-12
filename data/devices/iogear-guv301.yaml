@@ -1,0 +1,44 @@
+"id": "iogear-guv301"
+"brand": "IOGEAR"
+"model": "GUV301"
+"category": "usb_capture"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/guv301"
+"summary": "UpStream 1080p60 HDMI capture adapter with 4:4:4 sampling and YUY2/RGB UVC output over USB-C."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB-C 3.1 Gen 1; UVC/UAC v1.1; bus powered, no drivers; USB-C to USB-A adapter included"
+  "hdmi_input": "HDMI input at 480p, 720p or 1080p with 4:4:4 sampling stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p60 capture with YUY2/RGB output stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.1 connection; dedicated USB 2.0 smartphone firmware available for Android"
+      "source_url": "https://iogear.com/products/guv301"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Uncompressed YUY2/RGB output stated; H.264/H.265 not documented"
+  "os_support": "Windows 7 and above, Mac OS X 10.10/10.13 and above, and UVC-capable Android stated; OBS, XSplit and CameraFi mentioned"
+  "uvc_uac": "UVC/UAC v1.1 stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/guv301"
+    "title": "IOGEAR GUV301 UpStream video capture adapter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://iogear.com/pages/about-us"
+    "title": "IOGEAR about page (headquartered in Irvine, California, USA)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

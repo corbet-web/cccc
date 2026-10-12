@@ -1,0 +1,33 @@
+"id": "j-tech-mx443-uhd"
+"brand": "J-Tech Digital"
+"model": "MX443-UHD (JTD-443)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-mx443-uhd-jtd-443-hdmi-matrix-switch-4k-60hz-8x16-hdmi-matrix-extender-switch"
+"summary": "8x16 matrix extender with 4K60 4:4:4 to 130 ft over Cat5e/6, PoC receivers and SPDIF/analog audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Matrix with 8 HDMI inputs, 8 HDMI outputs and 8 UTP outputs with dual-HDMI receivers; PoC; front panel, IR, RS232 and web GUI"
+  "hdmi_input": "8x HDMI inputs to 4K at 60 Hz 4:4:4 stated"
+  "passthrough": "8 local HDMI plus 8 extended outputs to 130 ft at 4K60 or 230 ft at 1080p; Ethernet mirrors HDMI"
+  "capture_summary": "No capture; matrix extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "8 SPDIF plus 8 analog embedding inputs and extraction outputs stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and 2.0 with HDCP 2.2 and 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-mx443-uhd-jtd-443-hdmi-matrix-switch-4k-60hz-8x16-hdmi-matrix-extender-switch"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-mx443-uhd-jtd-443-hdmi-matrix-switch-4k-60hz-8x16-hdmi-matrix-extender-switch"
+    "title": "J-Tech Digital MX443-UHD matrix extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

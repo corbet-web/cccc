@@ -1,0 +1,29 @@
+"id": "j-tech-u3exw-dkit"
+"brand": "J-Tech Digital"
+"model": "U3EXW-DKIT (JTD-3307)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-u3exw-dkit-jtd-3307-usb-3-2-wallplate-extender-kit-over-hdbaset-cat6a-with-usb-c-input"
+"summary": "USB 3.2 HDBaseT wallplate kit to 330 ft with DisplayLink dual 4K60 HDMI outputs plus USB, LAN and audio."
+"specs":
+  "video_inputs_note": "USB wallplate extender kit with USB-C host input; video reaches the dual HDMI outputs via DisplayLink over the extended USB connection; no HDMI or DisplayPort video input is stated, so no enum input interface is listed"
+  "host_interface": "Wallplate TX plus RX; single Cat6a/7 link; USB-C host to 5 Gbps; PoH; RS232 and FSYNC passthrough"
+  "passthrough": "Point-to-point extension to 330 ft with LAN passthrough; dual 4K at 60 Hz 4:4:4 HDMI outputs via DisplayLink over USB stated"
+  "capture_summary": "No capture; USB/HDBaseT extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "DisplayLink video over USB stated"
+  "os_support": "Standalone operation"
+  "audio": "PCM 2.0 output stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-u3exw-dkit-jtd-3307-usb-3-2-wallplate-extender-kit-over-hdbaset-cat6a-with-usb-c-input"
+    "title": "J-Tech Digital U3EXW-DKIT wallplate extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Video reaches the displays via DisplayLink over the extended USB connection rather than an HDMI input."
+  - "Re-checked 2026-10-11: the page states a USB-C host input to 5 Gbps with dual HDMI outputs and no DisplayPort input, so the earlier displayport input_interfaces entry was removed; the USB3-LINK RJ45 port is the HDBaseT link rather than a video input."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

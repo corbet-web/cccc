@@ -1,0 +1,40 @@
+"id": "cable-matters-103002"
+"brand": "Cable Matters"
+"model": "103002"
+"category": "extender"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://www.cablematters.com/pc-19-140-hdmi-extender-over-single-cat6-ethernet-cable-up-to-300-feet.aspx"
+"summary": "1080p60 HDMI-over-Cat6 extender kit to 300 ft with TCP/IP networking for up to 8 displays via extra receivers."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5/6 link or unmanaged dedicated network switch; IR control"
+  "hdmi_input": "HDMI input to 1080p at 60 Hz stated"
+  "passthrough": "Up to 8 displays via extra 103002R receivers through a dedicated switch; point-to-point to 300 ft"
+  "capture_summary": "No capture; HDMI over Cat6 extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "TCP/IP conversion stated; codec details not stated"
+  "os_support": "Standalone operation"
+  "audio": "LPCM, DTS Digital and Dolby Digital stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states compatibility with HDCP-compliant equipment."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-19-140-hdmi-extender-over-single-cat6-ethernet-cable-up-to-300-feet.aspx"
+  - "statement": "Page states the extender is not compatible with HDMI to VGA adapters, HDMI capture cards or streaming mixers due to HDCP compatibility issues."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://www.cablematters.com/pc-19-140-hdmi-extender-over-single-cat6-ethernet-cable-up-to-300-feet.aspx"
+"offers": []
+"sources":
+  - "url": "https://www.cablematters.com/pc-19-140-hdmi-extender-over-single-cat6-ethernet-cable-up-to-300-feet.aspx"
+    "title": "Cable Matters 103002 HDMI extender over single Cat6 product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The HDCP incompatibility with capture cards is blocked-capture evidence per the vendor page; the extender is stated as not compatible with HDMI capture cards."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "j-tech-hdt150"
+"brand": "J-Tech Digital"
+"model": "HDT150 (JTD-223)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-hdt150-jtd-223-hdmi-extender-1080p-60hz-hdbaset-hdmi-extender-over-ethernet-492ft"
+"summary": "1080p60 HDBaseT extender over Cat5e/6 to 492 ft with bi-directional PoC, IR, CEC and RS232."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6 link; bi-directional PoC, IR, CEC and RS232; EDID passthrough"
+  "hdmi_input": "HDMI 1.4 input to 1080p at 60 Hz 4:4:4 including 1920x1200 stated"
+  "passthrough": "Point-to-point extension to 492 ft stated"
+  "capture_summary": "No capture; HDBaseT extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, Dolby Digital, Dolby TrueHD, Dolby Atmos, DTS 5.1 and DTS:X stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-hdt150-jtd-223-hdmi-extender-1080p-60hz-hdbaset-hdmi-extender-over-ethernet-492ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-hdt150-jtd-223-hdmi-extender-1080p-60hz-hdbaset-hdmi-extender-over-ethernet-492ft"
+    "title": "J-Tech Digital HDT150 extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

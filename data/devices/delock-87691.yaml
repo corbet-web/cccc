@@ -1,0 +1,31 @@
+"id": "delock-87691"
+"brand": "Delock"
+"model": "87691"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87691/merkmale.html"
+"summary": "DisplayPort 1.2 MST hub splitting to 2 DP++ displays with 4K30 extended desktop and STDP4320 chip."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone active converter hub; 5 V power"
+  "displayport_input": "DisplayPort female input with DisplayPort 1.2a specification stated"
+  "passthrough": "2x DisplayPort female outputs with DP++ for HDMI/DVI adapters; SST 1080p mirror or MST 1440p60/4K30"
+  "capture_summary": "No capture; DisplayPort distribution appliance"
+  "capture_modes": []
+  "os_support": "Extended desktop on Windows; mirrored on Mac OS stated"
+  "audio": "7.1-channel input to 192 kHz stated"
+"chipset_claims":
+  - "statement": "Page names STDP4320 as the chipset."
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87691/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87691/merkmale.html"
+    "title": "Delock 87691 DisplayPort splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

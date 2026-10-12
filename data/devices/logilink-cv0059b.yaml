@@ -1,0 +1,29 @@
+"id": "logilink-cv0059b"
+"brand": "LogiLink"
+"model": "CV0059B"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_auf_VGA_Adapter_Aktiv_CV0059B.htm"
+"summary": "Active DisplayPort 1.2 to VGA adapter to 1920x1200 at 60 Hz with triple 10-bit DAC."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone active adapter; powered over DisplayPort"
+  "displayport_input": "DisplayPort 1.2 20-pin input stated"
+  "vga_output": "VGA output to 1920x1200 at 60 Hz or 1080p with integrated triple 10-bit 162 MHz DAC stated"
+  "capture_summary": "No capture; DisplayPort conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20170315030656/http://logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_auf_VGA_Adapter_Aktiv_CV0059B.htm"
+    "title": "LogiLink CV0059B active adapter page (archived 2017-03-15)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0059B on-page; identity confirmed on the archived page."
+  - "Spec bullets state DisplayPort 1.2 to VGA output, but the description reuses DVI-I, HDMI resolution and Mini DisplayPort boilerplate; contradiction preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,32 @@
+"id": "delock-87693"
+"brand": "Delock"
+"model": "87693"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87693/merkmale.html"
+"summary": "Mini DisplayPort 1.2 MST hub splitting to 4 DP++ displays with 4K30 extended desktop."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone active converter hub; 5 V 2 A wall supply"
+  "displayport_input": "Mini DisplayPort male input with DisplayPort 1.2a specification stated"
+  "passthrough": "4x DisplayPort female outputs with DP++ for HDMI/DVI adapters; SST 1080p mirror, MST 1440p60/4K30 or 4x1080p60"
+  "capture_summary": "No capture; DisplayPort distribution appliance"
+  "capture_modes": []
+  "os_support": "OS independent, no driver installation necessary; MST extended desktop on DisplayPort 1.2, mirrored output on DisplayPort 1.1 per FAQ"
+  "audio": "Audio and video signals with 7.1-channel input to 192 kHz stated"
+"chipset_claims":
+  - "statement": "Page names STDP4320 as the chipset."
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87693/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87693/merkmale.html"
+    "title": "Delock 87693 mini DisplayPort splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page states OS independent operation with no driver installation; FAQ notes MST extended desktop needs a DisplayPort 1.2 graphics card while DisplayPort 1.1 mirrors."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

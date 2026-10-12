@@ -1,0 +1,33 @@
+"id": "logilink-cv0091"
+"brand": "LogiLink"
+"model": "CV0091"
+"category": "distribution"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_HDMI_Splitter_1x2-Port.htm"
+"summary": "4K HDMI 1.4 1x2 splitter with 3D and HDCP 1.3."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter; DC 5 V input"
+  "hdmi_input": "HDMI 1.4 input to 4K with 3D and HDCP 1.3 stated"
+  "passthrough": "2x HDMI outputs; text also describes 4-device display"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.3 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20160414132241/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_HDMI_Splitter_1x2-Port.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20160414132241/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/4K_HDMI_Splitter_1x2-Port.htm"
+    "title": "LogiLink CV0091 4K splitter page (archived 2016-04-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0091 on-page. The body text inconsistently mentions up to four devices."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

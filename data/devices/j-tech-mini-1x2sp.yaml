@@ -1,0 +1,28 @@
+"id": "j-tech-mini-1x2sp"
+"brand": "J-Tech Digital"
+"model": "MINI-1X2SP (JTD-164)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtd-mini-1x2sp-jtd-164-hdmi-splitter-4k-60hz-4-2-0-1x2-hdmi-splitter"
+"summary": "Compact 1x2 splitter with 4K60 4:2:0 support and 1080p backward compatibility."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone splitter"
+  "hdmi_input": "HDMI input to 4K at 60 Hz 4:2:0 stated"
+  "passthrough": "2x mirrored HDMI outputs; 480p to 4K60 stated"
+  "capture_summary": "No capture; HDMI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, Dolby AC3, DTS 7.1, DSD, Dolby TrueHD and DTS-HD Master stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtd-mini-1x2sp-jtd-164-hdmi-splitter-4k-60hz-4-2-0-1x2-hdmi-splitter"
+    "title": "J-Tech Digital MINI-1X2SP splitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

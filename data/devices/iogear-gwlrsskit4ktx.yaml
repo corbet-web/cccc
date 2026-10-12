@@ -1,0 +1,34 @@
+"id": "iogear-gwlrsskit4ktx"
+"brand": "IOGEAR"
+"model": "GWLRSSKIT4KTX"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwlrsskit4ktx"
+"summary": "Extra 4K wireless transmitter for the GWLRSSKIT4K system with 4K60 local passthrough."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone wireless transmitter for the GWLRSSKIT4K system; IR blast and extension cables"
+  "hdmi_input": "HDMI input with 4K wireless to 4096x2160 at 30 Hz and 4K60 local passthrough stated"
+  "passthrough": "4K60 passthrough for the local monitor; bullets state up to 4 transmitters in switch mode while the header states swapping between up to 10 UHD sources"
+  "capture_summary": "No capture; extender transmitter appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.4 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gwlrsskit4ktx"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwlrsskit4ktx"
+    "title": "IOGEAR GWLRSSKIT4KTX transmitter product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Transmitter-only listing for the GWLRSSKIT4K system."
+  - "Page contradicts itself on switch capacity: the header claims swapping between up to 10 UHD sources while the bullets limit a receiver to 4 transmitters; both figures are recorded."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

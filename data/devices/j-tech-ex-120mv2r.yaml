@@ -1,0 +1,28 @@
+"id": "j-tech-ex-120mv2r"
+"brand": "J-Tech Digital"
+"model": "EX-120MV2R (JTD-3195)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex-120mv2r-jtd-3195-1080p-hdmi-extender-over-cat5e-6-7-400ft-receiver-only"
+"summary": "Extra 1080p receiver for the EX-120MV2 HDMI-over-IP extender system."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone receiver for the EX-120MV2 system; Cat5e/6/7 link or LAN"
+  "hdmi_input": "Pairs with the EX-120MV2 transmitter; 1080p to 400 ft or 720p to 660 ft stated"
+  "passthrough": "Receiver endpoint for one-to-many distribution"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex-120mv2r-jtd-3195-1080p-hdmi-extender-over-cat5e-6-7-400ft-receiver-only"
+    "title": "J-Tech Digital EX-120MV2R receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only listing compatible with the EX-120MV2 kit."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,33 @@
+"id": "j-tech-hdmi-4x4-444-matrix"
+"brand": "J-Tech Digital"
+"model": "HDMI 4X4 Matrix 4K60 4:4:4"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdmi-4-4-matrix-4k-60hz-4-4-4-hdcp-2-2-1-4-hdr"
+"summary": "Discontinued 4x4 matrix with 4K60 4:4:4, HDCP 2.2/1.4 and HDR."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone matrix"
+  "hdmi_input": "4x HDMI inputs at 4K at 60 Hz 4:4:4 with HDR stated in the title"
+  "passthrough": "4x HDMI outputs"
+  "capture_summary": "No capture; HDMI matrix appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Title states HDCP 2.2/1.4 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/hdmi-4-4-matrix-4k-60hz-4-4-4-hdcp-2-2-1-4-hdr"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdmi-4-4-matrix-4k-60hz-4-4-4-hdcp-2-2-1-4-hdr"
+    "title": "J-Tech Digital discontinued 4x4 matrix page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; specs rest on the title."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,28 @@
+"id": "logilink-cv0053a"
+"brand": "LogiLink"
+"model": "CV0053A"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_zu_YPbPr_plus_Audio_Konverter.htm"
+"summary": "USB-powered HDMI to YPbPr and RCA-audio converter at 480p to 1080p."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone converter; USB powered with charging cable included"
+  "hdmi_input": "HDMI Type-A input stated"
+  "analog_output": "YPbPr component output at 480p, 576p, 720p, 1080i or 1080p with 2x RCA audio stated"
+  "capture_summary": "No capture; HDMI-to-component conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150314054259/http://logilink.com:80/Produkte_LogiLink/HDMI/HDMI_Konverter/HDMI_zu_YPbPr_plus_Audio_Konverter.htm"
+    "title": "LogiLink CV0053A HDMI to YPbPr converter page (archived 2015-03-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0053A on-page; identity confirmed on the archived page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

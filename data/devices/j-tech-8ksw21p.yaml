@@ -1,0 +1,40 @@
+"id": "j-tech-8ksw21p"
+"brand": "J-Tech Digital"
+"model": "8KSW21P (JTD-2936)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-8ksw21p-jtd-2936-hdmi-switch-8k-60hz-2x1-hdmi-switch-with-pigtail-plug-auto-switching"
+"summary": "Pigtail 2x1 HDMI 2.1 switch with 8K60, auto-switching and HDR/Dolby Vision pass-through."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone pigtail switch; manual and automatic switching"
+  "hdmi_input": "2x HDMI 2.1 inputs at 8K at 60 Hz or 4K at 120 Hz with HDR/HDR10/HDR10+ and Dolby Vision stated"
+  "passthrough": "1x HDMI output with VRR, ALLM, QFT and CEC"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM, DTS, Dolby Digital, DTS-HD and Dolby TrueHD stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Bullets state HDMI 2.1 with HDCP 2.2 compliance backwards compatible with HDCP 2.2 and 1.4."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-8ksw21p-jtd-2936-hdmi-switch-8k-60hz-2x1-hdmi-switch-with-pigtail-plug-auto-switching"
+  - "statement": "Description states HDMI 2.1 with HDCP 2.3 compliance backwards compatible with HDCP 2.2 and 1.4."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-8ksw21p-jtd-2936-hdmi-switch-8k-60hz-2x1-hdmi-switch-with-pigtail-plug-auto-switching"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-8ksw21p-jtd-2936-hdmi-switch-8k-60hz-2x1-hdmi-switch-with-pigtail-plug-auto-switching"
+    "title": "J-Tech Digital 8KSW21P switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the bullets claim HDCP 2.2 while the Description claims HDCP 2.3; both statements are preserved because they contradict."
+  - "The specs table has no gaming or audio rows; VRR, ALLM, QFT and CEC rest on the bullets and Description."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

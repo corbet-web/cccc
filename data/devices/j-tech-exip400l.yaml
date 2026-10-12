@@ -1,0 +1,35 @@
+"id": "j-tech-exip400l"
+"brand": "J-Tech Digital"
+"model": "EXIP400L (JTD-596)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-exip400l-jtd-596-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-with-daisy-chain-function-400ft"
+"summary": "1080p60 HDMI-over-IP extender to 400 ft with unlimited receiver daisy-chaining; bullets state 9 to 24 V input while the specs table states 12V DC."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX units; Cat5e/6 link; daisy-chain Ethernet across receivers; bullets state 9VDC to 24VDC input while the specs table states Power supply 12V DC"
+  "hdmi_input": "HDMI 1.4 input from 480i to 1080p60 stated"
+  "passthrough": "Point-to-point, one-to-many and many-to-many to 400 ft; unlimited receivers in series"
+  "capture_summary": "No capture; HDMI over IP extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "TCP/IP conversion stated; codec details not stated"
+  "os_support": "Standalone operation"
+  "audio": "PCM with 44KHz and 48KHz sample rates stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP 1.4 compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-exip400l-jtd-596-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-with-daisy-chain-function-400ft"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-exip400l-jtd-596-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-with-daisy-chain-function-400ft"
+    "title": "J-Tech Digital EXIP400L extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the bullets state an extended 9VDC to 24VDC input range while the specs table states Power supply 12V DC; both wordings are preserved because they contradict."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

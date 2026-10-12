@@ -1,0 +1,33 @@
+"id": "j-tech-8ksw41c"
+"brand": "J-Tech Digital"
+"model": "8KSW41C (JTD-3004)"
+"category": "distribution"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-8ksw41c-jtd-3004-hdmi-switch-8k-60hz-4x1-hdmi-switch-with-ir-remote"
+"summary": "4x1 HDMI 2.1 switch with 8K60, IR remote and dual auto/manual switching."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone switch; manual and auto switching; IR remote; USB-C power port"
+  "hdmi_input": "4x HDMI inputs at 8K at 60 Hz, 4K at 120 Hz or 1080p at 240 Hz with HDR and Dolby Vision stated"
+  "passthrough": "1x HDMI output with VRR, ALLM and QFT"
+  "capture_summary": "No capture; HDMI switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Dolby Digital and DTS-HD Master stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 2.1 with HDCP 2.3 and backwards compatibility."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://jtechdigital.com/products/jtech-8ksw41c-jtd-3004-hdmi-switch-8k-60hz-4x1-hdmi-switch-with-ir-remote"
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-8ksw41c-jtd-3004-hdmi-switch-8k-60hz-4x1-hdmi-switch-with-ir-remote"
+    "title": "J-Tech Digital 8KSW41C switch product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

@@ -1,0 +1,28 @@
+"id": "j-tech-hdbitt-one-to-many-400ft"
+"brand": "J-Tech Digital"
+"model": "HDbitT One-to-Many Extender 1080p 400ft"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/hdbitt-series-one-to-many-connection-hdmi-extender-full-hd-1080p-400ft-receiver-transmitter"
+"summary": "Discontinued one-to-many 1080p HDbitT extender kit to 400 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Transmitter plus receiver kit; one-to-many connection"
+  "hdmi_input": "HDMI input at 1080p stated in the title"
+  "passthrough": "One-to-many extension to 400 ft"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/hdbitt-series-one-to-many-connection-hdmi-extender-full-hd-1080p-400ft-receiver-transmitter"
+    "title": "J-Tech Digital discontinued one-to-many extender page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Discontinued product; the vendor page keeps documents only, so specs rest on the title."
+"research_status": "partial"
+"research_group": "root-oem-frontends"

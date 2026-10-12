@@ -1,0 +1,28 @@
+"id": "j-tech-mv41ae"
+"brand": "J-Tech Digital"
+"model": "MV41AE (JTD-3185)"
+"category": "hdmi_processor"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-mv41ae-jtd-3185-4k-30hz-4-in-1-out-hdmi-quad-multiviewer-seamless-switcher-w-audio-extraction"
+"summary": "4x1 quad multiviewer and seamless switcher to 4K30 with 6 viewing modes and optical/3.5 mm extraction."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone multiviewer; remote, front panel and RS232 control"
+  "hdmi_input": "4x HDMI inputs to 4K at 30 Hz stated"
+  "passthrough": "1x HDMI output with 6 viewing modes and custom PiP; seamless switching without black screen"
+  "capture_summary": "No capture; multiview processing appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Optical and 3.5 mm extraction stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-mv41ae-jtd-3185-4k-30hz-4-in-1-out-hdmi-quad-multiviewer-seamless-switcher-w-audio-extraction"
+    "title": "J-Tech Digital MV41AE multiviewer product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

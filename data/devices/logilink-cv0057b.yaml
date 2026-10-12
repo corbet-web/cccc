@@ -1,0 +1,34 @@
+"id": "logilink-cv0057b"
+"brand": "LogiLink"
+"model": "CV0057B"
+"category": "converter"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_zu_HDMI_Adapter.htm"
+"summary": "DisplayPort 1.2 to HDMI adapter to 4K with HDCP, LPCM/compressed audio and MST."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone adapter"
+  "displayport_input": "20-pin DisplayPort 1.2 input stated"
+  "hdmi_output": "HDMI 1.4 output to 4K stated"
+  "capture_summary": "No capture; DisplayPort conversion appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM and compressed audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDMI 1.4 and HDCP support with MST function."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20150317112942/http://logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_zu_HDMI_Adapter.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150317112942/http://logilink.com/Produkte_LogiLink/Kabel_Adapter/Displayport_Adapter/DisplayPort_12_zu_HDMI_Adapter.htm"
+    "title": "LogiLink CV0057B adapter page (archived 2015-03-17)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Page shows Bestell.-Nr CV0057B on-page; identity confirmed on the archived page."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

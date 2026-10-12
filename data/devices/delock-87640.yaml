@@ -1,0 +1,32 @@
+"id": "delock-87640"
+"brand": "Delock"
+"model": "87640"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87640/merkmale.html"
+"summary": "4-port DVI-D single-link splitter to 1920x1080 at 60 Hz with HDCP compatibility."
+"specs":
+  "input_interfaces":
+    - "dvi"
+  "host_interface": "Standalone splitter"
+  "dvi_input": "DVI 24+5 female input with DVI-D single link, VGA unwired, to 1920x1080 at 60 Hz stated"
+  "passthrough": "4x DVI female outputs"
+  "capture_summary": "No capture; DVI distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Romanian-language page states HDCP compatibility."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87640/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87640/merkmale.html"
+    "title": "Delock 87640 DVI splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

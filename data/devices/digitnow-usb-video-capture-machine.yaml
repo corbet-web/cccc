@@ -1,0 +1,29 @@
+"id": "digitnow-usb-video-capture-machine"
+"brand": "DIGITNOW"
+"model": "USB Video Capture Machine"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/video-capture-card-video-to-digital-converter-vhs-to-digital-converter"
+"summary": "USB 2.0 analog capture device for RCA/CVBS/S-Video and SCART sources; no explicit capture resolution stated."
+"specs":
+  "input_interfaces":
+    - "analog"
+  "host_interface": "USB 2.0; automatic driver installation stated"
+  "capture_summary": "Analog capture stated without an explicit capture resolution"
+  "capture_modes": []
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Windows XP/Vista/7/8/10/11 (32 and 64 bit) and Mac OS 10.5.8 and above; OBS Studio, PotPlayer or QuickTime suggested"
+  "audio": "Analog audio capture stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/video-capture-card-video-to-digital-converter-vhs-to-digital-converter"
+    "title": "DIGITNOW VHS to Digital Converter USB video capture machine product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "No capture resolution or frame rate is stated, so no capture mode is recorded."
+  - "SCART input is stated; the connector list has no SCART value, so the analog interface covers it."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

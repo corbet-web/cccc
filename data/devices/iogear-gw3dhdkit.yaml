@@ -1,0 +1,34 @@
+"id": "iogear-gw3dhdkit"
+"brand": "IOGEAR"
+"model": "GW3DHDKIT"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gw3dhdkit"
+"summary": "Wireless kit sending uncompressed 1080p with 3D and 5.1 audio to 2 TVs to 100 ft."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Wireless TX plus RX pair; near-zero latency claimed; IR passthrough"
+  "hdmi_input": "HDMI input at 480p to 1080p60 with 3D stated"
+  "passthrough": "Wireless extension to 100 ft through walls for 2 TVs"
+  "capture_summary": "No capture; wireless extension appliance"
+  "capture_modes": []
+  "onboard_encoding": "Uncompressed transmission stated"
+  "os_support": "Standalone operation"
+  "audio": "5.1 digital surround sound stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP compliance."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://iogear.com/products/gw3dhdkit"
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gw3dhdkit"
+    "title": "IOGEAR GW3DHDKIT wireless kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

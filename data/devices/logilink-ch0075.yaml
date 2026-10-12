@@ -1,0 +1,33 @@
+"id": "logilink-ch0075"
+"brand": "LogiLink"
+"model": "CH0075"
+"category": "extender"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/CH0075_4K_HDMI_Amplifier_40m_LogiLink.htm"
+"summary": "4K HDMI amplifier for 40 m runs with 1080p, 3D and uncompressed audio."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone in-line amplifier"
+  "hdmi_input": "HDMI 1.4 input at 4K, 1080p or 3D with HDCP 1.1 stated"
+  "passthrough": "In-line amplification for runs to 40 m"
+  "capture_summary": "No capture; HDMI amplifier appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Standard and uncompressed audio stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP 1.1 support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20150414182336/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/CH0075_4K_HDMI_Amplifier_40m_LogiLink.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150414182336/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/CH0075_4K_HDMI_Amplifier_40m_LogiLink.htm"
+    "title": "LogiLink CH0075 4K HDMI amplifier page (archived 2015-04-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

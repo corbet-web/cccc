@@ -1,0 +1,27 @@
+"id": "delock-11478"
+"brand": "Delock"
+"model": "11478"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/11478/merkmale.html"
+"summary": "Manual bidirectional DisplayPort 2-1 switch to 8K30 / 4K144 with DP 1.4 and USB power cable."
+"specs":
+  "input_interfaces":
+    - "displayport"
+  "host_interface": "Standalone manual switch; button port selection; USB power cable included"
+  "displayport_input": "2x DisplayPort female inputs to 7680x4320 at 30 Hz / 3840x2160 at 144 Hz stated"
+  "passthrough": "1x DisplayPort female output, or 1x input to 2x outputs without simultaneous output"
+  "capture_summary": "No capture; DisplayPort switch appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/11478/merkmale.html"
+    "title": "Delock 11478 bidirectional switch page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

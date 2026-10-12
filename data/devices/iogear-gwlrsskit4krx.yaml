@@ -1,0 +1,28 @@
+"id": "iogear-gwlrsskit4krx"
+"brand": "IOGEAR"
+"model": "GWLRSSKIT4KRX"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwlrsskit4krx"
+"summary": "Extra 4K30 wireless receiver for the GWLRSSKIT4K system with switch/split modes and IR."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Standalone wireless receiver for the GWLRSSKIT4K system; IR blast and extension cables"
+  "hdmi_input": "Receives 4K at 4096x2160 at 30 Hz to 600 ft stated"
+  "passthrough": "HDMI output; up to 4 receivers in splitter mode"
+  "capture_summary": "No capture; extender receiver appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwlrsskit4krx"
+    "title": "IOGEAR GWLRSSKIT4KRX receiver product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Receiver-only listing for the GWLRSSKIT4K system."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

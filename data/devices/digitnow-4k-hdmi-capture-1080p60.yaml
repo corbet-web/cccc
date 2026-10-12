@@ -1,0 +1,42 @@
+"id": "digitnow-4k-hdmi-capture-1080p60"
+"brand": "DIGITNOW"
+"model": "4K HDMI Video Capture Card 1080p60"
+"category": "usb_capture"
+"origin": "Brand origin not verified"
+"manufacturer_url": "https://digitnow.com/products/4k-audio-video-capture-card-hdmi-usb-3-0-video-capture-device-1080p-60fps-black"
+"summary": "USB 3.0 HDMI capture dongle recording to 1080p with HDMI loopout and 3.5 mm microphone input."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0; plug and play, identified as a webcam"
+  "hdmi_input": "HDMI input; compatible with 1080p and 720p HDMI sources stated"
+  "passthrough": "HDMI loopout stated"
+  "capture_summary": "1080p capture at up to 60 fps stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": null
+      "codec": null
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Title states 1080p 60 fps capture; pixel format not stated"
+      "source_url": "https://digitnow.com/products/4k-audio-video-capture-card-hdmi-usb-3-0-video-capture-device-1080p-60fps-black"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "Encoding path not documented"
+  "os_support": "Windows 7/8/10, Mac OS X 10.9 or above and Linux stated; OBS, PotPlayer and VLC mentioned"
+  "audio": "3.5 mm TRS microphone input for commentary; optional audio capture stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://digitnow.com/products/4k-audio-video-capture-card-hdmi-usb-3-0-video-capture-device-1080p-60fps-black"
+    "title": "DIGITNOW 4K HDMI video capture card 1080p 60 fps product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The description text names Kedok for the microphone-input feature, suggesting shared OEM copy; the store vendor field names Digitnow."
+  - "The product title names 4K but the body only establishes compatibility with 1080p and 720p HDMI sources, so no 4K input timing is recorded."
+"research_status": "partial"
+"research_group": "Chinese consumer brands"

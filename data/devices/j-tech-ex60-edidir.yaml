@@ -1,0 +1,29 @@
+"id": "j-tech-ex60-edidir"
+"brand": "J-Tech Digital"
+"model": "EX60-EDIDIR (JTD-809)"
+"category": "extender"
+"origin": "United States (Sugar Land, Texas)"
+"manufacturer_url": "https://jtechdigital.com/products/jtech-ex60-edidir-809-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-with-dual-ir-200ft"
+"summary": "1080p60 HDMI extender over Cat5e/6/7 to 200 ft with bi-directional dual IR and 3D support."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "Standalone TX plus RX pair; single Cat5e/6/7 link; bi-directional IR"
+  "hdmi_input": "HDMI input from 480i to 1080p60 with 3D stated"
+  "passthrough": "Bullets state point-to-point extension to 200 ft; the specs table states transmission distance Up to 50m"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Bullets state DTS-HD, Dolby TrueHD, LPCM 7.1, DTS, Dolby AC3 and DSD; the specs table lists DTS-HD, Master Audio, Dolby True-HD and Multi-channel 5.1"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://jtechdigital.com/products/jtech-ex60-edidir-809-hdmi-extender-1080p-60hz-hdmi-extender-over-ethernet-with-dual-ir-200ft"
+    "title": "J-Tech Digital EX60-EDIDIR HDMI extender product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Re-verified 2026-10-11: the bullets claim 200 ft and a longer audio list while the specs table states Up to 50m with a shorter audio list; both wordings are preserved because they contradict."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

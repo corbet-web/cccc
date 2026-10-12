@@ -1,0 +1,33 @@
+"id": "logilink-hd0005"
+"brand": "LogiLink"
+"model": "HD0005"
+"category": "extender"
+"origin": "Germany (Schalksmuehle)"
+"manufacturer_url": "http://www.logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/HDMI_Extender_ueber_CAT5-6_bis_30_Meter.htm"
+"summary": "HDMI 1.2a extender pair over 2x Cat5/6 to 30 m with 1080i/p support, powered over HDMI."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "2 extender units joined by 2x Cat5/6 patch cables to 30 m; powered over device HDMI ports"
+  "hdmi_input": "HDMI 1.2a input at 480i to 1080p with 165 MHz bandwidth stated"
+  "passthrough": "Point-to-point extension to 30 m"
+  "capture_summary": "No capture; HDMI extension appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "LPCM audio pass-through stated"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Page states HDCP pass-through support."
+    "scope": "passthrough"
+    "status": "claimed_supported"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20150317143434/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/HDMI_Extender_ueber_CAT5-6_bis_30_Meter.htm"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20150317143434/http://logilink.com/Produkte_LogiLink/HDMI/HDMI_Extender/HDMI_Extender_ueber_CAT5-6_bis_30_Meter.htm"
+    "title": "LogiLink HD0005 HDMI extender page (archived 2015-03-17)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

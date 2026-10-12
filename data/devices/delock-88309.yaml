@@ -1,0 +1,61 @@
+"id": "delock-88309"
+"brand": "Delock"
+"model": "88309"
+"category": "usb_capture"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/88309/merkmale.html"
+"summary": "MS2109 HDMI capture stick with USB-C, 4K30 input and 1080p30 MJPEG recording."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 2.0 Type-C male; UVC standard"
+  "hdmi_input": "HDMI-A female input to 3840x2160 at 30 Hz stated"
+  "passthrough": "No loopout documented"
+  "capture_summary": "1080p30 MJPEG or lower-rate YUY2 recording from 4K30 input stated"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 30
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor frame-rate table: 1080p MJPEG at 30 fps, YUY2 at 5 fps"
+      "source_url": "https://web.archive.org/web/20260414094801/https://www.delock.com/produkt/88309/merkmale.html"
+      "evidence_type": "manufacturer"
+    - "width": 1280
+      "height": 720
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Vendor frame-rate table: 720p MJPEG at 60 fps, YUY2 at 10 fps"
+      "source_url": "https://web.archive.org/web/20260414094801/https://www.delock.com/produkt/88309/merkmale.html"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG output stated; H.264/H.265 not documented"
+  "os_support": "Computer or tablet/smartphone treating the signal like a conferencing camera stated"
+  "audio": "HDMI audio capture with stereo summed to mono stated"
+  "uvc_uac": "UVC stated"
+"chipset_claims":
+  - "statement": "Page names MS2109 as the chipset."
+    "source_url": "https://web.archive.org/web/20260414094801/https://www.delock.com/produkt/88309/merkmale.html"
+    "evidence_type": "manufacturer"
+"hdcp_claims":
+  - "statement": "Page states videos with HDCP copy protection cannot be recorded."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://web.archive.org/web/20260414094801/https://www.delock.com/produkt/88309/merkmale.html"
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/20260414094801/https://www.delock.com/produkt/88309/merkmale.html"
+    "title": "Delock 88309 HDMI video capture stick page (archived 2026-04-14)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "USB-C sibling of the 88307 with identical stated specs."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

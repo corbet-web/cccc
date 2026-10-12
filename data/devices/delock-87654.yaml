@@ -1,0 +1,28 @@
+"id": "delock-87654"
+"brand": "Delock"
+"model": "87654"
+"category": "distribution"
+"origin": "Germany (Berlin)"
+"manufacturer_url": "https://www.delock.com/produkt/87654/merkmale.html"
+"summary": "2-port VGA audio/video splitter to 2048x1536 at 86 Hz at 450 MHz over 55 m."
+"specs":
+  "input_interfaces":
+    - "vga"
+  "host_interface": "Standalone splitter"
+  "vga_input": "VGA male input at SVGA to QXGA and Multi-Sync to 2048x1536 at 86 Hz stated"
+  "passthrough": "2x VGA female outputs to 55 m at 450 MHz"
+  "capture_summary": "No capture; VGA distribution appliance"
+  "capture_modes": []
+  "os_support": "Standalone operation"
+  "audio": "Stereo audio transmission with a free 3.5 mm jack stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87654/merkmale.html"
+    "title": "Delock 87654 VGA splitter page (archived 2025)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes": []
+"research_status": "documented"
+"research_group": "root-oem-frontends"

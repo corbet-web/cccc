@@ -1,0 +1,64 @@
+"id": "plugable-usbc-cap60"
+"brand": "Plugable"
+"model": "USBC-CAP60"
+"category": "usb_capture"
+"origin": "United States (Seattle)"
+"manufacturer_url": "https://plugable.com/products/usbc-cap60"
+"summary": "1080p60 HDMI capture card with zero-latency 1080p60 passthrough; UVC device recording YUY2 over USB 3.0 or MJPEG."
+"specs":
+  "input_interfaces":
+    - "hdmi"
+  "host_interface": "USB 3.0 (5 Gbps) via USB-A or USB-C cables; UVC, plug and play"
+  "hdmi_input": "HDMI 1.4b input to 1920x1080 at 60 Hz; HDCP sources not supported"
+  "passthrough": "HDMI 1.4b loopout to 1920x1080 at 60 Hz; modes above 1080p60 not supported through passthrough"
+  "capture_summary": "1080p60 capture; YUY2 over USB 3.0 or MJPEG; lower modes upscaled to 1080p60 by frame-rate up-conversion"
+  "capture_modes":
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "YUY2"
+      "codec": null
+      "bit_depth": 8
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "USB 3.0 or higher connection; source lists YUY2 as USB 3.0-plus only"
+      "source_url": "https://plugable.com/products/usbc-cap60"
+      "evidence_type": "manufacturer"
+    - "width": 1920
+      "height": 1080
+      "fps": 60
+      "format": "MJPEG"
+      "codec": "MJPEG"
+      "bit_depth": null
+      "hdr": null
+      "input": "hdmi"
+      "conditions": "Falls back to MJPEG on USB 2.0 connections"
+      "source_url": "https://plugable.com/products/usbc-cap60"
+      "evidence_type": "manufacturer"
+  "onboard_encoding": "MJPEG where listed; H.264/H.265 not documented"
+  "os_support": "Windows, macOS and Linux listed; macOS cannot be used as an input source"
+  "audio": "2-channel PCM HDMI audio at 16-bit 48 kHz"
+  "uvc_uac": "UVC stated"
+  "dimensions": "2 x 5.5 x 9.5 cm; 112 g; page also lists 1.66 x 5.46 x 9.22 cm; 96 g as a conflicting variant"
+"chipset_claims": []
+"hdcp_claims":
+  - "statement": "Product page states the input does not allow recording from HDCP-enabled sources such as Blu-ray players, set-top boxes or streaming devices."
+    "scope": "capture"
+    "status": "claimed_blocked"
+    "evidence_type": "manufacturer"
+    "source_url": "https://plugable.com/products/usbc-cap60"
+"offers": []
+"sources":
+  - "url": "https://plugable.com/products/usbc-cap60"
+    "title": "Plugable Performance NIX USBC-CAP60 HDMI capture card product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+  - "url": "https://plugable.com/pages/about"
+    "title": "Plugable about page (Seattle startup, founded 2009)"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "Frame-rate up-conversion upscales lower-rate inputs to 1920x1080 at 60 fps; streamed text may render smaller than on the passthrough display."
+  - "Physical-stats table lists two conflicting size and weight rows for the same SKU (2 x 5.5 x 9.5 cm; 112 g alongside 1.66 x 5.46 x 9.22 cm; 96 g); both are preserved."
+"research_status": "documented"
+"research_group": "root-oem-frontends"

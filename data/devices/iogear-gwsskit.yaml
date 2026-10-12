@@ -1,0 +1,28 @@
+"id": "iogear-gwsskit"
+"brand": "IOGEAR"
+"model": "GWSSKIT"
+"category": "extender"
+"origin": "United States (Irvine, California)"
+"manufacturer_url": "https://iogear.com/products/gwsskit"
+"summary": "1080p wireless screen-sharing kit with Intel WiDi/Miracast and USB transmitter for legacy PCs."
+"specs":
+  "input_interfaces":
+    - "ip"
+  "host_interface": "Wireless receiver plus USB transmitter for legacy Windows; dedicated Wi-Fi"
+  "hdmi_input": "Receives PC or Android screens at 1080p stated"
+  "passthrough": "HDMI output to HDTV, projector or display to 50 ft"
+  "capture_summary": "No capture; screen-sharing appliance"
+  "capture_modes": []
+  "os_support": "Windows 7/8.1/10 and Android 4.2 and above stated"
+"chipset_claims": []
+"hdcp_claims": []
+"offers": []
+"sources":
+  - "url": "https://iogear.com/products/gwsskit"
+    "title": "IOGEAR GWSSKIT screen-sharing kit product page"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-11"
+"notes":
+  - "The page title tag was not captured; the model comes from the page URL and body."
+"research_status": "documented"
+"research_group": "root-oem-frontends"
