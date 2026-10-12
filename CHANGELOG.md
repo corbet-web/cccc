@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Replace the blocked OpenCode Free transport with a relay over free Groq and OpenRouter models (`CCCC_GROQ_API_KEY`, `CCCC_OPENROUTER_API_KEY`) and an optional own-account OpenRouter sign-in (OAuth PKCE, direct from the browser).
 - Redesign the website on the corbet.ch foss/v1 design tokens (vendored): mono identity, quieter unknowns, compact market control, phone cards without empty fields.
 - Add the `evidence` sort (documented, partial, lead; then peak 4K capture) and make it the default for the website, CLI and MCP.
 

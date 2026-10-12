@@ -13,42 +13,59 @@ configuration, reasoning, tools and turn status. Markdown uses marked and
 DOMPurify. The Wasm module is emitted as a separately replaceable asset.
 
 `browser.ts` uses the maintained AI SDK ToolLoopAgent and OpenAI-compatible
-provider. Requests contain no provider credentials, have no automatic retries,
-and select only the documented free chat-completion models that the endpoint
-actually lists. No paid provider or native execution fallback exists.
-Model controls and output-token limits are supported; native ACP modes,
-permission ceremonies, subscription login and process tools are not available
-through this browser HTTP protocol.
+provider. Requests have no automatic retries and select only allowlisted free
+models. No paid provider or native execution fallback exists. Model controls and
+output-token limits are supported; native ACP modes, permission ceremonies and
+process tools are not available through this browser HTTP protocol. A response
+shows which provider and model answered ("via Groq · GPT-OSS 120B").
 
-An earlier bounded anonymous request on 2026-10-11 succeeded, but that historical
-result did not establish permission to use Free inference from a website. The
-latest direct and deployed website attempts return HTTP 403 `FreeTierError`:
-OpenCode's free tier can only be used from within OpenCode. Model discovery
-succeeding is not evidence that inference is permitted. Direct browser CORS is
-also blocked; an HTTP relay cannot remove the provider's usage restriction.
+## Shared free relay
 
-The Netlify Edge adapter in `netlify/edge-functions/chat.ts` uses the reusable
-Web API handler `src/server/chat-relay.ts`. Its default `GET /api/ai/models`
-returns an empty list, `inference_available: false` and a safe restriction reason;
-`POST /api/ai/chat/completions` returns a specific safe 403 locally. Neither route
-contacts OpenCode while anonymous inference is known to be restricted. The
-browser disables sending and displays the restriction. No other provider,
-credentials, paid fallback or spoofed OpenCode client is selected.
+`netlify/edge-functions/chat.ts` runs `src/server/chat-relay.ts` at `/api/ai/*`.
+The browser sends `auto` (default) or one allowlisted model; the relay walks the
+chain in this order and sends each provider only its own key:
 
-Fixture tests explicitly opt in to inference to validate the reusable transport.
-If a future permitted channel is explicitly configured, both browser and relay
-enforce the same Free model allowlist. The relay strips credentials and
-cookies, refuses alternate upstreams, hosted tools and redirects, limits input to
-256 KiB and output to 4096 tokens, and requires streaming. Model discovery exposes
-only allowed model IDs when enabled. Responses are private/no-store; no bodies are logged and
-no transcript, account secret, database or tool execution exists on the server.
-Headers must arrive within 35 seconds (below Netlify Edge's 40-second deadline);
-streams are capped at 120 seconds after headers. Stop aborts the upstream request.
-Provider HTTP errors keep their status and Retry-After without exposing raw error
-details. The Netlify entry declares its route and a native limit of 100 requests
-per 60 seconds per IP/domain. Native enforcement can lag up to 10 seconds; this
-is not a global monthly cap. No automatic retry or paid fallback exists. Deployment is a separate step;
-an ordinary static preview needs a local relay fixture to test chat.
+| Provider | Models | Environment variable |
+|---|---|---|
+| Groq free tier | `openai/gpt-oss-120b`, `qwen/qwen3.8-27b`, `openai/gpt-oss-20b` | `CCCC_GROQ_API_KEY` |
+| OpenRouter | `nvidia/nemotron-3-super-120b-a12b:free`, `nvidia/nemotron-3-ultra-550b-a55b:free`, `google/gemma-4-31b-it:free` | `CCCC_OPENROUTER_API_KEY` |
+
+The allowlist lives in `provider.ts`; unknown, paid or non-`:free` OpenRouter ids
+are rejected before any upstream call. A provider without a key is skipped, and
+`GET /api/ai/models` is answered locally (`auto` plus the models of configured
+providers, `inference_available: false` when none).
+
+On upstream 429, any other HTTP error, a stalled attempt (15 s) or an error-only
+stream, the relay tries the next model. Once the first stream byte is sent it never
+switches. An explicit model is tried alone. When every attempt fails the relay
+answers 429 `cccc_free_capacity_exhausted` with the soonest known `Retry-After`
+(502/504/413 when nothing was rate limited). The browser then offers the own-account
+option below. The served model is reported in `x-cccc-provider` and `x-cccc-model`.
+
+Request shaping: `reasoning_effort` is capped per model (`low` for gpt-oss, `none`
+for Qwen) to stay inside Groq's 8000 tokens-per-minute quota, and earlier
+`reasoning_content` is dropped because Groq rejects it. Groq's streamed `reasoning`
+deltas are rendered as thoughts by the AI SDK. Tool calls work through the relay.
+
+Guards: field allowlist, 256 KiB body, at most 4096 output tokens, streaming
+required, no cookies, redirects or hosted tools, private/no-store responses, no
+body logging, header deadline 35 s (below Netlify Edge's 40 s), stream cap 120 s,
+Stop aborts upstream, and a native limit of 100 requests per 60 s per IP/domain.
+Keys appear in no response, error or log; upstream error details are replaced by
+fixed messages.
+
+## Own OpenRouter account
+
+Settings and the capacity-exhausted message offer "Connect OpenRouter"
+(`byok.ts`, [OAuth PKCE](https://openrouter.ai/docs/use-cases/oauth-pkce)). The page
+redirects to `openrouter.ai/auth` with an S256 challenge; on return it exchanges
+`code` at `https://openrouter.ai/api/v1/auth/keys` and stores the key only in this
+visitor's `localStorage` (`cccc.chat.openrouter.v1`). Requests then go from the
+browser directly to `https://openrouter.ai/api/v1` (CORS verified 2026-10-12);
+the key is never sent to this site, and `directFetch` refuses any other target.
+Models are limited to tool-capable `:free` ids unless the visitor selects "Any
+model (billed to my account)". The source can be switched back to the shared
+models in Settings; Disconnect deletes the key.
 
 The seven catalogue tools consume the same definitions, schemas, validation and
 contribution implementation as CLI/MCP in `src/core/`. Two browser-only tools

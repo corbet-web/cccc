@@ -3,8 +3,8 @@
 The static Svelte build, Edge HTTP/SSE forwarding, price reads and country hint
 share one site. Git YAML remains specification authority; CLI/MCP continue to run
 locally from JSR. Conversation state and catalogue tools execute in the browser,
-including ccht Wasm. Anonymous OpenCode Free inference is disabled under the
-provider's current usage restriction.
+including ccht Wasm. Anonymous inference uses free Groq and OpenRouter models
+through the chat relay; visitors can connect their own OpenRouter account.
 
 `netlify.toml` declares the price and location routes. Chat's inline configuration
 declares its route together with the native rate limit, without a duplicate TOML
@@ -12,7 +12,7 @@ declaration:
 
 | Route | Implementation |
 |---|---|
-| `/api/ai/*` | Chat Edge function: unavailable Free discovery and local restriction response; reusable HTTP/SSE transport |
+| `/api/ai/*` | Chat Edge function: free-model relay (Groq, OpenRouter `:free`), local model list |
 | `/api/v1/prices` | Price Edge function: public latest observations |
 | `/api/v1/prices/history` | Price Edge function: permitted history |
 | `/api/v1/location` | Country-only Edge hint, private and uncached |
@@ -77,23 +77,25 @@ credit-based Free team instead shares a300-credit budget across its projects and
 services. Do not apply a new-plan credit estimate to a Legacy account or assume
 either allowance is unused. Manual local builds avoid hosted build minutes, but
 requests, downloads, functions and stored observations still consume resources.
-Any future permitted inference channel also consumes the hosting allowance.
+Chat relay requests and streamed bytes consume the hosting allowance.
 
-## Chat provider availability
+## Chat providers
 
-An earlier bounded anonymous OpenCode request returned success on 2026-10-11,
-but did not establish permission for website inference. Latest direct and draft
-website attempts return HTTP 403 `FreeTierError`, explicitly requiring use from
-within OpenCode. Successful model-list requests prove only discovery. A relay
-does not grant permission to bypass that provider restriction.
+Set these Netlify environment variables (Functions/Edge scope, runtime). Either
+may be omitted; without both, `GET /api/ai/models` reports
+`inference_available: false` and the page offers only the visitor's own account.
 
-The default relay therefore returns local discovery metadata
-`inference_available: false` with an empty model list and a safe reason. Chat POSTs
-are rejected locally with the same specific safe 403; neither default route
-contacts OpenCode. The browser shows the restriction and disables sending. The
-transport's streaming, cancellation, tool-loop and Free-model validation are
-tested using explicitly enabled fixtures. No alternative provider, paid fallback,
-provider credentials or spoofed OpenCode client is configured.
+| Variable | Provider | Plan |
+|---|---|---|
+| `CCCC_GROQ_API_KEY` | Groq `openai/gpt-oss-120b`, `qwen/qwen3.8-27b`, `openai/gpt-oss-20b` | Free tier: 1000 requests/day and 8000 tokens/minute per model |
+| `CCCC_OPENROUTER_API_KEY` | OpenRouter, `:free` ids only | Free tier; `:free` models never bill |
+
+The relay is the only holder of these keys. It forwards to one fixed base URL per
+provider, never to a paid or non-allowlisted model, and falls through to the next
+model on 429, errors or timeouts before the first streamed byte. Exhaustion returns
+429 `cccc_free_capacity_exhausted`; the chat then offers OpenRouter sign-in, after
+which requests bypass the relay entirely. Free inference also consumes the hosting
+allowance (Edge invocations and streamed bytes).
 
 ## Country and language
 

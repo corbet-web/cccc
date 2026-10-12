@@ -1,4 +1,6 @@
 # Manual deploys only: build and verify with Deno before invoking Netlify CLI.
+# Chat (/api/ai/*, declared inline in its Edge function) reads CCCC_GROQ_API_KEY and
+# CCCC_OPENROUTER_API_KEY from the Netlify environment; never commit them.
 [build]
   publish = "dist"
   functions = "netlify/functions"

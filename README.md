@@ -87,19 +87,17 @@ Programme access and credentials must be established before a collector can run.
 
 The source includes browser-only ccht Wasm and its chat/settings/dock components,
 with local history, source-linked Markdown, read-only catalogue tools, correction
-proposals and Stop. OpenCode Free is the default provider. Inference happens at
-OpenCode; conversation state and tools execute in the browser.
+proposals and Stop. Anonymous visitors use free Groq and OpenRouter models through
+a bounded relay at `/api/ai/*`; visitors can instead connect their own OpenRouter
+account (OAuth PKCE, key kept in the browser, requests sent directly to OpenRouter).
+Conversation state, history and catalogue tools execute in the browser.
 
-The Netlify integration provides a bounded HTTP/SSE relay for OpenCode Free model
-discovery and requests at `/api/ai/*`, including browser CORS. It forwards
-inference requests while conversation state and tools remain in the browser.
-Tests exercise real ccht Wasm, relay behavior and browser controls using labelled
-provider fixtures. A live anonymous inference request on 2026-10-11 returned
-`FreeTierError`: OpenCode Free currently permits use only within OpenCode. The
-website therefore reports this channel unavailable and sends no default model
-requests. Model discovery alone does not establish inference access; another
-permitted transport/provider needs to be selected. Deployment is a separate
-operator step.
+The owner sets `CCCC_GROQ_API_KEY` and `CCCC_OPENROUTER_API_KEY` as Netlify
+environment variables (either may be omitted). The relay serves only the pinned
+free models, falls through on rate limits before the first streamed byte, and
+answers 429 `cccc_free_capacity_exhausted` when all are used up. Model list, chain
+and guards: `src/chat/README.md`. Tests exercise real ccht Wasm, relay behavior and
+browser controls with provider fixtures. Deployment is a separate operator step.
 
 ## Development
 
