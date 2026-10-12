@@ -57,7 +57,7 @@
 
 <div class="catalogue-chat">
   <Dock side="right" title="Chat" {open} onOpen={() => void start()} onClose={() => { open = false; }}
-    tabLabel="Chat" tabSummary="OpenCode Free" panelId="catalogue-chat-panel">
+    tabLabel="Chat" tabSummary="catalogue" panelId="catalogue-chat-panel">
     <ChatDock kicker="cccc" title="OpenCode Free" composerId="catalogue-chat-input" composerLabel="Your question"
       composerPlaceholder="Compare devices, modes, prices or evidence…" sendLabel="Send" welcomeTitle="OpenCode Free"
       welcomeBody="What do you need to capture?" newConversationLabel="New"
@@ -103,12 +103,12 @@
 
 <style>
   .catalogue-chat {
-    --ccht-fg: var(--fg, #cbd5e1); --ccht-muted: var(--muted, #94a3b8); --ccht-fg-bright: var(--bright, #f1f5f9);
-    --ccht-border: var(--line, #334155); --ccht-panel-bg: var(--panel, #0f172a); --ccht-input-bg: var(--panel, #0f172a);
-    --ccht-tab-bg: var(--panel, #0f172a); --ccht-tab-bg-hover: var(--hover, #1e293b); --ccht-accent: var(--accent, #34d399);
-    --ccht-message-bg: var(--surface, #0f172a); --ccht-message-assistant-bg: var(--subtle, #152035); --ccht-message-user-bg: var(--accent-soft, #14362e);
-    --ccht-primary-bg: var(--accent, #34d399); --ccht-primary-fg: var(--on-accent, #052e23); --ccht-primary-bg-hover: color-mix(in srgb, var(--accent, #34d399), white 15%);
-    --ccht-select-bg: var(--panel, #0f172a); --ccht-select-border: var(--line, #334155);
+    --ccht-fg: var(--text); --ccht-muted: var(--text-dim); --ccht-fg-bright: var(--text-bright);
+    --ccht-border: var(--border-strong); --ccht-panel-bg: var(--bg-card); --ccht-input-bg: var(--bg-inset);
+    --ccht-tab-bg: var(--bg-card); --ccht-tab-bg-hover: var(--bg-alt); --ccht-accent: var(--accent);
+    --ccht-message-bg: var(--bg-card); --ccht-message-assistant-bg: var(--bg-alt); --ccht-message-user-bg: var(--accent-dim);
+    --ccht-primary-bg: var(--accent); --ccht-primary-fg: var(--accent-text); --ccht-primary-bg-hover: var(--accent-hover);
+    --ccht-select-bg: var(--bg-inset); --ccht-select-border: var(--border-strong);
   }
   .catalogue-chat :global(.ccht-dock-panel) { width: min(30rem, 100%); max-width: 100%; }
   .catalogue-chat :global(.ccht-dock-body) { min-width: 0; overscroll-behavior: contain; }
@@ -121,7 +121,7 @@
   .catalogue-chat :global(.ccht-chat-message) { min-width: 0; }
   .chat-secondary { background: var(--ccht-tab-bg); color: var(--ccht-fg); border: 1px solid var(--ccht-border); border-radius: .4rem; padding: .45rem .6rem; font: inherit; font-size: .75rem; cursor: pointer; }
   .chat-status, .chat-context { color: var(--ccht-muted); font-size: .75rem; line-height: 1.5; margin: .35rem 0; }
-  .chat-error { color: #fda4af; font-size: .8rem; }
+  .chat-error { color: var(--warning); font-size: .8rem; }
   .chat-user-text { white-space: pre-wrap; }
   .chat-markdown { overflow-wrap: anywhere; font-size: .85rem; line-height: 1.6; }
   .chat-markdown :global(pre) { overflow: auto; background: var(--ccht-input-bg); padding: .6rem; border-radius: .4rem; }

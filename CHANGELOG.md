@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Redesign the website on the corbet.ch foss/v1 design tokens (vendored): mono identity, quieter unknowns, compact market control, phone cards without empty fields.
+- Add the `evidence` sort (documented, partial, lead; then peak 4K capture) and make it the default for the website, CLI and MCP.
+
 ## 0.3.0
 
 - Move the CLI, MCP server and build to TypeScript/Deno; publish `@corbet-labs/cccc` on JSR with the `cccc` command.

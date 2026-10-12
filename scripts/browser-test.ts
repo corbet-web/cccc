@@ -90,7 +90,7 @@ try{
  assert((await evaluate('location.hash')).includes('device=ezcap-401'));await click('#modalClose');
  await reset();await set({currency:'USD',maxPrice:'40'});assert(await evaluate('!document.getElementById("f-maxPrice").disabled'));
  await evaluate('document.getElementById("sort").value="price";document.getElementById("sort").dispatchEvent(new Event("change",{bubbles:true}))');
- await set({currency:''});assert(await evaluate('document.getElementById("f-maxPrice").disabled&&document.getElementById("f-maxPrice").value===""&&document.getElementById("sort").value==="name"'));
+ await set({currency:''});assert(await evaluate('document.getElementById("f-maxPrice").disabled&&document.getElementById("f-maxPrice").value===""&&document.getElementById("sort").value==="evidence"'));
  await reset();await set({resolution:'2160',fps:'240',format:'rgb24'});assert(await evaluate('!document.getElementById("empty").hidden'));
  await click('[data-reset]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),116);
  assert.deepEqual(errors,[]);

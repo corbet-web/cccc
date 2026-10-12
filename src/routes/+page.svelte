@@ -1,6 +1,6 @@
 <script lang="ts">
   import {onMount, tick} from 'svelte';
-  import type {Dataset} from '../model.ts';
+  import {categoryLabels, type Dataset} from '../model.ts';
   import ChatPanel from '../chat/ChatPanel.svelte';
   import {fetchPrices, overlayPrices, type PriceSnapshot} from '../prices.ts';
   import {prepare, query, defaults, type State} from '../filters.ts';
@@ -72,7 +72,7 @@
   }));
 
   function normalize(next: State): State {
-    if (!next.currency) {next.minPrice = ''; next.maxPrice = ''; if (next.sort === 'price') next.sort = 'name';}
+    if (!next.currency) {next.minPrice = ''; next.maxPrice = ''; if (next.sort === 'price') next.sort = defaults.sort;}
     return next;
   }
   async function detectCountry() {
@@ -135,7 +135,7 @@
       const control = controls.get(key);
       if (control?.options && !control.options.some(option => option[0] === value)) continue;
       if ((key === 'minPrice' || key === 'maxPrice') && (!Number.isFinite(Number(value)) || Number(value) < 0)) continue;
-      if (key === 'sort' && !['name', 'capture', 'loop', 'encoding', 'price'].includes(value)) continue;
+      if (key === 'sort' && !['evidence', 'name', 'capture', 'loop', 'encoding', 'price'].includes(value)) continue;
       (next as unknown as Record<string, unknown>)[key] = value;
     }
     filters = normalize(next);
@@ -192,24 +192,34 @@
 
 <a class="skip-link" href="#results" onclick={(event) => {event.preventDefault(); document.getElementById('results')?.focus();}}>Skip to devices</a>
 <header class="site-header">
-  <button class="brand" type="button" onclick={reset} aria-label="cccc home"><span class="brand-mark" aria-hidden="true">c</span><span>cccc<span class="brand-subtitle">Capture Card Comparison Catalogue</span></span></button>
-  <nav class="header-links" aria-label="Database resources">
-    <a href="https://gitlab.com/corbet-web/cccc">Contribute</a>
-    <details class="downloads"><summary>Download data ↓</summary><div><a href="/devices.json" download>Complete JSON</a><a href="/devices.sqlite" download>SQLite database</a><a href="/overview.csv" download>Spreadsheet CSV</a><a href="/offers.csv" download>Seller offers CSV</a><a href="/claims.csv" download>HDCP / chipset CSV</a></div></details>
-    <span class="snapshot">Research snapshot <time id="researchDate" datetime={researchDate}>{researchDate}</time></span>
-  </nav>
+  <div class="bar">
+    <button class="brand" type="button" onclick={reset} aria-label="cccc home"><span class="brand-name">cccc</span><span class="brand-subtitle">Capture Card Comparison Catalogue</span></button>
+    <nav class="header-links" aria-label="Database resources">
+      <details class="downloads"><summary>Data ↓</summary><div><a href="/devices.json" download>Complete JSON</a><a href="/devices.sqlite" download>SQLite database</a><a href="/overview.csv" download>Spreadsheet CSV</a><a href="/offers.csv" download>Seller offers CSV</a><a href="/claims.csv" download>HDCP / chipset CSV</a></div></details>
+      <a class="hide-mobile" href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a>
+      <a class="btn-nav" href="https://gitlab.com/corbet-web/cccc">Contribute</a>
+    </nav>
+  </div>
 </header>
 
 <main class="workspace">
   <section class="catalogue-toolbar" aria-labelledby="pageTitle">
-    <div class="catalogue-heading"><h1 id="pageTitle">Capture cards</h1><p id="stats">{entries.length} devices · {sourceCount} sources <span class="price-feed-status" title="Historical observations are kept when a live price feed is unavailable. Freshness is assessed over one hour.">{priceSnapshot ? '· Price feed connected' : priceChecked ? '· Historical prices' : ''}</span></p></div>
-    <div class="search-box"><label class="sr-only" for="search">Search devices</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" value={filters.search} oninput={(event) => update('search', event.currentTarget.value)} placeholder="Search model, chipset, brand…" autocomplete="off" spellcheck="false" /></div>
-  </section>
-  <section class="locale-controls" aria-label="Country and language preferences">
-    <label for="countryPreference"><span>Price market</span><select id="countryPreference" value={preferences.country} onchange={(event) => changePreference('country', event.currentTarget.value)}><option value="auto">Automatic ({hintName})</option><option value="all">All markets</option>{#each countries as country}<option value={country.value}>{country.label}</option>{/each}</select></label>
-    <label for="languagePreference"><span>Language / number format</span><input id="languagePreference" list="languageOptions" value={preferences.language} onchange={(event) => changePreference('language', event.currentTarget.value)} aria-describedby="localeHelp" autocomplete="off" spellcheck="false" /><datalist id="languageOptions">{#each languageSuggestions as language}<option value={language}>{language === 'auto' ? 'Browser default' : language}</option>{/each}</datalist></label>
-    <p id="localeHelp">{locale.country ? `Price references for ${countryName} and unknown markets.` : 'Price references from all markets.'} Numbers and chat use {locale.language}; interface labels remain English. Country detection is approximate; shipping eligibility is unverified.</p>
-    {#if preferenceError}<p class="preference-error" role="alert">{preferenceError}</p>{/if}
+    <div class="catalogue-heading">
+      <h1 id="pageTitle">Capture cards</h1>
+      <p id="stats" class="stats"><span><b>{entries.length}</b> devices</span><span><b>{sourceCount}</b> sources</span><span>research <time id="researchDate" datetime={researchDate}>{researchDate}</time></span>{#if priceChecked}<span class="feed price-feed-status" class:live={!!priceSnapshot} title="Historical observations are kept when the live price feed is unavailable.">{priceSnapshot ? 'live prices' : 'historical prices'}</span>{/if}</p>
+    </div>
+    <div class="toolbar-controls">
+      <div class="search-box"><label class="sr-only" for="search">Search devices</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" value={filters.search} oninput={(event) => update('search', event.currentTarget.value)} placeholder="Search model, chipset, brand…" autocomplete="off" spellcheck="false" /></div>
+      <details class="locale">
+        <summary aria-label="Price market and number format" title={locale.country ? countryName : 'All markets'}>Market <b>{locale.country ?? 'All'}</b></summary>
+        <div class="locale-panel" role="group" aria-label="Country and language preferences">
+          <label for="countryPreference">Price market<select id="countryPreference" value={preferences.country} onchange={(event) => changePreference('country', event.currentTarget.value)}><option value="auto">Automatic ({hintName})</option><option value="all">All markets</option>{#each countries as country}<option value={country.value}>{country.label}</option>{/each}</select></label>
+          <label for="languagePreference">Number format<input id="languagePreference" list="languageOptions" value={preferences.language} onchange={(event) => changePreference('language', event.currentTarget.value)} aria-describedby="localeHelp" autocomplete="off" spellcheck="false" /><datalist id="languageOptions">{#each languageSuggestions as language}<option value={language}>{language === 'auto' ? 'Browser default' : language}</option>{/each}</datalist></label>
+          <p id="localeHelp">{locale.country ? `Offers for ${countryName}, plus offers with an unknown market.` : 'Offers from all markets.'} Numbers formatted as {locale.language}. Detection is approximate; shipping is not verified.</p>
+          {#if preferenceError}<p class="preference-error" role="alert">{preferenceError}</p>{/if}
+        </div>
+      </details>
+    </div>
   </section>
   <section class="quick-views" aria-label="Presets"><div id="presets" class="preset-list">{#each presets as preset}<button type="button" class="quick-view" class:active={activePreset(preset.changes)} data-preset={preset.id} onclick={() => filters = {...defaults, ...preset.changes}}>{preset.label}</button>{/each}</div></section>
   <div class="research-layout">
@@ -231,29 +241,29 @@
           </div></details>
         {/each}
       </form>
-      <p class="filter-footnote">Published claims. Check device conditions and sources.</p>
+      <p class="filter-footnote">Published claims, not measurements. Conditions and sources are in each device.</p>
     </aside>
     <section class="results-panel" aria-labelledby="resultsTitle">
       <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">Devices</h2><p id="resultCount" aria-live="polite" aria-atomic="true">{rows.length} of {entries.length} records{possibleCount ? ` · ${possibleCount} possible leads` : ''}</p></div><div class="result-actions">
         <button id="toggleFilters" class="button mobile-filter-toggle" type="button" aria-controls="filterPanel" aria-expanded={filtersOpen} onclick={() => filtersOpen = !filtersOpen}>☷ Filters</button>
-        <label class="sort-control" for="sort"><span>Sort</span><select id="sort" value={filters.sort} onchange={(event) => update('sort', event.currentTarget.value)}><option value="name">Name</option><option value="capture">Capture rate</option><option value="loop">Passthrough rate</option><option value="encoding">Onboard encoding</option><option value="price" disabled={!filters.currency}>{filters.currency ? `Price: low to high (${filters.currency})` : 'Price: choose a currency'}</option></select></label>
+        <label class="sort-control" for="sort"><span>Sort</span><select id="sort" value={filters.sort} onchange={(event) => update('sort', event.currentTarget.value)}><option value="evidence">Most documented</option><option value="name">Name</option><option value="capture">Capture rate</option><option value="loop">Passthrough rate</option><option value="encoding">Onboard encoding</option><option value="price" disabled={!filters.currency}>{filters.currency ? `Price: low to high (${filters.currency})` : 'Price: choose a currency'}</option></select></label>
         <button id="export" class="button export-button" type="button" onclick={exportView} disabled={!rows.length} title="Export filtered devices as CSV">CSV ↓</button>
       </div></div>
       <div id="chips" class="active-filters" aria-label="Active filters">{#each chips as chip}<button class="active-chip" data-clear={chip.key} aria-label={`Remove ${chip.label}`} onclick={() => update(chip.key, defaults[chip.key])}>{chip.label} ×</button>{/each}</div>
       <!-- svelte-ignore a11y_no_static_element_interactions, a11y_click_events_have_key_events (events delegate to native buttons and checkboxes) -->
       <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} hidden={!rows.length}>{@html resultTable(rows, new Set(selected), modeActive, locale.language)}</div>
       <div id="empty" class="empty-filters" hidden={!!rows.length}><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset onclick={reset}>Clear filters</button></div>
-      <p class="results-footnote">Prices are dated observations in their original currencies. Unknown markets stay visible; offer details and comparison include all recorded markets. Shipping and tax are shown with each offer.</p>
+      <p class="results-footnote">Prices are dated observations in their original currency. Shipping, tax and market are listed per offer. — means not established in the recorded sources.</p>
     </section>
   </div>
 </main>
 
-<footer class="site-footer"><span>cccc · Capture Card Comparison Catalogue</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></footer>
+<footer class="site-footer"><div class="bar"><span>cccc · data in Git, FSL-1.1-ALv2</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></div></footer>
 <ChatPanel catalogue={catalogue} displayedCatalogue={marketCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: rows.map(row => row.entry.device.id), selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />
 <div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{byId.get(id)!.device.brand} {byId.get(id)!.device.model}<button data-remove={id} aria-label={`Remove ${byId.get(id)!.device.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog id="detailDialog" bind:this={dialog} aria-labelledby="modalTitle" onclose={closeDialog} onclick={(event) => {if (event.target !== dialog) return; const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();}}>
-  <div class="dialog-head"><div><p class="eyebrow">Capture Card Comparison Catalogue</p><h2 id="modalTitle">{compareView ? 'Compare capture hardware' : device ? `${device.device.brand} ${device.device.model}` : ''}</h2></div><button id="modalClose" class="close-button" aria-label="Close device details" onclick={() => dialog.close()}>×</button></div>
+  <div class="dialog-head"><div><p class="eyebrow">{compareView ? `Comparing ${selected.length} devices` : device ? categoryLabels[device.device.category] ?? device.device.category : ''}</p><h2 id="modalTitle">{compareView ? 'Compare capture hardware' : device ? `${device.device.brand} ${device.device.model}` : ''}</h2></div><button id="modalClose" class="close-button" aria-label="Close device details" onclick={() => dialog.close()}>×</button></div>
   <div id="modalTabs" class="dialog-tabs" role="tablist" tabindex="-1" aria-label="Device information" hidden={compareView} onkeydown={tabKey}>{#each tabs as [key, label]}<button type="button" role="tab" id={`tab-${key}`} aria-controls="modalContent" aria-selected={tab === key} tabindex={tab === key ? 0 : -1} onclick={() => tab = key}>{label}</button>{/each}</div>
   <div id="modalContent" class="dialog-content" role={compareView ? 'region' : 'tabpanel'} aria-labelledby={compareView ? 'modalTitle' : `tab-${tab}`}>{@html detail}</div>
 </dialog>

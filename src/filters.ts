@@ -8,7 +8,7 @@ export interface State {
  uvc:boolean; vrr:boolean; chipset:boolean; status:string;
  currency:string; priceType:string; minPrice:string; maxPrice:string; sort:string;
 }
-export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,status:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'name'};
+export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,status:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'evidence'};
 export interface Entry {device:Device; facets:Facets; search:string; modes:Mode[]; peak4k:number|null}
 export interface Match {entry:Entry; matchingModes:Mode[]; possible:boolean; matchingOffers:Offer[]}
 export function prepare(devices:Device[]):Entry[]{return devices.map(device=>({device,facets:deriveFacets(device),search:normalize(JSON.stringify(device)),modes:device.specs.capture_modes??[],peak4k:peak(device.specs.capture_modes??[])}))}
@@ -103,12 +103,14 @@ export function matchEntry(e:Entry,s:State):Match|null{
  if((s.currency||s.minPrice!==''||s.maxPrice!==''||s.priceType&&s.priceType!=='missing')&&!matchingOffers.length)return null;
  return {entry:e,matchingModes:modeFilter?matchingModes:e.modes,possible,matchingOffers};
 }
+const evidenceRank:Record<string,number>={documented:0,partial:1,unverified_lead:2};
 export function query(entries:Entry[],s:State):Match[]{
  const out=entries.map(e=>matchEntry(e,s)).filter((x):x is Match=>x!=null);
  const missingLast=(a:number|null,b:number|null,desc=false)=>a==null?b==null?0:1:b==null?-1:(a-b)*(desc?-1:1);
  const price=(r:Match)=>{const n=r.matchingOffers.filter(o=>o.amount!=null).map(o=>o.amount!);return n.length?Math.min(...n):null};
  return out.sort((a,b)=>{
   let cmp=0;
+  if(s.sort==='evidence')cmp=(evidenceRank[a.entry.device.research_status]??3)-(evidenceRank[b.entry.device.research_status]??3)||missingLast(a.entry.peak4k,b.entry.peak4k,true);
   if(s.sort==='capture')cmp=missingLast(a.entry.peak4k,b.entry.peak4k,true);
   if(s.sort==='loop')cmp=missingLast(a.entry.facets.passthrough4k,b.entry.facets.passthrough4k,true);
   if(s.sort==='price'&&s.currency)cmp=missingLast(price(a),price(b));
