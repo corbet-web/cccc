@@ -1,25 +1,35 @@
-// Official zero-priced chat-completion models, checked 2026-10-11:
-// https://docs.opencode.ai/docs/zen/#pricing . Unknown models fail closed.
-export const freeModels = [
-  { value: 'space-bunny-free', name: 'Space Bunny Free' },
-  { value: 'big-pickle', name: 'Big Pickle' },
-  { value: 'mimo-v2.6-flash-free', name: 'MiMo V2.6 Flash Free' },
-  { value: 'longcat-2.5-preview-free', name: 'LongCat 2.5 Preview Free' },
+// Free chat-completion models, checked 2026-10-12. Only these ids are ever requested.
+// Groq: https://console.groq.com/docs/rate-limits (free plan, per-model daily quota).
+// OpenRouter: ids ending in ":free" have zero pricing in https://openrouter.ai/api/v1/models .
+export type ProviderId = 'groq' | 'openrouter';
+export interface FreeModel { value: string; name: string; provider: ProviderId; effort?: string }
+export const providers = {
+  groq: { name: 'Groq', base: 'https://api.groq.com/openai/v1' },
+  openrouter: { name: 'OpenRouter', base: 'https://openrouter.ai/api/v1' },
+} as const;
+/** Order is the "auto" chain. Reasoning effort is capped to stay inside Groq's tokens-per-minute quota. */
+export const freeModels: FreeModel[] = [
+  { value: 'openai/gpt-oss-120b', name: 'GPT-OSS 120B', provider: 'groq', effort: 'low' },
+  { value: 'qwen/qwen3.8-27b', name: 'Qwen3.8 27B', provider: 'groq', effort: 'none' },
+  { value: 'openai/gpt-oss-20b', name: 'GPT-OSS 20B', provider: 'groq', effort: 'low' },
+  { value: 'nvidia/nemotron-3-super-120b-a12b:free', name: 'Nemotron 3 Super 120B', provider: 'openrouter' },
+  { value: 'nvidia/nemotron-3-ultra-550b-a55b:free', name: 'Nemotron 3 Ultra 550B', provider: 'openrouter' },
+  { value: 'google/gemma-4-31b-it:free', name: 'Gemma 4 31B', provider: 'openrouter' },
 ];
-export const directEndpoint = 'https://opencode.ai/zen/v1';
+export const autoModel = { value: 'auto', name: 'Auto (free)' };
+export const openrouterEndpoint = providers.openrouter.base;
 export const defaultEndpoint = '/api/ai';
 export const responseTokenLimits = [512, 1024, 2048, 4096];
-export const freeRestrictionCode = 'opencode_free_restricted';
-export const freeRestrictionMessage = 'OpenCode Free currently permits use only within OpenCode. Website inference is unavailable.';
+export const exhaustedCode = 'cccc_free_capacity_exhausted';
+export const exhaustedMessage = 'Shared free capacity is used up. Try again later or connect your own OpenRouter account in Settings.';
+export const unavailableMessage = 'Shared free chat is not configured. Connect your own OpenRouter account in Settings.';
+export const servedHeaders = { provider: 'x-cccc-provider', model: 'x-cccc-model' };
 
-/** Recognize only the known restriction; arbitrary provider text is never UI copy. */
-export function isFreeRestriction(value: unknown): boolean {
-  if (!value || typeof value !== 'object') return false;
-  const error = (value as { error?: unknown }).error;
-  if (!error || typeof error !== 'object') return false;
-  const detail = error as { code?: unknown; type?: unknown; message?: unknown };
-  return detail.code === freeRestrictionCode ||
-    (detail.type === 'FreeTierError' && detail.message === "OpenCode's free tier can only be used from within OpenCode");
+export const isFreeModel = (id: unknown): id is string => freeModels.some(model => model.value === id);
+/** Provider and display name of an allowlisted model, for "via Groq · GPT-OSS 120B". */
+export function servedLabel(provider: unknown, model: unknown): string {
+  const known = freeModels.find(item => item.value === model && item.provider === provider);
+  return known ? `${providers[known.provider].name} · ${known.name}` : '';
 }
 
 /** Resolve a same-site base path or explicit HTTPS provider; never URL credentials. */
