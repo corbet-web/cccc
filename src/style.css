@@ -419,6 +419,7 @@ button.device-name:hover .device-model { color: var(--accent); }
   display: grid; justify-items: center; gap: 10px; padding: 64px 20px;
   border: 1px dashed var(--border-strong); border-radius: var(--radius); text-align: center;
 }
+.loading-state { min-height: 60vh; align-content: center; }
 .empty-filters h3 { font-size: 16px; color: var(--text-bright); }
 .empty-filters p { color: var(--text-dim); }
 

@@ -1,15 +1,23 @@
 <script lang="ts">
   import {onMount, tick} from 'svelte';
-  import {categoryLabels, type Dataset} from '../model.ts';
+  import {categoryLabels, type Dataset, type Device} from '../model.ts';
   import ChatPanel from '../chat/ChatPanel.svelte';
   import {fetchPrices, overlayPrices, type PriceSnapshot} from '../prices.ts';
   import {prepare, query, defaults, type State} from '../filters.ts';
-  import {groups, type Control} from '../controls.ts';
+  import {entriesFromIndex, withDevices, type CatalogueIndex, type Manifest} from '../slim.ts';
+  import {groups, presets, type Control} from '../controls.ts';
   import {resultTable, overview, modeTable, offerCards, evidence, sources, comparison, exportCSV} from '../render.ts';
   import {defaultPreferences, loadPreferences, savePreferences, resolvePreferences, validatedPreferences, countryOptions, fetchCountryHint, offersForCountry, type Preferences} from '../preferences.ts';
 
-  let {data}: {data: {catalogue: Dataset}} = $props();
-  const catalogue = $derived(data.catalogue);
+  let {data}: {data: {summary: {records: number; sources: number; checkedAt: string}}} = $props();
+  const summary = $derived(data.summary);
+  const priceMaxAge = 60 * 60 * 1000;
+  let manifest = $state.raw<Manifest | null>(null);
+  let index = $state.raw<CatalogueIndex | null>(null);
+  let loadState = $state<'loading' | 'ready' | 'error'>('loading');
+  let details = $state.raw<Record<string, Device>>({});
+  let detailError = $state('');
+  let detailAttempt = $state(0);
   let priceSnapshot = $state<PriceSnapshot | null>(null);
   let priceChecked = $state(false);
   let priceNow = $state(Date.now());
@@ -23,11 +31,13 @@
   const countryName = $derived(countries.find(country => country.value === locale.country)?.label ?? 'unknown');
   const hintName = $derived(countries.find(country => country.value === countryHint)?.label ?? 'country unknown');
   const languageSuggestions = ['auto', 'en', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'pl', 'ru', 'uk', 'tr', 'ar', 'hi', 'zh', 'ja', 'ko', 'sv', 'da', 'fi', 'no', 'cs'];
-  const pricedCatalogue = $derived({...catalogue, devices: overlayPrices(catalogue.devices, priceSnapshot, priceNow, 60 * 60 * 1000)});
-  const marketCatalogue = $derived({...pricedCatalogue, devices: pricedCatalogue.devices.map(device => ({...device, offers: offersForCountry(device.offers, locale.country)}))});
-  const entries = $derived(prepare(marketCatalogue.devices));
-  const byId = $derived(new Map(prepare(pricedCatalogue.devices).map(entry => [entry.device.id, entry])));
-  const filterGroups = $derived(groups(pricedCatalogue.devices));
+  // The index carries facets and search text, so prices and market only swap the devices.
+  const baseEntries = $derived(index ? entriesFromIndex(index) : []);
+  const pricedDevices = $derived(overlayPrices(baseEntries.map(entry => entry.device), priceSnapshot, priceNow, priceMaxAge));
+  const entries = $derived(withDevices(baseEntries, pricedDevices.map(device => ({...device, offers: offersForCountry(device.offers, locale.country)}))));
+  const byId = $derived(new Map(baseEntries.map(entry => [entry.device.id, entry])));
+  const detailEntries = $derived(new Map(prepare(overlayPrices(Object.values(details), priceSnapshot, priceNow, priceMaxAge)).map(entry => [entry.device.id, entry])));
+  const filterGroups = $derived(groups(pricedDevices));
   const controls = $derived(new Map(filterGroups.flatMap(group => group.controls).map(control => [control.key, control])));
   const keys = Object.keys(defaults) as (keyof State)[];
   let filters = $state<State>({...defaults});
@@ -41,26 +51,19 @@
   let dialog: HTMLDialogElement;
   let returnFocus: HTMLElement | null = null;
   const rows = $derived(query(entries, filters));
-  const device = $derived(deviceId ? byId.get(deviceId) : undefined);
+  const listed = $derived(deviceId ? byId.get(deviceId) : undefined);
+  const device = $derived(deviceId ? detailEntries.get(deviceId) : undefined);
+  const needed = $derived(compareView ? selected : deviceId ? [deviceId] : []);
+  const pending = $derived(needed.some(id => !details[id]));
   const possibleCount = $derived(rows.filter(row => row.possible).length);
   const modeActive = $derived(!!(filters.resolution || filters.fps || filters.format || filters.path || filters.bitDepth || filters.modeHDR));
-  const sourceCount = $derived(new Set(catalogue.devices.flatMap(device => device.sources.map(source => source.url))).size);
-  const researchDate = $derived(String(catalogue.metadata.checked_at ?? ''));
-  const presets: {id: string; label: string; changes: Partial<State>}[] = [
-    {id: 'all', label: 'All records', changes: {}},
-    {id: 'baseline', label: '4K60 HDMI loop', changes: {passthrough: '60', loopKind: 'hdmi'}},
-    {id: '4k60', label: '4K60 capture', changes: {resolution: '2160', fps: '60'}},
-    {id: 'high', label: 'High refresh 4K', changes: {resolution: '2160', fps: '61'}},
-    {id: 'usb', label: 'Encoded USB', changes: {path: 'usb', encoding: 'h26', format: 'h26'}},
-    {id: 'local', label: 'Local H.265', changes: {path: 'local', format: 'h265'}},
-    {id: 'hdcp', label: 'HDCP observations', changes: {hdcp: 'forum'}},
-  ];
+  const researchDate = $derived(summary.checkedAt);
   const tabs = $derived(device ? [
     ['overview', 'Overview'], ['modes', `Capture modes (${device.modes.length})`],
     ['offers', `Offers (${device.device.offers.length})`], ['evidence', 'HDCP & chipset'],
     ['sources', `Sources (${device.device.sources.length})`],
   ] : []);
-  const detail = $derived(compareView ? comparison(selected.map(id => byId.get(id)!), locale.language) : !device ? '' :
+  const detail = $derived(pending ? '' : compareView ? comparison(selected.map(id => detailEntries.get(id)!), locale.language) : !device ? '' :
     tab === 'modes' ? modeTable(device) : tab === 'offers' ? offerCards(device, locale.language) :
     tab === 'evidence' ? evidence(device) : tab === 'sources' ? sources(device) : overview(device));
   const chips = $derived(keys.filter(key => key !== 'sort' && filters[key] !== defaults[key]).map(key => {
@@ -71,6 +74,43 @@
     return {key, label};
   }));
 
+  async function getJSON<T>(url: string, init?: RequestInit): Promise<T> {
+    const response = await fetch(url, {headers: {Accept: 'application/json'}, ...init});
+    if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+    return await response.json() as T;
+  }
+  async function loadIndex(fresh = false) {
+    loadState = 'loading';
+    try {
+      // A retry bypasses the short manifest cache: a new deploy replaces the hashed index URL.
+      manifest = await getJSON<Manifest>('/api/v1/manifest.json', fresh ? {cache: 'reload'} : undefined);
+      index = await getJSON<CatalogueIndex>(manifest.index_url);
+      restoreHash(); ready = true; loadState = 'ready';
+    } catch {if (fresh) loadState = 'error'; else return loadIndex(true);}
+  }
+  const inflight = new Map<string, Promise<Device>>();
+  function fetchDevice(id: string): Promise<Device> {
+    let request = inflight.get(id);
+    if (!request) {
+      const get = () => getJSON<Device>(`${manifest!.devices_url}${encodeURIComponent(id)}.json`);
+      // A deploy since this page loaded moves the device files; refresh the manifest once and retry.
+      request = get().catch(async () => {manifest = await getJSON<Manifest>('/api/v1/manifest.json', {cache: 'reload'}); return get();})
+        .then(record => {details = {...details, [id]: record}; return record;});
+      inflight.set(id, request);
+      request.catch(() => inflight.delete(id));
+    }
+    return request;
+  }
+  // The chat tools need every record; the full snapshot loads once, when the chat opens.
+  let snapshot: Promise<Dataset> | null = null;
+  function loadFullCatalogue(): Promise<Dataset> {
+    snapshot ??= getJSON<Dataset>(manifest!.dataset_url);
+    snapshot.catch(() => {snapshot = null;});
+    return snapshot;
+  }
+  function chatCatalogue(full: Dataset): Dataset {
+    return {...full, devices: overlayPrices(full.devices, priceSnapshot, priceNow, priceMaxAge).map(device => ({...device, offers: offersForCountry(device.offers, locale.country)}))};
+  }
   function normalize(next: State): State {
     if (!next.currency) {next.minPrice = ''; next.maxPrice = ''; if (next.sort === 'price') next.sort = defaults.sort;}
     return next;
@@ -127,6 +167,7 @@
     await tick(); document.querySelector<HTMLInputElement>(`[data-compare="${CSS.escape(id)}"]`)?.focus();
   }
   function restoreHash() {
+    if (!index) return;
     const params = new URLSearchParams(location.hash.slice(1));
     const next = {...defaults};
     for (const key of keys) {
@@ -160,7 +201,7 @@
   onMount(() => {
     browserLanguages = [...navigator.languages];
     try {preferences = loadPreferences(window.localStorage);} catch {preferences = {...defaultPreferences};}
-    restoreHash(); ready = true;
+    void loadIndex();
     if (preferences.country === 'auto') void detectCountry();
     let disposed = false;
     const refreshPrices = async () => {const snapshot = await fetchPrices('/api/v1/prices'); if (disposed) return; if (snapshot) priceSnapshot = snapshot; priceNow = Date.now(); priceChecked = true;};
@@ -171,6 +212,15 @@
     const updateLanguages = () => {browserLanguages = [...navigator.languages];};
     window.addEventListener('languagechange', updateLanguages);
     return () => {disposed = true; ready = false; clearInterval(priceTimer); window.removeEventListener('hashchange', restore); window.removeEventListener('languagechange', updateLanguages); document.body.classList.remove('filters-open');};
+  });
+  $effect(() => {
+    const missing = needed.filter(id => !details[id]);
+    void detailAttempt;
+    if (!missing.length) {detailError = ''; return;}
+    let stale = false;
+    detailError = '';
+    Promise.all(missing.map(fetchDevice)).catch(() => {if (!stale) detailError = 'The device details could not be loaded.';});
+    return () => {stale = true;};
   });
   $effect(() => {
     if (!ready) return;
@@ -186,6 +236,7 @@
 </script>
 
 <svelte:head>
+  <link rel="preload" href="/api/v1/manifest.json" as="fetch" crossorigin="anonymous" />
   <title>cccc — Capture Card Comparison Catalogue</title>
   <meta name="description" content="Compare capture cards, documented video modes, passthrough, HDR, onboard encoding, chipset evidence and dated seller prices. A community catalogue maintained in Git." />
 </svelte:head>
@@ -206,7 +257,7 @@
   <section class="catalogue-toolbar" aria-labelledby="pageTitle">
     <div class="catalogue-heading">
       <h1 id="pageTitle">Capture cards</h1>
-      <p id="stats" class="stats"><span><b>{entries.length}</b> devices</span><span><b>{sourceCount}</b> sources</span><span>research <time id="researchDate" datetime={researchDate}>{researchDate}</time></span>{#if priceChecked}<span class="feed price-feed-status" class:live={!!priceSnapshot} title="Historical observations are kept when the live price feed is unavailable.">{priceSnapshot ? 'live prices' : 'historical prices'}</span>{/if}</p>
+      <p id="stats" class="stats"><span><b>{summary.records}</b> devices</span><span><b>{summary.sources}</b> sources</span><span>research <time id="researchDate" datetime={researchDate}>{researchDate}</time></span>{#if priceChecked}<span class="feed price-feed-status" class:live={!!priceSnapshot} title="Historical observations are kept when the live price feed is unavailable.">{priceSnapshot ? 'live prices' : 'historical prices'}</span>{/if}</p>
     </div>
     <div class="toolbar-controls">
       <div class="search-box"><label class="sr-only" for="search">Search devices</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" value={filters.search} oninput={(event) => update('search', event.currentTarget.value)} placeholder="Search model, chipset, brand…" autocomplete="off" spellcheck="false" /></div>
@@ -244,27 +295,31 @@
       <p class="filter-footnote">Published claims, not measurements. Conditions and sources are in each device.</p>
     </aside>
     <section class="results-panel" aria-labelledby="resultsTitle">
-      <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">Devices</h2><p id="resultCount" aria-live="polite" aria-atomic="true">{rows.length} of {entries.length} records{possibleCount ? ` · ${possibleCount} possible leads` : ''}</p></div><div class="result-actions">
+      <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">Devices</h2><p id="resultCount" aria-live="polite" aria-atomic="true">{loadState === 'ready' ? `${rows.length} of ${entries.length}` : summary.records} records{possibleCount ? ` · ${possibleCount} possible leads` : ''}</p></div><div class="result-actions">
         <button id="toggleFilters" class="button mobile-filter-toggle" type="button" aria-controls="filterPanel" aria-expanded={filtersOpen} onclick={() => filtersOpen = !filtersOpen}>☷ Filters</button>
         <label class="sort-control" for="sort"><span>Sort</span><select id="sort" value={filters.sort} onchange={(event) => update('sort', event.currentTarget.value)}><option value="evidence">Most documented</option><option value="name">Name</option><option value="capture">Capture rate</option><option value="loop">Passthrough rate</option><option value="encoding">Onboard encoding</option><option value="price" disabled={!filters.currency}>{filters.currency ? `Price: low to high (${filters.currency})` : 'Price: choose a currency'}</option></select></label>
         <button id="export" class="button export-button" type="button" onclick={exportView} disabled={!rows.length} title="Export filtered devices as CSV">CSV ↓</button>
       </div></div>
       <div id="chips" class="active-filters" aria-label="Active filters">{#each chips as chip}<button class="active-chip" data-clear={chip.key} aria-label={`Remove ${chip.label}`} onclick={() => update(chip.key, defaults[chip.key])}>{chip.label} ×</button>{/each}</div>
       <!-- svelte-ignore a11y_no_static_element_interactions, a11y_click_events_have_key_events (events delegate to native buttons and checkboxes) -->
-      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} hidden={!rows.length}>{@html resultTable(rows, new Set(selected), modeActive, locale.language)}</div>
-      <div id="empty" class="empty-filters" hidden={!!rows.length}><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset onclick={reset}>Clear filters</button></div>
+      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} hidden={loadState !== 'ready' || !rows.length}>{@html resultTable(rows, new Set(selected), modeActive, locale.language)}</div>
+      <div id="loading" class="empty-filters loading-state" hidden={loadState === 'ready'}>
+        {#if loadState === 'error'}<h3>The catalogue could not be loaded</h3><p role="alert">Check your connection and try again.</p><button class="button button-primary" type="button" onclick={() => void loadIndex(true)}>Try again</button>
+        {:else}<h3 role="status">Loading {summary.records} devices…</h3><noscript><p>cccc lists {summary.records} capture cards and related video hardware. JavaScript is required to search and filter; the complete data is in the Data menu (JSON, SQLite, CSV).</p></noscript>{/if}
+      </div>
+      <div id="empty" class="empty-filters" hidden={loadState !== 'ready' || !!rows.length}><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset onclick={reset}>Clear filters</button></div>
       <p class="results-footnote">Prices are dated observations in their original currency. Shipping, tax and market are listed per offer. — means not established in the recorded sources.</p>
     </section>
   </div>
 </main>
 
 <footer class="site-footer"><div class="bar"><span>cccc · data in Git, FSL-1.1-ALv2</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></div></footer>
-<ChatPanel catalogue={catalogue} displayedCatalogue={marketCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: rows.map(row => row.entry.device.id), selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />
+<ChatPanel loadCatalogue={loadFullCatalogue} displayedCatalogue={chatCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: rows.map(row => row.entry.device.id), selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />
 <div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{byId.get(id)!.device.brand} {byId.get(id)!.device.model}<button data-remove={id} aria-label={`Remove ${byId.get(id)!.device.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog id="detailDialog" bind:this={dialog} aria-labelledby="modalTitle" onclose={closeDialog} onclick={(event) => {if (event.target !== dialog) return; const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();}}>
-  <div class="dialog-head"><div><p class="eyebrow">{compareView ? `Comparing ${selected.length} devices` : device ? categoryLabels[device.device.category] ?? device.device.category : ''}</p><h2 id="modalTitle">{compareView ? 'Compare capture hardware' : device ? `${device.device.brand} ${device.device.model}` : ''}</h2></div><button id="modalClose" class="close-button" aria-label="Close device details" onclick={() => dialog.close()}>×</button></div>
+  <div class="dialog-head"><div><p class="eyebrow">{compareView ? `Comparing ${selected.length} devices` : listed ? categoryLabels[listed.device.category] ?? listed.device.category : ''}</p><h2 id="modalTitle">{compareView ? 'Compare capture hardware' : listed ? `${listed.device.brand} ${listed.device.model}` : ''}</h2></div><button id="modalClose" class="close-button" aria-label="Close device details" onclick={() => dialog.close()}>×</button></div>
   <div id="modalTabs" class="dialog-tabs" role="tablist" tabindex="-1" aria-label="Device information" hidden={compareView} onkeydown={tabKey}>{#each tabs as [key, label]}<button type="button" role="tab" id={`tab-${key}`} aria-controls="modalContent" aria-selected={tab === key} tabindex={tab === key ? 0 : -1} onclick={() => tab = key}>{label}</button>{/each}</div>
-  <div id="modalContent" class="dialog-content" role={compareView ? 'region' : 'tabpanel'} aria-labelledby={compareView ? 'modalTitle' : `tab-${tab}`}>{@html detail}</div>
+  <div id="modalContent" class="dialog-content" role={compareView ? 'region' : 'tabpanel'} aria-labelledby={compareView ? 'modalTitle' : `tab-${tab}`} aria-busy={pending && !detailError}>{#if detailError}<p class="muted" role="alert">{detailError}</p><button class="button" type="button" onclick={() => detailAttempt++}>Try again</button>{:else if pending}<p class="muted" role="status">Loading details…</p>{:else}{@html detail}{/if}</div>
 </dialog>
 <div id="notice" class="notice" role="status" aria-live="polite" aria-atomic="true">{notice}</div>

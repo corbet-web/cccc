@@ -12,7 +12,7 @@ All filtering, sorting and comparison run in your browser. Capture resolution, f
 
 Choose a native currency for price budgets or sorting. Currency, price type and budget must match **one offer**; shipping, tax, variants and observation dates remain attached. Open a row for complete evidence, or compare up to four records. Filters and selections are shareable in the URL. JSON, CSV and SQLite downloads preserve the full research.
 
-Search includes negative and uncertain statements. Structured filters require positive evidence. [Interpretation guide](docs/data.md).
+Website search covers brand, model, category, origin, chipset names, aliases, host OS, inputs and capture formats; the CLI and MCP search the full records, including negative and uncertain statements. Structured filters require positive evidence. [Interpretation guide](docs/data.md).
 
 ## CLI for people and agents
 
@@ -66,6 +66,8 @@ Published snapshots are generated, **not an editable database**, and are not com
 
 - `/api/v1/manifest.json`: revision, hash, record count and immutable dataset URL.
 - `/api/v1/snapshots/<sha256>.json`: full catalogue, cached immutably.
+- `/api/v1/index/<sha256>.json`: compact index (identity, facets, capture modes, offers, search text) that the website loads first; no sources, notes, claims or spec prose.
+- `/api/v1/devices/<dataset-hash-prefix>/<id>.json`: one full record, fetched when a detail or comparison view opens. The manifest's `index_url` and `devices_url` locate both.
 - `/api/v1/schema.json`: contribution structure.
 
 A dirty build sets `source_revision` to null and marks `source_dirty`; publish only a clean build. Generate and commit a changed snapshot with its YAML inputs, then rebuild from that clean commit. Browser and CLI read the same published catalogue.

@@ -6,6 +6,9 @@
 - Redesign the website on the corbet.ch foss/v1 design tokens (vendored): mono identity, quieter unknowns, compact market control, phone cards without empty fields.
 - Add the `evidence` sort (documented, partial, lead; then peak 4K capture) and make it the default for the website, CLI and MCP.
 
+- Stop embedding the dataset in the prerendered page (8.9 MB, 927 KB gzip). The website fetches the manifest, then an immutable compact index (`/api/v1/index/<sha256>.json`, 140 KB gzip); detail and comparison views fetch `/api/v1/devices/<dataset-hash-prefix>/<id>.json`, and the chat loads the full snapshot when it opens.
+- Website search now covers brand, model, category, origin, chipset names, aliases, host OS, inputs and capture formats instead of every character of the record. The CLI and MCP still search the full records.
+
 ## 0.3.0
 
 - Move the CLI, MCP server and build to TypeScript/Deno; publish `@corbet-labs/cccc` on JSR with the `cccc` command.

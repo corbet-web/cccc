@@ -12,7 +12,7 @@
   import { markdown } from './markdown.ts';
   import { completeConnect, pendingCallback } from './byok.ts';
 
-  let { catalogue, context, endpoint, prices = null, displayedCatalogue = catalogue }: { catalogue: Dataset; context: ChatContext; endpoint?: string; prices?: PriceSnapshot | null; displayedCatalogue?: Dataset } = $props();
+  let { loadCatalogue, context, endpoint, prices = null, displayedCatalogue = (full: Dataset) => full }: { loadCatalogue: () => Promise<Dataset>; context: ChatContext; endpoint?: string; prices?: PriceSnapshot | null; displayedCatalogue?: (catalogue: Dataset) => Dataset } = $props();
   let open = $state(false);
   let draft = $state('');
   let settings = $state(false);
@@ -36,7 +36,8 @@
     view = { ...view, loading: true, error: '', errorCode: '' };
     let signInError = '';
     try {
-      const {browserTransport} = await import('./browser.ts');
+      // The full catalogue is only needed once the chat opens, so it loads here with the SDK.
+      const [{browserTransport}, catalogue] = await Promise.all([import('./browser.ts'), loadCatalogue()]);
       if (disposed) return;
       const createModel = (id: string) => createConversation(id, { wasm: wasmUrl });
       let storage: Storage | undefined;
@@ -44,7 +45,7 @@
       const session = sessionStore();
       try { await completeConnect({ page: location, replace: url => history.replaceState(null, '', url), fetcher: fetch, local: storage, session }); }
       catch (error) { signInError = error instanceof Error ? error.message : 'OpenRouter sign-in failed.'; }
-      controller = new ChatController(browserTransport({ catalogue: () => catalogue, displayedCatalogue: () => displayedCatalogue, prices: () => prices, createModel, endpoint, storage, session }), createModel, next => { view = next; });
+      controller = new ChatController(browserTransport({ catalogue: () => catalogue, displayedCatalogue: () => displayedCatalogue(catalogue), prices: () => prices, createModel, endpoint, storage, session }), createModel, next => { view = next; });
       await controller.connect();
       if (signInError) view = { ...view, error: signInError };
     } catch (error) {
