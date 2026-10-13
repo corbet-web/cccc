@@ -8,6 +8,13 @@
   status = 301
   force = true
 
+# c4.corbet.ch is the memorable alias of the C4 brand; it forwards to the canonical host.
+[[redirects]]
+  from = "https://c4.corbet.ch/*"
+  to = "https://cccc.corbet.ch/:splat"
+  status = 301
+  force = true
+
 [build]
   publish = "dist"
   functions = "netlify/functions"
