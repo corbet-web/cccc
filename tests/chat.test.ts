@@ -179,14 +179,14 @@ test('relay without free capacity stays excluded and preserves storage warnings'
   assert.equal(calls, 3); controller.dispose();
 });
 
-test('rate_limited from Pollinations ends the turn with no fallback to another provider', async () => {
+test('rate_limited from Pollinations is retried on Pollinations only, then ends the turn without another provider', async () => {
   let calls = 0;
   const { fetcher } = baseFetcher({ chat: async () => { calls++; return Response.json({ error: { message: 'slow down' } }, { status: 429 }); } });
-  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, fetcher }), factory, () => {});
+  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, fetcher, rateLimitPauseMs: 1 }), factory, () => {});
   await controller.connect(); await controller.send('A fixture request.', context);
   assert.equal(controller.view.snapshot!.turns[0].status, 'failed');
   assert.equal(controller.view.errorCode, 'rate_limited');
-  assert.equal(calls, 1, 'no automatic fallback between providers');
+  assert.equal(calls, 3, 'two same-provider retries, no fallback to another provider');
   controller.dispose();
 });
 

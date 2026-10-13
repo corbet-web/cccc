@@ -53,6 +53,8 @@ function relayProvider(baseURL: string, fetcher: typeof fetch, listed: { value: 
 
 export function browserTransport(options: {
   catalogue: () => Dataset;
+  /** Pause before retrying a rate-limited free provider (tests shorten it). */
+  rateLimitPauseMs?: number;
   displayedCatalogue?: () => Dataset;
   prices?: () => PriceSnapshot | null;
   createModel: ConversationFactory;
@@ -254,7 +256,7 @@ export function browserTransport(options: {
         past = replay.snapshot().turns.map(turn => ({ status: turn.status, user_text: turn.user_text, text: turn.text }));
       } finally { replay.free(); }
       const tools = localTools(createChatTools(options.catalogue(), context, options.prices?.(), options.displayedCatalogue?.()));
-      const agent = createBrowserAgent({ provider, tools, system: chatInstructions, maxOutputTokens: 2048, rateLimitRetries: 2 });
+      const agent = createBrowserAgent({ provider, tools, system: chatInstructions, maxOutputTokens: 2048, rateLimitRetries: 2, rateLimitPauseMs: options.rateLimitPauseMs });
       const controller = new AbortController();
       active.set(id, controller);
       const abort = () => controller.abort();
