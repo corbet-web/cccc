@@ -39,7 +39,8 @@ export const aja: Extractor = page => {
   return out;
 };
 
-/** I-O DATA product pages print the model (型番), JAN code and list price (価格, tax included with the tax-excluded figure in parens) in a spec table. */export const iodata: Extractor = page => {
+/** I-O DATA product pages print the model (型番), JAN code and list price (価格, tax included with the tax-excluded figure in parens) in a spec table. */
+export const iodata: Extractor = page => {
   const {document} = parseHTML(page.body), out: PriceCandidate[] = [];
   for (const row of document.querySelectorAll('tr')) {
     const cells = [...row.querySelectorAll('td')];
@@ -57,12 +58,35 @@ export const aja: Extractor = page => {
   return out;
 };
 
+/** The product name before the tagline: entities decoded, trademark signs and parens dropped (their words stay, so an edition suffix still has to match). */
+export function productNameBeforeTagline(raw: string): string {
+  return decodeEntities(raw).replace(/&/g, ' and ').split('|')[0].replace(/[™®]/g, '').replace(/[()[\]]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * ClearClick names the product in og:title ("Name™ (Edition) | tagline", entities escaped) with the USD price in price
+ * meta tags. The visible page text shows a market-converted figure, so only the meta price counts.
+ */
+export const clearclick: Extractor = page => {
+  const {document} = parseHTML(page.body);
+  const meta = (key: string) => document.querySelector(`meta[property="${key}"], meta[name="${key}"], meta[itemprop="${key}"]`)?.getAttribute('content')?.trim();
+  const amount = parseAmount(meta('product:price:amount') ?? meta('og:price:amount') ?? meta('price') ?? '');
+  const currency = meta('product:price:currency') ?? meta('og:price:currency') ?? meta('priceCurrency');
+  if (amount == null || !currency || !/^[A-Z]{3}$/.test(currency)) return [];
+  const name = productNameBeforeTagline(meta('og:title') ?? pageTitle(page.body));
+  if (!name) return [];
+  const u = new URL(page.url), last = u.pathname.split('/').filter(Boolean).pop();
+  return [{name, slug: last && !/^\d+$/.test(last) ? last.replace(/\.[a-z]{3,4}$/, '') : undefined, brand: 'ClearClick',
+    amount, currency, tax: 'unspecified', method: 'meta'}];
+};
+
 export interface BrandExtractor {host: RegExp; extract: Extractor}
 /** Brand readers by page host. Generic JSON-LD and meta readers run on every manufacturer page in addition. */
 export const BRAND_EXTRACTORS: BrandExtractor[] = [
   {host: /(?:^|\.)blackmagicdesign\.com$/, extract: blackmagic},
   {host: /(?:^|\.)aja\.com$/, extract: aja},
   {host: /(?:^|\.)iodata\.jp$/, extract: iodata},
+  {host: /(?:^|\.)clearclick\.com$/, extract: clearclick},
 ];
 export function brandExtractor(url: string): Extractor | null {
   const host = new URL(url).hostname;

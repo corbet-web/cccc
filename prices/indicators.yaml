@@ -2987,10 +2987,12 @@ indicators:
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: clearclick-4k-hd-video-capture-box-2-0
-    kind: unknown
+    kind: list
+    amount: 186
+    currency: USD
     source_url: https://www.clearclick.com/products/4k-hd-video-capture-box-2-0-second-generation-record-audio-and-4k-video-from-4k-hdmi-sources-saves-onto-usb-flash-drive-or-microsd-card
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-4k-hd-video-capture-box-extreme
     kind: list
     amount: 127
@@ -2999,10 +3001,12 @@ indicators:
     observed_at: 2026-10-13
     method: meta
   - device_id: clearclick-4k-hd-video-capture-box-ultimate-usb-edition
-    kind: unknown
+    kind: list
+    amount: 170
+    currency: USD
     source_url: https://www.clearclick.com/products/4k-hd-video-capture-box-ultimate-usb-edition-record-live-stream-4k30-or-1080p-from-4k60-hdr-hdmi-gaming-systems-camcorders-dslrs
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-4k-hdmi-capture-card
     kind: list
     amount: 60
@@ -3011,30 +3015,40 @@ indicators:
     observed_at: 2026-10-13
     method: meta
   - device_id: clearclick-av-to-hdmi-converter-3-0
-    kind: unknown
+    kind: list
+    amount: 43
+    currency: USD
     source_url: https://www.clearclick.com/products/clearclick-av-to-hdmi-converter-3-0-third-generation-converts-rca-or-s-video-to-1080p-hdmi-upscaler-with-remote-control-for-image-adjustment-for-vhs-vcr-camcorder-dvd-tv-gaming-systems-works-with-pal-ntsc
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-av2hd-converter-2-0
-    kind: unknown
+    kind: list
+    amount: 102
+    currency: USD
     source_url: https://www.clearclick.com/products/av2hd-converter-2-0-second-generation-convert-record-video-from-av-rca-composite-video-to-hdmi-1080p
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-extend-expand-wireless-hdmi-kit
-    kind: unknown
+    kind: list
+    amount: 203
+    currency: USD
     source_url: https://www.clearclick.com/products/clearclick-extend-expand-wireless-hdmi-transmitter-receiver-kit-5-ghz-up-to-650-range-ir-usb-transmission
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-hd-capture-box
-    kind: unknown
+    kind: list
+    amount: 127
+    currency: USD
     source_url: https://www.clearclick.com/products/hd-capture-box
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-hd-capture-box-4k-edition
-    kind: unknown
+    kind: list
+    amount: 170
+    currency: USD
     source_url: https://www.clearclick.com/products/hd-capture-box-4k-edition-capture-up-to-4k30-hd-video-from-gaming-systems-hdmi-video-sources
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-hd-capture-box-platinum
     kind: list
     amount: 144
@@ -3043,10 +3057,12 @@ indicators:
     observed_at: 2026-10-13
     method: meta
   - device_id: clearclick-hd-capture-stick-4k-edition
-    kind: unknown
+    kind: list
+    amount: 127
+    currency: USD
     source_url: https://www.clearclick.com/products/hd-capture-stick-4k-edition-record-live-stream-from-4k-hdmi-sources-camcorders-dslrs-gaming-systems-and-more
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-hd-capture-stream
     kind: unknown
     source_url: https://www.clearclick.com/products/clearclick-hd-capture-stream-usb-hd-capture-card-for-hdmi-capture-and-live-streaming-simultaneously-4k-input-1080p-capture-to-usb-drive-or-computer
@@ -3054,7 +3070,7 @@ indicators:
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: clearclick-hd-video-capture-box-silver
     kind: list
-    amount: 94
+    amount: 93
     currency: USD
     source_url: https://www.clearclick.com/products/hd-video-capture-box-silver-capture-hd-video-from-gaming-systems-hdmi-video-sources
     observed_at: 2026-10-13
@@ -3079,20 +3095,26 @@ indicators:
     observed_at: 2026-10-13
     method: meta
   - device_id: clearclick-hd-video-capture-box-ultimate-4k-edition
-    kind: unknown
+    kind: list
+    amount: 203
+    currency: USD
     source_url: https://www.clearclick.com/products/hd-video-capture-box-ultimate-4k-edition-record-and-stream-video-from-hdmi-up-to-4k30-and-av-video-sources-no-computer-required
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-mini-wireless-hdmi-kit
-    kind: unknown
+    kind: list
+    amount: 170
+    currency: USD
     source_url: https://www.clearclick.com/products/mini-wireless-hdmi-transmitter-receiver-kit-5-ghz-up-to-150-range-compact-portable
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-present-share-4k-usb-c
-    kind: unknown
+    kind: list
+    amount: 271
+    currency: USD
     source_url: https://www.clearclick.com/products/present-share-4k-usb-c-edition-wireless-presentation-video-broadcasting-system-for-laptops-smartphones-two-4k-usb-c-transmitters-one-4k-hdmi-receiver
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-present-share-mini
     kind: list
     amount: 254
@@ -3101,15 +3123,19 @@ indicators:
     observed_at: 2026-10-13
     method: meta
   - device_id: clearclick-present-share-mini-4k
-    kind: unknown
+    kind: list
+    amount: 271
+    currency: USD
     source_url: https://www.clearclick.com/products/present-share-mini-4k-edition-4k-wireless-presentation-system-for-hdmi-laptops-pc-smartphones-transmit-to-tv-monitor-or-projector
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-present-share-usb-c
-    kind: unknown
+    kind: list
+    amount: 186
+    currency: USD
     source_url: https://www.clearclick.com/products/present-share-usb-c-edition-wireless-presentation-video-broadcasting-system-for-laptops-smartphones
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-soundbeast-4k-hd-video-capture-box
     kind: list
     amount: 203
@@ -3123,10 +3149,12 @@ indicators:
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: clearclick-soundbeast-av-to-hdmi-converter-recorder-2-0
-    kind: unknown
+    kind: list
+    amount: 60
+    currency: USD
     source_url: https://www.clearclick.com/products/soundbeast-av-to-hdmi-converter-recorder-2-0-upscale-av-rca-composite-to-1080p-hdmi-tv-for-vcr-vhs-dvd-camcorder-hi8-gaming-systems
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-soundbeast-video-capture-box-2-0
     kind: list
     amount: 110
@@ -3142,13 +3170,15 @@ indicators:
     observed_at: 2026-10-13
     method: meta
   - device_id: clearclick-vhs-to-dvd-kit
-    kind: unknown
+    kind: list
+    amount: 34
+    currency: USD
     source_url: https://www.clearclick.com/products/vhs-to-dvd-kit-for-pc-mac-convert-any-video-tape-to-digital-format
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: clearclick-video2digital-converter-1-0
     kind: list
-    amount: 94
+    amount: 93
     currency: USD
     source_url: https://www.clearclick.com/products/video2digital-converter
     observed_at: 2026-10-13

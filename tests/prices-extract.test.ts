@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
-import {aja, blackmagic, iodata} from '../prices/brands.ts';
+import {aja, blackmagic, clearclick, iodata} from '../prices/brands.ts';
 import {allMoney, jsonLdCandidates, labelledTextCandidates, metaCandidates, moneyAt, parseAmount, visibleText} from '../prices/extract.ts';
 import {brandRelated, findListPrice, identifiesDevice, listIndicator, manufacturerHost, matchOnOwnSite, pageCandidates} from '../prices/listing.ts';
 import type {DeviceRef} from '../prices/match.ts';
@@ -63,6 +63,17 @@ test('I-O DATA spec tables give one tax-included yen price per named model', () 
     [['GV-HDREC', '4957180123684', 20570, 'JPY', 'JP', 'included', 'html-text']]);
   assert.deepEqual(iodata(page(url, '<html><body><table><tr><td>GV-HDREC</td><td class="number">no price</td></tr></table></body></html>')), []);
   assert.deepEqual(iodata(page(url, iodataFixture.replace('￥20,570<br /><font size="1">（税抜￥18,700）</font>', '価格未定'))), []);
+});
+const clearclickFixture = readFileSync(new URL('./fixtures/prices/clearclick-hdbox.html', import.meta.url), 'utf8');
+test('ClearClick names the product before the tagline and prices it from meta tags', () => {
+  const url = 'https://www.clearclick.com/products/hd-capture-box';
+  assert.deepEqual(clearclick(page(url, clearclickFixture)).map(c => [c.name, c.amount, c.currency, c.method]),
+    [['HD Capture Box', 127, 'USD', 'meta']]);
+  const edition = clearclickFixture.replace('HD Capture Box™ |', '4K HD Video Capture Box 2.0 (Second Generation) |').replace('127.00', '186.00');
+  assert.deepEqual(clearclick(page(url, edition)).map(c => c.name), ['4K HD Video Capture Box 2.0 Second Generation']);
+  const amp = clearclickFixture.replace('HD Capture Box™ | Capture HD Video From Gaming Systems &amp; HDMI Video Sources', 'VHS to DVD Kit For PC &amp; Mac | Convert Any Video Tape To Digital Format');
+  assert.deepEqual(clearclick(page(url, amp)).map(c => c.name), ['VHS to DVD Kit For PC and Mac']);
+  assert.deepEqual(clearclick(page(url, '<html><head></head><body><h1>No price here</h1></body></html>')), []);
 });
 
 const product = (changes: Record<string, unknown> = {}, offer: Record<string, unknown> = {}) => ({'@type': 'Product', name: 'Acme Grabber XC100', sku: 'XC100', brand: {'@type': 'Brand', name: 'Acme'},
