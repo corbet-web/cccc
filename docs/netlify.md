@@ -103,11 +103,13 @@ allowance (Edge invocations and streamed bytes).
 ## Country and language
 
 The page defaults to automatic country detection and the browser's language.
-The location endpoint returns only a validated ISO country code or `null`, using
-Netlify's `context.geo.country.code`; it returns no city, coordinates or IP and
-does not contact an external IP service. The country hint is approximate and is
-not retained in preference storage. Visitors can choose a country or all markets
-independently from a language tag, and overrides persist locally when available.
+Automatic detection makes no request: the browser's IANA time zone maps to a country
+through `countries-and-timezones` (loaded lazily, only while the market preference is
+automatic), else the region implied by `navigator.languages`
+(`Intl.Locale(tag).maximize().region`), else the country is unknown and no market
+filter applies. The hint is approximate and is not retained in preference storage.
+Visitors can choose a country or all markets independently from a language tag, and
+overrides persist locally when available.
 
 Only an explicit country market on a price observation changes price references.
 Unknown or unmapped markets remain visible. Seller origin and currency do not

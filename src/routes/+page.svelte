@@ -7,7 +7,7 @@
   import {entriesFromIndex, withDevices, type CatalogueIndex, type Manifest} from '../slim.ts';
   import {groups, presets, type Control} from '../controls.ts';
   import {resultTable, overview, modeTable, offerCards, evidence, sources, comparison, exportCSV} from '../render.ts';
-  import {defaultPreferences, loadPreferences, savePreferences, resolvePreferences, validatedPreferences, countryOptions, fetchCountryHint, offersForCountry, type Preferences} from '../preferences.ts';
+  import {defaultPreferences, loadPreferences, savePreferences, resolvePreferences, validatedPreferences, countryOptions, detectCountryHint, offersForCountry, type Preferences} from '../preferences.ts';
 
   let {data}: {data: {summary: {records: number; sources: number; checkedAt: string}}} = $props();
   const summary = $derived(data.summary);
@@ -118,7 +118,7 @@
   async function detectCountry() {
     if (hintChecked) return;
     hintChecked = true;
-    const hint = await fetchCountryHint();
+    const hint = await detectCountryHint();
     if (ready) countryHint = hint;
   }
   function changePreference(key: keyof Preferences, value: string) {

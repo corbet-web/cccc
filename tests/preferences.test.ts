@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {countryCode, countryOptions, defaultPreferences, fetchCountryHint, loadPreferences, savePreferences, resolvePreferences, offersForCountry} from '../src/preferences.ts';
+import {countryCode, countryOptions, defaultPreferences, detectCountryHint, loadPreferences, regionFromLanguages, resolveCountryHint, savePreferences, resolvePreferences, offersForCountry} from '../src/preferences.ts';
 import {money} from '../src/model.ts';
 import type {Offer} from '../src/model.ts';
 
@@ -39,14 +39,27 @@ test('country preference uses only explicit market metadata and retains unknown 
   assert.equal(money({seller: 'Shop', amount: 1234.5, currency: 'USD'}, 'de-DE'), 'USD 1.234,50');
 });
 
-test('country hint is country-only, uncached, bounded and failure-safe', async () => {
-  const fetcher = (async (_input, init) => {
-    assert.equal(init?.cache, 'no-store');
-    assert(init?.signal);
-    return Response.json({country: 'CH', city: 'ignored'});
-  }) as typeof fetch;
-  assert.equal(await fetchCountryHint(fetcher), 'CH');
-  assert.equal(await fetchCountryHint((async () => Response.json({country: 'XX'})) as typeof fetch), null);
-  assert.equal(await fetchCountryHint((async () => new Response('unavailable', {status: 503})) as typeof fetch), null);
-  assert.equal(await fetchCountryHint((async () => {throw new Error('offline');}) as typeof fetch), null);
+test('country hint resolves time zone first, then the language region, else unknown, without any network', async () => {
+  const table: Record<string, string> = {'Europe/Zurich': 'CH', 'America/New_York': 'US'};
+  const lookup = (zone: string) => table[zone] ?? null;
+  assert.equal(resolveCountryHint({timeZone: 'Europe/Zurich', languages: ['en-US'], lookup}), 'CH');
+  assert.equal(resolveCountryHint({timeZone: 'Europe/Zurich', languages: [], lookup}), 'CH');
+  // Zones without a country (UTC, unknown names) fall back to the language region.
+  assert.equal(resolveCountryHint({timeZone: 'UTC', languages: ['de-AT', 'en-US'], lookup}), 'AT');
+  assert.equal(resolveCountryHint({timeZone: null, languages: ['fr'], lookup}), 'FR');
+  assert.equal(resolveCountryHint({timeZone: 'Nowhere/Land', languages: ['bad_locale', 'ja'], lookup}), 'JP');
+  // Neither source yields a country: unknown, which means no market filter.
+  assert.equal(resolveCountryHint({timeZone: 'UTC', languages: [], lookup}), null);
+  assert.equal(resolveCountryHint({timeZone: 'UTC', languages: ['bad_locale'], lookup}), null);
+  // A lookup that throws or returns something that is not an ISO country never wins.
+  assert.equal(resolveCountryHint({timeZone: 'x', languages: ['pt-BR'], lookup: () => {throw new Error('table missing');}}), 'BR');
+  assert.equal(resolveCountryHint({timeZone: 'x', languages: [], lookup: () => 'XX'}), null);
+  assert.equal(regionFromLanguages(['en-GB', 'de']), 'GB');
+});
+
+test('the shipped time zone table maps real zones, and the detector never throws', async () => {
+  assert.equal(await detectCountryHint('Europe/Zurich', ['en-US']), 'CH');
+  assert.equal(await detectCountryHint('Asia/Kolkata', []), 'IN');
+  assert.equal(await detectCountryHint('UTC', ['es-MX']), 'MX');
+  assert.equal(await detectCountryHint(null, []), null);
 });

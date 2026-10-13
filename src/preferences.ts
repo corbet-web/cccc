@@ -58,11 +58,40 @@ export function offersForCountry<T extends Offer>(offers: T[], country: string |
     return !market || market === selected;
   });
 }
-export async function fetchCountryHint(fetcher: typeof fetch = fetch): Promise<string | null> {
+/** Maps an IANA time zone to an ISO country code, or null when the zone has none (UTC, unknown names). */
+export type TimeZoneLookup = (timeZone: string) => string | null;
+/** The likely region of the first browser language that carries or implies one (`de-CH` -> CH, `fr` -> FR). */
+export function regionFromLanguages(languages: readonly string[]): string | null {
+  for (const language of languages) {
+    try {
+      const region = countryCode(new Intl.Locale(language).maximize().region);
+      if (region) return region;
+    } catch { /* A malformed tag says nothing about the region. */ }
+  }
+  return null;
+}
+/**
+ * Country hint without any network request. Resolution order: time zone -> country, then the region of the browser
+ * languages, else unknown. Both are approximate (a VPN or a travelling laptop changes the time zone) and never stored.
+ */
+export function resolveCountryHint(input: {timeZone?: string | null; languages: readonly string[]; lookup: TimeZoneLookup}): string | null {
+  if (input.timeZone) {
+    try {
+      const fromZone = countryCode(input.lookup(input.timeZone));
+      if (fromZone) return fromZone;
+    } catch { /* Fall through to the language region. */ }
+  }
+  return regionFromLanguages(input.languages);
+}
+/** Browser entry point: the zone table loads lazily, only for visitors whose market preference is automatic. */
+export async function detectCountryHint(
+  timeZone: string | null = (() => {try {return Intl.DateTimeFormat().resolvedOptions().timeZone ?? null;} catch {return null;}})(),
+  languages: readonly string[] = typeof navigator === 'undefined' ? [] : navigator.languages,
+): Promise<string | null> {
+  let lookup: TimeZoneLookup = () => null;
   try {
-    const response = await fetcher('/api/v1/location', {cache: 'no-store', headers: {Accept: 'application/json'}, signal: AbortSignal.timeout(3000)});
-    if (!response.ok) return null;
-    const value: unknown = await response.json();
-    return value && typeof value === 'object' ? countryCode((value as {country?: unknown}).country) : null;
-  } catch {return null;}
+    const {getCountryForTimezone} = await import('countries-and-timezones');
+    lookup = zone => getCountryForTimezone(zone)?.id ?? null;
+  } catch { /* The language region still applies when the table cannot load. */ }
+  return resolveCountryHint({timeZone, languages, lookup});
 }
