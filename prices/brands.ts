@@ -1,5 +1,5 @@
 import {parseHTML} from 'linkedom';
-import {allMoney, moneyAt, pageTitle, textOf, type Extractor, type PageInput, type PriceCandidate} from './extract.ts';
+import {allMoney, decodeEntities, moneyAt, pageTitle, parseAmount, textOf, type Extractor, type PageInput, type PriceCandidate} from './extract.ts';
 
 /**
  * Per-brand readers for manufacturer pages whose prices are plain HTML. Each states only what the page itself prints for a
@@ -39,11 +39,30 @@ export const aja: Extractor = page => {
   return out;
 };
 
+/** I-O DATA product pages print the model (型番), JAN code and list price (価格, tax included with the tax-excluded figure in parens) in a spec table. */export const iodata: Extractor = page => {
+  const {document} = parseHTML(page.body), out: PriceCandidate[] = [];
+  for (const row of document.querySelectorAll('tr')) {
+    const cells = [...row.querySelectorAll('td')];
+    if (cells.length < 4 || cells[0].getAttribute('id') !== 'firstprod') continue;
+    const name = textOf(cells[0]), price = textOf(cells[3]);
+    const printed = /￥\s?([\d,]+(?:\.\d+)?)/.exec(price);
+    if (!name || !printed) continue;
+    const amount = parseAmount(printed[1]);
+    if (amount == null) continue;
+    const jan = textOf(cells[1]).replace(/\s+/g, '');
+    const remarks = cells.length >= 7 ? textOf(cells[6]) : '';
+    out.push({name, ...(/^\d{8,13}$/.test(jan) ? {sku: jan} : {}), amount, currency: 'JPY', region: 'JP',
+      tax: /税抜/.test(price) ? 'included' : 'unspecified', method: 'html-text', ...(remarks ? {note: remarks} : {}), brand: 'I-O DATA'});
+  }
+  return out;
+};
+
 export interface BrandExtractor {host: RegExp; extract: Extractor}
 /** Brand readers by page host. Generic JSON-LD and meta readers run on every manufacturer page in addition. */
 export const BRAND_EXTRACTORS: BrandExtractor[] = [
   {host: /(?:^|\.)blackmagicdesign\.com$/, extract: blackmagic},
   {host: /(?:^|\.)aja\.com$/, extract: aja},
+  {host: /(?:^|\.)iodata\.jp$/, extract: iodata},
 ];
 export function brandExtractor(url: string): Extractor | null {
   const host = new URL(url).hostname;

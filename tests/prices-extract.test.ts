@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
-import {aja, blackmagic} from '../prices/brands.ts';
+import {aja, blackmagic, iodata} from '../prices/brands.ts';
 import {allMoney, jsonLdCandidates, labelledTextCandidates, metaCandidates, moneyAt, parseAmount, visibleText} from '../prices/extract.ts';
 import {brandRelated, findListPrice, identifiesDevice, listIndicator, manufacturerHost, matchOnOwnSite, pageCandidates} from '../prices/listing.ts';
 import type {DeviceRef} from '../prices/match.ts';
@@ -54,6 +55,14 @@ test('AJA MSRP paragraphs: one price for the family, a named price per model, an
   assert.deepEqual(aja(page(url, ajaPage('$1,619 US MSRP per HD channel'))), []);
   assert.deepEqual(aja(page(url, ajaPage('From $499 US MSRP'))), []);
   assert.deepEqual(aja(page(url, '<h2 class="h1">X</h2><p>no price</p>')), []);
+});
+const iodataFixture = readFileSync(new URL('./fixtures/prices/iodata-hdrec.html', import.meta.url), 'utf8');
+test('I-O DATA spec tables give one tax-included yen price per named model', () => {
+  const url = 'https://www.iodata.jp/product/av/capture/gv-hdrec/';
+  assert.deepEqual(iodata(page(url, iodataFixture)).map(c => [c.name, c.sku, c.amount, c.currency, c.region, c.tax, c.method]),
+    [['GV-HDREC', '4957180123684', 20570, 'JPY', 'JP', 'included', 'html-text']]);
+  assert.deepEqual(iodata(page(url, '<html><body><table><tr><td>GV-HDREC</td><td class="number">no price</td></tr></table></body></html>')), []);
+  assert.deepEqual(iodata(page(url, iodataFixture.replace('￥20,570<br /><font size="1">（税抜￥18,700）</font>', '価格未定'))), []);
 });
 
 const product = (changes: Record<string, unknown> = {}, offer: Record<string, unknown> = {}) => ({'@type': 'Product', name: 'Acme Grabber XC100', sku: 'XC100', brand: {'@type': 'Brand', name: 'Acme'},

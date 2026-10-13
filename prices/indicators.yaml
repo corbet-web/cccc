@@ -7110,50 +7110,81 @@ indicators:
     method: page-text
     evidence: Page shows no price; offers "Find a distributor"
   - device_id: iodata-gv-4k60-pcie
-    kind: unknown
+    kind: list
+    amount: 45210
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-4k60pcie/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
   - device_id: iodata-gv-4khvr
-    kind: unknown
+    kind: list
+    amount: 61160
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/procapture/gv-4khvr/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
   - device_id: iodata-gv-dshvr
-    kind: unknown
+    kind: list
+    amount: 52580
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/procapture/gv-dshvr/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
   - device_id: iodata-gv-hdrec
-    kind: unknown
+    kind: list
+    amount: 20570
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-hdrec/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 在庫限り 2022/10/1価格改定
   - device_id: iodata-gv-hdrec-b
     kind: unknown
     source_url: https://www.iodata.jp/product/av/capture/gv-hdrecb/
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: iodata-gv-hdrec-b2
-    kind: unknown
+    kind: list
+    amount: 23100
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-hdrecb2/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 在庫限り 2022/10/1価格改定
   - device_id: iodata-gv-huvc
     kind: unknown
     source_url: https://www.iodata.jp/product/av/capture/gv-huvc/
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: iodata-gv-huvc-4k
-    kind: unknown
+    kind: list
+    amount: 23980
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-huvc4k/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 2024/3/6生産終了 後継品GV-HUVC/4KV
   - device_id: iodata-gv-huvc-4kv
-    kind: unknown
+    kind: list
+    amount: 23980
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-huvc4kv/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
   - device_id: iodata-gv-lsbox
     kind: unknown
     source_url: https://www.iodata.jp/product/av/streaming-box/gv-lsbox/
@@ -7170,45 +7201,80 @@ indicators:
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: iodata-gv-lsu200
-    kind: unknown
+    kind: list
+    amount: 29260
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-lsu200/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 在庫限り
   - device_id: iodata-gv-sdrec
     kind: unknown
     source_url: https://www.iodata.jp/product/av/capture/gvsdrec/
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: iodata-gv-svd2vr
-    kind: unknown
+    kind: list
+    amount: 52580
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/procapture/gv-svd2vr/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 2026/10/1生産終了
   - device_id: iodata-gv-us2c-hd
-    kind: unknown
+    kind: list
+    amount: 25520
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-us2chd/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 2026/10/1生産終了
   - device_id: iodata-gv-usb2
-    kind: unknown
+    kind: list
+    amount: 10780
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-usb2/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 2026/10/1価格改定
   - device_id: iodata-gv-usb2-hq
-    kind: unknown
+    kind: list
+    amount: 12760
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-usb2hq/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 2026/10/1価格改定
   - device_id: iodata-gv-usb3-hd
-    kind: unknown
+    kind: list
+    amount: 24310
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-usb3hd/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 2023/10/11生産終了 後継品GV-USB3/HDS
   - device_id: iodata-gv-usb3-hds
-    kind: unknown
+    kind: list
+    amount: 30470
+    currency: JPY
+    region: JP
     source_url: https://www.iodata.jp/product/av/capture/gv-usb3hds/
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: html-text
+    tax: included
+    notes: 在庫限り
   - device_id: iodata-gv-vcbox
     kind: unknown
     source_url: https://www.iodata.jp/product/av/capture/gv-vcbox/
