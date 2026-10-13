@@ -51,6 +51,7 @@
     "dev": "deno run -A npm:vite --host 127.0.0.1 --port 4173",
     "preview": "deno run -A npm:vite preview --host 127.0.0.1 --port 4173",
     "browser-test": "deno run -A scripts/browser-test.ts",
+    "perf": "deno run -A scripts/perf.ts",
     "netlify:prepare": "deno run --allow-read --allow-write scripts/prepare-netlify.ts",
     "netlify:deploy": "npm exec --yes --package=netlify-cli@27.12.0 -- netlify deploy --no-build --dir=dist --functions=netlify/functions",
     "discover-offers": "deno run -A scripts/discover-offers.ts",
