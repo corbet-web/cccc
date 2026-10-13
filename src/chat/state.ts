@@ -1,7 +1,6 @@
-import type { Conversation, ConversationSnapshot, SessionConfiguration, SessionConfigOption } from '@corbet-labs/ccht';
+import type { Conversation, ConversationSnapshot } from '@corbet-labs/ccht';
 import type { ChatDockMessage } from '@corbet-labs/ccht/components/ChatDock.svelte';
-import type { StepData } from '@corbet-labs/ccht/components/StepConfig.svelte';
-import type { ChatBackend, ChatContext, ChatHost, ChatSession, ChatTransport } from './transport.ts';
+import type { ChatContext, ChatHost, ChatSession, ChatTransport } from './transport.ts';
 
 export function chatMessages(snapshot: ConversationSnapshot): ChatDockMessage[] {
   return snapshot.turns.flatMap(turn => [
@@ -11,34 +10,14 @@ export function chatMessages(snapshot: ConversationSnapshot): ChatDockMessage[] 
   ]);
 }
 
-export function configurationStep(configuration: SessionConfiguration, busy: boolean, host: ChatHost | null = null): StepData {
-  const model = configuration.options.find(option => option.category === 'model' || option.id === 'model');
-  const choices = model?.type === 'select' ? model.options.flatMap(item => 'options' in item ? item.options : [item]) : [];
-  const extraOptions: SessionConfigOption[] = configuration.options.filter(option => option !== model);
-  // Preserve older agents' advertised mode control when config options omit it.
-  if (configuration.modes && !extraOptions.some(option => option.category === 'mode' || option.id === 'mode')) {
-    extraOptions.push({ id: 'mode', name: 'Mode', category: 'mode', type: 'select',
-      currentValue: configuration.modes.currentModeId,
-      options: configuration.modes.availableModes.map(mode => ({ value: mode.id, name: mode.name, description: mode.description })) });
-  }
-  return {
-    id: 'catalogue', label: 'Catalogue', backendValue: host?.backend ?? 'free',
-    backendOptions: [{ value: 'free', name: 'Shared free models' },
-      ...(host?.connected ? [{ value: 'openrouter', name: 'My OpenRouter account' }] : [])], backendPlaceholder: 'Choose source',
-    accountConnected: true, accountBusy: busy, modelValue: model?.type === 'select' ? model.currentValue : '',
-    modelOptions: choices, refreshable: true, extraOptions, extraValues: {},
-  };
-}
-
 export interface ChatView {
   host: ChatHost | null;
   sessionId: string | null;
   snapshot: ConversationSnapshot | null;
-  configuration: SessionConfiguration;
   busy: boolean;
   loading: boolean;
   error: string;
-  /** Code of the last provider or relay error, so the page can offer a matching action. */
+  /** Code of the last provider error, so the page can offer a matching action. */
   errorCode: string;
 }
 export type ConversationFactory = (id: string) => Promise<Conversation>;
@@ -51,8 +30,7 @@ export class ChatController {
   #abort: AbortController | null = null;
   #disposed = false;
   #notify: (view: ChatView) => void;
-  view: ChatView = { host: null, sessionId: null, snapshot: null,
-    configuration: { options: [], modes: null }, busy: false, loading: false, error: '', errorCode: '' };
+  view: ChatView = { host: null, sessionId: null, snapshot: null, busy: false, loading: false, error: '', errorCode: '' };
 
   constructor(transport: ChatTransport, createModel: ConversationFactory, notify: (view: ChatView) => void) {
     this.#transport = transport;
@@ -70,7 +48,7 @@ export class ChatController {
     catch (error) { next.free(); throw error; }
     if (this.#disposed) { next.free(); return; }
     this.#model?.free(); this.#model = next;
-    this.#publish({ sessionId: session.id, snapshot: next.snapshot(), configuration: session.configuration });
+    this.#publish({ sessionId: session.id, snapshot: next.snapshot() });
   }
   async connect() {
     if (this.view.loading || this.view.busy) return;
@@ -93,20 +71,35 @@ export class ChatController {
     catch (error) { this.#error(error); }
     finally { this.#publish({ loading: false }); }
   }
-  async configure(option: string, value: string | boolean) {
+  async selectProvider(provider: string) {
     if (!this.view.sessionId || this.view.busy || this.view.loading) return;
     this.#publish({ loading: true, error: '', errorCode: '' });
-    try { this.#publish({ configuration: await this.#transport.configure(this.view.sessionId, option, value) }); }
+    try { this.#publish({ host: await this.#transport.selectProvider(this.view.sessionId, provider) }); }
     catch (error) { this.#error(error); }
     finally { this.#publish({ loading: false }); }
   }
-  async backend(value: ChatBackend) {
+  async selectModel(model: string) {
     if (!this.view.sessionId || this.view.busy || this.view.loading) return;
     this.#publish({ loading: true, error: '', errorCode: '' });
+    try { this.#publish({ host: await this.#transport.selectModel(this.view.sessionId, model) }); }
+    catch (error) { this.#error(error); }
+    finally { this.#publish({ loading: false }); }
+  }
+  async setAllowPaid(value: boolean) {
+    if (this.view.busy || this.view.loading) return;
+    this.#publish({ loading: true, error: '', errorCode: '' });
+    try { this.#publish({ host: await this.#transport.setAllowPaid(value) }); }
+    catch (error) { this.#error(error); }
+    finally { this.#publish({ loading: false }); }
+  }
+  async prepare(provider: string, onProgress?: (loaded: number) => void) {
+    if (this.view.busy || this.view.loading) return;
+    this.#publish({ loading: true, error: '', errorCode: '' });
     try {
-      const configuration = await this.#transport.backend(this.view.sessionId, value);
-      this.#publish({ configuration, host: await this.#transport.status() });
-    } catch (error) { this.#error(error); }
+      const model = this.view.host?.selectedId === provider ? this.view.host.model : undefined;
+      this.#publish({ host: await this.#transport.prepare(provider, model, onProgress) });
+    }
+    catch (error) { this.#error(error); }
     finally { this.#publish({ loading: false }); }
   }
   async signIn() {
@@ -138,8 +131,6 @@ export class ChatController {
         completed ||= terminal;
         this.#publish({ snapshot,
           ...(event.event.kind === 'error' ? { error: event.event.message, errorCode: event.event.code } : {}),
-          ...(event.event.kind === 'update' && event.event.update.sessionUpdate === 'config_option_update'
-            ? { configuration: snapshot.configuration } : {}),
         });
       }
       if (!completed && !this.#disposed) throw new Error('The stream ended before completion. Reload this conversation before sending again.');

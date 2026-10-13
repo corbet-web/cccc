@@ -27,7 +27,8 @@
     "@netlify/functions": "npm:@netlify/functions@6.0.2",
     "@netlify/edge-functions": "npm:@netlify/edge-functions@4.0.2",
     "linkedom": "npm:linkedom@0.18.13",
-    "iso-3166": "npm:iso-3166@4.4.0"
+    "iso-3166": "npm:iso-3166@4.4.0",
+    "@mlc-ai/web-llm": "npm:@mlc-ai/web-llm@^0.2.86"
   },
   "compilerOptions": {
     "strict": true,

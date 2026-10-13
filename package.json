@@ -28,10 +28,8 @@
   },
   "license": "FSL-1.1-ALv2",
   "dependencies": {
-    "@ai-sdk/openai-compatible": "^3.0.67",
     "@corbet-labs/ccht": "^0.2.10",
     "@modelcontextprotocol/server": "^2.3.1",
-    "ai": "^7.0.137",
     "ajv": "^8.20.0",
     "commander": "^15.0.0",
     "diff": "^9.0.0",
@@ -45,5 +43,8 @@
     "@netlify/edge-functions": "4.0.2",
     "linkedom": "0.18.13",
     "iso-3166": "4.4.0"
+  },
+  "optionalDependencies": {
+    "@mlc-ai/web-llm": "^0.2.86"
   }
 }

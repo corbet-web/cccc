@@ -1,37 +1,55 @@
-import { APICallError, ToolLoopAgent, isStepCount, type ModelMessage } from 'ai';
-import { createOpenAICompatible } from '@ai-sdk/openai-compatible';
-import type { CchtEvent, SessionConfiguration, WireEvent } from '@corbet-labs/ccht';
+import type { WireEvent } from '@corbet-labs/ccht';
+import { createBrowserAgent, historyFromTurns } from '../vendor/ccht/agent/index.ts';
+import { builtin, openrouter, pollinations } from '../vendor/ccht/providers/index.ts';
+import { inspectProviders, type ProviderEntry } from '../vendor/ccht/providers/inspect.ts';
+import { openAiStream } from '../vendor/ccht/providers/openai.ts';
+import { localTools } from '../vendor/ccht/tools/local.ts';
+import type { ModelInfo, ModelProvider, ProviderAvailability } from '../vendor/ccht/agent/types.ts';
 import type { Dataset } from '../model.ts';
 import type { PriceSnapshot } from '../prices.ts';
 import type { ConversationFactory } from './state.ts';
-import type { ChatBackend, ChatContext, ChatSession, ChatTransport } from './transport.ts';
+import type { ChatContext, ChatHistory, ChatHost, ChatSession, ChatTransport } from './transport.ts';
 import { createChatTools, chatInstructions } from './tools.ts';
-import { autoModel, exhaustedCode, exhaustedMessage, freeModels, modelEndpoint, openrouterEndpoint, providers,
-  responseTokenLimits, servedHeaders, servedLabel, unavailableMessage } from './provider.ts';
-import { beginConnect, clearKey, directFetch, loadKey } from './byok.ts';
-export { freeModels, openrouterEndpoint } from './provider.ts';
+import { autoModel, freeModels, modelEndpoint } from './provider.ts';
+
 const storageKey = 'cccc.chat.v1';
+const selectionKey = 'cccc.chat.provider.v1';
 const maxStoredBytes = 8 * 1024 * 1024;
 type Store = Pick<Storage, 'getItem' | 'setItem'> & Partial<Pick<Storage, 'removeItem'>>;
-interface Model { value: string; name: string }
-type Scope = 'free' | 'any';
-const isFreeId = (id: string) => id.endsWith(':free');
-const pinnedOwn = freeModels.filter(model => model.provider === 'openrouter');
+const openrouterNames = { key: 'cccc.chat.openrouter.v1', pending: 'cccc.chat.pkce.v1' };
+const pinnedOpenrouter = freeModels.filter(model => model.provider === 'openrouter').map(model => model.value);
 
-function configuration(models: Model[], own: boolean, scope: Scope, keep: { model?: string; tokens?: string } = {}): SessionConfiguration {
-  const model = models.some(item => item.value === keep.model) ? keep.model! : models[0]?.value ?? '';
-  return { modes: null, options: [
-    { id: 'model', name: 'Model', category: 'model', type: 'select', currentValue: model, options: models },
-    ...(own ? [{ id: 'scope', name: 'Models', type: 'select' as const, currentValue: scope, options: [
-      { value: 'free', name: 'Free models only' }, { value: 'any', name: 'Any model (billed to my account)' }] }] : []),
-    { id: 'max_tokens', name: 'Maximum response tokens', type: 'select', currentValue: keep.tokens ?? '2048',
-      options: responseTokenLimits.map(value => ({ value: String(value), name: String(value) })) },
-  ] };
+/** Same-origin relay as a browser-agent provider, offered only while it reports free capacity. */
+function relayProvider(baseURL: string, fetcher: typeof fetch, listed: { value: string; name: string }[]): ModelProvider {
+  return {
+    id: 'cccc-relay',
+    label: 'Shared free models',
+    attribution: 'Shared free chat',
+    billing: 'free',
+    async available(): Promise<ProviderAvailability> {
+      try {
+        const response = await fetcher(`${baseURL}/models`, { credentials: 'omit' });
+        if (!response.ok) return { ok: false, state: 'unavailable', reason: 'Shared free chat could not be reached.' };
+        const catalogue = await response.json() as { inference_available?: boolean };
+        return catalogue.inference_available === true
+          ? { ok: true, state: 'ready' }
+          : { ok: false, state: 'unavailable', reason: 'Shared free chat is not configured.' };
+      } catch {
+        return { ok: false, state: 'unavailable', reason: 'Shared free chat could not be reached.' };
+      }
+    },
+    async models(): Promise<ModelInfo[]> {
+      return listed;
+    },
+    stream(request) {
+      return openAiStream({
+        url: `${baseURL}/chat/completions`,
+        fetch: (input, init) => fetcher(input, { ...init, credentials: 'omit' }),
+        request,
+      });
+    },
+  };
 }
-const current = (session: ChatSession, id: string) => {
-  const option = session.configuration.options.find(item => item.id === id);
-  return option?.type === 'select' ? option.currentValue : '';
-};
 
 export function browserTransport(options: {
   catalogue: () => Dataset;
@@ -39,7 +57,7 @@ export function browserTransport(options: {
   prices?: () => PriceSnapshot | null;
   createModel: ConversationFactory;
   endpoint?: string;
-  /** Persistent store for history and the visitor's own OpenRouter key. */
+  /** Persistent store for history and provider selection. */
   storage?: Store;
   /** Tab-scoped store for the OAuth verifier. */
   session?: Store;
@@ -51,38 +69,51 @@ export function browserTransport(options: {
   const baseURL = modelEndpoint(options.endpoint, page.href);
   const sessions = new Map<string, ChatSession>();
   const active = new Map<string, AbortController>();
-  let freeList: Model[] = [];
-  let ownList: Model[] = pinnedOwn;
-  let preferred: ChatBackend | null = null;
-  let scope: Scope = 'free';
   let storageWarning = '';
-  const connected = () => loadKey(options.storage) !== '';
-  // Once a key exists the visitor's own account is the default; the settings can return to the shared models.
-  const backend = (): ChatBackend => !connected() || preferred === 'free' ? 'free' : 'openrouter';
-  const models = (): Model[] => backend() === 'free' ? freeList : scope === 'any' ? ownList : ownList.filter(item => isFreeId(item.value));
-  const fresh = (session: ChatSession): SessionConfiguration =>
-    configuration(models(), backend() === 'openrouter', scope, { model: current(session, 'model'), tokens: current(session, 'max_tokens') || undefined });
+  let selectedId = 'pollinations';
+  let selectedModel = '';
+  let allowPaid = false;
+  let relayModels: { value: string; name: string }[] = [];
+  let relayOffered = false;
+  let lastEntries: ProviderEntry[] = [];
+  const pollinationsProvider = pollinations({ fetch: fetcher });
+  const builtinProvider = builtin();
+  const openrouterProvider = openrouter({
+    storage: options.storage, session: options.session, fetch: fetcher,
+    storageNames: openrouterNames, pinned: pinnedOpenrouter,
+    page: { origin: page.origin, pathname: page.pathname, search: page.search, hash: page.hash },
+    navigate: options.navigate,
+  });
+  try {
+    const raw = options.storage?.getItem(selectionKey);
+    if (raw) {
+      const saved = JSON.parse(raw) as { provider?: unknown; model?: unknown; allowPaid?: unknown };
+      if (typeof saved.provider === 'string') selectedId = saved.provider;
+      if (typeof saved.model === 'string') selectedModel = saved.model;
+      if (typeof saved.allowPaid === 'boolean') allowPaid = saved.allowPaid;
+    }
+  } catch { /* Keep defaults when the stored selection cannot be read. */ }
+  openrouterProvider.allowPaid = allowPaid;
+  function persistSelection() {
+    try { options.storage?.setItem(selectionKey, JSON.stringify({ provider: selectedId, model: selectedModel, allowPaid })); }
+    catch { /* Selection stays in this tab when storage is unavailable. */ }
+  }
   try {
     const stored = options.storage?.getItem(storageKey);
     if (stored && stored.length <= maxStoredBytes) {
       const records: unknown = JSON.parse(stored);
       if (!Array.isArray(records) || records.length > 40) throw new Error();
       for (const record of records) {
-        if (typeof record?.id !== 'string' || !Array.isArray(record.events) ||
-            !record.configuration?.options || record.events.length > 20000) throw new Error();
-        // Replay is validated by the Wasm model when selected; settings never gain authority.
-        sessions.set(record.id, record as ChatSession);
+        const candidate = record as { id?: unknown; events?: unknown };
+        if (typeof candidate?.id !== 'string' || !Array.isArray(candidate.events) || candidate.events.length > 20000) throw new Error();
+        sessions.set(candidate.id, { id: candidate.id, events: candidate.events as ChatSession['events'] });
       }
     }
   } catch { storageWarning = 'Saved history could not be read. Existing storage has been preserved.'; }
   function persist() {
     if (storageWarning) return;
     try {
-      // Long model lists are rebuilt on load; keep only the chosen model.
-      const slim = [...sessions.values()].map(session => ({ ...session, configuration: { ...session.configuration,
-        options: session.configuration.options.map(option => option.type === 'select' && option.options.length > 12
-          ? { ...option, options: option.options.filter(item => 'value' in item && item.value === option.currentValue) } : option) } }));
-      const serialized = JSON.stringify(slim);
+      const serialized = JSON.stringify([...sessions.values()]);
       if (serialized.length > maxStoredBytes) throw new Error();
       options.storage?.setItem(storageKey, serialized);
     } catch { storageWarning = 'History storage is full or unavailable; this conversation remains in this tab.'; }
@@ -92,180 +123,150 @@ export function browserTransport(options: {
     if (!session) throw new Error('Unknown browser conversation.');
     return session;
   };
-  const history = () => [...sessions.values()].filter(session => session.events.length).map(session => {
+  const history = (): ChatHistory[] => [...sessions.values()].filter(session => session.events.length).map(session => {
     const user = session.events.find(event => event.event.kind === 'update' && event.event.update.sessionUpdate === 'user_message_chunk');
     const update = user?.event.kind === 'update' ? user.event.update : null;
     const content = update?.content as { text?: string } | undefined;
     return { id: session.id, title: content?.text?.slice(0, 70) ?? 'Conversation',
       message_count: new Set(session.events.map(event => event.request_id)).size };
   }).reverse();
-  async function discover(): Promise<{ ready: boolean; message: string }> {
-    if (backend() === 'openrouter') {
-      try {
-        // The public model list needs no key; only tool-capable models can drive the catalogue.
-        const response = await fetcher(`${openrouterEndpoint}/models`, { credentials: 'omit' });
-        const list = await response.json() as { data?: Array<{ id?: unknown; name?: unknown; supported_parameters?: unknown }> };
-        const found = (list.data ?? []).flatMap(item => typeof item.id === 'string' && Array.isArray(item.supported_parameters) &&
-          item.supported_parameters.includes('tools') ? [{ value: item.id, name: `${typeof item.name === 'string' ? item.name : item.id}${isFreeId(item.id) ? ' (free)' : ''}` }] : []);
-        const rank = (model: Model) => pinnedOwn.findIndex(item => item.value === model.value);
-        ownList = found.length ? found.sort((a, b) => Number(isFreeId(b.value)) - Number(isFreeId(a.value)) ||
-          (rank(a) < 0 ? 99 : rank(a)) - (rank(b) < 0 ? 99 : rank(b)) || a.name.localeCompare(b.name)).slice(0, 500) : pinnedOwn;
-      } catch { ownList = pinnedOwn; }
-      return { ready: models().length > 0, message: '' };
-    }
+
+  function providers(): ModelProvider[] {
+    const list: ModelProvider[] = [pollinationsProvider, builtinProvider, openrouterProvider];
+    if (relayOffered) list.push(relayProvider(baseURL, fetcher, relayModels));
+    return list;
+  }
+  async function discoverRelay(): Promise<void> {
     try {
       const response = await fetcher(`${baseURL}/models`, { credentials: 'omit' });
-      if (!response.ok) return { ready: false, message: `The shared free models returned HTTP ${response.status}. Check connection to retry.` };
+      if (!response.ok) { relayOffered = false; return; }
       const catalogue = await response.json() as { data?: Array<{ id: string }>; inference_available?: boolean };
+      if (catalogue.inference_available !== true) { relayOffered = false; return; }
       const ids = new Set(catalogue.data?.map(model => model.id) ?? []);
-      freeList = [autoModel, ...freeModels].filter(model => ids.has(model.value)).map(({ value, name }) => ({ value, name }));
-      if (catalogue.inference_available === false) return { ready: false, message: unavailableMessage };
-      return { ready: ids.has(autoModel.value), message: ids.has(autoModel.value) ? '' : 'Shared free chat is unavailable.' };
-    } catch { return { ready: false, message: 'The shared free chat could not be reached. Check connection to retry.' }; }
+      const names = new Map(freeModels.map(model => [model.value, model.name]));
+      relayModels = [{ value: autoModel.value, name: autoModel.name },
+        ...freeModels.filter(model => ids.has(model.value)).map(model => ({ value: model.value, name: model.name }))];
+      void names;
+      relayOffered = relayModels.length > 0;
+      if (relayOffered && !relayModels.some(model => model.value === selectedModel) && selectedId === 'cccc-relay') selectedModel = '';
+    } catch { relayOffered = false; }
+  }
+  async function inspect(): Promise<ProviderEntry[]> {
+    await discoverRelay();
+    const entries = await inspectProviders(providers());
+    lastEntries = entries;
+    if (!entries.some(entry => entry.id === selectedId)) {
+      selectedId = 'pollinations';
+      selectedModel = '';
+    }
+    const selected = entries.find(entry => entry.id === selectedId);
+    const models = selected?.models ?? [];
+    if (!models.some(model => model.value === selectedModel)) selectedModel = models[0]?.value ?? '';
+    persistSelection();
+    return entries;
   }
 
   return {
-    async status() {
-      const found = await discover();
-      const message = [found.message, storageWarning].filter(Boolean).join(' ');
-      return { ready: found.ready, backend: backend(), connected: connected(), history: history(), message };
+    async status(): Promise<ChatHost> {
+      const entries = await inspect();
+      const selected = entries.find(entry => entry.id === selectedId);
+      const connected = openrouterProvider.account.connected();
+      const ready = !!selected && selected.availability.ok && selectedModel !== '';
+      const message = [ready ? '' : (selected?.availability.reason ?? 'No chat provider is available.'), storageWarning].filter(Boolean).join(' ');
+      return { ready, selectedId, model: selectedModel, connected, allowPaid, entries, message, history: history() };
     },
-    async create() {
+    async create(): Promise<ChatSession> {
       if (sessions.size >= 40) throw new Error('Browser history holds 40 conversations. Continue an existing conversation.');
-      const session = { id: crypto.randomUUID(), events: [], configuration: configuration(models(), backend() === 'openrouter', scope) };
+      const session: ChatSession = { id: crypto.randomUUID(), events: [] };
       sessions.set(session.id, session);
       return session;
     },
-    async load(id) {
-      const session = get(id);
-      // Stored model lists may predate the current source or provider.
-      if (models().length) session.configuration = fresh(session);
-      return session;
+    async load(id: string): Promise<ChatSession> {
+      return get(id);
     },
-    async configure(id, option, value) {
-      const session = get(id);
+    async selectProvider(id: string, provider: string): Promise<ChatHost> {
+      get(id);
       if (active.has(id)) throw new Error('Stop the current response before changing settings.');
-      const control = session.configuration.options.find(item => item.id === option);
-      if (control?.type !== 'select' || typeof value !== 'string' ||
-          !control.options.some(item => !('options' in item) && item.value === value) ||
-          (option === 'model' && !models().some(model => model.value === value))) throw new Error('Unsupported model setting.');
-      if (option === 'scope') {
-        scope = value as Scope;
-        session.configuration = fresh(session);
-      } else {
-        session.configuration = { ...session.configuration, options: session.configuration.options.map(item => item.id === option && item.type === 'select' ? { ...item, currentValue: value } : item) };
+      const entry = lastEntries.find(item => item.id === provider);
+      if (!entry || entry.availability.state === 'unsupported' || entry.availability.state === 'unavailable') {
+        throw new Error('This provider is unavailable.');
       }
-      persist(); return session.configuration;
+      selectedId = provider;
+      selectedModel = entry.models[0]?.value ?? '';
+      persistSelection();
+      return this.status();
     },
-    async backend(id, value) {
-      const session = get(id);
+    async selectModel(id: string, model: string): Promise<ChatHost> {
+      get(id);
       if (active.has(id)) throw new Error('Stop the current response before changing settings.');
-      if (value === 'openrouter' && !connected()) throw new Error('Connect OpenRouter first.');
-      preferred = value;
-      await discover();
-      session.configuration = fresh(session);
-      persist(); return session.configuration;
+      const entry = lastEntries.find(item => item.id === selectedId);
+      if (!entry?.models.some(item => item.value === model)) throw new Error('The selected model is unavailable.');
+      selectedModel = model;
+      persistSelection();
+      return this.status();
     },
-    async signIn() {
-      const url = await beginConnect(page, options.session);
-      (options.navigate ?? (target => location.assign(target)))(url);
+    async setAllowPaid(value: boolean): Promise<ChatHost> {
+      allowPaid = value;
+      openrouterProvider.allowPaid = value;
+      persistSelection();
+      return this.status();
     },
-    async signOut() {
-      clearKey(options.storage);
-      preferred = null;
-      await discover();
+    async prepare(provider: string, model?: string, onProgress?: (loaded: number) => void, signal?: AbortSignal): Promise<ChatHost> {
+      const target = providers().find(item => item.id === provider);
+      if (!target?.prepare) throw new Error('This provider needs no download.');
+      await target.prepare({ model: model || undefined, ...(onProgress ? { onProgress: ({ loaded }) => onProgress(loaded) } : {}), ...(signal ? { signal } : {}) });
+      return this.status();
     },
-    async *prompt(id, text, context, signal) {
+    async signIn(): Promise<void> {
+      await openrouterProvider.account.connect();
+    },
+    async signOut(): Promise<ChatHost> {
+      openrouterProvider.account.disconnect();
+      if (selectedId === 'openrouter') {
+        selectedId = 'pollinations';
+        selectedModel = '';
+        persistSelection();
+      }
+      return this.status();
+    },
+    async completeRedirect(): Promise<'connected' | 'none'> {
+      try {
+        return await openrouterProvider.completeRedirect();
+      } catch (error) {
+        throw error instanceof Error ? error : new Error('OpenRouter sign-in failed.');
+      }
+    },
+    async *prompt(id, text, context, signal): AsyncGenerator<WireEvent, void, void> {
       const session = get(id);
       if (active.has(id)) throw new Error('A response is already running.');
-      const own = backend() === 'openrouter';
-      const model = current(session, 'model');
-      if (!models().some(item => item.value === model) || (own && scope === 'free' && !isFreeId(model))) throw new Error('The selected model is unavailable.');
-      const limit = session.configuration.options.find(item => item.id === 'max_tokens');
-      const maxOutputTokens = limit?.type === 'select' ? Number(limit.currentValue) : 2048;
-      if (!responseTokenLimits.includes(maxOutputTokens)) throw new Error('Unsupported response size.');
+      const list = providers();
+      const provider = list.find(item => item.id === selectedId);
+      if (!provider) throw new Error('The selected provider is unavailable.');
+      const models = await provider.models().catch(() => [] as ModelInfo[]);
+      const model = models.some(item => item.value === selectedModel) ? selectedModel : models[0]?.value ?? '';
+      if (!model) throw new Error('The selected model is unavailable.');
+      selectedModel = model;
+      persistSelection();
       const replay = await options.createModel(id);
-      let messages: ModelMessage[];
+      let past: { status: string; user_text: string; text: string }[] = [];
       try {
         for (const event of session.events) replay.applyEvent(event);
-        messages = replay.snapshot().turns.filter(turn => turn.status === 'completed').flatMap(turn => [
-          { role: 'user' as const, content: turn.user_text }, { role: 'assistant' as const, content: turn.text },
-        ]);
+        past = replay.snapshot().turns.map(turn => ({ status: turn.status, user_text: turn.user_text, text: turn.text }));
       } finally { replay.free(); }
-      messages.push({ role: 'user', content: text });
-      // Which provider and model answered, from relay headers or (own account) the request.
-      const served = new Set<string>();
-      const track = (send: typeof fetch): typeof fetch => async (input, init) => {
-        const response = await send(input, init);
-        if (response.ok) {
-          const label = own ? `${providers.openrouter.name} · ${ownList.find(item => item.value === model)?.name.replace(/ \(free\)$/, '') ?? model}`
-            : servedLabel(response.headers.get(servedHeaders.provider), response.headers.get(servedHeaders.model));
-          if (label) served.add(label);
-        }
-        return response;
-      };
-      // Relay requests carry no credentials; only direct OpenRouter requests carry the visitor's own key.
-      const provider = own
-        ? createOpenAICompatible({ name: 'openrouter', baseURL: openrouterEndpoint, fetch: track(directFetch(fetcher, () => loadKey(options.storage))) })
-        : createOpenAICompatible({ name: 'cccc-free', baseURL, headers: {}, fetch: track((url, init) => fetcher(url, { ...init, credentials: 'omit' })) });
-      const tools = createChatTools(options.catalogue(), context, options.prices?.(), options.displayedCatalogue?.());
-      const agent = new ToolLoopAgent({ model: provider.chatModel(model), instructions: `${chatInstructions}\nCurrent view: ${JSON.stringify(context)}`,
-        stopWhen: isStepCount(4), maxOutputTokens, maxRetries: 0,
-        // The SDK forwards prepared options to streamText; suppress its raw-error logger.
-        prepareCall: parameters => ({ ...parameters, onError: () => {} }),
-        tools });
+      const tools = localTools(createChatTools(options.catalogue(), context, options.prices?.(), options.displayedCatalogue?.()));
+      const agent = createBrowserAgent({ provider, tools, system: chatInstructions, maxOutputTokens: 2048 });
       const controller = new AbortController();
       active.set(id, controller);
       const abort = () => controller.abort();
       signal.addEventListener('abort', abort, { once: true });
       if (signal.aborted) controller.abort();
-      const requestId = crypto.randomUUID();
-      let sequence = 0;
-      let terminal = false;
-      function event(event: CchtEvent): WireEvent {
-        const wire: WireEvent = { version: 1, conversation_id: id, request_id: requestId, sequence: ++sequence, event };
-        session.events.push(wire); return wire;
-      }
       try {
-        yield event({ kind: 'update', update: { sessionUpdate: 'user_message_chunk', content: { type: 'text', text } } });
-        if (controller.signal.aborted) { terminal = true; yield event({ kind: 'completed', stop_reason: 'cancelled' }); return; }
-        const result = await agent.stream({ messages, abortSignal: controller.signal });
-        for await (const part of result.fullStream) {
-          if (part.type === 'text-delta' || part.type === 'reasoning-delta') {
-            yield event({ kind: 'update', update: { sessionUpdate: part.type === 'text-delta' ? 'agent_message_chunk' : 'agent_thought_chunk', content: { type: 'text', text: part.text } } });
-          } else if (part.type === 'tool-call') {
-            yield event({ kind: 'update', update: { sessionUpdate: 'tool_call', toolCallId: part.toolCallId, title: part.toolName, kind: 'read', status: 'in_progress', rawInput: part.input } });
-          } else if (part.type === 'tool-result' || part.type === 'tool-error') {
-            yield event({ kind: 'update', update: { sessionUpdate: 'tool_call_update', toolCallId: part.toolCallId,
-              status: part.type === 'tool-result' ? 'completed' : 'failed', rawOutput: part.type === 'tool-result' ? part.output : { error: 'Catalogue tool rejected this request.' } } });
-          } else if (part.type === 'finish') {
-            const usage = typeof part.totalUsage.totalTokens === 'number' ? part.totalUsage : undefined;
-            if (usage || served.size) {
-              yield event({ kind: 'update', update: { sessionUpdate: 'session_info_update', _meta: {
-                ...(usage ? { 'cccc/token_usage': usage } : {}), ...(served.size ? { 'cccc/served': [...served] } : {}) } } });
-            }
-            terminal = true;
-            yield event({ kind: 'completed', stop_reason: part.finishReason === 'length' ? 'max_tokens' : part.finishReason === 'content-filter' ? 'refusal' : part.finishReason === 'tool-calls' ? 'max_turn_requests' : 'end_turn' });
-          } else if (part.type === 'abort') {
-            terminal = true; yield event({ kind: 'completed', stop_reason: 'cancelled' });
-          } else if (part.type === 'error') {
-            const failed = APICallError.isInstance(part.error) ? part.error : null;
-            const code = (failed?.data as { error?: { code?: unknown } } | undefined)?.error?.code;
-            const exhausted = failed?.statusCode === 429 && code === exhaustedCode;
-            terminal = true; yield event({ kind: 'error', code: exhausted ? 'free_capacity_exhausted' : 'provider_error',
-              message: exhausted ? exhaustedMessage
-                : own ? (failed?.statusCode === 401 ? 'OpenRouter rejected the key. Disconnect and connect again.'
-                  : failed?.statusCode === 402 ? 'Your OpenRouter account has no credit for this model.'
-                  : failed?.statusCode === 429 ? 'OpenRouter rate limit reached for your account. Try again later.'
-                  : 'OpenRouter failed. Check the model and your account; no other model was selected.')
-                : 'The free providers failed. Try again later.' }); break;
-          }
+        for await (const wire of agent.turn({ conversationId: id, text,
+          history: historyFromTurns(past.filter(turn => turn.status === 'completed') as { status: 'completed'; user_text: string; text: string }[]),
+          model, context: JSON.stringify(context), signal: controller.signal })) {
+          session.events.push(wire);
+          yield wire;
         }
-        if (!terminal) yield event(controller.signal.aborted ? { kind: 'completed', stop_reason: 'cancelled' }
-          : { kind: 'error', code: 'incomplete_stream', message: 'The provider stream ended before completion. Your prompt was not retried.' });
-      } catch {
-        if (!terminal) yield event(controller.signal.aborted ? { kind: 'completed', stop_reason: 'cancelled' }
-          : { kind: 'error', code: 'connection_failed', message: `${own ? 'OpenRouter' : 'The shared free chat'} could not respond. Check connection. No paid fallback was used.` });
       } finally {
         signal.removeEventListener('abort', abort); active.delete(id); persist();
       }
