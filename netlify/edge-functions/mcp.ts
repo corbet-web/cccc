@@ -81,6 +81,29 @@ function bound(value: Record<string, unknown>): Record<string, unknown> {
   return { truncated: true, note: 'Result truncated to fit the response budget.', preview: text.slice(0, maxResultChars) };
 }
 
+type Prepared = { manifest: Manifest; definitions: ReturnType<typeof createCatalogueTools>; provenance: Record<string, unknown> };
+let preparedCache: { key: string; value: Prepared } | undefined;
+/** The dataset view and tool definitions are built once per isolate and dataset; requests only run tools. */
+async function prepared(origin: string, fetcher: typeof fetch): Promise<Prepared> {
+  const { manifest, index } = await loadData(origin, fetcher);
+  const key = `${origin} ${manifest.dataset_sha256}`;
+  if (preparedCache?.key === key) return preparedCache.value;
+  const provenance = {
+    source: origin,
+    source_revision: typeof (manifest as { source_revision?: unknown }).source_revision === 'string'
+      ? (manifest as { source_revision?: string }).source_revision as string : null,
+    source_dirty: typeof (manifest as { source_dirty?: unknown }).source_dirty === 'boolean'
+      ? (manifest as { source_dirty?: boolean }).source_dirty as boolean : null,
+    dataset_url: new URL(manifest.dataset_url, origin).href,
+    dataset_sha256: manifest.dataset_sha256,
+    content_sha256: manifest.dataset_sha256,
+  };
+  const definitions = createCatalogueTools(indexDataset(index), provenance, { historySafe: true })
+    .filter(tool => readTools.includes(tool.name));
+  preparedCache = { key, value: { manifest, definitions, provenance } };
+  return preparedCache.value;
+}
+
 /** Stateless public MCP boundary: read-only catalogue tools over the compact index. */
 export function createMcpFetch(fetcher: typeof fetch = fetch): (request: Request) => Promise<Response> {
   return async (input: Request): Promise<Response> => {
@@ -108,21 +131,8 @@ export function createMcpFetch(fetcher: typeof fetch = fetch): (request: Request
     }
     try {
       const origin = url.origin;
-      const { manifest, index } = await loadData(origin, fetcher);
+      const { manifest, definitions, provenance } = await prepared(origin, fetcher);
       const devicesUrl = new URL(manifest.devices_url, origin).href;
-      const dataset = indexDataset(index);
-      const provenance = {
-        source: origin,
-        source_revision: typeof (manifest as { source_revision?: unknown }).source_revision === 'string'
-          ? (manifest as { source_revision?: string }).source_revision as string : null,
-        source_dirty: typeof (manifest as { source_dirty?: unknown }).source_dirty === 'boolean'
-          ? (manifest as { source_dirty?: boolean }).source_dirty as boolean : null,
-        dataset_url: new URL(manifest.dataset_url, origin).href,
-        dataset_sha256: manifest.dataset_sha256,
-        content_sha256: manifest.dataset_sha256,
-      };
-      const definitions = createCatalogueTools(dataset, provenance, { historySafe: true })
-        .filter(tool => readTools.includes(tool.name));
       const fetchDevice = async (id: unknown): Promise<Record<string, unknown>> => {
         if (typeof id !== 'string' || !deviceIdPattern.test(id)) throw new Error('Unknown device.');
         const response = await fetcher(`${devicesUrl}${id}.json`, { headers: { accept: 'application/json' } });
