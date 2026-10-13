@@ -98,5 +98,15 @@ export type {PageInput};
 export function extraPages(url: string): string[] {
   const u = new URL(url);
   if (/(?:^|\.)blackmagicdesign\.com$/.test(u.hostname) && /^\/products\/[^/]+\/?$/.test(u.pathname)) return [`${u.origin}${u.pathname.replace(/\/$/, '')}/techspecs`];
+  if (/(?:^|\.)teradek\.com$/.test(u.hostname)) {
+    // Teradek overviews whose price lives on the canonical shop product page; the strict matcher still has to accept it.
+    const product: Record<string, string> = {
+      '/pages/ace': '/products/ace-750',
+      '/pages/rf-x': '/products/rf-x',
+      '/pages/prism-jetpack': '/products/prism-jetpack-bonded-video-system',
+    };
+    const target = product[u.pathname.replace(/\/$/, '')];
+    if (target) return [`${u.origin}${target}`];
+  }
   return [];
 }

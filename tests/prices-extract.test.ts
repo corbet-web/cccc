@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
-import {aja, blackmagic, clearclick, iodata} from '../prices/brands.ts';
+import {aja, blackmagic, clearclick, extraPages, iodata} from '../prices/brands.ts';
 import {allMoney, jsonLdCandidates, labelledTextCandidates, metaCandidates, moneyAt, parseAmount, visibleText} from '../prices/extract.ts';
 import {brandRelated, findListPrice, identifiesDevice, listIndicator, manufacturerHost, matchOnOwnSite, pageCandidates} from '../prices/listing.ts';
 import type {DeviceRef} from '../prices/match.ts';
@@ -75,6 +75,19 @@ test('ClearClick names the product before the tagline and prices it from meta ta
   assert.deepEqual(clearclick(page(url, amp)).map(c => c.name), ['VHS to DVD Kit For PC and Mac']);
   assert.deepEqual(clearclick(page(url, '<html><head></head><body><h1>No price here</h1></body></html>')), []);
 });
+const teradekFixture = readFileSync(new URL('./fixtures/prices/teradek-ace-750.html', import.meta.url), 'utf8');
+test('Teradek overviews map to their canonical shop product page, which the strict matcher accepts', () => {
+  assert.deepEqual(extraPages('https://teradek.com/pages/ace'), ['https://teradek.com/products/ace-750']);
+  assert.deepEqual(extraPages('https://teradek.com/pages/rf-x'), ['https://teradek.com/products/rf-x']);
+  assert.deepEqual(extraPages('https://teradek.com/pages/prism-jetpack'), ['https://teradek.com/products/prism-jetpack-bonded-video-system']);
+  assert.deepEqual(extraPages('https://teradek.com/pages/bolt-6'), []);
+  assert.deepEqual(extraPages('https://teradek.com/products/ace-750'), []);
+  const device = {id: 'teradek-ace-750', brand: 'Teradek', model: 'Ace 750', manufacturer_url: 'https://teradek.com/pages/ace'};
+  const peers = [device, {id: 'teradek-ace-micro', brand: 'Teradek', model: 'Ace Micro TX 10-2246'}];
+  const found = findListPrice(device, peers, [page('https://teradek.com/products/ace-750', teradekFixture)]);
+  assert.ok('candidate' in found && found.candidate.amount === 999 && found.candidate.currency === 'USD', JSON.stringify(found));
+});
+
 
 const product = (changes: Record<string, unknown> = {}, offer: Record<string, unknown> = {}) => ({'@type': 'Product', name: 'Acme Grabber XC100', sku: 'XC100', brand: {'@type': 'Brand', name: 'Acme'},
   offers: {'@type': 'Offer', price: '149.00', priceCurrency: 'EUR', ...offer}, ...changes});

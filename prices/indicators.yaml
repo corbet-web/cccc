@@ -12029,10 +12029,12 @@ indicators:
     method: page-text
     evidence: Page shows no price; offers "Distributor & Reseller"
   - device_id: teradek-ace-750
-    kind: unknown
-    source_url: https://teradek.com/pages/ace
+    kind: list
+    amount: 999
+    currency: USD
+    source_url: https://teradek.com/products/ace-750
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: json-ld
   - device_id: teradek-beam
     kind: unknown
     observed_at: 2026-10-13
@@ -12088,10 +12090,12 @@ indicators:
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: teradek-prism-jetpack
-    kind: unknown
-    source_url: https://teradek.com/pages/prism-jetpack
+    kind: list
+    amount: 16990
+    currency: USD
+    source_url: https://teradek.com/products/prism-jetpack-bonded-video-system
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: json-ld
   - device_id: teradek-prism-mobile
     kind: unknown
     source_url: https://teradek.com/products/prism-mobile-5g-dual-5g-q-hevc-avc-encoder
@@ -12108,10 +12112,12 @@ indicators:
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: teradek-rf-x
-    kind: unknown
-    source_url: https://teradek.com/pages/rf-x
+    kind: list
+    amount: 4490
+    currency: USD
+    source_url: https://teradek.com/products/rf-x
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: json-ld
   - device_id: teradek-slice
     kind: unknown
     observed_at: 2026-10-13
