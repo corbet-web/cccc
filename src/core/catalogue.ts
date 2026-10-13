@@ -4,22 +4,33 @@ import {createTwoFilesPatch} from 'diff';
 import {isAlias, isScalar, parseDocument, stringify, visit} from 'yaml';
 import contract from '../../schema/catalogue.schema.json' with {type: 'json'};
 import {defaults, prepare, query, type State} from '../filters.ts';
+import {groups} from '../controls.ts';
 import type {Dataset, Device, Mode, Offer, Source} from '../model.ts';
 
 export type JsonSchema = Record<string, unknown>;
 const structural = new Ajv2020({strict: false, ownProperties: true}).compile<Dataset>(contract);
 export const MAX_FILTER_RESULTS: number = 40;
+// Fixed choices come from the page's own filter controls; brand and currency stay free text (data-dependent).
+const controls = new Map(groups([]).flatMap(group => group.controls).map(control => [control.key, control]));
+const choices = (key: string): [string, string][] => (controls.get(key as keyof State)?.options ?? []).filter(([value]) => value !== '');
 export const filterSchema: JsonSchema = {
   type: 'object', additionalProperties: false,
-  properties: Object.fromEntries(Object.entries(defaults).map(([key, value]) => [key, {type: typeof value}])),
+  properties: Object.fromEntries(Object.entries(defaults).map(([key, value]) => {
+    const control = controls.get(key as keyof State), options = choices(key);
+    const label = control ? control.label + (control.help ? `. ${control.help}` : '') : key === 'search' ? 'Free-text search' : key === 'sort' ? 'Sort order' : key;
+    if (options.length) return [key, {type: 'string', enum: options.map(([option]) => option),
+      description: `${label}. Values: ${options.map(([option, text]) => `${option} = ${text}`).join('; ')}.`}];
+    return [key, {type: typeof value, description: label}];
+  })),
 };
 export const filteredSearchSchema: JsonSchema = {type: 'object', additionalProperties: false, properties: {
   filters: filterSchema, limit: {type: 'integer', minimum: 1, maximum: MAX_FILTER_RESULTS},
 }};
 export interface FilteredSearchResult {
   total: number; returned: number; filters: Partial<State>;
-  records: {id: string; brand: string; model: string; summary?: string; research_status: string; possible_match: boolean;
-    capture_modes: Mode[]; offers: Offer[]; sources: Source[]}[];
+  records: {id: string; brand: string; model: string; research_status: string; possible_match: boolean;
+    capture_modes: Mode[]; offers: Offer[]}[];
+  detail: string;
 }
 export interface ContributionDraft {
   valid: true; path: string; yaml: string; diff: string; operation: 'add' | 'replace'; provenance?: Record<string, unknown>;
@@ -109,13 +120,21 @@ export function selectedDevices(data: Dataset, ids: string[]): Device[] {
 }
 export function searchFiltered(data: Dataset, filters: Partial<State> = {}, limit = 12): FilteredSearchResult {
   if (!filters || typeof filters !== 'object' || Array.isArray(filters)) throw new Error('Unsupported catalogue filter');
-  for (const [key, value] of Object.entries(filters)) if (!Object.hasOwn(defaults, key) || typeof value !== typeof defaults[key as keyof State]) throw new Error('Unsupported catalogue filter');
+  for (const [key, value] of Object.entries(filters)) {
+    if (!Object.hasOwn(defaults, key)) throw new Error(`Unknown filter "${key}". Filters: ${Object.keys(defaults).join(', ')}`);
+    if (typeof value !== typeof defaults[key as keyof State]) throw new Error(`Filter "${key}" must be a ${typeof defaults[key as keyof State]}`);
+    const options = choices(key);
+    if (options.length && value !== '' && !options.some(([option]) => option === value)) {
+      throw new Error(`Filter "${key}" does not accept "${String(value)}". Use one of: ${options.map(([option, text]) => `${option} (${text})`).join(', ')}`);
+    }
+  }
   if (!Number.isInteger(limit) || limit < 1 || limit > MAX_FILTER_RESULTS) throw new Error(`Result limit must be 1 to ${MAX_FILTER_RESULTS}`);
   const matches = query(prepare(data.devices), {...defaults, ...filters});
   return {total: matches.length, returned: Math.min(limit, matches.length), filters,
     records: matches.slice(0, limit).map(match => ({id: match.entry.device.id, brand: match.entry.device.brand,
-      model: match.entry.device.model, summary: match.entry.device.summary, research_status: match.entry.device.research_status,
-      possible_match: match.possible, capture_modes: match.matchingModes, offers: match.matchingOffers, ...(match.matchingIndicators.length ? {indicators: match.matchingIndicators} : {}), sources: match.entry.device.sources}))};
+      model: match.entry.device.model, research_status: match.entry.device.research_status,
+      possible_match: match.possible, capture_modes: match.matchingModes, offers: match.matchingOffers.slice(0, 3), ...(match.matchingIndicators.length ? {indicators: match.matchingIndicators} : {})})),
+    detail: 'Compact rows; get_device returns sources, notes, claims and all offers.'};
 }
 function yamlText(device: Device): string {
   return stringify(device, {defaultStringType: 'QUOTE_DOUBLE', sortMapEntries: true, lineWidth: 80});

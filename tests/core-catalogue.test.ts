@@ -94,3 +94,11 @@ test('credential-bearing evidence URLs are rejected without echoing credentials'
     return true;
   });
 });
+
+test('filter values outside the listed choices fail with the valid choices, and rows stay compact', () => {
+  const data = originalCatalogue();
+  assert.throws(() => searchFiltered(data, {resolution: '4K'}), /"4K".*2160 \(4K \/ 2160p\)/);
+  assert.throws(() => searchFiltered(data, {interface: 'usb'} as never), /Unknown filter "interface"/);
+  const result = searchFiltered(data, {resolution: '2160', path: 'usb'}, 3);
+  assert.ok(result.returned > 0 && result.records.every(row => !('sources' in row) && row.offers.length <= 3));
+});
