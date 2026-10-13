@@ -55,7 +55,7 @@ research. [MCP configuration and tools](docs/mcp.md).
 A public read-only Streamable HTTP endpoint is served at
 `https://cccc.corbet.ch/mcp` (tools: `catalogue_info`, `search_devices`,
 `get_device`, `compare_devices`, `get_prices`; no contribution tools).
-`static/llms.txt` summarizes the catalogue, data URLs, MCP endpoint and CLI.
+`/llms.txt` (served from `src/routes/llms.txt/`) summarizes the catalogue, data URLs, MCP endpoint and CLI.
 
 `cccc skills list` lists the bundled `cccc-query` and `cccc-contribute` skills;
 `cccc skills show NAME` prints one. The canonical instructions live in `skills/`
@@ -103,7 +103,7 @@ or the bounded relay at `/api/ai/*` while it reports free capacity.
 No provider is ever tried automatically as a fallback.
 Conversation state, history and catalogue tools execute in the browser. The panel
 also offers "Ask your own assistant" links and the public MCP endpoint
-(`https://cccc.corbet.ch/mcp`, see `static/llms.txt`).
+(`https://cccc.corbet.ch/mcp`, see `/llms.txt`).
 
 The owner sets `CCCC_GROQ_API_KEY` and `CCCC_OPENROUTER_API_KEY` as Netlify
 environment variables (either may be omitted). The relay serves only the pinned
