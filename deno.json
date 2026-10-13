@@ -53,6 +53,7 @@
     "netlify:prepare": "deno run --allow-read --allow-write scripts/prepare-netlify.ts",
     "netlify:deploy": "npm exec --yes --package=netlify-cli@27.12.0 -- netlify deploy --no-build --dir=dist --functions=netlify/functions",
     "discover-offers": "deno run -A scripts/discover-offers.ts",
+    "collect-indicators": "deno run -A scripts/collect-indicators.ts",
     "netlify:check": "deno check netlify/edge-functions/*.ts netlify/functions/*.ts"
   },
   "publish": {
@@ -68,6 +69,7 @@
       "src/filters.ts",
       "src/facets.ts",
       "src/prices.ts",
+      "src/indicators.ts",
       "src/version.ts",
       "schema/",
       "skills/",

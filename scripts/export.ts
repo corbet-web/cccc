@@ -37,12 +37,16 @@ CREATE TABLE offers(id INTEGER PRIMARY KEY, device_id TEXT NOT NULL REFERENCES d
  seller TEXT, seller_country TEXT, amount REAL, amount_max REAL, currency TEXT, price_type TEXT,
  moq TEXT, stock TEXT, shipping TEXT, tax TEXT, url TEXT NOT NULL REFERENCES sources(url),
  checked_at TEXT, notes TEXT, details_json TEXT NOT NULL);
+CREATE TABLE indicators(id INTEGER PRIMARY KEY, device_id TEXT NOT NULL REFERENCES devices(id), kind TEXT NOT NULL,
+ amount REAL, amount_max REAL, currency TEXT, region TEXT, variant TEXT, source_url TEXT, original_url TEXT,
+ observed_at TEXT, captured_at TEXT, method TEXT, tax TEXT, evidence TEXT, reason TEXT, notes TEXT);
 CREATE TABLE suppliers(id INTEGER PRIMARY KEY, name TEXT, origin TEXT, url TEXT, contact TEXT,
  capabilities TEXT, sample_moq TEXT, chipset_families_json TEXT, sources_json TEXT,
  notes_json TEXT, details_json TEXT NOT NULL);
 CREATE TABLE search_log(id INTEGER PRIMARY KEY, research_group TEXT, query TEXT,
  platform TEXT, outcome TEXT, details_json TEXT NOT NULL);
 CREATE INDEX offers_device ON offers(device_id);
+CREATE INDEX indicators_device ON indicators(device_id);
 CREATE INDEX claims_device_kind ON claims(device_id,kind);
 CREATE VIEW market_overview AS SELECT d.*,
  (SELECT COUNT(*) FROM offers o WHERE o.device_id=d.id AND o.amount IS NOT NULL) AS priced_offers,
@@ -104,6 +108,7 @@ export function run({ inputPath = join(root, '.generated/catalogue.json'), outpu
       for (const [kind, entries] of [['hdcp', d.hdcp_claims ?? []], ['chipset', d.chipset_claims ?? []]] as [string, Entry[]][]) {
         for (const c of entries) insert('claims', { device_id: d.id, kind, statement: c.statement ?? c.chipset ?? null, ...select(c, ['scope', 'status', 'evidence_type', 'source_url']), details_json: json(c) });
       }
+      for (const i of d.indicators ?? []) insert('indicators', { device_id: d.id, ...select(i, ['kind', 'amount', 'amount_max', 'currency', 'region', 'variant', 'source_url', 'original_url', 'observed_at', 'captured_at', 'method', 'tax', 'evidence', 'reason', 'notes']) });
       for (const o of d.offers ?? []) insert('offers', { device_id: d.id, ...select(o, ['seller', 'seller_country', 'amount', 'amount_max', 'currency', 'price_type', 'moq', 'stock', 'shipping', 'tax', 'url', 'checked_at', 'notes']), details_json: json(o) });
     }
     for (const s of data.suppliers) insert('suppliers', { ...select(s, ['name', 'origin', 'url', 'contact', 'capabilities', 'sample_moq']), chipset_families_json: json(s.chipset_families), sources_json: json(s.sources), notes_json: json(s.notes), details_json: json(s) });
@@ -112,7 +117,7 @@ export function run({ inputPath = join(root, '.generated/catalogue.json'), outpu
     const integrity = db.prepare('PRAGMA integrity_check').all();
     if (integrity.length !== 1 || integrity[0].integrity_check !== 'ok' || db.prepare('PRAGMA foreign_key_check').all().length) { throw new Error('SQLite integrity/foreign-key validation failed'); }
     const counts: Entry = {};
-    for (const table of ['devices', 'specs', 'capture_modes', 'claims', 'offers', 'sources', 'device_sources', 'suppliers', 'search_log']) {
+    for (const table of ['devices', 'specs', 'capture_modes', 'claims', 'offers', 'indicators', 'sources', 'device_sources', 'suppliers', 'search_log']) {
       const statement = db.prepare(`SELECT * FROM ${table}`), rows = statement.all();
       counts[table] = rows.length;
       files.push([`${table}.csv`, csv(statement.columns().map(c => c.name), rows)]);

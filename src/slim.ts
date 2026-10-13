@@ -1,5 +1,6 @@
 import {type Facets} from './facets.ts';
 import {normalize,peak,prepare,type Entry} from './filters.ts';
+import {compactIndicator,type Indicator} from './indicators.ts';
 import {categoryLabels,type Dataset,type Device,type Mode,type Offer} from './model.ts';
 
 /** Compact first-visit index: what the results table, filters, facets, search, sort and comparison selection read. */
@@ -7,7 +8,7 @@ export const indexModeKeys=['width','height','fps','format','codec','bit_depth',
 export interface IndexRecord {
  id:string; brand:string; model:string; category:string; research_status:string;
  manufacturer_url?:string; passthrough?:string; extra_search?:string;
- facets:Omit<Facets,'reasons'>; modes:Mode[]; offers:Offer[];
+ facets:Omit<Facets,'reasons'>; modes:Mode[]; offers:Offer[]; indicators?:Indicator[];
 }
 export interface CatalogueIndex {schema_version:1; dataset_sha256:string; checked_at:string; source_count:number; devices:IndexRecord[]}
 export interface Manifest {
@@ -36,14 +37,15 @@ export function buildIndex(data:Dataset,datasetSha256:string):CatalogueIndex{
    return {id:d.id,brand:d.brand,model:d.model,category:d.category,research_status:d.research_status,
     ...(d.manufacturer_url?{manufacturer_url:d.manufacturer_url}:{}),
     ...(typeof passthrough==='string'&&passthrough?{passthrough}:{}),
-    ...(extra?{extra_search:extra}:{}),facets:compact,modes:modes.map(m=>Object.fromEntries(indexModeKeys.filter(k=>m[k]!==undefined).map(k=>[k,m[k]])) as Mode),offers:d.offers};
+    ...(extra?{extra_search:extra}:{}),facets:compact,modes:modes.map(m=>Object.fromEntries(indexModeKeys.filter(k=>m[k]!==undefined).map(k=>[k,m[k]])) as Mode),offers:d.offers,
+    ...(d.indicators?.length?{indicators:d.indicators.map(compactIndicator)}:{})};
   })};
 }
 /** Index records become entries without re-deriving facets; fields only the detail view needs stay empty. */
 export function entriesFromIndex(index:CatalogueIndex):Entry[]{
  return index.devices.map(r=>({
   device:{id:r.id,brand:r.brand,model:r.model,category:r.category,research_status:r.research_status,manufacturer_url:r.manufacturer_url,
-   specs:{capture_modes:r.modes,...(r.passthrough?{passthrough:r.passthrough}:{})},offers:r.offers,sources:[],notes:[],hdcp_claims:[],chipset_claims:[]},
+   specs:{capture_modes:r.modes,...(r.passthrough?{passthrough:r.passthrough}:{})},offers:r.offers,...(r.indicators?{indicators:r.indicators}:{}),sources:[],notes:[],hdcp_claims:[],chipset_claims:[]},
   facets:{...r.facets,reasons:{}},search:searchOf(r,r.extra_search??'',r.facets,r.modes),modes:r.modes,peak4k:peak(r.modes)}));
 }
 /** Same entries with replaced devices (price overlay, market filter); facets and search are reused. */

@@ -4,8 +4,11 @@ import {execFileSync} from 'node:child_process';
 import {loadCatalogue} from '../src/core/load.ts';
 import {run} from './export.ts';
 import {buildIndex} from '../src/slim.ts';
+import {attachIndicators, readIndicatorFile} from '../prices/indicators-file.ts';
 
-const {data} = await loadCatalogue('data'); // Validate before replacing published files.
+const catalogue = (await loadCatalogue('data')).data; // Validate before replacing published files.
+// Static price indicators (prices/indicators.yaml) are validated against the catalogue and merged into every output.
+const data = attachIndicators(catalogue, readIndicatorFile(new Set(catalogue.devices.map(device => device.id))));
 const json = JSON.stringify(data, null, 2) + '\n';
 const sha256 = createHash('sha256').update(json).digest('hex');
 const revision = execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim();

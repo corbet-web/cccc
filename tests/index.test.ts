@@ -18,7 +18,7 @@ const same=(change:Partial<State>,label=JSON.stringify(change))=>{const state={.
 test('the index is compact and carries no prose, sources or claims',()=>{
  assert.equal(index.devices.length,data.devices.length);
  assert(gzipSync(indexJson).length<250_000,`index gzip ${gzipSync(indexJson).length}`);
- const allowed=new Set(['id','brand','model','category','research_status','manufacturer_url','passthrough','extra_search','facets','modes','offers']);
+ const allowed=new Set(['id','brand','model','category','research_status','manufacturer_url','passthrough','extra_search','facets','modes','offers','indicators']);
  for(const record of index.devices)for(const key of Object.keys(record))assert(allowed.has(key),key);
  assert(!('search_log' in index)&&!('suppliers' in index));
  for(const mode of index.devices.flatMap(d=>d.modes))assert(!('source_url' in mode)&&!('conditions' in mode));

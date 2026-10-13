@@ -1,3 +1,4 @@
+import type {Indicator} from './indicators.ts';
 export interface Mode {
   width?: number|null; height?: number|null; fps?: number|null; format?: string|null; codec?: string|null;
   bit_depth?: number|null; hdr?: boolean|null; os?: string|null; conditions?: string|null; input?: string|null; source_url?: string; evidence_type?: string;
@@ -17,7 +18,7 @@ export interface Device {
   [key:string]:unknown;
   id: string; brand: string; model: string; category: string; origin?: string;
   manufacturer_url?: string; summary?: string; specs: Record<string,unknown> & {capture_modes?: Mode[]};
-  offers: Offer[]; sources: Source[]; notes: string[]; hdcp_claims: Claim[];
+  offers: Offer[]; /** Static price indicators merged in by the build; see src/indicators.ts. */ indicators?: Indicator[]; sources: Source[]; notes: string[]; hdcp_claims: Claim[];
   chipset_claims: Claim[]; research_status: string;
 }
 export interface Dataset {metadata: Record<string,unknown>; devices: Device[]; suppliers: unknown[]; search_log: unknown[]}

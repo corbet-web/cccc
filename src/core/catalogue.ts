@@ -115,7 +115,7 @@ export function searchFiltered(data: Dataset, filters: Partial<State> = {}, limi
   return {total: matches.length, returned: Math.min(limit, matches.length), filters,
     records: matches.slice(0, limit).map(match => ({id: match.entry.device.id, brand: match.entry.device.brand,
       model: match.entry.device.model, summary: match.entry.device.summary, research_status: match.entry.device.research_status,
-      possible_match: match.possible, capture_modes: match.matchingModes, offers: match.matchingOffers, sources: match.entry.device.sources}))};
+      possible_match: match.possible, capture_modes: match.matchingModes, offers: match.matchingOffers, ...(match.matchingIndicators.length ? {indicators: match.matchingIndicators} : {}), sources: match.entry.device.sources}))};
 }
 function yamlText(device: Device): string {
   return stringify(device, {defaultStringType: 'QUOTE_DOUBLE', sortMapEntries: true, lineWidth: 80});

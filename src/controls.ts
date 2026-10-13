@@ -45,7 +45,7 @@ export function groups(devices:Device[]):Group[]{
  {key:'status',label:'Research completeness',options:any([['documented','Published documentation'],['partial','Partial specifications'],['unverified_lead','Catalogue / unverified lead']])}]},
  {title:'Price & offers',controls:[
  {key:'currency',label:'Native currency',options:any(currencies,'All currencies')},
- {key:'priceType',label:'Offer / price type',options:any([['numeric','Any numeric price reference'],['observed','Observed fixed / from price'],['historic','Historical price only'],['unverified','Unverified price only'],['quote','Quote / unknown-price offer'],['missing','No offer recorded']]),help:'Observed does not mean in stock. Price ranges and variant caveats are preserved.'},
+ {key:'priceType',label:'Offer / price type',options:any([['numeric','Any numeric price reference'],['observed','Observed fixed / from price'],['list','Manufacturer list price'],['archived','Archived price (dated)'],['historic','Historical price only'],['unverified','Unverified price only'],['quote','Quote / unknown-price offer'],['missing','No offer recorded']]),help:'Observed does not mean in stock. Price ranges and variant caveats are preserved.'},
  {key:'minPrice',label:'Minimum price',type:'number'},
  {key:'maxPrice',label:'Maximum price',type:'number'}]}
  ];

@@ -1,5 +1,6 @@
 import {deriveFacets, type Facets} from './facets.ts';
 import {type Device,type Mode,type Offer} from './model.ts';
+import {type Indicator} from './indicators.ts';
 export interface State {
  search:string; tier:string; category:string; brand:string; origin:string; resolution:string; fps:string;
  format:string; path:string; bitDepth:string; modeHDR:string; unknownModes:boolean;
@@ -10,7 +11,7 @@ export interface State {
 }
 export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,status:'',input:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'evidence'};
 export interface Entry {device:Device; facets:Facets; search:string; modes:Mode[]; peak4k:number|null}
-export interface Match {entry:Entry; matchingModes:Mode[]; possible:boolean; matchingOffers:Offer[]}
+export interface Match {entry:Entry; matchingModes:Mode[]; possible:boolean; matchingOffers:Offer[]; matchingIndicators:Indicator[]}
 export function prepare(devices:Device[],searchOf:(d:Device,f:Facets)=>string=d=>normalize(JSON.stringify(d))):Entry[]{return devices.map(device=>{const facets=deriveFacets(device);return {device,facets,search:searchOf(device,facets),modes:device.specs.capture_modes??[],peak4k:peak(device.specs.capture_modes??[])}})}
 export function peak(modes:Mode[]):number|null {const fps=modes.filter(m=>((m.width??0)===3840||(m.width??0)===4096)&&(m.height??0)===2160).map(m=>m.fps).filter((fps):fps is number=>typeof fps==='number'&&Number.isFinite(fps)&&fps>0);return fps.length?Math.max(...fps):null}
 export function normalize(s:string):string {return s.toLowerCase().replace(/h\.?26([45])/g,'h26$1').replace(/hevc/g,'h265').replace(/\bavc\b/g,'h264').replace(/\bmjpg\b/g,'mjpeg').replace(/mac\s*os/g,'macos')}
@@ -65,7 +66,9 @@ function testMode(m:Mode,e:Entry,s:State):Verdict{
  if(s.input){const input=modeInput(m,e);if(!test(input!=null,input===s.input))return 'no'}
  return unknown?'unknown':'yes';
 }
-export function eligibleOffers(d:Device,s:State):Offer[]{return d.offers.filter(o=>{
+export function eligibleOffers(d:Device,s:State):Offer[]{
+ if(s.priceType==='list'||s.priceType==='archived')return [];
+ return d.offers.filter(o=>{
  if(s.currency&&o.currency!==s.currency)return false;
  if(s.priceType==='numeric'&&o.amount==null)return false;
  if(s.priceType==='observed'&&(o.amount==null||!['fixed','from'].includes(o.price_type??'')))return false;
@@ -76,6 +79,13 @@ export function eligibleOffers(d:Device,s:State):Offer[]{return d.offers.filter(
  if(s.maxPrice!==''&&(o.amount==null||o.amount>Number(s.maxPrice)))return false;
  return true;
 })}
+/** Static indicators join price constraints only when the price type names them (list or archived); otherwise they are display-only. */
+export function eligibleIndicators(d:Device,s:State):Indicator[]{
+ const all=d.indicators??[];
+ if(s.priceType==='list'||s.priceType==='archived')return all.filter(i=>i.kind===s.priceType&&i.amount!=null&&(!s.currency||i.currency===s.currency)&&
+  (s.minPrice===''||(i.amount_max??i.amount!)>=Number(s.minPrice))&&(s.maxPrice===''||i.amount!<=Number(s.maxPrice)));
+ return !s.currency&&s.minPrice===''&&s.maxPrice===''&&(!s.priceType||s.priceType==='missing')?all:[];
+}
 export function matchEntry(e:Entry,s:State):Match|null{
  const d=e.device,f=e.facets;
  const onlyBelow4K=e.modes.length>0&&e.modes.every(m=>typeof m.width==='number'&&typeof m.height==='number'&&m.width>0&&m.height>0&&(m.width<3840||m.height<2160));
@@ -103,15 +113,15 @@ export function matchEntry(e:Entry,s:State):Match|null{
   else if(f.passthrough4k<cap)return null;
  }
  if(s.priceType==='missing'&&d.offers.length)return null;
- const matchingOffers=eligibleOffers(d,s);
- if((s.currency||s.minPrice!==''||s.maxPrice!==''||s.priceType&&s.priceType!=='missing')&&!matchingOffers.length)return null;
- return {entry:e,matchingModes:modeFilter?matchingModes:e.modes,possible,matchingOffers};
+ const matchingOffers=eligibleOffers(d,s),matchingIndicators=eligibleIndicators(d,s);
+ if((s.currency||s.minPrice!==''||s.maxPrice!==''||s.priceType&&s.priceType!=='missing')&&!matchingOffers.length&&!matchingIndicators.length)return null;
+ return {entry:e,matchingModes:modeFilter?matchingModes:e.modes,possible,matchingOffers,matchingIndicators};
 }
 const evidenceRank:Record<string,number>={documented:0,partial:1,unverified_lead:2};
 export function query(entries:Entry[],s:State):Match[]{
  const out=entries.map(e=>matchEntry(e,s)).filter((x):x is Match=>x!=null);
  const missingLast=(a:number|null,b:number|null,desc=false)=>a==null?b==null?0:1:b==null?-1:(a-b)*(desc?-1:1);
- const price=(r:Match)=>{const n=r.matchingOffers.filter(o=>o.amount!=null).map(o=>o.amount!);return n.length?Math.min(...n):null};
+ const price=(r:Match)=>{const n=[...r.matchingOffers.filter(o=>o.amount!=null).map(o=>o.amount!),...r.matchingIndicators.filter(i=>i.amount!=null).map(i=>i.amount!)];return n.length?Math.min(...n):null};
  return out.sort((a,b)=>{
   let cmp=0;
   if(s.sort==='evidence')cmp=(evidenceRank[a.entry.device.research_status]??3)-(evidenceRank[b.entry.device.research_status]??3)||missingLast(a.entry.peak4k,b.entry.peak4k,true);

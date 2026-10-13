@@ -39,15 +39,16 @@ export function createCatalogueTools(data: Dataset, provenance: Provenance, opti
       z.object({device_id: z.string()}), async ({device_id}) => ({device: selectedDevices(current(), [device_id])[0], provenance})),
     definition('compare_devices', 'Return full device records in request order, preserving sources and unknown values.', ids,
       async ({device_ids}) => ({devices: selectedDevices(current(), device_ids), provenance})),
-    definition('get_prices', 'Read configured price observations or explicitly historical catalogue offers. Preserve native currency, dates, ranges, shipping and tax. No freshness policy or landed cost is inferred.', ids,
+    definition('get_prices', 'Read configured price observations or explicitly historical catalogue offers, plus static indicators (manufacturer list price, dated web-archive price, dealer quote, unknown). Preserve native currency, dates, ranges, shipping and tax. Archived prices are historical. No freshness policy or landed cost is inferred.', ids,
       async ({device_ids}) => {
         const devices = selectedDevices(current(), device_ids);
         let error: string | null = null;
+        const indicators = devices.flatMap(device => (device.indicators ?? []).map(indicator => ({device_id: device.id, ...indicator})));
         if (options.readPrices) {
           try {
             const snapshot = publicPricesSnapshot(await options.readPrices(), new Set(data.devices.map(device => device.id)), now(), options.historySafe);
             const observations = snapshot.observations.filter(item => device_ids.includes(item.device_id));
-            return {observations, price_service_available: true, live_prices_available: observations.some(item => item.origin === 'live'),
+            return {observations, indicators, price_service_available: true, live_prices_available: observations.some(item => item.origin === 'live'),
               price_source: options.pricesSource ?? null, generated_at: snapshot.generated_at, provenance};
           } catch (failure) {error = failure instanceof Error ? failure.message : String(failure);}
         }
@@ -59,7 +60,7 @@ export function createCatalogueTools(data: Dataset, provenance: Provenance, opti
           return {observation_id: offerId, offer_id: offerId, device_id: device.id,
             origin: 'historical', availability: 'unknown', observed_at: offer.checked_at, offer};
         }));
-        return {observations, live_prices_available: observations.some(item => item.origin === 'live'), price_service_available: false, price_service_error: error,
+        return {observations, indicators, live_prices_available: observations.some(item => item.origin === 'live'), price_service_available: false, price_service_error: error,
           price_source: options.pricesSource ?? null, generated_at: null, provenance};
       }),
     definition('draft_contribution', 'Validate a complete device object and return YAML plus a canonical data diff. An existing ID replaces that record in the draft; no files, Git or accounts are changed.',

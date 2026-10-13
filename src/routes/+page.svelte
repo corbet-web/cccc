@@ -60,7 +60,7 @@
   const researchDate = $derived(summary.checkedAt);
   const tabs = $derived(device ? [
     ['overview', 'Overview'], ['modes', `Capture modes (${device.modes.length})`],
-    ['offers', `Offers (${device.device.offers.length})`], ['evidence', 'HDCP & chipset'],
+    ['offers', `Offers (${device.device.offers.length + (device.device.indicators?.length ?? 0)})`], ['evidence', 'HDCP & chipset'],
     ['sources', `Sources (${device.device.sources.length})`],
   ] : []);
   const detail = $derived(pending ? '' : compareView ? comparison(selected.map(id => detailEntries.get(id)!), locale.language) : !device ? '' :
@@ -246,7 +246,7 @@
   <div class="bar">
     <button class="brand" type="button" onclick={reset} aria-label="cccc home"><span class="brand-name">cccc</span><span class="brand-subtitle">Capture Card Comparison Catalogue</span></button>
     <nav class="header-links" aria-label="Database resources">
-      <details class="downloads"><summary>Data ↓</summary><div><a href="/devices.json" download>Complete JSON</a><a href="/devices.sqlite" download>SQLite database</a><a href="/overview.csv" download>Spreadsheet CSV</a><a href="/offers.csv" download>Seller offers CSV</a><a href="/claims.csv" download>HDCP / chipset CSV</a></div></details>
+      <details class="downloads"><summary>Data ↓</summary><div><a href="/devices.json" download>Complete JSON</a><a href="/devices.sqlite" download>SQLite database</a><a href="/overview.csv" download>Spreadsheet CSV</a><a href="/offers.csv" download>Seller offers CSV</a><a href="/indicators.csv" download>Price indicators CSV</a><a href="/claims.csv" download>HDCP / chipset CSV</a></div></details>
       <a class="hide-mobile" href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a>
       <a class="btn-nav" href="https://gitlab.com/corbet-web/cccc">Contribute</a>
     </nav>
