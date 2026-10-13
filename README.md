@@ -52,6 +52,11 @@ Use `--prices-source` to read a separate price snapshot. Restricted or expired
 feed data is excluded, and unavailable sources explicitly fall back to historical
 research. [MCP configuration and tools](docs/mcp.md).
 
+A public read-only Streamable HTTP endpoint is served at
+`https://cccc.corbet.ch/mcp` (tools: `catalogue_info`, `search_devices`,
+`get_device`, `compare_devices`, `get_prices`; no contribution tools).
+`static/llms.txt` summarizes the catalogue, data URLs, MCP endpoint and CLI.
+
 `cccc skills list` lists the bundled `cccc-query` and `cccc-contribute` skills;
 `cccc skills show NAME` prints one. The canonical instructions live in `skills/`
 and ship in the JSR package for use by existing AI clients.
@@ -89,12 +94,16 @@ Programme access and credentials must be established before a collector can run.
 
 ## Browser chat
 
-The source includes browser-only ccht Wasm and its chat/settings/dock components,
-with local history, source-linked Markdown, read-only catalogue tools, correction
-proposals and Stop. Anonymous visitors use free Groq and OpenRouter models through
-a bounded relay at `/api/ai/*`; visitors can instead connect their own OpenRouter
-account (OAuth PKCE, key kept in the browser, requests sent directly to OpenRouter).
-Conversation state, history and catalogue tools execute in the browser.
+The source includes browser-only ccht Wasm and its chat/dock components,
+with local history, source-linked Markdown, catalogue tools, correction
+proposals and Stop. Visitors chat through the free keyless Pollinations provider
+by default, the browser built-in model where available, their own OpenRouter
+account (OAuth PKCE, key kept in the browser, requests sent directly to OpenRouter),
+or the bounded relay at `/api/ai/*` while it reports free capacity.
+No provider is ever tried automatically as a fallback.
+Conversation state, history and catalogue tools execute in the browser. The panel
+also offers "Ask your own assistant" links and the public MCP endpoint
+(`https://cccc.corbet.ch/mcp`, see `static/llms.txt`).
 
 The owner sets `CCCC_GROQ_API_KEY` and `CCCC_OPENROUTER_API_KEY` as Netlify
 environment variables (either may be omitted). The relay serves only the pinned
