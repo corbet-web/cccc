@@ -1,7 +1,7 @@
 # Vendored ccht browser agent
 
 Source: https://git.corbet.ch/corbet-foss/ccht
-Commit: fb0c578
+Commit: 6b8aca3 (agent.ts; other files unchanged since fb0c578)
 License: LGPL-3.0-only WITH LGPL-3.0-linking-exception
 
 Copied from `web/src/` (same relative layout): `agent/`, `providers/`,

@@ -254,7 +254,7 @@ export function browserTransport(options: {
         past = replay.snapshot().turns.map(turn => ({ status: turn.status, user_text: turn.user_text, text: turn.text }));
       } finally { replay.free(); }
       const tools = localTools(createChatTools(options.catalogue(), context, options.prices?.(), options.displayedCatalogue?.()));
-      const agent = createBrowserAgent({ provider, tools, system: chatInstructions, maxOutputTokens: 2048 });
+      const agent = createBrowserAgent({ provider, tools, system: chatInstructions, maxOutputTokens: 2048, rateLimitRetries: 2 });
       const controller = new AbortController();
       active.set(id, controller);
       const abort = () => controller.abort();

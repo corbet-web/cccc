@@ -7,10 +7,13 @@ import { searchFiltered, selectedDevices } from '../core/catalogue.ts';
 import { publicDatasetPrices } from '../core/prices.ts';
 import { createCatalogueTools } from '../core/tools.ts';
 import type { LocalTool } from '../vendor/ccht/tools/local.ts';
+import { ToolError } from '../vendor/ccht/agent/errors.ts';
 import type { ChatContext } from './transport.ts';
 
 export const chatInstructions = `You help compare capture hardware using the cccc catalogue.
 Use catalogue tools before claiming hardware specifications, prices or availability.
+For specification questions (resolution, frame rate, format, output path, passthrough, HDR, price) call catalogue_filter with structured filters.
+search_devices takes a JMESPath expression over device records, never free text; if a tool reports an error, correct the input and try again.
 Every capture constraint must match the SAME recorded mode; every price constraint must match the SAME offer.
 Never convert currencies, mix device maxima, invent HDCP support, or treat a vendor claim as a measurement.
 Keep unknown values, contradictions, related-model caveats and historical prices visible.
@@ -60,5 +63,9 @@ export function createChatTools(catalogue: Dataset, context: ChatContext, prices
       total_records: catalogue.devices.length, price_snapshot_generated_at: prices?.generated_at ?? null,
       price_service_available: prices != null }),
   });
-  return tools;
+  // Errors come from our own validation and query code; the model sees them so it can correct its input.
+  return tools.map(tool => ({...tool, handler: async (args: unknown, ...rest: unknown[]) => {
+    try { return await (tool.handler as (...a: unknown[]) => unknown)(args, ...rest); }
+    catch (error) { throw new ToolError(error instanceof Error ? error.message.slice(0, 500) : 'Invalid tool input.'); }
+  }}));
 }
