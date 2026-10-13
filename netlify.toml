@@ -1,6 +1,13 @@
 # Manual deploys only: build and verify with Deno before invoking Netlify CLI.
-# Chat (/api/ai/*, declared inline in its Edge function) reads CCCC_GROQ_API_KEY and
-# CCCC_OPENROUTER_API_KEY from the Netlify environment; never commit them.
+# Chat (/api/ai/*) can read CCCC_GROQ_API_KEY / CCCC_OPENROUTER_API_KEY, but by owner
+# decision no shared keys are set: visitors chat through their own OpenRouter account.
+# One canonical host: the Netlify subdomain redirects (draft deploy URLs are unaffected).
+[[redirects]]
+  from = "https://cccc-corbet.netlify.app/*"
+  to = "https://cccc.corbet.ch/:splat"
+  status = 301
+  force = true
+
 [build]
   publish = "dist"
   functions = "netlify/functions"
