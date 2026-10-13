@@ -3,6 +3,8 @@ import {catalogueCheckedAt, seoCatalogue} from '../../../seo.server.ts';
 
 export const prerender = true;
 export const csr = false;
+// Canonical URLs end in a slash; the static adapter then writes <path>/index.html.
+export const trailingSlash = 'always';
 
 export async function entries() {
   const data = await seoCatalogue();

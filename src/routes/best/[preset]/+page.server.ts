@@ -7,6 +7,8 @@ import {peakFps, presetHash, presetIntro, priceLine} from '../../../seo.ts';
 
 export const prerender = true;
 export const csr = false;
+// Canonical URLs end in a slash; the static adapter then writes <path>/index.html.
+export const trailingSlash = 'always';
 
 const pages = presets.filter(preset => preset.id !== 'all');
 
