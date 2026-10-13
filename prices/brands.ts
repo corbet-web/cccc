@@ -108,5 +108,12 @@ export function extraPages(url: string): string[] {
     const target = product[u.pathname.replace(/\/$/, '')];
     if (target) return [`${u.origin}${target}`];
   }
+  if (/(?:^|\.)help\.elgato\.com$/.test(u.hostname)) {
+    // Help-centre tech-spec articles map to the shop product page when the slug names it exactly; comparison articles
+    // carry no -Technical-Specifications suffix and never map. The strict matcher still has to accept the shop page.
+    const article = /^\/hc\/[^/]+\/articles\/\d+-([A-Za-z0-9-]+)-Technical-Specifications\/?$/.exec(u.pathname);
+    const slug = article?.[1].replace(/^Elgato-/i, '').toLowerCase();
+    if (slug && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) return [`https://www.elgato.com/us/en/p/${slug}`];
+  }
   return [];
 }

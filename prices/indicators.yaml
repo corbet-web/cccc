@@ -4636,10 +4636,12 @@ indicators:
     observed_at: 2026-10-13
     reason: Recorded manufacturer page does not identify this model; no archived price found
   - device_id: elgato-4k-pro
-    kind: unknown
-    source_url: https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications
+    kind: list
+    amount: 299.99
+    currency: USD
+    source_url: https://www.elgato.com/us/en/p/game-capture-4k-pro
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: meta
   - device_id: elgato-4k60-pro
     kind: unknown
     source_url: https://help.elgato.com/hc/en-us/articles/360028240751-Elgato-Game-Capture-4K60-Pro-Technical-Specifications
@@ -4661,20 +4663,24 @@ indicators:
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: elgato-cam-link-pro
-    kind: unknown
-    source_url: https://help.elgato.com/hc/en-us/articles/360059496591-Cam-Link-Pro-Technical-Specifications
+    kind: list
+    amount: 299.99
+    currency: USD
+    source_url: https://www.elgato.com/us/en/p/cam-link-pro
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: json-ld
   - device_id: elgato-game-capture-hd
     kind: unknown
     source_url: https://help.elgato.com/hc/en-us/articles/360028241211-Compare-Elgato-Game-Capture-HD60-to-original-Elgato
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: elgato-game-capture-neo
-    kind: unknown
-    source_url: https://help.elgato.com/hc/en-us/articles/26022609172749-Elgato-Game-Capture-Neo-Technical-Specifications
+    kind: list
+    amount: 129.99
+    currency: USD
+    source_url: https://www.elgato.com/us/en/p/game-capture-neo
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: json-ld
   - device_id: elgato-hd60
     kind: unknown
     source_url: https://help.elgato.com/hc/en-us/articles/360028241211-Compare-Elgato-Game-Capture-HD60-to-original-Elgato
@@ -4696,10 +4702,12 @@ indicators:
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: elgato-hd60-x
-    kind: unknown
-    source_url: https://help.elgato.com/hc/en-us/articles/5293216945805-Elgato-Game-Capture-HD60-X-Technical-Specifications
+    kind: list
+    amount: 179.99
+    currency: USD
+    source_url: https://www.elgato.com/us/en/p/game-capture-hd60-x
     observed_at: 2026-10-13
-    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+    method: json-ld
   - device_id: epiphan-av-io-4k
     kind: unknown
     observed_at: 2026-10-13

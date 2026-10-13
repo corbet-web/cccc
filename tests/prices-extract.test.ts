@@ -87,7 +87,20 @@ test('Teradek overviews map to their canonical shop product page, which the stri
   const found = findListPrice(device, peers, [page('https://teradek.com/products/ace-750', teradekFixture)]);
   assert.ok('candidate' in found && found.candidate.amount === 999 && found.candidate.currency === 'USD', JSON.stringify(found));
 });
-
+const elgatoFixture = readFileSync(new URL('./fixtures/prices/elgato-cam-link-pro.html', import.meta.url), 'utf8');
+test('Elgato help-centre tech specs map to the matching shop product page, and only those', () => {
+  const help = 'https://help.elgato.com/hc/en-us/articles/360059496591-Cam-Link-Pro-Technical-Specifications';
+  assert.deepEqual(extraPages(help), ['https://www.elgato.com/us/en/p/cam-link-pro']);
+  assert.deepEqual(extraPages('https://help.elgato.com/hc/en-us/articles/23710571317517-Elgato-Game-Capture-4K-Pro-Technical-Specifications'), ['https://www.elgato.com/us/en/p/game-capture-4k-pro']);
+  assert.deepEqual(extraPages('https://help.elgato.com/hc/en-us/articles/360028241211-Compare-Elgato-Game-Capture-HD60-to-original-Elgato'), []);
+  assert.deepEqual(extraPages('https://www.elgato.com/us/en/p/cam-link-pro'), []);
+  const device = {id: 'elgato-cam-link-pro', brand: 'Elgato', model: 'Cam Link Pro', manufacturer_url: help};
+  const peers = [device, {id: 'elgato-cam-link', brand: 'Elgato', model: 'Cam Link'}];
+  const found = findListPrice(device, peers, [page('https://www.elgato.com/us/en/p/cam-link-pro', elgatoFixture)]);
+  assert.ok('candidate' in found && found.candidate.amount === 299.99 && found.candidate.currency === 'USD', JSON.stringify(found));
+  const sibling = findListPrice(peers[1], peers, [page('https://www.elgato.com/us/en/p/cam-link-pro', elgatoFixture)]);
+  assert.ok('reason' in sibling, 'Cam Link Pro page must not price the base Cam Link');
+});
 
 const product = (changes: Record<string, unknown> = {}, offer: Record<string, unknown> = {}) => ({'@type': 'Product', name: 'Acme Grabber XC100', sku: 'XC100', brand: {'@type': 'Brand', name: 'Acme'},
   offers: {'@type': 'Offer', price: '149.00', priceCurrency: 'EUR', ...offer}, ...changes});
