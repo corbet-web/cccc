@@ -4,7 +4,8 @@
 //   quote     the manufacturer's page shows no price and names dealers or a quote form
 //   unknown   nothing established, with the reason
 // Polite by construction: robots.txt, one request per second per host (the archive too), timeouts, response caches in .cache/.
-// Usage: deno task collect-indicators [--device=id,id] [--brand=name] [--limit=N] [--no-archive] [--dry-run] [--show]
+// Usage: deno task collect-indicators [--resume] [--device=id,id] [--brand=name] [--limit=N] [--no-archive] [--dry-run] [--show]
+// --resume skips devices that already have an entry in prices/indicators.yaml, so an interrupted run continues where it stopped.
 import {readdir, readFile} from 'node:fs/promises';
 import process from 'node:process';
 import {parse} from 'yaml';
@@ -31,7 +32,8 @@ const live = new Set(readSourceYaml().sources.map(source => source.device_id));
 const byBrand = new Map<string, DeviceRef[]>();
 for (const device of catalogue) {const key = normalize(device.brand), list = byBrand.get(key) ?? []; list.push(device); byBrand.set(key, list);}
 const only = argument('device')?.split(','), brand = argument('brand') && normalize(argument('brand')!), limit = Number(argument('limit') ?? Infinity);
-const selected = catalogue.filter(device => !live.has(device.id) && (!only || only.includes(device.id)) && (!brand || normalize(device.brand) === brand)).slice(0, limit);
+const done = flag('resume') ? new Set(readIndicatorFile().indicators.map(entry => entry.device_id)) : new Set<string | undefined>();
+const selected = catalogue.filter(device => !live.has(device.id) && !done.has(device.id) && (!only || only.includes(device.id)) && (!brand || normalize(device.brand) === brand)).slice(0, limit);
 const crawler = new Crawler({cacheDir: new URL('../.cache/pages', import.meta.url).pathname, cacheTtlMs: 30 * 86400 * 1000});
 const archive = new ArchiveClient({cacheDir: new URL('../.cache/wayback', import.meta.url).pathname});
 
