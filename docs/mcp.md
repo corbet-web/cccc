@@ -88,6 +88,14 @@ drafts. A successful restricted read returns only permitted observations; it
 does not revive an older restricted quote. Validation errors identify fields
 without exposing rejected private payloads.
 
+## Public HTTP endpoint
+
+`https://cccc.corbet.ch/mcp` serves the read tools (`catalogue_info`,
+`search_devices`, `get_device`, `compare_devices`, `get_prices`) over stateless
+Streamable HTTP with CORS `*`. No key is required; bodies over 64 KiB are
+rejected and large results are truncated with a note. Contribution tools are not
+exposed there. Implementation: `netlify/edge-functions/mcp.ts`.
+
 ## Evidence and revisions
 
 The server loads and validates one catalogue on startup. Its tools consistently
