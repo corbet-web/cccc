@@ -7,10 +7,14 @@ import {paginationLinks, type PageInput} from './extract.ts';
 import {findListPrice, identifiesDevice, listIndicator, manufacturerHost} from './listing.ts';
 import type {DeviceRef} from './match.ts';
 import {quoteEvidence} from './quote.ts';
-import {parseArchiveURL, type Indicator} from '../src/indicators.ts';
+import {parseArchiveURL, validateIndicator, type Indicator} from '../src/indicators.ts';
 
 const NOT_A_PAGE = /\.(?:pdf|zip|exe|msi|dmg|jpe?g|png|gif|webp|svg|mp4|mov|docx?|xlsx?|rar|7z)$/i;
 const clip = (text: string, max = 300) => text.length <= max ? text : `${text.slice(0, max - 1)}…`;
+/** A candidate the file validator would reject is dropped here, so one bad reading never aborts a crawl. */
+function accepted(indicator: Indicator, today: string): string | null {
+  try {validateIndicator(indicator, 0, today); return null;} catch (error) {return error instanceof Error ? error.message.replace(/^Indicator 0 \([^)]*\) /, '') : 'invalid';}
+}
 const reasonOf = (error: unknown) => error instanceof Skip ? error.reason : error instanceof Error ? error.message : String(error);
 
 /** Every page the record names for archive lookups: live URLs and recorded captures, minus marketplaces and non-pages. */
@@ -68,12 +72,17 @@ export async function establishIndicator(device: CatalogueDevice, peers: readonl
   }
   const own = pages.filter(page => manufacturerHost(device, page.url));
   const listed = findListPrice(device, peers, own);
-  if ('candidate' in listed) return {indicator: listIndicator(device, listed, env.today), how: [...how, 'list']};
-  how.push(`list: ${listed.reason}${listed.detail ? ` (${listed.detail})` : ""}`);
+  if ('candidate' in listed) {
+    const indicator = listIndicator(device, listed, env.today), invalid = accepted(indicator, env.today);
+    if (!invalid) return {indicator, how: [...how, 'list']};
+    how.push(`list: rejected, ${invalid}`);
+  } else how.push(`list: ${listed.reason}${listed.detail ? ` (${listed.detail})` : ""}`);
   if (env.archive) {
     const result = await findArchivedPrice(device, peers, archiveURLs(device), env.archive);
-    if (result.found) return {indicator: result.found.indicator, how: [...how, 'archived']};
-    how.push(`archived: ${result.captured} captures read${result.notes.length ? `; ${result.notes.slice(0, 2).join('; ')}` : ''}`);
+    const invalid = result.found && accepted(result.found.indicator, env.today);
+    if (result.found && !invalid) return {indicator: result.found.indicator, how: [...how, 'archived']};
+    if (invalid) how.push(`archived: rejected, ${invalid}`);
+    else how.push(`archived: ${result.captured} captures read${result.notes.length ? `; ${result.notes.slice(0, 2).join('; ')}` : ''}`);
   }
   let identified = 0;
   for (const page of own) {

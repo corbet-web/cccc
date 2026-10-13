@@ -6381,6 +6381,16 @@ indicators:
     kind: unknown
     observed_at: 2026-10-13
     reason: No live manufacturer page is recorded; no archived price found
+  - device_id: gospell-gn-1846
+    kind: unknown
+    source_url: https://en.gospell.com/prod_view.aspx?TypeId=85&Id=384&FId=t3:85:3
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: gospell-gn-1854
+    kind: unknown
+    source_url: https://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: gospell-gn-1858
     kind: unknown
     observed_at: 2026-10-13
@@ -6509,6 +6519,11 @@ indicators:
     method: page-text
     evidence: Page shows no price; offers "INQUIRY"
     notes: Family or comparison page that names this model
+  - device_id: hagibis-uhc07p
+    kind: unknown
+    source_url: https://en.hagibis.com/products/video-capture-card-222
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
   - device_id: hagibis-uhc08
     kind: quote
     source_url: https://en.hagibis.com/products/uhc08
@@ -6529,12 +6544,121 @@ indicators:
     method: page-text
     evidence: Page shows no price; offers "INQUIRY"
     notes: Family or comparison page that names this model
+  - device_id: haivision-air
+    kind: quote
+    source_url: https://www.haivision.com/products/air-mobile-transmitter/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-barracuda
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
   - device_id: haivision-falkon
     kind: quote
     source_url: https://www.haivision.com/products/falkon-mobile-transmitter/
     observed_at: 2026-10-13
     method: page-text
     evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-he4000
+    kind: unknown
+    source_url: https://www.haivision.com/products/rack-video-encoder/
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: haivision-kb-4k
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed); no archived price found
+  - device_id: haivision-kb-mini
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed); no archived price found
+  - device_id: haivision-kb-server
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed); no archived price found
+  - device_id: haivision-kraken-x1-rugged
+    kind: quote
+    source_url: https://www.haivision.com/products/kraken-x1-rugged-video-transcoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: haivision-makito-fx
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-fx-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito-one
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-one-video-transport-platform/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito-x-h264-decoder
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x-decoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito-x-h264-encoder
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x-h264-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get Pricing"
+  - device_id: haivision-makito-x-hevc-decoder
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x-hevc-decoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito-x-hevc-encoder
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x-hevc-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito-x1-rugged
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x1-rugged-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+    notes: Family or comparison page that names this model
+  - device_id: haivision-makito-x4-decoder
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x4-video-decoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito-x4-encoder
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x4-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-makito-x4-rugged
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x4-rugged-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+    notes: Family or comparison page that names this model
+  - device_id: haivision-makito-xcr
+    kind: quote
+    source_url: https://www.haivision.com/products/makito-x-h264-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get Pricing"
+  - device_id: haivision-mako
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
   - device_id: haivision-mcs-alpha-fx-core
     kind: unknown
     source_url: https://haivisionmcs.com/
@@ -6570,3 +6694,1618 @@ indicators:
     source_url: https://haivisionmcs.com/
     observed_at: 2026-10-13
     reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: haivision-piranha
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: haivision-play
+    kind: quote
+    source_url: https://www.haivision.com/products/haivision-play-set-top-box/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-play-1000
+    kind: quote
+    source_url: https://www.haivision.com/products/haivision-play-set-top-box/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-pro3
+    kind: unknown
+    source_url: https://www.haivision.com/products/pro-mobile-transmitter/
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: haivision-pro360
+    kind: quote
+    source_url: https://www.haivision.com/products/pro-mobile-transmitter/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+    notes: Family or comparison page that names this model
+  - device_id: haivision-pro460
+    kind: quote
+    source_url: https://www.haivision.com/products/pro-mobile-transmitter/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+    notes: Family or comparison page that names this model
+  - device_id: haivision-rack
+    kind: quote
+    source_url: https://www.haivision.com/products/rack-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-stingray-2
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed); no archived price found
+  - device_id: haivision-streamhub
+    kind: quote
+    source_url: https://www.haivision.com/products/streamhub-receiver-decoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@haivision.com)
+  - device_id: haivision-viper
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: hauppauge-broadway
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_broadway.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-colossus
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: hauppauge-colossus-2
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_colossus2.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-hd-pvr-1212
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: hauppauge-hd-pvr-2
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_hdpvr2.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-hd-pvr-2-gaming-edition
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_hdpvr2-ge.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-hd-pvr-2-gaming-edition-plus
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_hdpvr2-1504.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-hd-pvr-60
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_hdpvr60.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-hd-pvr-pro-60
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_hdpvrpro60.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-hd-pvr-rocket
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_hdpvr-rocket.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-impactvcb
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: hauppauge-impactvcb-e
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_impactvcbe.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-streameez-pro
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_streameez-pro.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hauppauge-usb-live2
+    kind: quote
+    source_url: https://www.hauppauge.com/pages/products/data_usblive2.html
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+  - device_id: hbavlink-4k120-splitter
+    kind: unknown
+    source_url: https://hbavlink.com/products/hbavlink-4k-120hz-hdmi-splitter-1-in-2-out-hdcp-bypass-hdr-dolby-atmos-dts5-1-7-1-8k-hdmi-2-1-splitter-for-playstation-5-x-apple-tv-xbox-series-x-hue-sync-box-roku-stick-etc
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: hbavlink-4k60-splitter
+    kind: unknown
+    source_url: https://hbavlink.com/products/4k-hdmi-splitter-with-hdr-and-hdcp-bypass
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: hdfury-1
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: hdfury-2
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: hdfury-3
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: hdfury-4
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: hdfury-4s
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed); no archived price found
+  - device_id: hdfury-arcana
+    kind: list
+    amount: 249
+    currency: USD
+    source_url: https://hdfury.com/shop/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-arcana2
+    kind: list
+    amount: 349
+    currency: USD
+    source_url: https://hdfury.com/shop/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-avr-key
+    kind: list
+    amount: 149
+    currency: USD
+    source_url: https://hdfury.com/shop/page/2/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-diva
+    kind: list
+    amount: 499
+    currency: USD
+    source_url: https://hdfury.com/shop/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-dr-hdmi
+    kind: unknown
+    source_url: https://hdfury.com/product/dr-hdmi/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: hdfury-dr-hdmi-4k
+    kind: unknown
+    source_url: https://hdfury.com/product/dr-hdmi-4k/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: hdfury-dr-hdmi-8k
+    kind: list
+    amount: 199
+    currency: USD
+    source_url: https://hdfury.com/shop/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-gamma-x
+    kind: archived
+    amount: 3000
+    currency: USD
+    source_url: https://web.archive.org/web/20260413212226/https://hdfury.com/product/hdmidvi-d-to-rgbhv-vga-gamma-x/
+    original_url: https://hdfury.com/product/hdmidvi-d-to-rgbhv-vga-gamma-x/
+    captured_at: 2026-04-13
+    method: wayback-json-ld
+    tax: excluded
+  - device_id: hdfury-integral
+    kind: list
+    amount: 179
+    currency: USD
+    source_url: https://hdfury.com/shop/page/3/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-integral-300mhz
+    kind: list
+    amount: 99
+    currency: USD
+    source_url: https://hdfury.com/shop/page/3/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-integral2
+    kind: unknown
+    source_url: https://hdfury.com/product/integral-2/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: hdfury-linker
+    kind: list
+    amount: 179
+    currency: USD
+    source_url: https://hdfury.com/shop/page/2/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-maestro
+    kind: list
+    amount: 419
+    currency: USD
+    source_url: https://hdfury.com/shop/page/2/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-matrix-44uhd
+    kind: list
+    amount: 99
+    currency: USD
+    source_url: https://hdfury.com/shop/page/2/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-nano-gx
+    kind: list
+    amount: 99
+    currency: USD
+    source_url: https://hdfury.com/shop/page/3/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-splitter-4k
+    kind: list
+    amount: 79
+    currency: USD
+    source_url: https://hdfury.com/shop/page/3/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-splitter-4k-pro
+    kind: list
+    amount: 99
+    currency: USD
+    source_url: https://hdfury.com/shop/page/3/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-vertex
+    kind: list
+    amount: 319
+    currency: USD
+    source_url: https://hdfury.com/shop/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-vertex2
+    kind: list
+    amount: 449
+    currency: USD
+    source_url: https://hdfury.com/shop/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-vrroom
+    kind: list
+    amount: 549
+    currency: USD
+    source_url: https://hdfury.com/shop/
+    observed_at: 2026-10-13
+    method: html-text
+  - device_id: hdfury-x3
+    kind: unknown
+    source_url: https://hdfury.com/product/hd-fury-x3/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: hdfury-x4
+    kind: unknown
+    source_url: https://hdfury.com/product/hdfury-x4/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: infineon-fx20-ite-hdmi-demo
+    kind: unknown
+    source_url: https://community.infineon.com/t5/Knowledge-Base-Articles/HDMI-2-1-ITE-to-USB-3-2-Gen-2x2-Card/ta-p/1208258
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: infineon-fx3-4k60-demo
+    kind: unknown
+    source_url: https://community.infineon.com/t5/Knowledge-Base-Articles/EZ-USB-FX3-Streaming-uncompressed-4K60-video-and-audio/ta-p/456225
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: inogeni-4k2usb3
+    kind: quote
+    source_url: https://inogeni.com/product/4k2usb3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-4kx-plus
+    kind: quote
+    source_url: https://inogeni.com/product/4kxplus/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-4kxusb3
+    kind: quote
+    source_url: https://inogeni.com/product/4kxusb3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-cam230
+    kind: quote
+    source_url: https://inogeni.com/product/cam230/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-cam300
+    kind: quote
+    source_url: https://inogeni.com/product/cam300/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-dviusb
+    kind: quote
+    source_url: https://inogeni.com/product/dviusb/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-hd2usb3
+    kind: quote
+    source_url: https://inogeni.com/product/hd2usb3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-ip2usb
+    kind: quote
+    source_url: https://inogeni.com/product/ip2usb/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-sdi2usb3
+    kind: quote
+    source_url: https://inogeni.com/product/sdi2usb3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-share2
+    kind: quote
+    source_url: https://inogeni.com/product/share2/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-share2u
+    kind: quote
+    source_url: https://inogeni.com/product/share2u/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-toggle-rooms-xt
+    kind: quote
+    source_url: https://inogeni.com/product/toggle-rooms-xt/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-u-bridge-usbc
+    kind: quote
+    source_url: https://inogeni.com/product/u-bridge-usbc/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-u-bridge-usbc-duo
+    kind: quote
+    source_url: https://inogeni.com/product/u-bridge-usbc-duo/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-ucam
+    kind: quote
+    source_url: https://inogeni.com/product/ucam/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: inogeni-vga2usb3
+    kind: quote
+    source_url: https://inogeni.com/product/vga2usb3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a distributor"
+  - device_id: iodata-gv-4k60-pcie
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-4k60pcie/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-4khvr
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/procapture/gv-4khvr/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-dshvr
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/procapture/gv-dshvr/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-hdrec
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-hdrec/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-hdrec-b
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-hdrecb/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-hdrec-b2
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-hdrecb2/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-huvc
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-huvc/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-huvc-4k
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-huvc4k/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-huvc-4kv
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-huvc4kv/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-lsbox
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/streaming-box/gv-lsbox/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-lsbox-b
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/streaming-box/gv-lsboxb/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-lsmixer-i
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/streaming-box/gv-lsmixeri/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-lsu200
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-lsu200/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-sdrec
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gvsdrec/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-svd2vr
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/procapture/gv-svd2vr/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-us2c-hd
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-us2chd/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-usb2
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-usb2/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-usb2-hq
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-usb2hq/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-usb3-hd
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-usb3hd/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-usb3-hds
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-usb3hds/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iodata-gv-vcbox
+    kind: unknown
+    source_url: https://www.iodata.jp/product/av/capture/gv-vcbox/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: iogear-ghdmdpf
+    kind: list
+    amount: 29.95
+    currency: USD
+    source_url: https://iogear.com/products/ghdmdpf
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-ghdmdpfb
+    kind: list
+    amount: 29.95
+    currency: USD
+    source_url: https://iogear.com/products/ghdmdpfb
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwavrc
+    kind: list
+    amount: 49.95
+    currency: USD
+    source_url: https://iogear.com/products/gwavrc
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwavrd
+    kind: list
+    amount: 49.95
+    currency: USD
+    source_url: https://iogear.com/products/gwavrd
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwhdstxb
+    kind: list
+    amount: 149.95
+    currency: USD
+    source_url: https://iogear.com/products/gwhdstxb
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwlrdvirx
+    kind: list
+    amount: 199.95
+    currency: USD
+    source_url: https://iogear.com/products/gwlrdvirx
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwlrdvitx
+    kind: list
+    amount: 199.95
+    currency: USD
+    source_url: https://iogear.com/products/gwlrdvitx
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwlrhdrx
+    kind: list
+    amount: 199.95
+    currency: USD
+    source_url: https://iogear.com/products/gwlrhdrx
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwlrhdtx
+    kind: list
+    amount: 199.95
+    currency: USD
+    source_url: https://iogear.com/products/gwlrhdtx
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwlrsskit4krx
+    kind: quote
+    source_url: https://iogear.com/products/gwlrsskit4krx
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+    notes: Family or comparison page that names this model
+  - device_id: iogear-gwlrsskit4ktx
+    kind: quote
+    source_url: https://iogear.com/products/gwlrsskit4ktx
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Where to Buy"
+    notes: Family or comparison page that names this model
+  - device_id: iogear-gwlrvgarx
+    kind: list
+    amount: 199.95
+    currency: USD
+    source_url: https://iogear.com/products/gwlrvgarx
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwlrvgatx
+    kind: list
+    amount: 199.95
+    currency: USD
+    source_url: https://iogear.com/products/gwlrvgatx
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwmhdrx
+    kind: list
+    amount: 93.95
+    currency: USD
+    source_url: https://iogear.com/products/gwmhdrx
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: iogear-gwsskit
+    kind: list
+    amount: 89.95
+    currency: USD
+    source_url: https://iogear.com/products/gwsskit
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: ite-it66651-fx20-reference
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed); no archived price found
+  - device_id: j-tech-0102-4k
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/jtd0102-4k-jtd-150-hdmi-splitter-4k-30hz-1x2-hdmi-splitter
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-0104-4k
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/jtd0104-4k-jtd-101-hdmi-splitter-4k-30hz-1x4-hdmi-splitter
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-4k30-unt
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/av-over-ip-4k-30hz-4-2-0-transmitter-400ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-4k60-unr
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/av-over-ip-4k-60hz-4-2-0-receiver-400ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-4k60-unt
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/av-over-ip-4k-60hz-4-2-0-transmitter-400ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-4ksp0108v2
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/4k-60hz-4-2-0-1x8-hdmi-splitter-copy
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: j-tech-4ksp0501
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/hdmi-5-1-switch-w-ir-wireless-remote-and-power-adapter
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-4ksp12
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/hdmi-splitter-1-in-2-out-18gbps-4k2k-60hz
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-bs31
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/j-tech-digital-4k-60hz-4-4-4-3x1-hdmi-switch-three-inputs-and-one-output-4k-3x1-1x3-hdmi-switch-combo-jtech-bs31
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-dvi-extender-196ft
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/dvi-extender-1080p-196ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-ex-120m
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/jtd-ex-120m-jtd-87-hdmi-extender-1080p-hdmi-extender-over-ethernet-cat5e-6-7-cable-400ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-exbt460
+    kind: archived
+    amount: 285.99
+    currency: USD
+    source_url: https://web.archive.org/web/20260415021907/https://www.jtechdigital.com/products/hdbaset-hdmi-extender-18gbps-with-arc
+    original_url: https://www.jtechdigital.com/products/hdbaset-hdmi-extender-18gbps-with-arc
+    captured_at: 2026-04-15
+    method: wayback-meta
+  - device_id: j-tech-hdmi-4x4-444-matrix
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/hdmi-4-4-matrix-4k-60hz-4-4-4-hdcp-2-2-1-4-hdr
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-hdmi-4x4-matrix-extender-1080p
+    kind: list
+    amount: 999
+    currency: USD
+    source_url: https://www.jtechdigital.com/products/hdmi-4x4-matrix-extender-1080p
+    observed_at: 2026-10-13
+    method: meta
+  - device_id: j-tech-hdmi-8x8-extender-1080p
+    kind: quote
+    source_url: https://www.jtechdigital.com/products/hdmi-8x8-extender-1080p-with-8-receivers-control4-driver-available
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "contact our sales"
+    notes: Family or comparison page that names this model
+  - device_id: j-tech-hfibex-1080p
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/hdbitt-1080p-fiber-hdmi-extender-kit-up-to-12-4-miles
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-hfibex-4k
+    kind: quote
+    source_url: https://www.jtechdigital.com/products/hdbitt-4k-fiber-hdmi-extender-kit-up-to-12-4-miles
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "contact our sales"
+    notes: Family or comparison page that names this model
+  - device_id: j-tech-wex-4k60
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/hdbitt-1x2-wireless-transmitter-hdmi-extender-4k-60hz-660ft-transmitter-receiver-set
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-wex-5d4k
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/hdbitt-1x2-wireless-transmitter-hdmi-extender-supports-4k-30hz-164-ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-wex200v3
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/jtech-wex200v3-jtd-611-wireless-hdmi-extender-1080p-wireless-hdmi-extender-kit-200ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-wireless-1x2-164ft
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/wireless-transmitter-hdmi-extender-1x2-1080p-60hz-164ft
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j-tech-wireless-dongle-100ft
+    kind: unknown
+    source_url: https://www.jtechdigital.com/products/1080p-60hz-wireless-transmitter-hdmi-dongle-adapter-extender-100-ir-support
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: j5create-jvae52
+    kind: list
+    amount: 129.99
+    currency: USD
+    source_url: https://en.j5create.com/products/jvae52
+    observed_at: 2026-10-13
+    method: json-ld
+  - device_id: kiloview-c1-mini
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: kiloview-cube-r1
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ndi-sys/cube-r1/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-cv190
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: kiloview-d260
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/decoders/d260/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-d300
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-d350
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/decoders/d350/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-dc220
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-dc230
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-e1
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-e1-ndi
+    kind: quote
+    source_url: https://www.kiloview.com/en/ndi/ndi-wired/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+    notes: Family or comparison page that names this model
+  - device_id: kiloview-e2
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-e2-ndi
+    kind: quote
+    source_url: https://www.kiloview.com/en/ndi/ndi-wired/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+    notes: Family or comparison page that names this model
+  - device_id: kiloview-e3
+    kind: quote
+    source_url: https://www.kiloview.com/products/encoders/e3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-fd-360
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/fd-360/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-fn-50
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+    notes: Family or comparison page that names this model
+  - device_id: kiloview-fn-60
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/fn-50-fn-60-2/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+    notes: Family or comparison page that names this model
+  - device_id: kiloview-fn-7
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/fn-7-fn-8/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+    notes: Family or comparison page that names this model
+  - device_id: kiloview-fn-8
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/fn-7-fn-8/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+    notes: Family or comparison page that names this model
+  - device_id: kiloview-g1
+    kind: quote
+    source_url: https://www.kiloview.com/en/encoder/h264-wifi/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-g2
+    kind: quote
+    source_url: https://www.kiloview.com/en/encoder/h264-wifi/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-kilolink-station
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ctrl/kilolink-station/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-m2
+    kind: quote
+    source_url: https://www.kiloview.com/en/encoder/hdmi-vga/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-mg300v2
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/gateway/mg300v2/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-n1
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-n2
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-n3
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-n3-s
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ndi/n3-s/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-n30
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-n4
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-n40
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: kiloview-n40-plus
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ndi/n40-n40plus/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-n5
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ndi/ndi-n5/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-n50
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ndi/n50/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-n6
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ndi/n6/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-n60
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ndi/n60/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-p1
+    kind: quote
+    source_url: https://www.kiloview.com/en/encoder/4g-bonding-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-p2
+    kind: quote
+    source_url: https://www.kiloview.com/en/encoder/4g-bonding-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-p3
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/encoders/p3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-p3-mini
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/encoders/p3-mini-2/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-rd-260
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/rd-260/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-rd-350
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/rd-350/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-re-3
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/re-3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-rmg-300v2
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/gateway/rmg-300v2/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-rn-3
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/rn-3/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-rn-40
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/rack/rn-40/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-s2
+    kind: quote
+    source_url: https://www.kiloview.com/en/new-release-kiloview-s2-h-265-h-264-4k-hdmi-video-encoder/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-u4
+    kind: quote
+    source_url: https://www.kiloview.com/en/products/ip2usb-series/u4-ip-video-dock/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+  - device_id: kiloview-u40
+    kind: quote
+    source_url: https://www.kiloview.com/en/docs/u40-user-handbook/description/overview/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Get a Quote"
+    notes: Family or comparison page that names this model
+  - device_id: kworld-dvd-maker-2
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No manufacturer or shop page is recorded; no archived price found
+  - device_id: kworld-vs-usb2800d
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No manufacturer or shop page is recorded; no archived price found
+  - device_id: lenkeng-imms-im02-kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/327/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv104vw
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/240/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv104vw-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/258/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv109vw-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/259/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv144vw
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/257/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv223p
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/238/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv3061
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/105/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv357
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/183/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv357pro
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/222/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv371kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/98/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv372a
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv372kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/186/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv372kvm-p
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/187/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv372mini
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv372poe
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv372s-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/262/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv373a-5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/263/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv373kvm-4-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/198/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv373kvm-5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/254/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv373typec-kvm-m5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/319/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv373typec-m5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/314/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv373vga
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv375kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/99/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv378a-4-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/136/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv383-5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/264/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv383dp
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv383dvi
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv383matrix-4-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/205/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv383poe-5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/265/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv383sdi
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv383typec-m5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/315/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv383vga
+    kind: quote
+    source_url: https://www.lenkeng.com/stop
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+    notes: Family or comparison page that names this model
+  - device_id: lenkeng-lkv392
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/352/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv401mv-4k60hz-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/292/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv401mv-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/278/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv410
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/242/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv410p
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/239/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv441ex
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/199/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv455mini-v1-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/338/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv455typec-v1-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/339/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv455typec-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/296/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv473fiber-m5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/351/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv473kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/249/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv473typec-kvm-m5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/318/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv473typec-m5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/316/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv477mini-v1-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/340/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv477typec-v1-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/341/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv483poe
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/266/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv483pro
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/261/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv483typec-m5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/317/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv488mini-v1-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/342/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv488typec-v1-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/343/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv552kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/227/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv562kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/211/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv565kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/200/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv565kvm-p
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/225/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv582kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/237/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv582kvm-usb2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/282/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv592kvm-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/267/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv593-v3-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/268/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv593kvm-v3-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/289/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv600th-l
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/213/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv600tt
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/212/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv610hh
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/241/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv655e
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/345/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv655kvm-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/277/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv671kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/100/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv676a
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/243/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv676kvm-pi
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/346/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv676kvm-ti
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/121/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv676p-i
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/290/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv677e
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/344/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv677kvm-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/272/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv683-5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/291/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv683poe-5-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/348/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv699kvm-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/255/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv718pro-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/245/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv722p-n
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/349/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv724p-n
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/350/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv751
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/233/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv751kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/234/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv752
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/231/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv752kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/232/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv762kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/216/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv822p-i
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/159/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv822p-n
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/298/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv824p-i
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/160/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv824p-n
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/299/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv828p-i
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/161/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv828p-n
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/301/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv844
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/192/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv981kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/236/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv992-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/274/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv992kvm-v2-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/275/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv993-v3-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/273/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: linkpi-dp01
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2272
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
