@@ -8178,6 +8178,12 @@ indicators:
     observed_at: 2026-10-13
     method: page-text
     evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv683matrix-4-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/116/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
   - device_id: lenkeng-lkv683poe-5-0
     kind: quote
     source_url: https://www.lenkeng.com/p_detail/348/type/types
@@ -8232,6 +8238,12 @@ indicators:
     observed_at: 2026-10-13
     method: page-text
     evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv762
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/214/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
   - device_id: lenkeng-lkv762kvm
     kind: quote
     source_url: https://www.lenkeng.com/p_detail/216/type/types
@@ -8280,9 +8292,27 @@ indicators:
     observed_at: 2026-10-13
     method: page-text
     evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv981
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/235/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
   - device_id: lenkeng-lkv981kvm
     kind: quote
     source_url: https://www.lenkeng.com/p_detail/236/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv982
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/223/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv982kvm
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/224/type/types
     observed_at: 2026-10-13
     method: page-text
     evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
@@ -8298,14 +8328,1064 @@ indicators:
     observed_at: 2026-10-13
     method: page-text
     evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv993
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/246/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
   - device_id: lenkeng-lkv993-v3-0
     kind: quote
     source_url: https://www.lenkeng.com/p_detail/273/type/types
     observed_at: 2026-10-13
     method: page-text
     evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: lenkeng-lkv993kvm-v3-0
+    kind: quote
+    source_url: https://www.lenkeng.com/p_detail/320/type/types
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; lists a sales contact (sales@lenkeng.com)
+  - device_id: linkpi-12g-sdi-to-hdmi
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2134
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-3g-sdi-to-hdmi
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2007
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-3g-sdi-usb-capture
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2150
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-dec2
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2079
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
   - device_id: linkpi-dp01
     kind: unknown
     source_url: https://linkpi.cn/archives/2272
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc1
+    kind: unknown
+    source_url: https://linkpi.cn/archives/132
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc1-v3
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2021
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc18
+    kind: unknown
+    source_url: https://linkpi.cn/archives/681
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc1pro
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2250
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc2
+    kind: unknown
+    source_url: https://linkpi.cn/archives/639
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc2-pro
+    kind: unknown
+    source_url: https://linkpi.cn/archives/788
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc2-v2
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1503
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc4
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1448
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc4s
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1950
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc4sp
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2048
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc5
+    kind: unknown
+    source_url: https://linkpi.cn/archives/493
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc5-v2
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1975
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc8
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2094
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-enc9
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1205
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-encs1
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2168
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-encsh
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1159
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-encsh-v2
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1964
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-hdmi-4kp30-capture
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2202
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-hdmi-4kp60-capture
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2119
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-hdmi-to-3g-sdi
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1984
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-mzb01
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1514
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-ndi-1
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1577
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-rec1
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2107
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-tinyenc1
+    kind: unknown
+    source_url: https://linkpi.cn/archives/1188
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: linkpi-vga1
+    kind: unknown
+    source_url: https://linkpi.cn/archives/2232
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: logilink-ch0074
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: logilink-ch0075
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: logilink-cv0036a
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0036b
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0037b
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0038b
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: logilink-cv0041
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0043
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: logilink-cv0052a
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0053a
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0054a
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0057b
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0058
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0058b
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0059
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0059b
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0060
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0090
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0091
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0092
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0093
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0094
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0106
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0107
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0108
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0109
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-cv0110
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0003
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0004
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0005
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0006
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0007
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: logilink-hd0008
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: logilink-hd0009
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0011
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: logilink-hd0012
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0013
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0101
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0102
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-hd0103
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-ua0268
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-ua0269
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-vg0001a
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: logilink-vg0005b
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: logilink-vg0011
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (http-404); no archived price found
+  - device_id: logilink-vg0029
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (too-many-redirects); no archived price found
+  - device_id: lontium-lt6211uxc
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No manufacturer or shop page is recorded; no archived price found
+  - device_id: lontium-lt6911
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No manufacturer or shop page is recorded; no archived price found
+  - device_id: lontium-lt6911c
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: lontium-lt6911gx
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed x2); no archived price found
+  - device_id: lontium-lt6911gxd
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed x2); no archived price found
+  - device_id: lontium-lt6911uxb
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No manufacturer or shop page is recorded; no archived price found
+  - device_id: lontium-lt6911uxc
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed x2); no archived price found
+  - device_id: lontium-lt6911uxe
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: lontium-lt8619c
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Manufacturer page not retrievable (robots-disallowed x2); no archived price found
+  - device_id: macrosilicon-ms2100e
+    kind: unknown
+    source_url: http://www.macrosilicon.com/info.asp?base_id=2&third_id=31
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2106
+    kind: unknown
+    source_url: http://en.macrosilicon.com/info.asp?base_id=2&third_id=41
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2106e
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: Recorded pages are not on a manufacturer site; no archived price found
+  - device_id: macrosilicon-ms2107
+    kind: unknown
+    source_url: http://en.macrosilicon.com/info.asp?base_id=2&third_id=73
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2108
+    kind: unknown
+    source_url: http://en.macrosilicon.com/info.asp?base_id=2&third_id=74
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2109
+    kind: unknown
+    source_url: http://en.macrosilicon.com/info.asp?base_id=2&third_id=50
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2109s
+    kind: unknown
+    source_url: http://www.macrosilicon.com/info.asp?base_id=2&third_id=111
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2130
+    kind: unknown
+    source_url: http://en.macrosilicon.com/info.asp?base_id=2&third_id=75
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2130s
+    kind: unknown
+    source_url: http://www.macrosilicon.com/info.asp?base_id=2&third_id=115
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2131
+    kind: unknown
+    source_url: http://en.macrosilicon.com/display.asp?id=130
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms2131s
+    kind: unknown
+    source_url: http://www.macrosilicon.com/info.asp?base_id=2&third_id=116
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms3220
+    kind: unknown
+    source_url: http://en.macrosilicon.com/info.asp?base_id=2&third_id=77
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: macrosilicon-ms9331
+    kind: unknown
+    source_url: http://en.macrosilicon.com/info.asp?base_id=2&third_id=63
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: magewell-director-mini
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/director-mini
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-director-one
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/director-one
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-director-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/director-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-12g-sdi-4k-plus-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-12g-sdi-4k-plus-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-eco-capture-aio-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-aio-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-dual-hdmi-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-dual-hdmi-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-dual-sdi-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-dual-sdi-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-hdmi-4k-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-hdmi-4k-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-hdmi-4k-plus-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-hdmi-4k-plus-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-ql-sdi-4k-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-ql-sdi-4k-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-quad-sdi-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-quad-sdi-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-eco-capture-sdi-4k-plus-m2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/eco-capture-sdi-4k-plus-m2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-capture-aio
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-aio
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-aio-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-aio-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-aio-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-aio-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-dual-dvi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-dual-dvi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-dual-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-dual-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-dual-hdmi-4k-plus-lt
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-dual-hdmi-4k-plus-lt
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-dual-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-dual-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-dual-sdi-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-dual-sdi-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-dvi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-dvi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-dvi-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-dvi-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-hdmi-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-hdmi-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-hdmi-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-hexa-cvbs
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-hexa-cvbs
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-mini-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-mini-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-mini-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-mini-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-quad-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-quad-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-quad-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-quad-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-capture-sdi-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-sdi-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-convert-12g-sdi-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-12g-sdi-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-convert-12g-sdi-4k-plus-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-12g-sdi-4k-plus-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-convert-aio-rx
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: magewell-pro-convert-for-ndi-to-aio
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-aio
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-for-ndi-to-aio-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-aio-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-for-ndi-to-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-for-ndi-to-hdmi-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-hdmi-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-for-ndi-to-hdmi-4k-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-hdmi-4k-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-for-ndi-to-hdmi-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-hdmi-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-for-ndi-to-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-for-ndi-to-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-h26x-to-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-h26x-to-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-convert-h26x-to-hdmi-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-h26x-to-hdmi-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-convert-h26x-to-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-h26x-to-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-pro-convert-hdmi-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-hdmi-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-hdmi-4k-plus-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-hdmi-4k-plus-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-hdmi-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-hdmi-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-hdmi-plus-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-hdmi-plus-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-hdmi-tx
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-hdmi-tx
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-ip-to-aio-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-ip-to-aio-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-ip-to-aio-4k-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-ip-to-aio-4k-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-ip-to-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-ip-to-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-ip-to-hdmi-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-ip-to-hdmi-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-ip-to-usb
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-ip-to-usb
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-sdi-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-sdi-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-sdi-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-sdi-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-sdi-plus-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-sdi-plus-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-sdi-tx
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-sdi-tx
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-convert-xmit-aio-4k
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-convert-xmit-aio-4k
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-pro-hdmi-4k-plus-lt
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/pro-capture-hdmi-4k-plus-lt
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+  - device_id: magewell-ultra-encode-aio
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-encode-aio
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-encode-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-encode-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-encode-hdmi-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-encode-hdmi-plus-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-encode-hdmi-plus-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-encode-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-encode-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-encode-sdi-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-encode-sdi-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-encode-sdi-plus-module
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-encode-sdi-plus-module
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-stream-hdmi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-stream-hdmi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-ultra-stream-sdi
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/ultra-stream-sdi
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-capture-aio
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-aio
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-capture-dvi-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-dvi-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-capture-hdmi-gen-2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-hdmi-gen-2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-capture-hdmi-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-hdmi-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-capture-sdi-4k-pro
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-sdi-4k-pro
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-capture-sdi-gen-2
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-sdi-gen-2
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-capture-sdi-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-sdi-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: magewell-usb-hdmi-4k-plus
+    kind: quote
+    source_url: https://www.magewell.com/tech-specs/usb-capture-hdmi-4k-plus
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Find a Channel"
+    notes: Family or comparison page that names this model
+  - device_id: matrox-avio-f120
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-avio-f125
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-avio-n2150
+    kind: quote
+    source_url: https://video.matrox.com/en/product/ip-kvm-extenders-switches/avio-n2150/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Talk To Sales"
+  - device_id: matrox-convert-dvi
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: matrox-convertip-drh
+    kind: quote
+    source_url: https://video.matrox.com/en/product/encoders-decoders-converters/convertip-drh/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Talk To Sales"
+  - device_id: matrox-convertip-dsh
+    kind: quote
+    source_url: https://video.matrox.com/en/product/encoders-decoders-converters/convertip-dsh/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Talk To Sales"
+  - device_id: matrox-convertip-dss
+    kind: unknown
+    source_url: https://video.matrox.com/en/product/encoders-decoders-converters/convertip-dss-2/
+    observed_at: 2026-10-13
+    reason: Recorded manufacturer page does not identify this model; no archived price found
+  - device_id: matrox-convertip-sdm
+    kind: quote
+    source_url: https://video.matrox.com/en/product/encoders-decoders-converters/convertip-sdm/
+    observed_at: 2026-10-13
+    method: page-text
+    evidence: Page shows no price; offers "Talk To Sales"
+  - device_id: matrox-dsx-le4
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-extio-2
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-extio-3
+    kind: unknown
+    observed_at: 2026-10-13
+    reason: No live manufacturer page is recorded; no archived price found
+  - device_id: matrox-extio-f1220
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-extio-f1240
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-extio-f1400
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-extio-f1420
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-maevex-5150
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-maevex-6020
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
+    observed_at: 2026-10-13
+    reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found
+  - device_id: matrox-mc-100
+    kind: unknown
+    source_url: https://video.matrox.com/en/support/legacy/
     observed_at: 2026-10-13
     reason: Manufacturer page shows no price and no dealer or quote wording; no archived price found

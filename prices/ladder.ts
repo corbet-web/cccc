@@ -48,6 +48,11 @@ export interface Established {indicator: Indicator; how: string[]}
  * quote evidence on the device's own page, else an explicit unknown with the reason.
  */
 export async function establishIndicator(device: CatalogueDevice, peers: readonly DeviceRef[], env: LadderEnv): Promise<Established> {
+  const result = await establish(device, peers, env), invalid = accepted(result.indicator, env.today);
+  if (!invalid) return result;
+  return {indicator: {device_id: device.id, kind: 'unknown', observed_at: env.today, reason: clip(`Rejected ${result.indicator.kind} reading: ${invalid}`)}, how: [...result.how, 'rejected']};
+}
+async function establish(device: CatalogueDevice, peers: readonly DeviceRef[], env: LadderEnv): Promise<Established> {
   const how: string[] = [], urls = candidateURLs(device).urls;
   for (const url of [...urls]) for (const extra of extraPages(url)) if (!urls.includes(extra)) urls.push(extra);
   const pages: PageInput[] = [], failures = new Map<string, number>();
