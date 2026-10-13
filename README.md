@@ -10,7 +10,7 @@ The initial research contains 116 records, including finished devices, OEM/refer
 
 All filtering, sorting and comparison run in your browser. Capture resolution, frame rate, format, output path, bit depth and HDR must match **one mode**. Local H.264/H.265 recording is separate from encoded USB or network output. Unknown specifications remain visible when requested.
 
-Choose a native currency for price budgets or sorting. Currency, price type and budget must match **one offer**; shipping, tax, variants and observation dates remain attached. Open a row for complete evidence, or compare up to four records. Filters and selections are shareable in the URL. JSON, CSV and SQLite downloads preserve the full research.
+Every device shows at least one price signal: a live seller price, the manufacturer's list price, a dated archived price, a dealer-quote note, or an explicit unknown with the reason. Archived prices are historical. Choose a native currency for price budgets or sorting. Currency, price type and budget must match **one offer**; shipping, tax, variants and observation dates remain attached. Open a row for complete evidence, or compare up to four records. Filters and selections are shareable in the URL. JSON, CSV and SQLite downloads preserve the full research.
 
 Website search covers brand, model, category, origin, chipset names, aliases, host OS, inputs and capture formats; the CLI and MCP search the full records, including negative and uncertain statements. Structured filters require positive evidence. [Interpretation guide](docs/data.md).
 
@@ -66,7 +66,7 @@ Published snapshots are generated, **not an editable database**, and are not com
 
 - `/api/v1/manifest.json`: revision, hash, record count and immutable dataset URL.
 - `/api/v1/snapshots/<sha256>.json`: full catalogue, cached immutably.
-- `/api/v1/index/<sha256>.json`: compact index (identity, facets, capture modes, offers, search text) that the website loads first; no sources, notes, claims or spec prose.
+- `/api/v1/index/<sha256>.json`: compact index (identity, facets, capture modes, offers, price indicators, search text) that the website loads first; no sources, notes, claims or spec prose.
 - `/api/v1/devices/<dataset-hash-prefix>/<id>.json`: one full record, fetched when a detail or comparison view opens. The manifest's `index_url` and `devices_url` locate both.
 - `/api/v1/schema.json`: contribution structure.
 
@@ -80,6 +80,8 @@ states distinguish observed, stale, historical, unavailable and unknown values.
 Original research is preserved. Source, merchant and verified affiliate links
 remain separate. Licensed feed observations require explicit display/history
 permissions and expiry; private or expired observations are withheld.
+
+`prices/indicators.yaml` holds the static indicators (list, archived, quote, unknown), reviewed in Git like specifications; see [docs/prices.md](docs/prices.md#static-price-indicators).
 
 Live merchant collectors and a production database provider have not been enabled.
 Geizhals, Amazon, eBay and AliExpress access findings are in [docs/prices.md](docs/prices.md).

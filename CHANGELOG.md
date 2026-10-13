@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add static price indicators (`prices/indicators.yaml`) so every device shows at least one honest price signal: manufacturer list price, dated Internet Archive price, dealer quote, or an explicit unknown with its reason. `deno task collect-indicators` builds the file with the strict model matcher, polite crawling and the Wayback CDX API. The price column ranks live > list > stale live > archived > quote; the price type filter gains `list` and `archived`; the Offers tab, CSV/SQLite exports and the chat's `get_prices` carry the sources.
 - Replace the blocked OpenCode Free transport with a relay over free Groq and OpenRouter models (`CCCC_GROQ_API_KEY`, `CCCC_OPENROUTER_API_KEY`) and an optional own-account OpenRouter sign-in (OAuth PKCE, direct from the browser).
 - Redesign the website on the corbet.ch foss/v1 design tokens (vendored): mono identity, quieter unknowns, compact market control, phone cards without empty fields.
 - Add the `evidence` sort (documented, partial, lead; then peak 4K capture) and make it the default for the website, CLI and MCP.

@@ -160,7 +160,8 @@ A listing is accepted only when all of this holds:
 Politeness: `robots.txt` per origin and redirect hop (a server error blocks the origin, a missing file allows it), at most
 one request per second per host, 15 s timeouts, 2 MiB limit, `cccc-price-collector/1.0 (+https://cccc.corbet.ch)`, and a
 response cache in the gitignored `.cache/discover-offers/`. Marketplaces and comparison sites (Amazon, eBay,
-AliExpress, Geizhals, Idealo and similar) and web archives are never fetched; affiliate or API access comes later.
+AliExpress, Geizhals, Idealo and similar) are never fetched, and discovery never reads web archives (archived prices
+are a separate, dated indicator kind, below); affiliate or API access comes later.
 
 ## Batching and limits
 
@@ -206,6 +207,52 @@ Most manufacturer pages state no price in machine-readable markup, so the rest s
 A dry run of the production collector over the whole list (live merchants, in-memory store) collected 443 of 443
 sources in 12 windows of 37, each taking 7 to 11 s, from the same network vantage as discovery. A store that localises currency by visitor location is detected at
 collection time: the currency check fails closed and the failure is reported, never stored.
+
+## Static price indicators
+
+Every device without a live source carries at least one reviewed indicator in `prices/indicators.yaml`, separate from
+specifications and from live observations. `validateIndicatorFile` in `src/indicators.ts` checks the file on load (build,
+tests, collector); a bad file fails the build. Entries are sorted by device and kind, so changes review like any Git diff.
+
+| Kind | Meaning | Required evidence |
+|---|---|---|
+| `list` | A price the manufacturer prints on its own site: product page, shop or regional store. Never a retailer, marketplace or distributor | `amount`, `currency`, `source_url`, `observed_at`, `method` (`json-ld`, `meta`, `html-text`, `embedded-json`, `pdf-text`) |
+| `archived` | A price read from an Internet Archive capture of the device's own manufacturer or shop page. Historical, never shown as current | `source_url` (the capture), `original_url`, `captured_at` (equals the capture date in the URL), `method` (`wayback-*`) |
+| `quote` | No public price: the manufacturer's page for the device shows none and names dealers, a quote form or sales contact | `source_url`, `observed_at`, `evidence` (the page wording) |
+| `unknown` | Nothing could be established | `observed_at`, `reason`; `source_url` when a page was checked |
+
+Optional on priced kinds: `amount_max`, `region` (ISO 3166, only when the page states a market), `variant`, `tax`, `notes`.
+Amounts are exact to the cent in the native currency; nothing is converted or guessed.
+
+`deno task collect-indicators [--device=ids] [--brand=name] [--no-archive] [--dry-run] [--show]` rewrites the file. Per device
+without a live source it tries, in order:
+
+1. **List.** The recorded manufacturer pages (and, for Blackmagic, the technical-specification page; for WooCommerce sites,
+   the shop listing with its pagination). Readers: schema.org Product offers, price meta tags, WooCommerce listing cards,
+   a labelled price (`MSRP`, `Price`, `List price`) on a single-product page, and per-brand readers in `prices/brands.ts`
+   (Blackmagic Design technical specifications, AJA "US MSRP"). A price counts only when the shared strict matcher
+   (`prices/match.ts`, the same one discovery uses) accepts brand and exact model, one distinct price remains, and the page is
+   on the brand's own site. A distributor the record links as "manufacturer" (LCSC, Amazon and similar) does not qualify.
+2. **Archived.** `web.archive.org` CDX lookup of the device's manufacturer and shop URLs (and any capture the record already
+   links): one capture per month, newest first, spread over years, at most three captures per URL. The first capture that
+   states a price for exactly this device wins. Archive reads use the same strict matcher and the raw (`id_`) capture.
+3. **Quote.** The page identifies the device (title or heading, the model named in the text of a family page, or the exact
+   page the record links) and contains dealer or quote wording ("Where to buy", "Request a quote", "Contact sales", "Find a
+   reseller"). A generic "Contact us" is not evidence.
+4. **Unknown**, with the reason: page not retrievable, page does not identify the model, or no price and no purchasing path.
+
+Politeness is unchanged: `robots.txt` per host, one request per second per host, the collector user agent, caches in the
+gitignored `.cache/` (`pages/`, `wayback/`). The archive has no `robots.txt`; requests start at least 1.2 s apart (a few
+may be in flight because index queries take tens of seconds) and throttling answers push all later starts back.
+Marketplaces and comparison sites are still never fetched.
+
+Display: the price column shows the best indicator per currency in the order live (fresh) > list > live (stale) >
+archived or historical (newest first) > quote, labelled `Observed · seller`, `List price · 2026-10`, `Archived 2025-03`,
+`Dealer quote · No public price`. An unknown indicator shows the usual quiet dash with the reason on hover. The Offers tab
+lists every indicator with its source link. List and archived prices take part in the price filter and sort only when the
+price type is set to `list` or `archived` (currency and budget then match one indicator); other price types and untyped
+budgets see offers only. The compact index carries kind, amount, currency, market and date per indicator; the device file and
+the complete JSON carry the full entry, and the SQLite export has an `indicators` table (`indicators.csv`).
 
 ## Affiliate slot, inactive
 
