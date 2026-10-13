@@ -1,0 +1,20 @@
+schema_version: 1
+pairs:
+  - pair: ezcap-401-vs-ezcap-406
+    a: ezcap-401
+    b: ezcap-406
+  - pair: elgato-4k-x-vs-ezcap-401
+    a: elgato-4k-x
+    b: ezcap-401
+  - pair: elgato-4k-x-vs-elgato-4k60-s-plus
+    a: elgato-4k-x
+    b: elgato-4k60-s-plus
+  - pair: avermedia-gc553g2-vs-avermedia-gc571
+    a: avermedia-gc553g2
+    b: avermedia-gc571
+  - pair: ezcap-401-vs-avermedia-gc553g2
+    a: ezcap-401
+    b: avermedia-gc553g2
+  - pair: elgato-cam-link-4k-vs-ezcap-401
+    a: elgato-cam-link-4k
+    b: ezcap-401

@@ -1,0 +1,19 @@
+/** Interface strings for the static SEO / GEO pages (English only for now). */
+export const SITE_NAME = 'C4';
+export const SITE_SUBTITLE = 'Capture Card Comparison Catalogue';
+export const SITE_URL = 'https://cccc.corbet.ch';
+export const EXPLORER_LINK_LABEL = 'Open in the explorer';
+export const EXPLORER_HOME_LABEL = 'Explorer';
+export const NOT_ESTABLISHED = 'Not established';
+export const HEADER_TAGLINE = 'Sourced capture hardware research';
+export const FOOTER_SOURCE_LABEL = 'Source';
+export const FOOTER_CONTRIBUTE_LABEL = 'Contribute';
+export const FOOTER_LICENSE_LABEL = 'License: FSL-1.1-ALv2';
+export const EDIT_ON_GITLAB_LABEL = 'Edit on GitLab';
+export const OPEN_FILTER_LABEL = 'Open this filter in the explorer';
+export const SOURCES_HEADING = 'Sources';
+export const MODES_HEADING = 'Capture modes';
+export const PRICE_HEADING = 'Prices and offers';
+export const EVIDENCE_HEADING = 'HDCP and chipset evidence';
+export const SPECS_HEADING = 'Specifications';
+export const NOTES_HEADING = 'Research notes';
