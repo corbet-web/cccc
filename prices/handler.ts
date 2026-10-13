@@ -7,8 +7,16 @@ export interface PriceHandlerOptions {
   deviceIds: ReadonlySet<string>;
   now?: () => Date;
 }
-function response(value: unknown, status = 200, publicRead = false, maxAge = 60): Response {
+/** Shared (CDN) cache lifetime of public reads: fresh for 15 minutes, then served stale for up to an hour while it refreshes. */
+const CDN_FRESH_SECONDS = 900, CDN_STALE_SECONDS = 3600;
+/**
+ * Errors are never cached. Successful public reads carry a short browser lifetime and a longer CDN lifetime that
+ * never outlives the earliest source-policy expiry among the observations in the body (`expirySeconds`).
+ */
+function response(value: unknown, status = 200, publicRead = false, maxAge = 60, expirySeconds = Infinity): Response {
+  const fresh = Math.min(CDN_FRESH_SECONDS, expirySeconds), stale = Math.min(CDN_STALE_SECONDS, Math.max(0, expirySeconds - fresh));
   return Response.json(value, {status, headers: {'cache-control': publicRead ? `public, max-age=${maxAge}` : 'no-store',
+    'netlify-cdn-cache-control': publicRead ? `public, s-maxage=${fresh}, stale-while-revalidate=${stale}` : 'no-store',
     ...(publicRead ? {'access-control-allow-origin': '*'} : {})}});
 }
 async function boundedBody(request: Request): Promise<string | null> {
@@ -45,10 +53,11 @@ export async function handlePriceRequest(request: Request, options: PriceHandler
     } else observations = await options.store.latest();
     const now = clock();
     observations = observations.filter(observation => publicObservation(observation, now.getTime(), path.endsWith('/history'))).map(publicObservationView);
-    const maxAge = observations.reduce((seconds, observation) => observation.source_policy?.expires_at ?
-      Math.min(seconds, Math.max(0, Math.floor((Date.parse(observation.source_policy.expires_at) - now.getTime()) / 1000))) : seconds, 60);
+    const expirySeconds = observations.reduce((seconds, observation) => observation.source_policy?.expires_at ?
+      Math.min(seconds, Math.max(0, Math.floor((Date.parse(observation.source_policy.expires_at) - now.getTime()) / 1000))) : seconds, Infinity);
+    const maxAge = Math.min(60, expirySeconds);
     return response({schema_version: 1, generated_at: now.toISOString(), observations,
-      ...(path.endsWith('/history') && options.store.historyWindow ? {history_window: {limit: options.store.historyWindow, archive_retained: true}} : {})}, 200, true, maxAge);
+      ...(path.endsWith('/history') && options.store.historyWindow ? {history_window: {limit: options.store.historyWindow, archive_retained: true}} : {})}, 200, true, maxAge, expirySeconds);
   }
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get('content-type') ?? '')) return response({error: 'application/json is required'}, 415);
   const body = await boundedBody(request);

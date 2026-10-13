@@ -24,18 +24,6 @@
   node_bundler = "esbuild"
   deno_import_map = ".generated/netlify-import-map.json"
 
-[[edge_functions]]
-  function = "prices"
-  path = "/api/v1/prices"
-
-[[edge_functions]]
-  function = "prices"
-  path = "/api/v1/prices/history"
-
-[[edge_functions]]
-  function = "location"
-  path = "/api/v1/location"
-
 [[headers]]
   for = "/api/v1/snapshots/*"
   [headers.values]

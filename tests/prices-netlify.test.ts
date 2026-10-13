@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import prices, {createPriceReader} from '../netlify/edge-functions/prices.ts';
+import prices, {config as priceConfig, createPriceReader} from '../netlify/edge-functions/prices.ts';
 import collect, {config} from '../netlify/functions/collect-prices.ts';
 
 test('deployed price edge refuses every write method and the legacy write path', async () => {
@@ -8,7 +8,19 @@ test('deployed price edge refuses every write method and the legacy write path',
     const response = await prices(new Request(`https://example.org${path}`, {method}));
     assert.equal(response.status, 405);
     assert.equal(response.headers.get('cache-control'), 'no-store');
+    assert.equal(response.headers.get('netlify-cdn-cache-control'), 'no-store');
   }
+});
+test('price edge opts into manual CDN caching for exactly its two read routes', () => {
+  assert.equal(priceConfig.cache, 'manual');
+  assert.deepEqual(priceConfig.path, ['/api/v1/prices', '/api/v1/prices/history']);
+});
+test('a storage failure answers 503 that the CDN must not keep', async () => {
+  const reader = createPriceReader(() => ({async append() {return false;}, async history() {return [];}, async latest() {throw new Error('down');}}));
+  const response = await reader(new Request('https://example.org/api/v1/prices'));
+  assert.equal(response.status, 503);
+  assert.equal(response.headers.get('cache-control'), 'no-store');
+  assert.equal(response.headers.get('netlify-cdn-cache-control'), 'no-store');
 });
 test('scheduled entry is hourly UTC and preview/disabled calls never initialize private storage', async () => {
   assert.equal(config.schedule, '0 * * * *');

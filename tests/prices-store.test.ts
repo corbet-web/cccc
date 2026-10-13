@@ -108,12 +108,27 @@ test('public reads enforce feed display, expiry and history policy without delet
   const lastSeconds = {...options, now: () => new Date('2026-10-11T12:29:40.000Z')};
   const shortCache = (await handlePriceRequest(new Request('https://example.org/api/v1/prices'), lastSeconds))!;
   assert.equal(shortCache.headers.get('cache-control'), 'public, max-age=20');
+  // The CDN copy never outlives the source policy: 20 seconds left means a 20 second shared lifetime and no stale window.
+  assert.equal(shortCache.headers.get('netlify-cdn-cache-control'), 'public, s-maxage=20, stale-while-revalidate=0');
   await store.append({...restricted, observation_id: 'private', observed_at: '2026-10-11T12:20:00.000Z', source_policy: {...restricted.source_policy!, public_display_allowed: false, expires_at: null}});
   const privateResponse = (await handlePriceRequest(new Request('https://example.org/api/v1/prices'), options))!;
   assert.deepEqual((await privateResponse.json()).observations, []);
   assert.equal((await store.history('card')).length, 3);
 });
 
+test('public reads are CDN-cacheable for 15 minutes plus a stale window, and errors never are', async t => {
+  const {store} = database(t), options = {store, deviceIds: new Set(['card']), now: () => new Date('2026-10-11T13:00:00.000Z')};
+  await store.append(fixture());
+  const ok = (await handlePriceRequest(new Request('https://example.org/api/v1/prices'), options))!;
+  assert.equal(ok.headers.get('cache-control'), 'public, max-age=60');
+  assert.equal(ok.headers.get('netlify-cdn-cache-control'), 'public, s-maxage=900, stale-while-revalidate=3600');
+  const unknown = (await handlePriceRequest(new Request('https://example.org/api/v1/prices/history?device_id=nope'), options))!;
+  assert.equal(unknown.status, 400);
+  assert.equal(unknown.headers.get('cache-control'), 'no-store');
+  assert.equal(unknown.headers.get('netlify-cdn-cache-control'), 'no-store');
+  const unconfigured = (await handlePriceRequest(new Request('https://example.org/api/v1/prices'), {deviceIds: new Set()}))!;
+  assert.equal(unconfigured.headers.get('netlify-cdn-cache-control'), 'no-store');
+});
 test('migration retains every original offer unchanged and never invents live availability', async () => {
   const data = (await loadCatalogue('data')).data, before = JSON.stringify(data);
   const seed = seedFromCatalogue(data, '8331ec0');

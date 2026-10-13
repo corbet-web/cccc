@@ -1,21 +1,19 @@
 # Manual Netlify deployment
 
-The static Svelte build, Edge HTTP/SSE forwarding, price reads and country hint
-share one site. Git YAML remains specification authority; CLI/MCP continue to run
+The static Svelte build, Edge HTTP/SSE forwarding and price reads share one site. Git YAML remains specification authority; CLI/MCP continue to run
 locally from JSR. Conversation state and catalogue tools execute in the browser,
 including ccht Wasm. Anonymous inference uses free Groq and OpenRouter models
 through the chat relay; visitors can connect their own OpenRouter account.
 
-`netlify.toml` declares the price and location routes. Chat's inline configuration
-declares its route together with the native rate limit, without a duplicate TOML
-declaration:
+The price Edge function declares its two read routes inline, with `cache: 'manual'`;
+chat's inline configuration declares its route together with the native rate limit.
+Neither has a TOML declaration:
 
 | Route | Implementation |
 |---|---|
 | `/api/ai/*` | Chat Edge function: free-model relay (Groq, OpenRouter `:free`), local model list |
-| `/api/v1/prices` | Price Edge function: public latest observations |
-| `/api/v1/prices/history` | Price Edge function: permitted history |
-| `/api/v1/location` | Country-only Edge hint, private and uncached |
+| `/api/v1/prices` | Price Edge function: public latest observations, CDN-cached |
+| `/api/v1/prices/history` | Price Edge function: permitted history, CDN-cached |
 | Static pages and downloads | Locally generated `dist/` |
 
 The production collector is `netlify/functions/collect-prices.ts`. Its inline
@@ -26,6 +24,11 @@ build variable, not a runtime Function variable. Leave collection disabled until
 source access and the site's allowance have been checked. Preview deploys must
 not collect prices.
 The store is Netlify Blobs; latest and history obey the shared source policy.
+Price reads are cached by Netlify's CDN (`cache: 'manual'` plus `Netlify-CDN-Cache-Control:
+public, s-maxage=900, stale-while-revalidate=3600`; the browser copy lives 60 seconds at most).
+A CDN hit does not invoke the Edge function, so page views cost no invocations; a new deploy
+discards the cached copy. The shared lifetime is shortened to the earliest source-policy expiry
+in the body, and error responses are `no-store`.
 No public price-write endpoint or Git-connected build is configured here.
 Chat uses Netlify's native100-request/minute limit per IP and domain; enforcement
 can lag by10seconds. This is not a global monthly allowance cap.
