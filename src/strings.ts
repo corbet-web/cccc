@@ -1,7 +1,7 @@
 /** Interface strings for the static SEO / GEO pages (English only for now). */
 export const SITE_NAME = 'C4';
 export const SITE_SUBTITLE = 'Capture Card Comparison Catalogue';
-export const SITE_URL = 'https://cccc.corbet.ch';
+export const SITE_URL = 'https://c4.corbet.ch';
 export const EXPLORER_LINK_LABEL = 'Open in the explorer';
 export const EXPLORER_HOME_LABEL = 'Explorer';
 export const NOT_ESTABLISHED = 'Not established';

@@ -158,7 +158,7 @@ A listing is accepted only when all of this holds:
 | Collector | The production parser must accept the resulting source on the live page (for Shopify, on the `?variant=` page, with a price equal to the product JSON) |
 
 Politeness: `robots.txt` per origin and redirect hop (a server error blocks the origin, a missing file allows it), at most
-one request per second per host, 15 s timeouts, 2 MiB limit, `cccc-price-collector/1.0 (+https://cccc.corbet.ch)`, and a
+one request per second per host, 15 s timeouts, 2 MiB limit, `cccc-price-collector/1.0 (+https://c4.corbet.ch)`, and a
 response cache in the gitignored `.cache/discover-offers/`. Marketplaces and comparison sites (Amazon, eBay,
 AliExpress, Geizhals, Idealo and similar) are never fetched, and discovery never reads web archives (archived prices
 are a separate, dated indicator kind, below); affiliate or API access comes later.

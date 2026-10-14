@@ -4,7 +4,7 @@ import {type AffiliateConfig, type MerchantConfig, type MerchantSource, MERCHANT
 import {ObservationConflict} from './store.ts';
 import {HostScheduler, batchQuota, planWindow, runWindow} from './batch.ts';
 
-export const COLLECTOR_AGENT = 'cccc-price-collector/1.0 (+https://cccc.corbet.ch)';
+export const COLLECTOR_AGENT = 'cccc-price-collector/1.0 (+https://c4.corbet.ch)';
 const MAX_BODY = 2 * 1024 * 1024;
 const MAX_ROBOTS = 256 * 1024;
 

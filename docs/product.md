@@ -8,4 +8,4 @@ Future work should be driven by new evidence: exact board revisions, measured si
 
 No procurement decision is made by a quick view, comparison selection or sort order. A published mode can be conditional on software, OS, bandwidth, chroma or firmware. Product-level HDR does not establish HDR in every capture mode, and H.26x hardware capability does not establish compressed USB output.
 
-Product name: cccc — Capture Card Comparison Catalogue. Public host: cccc.corbet.ch. The TypeScript package is published as `@corbet-labs/cccc` on JSR; the installed command remains `cccc`. Bare npm, crates.io and PyPI names have unrelated owners.
+Product name: cccc — Capture Card Comparison Catalogue. Public host: c4.corbet.ch. The TypeScript package is published as `@corbet-labs/cccc` on JSR; the installed command remains `cccc`. Bare npm, crates.io and PyPI names have unrelated owners.

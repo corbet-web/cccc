@@ -25,8 +25,8 @@
   const specs = $derived(Object.entries(d.specs as Record<string, unknown>).filter(([key, value]) => key !== 'capture_modes' && value != null));
   const product = $derived(jsonLd(productJsonLd(d, url)));
   const crumbs = $derived(jsonLd(breadcrumbJsonLd([
-    {name: 'Home', url: 'https://cccc.corbet.ch/'},
-    {name: categoryLabels[d.category] ?? d.category, url: `https://cccc.corbet.ch/c/${d.category}/`},
+    {name: 'Home', url: 'https://c4.corbet.ch/'},
+    {name: categoryLabels[d.category] ?? d.category, url: `https://c4.corbet.ch/c/${d.category}/`},
     {name: `${d.brand} ${d.model}`},
   ])));
   const kindLabel = (kind: string): string =>

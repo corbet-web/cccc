@@ -1,17 +1,17 @@
 # Manual deploys only: build and verify with Deno before invoking Netlify CLI.
 # Chat (/api/ai/*) can read CCCC_GROQ_API_KEY / CCCC_OPENROUTER_API_KEY, but by owner
 # decision no shared keys are set: visitors chat through their own OpenRouter account.
-# One canonical host: the Netlify subdomain redirects (draft deploy URLs are unaffected).
+# One canonical host, c4.corbet.ch: the former primary host and the Netlify subdomain forward to it
+# (draft deploy URLs are unaffected).
 [[redirects]]
-  from = "https://cccc-corbet.netlify.app/*"
-  to = "https://cccc.corbet.ch/:splat"
+  from = "https://cccc.corbet.ch/*"
+  to = "https://c4.corbet.ch/:splat"
   status = 301
   force = true
 
-# c4.corbet.ch is the memorable alias of the C4 brand; it forwards to the canonical host.
 [[redirects]]
-  from = "https://c4.corbet.ch/*"
-  to = "https://cccc.corbet.ch/:splat"
+  from = "https://cccc-corbet.netlify.app/*"
+  to = "https://c4.corbet.ch/:splat"
   status = 301
   force = true
 

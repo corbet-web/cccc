@@ -3,7 +3,7 @@ name: cccc-query
 description: Find and compare capture hardware in cccc using sourced catalogue records, simultaneous capture modes and dated seller offers. Use for cccc catalogue queries and evidence-based comparisons.
 ---
 
-Use the public Capture Card Comparison Catalogue at https://cccc.corbet.ch.
+Use the public Capture Card Comparison Catalogue at https://c4.corbet.ch.
 Its records contain attributed claims, partial research and unknowns. Consult
 the [interpretation guide](https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/data.md)
 when interpreting capture paths, HDR, HDCP or chipset evidence.

@@ -23,7 +23,7 @@ Put that command/argument pair in your application's stdio MCP configuration.
 Configuration field names and installation locations vary by application. From
 a source checkout, use `deno task cli mcp --source data`; for an installed package,
 append `--source` with an absolute data-directory path, JSON file, site URL or
-immutable snapshot URL. The default source is `https://cccc.corbet.ch`.
+immutable snapshot URL. The default source is `https://c4.corbet.ch`.
 
 The executable uses file-read permission for local catalogues and skill assets,
 network permission for public sources and JSR assets, and environment permission
@@ -90,7 +90,7 @@ without exposing rejected private payloads.
 
 ## Public HTTP endpoint
 
-`https://cccc.corbet.ch/mcp` serves the read tools (`catalogue_info`,
+`https://c4.corbet.ch/mcp` serves the read tools (`catalogue_info`,
 `search_devices`, `get_device`, `compare_devices`, `get_prices`) over stateless
 Streamable HTTP with CORS `*`. No key is required; bodies over 64 KiB are
 rejected and large results are truncated with a note. Contribution tools are not

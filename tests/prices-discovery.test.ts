@@ -180,7 +180,7 @@ test('the crawler obeys robots.txt, spaces requests per host, identifies itself 
   assert.equal(await reason('https://www.amazon.com/dp/1'), 'excluded-host');
   assert.equal(await reason('https://geizhals.eu/x'), 'excluded-host');
   assert.equal(await reason('https://open.example/big'), 'too-large');
-  assert.equal(calls.every(call => call.agent === 'cccc-price-collector/1.0 (+https://cccc.corbet.ch)'), true);
+  assert.equal(calls.every(call => call.agent === 'cccc-price-collector/1.0 (+https://c4.corbet.ch)'), true);
   const open = calls.filter(call => new URL(call.url).host === 'open.example');
   assert.equal(open.filter(call => call.url.endsWith('/robots.txt')).length, 1, 'robots.txt is fetched once per origin');
   for (let index = 1; index < open.length; index++) assert.ok(open[index].at - open[index - 1].at >= 1000, 'at most one request per second to one host');

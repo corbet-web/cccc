@@ -26,9 +26,9 @@
   let copied = $state('');
   const messages = $derived(view.snapshot ? chatMessages(view.snapshot) : []);
   const storageNames = { key: 'cccc.chat.openrouter.v1', pending: 'cccc.chat.pkce.v1' };
-  const connector = mcpConnector('https://cccc.corbet.ch/mcp', 'cccc');
+  const connector = mcpConnector('https://c4.corbet.ch/mcp', 'cccc');
   const doorPrompt = $derived([
-    'Using the capture hardware catalogue described in https://cccc.corbet.ch/llms.txt, help me compare video capture hardware.',
+    'Using the capture hardware catalogue described in https://c4.corbet.ch/llms.txt, help me compare video capture hardware.',
     `Current view: ${context.selected_device_ids.length ? `${context.selected_device_ids.length} selected (${context.selected_device_ids.join(', ')})` : `${context.visible_device_ids.length} visible`}, filters ${JSON.stringify(context.filters)}, country ${context.country ?? 'unknown'}, language ${context.language ?? 'unknown'}, catalogue ${context.catalogue_checked_at || 'date unknown'}.`,
     draft.trim() ? `Question: ${draft.trim()}` : 'Question: Which of the visible devices fits my use case?',
   ].join(' '));

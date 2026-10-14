@@ -2,7 +2,7 @@
 
 A public, sourced catalogue of video capture hardware: HDMI, SDI, DisplayPort, DVI and analog capture cards and recorders, OEM platforms, encoders, decoders and related video I/O hardware. Compare capture modes, passthrough, encoding, HDR, HDCP evidence, chipset claims and dated seller offers.
 
-[Explore the catalogue](https://cccc.corbet.ch) · [Canonical repository](https://git.corbet.ch/corbet-web/cccc) · [Contribute on GitLab](https://gitlab.com/corbet-web/cccc)
+[Explore the catalogue](https://c4.corbet.ch) · [Canonical repository](https://git.corbet.ch/corbet-web/cccc) · [Contribute on GitLab](https://gitlab.com/corbet-web/cccc)
 
 The initial research contains 116 records, including finished devices, OEM/reference platforms, partial entries, possible aliases and historical products. Specifications are attributed claims. Hardware compatibility and current stock have not been independently measured.
 
@@ -53,7 +53,7 @@ feed data is excluded, and unavailable sources explicitly fall back to historica
 research. [MCP configuration and tools](docs/mcp.md).
 
 A public read-only Streamable HTTP endpoint is served at
-`https://cccc.corbet.ch/mcp` (tools: `catalogue_info`, `search_devices`,
+`https://c4.corbet.ch/mcp` (tools: `catalogue_info`, `search_devices`,
 `get_device`, `compare_devices`, `get_prices`; no contribution tools).
 `/llms.txt` (served from `src/routes/llms.txt/`) summarizes the catalogue, data URLs, MCP endpoint and CLI.
 
@@ -103,7 +103,7 @@ or the bounded relay at `/api/ai/*` while it reports free capacity.
 No provider is ever tried automatically as a fallback.
 Conversation state, history and catalogue tools execute in the browser. The panel
 also offers "Ask your own assistant" links and the public MCP endpoint
-(`https://cccc.corbet.ch/mcp`, see `/llms.txt`).
+(`https://c4.corbet.ch/mcp`, see `/llms.txt`).
 
 The owner sets `CCCC_GROQ_API_KEY` and `CCCC_OPENROUTER_API_KEY` as Netlify
 environment variables (either may be omitted). The relay serves only the pinned

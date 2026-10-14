@@ -47,8 +47,8 @@ reported in `x-cccc-provider` and `x-cccc-model`.
 
 The panel always shows "Ask your own assistant" links (ChatGPT, Claude,
 Perplexity, copy prompt) built with `assistantLinks(prompt)`; the prompt covers
-the visitor's current view and links `https://cccc.corbet.ch/llms.txt`. A
-disclosure shows the `mcpConnector('https://cccc.corbet.ch/mcp', 'cccc')`
+the visitor's current view and links `https://c4.corbet.ch/llms.txt`. A
+disclosure shows the `mcpConnector('https://c4.corbet.ch/mcp', 'cccc')`
 connector with a copy button.
 
 The seven catalogue tools consume the same definitions, schemas, validation and

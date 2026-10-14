@@ -6,7 +6,7 @@ import type {Dataset} from '../src/model.ts';
 import {serveCatalogue} from './mcp.ts';
 import {readSkill, SKILL_NAMES} from './skills.ts';
 
-const DEFAULT_SOURCE = 'https://cccc.corbet.ch';
+const DEFAULT_SOURCE = 'https://c4.corbet.ch';
 
 function emit(value: unknown): void {process.stdout.write(JSON.stringify(value, null, 2) + '\n');}
 function source(command: Command): Command {return command.option('--source <source>', 'Site URL, JSON snapshot, or repository data directory.', DEFAULT_SOURCE);}

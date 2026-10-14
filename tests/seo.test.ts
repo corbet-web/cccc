@@ -31,13 +31,13 @@ test('JSON-LD Product is valid for a dated offer, a list price and an unpriced d
   const sample = [offerDevice, priced.find(device => device.id !== 'ezcap-401')!, archivedOnly];
   assert.equal(new Set(sample.map(device => device.id)).size, 3, 'three distinct devices');
   for (const device of sample) {
-    const product = JSON.parse(JSON.stringify(productJsonLd(device, `https://cccc.corbet.ch/d/${device.id}/`)));
+    const product = JSON.parse(JSON.stringify(productJsonLd(device, `https://c4.corbet.ch/d/${device.id}/`)));
     assert.equal(product['@context'], 'https://schema.org');
     assert.equal(product['@type'], 'Product');
     assert.equal(product.name, `${device.brand} ${device.model}`);
     assert.deepEqual(product.brand, { '@type': 'Brand', name: device.brand });
     assert.ok(typeof product.category === 'string' && product.category.length > 0, 'category is required');
-    assert.equal(product.url, `https://cccc.corbet.ch/d/${device.id}/`);
+    assert.equal(product.url, `https://c4.corbet.ch/d/${device.id}/`);
     assert.ok(!JSON.stringify(product).includes('priceValidUntil'), 'priceValidUntil is always omitted');
     if (pricedFacts(device).length) {
       assert.ok(Array.isArray(product.offers) && product.offers.length > 0, `${device.id} keeps its offers block`);
@@ -52,7 +52,7 @@ test('JSON-LD Product is valid for a dated offer, a list price and an unpriced d
 test('no offers block for a device without a real dated price', () => {
   const device = byId.get('10moons-sdk2000') ?? unpriced[0];
   assert.equal(pricedFacts(device).length, 0, `${device.id} has no real dated price`);
-  const product = productJsonLd(device, `https://cccc.corbet.ch/d/${device.id}/`);
+  const product = productJsonLd(device, `https://c4.corbet.ch/d/${device.id}/`);
   assert.ok(!('offers' in product), 'offers is omitted entirely without a real dated price');
   const description = metaDescription(device);
   assert.ok(description.length <= 155, `meta description is ${description.length} chars, within 155`);
@@ -73,10 +73,10 @@ test('sitemap contains every device URL with the catalogue check date', async ()
   const lastmod = String(data.metadata.checked_at ?? '');
   assert.ok(lastmod, 'catalogue has a check date');
   for (const device of data.devices) {
-    assert.ok(body.includes(`<loc>https://cccc.corbet.ch/d/${device.id}/</loc>`), `sitemap lists ${device.id}`);
+    assert.ok(body.includes(`<loc>https://c4.corbet.ch/d/${device.id}/</loc>`), `sitemap lists ${device.id}`);
   }
   for (const category of Object.keys(categoryLabels)) {
-    assert.ok(body.includes(`<loc>https://cccc.corbet.ch/c/${category}/</loc>`), `sitemap lists category ${category}`);
+    assert.ok(body.includes(`<loc>https://c4.corbet.ch/c/${category}/</loc>`), `sitemap lists category ${category}`);
   }
   assert.ok(body.includes(`<lastmod>${lastmod}</lastmod>`), 'lastmod comes from the catalogue check date');
 });
@@ -87,7 +87,7 @@ test('Markdown route serves the same facts with a Markdown content type', async 
   const body = await response.text();
   const device = byId.get('ezcap-401')!;
   assert.match(body, /^# ezcap 401/m);
-  assert.ok(body.includes('https://cccc.corbet.ch/d/ezcap-401/'), 'canonical page linked');
+  assert.ok(body.includes('https://c4.corbet.ch/d/ezcap-401/'), 'canonical page linked');
   assert.ok(body.includes('| Resolution / fps |'), 'modes table present');
   assert.ok(body.includes('## Prices and offers'), 'offers section present');
   assert.ok(body.includes('## Sources'), 'sources section present');
@@ -96,12 +96,12 @@ test('Markdown route serves the same facts with a Markdown content type', async 
 });
 
 test('list and breadcrumb JSON-LD carry positions and items', () => {
-  const list = JSON.parse(JSON.stringify(itemListJsonLd('USB capture devices', ['https://cccc.corbet.ch/d/ezcap-401/'])));
+  const list = JSON.parse(JSON.stringify(itemListJsonLd('USB capture devices', ['https://c4.corbet.ch/d/ezcap-401/'])));
   assert.equal(list['@type'], 'ItemList');
-  assert.deepEqual(list.itemListElement[0], {'@type': 'ListItem', position: 1, url: 'https://cccc.corbet.ch/d/ezcap-401/'});
+  assert.deepEqual(list.itemListElement[0], {'@type': 'ListItem', position: 1, url: 'https://c4.corbet.ch/d/ezcap-401/'});
   const crumbs = JSON.parse(JSON.stringify(breadcrumbJsonLd([
-    {name: 'Home', url: 'https://cccc.corbet.ch/'},
-    {name: 'USB capture', url: 'https://cccc.corbet.ch/c/usb_capture/'},
+    {name: 'Home', url: 'https://c4.corbet.ch/'},
+    {name: 'USB capture', url: 'https://c4.corbet.ch/c/usb_capture/'},
     {name: 'ezcap 401'},
   ])));
   assert.equal(crumbs['@type'], 'BreadcrumbList');

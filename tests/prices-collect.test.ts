@@ -66,7 +66,7 @@ test('collector publishes successes after partial source failure without manufac
     fetcher: async (input, init) => {
       const url = String(input); urls.push(url);
       assert.equal(init?.redirect, 'error'); assert.ok(init?.signal);
-      assert.equal((init?.headers as Record<string, string>)['User-Agent'], 'cccc-price-collector/1.0 (+https://cccc.corbet.ch)');
+      assert.equal((init?.headers as Record<string, string>)['User-Agent'], 'cccc-price-collector/1.0 (+https://c4.corbet.ch)');
       if (url.endsWith('/robots.txt')) return new Response('', {status: 404});
       const index = ORIGINAL.findIndex(s => s.url === url);
       return new Response(index === 1 ? 'Temporarily unavailable' : fixtures[index], {status: index === 1 ? 503 : 200, headers: {'content-type': 'text/html; charset=utf-8'}});
