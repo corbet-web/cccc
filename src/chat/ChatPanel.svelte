@@ -7,13 +7,14 @@
   import ProviderPicker from '../vendor/ccht/components/ProviderPicker.svelte';
   import { pendingCallback } from '../vendor/ccht/providers/openrouter-oauth.ts';
   import { assistantLinks, mcpConnector } from '../vendor/ccht/handoff.ts';
-  import type { Dataset } from '../model.ts';
+  import type { Dataset, Device } from '../model.ts';
+  import type { Entry } from '../filters.ts';
   import type { PriceSnapshot } from '../prices.ts';
   import type { ChatContext } from './transport.ts';
   import { ChatController, chatMessages, type ChatView } from './state.ts';
   import { markdown } from './markdown.ts';
 
-  let { loadCatalogue, context, endpoint, prices = null, displayedCatalogue = (full: Dataset) => full }: { loadCatalogue: () => Promise<Dataset>; context: ChatContext; endpoint?: string; prices?: PriceSnapshot | null; displayedCatalogue?: (catalogue: Dataset) => Dataset } = $props();
+  let { loadCatalogue, loadDevice, entries, context, endpoint, prices = null, displayedCatalogue = (full: Dataset) => full }: { loadCatalogue: () => Promise<Dataset>; loadDevice?: (id: string) => Promise<Device>; entries?: () => Entry[]; context: ChatContext; endpoint?: string; prices?: PriceSnapshot | null; displayedCatalogue?: (catalogue: Dataset) => Dataset } = $props();
   let open = $state(false);
   let draft = $state('');
   let settings = $state(false);
@@ -47,14 +48,14 @@
     view = { ...view, loading: true, error: '', errorCode: '' };
     let signInError = '';
     try {
-      // The full catalogue is only needed once the chat opens, so it loads here.
+      // The tools read the compact index and single device files, so only the chat's own code loads here.
       const [{browserTransport}, catalogue] = await Promise.all([import('./browser.ts'), loadCatalogue()]);
       if (disposed) return;
       const createModel = (id: string) => createConversation(id, { wasm: wasmUrl });
       let storage: Storage | undefined;
       try { storage = localStorage; } catch { /* Tab-only history when browser storage is disabled. */ }
       const session = sessionStore();
-      const transport = browserTransport({ catalogue: () => catalogue, displayedCatalogue: () => displayedCatalogue(catalogue), prices: () => prices, createModel, endpoint, storage, session });
+      const transport = browserTransport({ catalogue: () => catalogue, displayedCatalogue: () => displayedCatalogue(catalogue), source: { entries, loadDevice }, prices: () => prices, createModel, endpoint, storage, session });
       try { await transport.completeRedirect(); }
       catch (error) { signInError = error instanceof Error ? error.message : 'OpenRouter sign-in failed.'; }
       controller = new ChatController(transport, createModel, next => { view = next; });

@@ -8,7 +8,8 @@ import { createChatTools } from '../src/chat/tools.ts';
 import type { LocalTool } from '../src/vendor/ccht/tools/local.ts';
 import type { PriceSnapshot, PriceObservation } from '../src/prices.ts';
 import type { ChatContext } from '../src/chat/transport.ts';
-import type { Dataset } from '../src/model.ts';
+import type { Dataset, Device } from '../src/model.ts';
+import { buildIndex, entriesFromIndex, indexDataset, type CatalogueIndex } from '../src/slim.ts';
 
 const wasm = readFileSync(new URL('../node_modules/@corbet-labs/ccht/wasm/ccht_bg.wasm', import.meta.url));
 const factory = (id: string) => createConversation(id, { wasm });
@@ -75,6 +76,50 @@ test('browser tools share mode, offer and contribution rules without changing th
   assert.equal((await invoke<{ valid: boolean }>(tools, 'validate_contribution', { yaml_text: proposal.yaml })).valid, true);
   assert.equal(JSON.stringify(catalogue), original);
   assert.equal((await invoke<{ valid: boolean }>(tools, 'validate_contribution', { yaml_text: 'id: incomplete' })).valid, false);
+});
+
+test('index-backed tools answer like the full-snapshot tools and fetch only single device files', async () => {
+  const index = JSON.parse(JSON.stringify(buildIndex(catalogue, '0'.repeat(64)))) as CatalogueIndex;
+  const requested: string[] = [];
+  const loadDevice = async (id: string): Promise<Device> => {
+    requested.push(id);
+    const record = catalogue.devices.find(device => device.id === id);
+    if (!record) throw new Error('HTTP 404');
+    return structuredClone(record);
+  };
+  const full = createChatTools(catalogue, context);
+  const slim = createChatTools(indexDataset(index), context, null, undefined, undefined, { entries: () => entriesFromIndex(index), loadDevice });
+  for (const filters of [{}, { resolution: '2160', fps: '60' }, { resolution: '2160', fps: '30' }, { currency: 'EUR', maxPrice: '150' }, { search: 'test' }, { encoding: 'h264' }]) {
+    assert.deepEqual(await invoke(slim, 'catalogue_filter', { filters }), await invoke(full, 'catalogue_filter', { filters }), JSON.stringify(filters));
+  }
+  assert.deepEqual(requested, ['test-card', 'test-card', 'test-card', 'test-card'], 'only matched records fetch their own device file; two filters match nothing');
+  requested.length = 0;
+  const info = await invoke<{ records: number }>(slim, 'catalogue_info', {});
+  assert.equal(info.records, 1);
+  const view = await invoke<{ selected_records: Device[] }>(slim, 'catalogue_view', {});
+  assert.deepEqual(view.selected_records, [catalogue.devices[0]]);
+  requested.length = 0;
+  assert.match(slim.find(tool => tool.name === 'search_devices')!.description, /compact index/);
+  // Full evidence (sources, notes) comes from the single device file, never from the slim index record.
+  const { device } = await invoke<{ device: Device }>(slim, 'get_device', { device_id: 'test-card' });
+  assert.deepEqual(requested, ['test-card']);
+  assert.deepEqual(device, catalogue.devices[0]);
+  assert.equal(indexDataset(index).devices[0].notes.length, 0);
+  const compared = await invoke<{ devices: Device[] }>(slim, 'compare_devices', { device_ids: ['test-card', 'test-card'] });
+  assert.equal(compared.devices.length, 2);
+  await assert.rejects(invoke(slim, 'get_device', { device_id: 'unknown' }), /Unknown device id: unknown/);
+  await assert.rejects(invoke(slim, 'compare_devices', { device_ids: Array.from({ length: 11 }, () => 'test-card') }), /1 to 10/);
+  // A correction diffs against the complete original, so only the added note differs.
+  const corrected = structuredClone(catalogue.devices[0]); corrected.notes.push('Check the exact variant.');
+  const draft = await invoke<{ valid: boolean; operation: string; diff: string }>(slim, 'draft_contribution', { device: corrected });
+  assert.equal(draft.valid, true);
+  assert.equal(draft.operation, 'replace');
+  assert.match(draft.diff, /^\+.*Check the exact variant/m);
+  assert.equal(draft.diff.split('\n').filter(line => /^[-+]/.test(line) && !/^(---|\+\+\+)/.test(line)).length, 1);
+  const added = await invoke<{ operation: string }>(slim, 'draft_contribution', { device: { ...corrected, id: 'brand-new' } });
+  assert.equal(added.operation, 'add');
+  // Device loading is by single id only (the injected loader has no way to ask for the snapshot).
+  assert(requested.every(id => typeof id === 'string' && /^[a-z-]+$/.test(id)));
 });
 
 test('pollinations is the default provider; streaming executes a real tool and replays persisted ccht events', async () => {

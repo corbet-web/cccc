@@ -3,7 +3,7 @@ import jmespath from 'jmespath';
 import {createTwoFilesPatch} from 'diff';
 import {isAlias, isScalar, parseDocument, stringify, visit} from 'yaml';
 import contract from '../../schema/catalogue.schema.json' with {type: 'json'};
-import {defaults, prepare, query, type State} from '../filters.ts';
+import {defaults, prepare, query, type Entry, type State} from '../filters.ts';
 import {groups} from '../controls.ts';
 import type {Dataset, Device, Mode, Offer, Source} from '../model.ts';
 
@@ -119,6 +119,10 @@ export function selectedDevices(data: Dataset, ids: string[]): Device[] {
   return ids.map(id => {const device = records.get(id); if (!device) throw new Error(`Unknown device id: ${id}`); return device;});
 }
 export function searchFiltered(data: Dataset, filters: Partial<State> = {}, limit = 12): FilteredSearchResult {
+  return searchEntries(() => prepare(data.devices), filters, limit);
+}
+/** The same search over entries whose facets are already derived (for example from the compact index). */
+export function searchEntries(entries: () => Entry[], filters: Partial<State> = {}, limit = 12): FilteredSearchResult {
   if (!filters || typeof filters !== 'object' || Array.isArray(filters)) throw new Error('Unsupported catalogue filter');
   for (const [key, value] of Object.entries(filters)) {
     if (!Object.hasOwn(defaults, key)) throw new Error(`Unknown filter "${key}". Filters: ${Object.keys(defaults).join(', ')}`);
@@ -129,7 +133,7 @@ export function searchFiltered(data: Dataset, filters: Partial<State> = {}, limi
     }
   }
   if (!Number.isInteger(limit) || limit < 1 || limit > MAX_FILTER_RESULTS) throw new Error(`Result limit must be 1 to ${MAX_FILTER_RESULTS}`);
-  const matches = query(prepare(data.devices), {...defaults, ...filters});
+  const matches = query(entries(), {...defaults, ...filters});
   return {total: matches.length, returned: Math.min(limit, matches.length), filters,
     records: matches.slice(0, limit).map(match => ({id: match.entry.device.id, brand: match.entry.device.brand,
       model: match.entry.device.model, research_status: match.entry.device.research_status,

@@ -9,7 +9,7 @@ import type { Dataset } from '../model.ts';
 import type { PriceSnapshot } from '../prices.ts';
 import type { ConversationFactory } from './state.ts';
 import type { ChatContext, ChatHistory, ChatHost, ChatSession, ChatTransport } from './transport.ts';
-import { createChatTools, chatInstructions } from './tools.ts';
+import { createChatTools, chatInstructions, type IndexSource } from './tools.ts';
 import { autoModel, freeModels, modelEndpoint } from './provider.ts';
 
 const storageKey = 'cccc.chat.v1';
@@ -56,6 +56,8 @@ export function browserTransport(options: {
   /** Pause before retrying a rate-limited free provider (tests shorten it). */
   rateLimitPauseMs?: number;
   displayedCatalogue?: () => Dataset;
+  /** Index entries and single-record loading, when the catalogue is the compact index rather than the full snapshot. */
+  source?: IndexSource;
   prices?: () => PriceSnapshot | null;
   createModel: ConversationFactory;
   endpoint?: string;
@@ -255,7 +257,7 @@ export function browserTransport(options: {
         for (const event of session.events) replay.applyEvent(event);
         past = replay.snapshot().turns.map(turn => ({ status: turn.status, user_text: turn.user_text, text: turn.text }));
       } finally { replay.free(); }
-      const tools = localTools(createChatTools(options.catalogue(), context, options.prices?.(), options.displayedCatalogue?.()));
+      const tools = localTools(createChatTools(options.catalogue(), context, options.prices?.(), options.displayedCatalogue?.(), undefined, options.source));
       const agent = createBrowserAgent({ provider, tools, system: chatInstructions, maxOutputTokens: 2048, rateLimitRetries: 2, rateLimitPauseMs: options.rateLimitPauseMs });
       const controller = new AbortController();
       active.set(id, controller);

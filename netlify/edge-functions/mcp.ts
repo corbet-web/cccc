@@ -2,8 +2,7 @@ import type { Config } from '@netlify/edge-functions';
 import { McpServer, WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/server';
 import { VERSION } from '../../src/version.ts';
 import { createCatalogueTools } from '../../src/core/tools.ts';
-import type { Dataset } from '../../src/model.ts';
-import type { CatalogueIndex, Manifest } from '../../src/slim.ts';
+import { indexDataset, type CatalogueIndex, type Manifest } from '../../src/slim.ts';
 
 const maxBodyBytes = 64 * 1024;
 const maxResultChars = 100_000;
@@ -38,29 +37,6 @@ async function loadData(origin: string, fetcher: typeof fetch): Promise<{ manife
   if (!Array.isArray(index.devices)) throw new Error('Invalid index.');
   cached = { origin, manifest, index };
   return cached;
-}
-
-function indexDataset(index: CatalogueIndex): Dataset {
-  return {
-    metadata: { checked_at: index.checked_at },
-    suppliers: [],
-    search_log: [],
-    devices: index.devices.map(record => ({
-      id: record.id,
-      brand: record.brand,
-      model: record.model,
-      category: record.category,
-      research_status: record.research_status,
-      ...(record.manufacturer_url ? { manufacturer_url: record.manufacturer_url } : {}),
-      specs: { capture_modes: record.modes, ...(record.passthrough ? { passthrough: record.passthrough } : {}) },
-      offers: record.offers ?? [],
-      ...(record.indicators?.length ? { indicators: record.indicators } : {}),
-      sources: [],
-      notes: [],
-      hdcp_claims: [],
-      chipset_claims: [],
-    })),
-  } as Dataset;
 }
 
 function bound(value: Record<string, unknown>): Record<string, unknown> {
