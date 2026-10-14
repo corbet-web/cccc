@@ -110,6 +110,8 @@ async function measure(name: string): Promise<Sample> {
     const load = await session.evaluate<{cls: number; rows: number; ready: number; fcp: number; long: number[]; nodes: number; rendered: number}>(`({cls: __perf.cls, rows: __perf.rows ?? -1, ready: __perf.ready, fcp: __perf.fcp ?? -1, long: __perf.long, nodes: document.getElementsByTagName('*').length, rendered: document.querySelectorAll('#results [data-id]').length})`);
     // Search keystrokes: input event to first list mutation, and the main-thread time the whole update costs.
     await session.call('Emulation.setCPUThrottlingRate', {rate: profile.cpu});
+    // A missing search box means the page did not render (for example an error page), not a slow page.
+    assert(await session.evaluate<boolean>(`!!document.getElementById('search')`), `${name}: the page did not render the explorer (${await session.evaluate<string>('document.body.innerText.slice(0, 80)')})`);
     await session.evaluate(`document.getElementById('search').scrollIntoView({block: 'center'}); document.getElementById('search').focus(); 0`);
     const keyBusy: number[] = [], keyLatency: number[] = [];
     for (const ch of searchTerm) {
