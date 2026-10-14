@@ -23,7 +23,7 @@ export interface Facets {
   h264: boolean; h265: boolean; encodingPaths: EncodingPath[];
   raw: boolean; mjpeg: boolean; hostOS: string[]; uvc: boolean;
   vrr: ClaimState; originGroup: 'china' | 'taiwan' | 'other' | 'unknown';
-  hdcp: string[]; chipset: boolean; inputs: string[]; reasons: Record<string, string>;
+  hdcp: string[]; chipset: boolean; chipsets: string[]; inputs: string[]; reasons: Record<string, string>;
 }
 
 const text = (value: unknown): string => typeof value === 'string' ? value : '';
@@ -33,6 +33,12 @@ const clauses = (value: unknown): string[] => text(value).split(/;|\.(?!\d)/).ma
 const uncertain = (s: string): boolean => /unknown|unverified|unspecified|unconfirmed|scopeunclear|scopeundefined|not(?:yet|separately|confidently|independently|explicitly)?(?:established|verified|specified|listed|documented|confirmed|provided|stated|mentioned|published|disclosed|given)|without(?:an?)?explicit|noexplicit|needsverification|requiresverification|pending|implied/.test(flat(s));
 const negative = (s: string): boolean => /^(?:no|none|na|unsupported)$|doesnotsupport|notsupported|unsupported|notavailable|excluded/.test(flat(s));
 const quote = (name: string, value: unknown): string => text(value) ? `${name}: “${text(value)}”.` : `${name} is not documented in this record.`;
+
+/** Keep recorded chip/family labels intact, including alternative parts and revision caveats. */
+export function chipsetLabels(device: ResearchDevice): string[] {
+  return [...new Set((device.chipset_claims ?? []).map(claim => text(claim.chipset).trim())
+    .filter(label => label && !/^(?:unknown|unspecified|notestablished)$/.test(flat(label))))];
+}
 
 /** A token must have its own positive clause; a negative sibling clause is ignored. */
 function positive(value: unknown, token: RegExp, options: { software?: boolean } = {}): string[] {
@@ -229,12 +235,13 @@ export function deriveFacets(device: ResearchDevice): Facets {
       : /taiwan/.test(o) ? 'taiwan' : /unknown|notverified/.test(o) && !/usbrand|usmarketed|germany|denmark|polish/.test(o) ? 'unknown' : 'other';
   reasons.originGroup = `Origin grouping follows this record's wording, without inferring a manufacturer from nationality: “${origin || 'not documented'}”. Brand origin and manufacturing origin may differ.`;
   const hdcp = hdcpFacet(device, reasons);
-  const chipset = (device.chipset_claims ?? []).some(c => text(c.chipset) && !/^(?:unknown|unspecified|notestablished)$/.test(flat(c.chipset)));
+  const chipsets = chipsetLabels(device), chipset = chipsets.length > 0;
   reasons.chipset = chipset ? `An attributable chip/family claim is recorded: ${(device.chipset_claims ?? []).map(c => c.chipset).filter(Boolean).join('; ')}. This does not verify every board revision or product codec exposure.` : 'No attributable chipset identification is recorded.';
+  reasons.chipsets = reasons.chipset;
   const listed = Array.isArray(specs.input_interfaces) ? specs.input_interfaces.filter((i): i is string => typeof i === 'string') : null;
   const hdmiField = text(specs.hdmi_input), inputs = listed ?? (hdmiField && !/^(?:no|none|not|unknown)/i.test(hdmiField.trim()) ? ['hdmi'] : []);
   reasons.inputs = listed ? `Input interfaces listed in the record: ${listed.join(', ') || 'none'}.`
     : inputs.length ? `No input list is recorded; the HDMI input field establishes HDMI. ${quote('HDMI input', specs.hdmi_input)}` : 'No input interface is established.';
-  return { ...loop, hdrCapture, hdrPassthrough, ...enc, hostOS, uvc, vrr, originGroup, hdcp, chipset, inputs, reasons };
+  return { ...loop, hdrCapture, hdrPassthrough, ...enc, hostOS, uvc, vrr, originGroup, hdcp, chipset, chipsets, inputs, reasons };
 }
 

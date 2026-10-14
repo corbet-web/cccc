@@ -55,6 +55,17 @@ try{
  assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),total);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
  await shot('desktop');
+ assert(await evaluate('document.getElementById("f-chip").closest("details").open'));
+ const chipRows=await set({chip:'MacroSilicon MS2130'});
+ assert(chipRows.includes('hagibis-uhc07p'));assert(!chipRows.includes('hagibis-uhc08'));
+ assert(await evaluate('document.querySelector("[data-clear=chip]").textContent.includes("MacroSilicon MS2130")'));
+ await shot('chip-filter');
+ const chipHash=await evaluate('location.hash');
+ await click('[data-clear="chip"]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),total);
+ await evaluate(`location.hash=${JSON.stringify(chipHash)}`);
+ await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.getElementById("f-chip").value==="MacroSilicon MS2130"?resolve(true):++n>100?reject(new Error("Chip filter link failed")):setTimeout(check,20);check()})');
+ assert.deepEqual(await evaluate('[...document.querySelectorAll("#results tr[data-id]")].map(row=>row.dataset.id)'),chipRows);
+ await reset();assert.equal(await evaluate('document.getElementById("f-chip").value'),'');
  assert((await set({resolution:'2160',fps:'120',format:'mjpeg'})).includes('ezcap-401'));
  assert(!(await set({format:'raw'})).includes('ezcap-401'));
  await reset();assert((await set({resolution:'2160',fps:'60',format:'h265',path:'local'})).includes('cloneralliance-uhd-halo'));
@@ -77,6 +88,10 @@ try{
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
  await shot('mobile');await click('#toggleFilters');assert(await evaluate('getComputedStyle(document.getElementById("filterPanel")).display!=="none"'));
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));await shot('mobile-filters');
+ assert((await set({chip:'EJ511 + unspecified HDMI-TRX'})).includes('thxtek-ej511-loopout-reference'));
+ assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
+ await evaluate('document.getElementById("f-chip").scrollIntoView({block:"center"})');await shot('mobile-chip-filter');
+ await click('#reset');assert.equal(await evaluate('document.getElementById("f-chip").value'),'');
  await click('#toggleFilters');await click('[data-device="ezcap-401"]');
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));await shot('mobile-detail');
  await click('#modalClose');
@@ -97,5 +112,5 @@ try{
  await reset();await set({resolution:'2160',fps:'240',format:'rgb24'});assert(await evaluate('!document.getElementById("empty").hidden'));
  await click('[data-reset]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),total);
  assert.deepEqual(errors,[]);
- console.log('Browser checks passed: filters, details, comparison, reset, price controls, independent country/language persistence, 1440/375/320px layouts; no runtime exceptions.');
+ console.log('Browser checks passed: filters including chip selection and shared links, details, comparison, reset, price controls, independent country/language persistence, 1440/375/320px layouts; no runtime exceptions.');
 }finally{if(originalPreferences!==undefined){try{await evaluate(originalPreferences===null?'localStorage.removeItem("cccc.preferences.v1")':`localStorage.setItem("cccc.preferences.v1",${JSON.stringify(originalPreferences)})`)}catch{/* Target may already be unavailable. */}}ws.close();await fetch(endpoint+'/json/close/'+target.id)}

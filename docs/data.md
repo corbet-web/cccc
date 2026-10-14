@@ -16,6 +16,8 @@ Onboard codec filters are device-level product claims. Hardware silicon/referenc
 
 HDCP filters describe evidence: positive protected-input claim, blocked capture claim, mixed statements, forum/hands-on observation, or unknown. Compliance, passthrough/version conversion and related-model behavior do not establish protected capture. Open the evidence tab for recording path, source, source type and original statement.
 
+The chip filter matches recorded `chipset_claims[].chipset` labels exactly. Combined parts, alternative parts and family qualifiers stay together; a label is an attributed claim, not verification of every board revision. Unknown labels and claims with only a free-text statement do not supply chip options. Free-text search still includes those statements.
+
 Price comparisons remain within one native currency. Fixed/from observations, historical references, unverified prices, quotes and no-offer leads remain distinct. A from/range price may refer to a particular variant. Availability, shipping and tax stay in the offer; no final landed cost is invented.
 
 The research snapshot date is an observation date, not a promise of current inventory or a historical sale's original date. A documented row means published specifications exist, not that hardware has been measured. Partial/catalogue records remain useful leads.
