@@ -56,7 +56,11 @@ const probe = `(() => {
   try {new PerformanceObserver(list => {for (const e of list.getEntries()) if (!e.hadRecentInput) t.cls += e.value;}).observe({type: 'layout-shift', buffered: true});} catch {}
   try {new PerformanceObserver(list => {for (const e of list.getEntries()) if (e.name === 'input') t.events.push(e.duration);}).observe({type: 'event', durationThreshold: 16, buffered: true});} catch {}
   const check = () => {
-    if (t.rows === null) {const row = document.querySelector('#results [data-id]'); if (row && row.getClientRects().length) t.rows = performance.now();}
+    // Rows count as visible after the frame that follows their insertion has been produced.
+    if (t.rows === null && !t.pending) {
+      const row = document.querySelector('#results [data-id]');
+      if (row && row.getClientRects().length) {t.pending = true; requestAnimationFrame(() => requestAnimationFrame(() => {t.rows = performance.now();}));}
+    }
     if (t.ready === null) {const count = document.getElementById('resultCount'); if (count && /\\d+ of \\d+ records/.test(count.textContent || '')) t.ready = performance.now();}
   };
   new MutationObserver(check).observe(document, {childList: true, subtree: true, characterData: true});
@@ -134,7 +138,7 @@ for (const name of Object.keys(profiles)) {
   report[name] = row;
   if (!json) {
     console.log(`\n${name} (${profiles[name].width}px, ${profiles[name].cpu}x CPU${network === '4g' ? ', 4g' : ''}; median of ${runs})`);
-    console.log(`  time to first result rows   ${fmt(row.timeToRowsMs)}   (FCP ${fmt(row.firstContentfulPaintMs)})`);
+    console.log(`  time to first result rows   ${fmt(row.timeToRowsMs)}   (rows in a produced frame; FCP ${fmt(row.firstContentfulPaintMs)})`);
     console.log(`  time to full list ready     ${fmt(row.timeToFullListMs)}`);
     console.log(`  DOM nodes / rows in DOM     ${row.domNodes} / ${row.renderedRows}`);
     console.log(`  cumulative layout shift     ${row.layoutShift.toFixed(3)}`);
