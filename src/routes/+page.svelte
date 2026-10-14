@@ -32,7 +32,8 @@
   let details = $state.raw<Record<string, Device>>({});
   let detailError = $state('');
   let detailAttempt = $state(0);
-  let priceSnapshot = $state<PriceSnapshot | null>(null);
+  // Raw: the snapshot is only ever replaced, and a reactive proxy cannot be posted to the query worker.
+  let priceSnapshot = $state.raw<PriceSnapshot | null>(null);
   let priceChecked = $state(false);
   let priceNow = $state(Date.now());
   let preferences = $state<Preferences>({...defaultPreferences});

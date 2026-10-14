@@ -11,7 +11,8 @@ await new Promise<void>((resolve,reject)=>{ws.onopen=()=>resolve();ws.onerror=re
 let loaded:(()=>void)|undefined;
 let seq=0;const pending=new Map<number,{resolve:(r:any)=>void;reject:(r:any)=>void;timer:ReturnType<typeof setTimeout>}>();
 const errors:unknown[]=[];
-ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Page.loadEventFired')loaded?.();if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
+let fulfillPrices:string|null=null;
+ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Page.loadEventFired')loaded?.();if(m.method==='Fetch.requestPaused'){const params:Record<string,unknown>=fulfillPrices===null?{requestId:m.params.requestId}:{requestId:m.params.requestId,responseCode:200,responseHeaders:[{name:'content-type',value:'application/json'}],body:Buffer.from(fulfillPrices).toString('base64')};ws.send(JSON.stringify({id:++seq,method:fulfillPrices===null?'Fetch.continueRequest':'Fetch.fulfillRequest',params}))}if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
 const call=(method:string,params:Record<string,unknown>={})=>new Promise<any>((resolve,reject)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(new Error(`CDP timeout ${method}`))},90000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
 const evaluate=async(expression:string)=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value};
 async function dimensions(width:number,height:number){await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<700});await evaluate('new Promise(r=>setTimeout(r,150))')}
@@ -190,6 +191,14 @@ try{
  assert.deepEqual(await evaluate('(()=>{const r=document.querySelector("#cccc-accounts-panel").getBoundingClientRect();return {x:r.x,y:r.y,width:r.width}})()'),{x:0,y:0,width:375},'the accounts panel is not a sheet at 375px');
  await shot('accounts-mobile');await click('.ccht-accounts-close');
  await dimensions(320,740);assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'),'the header overflows at 320px');
+ // A live price feed must not break the page: the snapshot is handed to the query worker as a plain object.
+ await call('Fetch.enable',{patterns:[{urlPattern:'*/api/v1/prices*'}]});
+ fulfillPrices=JSON.stringify({schema_version:1,generated_at:new Date().toISOString(),observations:[]});
+ const withPrices=new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('Reload timeout')),15000);loaded=()=>{clearTimeout(timeout);resolve()}});
+ await call('Page.reload');await withPrices;loaded=undefined;
+ await waitFor('document.querySelector(".price-feed-status.live")','The page did not accept a live price snapshot');
+ await idle();assert(await evaluate('document.querySelectorAll("#results [role=row][data-id]").length>0'),'no rows with live prices');
+ fulfillPrices=null;await call('Fetch.disable');
  assert.deepEqual(errors,[]);
- console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, the accounts button and panel, the chat as a full-screen sheet on a phone, 1440/375/320px layouts; no runtime exceptions.');
+ console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, a live price feed, the accounts button and panel, the chat as a full-screen sheet on a phone, 1440/375/320px layouts; no runtime exceptions.');
 }finally{if(originalPreferences!==undefined){try{await evaluate(originalPreferences===null?'localStorage.removeItem("cccc.preferences.v1")':`localStorage.setItem("cccc.preferences.v1",${JSON.stringify(originalPreferences)})`)}catch{/* Target may already be unavailable. */}}ws.close();await fetch(endpoint+'/json/close/'+target.id)}
