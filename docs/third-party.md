@@ -1,6 +1,6 @@
 # Third-party software
 
-The browser uses `@corbet-labs/ccht` 0.3.0, licensed
+The browser uses `@corbet-labs/ccht` 0.3.2, licensed
 `LGPL-3.0-only WITH LGPL-3.0-linking-exception`. Its browser agent, providers and Svelte components
 (assistant panel, accounts button and panel) are used without modification. Complete package source,
 build instructions and notices are included in the [published package](https://registry.npmjs.org/@corbet-labs/ccht/-/ccht-0.3.2.tgz).

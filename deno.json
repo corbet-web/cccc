@@ -50,7 +50,7 @@
   },
   "tasks": {
     "cli": "deno run --allow-read --allow-net --allow-env cli/main.ts",
-    "check": "deno check mod.ts cli/main.ts && deno run -A npm:@sveltejs/kit sync && deno run -A npm:svelte-check --tsconfig ./tsconfig.json",
+    "check": "deno check mod.ts cli/main.ts && deno run -A npm:@sveltejs/kit sync && deno run -A scripts/svelte-check.ts",
     "test": "deno test -A --no-check tests/*.test.ts",
     "build": "deno run -A scripts/build.ts && deno run -A npm:vite build",
     "verify": "deno task check && deno task test && deno task build",
