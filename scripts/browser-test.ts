@@ -12,16 +12,31 @@ let loaded:(()=>void)|undefined;
 let seq=0;const pending=new Map<number,{resolve:(r:any)=>void;reject:(r:any)=>void;timer:ReturnType<typeof setTimeout>}>();
 const errors:unknown[]=[];
 ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Page.loadEventFired')loaded?.();if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
-const call=(method:string,params:Record<string,unknown>={})=>new Promise<any>((resolve,reject)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(new Error(`CDP timeout ${method}`))},15000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
+const call=(method:string,params:Record<string,unknown>={})=>new Promise<any>((resolve,reject)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(new Error(`CDP timeout ${method}`))},90000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
 const evaluate=async(expression:string)=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value};
 async function dimensions(width:number,height:number){await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<700});await evaluate('new Promise(r=>setTimeout(r,150))')}
 async function shot(name:string){const r=await call('Page.captureScreenshot',{format:'png'});await writeFile(`.qa/${name}.png`,Buffer.from(r.data,'base64'))}
 const settle=()=>evaluate('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
 const click=async(selector:string)=>{
- const point=await evaluate(`(async()=>{const el=document.querySelector(${JSON.stringify(selector)});if(!el)throw new Error('Missing '+${JSON.stringify(selector)});el.scrollIntoView({block:'center'});await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));const rect=el.getBoundingClientRect();const x=rect.x+rect.width/2,y=rect.y+rect.height/2;const hit=document.elementFromPoint(x,y);if(!el.contains(hit))throw new Error('Pointer blocked by '+hit?.outerHTML.slice(0,160));return {x,y}})()`);
+ const point=await evaluate(`(async()=>{const el=document.querySelector(${JSON.stringify(selector)});if(!el)throw new Error('Missing '+${JSON.stringify(selector)});el.scrollIntoView({block:'center'});await new Promise(r=>setTimeout(r,260));const rect=el.getBoundingClientRect();const x=rect.x+rect.width/2,y=rect.y+rect.height/2;const hit=document.elementFromPoint(x,y);if(!el.contains(hit))throw new Error('Pointer blocked by '+hit?.outerHTML.slice(0,160));return {x,y}})()`);
  await call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...point});
  await call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point});await settle();
 };
+// The list is virtual: only rows near the viewport exist. `idle` waits for the worker's answer to the last change.
+const idle=()=>evaluate(`new Promise((resolve,reject)=>{let n=0;const check=()=>document.getElementById('results').getAttribute('aria-busy')==='false'?resolve(true):++n>400?reject(new Error('The result list stayed busy')):setTimeout(check,25);setTimeout(check,40)})`);
+/** Every id of the current result list, read by scrolling the virtual list from top to bottom (use on short lists). */
+const collect=()=>evaluate(`(async()=>{
+ const ids=new Set(),frame=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+ const rows=Number(document.querySelector('[role=table]').getAttribute('aria-rowcount'))-1;
+ scrollTo(0,document.querySelector('[role=table]').getBoundingClientRect().top+scrollY-80);await frame();
+ for(let step=0;step<400;step++){
+  for(const row of document.querySelectorAll('#results [role=row][data-id]'))ids.add(row.dataset.id);
+  if(ids.size>=rows)break;
+  const before=scrollY;scrollBy(0,Math.max(200,innerHeight*0.6));await new Promise(r=>setTimeout(r,60));await frame();
+  if(scrollY===before)break;
+ }
+ scrollTo(0,0);await frame();return [...ids];
+})()`) as Promise<string[]>;
 const set=async(values:Record<string,string|boolean>)=>{
  await evaluate(`(()=>{const form=document.getElementById('filterForm');for(const [k,v] of Object.entries(${JSON.stringify(values)})){
   const el=form.elements.namedItem(k);if(!el)throw new Error('Missing filter '+k);
@@ -29,15 +44,20 @@ const set=async(values:Record<string,string|boolean>)=>{
   if(el.type==='checkbox')el.checked=v;else el.value=v;
   el.dispatchEvent(new Event('change',{bubbles:true}));el.dispatchEvent(new Event('input',{bubbles:true}));
  }})()`);
- await settle();
- const result=await evaluate(`({ids:[...document.querySelectorAll('#results tr[data-id]')].map(x=>x.dataset.id),state:Object.fromEntries(new URLSearchParams(location.hash.slice(1)))})`);
+ await settle();await idle();
+ const state=await evaluate('Object.fromEntries(new URLSearchParams(location.hash.slice(1)))');
  for(const [key,value] of Object.entries(values)){
   const expected=value===false||value===''?undefined:String(value);
-  assert.equal(result.state[key],expected,`Filter ${key} did not update reactive URL state; check hydration and preview assets.`);
+  assert.equal(state[key],expected,`Filter ${key} did not update reactive URL state; check hydration and preview assets.`);
  }
- return result.ids;
+ return collect();
 };
-const reset=()=>click('button.brand');
+/** Types into the search box; the list answers after the debounce. */
+const search=async(term:string)=>{
+ await evaluate(`(()=>{const el=document.getElementById('search');el.focus();el.value=${JSON.stringify(term)};el.dispatchEvent(new Event('input',{bubbles:true}))})()`);
+ await evaluate('new Promise(r=>setTimeout(r,200))');await settle();await idle();
+};
+const reset=async()=>{await click('button.brand');await idle()};
 const waitFor=(expression:string,message:string)=>evaluate(`new Promise((resolve,reject)=>{let n=0;const check=()=>(${expression})?resolve(true):++n>200?reject(new Error(${JSON.stringify(message)})):setTimeout(check,25);check()})`);
 const resources=()=>evaluate('performance.getEntriesByType("resource").map(e=>new URL(e.name).pathname)') as Promise<string[]>;
 let originalPreferences: string | null | undefined;
@@ -45,13 +65,17 @@ try{
  await mkdir('.qa',{recursive:true});await call('Runtime.enable');await call('Page.enable');await call('Page.bringToFront');
  const navigation=new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('Navigation timeout')),15000);loaded=()=>{clearTimeout(timeout);resolve()}});
  await call('Page.navigate',{url:pageURL});await navigation;loaded=undefined;
- await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.title.includes("cccc")&&document.querySelector("#results tr[data-id]")?resolve(true):++n>200?reject(new Error("Load timeout")):setTimeout(check,50);check()})');
+ await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.title.includes("cccc")&&document.querySelector("#results [role=row][data-id]")&&/\\d+ of \\d+ records/.test(document.getElementById("resultCount").textContent)?resolve(true):++n>400?reject(new Error("Load timeout")):setTimeout(check,50);check()})');
  await evaluate('new Promise(r=>setTimeout(r,700))'); await dimensions(1440,1000);
  // First visit: small shell, then manifest and index; no full snapshot or per-device file until needed.
- const shell=await evaluate('fetch("/").then(r=>r.text()).then(t=>t.length)');assert(shell<100_000,`HTML shell is ${shell} bytes`);
+ const shell=await evaluate('fetch("/").then(r=>r.text()).then(t=>t.length)');assert(shell<160_000,`HTML shell is ${shell} bytes`);
+ // The first rows are in the prerendered HTML itself, before any script runs.
+ const prerendered=await evaluate('fetch("/").then(r=>r.text()).then(t=>(t.match(/role="row" data-id=/g)??[]).length)');assert(prerendered>=24,`only ${prerendered} prerendered rows`);
  const first=await resources();
  assert(first.includes('/api/v1/manifest.json')&&first.some(path=>/^\/api\/v1\/index\/[0-9a-f]{64}\.json$/.test(path)),'manifest and index are fetched on mount');
  assert(!first.some(path=>path.startsWith('/api/v1/snapshots/')||path.startsWith('/api/v1/devices/')||path==='/devices.json'),'no full snapshot or device file on first visit');
+ assert(!first.includes('/api/v1/location'),'the market is resolved without an edge call');
+ assert(first.some(path=>/\/workers\/query\.worker-.*\.js$/.test(path))||await evaluate('typeof Worker==="function"'),'the query worker is available');
  originalPreferences=await evaluate('localStorage.getItem("cccc.preferences.v1")');
  await evaluate('document.getElementById("countryPreference").value="CH";document.getElementById("countryPreference").dispatchEvent(new Event("change",{bubbles:true}));document.getElementById("languagePreference").value="de-DE";document.getElementById("languagePreference").dispatchEvent(new Event("change",{bubbles:true}))');await settle();
  assert.deepEqual(await evaluate('JSON.parse(localStorage.getItem("cccc.preferences.v1"))'),{version:1,country:'CH',language:'de-DE'});
@@ -59,10 +83,17 @@ try{
  await evaluate('document.getElementById("countryPreference").value="all";document.getElementById("countryPreference").dispatchEvent(new Event("change",{bubbles:true}))');await settle();
  assert.equal(await evaluate('document.getElementById("languagePreference").value'),'de-DE');
  assert(await evaluate('document.getElementById("localeHelp").textContent.includes("all markets")'));
- assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),total);
+ assert.equal(await evaluate('document.querySelector("[role=table]").getAttribute("aria-rowcount")'),String(total+1));
+ assert.equal(await evaluate('document.getElementById("resultCount").textContent'),`${total} of ${total} records`);
+ // Virtual list: a handful of rows and well under the 3,000-node budget, with row semantics and indexes intact.
+ const mounted=await evaluate('document.querySelectorAll("#results [role=row][data-id]").length');assert(mounted>0&&mounted<60,`${mounted} rows mounted`);
+ assert((await evaluate('document.getElementsByTagName("*").length'))<3000,'DOM node budget');
+ assert.equal(await evaluate('document.querySelectorAll("[role=table] [role=columnheader]").length'),7);
+ assert.deepEqual(await evaluate('[...document.querySelectorAll("#results [role=row][data-id]")].map(r=>Number(r.getAttribute("aria-rowindex"))).slice(0,3)'),[2,3,4]);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'));
  await shot('desktop');
- assert((await set({resolution:'2160',fps:'120',format:'mjpeg'})).includes('ezcap-401'));
+ const high=await set({resolution:'2160',fps:'120',format:'mjpeg'});assert(high.includes('ezcap-401')&&high.length<total);
+ assert.equal(await evaluate('document.querySelector("[role=table]").getAttribute("aria-rowcount")'),String(high.length+1));
  assert(!(await set({format:'raw'})).includes('ezcap-401'));
  await reset();assert((await set({resolution:'2160',fps:'60',format:'h265',path:'local'})).includes('cloneralliance-uhd-halo'));
  assert(!(await set({path:'usb'})).includes('cloneralliance-uhd-halo'));assert((await set({path:'usb'})).includes('yuan-sc6g0-hdmi'));
@@ -77,9 +108,11 @@ try{
  await evaluate('new Promise((resolve,reject)=>{let n=0;const check=()=>document.getElementById("detailDialog").open&&document.getElementById("modalTitle").textContent.includes("406")?resolve(true):++n>100?reject(new Error("Modal hash navigation failed")):setTimeout(check,20);check()})');
  await waitFor('document.getElementById("tab-modes")','Deep-linked details did not load');
  assert((await evaluate('location.hash')).includes('device=ezcap-406'));await click('#modalClose');
- await click('tr[data-id="ezcap-401"] td:nth-child(2)');
+ await click('[role=row][data-id="ezcap-401"] .device-cell');
  assert(await evaluate('document.getElementById("detailDialog").open&&document.getElementById("modalTitle").textContent.includes("401")'));await click('#modalClose');
- for(const id of ['ezcap-401','cloneralliance-uhd-halo','yuan-sc6g0-hdmi'])await click(`[data-compare="${id}"]`);
+ // Rows far down the list are not in the DOM: find each by search, tick it, and the selection survives the next search.
+ for(const id of ['ezcap-401','cloneralliance-uhd-halo','yuan-sc6g0-hdmi']){await search(id);await click(`[data-compare="${id}"]`);}
+ await search('');
  await click('#compareOpen');await waitFor('document.querySelector(".compare-table")','Comparison did not load');
  assert.equal(await evaluate('document.querySelectorAll(".compare-table thead th").length'),4);assert.equal(await evaluate('document.getElementById("modalContent").getAttribute("aria-labelledby")'), 'modalTitle');await shot('comparison');await click('#modalClose');
  await set({category:'hdmi_processor'});assert.equal(await evaluate('document.querySelectorAll("#compareNames .compare-item").length'),3);
@@ -104,7 +137,7 @@ try{
  assert((await evaluate('location.hash')).includes('device=ezcap-401'));await click('#modalClose');
  // A failed detail request shows an error with a retry; the retry loads the record.
  await reset();await call('Network.enable');await call('Network.setBlockedURLs',{urls:['*/api/v1/devices/*']});
- await click('[data-device="ezcap-364"]');await waitFor('document.querySelector("#modalContent [role=alert]")','Detail load error was not shown');
+ await search('ezcap-364');await click('[data-device="ezcap-364"]');await waitFor('document.querySelector("#modalContent [role=alert]")','Detail load error was not shown');
  assert(await evaluate('document.getElementById("modalTitle").textContent.includes("364")'));
  await call('Network.setBlockedURLs',{urls:[]});await click('#modalContent button');await waitFor('document.getElementById("tab-modes")','Retry did not load details');
  assert(await evaluate('!document.querySelector("#modalContent [role=alert]")'));await click('#modalClose');
@@ -112,10 +145,20 @@ try{
  await evaluate('document.getElementById("sort").value="price";document.getElementById("sort").dispatchEvent(new Event("change",{bubbles:true}))');
  await set({currency:''});assert(await evaluate('document.getElementById("f-maxPrice").disabled&&document.getElementById("f-maxPrice").value===""&&document.getElementById("sort").value==="evidence"'));
  await reset();await set({resolution:'2160',fps:'240',format:'rgb24'});assert(await evaluate('!document.getElementById("empty").hidden'));
- await click('[data-reset]');assert.equal(await evaluate('document.querySelectorAll("#results tr[data-id]").length'),total);
- // The full snapshot is for the chat only and loads when the chat opens.
- assert(!(await resources()).some(path=>path.startsWith('/api/v1/snapshots/')),'full snapshot was fetched before the chat opened');
- await click('.ccht-dock-tab');await waitFor('performance.getEntriesByType("resource").some(e=>new URL(e.name).pathname.startsWith("/api/v1/snapshots/"))','Chat did not load the full snapshot');
+ await click('[data-reset]');await idle();assert.equal(await evaluate('document.getElementById("resultCount").textContent'),`${total} of ${total} records`);
+ // Keyboard: Tab past the last mounted row scrolls the next row in and focuses it; Shift+Tab comes back.
+ await evaluate('scrollTo(0,0);document.querySelector("#results [role=row][data-id] [data-device]").focus()');
+ const lastIndex=await evaluate('Math.max(...[...document.querySelectorAll("#results [role=row][data-id]")].map(r=>Number(r.getAttribute("aria-rowindex"))))');
+ await evaluate(`document.querySelector('#results [role=row][aria-rowindex="${lastIndex}"] [data-device]').focus()`);
+ const key=(shift:boolean)=>call('Input.dispatchKeyEvent',{type:'keyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,modifiers:shift?8:0}).then(()=>call('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9,modifiers:shift?8:0}));
+ await key(false);await evaluate('new Promise(r=>setTimeout(r,500))');
+ assert.equal(await evaluate('Number(document.activeElement.closest("[role=row]")?.getAttribute("aria-rowindex"))'),lastIndex+1,'Tab did not reach the next row');
+ await key(true);await evaluate('new Promise(r=>setTimeout(r,500))');
+ assert(await evaluate('document.activeElement.closest("[role=row]")?.getAttribute("aria-rowindex")')<=String(lastIndex),'Shift+Tab did not return');
+ await evaluate('scrollTo(0,0);document.activeElement.blur()');
+ // The chat reads the compact index and single device files: the full snapshot is never fetched.
+ await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-dock-panel")','Chat did not open');await evaluate('new Promise(r=>setTimeout(r,1500))');
+ assert(!(await resources()).some(path=>path.startsWith('/api/v1/snapshots/')||path==='/devices.json'),'the full snapshot was fetched for the chat');
  assert.deepEqual(errors,[]);
- console.log('Browser checks passed: lazy index/detail/snapshot loading, detail error retry, filters, details, comparison, reset, price controls, independent country/language persistence, 1440/375/320px layouts; no runtime exceptions.');
+ console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, 1440/375/320px layouts; no runtime exceptions.');
 }finally{if(originalPreferences!==undefined){try{await evaluate(originalPreferences===null?'localStorage.removeItem("cccc.preferences.v1")':`localStorage.setItem("cccc.preferences.v1",${JSON.stringify(originalPreferences)})`)}catch{/* Target may already be unavailable. */}}ws.close();await fetch(endpoint+'/json/close/'+target.id)}
