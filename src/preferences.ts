@@ -62,11 +62,14 @@ export function offersForCountry<T extends Offer>(offers: T[], country: string |
 }
 /** Maps an IANA time zone to an ISO country code, or null when the zone has none (UTC, unknown names). */
 export type TimeZoneLookup = (timeZone: string) => string | null;
-/** The likely region of the first browser language that carries or implies one (`de-CH` -> CH, `fr` -> FR). */
+/**
+ * The region of the first browser language that states one explicitly (`de-CH` -> CH). A bare language (`en`, `fr`)
+ * implies no market: guessing US for `en` would hide offers tagged for other markets.
+ */
 export function regionFromLanguages(languages: readonly string[]): string | null {
   for (const language of languages) {
     try {
-      const region = countryCode(new Intl.Locale(language).maximize().region);
+      const region = countryCode(new Intl.Locale(language).region);
       if (region) return region;
     } catch { /* A malformed tag says nothing about the region. */ }
   }

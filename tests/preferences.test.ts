@@ -46,8 +46,8 @@ test('country hint resolves time zone first, then the language region, else unkn
   assert.equal(resolveCountryHint({timeZone: 'Europe/Zurich', languages: [], lookup}), 'CH');
   // Zones without a country (UTC, unknown names) fall back to the language region.
   assert.equal(resolveCountryHint({timeZone: 'UTC', languages: ['de-AT', 'en-US'], lookup}), 'AT');
-  assert.equal(resolveCountryHint({timeZone: null, languages: ['fr'], lookup}), 'FR');
-  assert.equal(resolveCountryHint({timeZone: 'Nowhere/Land', languages: ['bad_locale', 'ja'], lookup}), 'JP');
+  assert.equal(resolveCountryHint({timeZone: null, languages: ['fr'], lookup}), null, 'a bare language implies no market');
+  assert.equal(resolveCountryHint({timeZone: 'Nowhere/Land', languages: ['bad_locale', 'ja', 'ja-JP'], lookup}), 'JP');
   // Neither source yields a country: unknown, which means no market filter.
   assert.equal(resolveCountryHint({timeZone: 'UTC', languages: [], lookup}), null);
   assert.equal(resolveCountryHint({timeZone: 'UTC', languages: ['bad_locale'], lookup}), null);
@@ -55,6 +55,7 @@ test('country hint resolves time zone first, then the language region, else unkn
   assert.equal(resolveCountryHint({timeZone: 'x', languages: ['pt-BR'], lookup: () => {throw new Error('table missing');}}), 'BR');
   assert.equal(resolveCountryHint({timeZone: 'x', languages: [], lookup: () => 'XX'}), null);
   assert.equal(regionFromLanguages(['en-GB', 'de']), 'GB');
+  assert.equal(regionFromLanguages(['en', 'de']), null);
 });
 
 test('the shipped time zone table maps real zones, and the detector never throws', async () => {
