@@ -74,11 +74,16 @@ const probe = `(() => {
 })()`;
 
 const sleep = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
+/** Main-thread CPU time in ms: unlike wall-clock timings it does not grow when the machine is busy. */
+async function threadMs(session: Session): Promise<number> {
+  const {metrics} = await session.call('Performance.getMetrics');
+  return metrics.find((metric: {name: string}) => metric.name === 'ThreadTime').value * 1000;
+}
 async function taskSeconds(session: Session): Promise<number> {
   const {metrics} = await session.call('Performance.getMetrics');
   return metrics.find((metric: {name: string}) => metric.name === 'TaskDuration').value;
 }
-interface Sample {echo: number[]; cls: number; rows: number; ready: number; fcp: number; nodes: number; renderedRows: number; longest: number; longTotal: number; longCount: number; keyBusy: number[]; keyLatency: number[]}
+interface Sample {cpuRows: number; cpu: number; echo: number[]; cls: number; rows: number; ready: number; fcp: number; nodes: number; renderedRows: number; longest: number; longTotal: number; longCount: number; keyBusy: number[]; keyLatency: number[]}
 async function measure(name: string): Promise<Sample> {
   const profile = profiles[name], session = await open();
   try {
@@ -89,6 +94,11 @@ async function measure(name: string): Promise<Sample> {
     if (network === '4g') await session.call('Network.emulateNetworkConditions', {offline: false, latency: 150, downloadThroughput: 1.6 * 1024 * 1024 / 8, uploadThroughput: 750 * 1024 / 8});
     await session.call('Page.addScriptToEvaluateOnNewDocument', {source: probe});
     await session.call('Page.navigate', {url: pageURL});
+    let cpuRows = NaN;
+    for (let waited = 0; waited < 60_000; waited += 15) {
+      if (await session.evaluate<boolean>('window.__perf?.rows != null')) {cpuRows = await threadMs(session); break;}
+      await sleep(15);
+    }
     // Wait for the full list: the count line reads "N of M records" once the index is searchable.
     for (let waited = 0; ; waited += 50) {
       if (await session.evaluate<boolean>('window.__perf?.ready != null')) break;
@@ -96,6 +106,7 @@ async function measure(name: string): Promise<Sample> {
       await sleep(50);
     }
     await sleep(800);
+    const cpu = await threadMs(session);
     const load = await session.evaluate<{cls: number; rows: number; ready: number; fcp: number; long: number[]; nodes: number; rendered: number}>(`({cls: __perf.cls, rows: __perf.rows ?? -1, ready: __perf.ready, fcp: __perf.fcp ?? -1, long: __perf.long, nodes: document.getElementsByTagName('*').length, rendered: document.querySelectorAll('#results [data-id]').length})`);
     // Search keystrokes: input event to first list mutation, and the main-thread time the whole update costs.
     await session.call('Emulation.setCPUThrottlingRate', {rate: profile.cpu});
@@ -114,7 +125,7 @@ async function measure(name: string): Promise<Sample> {
     }
     const echo = await session.evaluate<number[]>('__perf.events');
     const long = load.long;
-    return {echo, cls: load.cls, rows: load.rows, ready: load.ready, fcp: load.fcp, nodes: load.nodes, renderedRows: load.rendered,
+    return {cpuRows, cpu, echo, cls: load.cls, rows: load.rows, ready: load.ready, fcp: load.fcp, nodes: load.nodes, renderedRows: load.rendered,
       longest: Math.max(0, ...long), longTotal: long.reduce((sum, value) => sum + value, 0), longCount: long.length, keyBusy, keyLatency};
   } finally {await session.close();}
 }
@@ -131,7 +142,7 @@ for (const name of Object.keys(profiles)) {
   const row = {
     profile: name, runs, url: pageURL, network,
     timeToRowsMs: pick(s => s.rows), firstContentfulPaintMs: pick(s => s.fcp), timeToFullListMs: pick(s => s.ready),
-    layoutShift: pick(s => s.cls), domNodes: pick(s => s.nodes), renderedRows: pick(s => s.renderedRows),
+    mainThreadCpuToRowsMs: pick(s => s.cpuRows), mainThreadCpuMs: pick(s => s.cpu), layoutShift: pick(s => s.cls), domNodes: pick(s => s.nodes), renderedRows: pick(s => s.renderedRows),
     longestTaskMs: pick(s => s.longest), longTasks: pick(s => s.longCount), longTaskTotalMs: pick(s => s.longTotal),
     keystrokeEchoMedianMs: median(echoes), keystrokeEchoSlow: echoes.length, keystrokeMainThreadMedianMs: median(keys), keystrokeMainThreadMaxMs: Math.max(...keys), keystrokeToListMedianMs: median(latencies), keystrokeSamples: latencies.length,
   };
@@ -140,6 +151,7 @@ for (const name of Object.keys(profiles)) {
     console.log(`\n${name} (${profiles[name].width}px, ${profiles[name].cpu}x CPU${network === '4g' ? ', 4g' : ''}; median of ${runs})`);
     console.log(`  time to first result rows   ${fmt(row.timeToRowsMs)}   (rows in a produced frame; FCP ${fmt(row.firstContentfulPaintMs)})`);
     console.log(`  time to full list ready     ${fmt(row.timeToFullListMs)}`);
+    console.log(`  main-thread CPU time        ${fmt(row.mainThreadCpuToRowsMs)} until rows are painted, ${fmt(row.mainThreadCpuMs)} until 0.8 s after the list is ready (CPU time, so a busy machine does not inflate it)`);
     console.log(`  DOM nodes / rows in DOM     ${row.domNodes} / ${row.renderedRows}`);
     console.log(`  cumulative layout shift     ${row.layoutShift.toFixed(3)}`);
     console.log(`  long tasks                  ${row.longTasks} (longest ${fmt(row.longestTaskMs)}, total ${fmt(row.longTaskTotalMs)})`);
