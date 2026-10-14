@@ -13,6 +13,10 @@
   import {createQueryClient, type QueryClient} from '../query-client.ts';
   import type {Choices} from '../query.ts';
   import {strings} from '../strings.ts';
+  import AccountsButton from '@corbet-labs/ccht/components/AccountsButton.svelte';
+  import AccountsPanel from '@corbet-labs/ccht/components/AccountsPanel.svelte';
+  import {createAccounts, type AccountsStore} from '@corbet-labs/ccht/accounts';
+  import {createChatProviders, type ChatProviders} from '../chat/providers.ts';
   import {defaultPreferences, loadPreferences, savePreferences, resolvePreferences, validatedPreferences, countryOptions, detectCountryHint, offersForCountry, type Preferences} from '../preferences.ts';
 
   let {data}: {data: {indexUrl: string | null; summary: {records: number; sources: number; checkedAt: string}; preview: {records: IndexRecord[]; choices: Choices; total: number}}} = $props();
@@ -46,6 +50,9 @@
   // the rows near the viewport and to look devices up. The page starts with the rows prerendered into the HTML.
   // The chat (ccht, markdown, wasm loader) is not needed to read the list: it loads once the page is idle.
   let ChatPanel = $state.raw<typeof import('../chat/ChatPanel.svelte').default | null>(null);
+  // One provider set serves the chat and the header's accounts button, so a sign-in shows up in both.
+  let chat = $state.raw<{providers: ChatProviders; accounts: AccountsStore} | null>(null);
+  let accountsOpen = $state(false);
   let client = $state.raw<QueryClient | null>(null);
   let engineReady = $state(false);
   // svelte-ignore state_referenced_locally (the prerendered choices are only the starting value)
@@ -267,6 +274,8 @@
     browserLanguages = [...navigator.languages];
     try {preferences = loadPreferences(window.localStorage);} catch {preferences = {...defaultPreferences};}
     client = createQueryClient();
+    const providers = createChatProviders();
+    chat = {providers, accounts: createAccounts([providers.openrouter])};
     const loadChat = () => void import('../chat/ChatPanel.svelte').then(module => {ChatPanel = module.default;});
     if ('requestIdleCallback' in window) requestIdleCallback(loadChat, {timeout: 4000}); else setTimeout(loadChat, 1500);
     client.onChoices = next => {if (next.currencies.join() !== choices.currencies.join() || next.brands.join() !== choices.brands.join()) choices = next;};
@@ -341,13 +350,17 @@
 <header class="site-header">
   <div class="bar">
     <button class="brand" type="button" onclick={reset} aria-label="cccc home"><span class="brand-name">cccc</span><span class="brand-subtitle">Capture Card Comparison Catalogue</span></button>
+    <div class="header-end">
     <nav class="header-links" aria-label="Database resources">
       <details class="downloads"><summary>Data ↓</summary><div><a href="/devices.json" download>Complete JSON</a><a href="/devices.sqlite" download>SQLite database</a><a href="/overview.csv" download>Spreadsheet CSV</a><a href="/offers.csv" download>Seller offers CSV</a><a href="/indicators.csv" download>Price indicators CSV</a><a href="/claims.csv" download>HDCP / chipset CSV</a></div></details>
       <a class="hide-mobile" href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a>
       <a class="btn-nav" href="https://gitlab.com/corbet-web/cccc">Contribute</a>
     </nav>
+    {#if chat}<AccountsButton accounts={chat.accounts} bind:open={accountsOpen} panelId={strings.accounts.panelId} label={strings.accounts.label} />{:else}<span class="accounts-placeholder" aria-hidden="true"></span>{/if}
+    </div>
   </div>
 </header>
+{#if chat}<AccountsPanel accounts={chat.accounts} bind:open={accountsOpen} panelId={strings.accounts.panelId} note={strings.accounts.note} />{/if}
 
 <main class="workspace">
   <section class="catalogue-toolbar" aria-labelledby="pageTitle">
@@ -415,7 +428,7 @@
 </main>
 
 <footer class="site-footer"><div class="bar"><span>cccc · data in Git, FSL-1.1-ALv2</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></div></footer>
-{#if ChatPanel}<ChatPanel loadCatalogue={loadChatCatalogue} loadDevice={fetchDevice} entries={chatEntries} displayedCatalogue={chatCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: visibleIds, selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />{/if}
+{#if ChatPanel && chat}<ChatPanel providers={chat.providers} accounts={chat.accounts} loadCatalogue={loadChatCatalogue} loadDevice={fetchDevice} entries={chatEntries} displayedCatalogue={chatCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: visibleIds, selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />{/if}
 <div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{recordById.get(id)!.brand} {recordById.get(id)!.model}<button data-remove={id} aria-label={`Remove ${recordById.get(id)!.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog id="detailDialog" bind:this={dialog} aria-labelledby="modalTitle" onclose={closeDialog} onclick={(event) => {if (event.target !== dialog) return; const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();}}>

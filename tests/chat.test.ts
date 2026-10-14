@@ -1,18 +1,17 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { createConversation } from '@corbet-labs/ccht';
-import { browserTransport } from '../src/chat/browser.ts';
-import { ChatController, chatMessages } from '../src/chat/state.ts';
-import { createChatTools } from '../src/chat/tools.ts';
+import { createBrowserAgent, type BrowserAgent, type ModelProvider } from '@corbet-labs/ccht/agent';
+import { applyWireEvent, newTurn, servedOf } from '@corbet-labs/ccht/assistant';
+import { createAccounts } from '@corbet-labs/ccht/accounts';
+import { chatInstructions, chatToolSource, createChatTools, type ChatContext } from '../src/chat/tools.ts';
+import { createChatProviders } from '../src/chat/providers.ts';
+import { strings } from '../src/strings.ts';
 import type { LocalTool } from '@corbet-labs/ccht/tools';
+import type { WireEvent } from '@corbet-labs/ccht';
 import type { PriceSnapshot, PriceObservation } from '../src/prices.ts';
-import type { ChatContext } from '../src/chat/transport.ts';
 import type { Dataset, Device } from '../src/model.ts';
 import { buildIndex, entriesFromIndex, indexDataset, type CatalogueIndex } from '../src/slim.ts';
 
-const wasm = readFileSync(new URL('../node_modules/@corbet-labs/ccht/wasm/ccht_bg.wasm', import.meta.url));
-const factory = (id: string) => createConversation(id, { wasm });
 const source = 'https://example.org/test-source';
 const catalogue: Dataset = { metadata: { checked_at: '2026-10-11' }, suppliers: [], search_log: [], devices: [{
   id: 'test-card', brand: 'Test', model: 'Card', category: 'usb_capture',
@@ -122,15 +121,51 @@ test('index-backed tools answer like the full-snapshot tools and fetch only sing
   assert(requested.every(id => typeof id === 'string' && /^[a-z-]+$/.test(id)));
 });
 
-test('pollinations is the default provider; streaming executes a real tool and replays persisted ccht events', async () => {
-  const store = storage();
+/** The agent the chat panel builds for a turn: C4's tools, instructions and options over the given provider. */
+function chatAgent(provider: ModelProvider, data: Dataset = catalogue, prices: PriceSnapshot | null = null, now?: () => number): BrowserAgent {
+  const tools = chatToolSource(async () => createChatTools(data, context, prices, data, now));
+  return createBrowserAgent({ provider, tools, system: chatInstructions, maxOutputTokens: 2048, rateLimitRetries: 2, rateLimitPauseMs: 1 });
+}
+async function run(agent: BrowserAgent, text: string, signal?: AbortSignal) {
+  const requestId = crypto.randomUUID();
+  let turn = newTurn(requestId, text);
+  const events: WireEvent[] = [];
+  for await (const wire of agent.turn({ conversationId: 'chat', requestId, text, context: JSON.stringify(context), ...(signal ? { signal } : {}) })) {
+    events.push(wire);
+    turn = applyWireEvent(turn, wire);
+  }
+  return { turn, events };
+}
+
+test('the provider list is Pollinations, the built-in model, OpenRouter, then the relay only while it has free capacity', async () => {
+  const { fetcher } = baseFetcher();
+  const providers = createChatProviders({ fetcher });
+  assert.deepEqual(providers.list().map(provider => provider.id), ['pollinations', 'builtin', 'openrouter']);
+  assert.equal(await providers.discoverRelay(), false);
+  assert.ok(!providers.list().some(provider => provider.id === 'cccc-relay'));
+  let capacity = true;
+  const withRelay = createChatProviders({ fetcher: async (url, init) => String(url) === 'https://localhost/api/ai/models'
+    ? Response.json({ data: [{ id: 'openai/gpt-oss-120b' }, { id: 'unlisted/model' }], inference_available: capacity })
+    : fetcher(url, init) });
+  assert.equal(await withRelay.discoverRelay(), true);
+  assert.deepEqual(withRelay.list().map(provider => provider.id), ['pollinations', 'builtin', 'openrouter', 'cccc-relay']);
+  const relay = withRelay.list()[3];
+  assert.deepEqual((await relay.models()).map(model => model.value), ['auto', 'openai/gpt-oss-120b']);
+  assert.equal((await relay.available()).ok, true);
+  capacity = false;
+  assert.equal(await withRelay.discoverRelay(), false);
+  assert.equal(withRelay.list().length, 3, 'the relay leaves the list when it reports no capacity');
+});
+
+test('pollinations is the default; a turn executes a real tool and reports who served the answer', async () => {
   let requests = 0;
   const { fetcher } = baseFetcher({ chat: async (_url, init) => {
     const input = JSON.parse(String((init as { body?: unknown })?.body));
     requests++;
     if (requests === 1) {
-      assert.ok(input.messages.some((message: { content?: unknown }) => typeof message.content === 'string' && message.content.includes('de-CH')));
+      assert.ok(input.messages.some((message: { content?: unknown }) => typeof message.content === 'string' && message.content.includes('de-CH')), 'the view context reaches the model');
       assert.equal(input.model, 'openai/gpt-oss-20b');
+      assert.equal(input.max_tokens, 2048);
       return sse([
         chunk({ tool_calls: [{ index: 0, id: 'tool1', type: 'function', function: { name: 'get_device', arguments: '{"device_id":"test-card"}' } }] }),
         chunk({}, 'tool_calls'),
@@ -140,33 +175,19 @@ test('pollinations is the default provider; streaming executes a real tool and r
     return sse([chunk({ content: `The record lists 4K30 [source](${source}).` }), chunk({}, 'stop',
       { prompt_tokens: 120, completion_tokens: 20, total_tokens: 140 })]);
   } });
-  const transport = browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store, fetcher });
-  const controller = new ChatController(transport, factory, () => {});
-  await controller.connect();
-  assert.equal(controller.view.host?.ready, true);
-  assert.equal(controller.view.host?.selectedId, 'pollinations');
-  assert.equal(controller.view.host?.model, 'openai/gpt-oss-20b');
-  await assert.rejects(transport.selectModel(controller.view.sessionId!, 'no-such-model'));
-  await controller.send('Inspect this card.', context);
+  const [first] = createChatProviders({ fetcher }).list();
+  assert.equal(first.id, 'pollinations');
+  const { turn } = await run(chatAgent(first), 'Inspect this card.');
   assert.equal(requests, 2);
-  const snapshot = controller.view.snapshot!;
-  assert.equal(snapshot.turns[0].status, 'completed');
-  assert.equal(snapshot.turns[0].tools.tool1.status, 'completed');
-  assert.deepEqual((snapshot.turns[0].tools.tool1.rawOutput as { structuredContent: { device: unknown } }).structuredContent.device, catalogue.devices[0]);
-  assert.equal(chatMessages(snapshot)[0].content, 'Inspect this card.');
-  assert.match(snapshot.turns[0].text, /4K30/);
-  assert.deepEqual((snapshot.turns[0].updates.session_info_update as { _meta: Record<string, unknown> })._meta['ccht/served'], ['Pollinations · GPT-OSS 20B']);
-  assert.equal(typeof (snapshot.turns[0].updates.session_info_update as { _meta: Record<string, unknown> })._meta['ccht/token_usage'], 'object');
-  assert.equal(JSON.stringify(store.getItem('cccc.chat.v1')).includes('sk-or'), false);
-  const reloaded = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store, fetcher }), factory, () => {});
-  await reloaded.connect();
-  assert.equal(reloaded.view.host?.history.length, 1);
-  await reloaded.select(controller.view.sessionId!);
-  assert.deepEqual(reloaded.view.snapshot, snapshot);
-  controller.dispose(); reloaded.dispose();
+  assert.equal(turn.status, 'completed');
+  assert.equal(turn.tools.tool1.status, 'completed');
+  assert.deepEqual((turn.tools.tool1.rawOutput as { structuredContent: { device: unknown } }).structuredContent.device, catalogue.devices[0]);
+  assert.match(turn.text, /4K30/);
+  assert.deepEqual(servedOf(turn), ['Pollinations · GPT-OSS 20B']);
+  assert.equal(typeof (turn.updates.session_info_update as { _meta: Record<string, unknown> })._meta['ccht/token_usage'], 'object');
 });
 
-test('cancel stops browser inference and records a cancelled ccht turn without retries', async () => {
+test('Stop cancels browser inference and ends in a cancelled turn without retries', async () => {
   let requests = 0;
   let started!: () => void;
   const running = new Promise<void>(resolve => { started = resolve; });
@@ -182,84 +203,69 @@ test('cancel stops browser inference and records a cancelled ccht turn without r
     }
     return base(url, init);
   };
-  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, fetcher }), factory, () => {});
-  await controller.connect();
-  const sending = controller.send('Start a response.', context);
-  await running; await controller.stop(); await sending;
-  assert.equal(controller.view.snapshot!.turns[0].status, 'cancelled');
-  assert.equal(controller.view.busy, false);
+  const controller = new AbortController();
+  const sending = run(chatAgent(createChatProviders({ fetcher }).pollinations), 'Start a response.', controller.signal);
+  await running; controller.abort();
+  const { turn } = await sending;
+  assert.equal(turn.status, 'cancelled');
   assert.equal(requests, 1);
   assert.ok(calls.every(url => !url.endsWith('/chat/completions')));
-  controller.dispose();
 });
 
 test('an unreachable provider is explicit and never sends an inference request', async () => {
   let requests = 0;
-  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory,
-    fetcher: async (url) => { requests++; throw new TypeError('Failed to fetch'); } }), factory, () => {});
-  await controller.connect();
-  assert.equal(controller.view.host?.ready, false);
-  assert.match(controller.view.host?.message ?? '', /Pollinations|not configured|available/i);
-  await assert.rejects(controller.send('Do not silently choose another provider.', context));
+  const providers = createChatProviders({ fetcher: async () => { requests++; throw new TypeError('Failed to fetch'); } });
+  const availability = await providers.pollinations.available();
+  assert.equal(availability.ok, false);
+  assert.match(availability.reason ?? '', /Pollinations|available|reach/i);
   assert.ok(requests >= 1);
-  controller.dispose();
-});
-
-test('relay without free capacity stays excluded and preserves storage warnings', async () => {
-  const store = storage(); store.setItem('cccc.chat.v1', 'invalid history');
-  let calls = 0;
-  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, storage: store,
-    fetcher: async (url) => {
-      calls++;
-      if (String(url) === 'https://text.pollinations.ai/models') return Response.json([]);
-      if (String(url) === 'https://localhost/api/ai/models') return Response.json({ data: [], inference_available: false });
-      return Response.json({ data: [] });
-    },
-  }), factory, () => {});
-  await controller.connect();
-  assert.equal(controller.view.host?.ready, false);
-  assert.ok(!(controller.view.host?.entries ?? []).some(entry => entry.id === 'cccc-relay'));
-  assert.match(controller.view.host?.message ?? '', /Saved history could not be read/);
-  await assert.rejects(controller.send('This must not send an inference request.', context));
-  assert.equal(calls, 3); controller.dispose();
+  const before = requests;
+  const { turn } = await run(chatAgent(providers.pollinations), 'Do not silently choose another provider.');
+  assert.equal(turn.status, 'failed');
+  assert.ok(turn.error?.code);
+  assert.ok(requests > before, 'only the provider that was asked');
 });
 
 test('rate_limited from Pollinations is retried on Pollinations only, then ends the turn without another provider', async () => {
   let calls = 0;
   const { fetcher } = baseFetcher({ chat: async () => { calls++; return Response.json({ error: { message: 'slow down' } }, { status: 429 }); } });
-  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, fetcher, rateLimitPauseMs: 1 }), factory, () => {});
-  await controller.connect(); await controller.send('A fixture request.', context);
-  assert.equal(controller.view.snapshot!.turns[0].status, 'failed');
-  assert.equal(controller.view.errorCode, 'rate_limited');
+  const { turn } = await run(chatAgent(createChatProviders({ fetcher }).pollinations), 'A fixture request.');
+  assert.equal(turn.status, 'failed');
+  assert.equal(turn.error?.code, 'rate_limited');
   assert.equal(calls, 3, 'two same-provider retries, no fallback to another provider');
-  controller.dispose();
 });
 
-test('Stop during local preparation prevents inference and persists cancellation', async () => {
-  let calls = 0;
-  const { fetcher: base } = baseFetcher();
-  const fetcher: typeof fetch = async (url, init) => {
-    if (String(url) === 'https://text.pollinations.ai/openai') { calls++; throw new Error('No inference should start.'); }
-    return base(url, init);
-  };
-  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, fetcher }), factory, () => {});
-  await controller.connect();
-  const sending = controller.send('Cancel immediately.', context);
-  await controller.stop(); await sending;
-  assert.equal(controller.view.snapshot!.turns[0].status, 'cancelled');
-  assert.equal(calls, 0);
-  controller.dispose();
-});
-
-test('a generic provider error becomes a failed ccht turn with no automatic retry', async () => {
+test('a generic provider error becomes a failed turn with no automatic retry', async () => {
   let calls = 0;
   const { fetcher } = baseFetcher({ chat: async () => { calls++; return Response.json({ error: { message: 'broken' } }, { status: 500 }); } });
-  const controller = new ChatController(browserTransport({ catalogue: () => catalogue, createModel: factory, fetcher }), factory, () => {});
-  await controller.connect(); await controller.send('Check failure behavior.', context);
-  assert.equal(controller.view.snapshot!.turns[0].status, 'failed');
+  const { turn } = await run(chatAgent(createChatProviders({ fetcher }).pollinations), 'Check failure behavior.');
+  assert.equal(turn.status, 'failed');
   assert.equal(calls, 1);
-  assert.equal(controller.view.busy, false);
-  controller.dispose();
+});
+
+test('a tool error is shown to the model, which corrects its input and answers', async () => {
+  let requests = 0;
+  const { fetcher } = baseFetcher({ chat: async (_url, init) => {
+    const input = JSON.parse(String((init as { body?: unknown })?.body));
+    requests++;
+    if (requests === 1) return sse([chunk({ tool_calls: [{ index: 0, id: 'bad', type: 'function', function: { name: 'get_device', arguments: '{"device_id":"nope"}' } }] }), chunk({}, 'tool_calls')]);
+    const tool = input.messages.find((message: { role: string }) => message.role === 'tool');
+    assert.match(String(tool.content), /Error: .*Unknown device id/s, 'the tool failure reaches the model as data');
+    return sse([chunk({ content: 'That id does not exist.' }), chunk({}, 'stop')]);
+  } });
+  const { turn } = await run(chatAgent(createChatProviders({ fetcher }).pollinations), 'Look up a missing card.');
+  assert.equal(turn.status, 'completed');
+  assert.equal(turn.tools.bad.status, 'failed');
+  assert.equal(requests, 2);
+});
+
+test('a catalogue that never loads fails the turn instead of hanging', async () => {
+  const tools = chatToolSource(() => new Promise(() => {}), 10);
+  await assert.rejects(tools.listTools(), /catalogue is not loaded/);
+  const { fetcher } = baseFetcher({ chat: async () => { throw new Error('No inference should start without tools.'); } });
+  const agent = createBrowserAgent({ provider: createChatProviders({ fetcher }).pollinations, tools, system: chatInstructions });
+  const { turn } = await run(agent, 'Anything.');
+  assert.equal(turn.error?.code, 'tools_unavailable');
 });
 
 function restrictedPrices() {
@@ -301,9 +307,8 @@ test('all browser tool returns exclude prices that deny display or history or ha
   assert.equal(JSON.stringify({ data, snapshot }), original);
 });
 
-test('restricted prices cannot enter provider tool context or persisted ccht tool events', async () => {
+test('restricted prices cannot enter provider tool context or the turn events', async () => {
   const { data, snapshot } = restrictedPrices();
-  const store = storage();
   let calls = 0;
   const { fetcher: base } = baseFetcher();
   const fetcher: typeof fetch = async (url, init) => {
@@ -322,15 +327,12 @@ test('restricted prices cannot enter provider tool context or persisted ccht too
     }
     return base(url, init);
   };
-  const controller = new ChatController(browserTransport({ catalogue: () => data, prices: () => snapshot,
-    createModel: factory, fetcher, storage: store }), factory, () => {});
-  await controller.connect(); await controller.send('Read permitted price evidence.', context);
-  assert.equal(controller.view.snapshot!.turns[0].status, 'completed');
+  const { turn, events } = await run(chatAgent(createChatProviders({ fetcher }).pollinations, data, snapshot), 'Read permitted price evidence.');
+  assert.equal(turn.status, 'completed');
   assert.equal(calls, 2);
-  const saved = store.getItem('cccc.chat.v1')!;
+  const saved = JSON.stringify(events);
   for (const forbidden of [99901, 99902, 99903, 99904]) assert.doesNotMatch(saved, new RegExp(String(forbidden)));
   assert.match(saved, /99905/);
-  controller.dispose();
 });
 
 test('contribution drafts use authoritative records while structured filters use the displayed overlay', async () => {
@@ -363,31 +365,33 @@ test('a stored OpenRouter key keeps working under the old storage keys and never
     requests.push({ url: target, authorization: new Headers(init?.headers).get('authorization'), model: body.model });
     return sse([chunk({ content: 'Direct answer.' }, 'stop')]);
   };
-  const transport = browserTransport({ catalogue: () => catalogue, createModel: factory, storage: local, fetcher });
-  const controller = new ChatController(transport, factory, () => {});
-  await controller.connect();
-  assert.equal(controller.view.host?.connected, true);
-  assert.equal(controller.view.host?.selectedId, 'pollinations');
-  await controller.selectProvider('openrouter');
-  assert.equal(controller.view.host?.selectedId, 'openrouter');
-  assert.deepEqual(controller.view.host?.entries.find(entry => entry.id === 'openrouter')?.models.map(model => model.value),
-    ['google/gemma-4-31b-it:free', 'other/free-one:free']);
-  await assert.rejects(transport.selectModel(controller.view.sessionId!, 'vendor/paid-model'));
-  await controller.send('Hello.', context);
-  assert.equal(controller.view.snapshot!.turns[0].text, 'Direct answer.');
-  assert.deepEqual((controller.view.snapshot!.turns[0].updates.session_info_update as { _meta: Record<string, unknown> })._meta['ccht/served'], ['OpenRouter · Gemma 4 31B (free)']);
+  const providers = createChatProviders({ fetcher, storage: local });
+  const accounts = createAccounts([providers.openrouter]);
+  assert.equal(accounts.get().connectedCount, 1, 'the existing sign-in is recognised, so the header button shows it');
+  assert.deepEqual((await providers.openrouter.models()).map(model => model.value), ['google/gemma-4-31b-it:free', 'other/free-one:free']);
+  const agent = chatAgent(providers.openrouter);
+  const { turn } = await run(agent, 'Hello.');
+  assert.equal(turn.text, 'Direct answer.');
+  assert.deepEqual(servedOf(turn), ['OpenRouter · Gemma 4 31B (free)']);
   const chat = requests.find(request => request.url.endsWith('/chat/completions'))!;
   assert.deepEqual([chat.authorization, chat.model], [`Bearer ${openrouterKey}`, 'google/gemma-4-31b-it:free']);
   assert.equal(requests.every(request => request.url.startsWith('https://openrouter.ai/')), true);
-  await controller.setAllowPaid(true);
-  await transport.selectModel(controller.view.sessionId!, 'vendor/paid-model');
-  await controller.send('Again.', context);
-  assert.equal(requests.at(-1)!.model, 'vendor/paid-model');
-  assert.equal(JSON.stringify(controller.view.snapshot).includes(openrouterKey), false);
-  assert.equal(local.getItem('cccc.chat.v1')!.includes(openrouterKey), false);
-  await controller.signOut();
+  providers.openrouter.allowPaid = true;
+  assert.ok((await providers.openrouter.models()).some(model => model.value === 'vendor/paid-model'));
+  await run(agent, 'Again.');
+  assert.equal(JSON.stringify(turn).includes(openrouterKey), false);
+  accounts.disconnect('openrouter');
   assert.equal(local.getItem('cccc.chat.openrouter.v1'), null);
-  assert.equal(controller.view.host?.connected, false);
-  assert.equal(controller.view.host?.selectedId, 'pollinations');
-  controller.dispose();
+  assert.equal(accounts.get().connectedCount, 0);
+  assert.equal((await providers.openrouter.available()).state, 'needs_sign_in');
+});
+
+test('the door prompt carries the llms.txt address, the current view and the draft question', () => {
+  const view = { selected: ['test-card'], visible: 1, filters: '{}', country: 'CH', language: 'de-CH', checkedAt: '2026-10-11' };
+  const prompt = strings.chat.doorPrompt(view, '  Which is cheapest? ');
+  assert.match(prompt, /https:\/\/c4\.corbet\.ch\/llms\.txt/);
+  assert.match(prompt, /1 selected \(test-card\).*country CH, language de-CH, catalogue 2026-10-11/);
+  assert.match(prompt, /Question: Which is cheapest\?$/);
+  assert.match(strings.chat.doorPrompt({ ...view, selected: [] }, ''), /1 visible.*Which of the visible devices/);
+  assert.equal(strings.chat.mcpUrl, 'https://c4.corbet.ch/mcp');
 });

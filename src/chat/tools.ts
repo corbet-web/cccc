@@ -1,4 +1,5 @@
 import * as z from 'zod/v4';
+import { strings } from '../strings.ts';
 import type { Dataset, Device } from '../model.ts';
 import type { PriceSnapshot } from '../prices.ts';
 import { prepare, type Entry, type State } from '../filters.ts';
@@ -7,8 +8,17 @@ import { filteredSearchSchema } from '../core/catalogue.ts';
 import { searchEntries, selectedDevices } from '../core/catalogue.ts';
 import { publicDatasetPrices, publicDevicePrices } from '../core/prices.ts';
 import { createCatalogueTools } from '../core/tools.ts';
-import { ToolError, type LocalTool } from '@corbet-labs/ccht/tools';
-import type { ChatContext } from './transport.ts';
+import { localTools, ToolError, type LocalTool, type ToolSource } from '@corbet-labs/ccht/tools';
+
+/** IDs describe the current catalogue view for browser-owned, read-only tools. */
+export interface ChatContext {
+  filters: Record<string, string | boolean>;
+  visible_device_ids: string[];
+  selected_device_ids: string[];
+  catalogue_checked_at: string;
+  country?: string | null;
+  language?: string;
+}
 
 export const chatInstructions = `You help compare capture hardware using the cccc catalogue.
 Use catalogue tools before claiming hardware specifications, prices or availability.
@@ -137,4 +147,22 @@ export function createChatTools(catalogue: Dataset, context: ChatContext, prices
     try { return await (tool.handler as (...a: unknown[]) => unknown)(args, ...rest); }
     catch (error) { throw new ToolError(error instanceof Error ? error.message.slice(0, 500) : 'Invalid tool input.'); }
   }}));
+}
+
+/**
+ * Tools for the assistant panel, built when the agent asks for them so every turn sees the view the visitor has now.
+ * Waiting for the catalogue index is bounded: a page whose index never loads fails the turn with `tools_unavailable`.
+ */
+export function chatToolSource(build: () => Promise<LocalTool[]>, waitMs = 20_000): ToolSource {
+  const ready = async (): Promise<ToolSource> => {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    try {
+      const tools = await Promise.race([build(), new Promise<never>((_, reject) => { timer = setTimeout(() => reject(new Error(strings.chat.toolsUnavailable)), waitMs); })]);
+      return localTools(tools);
+    } finally { clearTimeout(timer); }
+  };
+  return {
+    listTools: async signal => (await ready()).listTools(signal),
+    callTool: async (name, args, context) => (await ready()).callTool(name, args, context),
+  };
 }

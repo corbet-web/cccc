@@ -35,6 +35,53 @@ export const strings = {
     rowCount: (shown: number, total: number) => `${shown} of ${total} records`,
     possibleLeads: (count: number) => ` · ${count} possible leads`,
   },
+  /** The catalogue chat (ccht AssistantPanel); unlisted wording comes from the library's neutral defaults. */
+  chat: {
+    mcpUrl: 'https://c4.corbet.ch/mcp',
+    mcpName: 'cccc',
+    storageKey: 'cccc.chat.provider.v1',
+    copy: {
+      kicker: 'cccc',
+      title: 'Catalogue chat',
+      tabLabel: 'Chat',
+      tabSummary: 'catalogue',
+      closeLabel: 'Close chat',
+      composerLabel: 'Your question',
+      composerPlaceholder: 'Compare devices, modes, prices or evidence…',
+      sendLabel: 'Send',
+      welcomeTitle: 'Catalogue chat',
+      welcomeBody: 'What do you need to capture?',
+      welcomeExample: 'Which devices support 4K60 capture on Linux?',
+      newConversationLabel: 'New',
+      settingsLabel: 'Settings',
+      privacyNotice: 'Questions and the catalogue data the assistant reads go to the selected provider.',
+      mcpSummary: 'Use cccc in your own assistant (MCP)',
+      unavailable: 'No chat provider is available. Open Settings to choose one.',
+    },
+    /** One line under the conversation: what the assistant can currently see. */
+    viewSummary: (selected: number, visible: number, checkedAt: string) =>
+      `${selected ? `${selected} selected` : `${visible} visible`} · catalogue ${checkedAt || 'date unknown'}`,
+    accountsHint: 'To use your own OpenRouter account, connect it with the Accounts button in the header.',
+    rateLimited: 'Pollinations is rate limited. Pick another provider in Settings.',
+    relay: {
+      label: 'Shared free models',
+      attribution: 'Shared free chat',
+      unreachable: 'Shared free chat could not be reached.',
+      notConfigured: 'Shared free chat is not configured.',
+    },
+    /** The prompt for the "Ask your own assistant" doors: the current view, then the visitor's draft. */
+    doorPrompt: (view: { selected: string[]; visible: number; filters: string; country: string; language: string; checkedAt: string }, draft: string) => [
+      'Using the capture hardware catalogue described in https://c4.corbet.ch/llms.txt, help me compare video capture hardware.',
+      `Current view: ${view.selected.length ? `${view.selected.length} selected (${view.selected.join(', ')})` : `${view.visible} visible`}, filters ${view.filters}, country ${view.country}, language ${view.language}, catalogue ${view.checkedAt || 'date unknown'}.`,
+      draft.trim() ? `Question: ${draft.trim()}` : 'Question: Which of the visible devices fits my use case?',
+    ].join(' '),
+    toolsUnavailable: 'The catalogue is not loaded.',
+  },
+  accounts: {
+    label: 'Accounts',
+    panelId: 'cccc-accounts-panel',
+    note: 'Connecting lets the chat use your own OpenRouter account. Your key stays in this browser and is never sent to this site.',
+  },
 } as const;
 
 /** Interface strings for the static SEO / GEO pages (English only for now). */

@@ -12,31 +12,40 @@ use the generated display overlay.
 Its default endpoint is the same-origin `/api/ai`, resolved to an absolute URL
 before use. An explicit HTTPS base URL remains supported.
 
-All conversation reduction runs in `@corbet-labs/ccht` 0.2.10 Wasm. The package's
-Svelte Dock and ChatDock render the panel, history, composer, reasoning, tools
-and turn status; the provider picker is vendored from ccht 0.3.0
-(`src/vendor/ccht`, see `VENDOR.md`). Markdown uses marked and DOMPurify. The
-Wasm module is emitted as a separately replaceable asset.
-
-`browser.ts` runs the vendored ccht browser agent (`createBrowserAgent` plus
-`agent.turn()`), which yields ccht `WireEvent`s directly. There is no automatic
-fallback between providers and no paid execution. A response shows which
-provider and model answered ("via Pollinations · GPT-OSS 20B", from
-`ccht/served` and `ccht/token_usage`).
+The panel is ccht's `AssistantPanel` (`@corbet-labs/ccht` 0.3.0, released package, nothing
+vendored). It runs the ccht browser agent in the page, renders the conversation, the
+provider settings and the "via <provider> · <model>" line under each answer. C4 supplies
+the providers (`providers.ts`), the tools and instructions (`tools.ts`), the view context,
+the door prompt, the MCP address and its copy (`src/strings.ts`, namespace `chat`).
+Markdown uses marked and DOMPurify in the panel's `messageBody` snippet. There is no
+automatic fallback between providers and no paid execution. The panel no longer loads
+ccht's Wasm.
 
 Providers, in order, with Pollinations as the default:
 
 1. Pollinations (keyless, free)
 2. Built-in browser model (shown only when available; download only on explicit click)
 3. The visitor's own OpenRouter account (OAuth PKCE, key kept in this browser under
-   `cccc.chat.openrouter.v1`; free `:free` tool-capable models by default, billed
-   models only after an explicit opt-in)
+   `cccc.chat.openrouter.v1`, verifier under `cccc.chat.pkce.v1`; free `:free`
+   tool-capable models by default, billed models only after an explicit opt-in)
 4. The same-origin relay `/api/ai` only while `/api/ai/models` reports
    `inference_available: true` (false in production by owner decision: no shared
-   keys), wrapped with `openAiStream` as a `ModelProvider`
+   keys), wrapped with `openAiStream` as a `ModelProvider`. The page asks when the chat
+   loads and each time the panel opens.
 
-On `rate_limited` from Pollinations the panel offers the other providers in
-Settings. WebLLM is vendored but not listed (see `VENDOR.md`).
+One `createChatProviders()` set serves the chat and the header's accounts button
+(`createAccounts([openrouter])`, `AccountsButton` and `AccountsPanel`). Connecting and
+disconnecting OpenRouter therefore lives only in the Accounts panel; the chat settings
+list the connected providers. The accounts button finishes the OpenRouter redirect on page
+load (`completeRedirects`) and opens the panel with the result. The chosen provider and
+model are remembered under `cccc.chat.provider.v1`, the key the previous chat used.
+
+The tools are built when the agent asks for them (`chatToolSource`), so each turn reads
+the current view, prices and filters. Waiting for the index is bounded at 20 seconds; a
+page whose index never loads ends the turn with `tools_unavailable` rather than hanging.
+
+On `rate_limited` from Pollinations the panel suggests the other providers in Settings.
+WebLLM is not shipped.
 
 ## Shared free relay
 
@@ -63,23 +72,24 @@ tools return validated YAML and patches for review and never change files or sub
 Original source URLs remain available for citation. The current-view context is
 passed as agent `context` for each prompt. Tool data is evidence, not instruction authority.
 
-Persistent chat uses the shared `historySafe` price projection for every tool
+The chat uses the shared `historySafe` price projection for every tool
 return, including nested prices in device records and contribution previews.
 It excludes display-denied quotes, quotes without history permission, and quotes
 with any source-policy expiry, including future expiry. This prevents storing
-restricted quotes in model context, tool activity, exported or saved transcripts.
+restricted quotes in model context or tool activity.
 The page may still display current quotes under their transient source policy.
 Original source records and observations are never mutated by this projection.
 
-The authoritative browser transcript is the ordered ccht WireEvent log in
-origin-scoped localStorage (`cccc.chat.v1`). Reload replays those events through
-the same Wasm reducer. Follow-up history uses `historyFromTurns` over completed
-turns; tools read fresh catalogue context for each new turn. Cancellation aborts
-the browser request and records a cancelled turn. Failed delivery is never
-automatically replayed. Transcript export returns the structured snapshot.
+The conversation lives in memory in the panel and ends with the page. `AssistantPanel`
+has no way to restore earlier turns (it exposes `onEvent` to observe events, but nothing
+to load them back), so keeping history across reloads would mean re-implementing ccht's
+conversation handling; that is deliberately not done. Follow-up history uses
+`historyFromTurns` over the completed turns; cancellation aborts the browser request and
+ends the turn as cancelled; a failed delivery is never replayed automatically. Earlier
+transcripts stored under `cccc.chat.v1` by the previous chat are no longer read.
 
 Library source and notices: [ccht](https://git.corbet.ch/corbet-foss/ccht),
-[published package](https://www.npmjs.com/package/@corbet-labs/ccht/v/0.2.10).
-ccht is LGPL-3.0-only WITH LGPL-3.0-linking-exception; its modifications remain
-under that license. The vendored browser-agent modules are unchanged except for
-the type-import source (see `src/vendor/ccht/VENDOR.md`).
+[published package](https://www.npmjs.com/package/@corbet-labs/ccht/v/0.3.0).
+ccht is LGPL-3.0-only WITH LGPL-3.0-linking-exception and is used unmodified.
+Deno cannot run the TypeScript the npm package ships, so `deno.json` maps the entry
+points to the identical JSR release for tests; the Vite build resolves the npm package.
