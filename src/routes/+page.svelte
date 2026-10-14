@@ -1,19 +1,30 @@
 <script lang="ts">
-  import {onMount, tick} from 'svelte';
+  import {onMount, tick, untrack} from 'svelte';
   import {categoryLabels, type Dataset, type Device} from '../model.ts';
   import ChatPanel from '../chat/ChatPanel.svelte';
-  import {fetchPrices, overlayPrices, PRICE_MAX_AGE_MS, type PriceSnapshot} from '../prices.ts';
-  import {prepare, query, defaults, type State} from '../filters.ts';
-  import {entriesFromIndex, withDevices, type CatalogueIndex, type Manifest} from '../slim.ts';
-  import {groups, presets, type Control} from '../controls.ts';
-  import {resultTable, overview, modeTable, offerCards, evidence, sources, comparison, exportCSV} from '../render.ts';
+  import Results from '../results/Results.svelte';
+  import {overlayPrices, priceOverlay, PRICE_MAX_AGE_MS, fetchPrices, type PriceSnapshot} from '../prices.ts';
+  import {prepare, matchEntry, defaults, type Entry, type Match, type State} from '../filters.ts';
+  import {entryFromRecord, indexDataset, type CatalogueIndex, type IndexRecord, type Manifest} from '../slim.ts';
+  import {controlGroups, type Control} from '../controls.ts';
+  import {presets} from '../controls.ts';
+  import {overview, modeTable, offerCards, evidence, sources, comparison, exportCSV} from '../render.ts';
+  import {rowView, type RowView} from '../rows.ts';
+  import {previewRows} from '../preview.ts';
+  import {createQueryClient, type QueryClient} from '../query-client.ts';
+  import type {Choices} from '../query.ts';
+  import {strings} from '../strings.ts';
   import {defaultPreferences, loadPreferences, savePreferences, resolvePreferences, validatedPreferences, countryOptions, detectCountryHint, offersForCountry, type Preferences} from '../preferences.ts';
 
-  let {data}: {data: {summary: {records: number; sources: number; checkedAt: string}}} = $props();
+  let {data}: {data: {summary: {records: number; sources: number; checkedAt: string}; preview: {records: IndexRecord[]; choices: Choices; total: number}}} = $props();
   const summary = $derived(data.summary);
+  const t = strings.results;
   const priceMaxAge = PRICE_MAX_AGE_MS;
+  /** Typing waits this long before a query is sent; every other control queries at once. */
+  const SEARCH_DEBOUNCE_MS = 120;
   let manifest = $state.raw<Manifest | null>(null);
   let index = $state.raw<CatalogueIndex | null>(null);
+  let indexReady: Promise<CatalogueIndex> | null = null;
   let loadState = $state<'loading' | 'ready' | 'error'>('loading');
   let details = $state.raw<Record<string, Device>>({});
   let detailError = $state('');
@@ -31,17 +42,48 @@
   const countryName = $derived(countries.find(country => country.value === locale.country)?.label ?? 'unknown');
   const hintName = $derived(countries.find(country => country.value === countryHint)?.label ?? 'country unknown');
   const languageSuggestions = ['auto', 'en', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'pl', 'ru', 'uk', 'tr', 'ar', 'hi', 'zh', 'ja', 'ko', 'sv', 'da', 'fi', 'no', 'cs'];
-  // The index carries facets and search text, so prices and market only swap the devices.
-  const baseEntries = $derived(index ? entriesFromIndex(index) : []);
-  const pricedDevices = $derived(overlayPrices(baseEntries.map(entry => entry.device), priceSnapshot, priceNow, priceMaxAge));
-  const entries = $derived(withDevices(baseEntries, pricedDevices.map(device => ({...device, offers: offersForCountry(device.offers, locale.country)}))));
-  const byId = $derived(new Map(baseEntries.map(entry => [entry.device.id, entry])));
+
+  // Filtering, search and sorting run in a worker over the compact index; this thread keeps the records to draw
+  // the rows near the viewport and to look devices up. The page starts with the rows prerendered into the HTML.
+  let client = $state.raw<QueryClient | null>(null);
+  let engineReady = $state(false);
+  // svelte-ignore state_referenced_locally (the prerendered choices are only the starting value)
+  let choices = $state.raw<Choices>(data.preview.choices);
+  let shown = $state.raw<{order: number[]; possibleCount: number; total: number; state: State} | null>(null);
+  let revision = $state(0);
+  let working = $state(false);
+  const records = $derived(index?.devices ?? []);
+  const recordById = $derived(new Map<string, IndexRecord>([...data.preview.records, ...records].map(record => [record.id, record])));
+  const total = $derived(index ? index.devices.length : data.preview.total);
+  const previewViews = $derived(previewRows(data.preview.records, locale.language));
+  // Live prices and the market only change offers; rows read the overlay for the few devices in view.
+  const overlay = $derived(priceOverlay(priceSnapshot, priceNow, priceMaxAge));
+  const baseEntries = new Map<string, Entry>();
+  const entryCache = $derived.by(() => {void overlay; void locale.country; return new Map<string, Entry>();});
+  function entryOf(record: IndexRecord): Entry {
+    let entry = entryCache.get(record.id);
+    if (!entry) {
+      let base = baseEntries.get(record.id);
+      if (!base) baseEntries.set(record.id, base = entryFromRecord(record));
+      const priced = overlay(base.device);
+      entryCache.set(record.id, entry = {...base, device: {...priced, offers: offersForCountry(priced.offers, locale.country)}});
+    }
+    return entry;
+  }
+  const modeOf = (state: State) => !!(state.resolution || state.fps || state.format || state.path || state.bitDepth || state.modeHDR);
+  function matchOf(position: number): Match {
+    const entry = entryOf(records[position]);
+    return matchEntry(entry, shown!.state) ?? {entry, matchingModes: entry.modes, possible: false, matchingOffers: [], matchingIndicators: []};
+  }
+  const rowAt = (position: number): RowView => rowView(matchOf(position), modeOf(shown!.state), locale.language);
+
   const detailEntries = $derived(new Map(prepare(overlayPrices(Object.values(details), priceSnapshot, priceNow, priceMaxAge)).map(entry => [entry.device.id, entry])));
-  const filterGroups = $derived(groups(pricedDevices));
+  const filterGroups = $derived(controlGroups(choices));
   const controls = $derived(new Map(filterGroups.flatMap(group => group.controls).map(control => [control.key, control])));
   const keys = Object.keys(defaults) as (keyof State)[];
   let filters = $state<State>({...defaults});
   let selected = $state<string[]>([]);
+  const selectedSet = $derived(new Set(selected));
   let deviceId = $state<string | null>(null);
   let tab = $state('overview');
   let compareView = $state(false);
@@ -50,13 +92,13 @@
   let ready = $state(false);
   let dialog: HTMLDialogElement;
   let returnFocus: HTMLElement | null = null;
-  const rows = $derived(query(entries, filters));
-  const listed = $derived(deviceId ? byId.get(deviceId) : undefined);
+  const listed = $derived(deviceId ? recordById.get(deviceId) : undefined);
   const device = $derived(deviceId ? detailEntries.get(deviceId) : undefined);
   const needed = $derived(compareView ? selected : deviceId ? [deviceId] : []);
   const pending = $derived(needed.some(id => !details[id]));
-  const possibleCount = $derived(rows.filter(row => row.possible).length);
-  const modeActive = $derived(!!(filters.resolution || filters.fps || filters.format || filters.path || filters.bitDepth || filters.modeHDR));
+  const rowCount = $derived(shown ? shown.order.length : data.preview.total);
+  const possibleCount = $derived(shown?.possibleCount ?? 0);
+  const visibleIds = $derived(shown ? shown.order.map(position => records[position].id) : data.preview.records.map(record => record.id));
   const researchDate = $derived(summary.checkedAt);
   const tabs = $derived(device ? [
     ['overview', 'Overview'], ['modes', `Capture modes (${device.modes.length})`],
@@ -84,7 +126,14 @@
     try {
       // A retry bypasses the short manifest cache: a new deploy replaces the hashed index URL.
       manifest = await getJSON<Manifest>('/api/v1/manifest.json', fresh ? {cache: 'reload'} : undefined);
-      index = await getJSON<CatalogueIndex>(manifest.index_url);
+      const response = await fetch(manifest.index_url, {headers: {Accept: 'application/json'}});
+      if (!response.ok) throw new Error(`${manifest.index_url}: HTTP ${response.status}`);
+      const text = await response.text();
+      // The worker parses its own copy of the text; this thread parses the one it draws rows from.
+      const searchable = client!.load(text);
+      index = JSON.parse(text) as CatalogueIndex;
+      choices = await searchable.then(({brands, currencies}) => ({brands, currencies}));
+      engineReady = true;
       restoreHash(); ready = true; loadState = 'ready';
     } catch {if (fresh) loadState = 'error'; else return loadIndex(true);}
   }
@@ -101,16 +150,15 @@
     }
     return request;
   }
-  // The chat tools need every record; the full snapshot loads once, when the chat opens.
-  let snapshot: Promise<Dataset> | null = null;
-  function loadFullCatalogue(): Promise<Dataset> {
-    snapshot ??= getJSON<Dataset>(manifest!.dataset_url);
-    snapshot.catch(() => {snapshot = null;});
-    return snapshot;
+  // The chat reads the compact index and single device files, exactly like /mcp; the full snapshot is never loaded.
+  function loadChatCatalogue() {
+    indexReady ??= (async () => {while (!index) await new Promise(resolve => setTimeout(resolve, 50)); return index;})();
+    return indexReady.then(indexDataset);
   }
   function chatCatalogue(full: Dataset): Dataset {
     return {...full, devices: overlayPrices(full.devices, priceSnapshot, priceNow, priceMaxAge).map(device => ({...device, offers: offersForCountry(device.offers, locale.country)}))};
   }
+  const chatEntries = () => records.map(record => baseEntries.get(record.id) ?? entryFromRecord(record));
   function normalize(next: State): State {
     if (!next.currency) {next.minPrice = ''; next.maxPrice = ''; if (next.sort === 'price') next.sort = defaults.sort;}
     return next;
@@ -119,7 +167,7 @@
     if (hintChecked) return;
     hintChecked = true;
     const hint = await detectCountryHint();
-    if (ready) countryHint = hint;
+    countryHint = hint;
   }
   function changePreference(key: keyof Preferences, value: string) {
     const next = validatedPreferences({...preferences, [key]: value.trim()});
@@ -138,7 +186,7 @@
     return keys.every(key => filters[key] === expected[key]);
   }
   async function openDevice(id: string) {
-    if (!byId.has(id)) return;
+    if (!recordById.has(id)) return;
     returnFocus = document.activeElement as HTMLElement;
     compareView = false; deviceId = id; tab = 'overview';
     await tick(); if (!dialog.open) dialog.showModal();
@@ -155,13 +203,13 @@
     const button = target.closest<HTMLElement>('[data-device]');
     if (button?.dataset.device) {void openDevice(button.dataset.device); return;}
     if (target.closest('input, button, a, select, label')) return;
-    const row = target.closest<HTMLElement>('tr[data-id]');
+    const row = target.closest<HTMLElement>('[role="row"][data-id]');
     if (row?.dataset.id) void openDevice(row.dataset.id);
   }
   async function selectionChange(event: Event) {
     const input = event.target as HTMLInputElement;
     const id = input.dataset.compare;
-    if (!id || !byId.has(id)) return;
+    if (!id || !recordById.has(id)) return;
     if (input.checked && selected.length >= 4) {input.checked = false; notice = 'Compare up to four devices. Remove one to add another.'; return;}
     selected = input.checked ? [...selected, id] : selected.filter(value => value !== id);
     await tick(); document.querySelector<HTMLInputElement>(`[data-compare="${CSS.escape(id)}"]`)?.focus();
@@ -180,12 +228,13 @@
       (next as unknown as Record<string, unknown>)[key] = value;
     }
     filters = normalize(next);
-    selected = [...new Set((params.get('compare') ?? '').split(','))].filter(id => byId.has(id)).slice(0, 4);
+    selected = [...new Set((params.get('compare') ?? '').split(','))].filter(id => recordById.has(id)).slice(0, 4);
     deviceId = null; compareView = false;
     const id = params.get('device');
-    if (id && byId.has(id)) void openDevice(id);
+    if (id && recordById.has(id)) void openDevice(id);
   }
   function exportView() {
+    const state = shown!.state, rows = shown!.order.map(position => matchEntry(entryOf(records[position]), state)).filter((match): match is Match => match != null);
     const url = URL.createObjectURL(new Blob([exportCSV(rows)], {type: 'text/csv;charset=utf-8'}));
     const link = document.createElement('a'); link.href = url; link.download = 'cccc-filtered.csv'; link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000); notice = `Exported ${rows.length} records.`;
@@ -198,9 +247,26 @@
       (current + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
     tab = tabs[index][0]; void tick().then(() => document.getElementById(`tab-${tab}`)?.focus());
   }
+
+  let lastSearch: string | null = null, queryTimer: ReturnType<typeof setTimeout> | undefined;
+  /** Sends the filters to the worker; only typing waits (debounced), so a click on a control answers at once. */
+  function schedule(state: State) {
+    clearTimeout(queryTimer);
+    const wait = lastSearch !== null && state.search !== lastSearch ? SEARCH_DEBOUNCE_MS : 0;
+    const send = async () => {
+      lastSearch = state.search; working = true;
+      const result = await client!.query(state);
+      if (!result) return;
+      working = false;
+      shown = {order: result.order, possibleCount: result.possibleCount, total: result.total, state};
+    };
+    if (wait) queryTimer = setTimeout(send, wait); else void send();
+  }
   onMount(() => {
     browserLanguages = [...navigator.languages];
     try {preferences = loadPreferences(window.localStorage);} catch {preferences = {...defaultPreferences};}
+    client = createQueryClient();
+    client.onChoices = next => {if (next.currencies.join() !== choices.currencies.join() || next.brands.join() !== choices.brands.join()) choices = next;};
     void loadIndex();
     if (preferences.country === 'auto') void detectCountry();
     let disposed = false;
@@ -211,9 +277,26 @@
     window.addEventListener('hashchange', restore);
     const updateLanguages = () => {browserLanguages = [...navigator.languages];};
     window.addEventListener('languagechange', updateLanguages);
-    return () => {disposed = true; ready = false; clearInterval(priceTimer); window.removeEventListener('hashchange', restore); window.removeEventListener('languagechange', updateLanguages); document.body.classList.remove('filters-open');};
+    return () => {disposed = true; ready = false; clearInterval(priceTimer); clearTimeout(queryTimer); client?.dispose(); window.removeEventListener('hashchange', restore); window.removeEventListener('languagechange', updateLanguages); document.body.classList.remove('filters-open');};
+  });
+  // Prices and market reach the worker first; the query effect below re-runs once they change.
+  $effect(() => {
+    if (!client) return;
+    client.setPrices(priceSnapshot, priceNow, priceMaxAge);
+    untrack(() => {if (engineReady) revision++;});
   });
   $effect(() => {
+    if (!client) return;
+    client.setMarket(locale.country);
+    untrack(() => {if (engineReady) revision++;});
+  });
+  $effect(() => {
+    const state = {...filters};
+    void revision;
+    if (engineReady) untrack(() => schedule(state));
+  });
+  $effect(() => {
+    if (!manifest) return;
     const missing = needed.filter(id => !details[id]);
     void detailAttempt;
     if (!missing.length) {detailError = ''; return;}
@@ -295,30 +378,35 @@
       <p class="filter-footnote">Published claims, not measurements. Conditions and sources are in each device.</p>
     </aside>
     <section class="results-panel" aria-labelledby="resultsTitle">
-      <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">Devices</h2><p id="resultCount" aria-live="polite" aria-atomic="true">{loadState === 'ready' ? `${rows.length} of ${entries.length}` : summary.records} records{possibleCount ? ` · ${possibleCount} possible leads` : ''}</p></div><div class="result-actions">
+      <div class="result-tools"><div class="result-heading"><h2 id="resultsTitle">{t.heading}</h2><p id="resultCount" aria-live="polite" aria-atomic="true">{shown ? t.rowCount(shown.order.length, shown.total) : `${summary.records} records`}{possibleCount ? t.possibleLeads(possibleCount) : ''}</p></div><div class="result-actions">
         <button id="toggleFilters" class="button mobile-filter-toggle" type="button" aria-controls="filterPanel" aria-expanded={filtersOpen} onclick={() => filtersOpen = !filtersOpen}>☷ Filters</button>
         <label class="sort-control" for="sort"><span>Sort</span><select id="sort" value={filters.sort} onchange={(event) => update('sort', event.currentTarget.value)}><option value="evidence">Most documented</option><option value="name">Name</option><option value="capture">Capture rate</option><option value="loop">Passthrough rate</option><option value="encoding">Onboard encoding</option><option value="price" disabled={!filters.currency}>{filters.currency ? `Price: low to high (${filters.currency})` : 'Price: choose a currency'}</option></select></label>
-        <button id="export" class="button export-button" type="button" onclick={exportView} disabled={!rows.length} title="Export filtered devices as CSV">CSV ↓</button>
+        <button id="export" class="button export-button" type="button" onclick={exportView} disabled={!shown?.order.length} title="Export filtered devices as CSV">CSV ↓</button>
       </div></div>
       <div id="chips" class="active-filters" aria-label="Active filters">{#each chips as chip}<button class="active-chip" data-clear={chip.key} aria-label={`Remove ${chip.label}`} onclick={() => update(chip.key, defaults[chip.key])}>{chip.label} ×</button>{/each}</div>
       <!-- svelte-ignore a11y_no_static_element_interactions, a11y_click_events_have_key_events (events delegate to native buttons and checkboxes) -->
-      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} hidden={loadState !== 'ready' || !rows.length}>{@html resultTable(rows, new Set(selected), modeActive, locale.language)}</div>
-      <div id="loading" class="empty-filters loading-state" hidden={loadState === 'ready'}>
-        {#if loadState === 'error'}<h3>The catalogue could not be loaded</h3><p role="alert">Check your connection and try again.</p><button class="button button-primary" type="button" onclick={() => void loadIndex(true)}>Try again</button>
-        {:else}<h3 role="status">Loading {summary.records} devices…</h3><noscript><p>cccc lists {summary.records} capture cards and related video hardware. JavaScript is required to search and filter; the complete data is in the Data menu (JSON, SQLite, CSV).</p></noscript>{/if}
+      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} data-rev={shown ? 1 : 0} aria-busy={working} hidden={loadState === 'error' || (!!shown && !shown.order.length)}>
+        <Results plain={previewViews} order={shown ? shown.order : null} {rowAt} selected={selectedSet} total={rowCount} />
+        {#if !shown}
+          <p class="results-note" role="status">{t.preview(data.preview.records.length, data.preview.total)} {t.previewLoading}</p>
+          <noscript><p class="results-note">{t.previewNoScript}</p></noscript>
+        {/if}
       </div>
-      <div id="empty" class="empty-filters" hidden={loadState !== 'ready' || !!rows.length}><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset onclick={reset}>Clear filters</button></div>
+      <div id="loading" class="empty-filters loading-state" hidden={loadState !== 'error'}>
+        <h3>The catalogue could not be loaded</h3><p role="alert">Check your connection and try again.</p><button class="button button-primary" type="button" onclick={() => void loadIndex(true)}>Try again</button>
+      </div>
+      <div id="empty" class="empty-filters" hidden={!shown || !!shown.order.length}><h3>No matching records</h3><p>Try a broader filter or include unknown specifications.</p><button class="button button-primary" type="button" data-reset onclick={reset}>Clear filters</button></div>
       <p class="results-footnote">Prices are dated observations in their original currency. Shipping, tax and market are listed per offer. — means not established in the recorded sources.</p>
     </section>
   </div>
 </main>
 
 <footer class="site-footer"><div class="bar"><span>cccc · data in Git, FSL-1.1-ALv2</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></div></footer>
-<ChatPanel loadCatalogue={loadFullCatalogue} displayedCatalogue={chatCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: rows.map(row => row.entry.device.id), selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />
-<div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{byId.get(id)!.device.brand} {byId.get(id)!.device.model}<button data-remove={id} aria-label={`Remove ${byId.get(id)!.device.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
+<ChatPanel loadCatalogue={loadChatCatalogue} loadDevice={fetchDevice} entries={chatEntries} displayedCatalogue={chatCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: visibleIds, selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />
+<div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{recordById.get(id)!.brand} {recordById.get(id)!.model}<button data-remove={id} aria-label={`Remove ${recordById.get(id)!.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog id="detailDialog" bind:this={dialog} aria-labelledby="modalTitle" onclose={closeDialog} onclick={(event) => {if (event.target !== dialog) return; const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();}}>
-  <div class="dialog-head"><div><p class="eyebrow">{compareView ? `Comparing ${selected.length} devices` : listed ? categoryLabels[listed.device.category] ?? listed.device.category : ''}</p><h2 id="modalTitle">{compareView ? 'Compare capture hardware' : listed ? `${listed.device.brand} ${listed.device.model}` : ''}</h2></div><button id="modalClose" class="close-button" aria-label="Close device details" onclick={() => dialog.close()}>×</button></div>
+  <div class="dialog-head"><div><p class="eyebrow">{compareView ? `Comparing ${selected.length} devices` : listed ? categoryLabels[listed.category] ?? listed.category : ''}</p><h2 id="modalTitle">{compareView ? 'Compare capture hardware' : listed ? `${listed.brand} ${listed.model}` : ''}</h2></div><button id="modalClose" class="close-button" aria-label="Close device details" onclick={() => dialog.close()}>×</button></div>
   <div id="modalTabs" class="dialog-tabs" role="tablist" tabindex="-1" aria-label="Device information" hidden={compareView} onkeydown={tabKey}>{#each tabs as [key, label]}<button type="button" role="tab" id={`tab-${key}`} aria-controls="modalContent" aria-selected={tab === key} tabindex={tab === key ? 0 : -1} onclick={() => tab = key}>{label}</button>{/each}</div>
   <div id="modalContent" class="dialog-content" role={compareView ? 'region' : 'tabpanel'} aria-labelledby={compareView ? 'modalTitle' : `tab-${tab}`} aria-busy={pending && !detailError}>{#if detailError}<p class="muted" role="alert">{detailError}</p><button class="button" type="button" onclick={() => detailAttempt++}>Try again</button>{:else if pending}<p class="muted" role="status">Loading details…</p>{:else}{@html detail}{/if}</div>
 </dialog>

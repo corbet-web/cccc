@@ -1,3 +1,42 @@
+// Interface strings. English only for now; a translation library replaces this module without touching components.
+// Components import `strings` and never carry literal copy of their own.
+export const strings = {
+  results: {
+    heading: 'Devices',
+    tableLabel: 'Capture devices',
+    columns: {compare: 'Compare', device: 'Device', capture: 'Capture', passthrough: 'Passthrough', output: 'Output', price: 'Price', evidence: 'Evidence'},
+    compareDevice: (name: string) => `Compare ${name}`,
+    possibleMatch: 'Possible match',
+    possibleMatchTitle: 'A selected specification is not established for this device',
+    noCaptureMode: 'No structured capture mode recorded',
+    moreModes: (count: number, matching: boolean) => `+${count} ${matching ? 'matching ' : ''}modes`,
+    passthroughRate: (hz: number) => `4K ${hz} Hz`,
+    passthroughNone: 'None documented',
+    passthroughRateUnknown: '4K loop rate not established',
+    passthroughUnknown: 'Passthrough not established',
+    loopHdmi: 'HDMI loop',
+    loopDisplayPort: 'DisplayPort loop',
+    outputUnknown: 'Output codec not established',
+    chipClaim: 'Chip claim',
+    chipClaimTitle: 'Encoder documented for the chip or platform, not this product',
+    pathLabels: {usb: 'Encoded over USB', ip: 'Encoded over IP', local: 'Records to storage', unspecified: 'Encoding path unclear'} as Record<string, string>,
+    hdr: 'HDR',
+    raw: 'Raw',
+    chipset: 'Chipset',
+    hdcpMixed: 'HDCP mixed',
+    hdcpSuccess: 'HDCP success',
+    hdcpBlocked: 'HDCP blocked',
+    hdcpReport: 'HDCP report',
+    positionLabel: (row: number, total: number) => `Row ${row} of ${total}`,
+    /** Shown under the rows delivered with the page until the full catalogue is searchable. */
+    preview: (shown: number, total: number) => `Showing the first ${shown} of ${total} devices.`,
+    previewLoading: 'Loading the complete catalogue to search and filter…',
+    previewNoScript: 'JavaScript is required to search, filter and compare. The complete data is in the Data menu (JSON, SQLite, CSV).',
+    rowCount: (shown: number, total: number) => `${shown} of ${total} records`,
+    possibleLeads: (count: number) => ` · ${count} possible leads`,
+  },
+} as const;
+
 /** Interface strings for the static SEO / GEO pages (English only for now). */
 export const SITE_NAME = 'C4';
 export const SITE_SUBTITLE = 'Capture Card Comparison Catalogue';

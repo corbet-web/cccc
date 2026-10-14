@@ -8,17 +8,19 @@ export function hdcpLabel(e:Entry):string{
  const tags=e.facets.hdcp;
  return tags.includes('mixed')?'Mixed HDCP claims':tags.includes('positive')?'Success claim':tags.includes('blocked')?'Blocked claim':'HDCP unestablished';
 }
-const displayStatus:Record<string,string>={documented:'Documented',partial:'Partial',unverified_lead:'Lead'};
-function modeLine(m:Mode,e:Entry):string{
+export const displayStatus:Record<string,string>={documented:'Documented',partial:'Partial',unverified_lead:'Lead'};
+/** A capture mode's headline and its secondary line (codec words, then output paths). */
+export function modeParts(m:Mode,e:Entry):{label:string;sub:string}{
  const formats=modeFormats(m).filter(x=>!['nv12','yuy2','rgb24','p010','i420'].includes(x)).join(' / ').toUpperCase()||m.codec||'';
  const paths=modePaths(m,e).filter(p=>p!=='unknown').join(' / ').toUpperCase();
- const sub=[formats,paths].filter(Boolean).join(' · ');
- return `<div class="mode-line"><strong class="cell-main">${esc(modeLabel(m))}</strong>${sub?`<span class="cell-sub">${esc(sub)}</span>`:''}</div>`;
+ return {label:modeLabel(m),sub:[formats,paths].filter(Boolean).join(' · ')};
+}
+function modeLine(m:Mode,e:Entry):string{
+ const {label,sub}=modeParts(m,e);
+ return `<div class="mode-line"><strong class="cell-main">${esc(label)}</strong>${sub?`<span class="cell-sub">${esc(sub)}</span>`:''}</div>`;
 }
 /* Unknown values stay visible but quiet; the reason is one hover away. */
 const unknown=(reason:string)=>`<span class="unk" title="${esc(reason)}">—</span>`;
-const statusClass:Record<string,string>={documented:'documented',partial:'partial',unverified_lead:'lead'};
-const hdcpShort:Record<string,string>={'Mixed HDCP claims':'HDCP mixed','Success claim':'HDCP success','Blocked claim':'HDCP blocked'};
 const host=(url?:string)=>{try{return new URL(url!).hostname.replace(/^www\./,'')}catch{return 'source unknown'}};
 /** Hover text of an indicator: what it is, where it came from and when. */
 export function indicatorTitle(i:Indicator):string{
@@ -28,41 +30,29 @@ export function indicatorTitle(i:Indicator):string{
  if(i.kind==='quote')return `No public price: ${i.evidence??'dealer or quote sales'} · ${host(i.source_url)} · observed ${date}`;
  return `Price unknown: ${i.reason??'nothing established'}`;
 }
-export function priceSummary(offers:Offer[],locale='en',indicators:Indicator[]=[]):string{
+/** One line of the price column; the Svelte row and the string renderer both draw from these. */
+export type PriceLine =
+ | {kind:'price'; title:string; main:string; sub:string}
+ | {kind:'muted'; text:string}
+ | {kind:'unknown'; title:string}
+ | {kind:'more'; text:string};
+export function priceLines(offers:Offer[],locale='en',indicators:Indicator[]=[]):PriceLine[]{
  const bests=bestPerCurrency(priceChoices(offers,indicators));
- const rows=bests.slice(0,2).map(c=>{
-  const title=c.indicator?indicatorTitle(c.indicator):`${c.seller} · ${c.offer!.checked_at??'Date unknown'} · ${c.offer!.stock??'Stock unknown'}`;
-  return `<div class="price" title="${esc(title)}"><strong>${esc(money({seller:c.seller,amount:c.amount,amount_max:c.amountMax,currency:c.currency},locale))}</strong><span>${esc(c.label)}</span></div>`;
- });
- if(!rows.length){
+ const lines:PriceLine[]=bests.slice(0,2).map(c=>({kind:'price' as const,
+  title:c.indicator?indicatorTitle(c.indicator):`${c.seller} · ${c.offer!.checked_at??'Date unknown'} · ${c.offer!.stock??'Stock unknown'}`,
+  main:money({seller:c.seller,amount:c.amount,amount_max:c.amountMax,currency:c.currency},locale),sub:c.label}));
+ if(!lines.length){
   const quote=indicators.find(i=>i.kind==='quote');
-  if(quote)rows.push(`<div class="price" title="${esc(indicatorTitle(quote))}"><strong>Dealer quote</strong><span>No public price · ${esc(monthOf(indicatorDate(quote)))}</span></div>`);
-  else if(offers.length)rows.push(`<span class="muted">${offers.every(o=>(o as Partial<PricedOffer>).price_status==='unavailable')?'Unavailable':'Request quote'}</span>`);
-  else{const unknownIndicator=indicators.find(i=>i.kind==='unknown');return unknown(unknownIndicator?indicatorTitle(unknownIndicator):'No offer recorded');}
+  if(quote)lines.push({kind:'price',title:indicatorTitle(quote),main:'Dealer quote',sub:`No public price · ${monthOf(indicatorDate(quote))}`});
+  else if(offers.length)lines.push({kind:'muted',text:offers.every(o=>(o as Partial<PricedOffer>).price_status==='unavailable')?'Unavailable':'Request quote'});
+  else{const unknownIndicator=indicators.find(i=>i.kind==='unknown');return [{kind:'unknown',title:unknownIndicator?indicatorTitle(unknownIndicator):'No offer recorded'}];}
  }
- if(bests.length>2)rows.push(`<span class="more">+${bests.length-2} currencies</span>`);
- return rows.join('');
+ if(bests.length>2)lines.push({kind:'more',text:`+${bests.length-2} currencies`});
+ return lines;
 }
-export function resultTable(rows:Match[],compared:Set<string>,modeActive:boolean,locale='en'):string{
- return `<div class="table-scroll"><table class="results-table"><thead><tr><th scope="col"><span class="sr-only">Compare</span></th><th scope="col">Device</th><th scope="col">Capture</th><th scope="col">Passthrough</th><th scope="col">Output</th><th scope="col">Price</th><th scope="col">Evidence</th></tr></thead><tbody>${rows.map(r=>{
- const {device:d,facets:f}=r.entry;
- const modes=[...r.matchingModes].sort((a,b)=>((b.width??0)*(b.height??0)-(a.width??0)*(a.height??0))||((b.fps??0)-(a.fps??0)));
- const outputs=[f.h264?badge('H.264','accent'):null,f.h265?badge('H.265','accent'):null,f.mjpeg?badge('MJPEG'):null,f.raw?badge('Raw'):null,f.encodingPaths.includes('silicon')?badge('Chip claim','warning','Encoder documented for the chip or platform, not this product'):null].filter(Boolean).join('');
- const paths=f.encodingPaths.filter(p=>p!=='silicon').map(x=>({usb:'Encoded over USB',ip:'Encoded over IP',local:'Records to storage',unspecified:'Encoding path unclear'}[x]??x)).join(' · ');
- const loopKind=f.passthroughKind==='displayport'?'DisplayPort loop':f.passthroughKind==='hdmi'?'HDMI loop':'';
- const loop=f.passthrough4k!=null?`<span class="cell-main" title="${esc(text(d.specs.passthrough))}">4K ${f.passthrough4k} Hz</span>${loopKind?`<span class="cell-sub">${loopKind}</span>`:''}${f.hdrPassthrough==='claimed'?`<div class="tags loop-tags">${badge('HDR')}</div>`:''}`
-  :f.passthroughKind==='none'?'<span class="cell-sub">None documented</span>'
-  :loopKind?`<span class="cell-sub">${loopKind}</span>${unknown('4K loop rate not established')}`:unknown('Passthrough not established');
- const hdcp=hdcpLabel(r.entry);
- const hdcpTag=hdcp!=='HDCP unestablished'?badge(hdcpShort[hdcp]??hdcp,f.hdcp.includes('mixed')?'warning':f.hdcp.includes('positive')?'accent':'muted'):f.hdcp.includes('forum')?badge('HDCP report'):'';
- return `<tr data-id="${esc(d.id)}"><td class="compare-cell"><input type="checkbox" data-compare="${esc(d.id)}" aria-label="Compare ${esc(`${d.brand} ${d.model}`)}" ${compared.has(d.id)?'checked':''}></td>`+
-  `<td data-label="Device" class="device-cell"><button class="device-name" data-device="${esc(d.id)}"><span class="device-brand">${esc(d.brand)}</span><span class="device-model">${esc(d.model)}</span></button><span class="device-meta">${esc(categoryLabels[d.category]??d.category)}</span>${r.possible?badge('Possible match','warning','A selected specification is not established for this device'):''}</td>`+
-  `<td data-label="Capture">${modes.length?modes.slice(0,2).map(m=>modeLine(m,r.entry)).join(''):unknown('No structured capture mode recorded')}${modes.length>2?`<span class="more">+${modes.length-2} ${modeActive?'matching ':''}modes</span>`:''}</td>`+
-  `<td data-label="Passthrough">${loop}</td>`+
-  `<td data-label="Output">${outputs?`<div class="tags">${outputs}</div>`:unknown('Output codec not established')}${paths?`<span class="encoding-note">${esc(paths)}</span>`:''}</td>`+
-  `<td data-label="Price">${priceSummary(r.matchingOffers,locale,r.matchingIndicators)}</td>`+
-  `<td data-label="Evidence"><div class="evidence-stack"><span class="status ${statusClass[d.research_status]??'lead'}">${esc(displayStatus[d.research_status]??d.research_status)}</span>${hdcpTag||f.chipset?`<div class="tags">${hdcpTag}${f.chipset?badge('Chipset'):''}</div>`:''}</div></td></tr>`;
- }).join('')}</tbody></table></div>`;
+export function priceSummary(offers:Offer[],locale='en',indicators:Indicator[]=[]):string{
+ return priceLines(offers,locale,indicators).map(line=>line.kind==='price'?`<div class="price" title="${esc(line.title)}"><strong>${esc(line.main)}</strong><span>${esc(line.sub)}</span></div>`
+  :line.kind==='muted'?`<span class="muted">${line.text}</span>`:line.kind==='more'?`<span class="more">${line.text}</span>`:unknown(line.title)).join('');
 }
 export function modeTable(e:Entry,modes:Mode[]=e.modes):string{
  return modes.length?`<div class="table-scroll"><table class="data-table"><thead><tr><th>Resolution / fps</th><th>Format / codec</th><th>Path</th><th>Bit depth / HDR</th><th>Conditions / source</th></tr></thead><tbody>${modes.map(m=>`<tr><td><strong>${esc(modeLabel(m))}</strong><div class="small muted">${m.width??'?'} × ${m.height??'?'}${modeInput(m,e)?` · ${esc(inputLabels[modeInput(m,e)!]??modeInput(m,e)!)}`:''}</div></td><td>${esc(m.format??'Unspecified')}<div class="small muted">${esc(m.codec??'Codec unspecified')}</div></td><td>${esc(modePaths(m,e).join(' / '))}</td><td>${esc(m.bit_depth==null?'Depth unknown':`${m.bit_depth} bit`)}<div class="small muted">${m.hdr===true?'HDR':m.hdr===false?'SDR':'HDR unestablished'}</div></td><td>${m.os?`${esc(text(m.os))}<br>`:''}${m.conditions?`${esc(text(m.conditions))}<br>`:''}${external(m.source_url,m.evidence_type??'Source')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">No structured capture modes recorded. The source may still contain additional capabilities.</p>';

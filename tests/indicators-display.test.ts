@@ -6,7 +6,8 @@ import {groups} from '../src/controls.ts';
 import {defaults, matchEntry, prepare, query, type State} from '../src/filters.ts';
 import {compactIndicator, type Indicator} from '../src/indicators.ts';
 import {bestPerCurrency, compareChoices, priceChoices} from '../src/price-rank.ts';
-import {indicatorCard, indicatorTitle, offerCards, priceSummary as summary, resultTable} from '../src/render.ts';
+import {rowView} from '../src/rows.ts';
+import {indicatorCard, indicatorTitle, offerCards, priceSummary as summary} from '../src/render.ts';
 const priceSummary = summary;
 import type {Dataset, Device, Offer} from '../src/model.ts';
 import type {PricedOffer} from '../src/prices.ts';
@@ -97,9 +98,9 @@ test('the price sort works within a typed currency and keeps devices without a p
   const match = matchEntry(entries[0], {...defaults, priceType: 'list', currency: 'USD'})!;
   assert.deepEqual(match.matchingIndicators.map(i => i.kind), ['list']);
   assert.deepEqual(match.matchingOffers, []);
-  const html = resultTable([match], new Set(), false);
-  assert.match(html, /USD 250/);
-  assert.doesNotMatch(html, /Archived/);
+  const price = JSON.stringify(rowView(match, false).price);
+  assert.match(price, /USD 250/);
+  assert.doesNotMatch(price, /Archived/);
 });
 test('detail cards list offers and indicators together, with the empty message only when there is neither', () => {
   const html = offerCards(entries[5]);
