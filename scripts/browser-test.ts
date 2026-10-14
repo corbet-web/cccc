@@ -157,7 +157,7 @@ try{
  assert(await evaluate('document.activeElement.closest("[role=row]")?.getAttribute("aria-rowindex")')<=String(lastIndex),'Shift+Tab did not return');
  await evaluate('scrollTo(0,0);document.activeElement.blur()');
  // The chat reads the compact index and single device files: the full snapshot is never fetched.
- await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-dock-panel")','Chat did not open');await evaluate('new Promise(r=>setTimeout(r,1500))');
+ await waitFor('document.querySelector(".ccht-dock-tab")','The chat tab did not appear after idle');await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-dock-panel")','Chat did not open');await evaluate('new Promise(r=>setTimeout(r,1500))');
  assert(!(await resources()).some(path=>path.startsWith('/api/v1/snapshots/')||path==='/devices.json'),'the full snapshot was fetched for the chat');
  assert.deepEqual(errors,[]);
  console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, 1440/375/320px layouts; no runtime exceptions.');

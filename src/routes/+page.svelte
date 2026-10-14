@@ -1,8 +1,7 @@
 <script lang="ts">
   import {onMount, tick, untrack} from 'svelte';
   import {categoryLabels, type Dataset, type Device} from '../model.ts';
-  import ChatPanel from '../chat/ChatPanel.svelte';
-  import Results from '../results/Results.svelte';
+    import Results from '../results/Results.svelte';
   import {overlayPrices, priceOverlay, PRICE_MAX_AGE_MS, fetchPrices, type PriceSnapshot} from '../prices.ts';
   import {prepare, matchEntry, defaults, type Entry, type Match, type State} from '../filters.ts';
   import {entryFromRecord, indexDataset, type CatalogueIndex, type IndexRecord, type Manifest} from '../slim.ts';
@@ -16,7 +15,7 @@
   import {strings} from '../strings.ts';
   import {defaultPreferences, loadPreferences, savePreferences, resolvePreferences, validatedPreferences, countryOptions, detectCountryHint, offersForCountry, type Preferences} from '../preferences.ts';
 
-  let {data}: {data: {summary: {records: number; sources: number; checkedAt: string}; preview: {records: IndexRecord[]; choices: Choices; total: number}}} = $props();
+  let {data}: {data: {indexUrl: string | null; summary: {records: number; sources: number; checkedAt: string}; preview: {records: IndexRecord[]; choices: Choices; total: number}}} = $props();
   const summary = $derived(data.summary);
   const t = strings.results;
   const priceMaxAge = PRICE_MAX_AGE_MS;
@@ -45,6 +44,8 @@
 
   // Filtering, search and sorting run in a worker over the compact index; this thread keeps the records to draw
   // the rows near the viewport and to look devices up. The page starts with the rows prerendered into the HTML.
+  // The chat (ccht, markdown, wasm loader) is not needed to read the list: it loads once the page is idle.
+  let ChatPanel = $state.raw<typeof import('../chat/ChatPanel.svelte').default | null>(null);
   let client = $state.raw<QueryClient | null>(null);
   let engineReady = $state(false);
   // svelte-ignore state_referenced_locally (the prerendered choices are only the starting value)
@@ -266,6 +267,8 @@
     browserLanguages = [...navigator.languages];
     try {preferences = loadPreferences(window.localStorage);} catch {preferences = {...defaultPreferences};}
     client = createQueryClient();
+    const loadChat = () => void import('../chat/ChatPanel.svelte').then(module => {ChatPanel = module.default;});
+    if ('requestIdleCallback' in window) requestIdleCallback(loadChat, {timeout: 4000}); else setTimeout(loadChat, 1500);
     client.onChoices = next => {if (next.currencies.join() !== choices.currencies.join() || next.brands.join() !== choices.brands.join()) choices = next;};
     void loadIndex();
     if (preferences.country === 'auto') void detectCountry();
@@ -305,13 +308,22 @@
     Promise.all(missing.map(fetchDevice)).catch(() => {if (!stale) detailError = 'The device details could not be loaded.';});
     return () => {stale = true;};
   });
-  $effect(() => {
-    if (!ready) return;
+  // The shareable URL follows every change at once, except typing: the hash is rewritten with the query, after the pause.
+  let hashTimer: ReturnType<typeof setTimeout> | undefined, hashSearch = '';
+  function writeHash() {
     const params = new URLSearchParams();
     for (const key of keys) if (filters[key] !== defaults[key]) params.set(key, String(filters[key]));
     if (selected.length) params.set('compare', selected.join(','));
     if (deviceId) params.set('device', deviceId);
     history.replaceState(null, '', location.pathname + location.search + (params.size ? '#' + params.toString() : ''));
+    hashSearch = filters.search;
+  }
+  $effect(() => {
+    if (!ready) return;
+    void [...keys.map(key => filters[key]), selected.length, selected.join(), deviceId];
+    clearTimeout(hashTimer);
+    if (filters.search !== hashSearch) hashTimer = setTimeout(writeHash, SEARCH_DEBOUNCE_MS); else writeHash();
+    return () => clearTimeout(hashTimer);
   });
   $effect(() => {if (ready) document.body.classList.toggle('filters-open', filtersOpen);});
   $effect(() => {if (ready) {try {savePreferences(window.localStorage, preferences);} catch { /* Preferences still work when storage is unavailable. */ }}});
@@ -320,6 +332,7 @@
 
 <svelte:head>
   <link rel="preload" href="/api/v1/manifest.json" as="fetch" crossorigin="anonymous" />
+  {#if data.indexUrl}<link rel="preload" href={data.indexUrl} as="fetch" crossorigin="anonymous" />{/if}
   <title>cccc — Capture Card Comparison Catalogue</title>
   <meta name="description" content="Compare capture cards, documented video modes, passthrough, HDR, onboard encoding, chipset evidence and dated seller prices. A community catalogue maintained in Git." />
 </svelte:head>
@@ -385,7 +398,7 @@
       </div></div>
       <div id="chips" class="active-filters" aria-label="Active filters">{#each chips as chip}<button class="active-chip" data-clear={chip.key} aria-label={`Remove ${chip.label}`} onclick={() => update(chip.key, defaults[chip.key])}>{chip.label} ×</button>{/each}</div>
       <!-- svelte-ignore a11y_no_static_element_interactions, a11y_click_events_have_key_events (events delegate to native buttons and checkboxes) -->
-      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} data-rev={shown ? 1 : 0} aria-busy={working} hidden={loadState === 'error' || (!!shown && !shown.order.length)}>
+      <div id="results" tabindex="-1" onclick={resultsClick} onchange={selectionChange} aria-busy={working} hidden={loadState === 'error' || (!!shown && !shown.order.length)}>
         <Results plain={previewViews} order={shown ? shown.order : null} {rowAt} selected={selectedSet} total={rowCount} />
         {#if !shown}
           <p class="results-note" role="status">{t.preview(data.preview.records.length, data.preview.total)} {t.previewLoading}</p>
@@ -402,7 +415,7 @@
 </main>
 
 <footer class="site-footer"><div class="bar"><span>cccc · data in Git, FSL-1.1-ALv2</span><nav aria-label="Project links"><a href="https://gitlab.com/corbet-web/cccc">Contribute</a><a href="https://git.corbet.ch/corbet-web/cccc">Source</a><a href="https://git.corbet.ch/corbet-web/cccc/src/branch/main/docs/mcp.md">CLI / MCP</a></nav></div></footer>
-<ChatPanel loadCatalogue={loadChatCatalogue} loadDevice={fetchDevice} entries={chatEntries} displayedCatalogue={chatCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: visibleIds, selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />
+{#if ChatPanel}<ChatPanel loadCatalogue={loadChatCatalogue} loadDevice={fetchDevice} entries={chatEntries} displayedCatalogue={chatCatalogue} prices={priceSnapshot} context={{filters: {...filters}, visible_device_ids: visibleIds, selected_device_ids: selected, catalogue_checked_at: researchDate, country: locale.country, language: locale.language}} />{/if}
 <div id="compareBar" class="compare-bar" hidden={!selected.length} aria-label="Selected devices for comparison"><div class="compare-selection"><span class="compare-label">Compare</span><div id="compareNames" class="compare-names">{#each selected as id}<span class="compare-item">{recordById.get(id)!.brand} {recordById.get(id)!.model}<button data-remove={id} aria-label={`Remove ${recordById.get(id)!.model} from comparison`} onclick={() => selected = selected.filter(value => value !== id)}>×</button></span>{/each}</div></div><div class="compare-actions"><button id="compareClear" class="text-button" onclick={() => selected = []}>Clear</button><button id="compareOpen" class="button button-primary" onclick={openComparison} disabled={selected.length < 2}>Compare {selected.length} devices →</button></div></div>
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <dialog id="detailDialog" bind:this={dialog} aria-labelledby="modalTitle" onclose={closeDialog} onclick={(event) => {if (event.target !== dialog) return; const rect = dialog.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();}}>

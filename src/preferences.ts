@@ -45,8 +45,10 @@ export function resolvePreferences(preferences: Preferences, browserLanguages: r
 export function countryOptions(language = 'en'): {value: string; label: string}[] {
   const locale = languageTag(language) ?? 'en';
   const names = new Intl.DisplayNames([locale, 'en'], {type: 'region'});
+  // One collator: localeCompare(…, locale) would build a new one per comparison.
+  const collator = new Intl.Collator(locale);
   return iso31661.map(country => ({value: country.alpha2, label: names.of(country.alpha2) ?? country.name}))
-    .sort((a, b) => a.label.localeCompare(b.label, locale));
+    .sort((a, b) => collator.compare(a.label, b.label));
 }
 /** Only an explicit country market can exclude an offer. Currency and seller origin cannot. */
 export function offersForCountry<T extends Offer>(offers: T[], country: string | null): T[] {
