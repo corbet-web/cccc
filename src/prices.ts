@@ -133,7 +133,8 @@ function priceStatus(o: PriceObservation, now: number, maxAgeMs: number): PriceS
   if (o.offer.amount == null || !['fixed', 'from', 'range'].includes(o.offer.price_type ?? '')) return 'unknown';
   return 'current';
 }
-export function overlayPrices(devices: Device[], snapshot: PriceSnapshot | null, now: number, maxAgeMs: number): PricedDevice[] {
+/** Validates the snapshot once and returns the per-device overlay; use it to price a few devices without revalidating. */
+export function priceOverlay(snapshot: PriceSnapshot | null, now: number, maxAgeMs: number): (device: Device) => PricedDevice {
   if (!Number.isFinite(now) || !Number.isFinite(maxAgeMs) || maxAgeMs < 0) throw new Error('Explicit time and nonnegative freshness window are required');
   if (snapshot) validatePriceSnapshot(snapshot);
   const byDevice = new Map<string, PriceObservation[]>();
@@ -141,7 +142,7 @@ export function overlayPrices(devices: Device[], snapshot: PriceSnapshot | null,
     const list = byDevice.get(observation.device_id) ?? [];
     list.push(observation); byDevice.set(observation.device_id, list);
   }
-  return devices.map(device => {
+  return device => {
     const offers = new Map<string, PricedOffer>((device.offers ?? []).map((offer, index) => {
       const offer_id = legacyOfferId(device.id, index);
       return [offer_id, {...offer, offer_id, price_status: 'historical', price_type: 'historic'}];
@@ -155,7 +156,10 @@ export function overlayPrices(devices: Device[], snapshot: PriceSnapshot | null,
         ...(price_status === 'unavailable' ? {amount: null, amount_max: null} : {})});
     }
     return {...device, offers: [...offers.values()]};
-  });
+  };
+}
+export function overlayPrices(devices: Device[], snapshot: PriceSnapshot | null, now: number, maxAgeMs: number): PricedDevice[] {
+  return devices.map(priceOverlay(snapshot, now, maxAgeMs));
 }
 
 /** Offline/unconfigured service is represented by null; callers may retain a dated cached snapshot. */

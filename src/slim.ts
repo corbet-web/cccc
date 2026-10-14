@@ -41,12 +41,16 @@ export function buildIndex(data:Dataset,datasetSha256:string):CatalogueIndex{
     ...(d.indicators?.length?{indicators:d.indicators.map(compactIndicator)}:{})};
   })};
 }
-/** Index records become entries without re-deriving facets; fields only the detail view needs stay empty. */
-export function entriesFromIndex(index:CatalogueIndex):Entry[]{
- return index.devices.map(r=>({
-  device:{id:r.id,brand:r.brand,model:r.model,category:r.category,research_status:r.research_status,manufacturer_url:r.manufacturer_url,
-   specs:{capture_modes:r.modes,...(r.passthrough?{passthrough:r.passthrough}:{})},offers:r.offers,...(r.indicators?{indicators:r.indicators}:{}),sources:[],notes:[],hdcp_claims:[],chipset_claims:[]},
-  facets:{...r.facets,reasons:{}},search:searchOf(r,r.extra_search??'',r.facets,r.modes),modes:r.modes,peak4k:peak(r.modes)}));
+/** One index record as an entry, without re-deriving facets; fields only the detail view needs stay empty. */
+export function entryFromRecord(r:IndexRecord):Entry{
+ return {device:{id:r.id,brand:r.brand,model:r.model,category:r.category,research_status:r.research_status,...(r.manufacturer_url?{manufacturer_url:r.manufacturer_url}:{}),
+  specs:{capture_modes:r.modes,...(r.passthrough?{passthrough:r.passthrough}:{})},offers:r.offers,...(r.indicators?{indicators:r.indicators}:{}),sources:[],notes:[],hdcp_claims:[],chipset_claims:[]},
+  facets:{...r.facets,reasons:{}},search:searchOf(r,r.extra_search??'',r.facets,r.modes),modes:r.modes,peak4k:peak(r.modes)};
+}
+export function entriesFromIndex(index:CatalogueIndex):Entry[]{return index.devices.map(entryFromRecord)}
+/** The index as a dataset of slim devices, for tools that need records but not prose, sources or claims. */
+export function indexDataset(index:CatalogueIndex):Dataset{
+ return {metadata:{checked_at:index.checked_at},suppliers:[],search_log:[],devices:index.devices.map(r=>entryFromRecord(r).device)};
 }
 /** Same entries with replaced devices (price overlay, market filter); facets and search are reused. */
 export function withDevices(entries:Entry[],devices:Device[]):Entry[]{return entries.map((e,i)=>({...e,device:devices[i]}))}

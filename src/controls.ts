@@ -13,9 +13,13 @@ export const presets:{id:string;label:string;changes:Partial<State>}[]=[
  {id:'local',label:'Local H.265',changes:{path: 'local', format: 'h265'}},
  {id:'hdcp',label:'HDCP observations',changes:{hdcp: 'forum'}},
 ];
-export function groups(devices:Device[]):Group[]{
- const brands=[...new Set(devices.map(d=>d.brand))].sort().map(x=>[x,x] as [string,string]);
- const currencies=[...new Set(devices.flatMap(d=>d.offers.map(o=>o.currency).filter((x):x is string=>!!x)))].sort().map(x=>[x,x] as [string,string]);
+/** Brand and currency choices of a set of devices, sorted; everything else about the controls is static. */
+export function choicesOf(devices:Pick<Device,'brand'|'offers'>[]):{brands:string[];currencies:string[]}{
+ return {brands:[...new Set(devices.map(d=>d.brand))].sort(),currencies:[...new Set(devices.flatMap(d=>d.offers.map(o=>o.currency).filter((x):x is string=>!!x)))].sort()};
+}
+export const groups=(devices:Pick<Device,'brand'|'offers'>[]):Group[]=>controlGroups(choicesOf(devices));
+export function controlGroups({brands:brandNames,currencies:currencyNames}:{brands:string[];currencies:string[]}):Group[]{
+ const brands=brandNames.map(x=>[x,x] as [string,string]),currencies=currencyNames.map(x=>[x,x] as [string,string]);
  return [
  {title:'Device & origin',open:true,controls:[{key:'category',label:'Device category',options:any(Object.entries(categoryLabels),'All categories')},{key:'input',label:'Input interface',options:any(Object.entries(inputLabels),'Any input'),help:'Together with capture-mode conditions, the same mode must use this input.'},{key:'brand',label:'Brand',options:any(brands,'All brands')},{key:'origin',label:'Origin stated in research',options:any([['china','China'],['taiwan','Taiwan'],['other','Other origin'],['unknown','Unknown / mixed origin']]),help:'Brand or supplier origin as recorded; not seller country or proof of manufacturing location.'}]},
  {title:'Capture mode',open:true,help:'These conditions must match one published mode. Unknown modes are possible leads, not confirmed matches.',controls:[
