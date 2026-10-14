@@ -1,8 +1,8 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@corbet-labs/ccht@0.3.2": "0.3.2",
-    "npm:@corbet-labs/ccht@~0.3.2": "0.3.2_svelte@5.57.2",
+    "jsr:@corbet-labs/ccht@0.3.3": "0.3.3",
+    "npm:@corbet-labs/ccht@~0.3.3": "0.3.3_svelte@5.57.2",
     "npm:@modelcontextprotocol/client@^2.3.1": "2.3.1",
     "npm:@modelcontextprotocol/server@*": "2.3.1",
     "npm:@modelcontextprotocol/server@^2.3.1": "2.3.1",
@@ -35,13 +35,13 @@
     "npm:zod@^4.6.5": "4.6.5"
   },
   "jsr": {
-    "@corbet-labs/ccht@0.3.2": {
-      "integrity": "6bfa417cdbbf972afd9bfc1161277b252083d69a406da6ecf05f793d06214ff6"
+    "@corbet-labs/ccht@0.3.3": {
+      "integrity": "12cf6ae143fe03370ed2796103a94c63db51366eec9f968e3c1ad23d6b6c8258"
     }
   },
   "npm": {
-    "@corbet-labs/ccht@0.3.2_svelte@5.57.2": {
-      "integrity": "sha512-x4DfGSXXK0lciHV4c8+uB2m5NvMWVMVcXwlgwH+HlbYS1+5dfZMfFGxxBfev2oHL1eZQOR/IXT9umHjHPLR+wQ==",
+    "@corbet-labs/ccht@0.3.3_svelte@5.57.2": {
+      "integrity": "sha512-gXXLB5ilNIn0+YmHxCJInSCEYwvfrSdO8aDRguwvPnwI0kZVNmHoGboLbsLN5OpbFylR+4191ZelpT7+85iBpQ==",
       "dependencies": [
         "svelte"
       ]
@@ -1047,7 +1047,7 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@corbet-labs/ccht@0.3.2",
+      "jsr:@corbet-labs/ccht@0.3.3",
       "npm:@modelcontextprotocol/client@^2.3.1",
       "npm:@modelcontextprotocol/server@^2.3.1",
       "npm:@netlify/blobs@11.1.4",
@@ -1066,7 +1066,7 @@
     ],
     "packageJson": {
       "dependencies": [
-        "npm:@corbet-labs/ccht@~0.3.2",
+        "npm:@corbet-labs/ccht@~0.3.3",
         "npm:@modelcontextprotocol/client@^2.3.1",
         "npm:@modelcontextprotocol/server@^2.3.1",
         "npm:@netlify/blobs@11.1.4",
