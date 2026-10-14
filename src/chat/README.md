@@ -1,9 +1,14 @@
 # Browser catalogue chat
 
-`ChatPanel.svelte` accepts the page's `catalogue`, current `context`, optional
+`ChatPanel.svelte` accepts the page's `loadCatalogue`, current `context`, optional
 `prices` snapshot, optional `displayedCatalogue` price overlay and optional
-`endpoint` base URL for the same-origin relay. `catalogue` is the authoritative
-original dataset; correction drafts never use the generated display overlay.
+`endpoint` base URL for the same-origin relay. The catalogue is the compact index
+as a dataset (`indexDataset`), exactly what `/mcp` serves tools from: `entries`
+carries the index facets for structured filters and `loadDevice` fetches one
+complete record from `/api/v1/devices/` for `get_device`, `compare_devices`, the
+selected records, the matched modes of `catalogue_filter` and the original behind a
+correction draft. The 8 MB full snapshot is never loaded. Correction drafts never
+use the generated display overlay.
 Its default endpoint is the same-origin `/api/ai`, resolved to an absolute URL
 before use. An explicit HTTPS base URL remains supported.
 
