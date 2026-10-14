@@ -94,8 +94,8 @@ Programme access and credentials must be established before a collector can run.
 
 ## Browser chat
 
-The source includes browser-only ccht Wasm and its chat/dock components,
-with local history, source-linked Markdown, catalogue tools, correction
+The source includes ccht's assistant panel (released package, unmodified)
+with an accounts button in the header, source-linked Markdown, catalogue tools, correction
 proposals and Stop. Visitors chat through the free keyless Pollinations provider
 by default, the browser built-in model where available, their own OpenRouter
 account (OAuth PKCE, key kept in the browser, requests sent directly to OpenRouter),
@@ -109,7 +109,7 @@ The owner sets `CCCC_GROQ_API_KEY` and `CCCC_OPENROUTER_API_KEY` as Netlify
 environment variables (either may be omitted). The relay serves only the pinned
 free models, falls through on rate limits before the first streamed byte, and
 answers 429 `cccc_free_capacity_exhausted` when all are used up. Model list, chain
-and guards: `src/chat/README.md`. Tests exercise real ccht Wasm, relay behavior and
+and guards: `src/chat/README.md`. Tests exercise the real ccht agent and providers, relay behavior and
 browser controls with provider fixtures. Deployment is a separate operator step.
 
 ## Development
@@ -124,7 +124,7 @@ deno task dev
 
 SvelteKit generates static pages and downloads in `dist`. The Netlify integration serves those assets alongside Edge routes for CDN-cached prices and the chat relay, plus a short scheduled merchant collector writing private Blobs. Git YAML remains authoritative for specifications, and all 107 original research offers remain historical references. Development starts at `http://127.0.0.1:4173`. `deno task verify` checks types, Svelte, regression tests, CLI/MCP integration and the production build. For browser checks, start `deno task preview`, point `CCCC_CDP` at an existing isolated Chromium debugging endpoint, then run `deno task browser-test`. `deno task perf` drives the same Chromium over CDP and reports time to first rows, DOM nodes, long tasks and keystroke cost on a 390 px, 4x-throttled phone profile and on desktop (see [docs/v2.md](docs/v2.md) for the budget).
 
-`src/core/` owns catalogue validation, queries, contribution drafts, price visibility and tool definitions. The website, CLI, MCP server and ccht tools reuse it. `mod.ts` exposes the browser-safe library; the `/load` export adds filesystem/HTTP loading, `/cli` runs the command and `/mcp` exposes the stdio server. Commander, the official MCP SDK, JMESPath, YAML and Ajv supply the CLI and validation machinery. ccht's existing Wasm remains a dependency; application and build code use TypeScript.
+`src/core/` owns catalogue validation, queries, contribution drafts, price visibility and tool definitions. The website, CLI, MCP server and ccht tools reuse it. `mod.ts` exposes the browser-safe library; the `/load` export adds filesystem/HTTP loading, `/cli` runs the command and `/mcp` exposes the stdio server. Commander, the official MCP SDK, JMESPath, YAML and Ajv supply the CLI and validation machinery. ccht supplies the chat and accounts components as a released package; application and build code use TypeScript.
 
 Direct Git contributions are the editing interface. Netlify deployment and production price-collection activation are explicit operator steps; the prepared code does not establish that either is live. CLI/MCP publication remains on JSR. Manual release is temporary while delivery infrastructure is impaired; CI/CD configuration is outside this change.
 

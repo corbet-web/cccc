@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Use the released `@corbet-labs/ccht` 0.3.0 instead of a vendored copy. The chat is ccht's `AssistantPanel`; OpenRouter sign-in moves to a separate Accounts button in the header (`AccountsButton`, `AccountsPanel`), existing sign-ins and the chosen provider carry over. The conversation is kept in memory only: the old per-browser transcript history and the transcript export are gone. The page viewport now declares `viewport-fit=cover` and the chat opens as a full-screen sheet on phones.
 - Add static price indicators (`prices/indicators.yaml`) so every device shows at least one honest price signal: manufacturer list price, dated Internet Archive price, dealer quote, or an explicit unknown with its reason. `deno task collect-indicators` builds the file with the strict model matcher, polite crawling and the Wayback CDX API. The price column ranks live > list > stale live > archived > quote; the price type filter gains `list` and `archived`; the Offers tab, CSV/SQLite exports and the chat's `get_prices` carry the sources.
 - Replace the blocked OpenCode Free transport with a relay over free Groq and OpenRouter models (`CCCC_GROQ_API_KEY`, `CCCC_OPENROUTER_API_KEY`) and an optional own-account OpenRouter sign-in (OAuth PKCE, direct from the browser).
 - Redesign the website on the corbet.ch foss/v1 design tokens (vendored): mono identity, quieter unknowns, compact market control, phone cards without empty fields.

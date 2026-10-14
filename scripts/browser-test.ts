@@ -45,7 +45,11 @@ const set=async(values:Record<string,string|boolean>)=>{
   el.dispatchEvent(new Event('change',{bubbles:true}));el.dispatchEvent(new Event('input',{bubbles:true}));
  }})()`);
  await settle();await idle();
- const state=await evaluate('Object.fromEntries(new URLSearchParams(location.hash.slice(1)))');
+ // The address follows typing after a short pause, so wait until it has caught up with the change.
+ const hashState=()=>evaluate('Object.fromEntries(new URLSearchParams(location.hash.slice(1)))') as Promise<Record<string,string>>;
+ const matches=(state:Record<string,string>)=>Object.entries(values).every(([key,value])=>state[key]===(value===false||value===''?undefined:String(value)));
+ for(let wait=0;wait<40&&!matches(await hashState());wait++)await evaluate('new Promise(r=>setTimeout(r,25))');
+ const state=await hashState();
  for(const [key,value] of Object.entries(values)){
   const expected=value===false||value===''?undefined:String(value);
   assert.equal(state[key],expected,`Filter ${key} did not update reactive URL state; check hydration and preview assets.`);
@@ -157,8 +161,35 @@ try{
  assert(await evaluate('document.activeElement.closest("[role=row]")?.getAttribute("aria-rowindex")')<=String(lastIndex),'Shift+Tab did not return');
  await evaluate('scrollTo(0,0);document.activeElement.blur()');
  // The chat reads the compact index and single device files: the full snapshot is never fetched.
- await waitFor('document.querySelector(".ccht-dock-tab")','The chat tab did not appear after idle');await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-dock-panel")','Chat did not open');await evaluate('new Promise(r=>setTimeout(r,1500))');
+ await waitFor('document.querySelector(".ccht-dock-tab")','The chat tab did not appear after idle');await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-dock-panel[data-open=true]")','Chat did not open');await evaluate('new Promise(r=>setTimeout(r,1500))');
  assert(!(await resources()).some(path=>path.startsWith('/api/v1/snapshots/')||path==='/devices.json'),'the full snapshot was fetched for the chat');
+ // Accounts are a separate header button with its own panel, not a part of the chat settings.
+ await dimensions(1440,1000);
+ assert.equal(await evaluate('document.querySelectorAll(".ccht-accounts-button").length'),1,'the accounts button is missing from the header');
+ assert(await evaluate('!!document.querySelector(".site-header .ccht-accounts-button")'),'the accounts button is not in the site header');
+ await click('.ccht-dock-close');await waitFor('document.querySelector(".ccht-dock-panel[data-open=false]")','Chat did not close');
+ await click('.ccht-accounts-button');await waitFor('document.querySelector("#cccc-accounts-panel")','The accounts panel did not open');
+ assert(await evaluate('document.querySelector("#cccc-accounts-panel [data-account=openrouter]")!==null'),'OpenRouter is not listed');
+ await shot('accounts');await click('.ccht-accounts-close');await waitFor('!document.querySelector("#cccc-accounts-panel")','The accounts panel did not close');
+ await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-dock-panel[data-open=true]")','Chat did not reopen');
+ await click('.ccht-assistant-settings');
+ // Signing in and out lives in the Accounts panel: with OpenRouter selected, the settings offer no connect button.
+ await evaluate('document.querySelector(".ccht-assistant input[name=ccht-provider][value=openrouter]").click()');await settle();
+ assert.equal(await evaluate('[...document.querySelectorAll(".ccht-assistant .ccht-provider-action")].filter(el=>el.getClientRects().length).length'),0,'account controls are still part of the chat settings');
+ await evaluate('document.querySelector(".ccht-assistant input[name=ccht-provider][value=pollinations]").click()');await settle();
+ await shot('chat-desktop');await click('.ccht-dock-close');
+ // On a phone the chat is a full-screen sheet and the accounts panel opens over the page.
+ await dimensions(375,812);
+ assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'),'the header overflows at 375px');
+ await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-assistant-sheet .ccht-dock-panel[data-open=true]")','The chat did not open as a sheet');await evaluate('new Promise(r=>setTimeout(r,300))');
+ const sheet=await evaluate('(()=>{const r=document.querySelector(".ccht-dock-panel").getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,modal:document.querySelector(".ccht-dock-panel").getAttribute("aria-modal")}})()');
+ assert.deepEqual(sheet,{x:0,y:0,width:375,height:812,modal:'true'},'the chat is not a full-screen sheet at 375px');
+ await shot('chat-mobile');await click('.ccht-dock-close');await waitFor('document.querySelector(".ccht-dock-panel[data-open=false]")','Chat did not close');
+ await click('.ccht-accounts-button');await waitFor('document.querySelector("#cccc-accounts-panel")','The accounts panel did not open on a phone');
+ await evaluate('new Promise(r=>setTimeout(r,300))');
+ assert.deepEqual(await evaluate('(()=>{const r=document.querySelector("#cccc-accounts-panel").getBoundingClientRect();return {x:r.x,y:r.y,width:r.width}})()'),{x:0,y:0,width:375},'the accounts panel is not a sheet at 375px');
+ await shot('accounts-mobile');await click('.ccht-accounts-close');
+ await dimensions(320,740);assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'),'the header overflows at 320px');
  assert.deepEqual(errors,[]);
- console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, 1440/375/320px layouts; no runtime exceptions.');
+ console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, the accounts button and panel, the chat as a full-screen sheet on a phone, 1440/375/320px layouts; no runtime exceptions.');
 }finally{if(originalPreferences!==undefined){try{await evaluate(originalPreferences===null?'localStorage.removeItem("cccc.preferences.v1")':`localStorage.setItem("cccc.preferences.v1",${JSON.stringify(originalPreferences)})`)}catch{/* Target may already be unavailable. */}}ws.close();await fetch(endpoint+'/json/close/'+target.id)}

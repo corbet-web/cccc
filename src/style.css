@@ -87,6 +87,39 @@
 }
 
 /* ---------------------------------------------------------------------
+   ccht components (assistant panel, accounts button and panel)
+   The library reads these variables; C4's own tokens stay the single source of truth.
+   --------------------------------------------------------------------- */
+
+:root {
+  --ccht-fg: var(--text);
+  --ccht-fg-bright: var(--text-bright);
+  --ccht-muted: var(--text-dim);
+  --ccht-border: var(--border-strong);
+  --ccht-accent: var(--accent);
+  --ccht-panel-bg: var(--bg-card);
+  --ccht-tab-bg: var(--bg-card);
+  --ccht-tab-bg-hover: var(--bg-alt);
+  --ccht-input-bg: var(--bg-inset);
+  --ccht-code-bg: var(--bg-inset);
+  --ccht-select-bg: var(--bg-inset);
+  --ccht-select-border: var(--border-strong);
+  --ccht-message-bg: var(--bg-card);
+  --ccht-message-assistant-bg: var(--bg-alt);
+  --ccht-message-user-bg: var(--accent-dim);
+  --ccht-primary-bg: var(--accent);
+  --ccht-primary-bg-hover: var(--accent-hover);
+  --ccht-primary-fg: var(--accent-text);
+  --ccht-error: var(--warning);
+  --ccht-ok: var(--accent);
+  --ccht-badge-bg: var(--accent);
+  --ccht-badge-fg: var(--accent-text);
+  --ccht-shadow: var(--shadow-terminal);
+  --ccht-popover-top: 4rem;
+  --ccht-popover-right: var(--gutter);
+}
+
+/* ---------------------------------------------------------------------
    Base
    --------------------------------------------------------------------- */
 
@@ -97,6 +130,9 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   min-width: 0;
+  /* The viewport covers the display's cut-outs (viewport-fit=cover); keep the page inside the safe area. */
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
@@ -209,9 +245,12 @@ button.brand {
   background: var(--accent-dim); color: var(--accent); font-weight: 600;
 }
 .header-links > a.btn-nav:hover { background: var(--accent); color: var(--accent-text); }
+.header-end { display: flex; align-items: center; gap: var(--space-5); }
+/* Holds the accounts button's place in the prerendered HTML so the header does not shift when it appears. */
+.accounts-placeholder { display: inline-block; width: 5.27rem; height: 2.5rem; }
 
 .downloads { position: relative; }
-.downloads > summary { list-style: none; }
+.downloads > summary { list-style: none; white-space: nowrap; }
 .downloads > summary::-webkit-details-marker { display: none; }
 .downloads > div {
   position: absolute; right: 0; top: calc(100% + 10px); z-index: 12;
@@ -442,7 +481,7 @@ button.device-name:hover .device-model { color: var(--accent); }
 .site-footer a:hover { color: var(--text); }
 
 .compare-bar {
-  position: fixed; left: 50%; bottom: 16px; z-index: 6; transform: translateX(-50%);
+  position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 6; transform: translateX(-50%);
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
   width: min(960px, calc(100vw - 32px)); padding: 10px 12px 10px 16px;
   border: 1px solid var(--border-strong); border-radius: var(--radius-lg);
@@ -563,6 +602,7 @@ dialog::backdrop { background: rgba(5, 8, 16, .6); backdrop-filter: blur(3px); }
 
 @media (max-width: 760px) {
   .site-header .bar { padding-top: 12px; padding-bottom: 12px; }
+  .header-end { gap: var(--space-3); }
   .header-links { gap: var(--space-3); font-size: 13px; }
   .header-links > .hide-mobile { display: none; }
   .workspace { padding-top: var(--space-5); }
@@ -614,7 +654,7 @@ dialog::backdrop { background: rgba(5, 8, 16, .6); backdrop-filter: blur(3px); }
   }
   body:has(#compareBar:not([hidden])) .catalogue-chat .ccht-dock-tab.ccht-dock-tab[data-side] { bottom: 128px; }
 
-  .compare-bar { bottom: 10px; flex-wrap: wrap; padding: 10px 12px; }
+  .compare-bar { bottom: calc(10px + env(safe-area-inset-bottom)); flex-wrap: wrap; padding: 10px 12px; }
   .compare-selection { flex: 1 1 100%; }
   .compare-actions { flex: 1; justify-content: flex-end; }
   .notice { bottom: 120px; }
@@ -631,7 +671,7 @@ dialog::backdrop { background: rgba(5, 8, 16, .6); backdrop-filter: blur(3px); }
 }
 
 @media (max-width: 380px) {
-  .header-links > a:not(.btn-nav) { display: none; }
+  .header-links > a { display: none; } /* Contribute stays in the footer; the accounts button needs the room. */
   .filter-grid { grid-template-columns: minmax(0, 1fr); }
 }
 

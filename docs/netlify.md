@@ -2,7 +2,7 @@
 
 The static Svelte build, Edge HTTP/SSE forwarding and price reads share one site. Git YAML remains specification authority; CLI/MCP continue to run
 locally from JSR. Conversation state and catalogue tools execute in the browser,
-including ccht Wasm. Anonymous inference uses free Groq and OpenRouter models
+through the ccht browser agent. Anonymous inference uses free Groq and OpenRouter models
 through the chat relay; visitors can connect their own OpenRouter account.
 
 The price Edge function declares its two read routes inline, with `cache: 'manual'`;
