@@ -21,6 +21,7 @@
   - "statement": "Datasheet names Norelsys NS 5730 and NS5731 chips."
     "source_url": "https://media.startech.com/cms/pdfs/st121hd20l_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Norelsys NS5730 + NS5731"
 "hdcp_claims":
   - "statement": "Vendor describes ensured compatibility with HDCP 1.4 and 2.2."
     "scope": "passthrough"

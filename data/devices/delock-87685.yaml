@@ -19,6 +19,7 @@
   - "statement": "Page names VMM2322 as the chipset."
     "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87685/merkmale.html"
     "evidence_type": "manufacturer"
+    "chipset": "VMM2322"
 "hdcp_claims":
   - "statement": "Page states HDCP 1.3 support."
     "scope": "passthrough"

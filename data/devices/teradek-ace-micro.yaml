@@ -16,7 +16,12 @@
   "onboard_encoding": "Uncompressed RF transmission on shared BB3 chipset over 5/6 GHz with auto-frequency switching; no H.264/H.265 output documented"
   "os_support": "Standalone operation; pairs with Bolt 4K, Bolt 6, Bolt 7 and Ace 750 receivers"
   "latency": "Vendor states under 1 millisecond"
-"chipset_claims": []
+"chipset_claims":
+  - "chipset": "Teradek BB3"
+    "statement": "Teradek identifies BB3 as the shared wireless-video chipset in Ace Micro TX and the listed Bolt/Ace systems. This identifies the RF chipset family, not a host capture or H.264/H.265 encoder chip."
+    "source_url": "https://teradek.com/products/ace-micro-tx"
+    "evidence_type": "manufacturer"
+    "checked_at": "2026-10-14"
 "hdcp_claims": []
 "offers": []
 "sources":

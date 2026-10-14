@@ -20,6 +20,7 @@
   - "statement": "Datasheet names an ITE IT6653FN chip."
     "source_url": "https://media.startech.com/cms/pdfs/dvi2dp2_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "ITE IT6653FN"
 "hdcp_claims": []
 "offers": []
 "sources":

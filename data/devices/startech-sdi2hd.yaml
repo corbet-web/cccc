@@ -21,6 +21,7 @@
   - "statement": "Datasheet names a Gennum GV7600 chip."
     "source_url": "https://media.startech.com/cms/pdfs/sdi2hd_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Gennum GV7600"
 "hdcp_claims": []
 "offers": []
 "sources":

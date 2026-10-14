@@ -38,6 +38,7 @@
   - "statement": "Page names GSV2001 plus GL3510 control chips for transmission."
     "source_url": "https://www.acasis.com/products/acasis-thunderbolt-3-quad-hdmi-channel-video-capture-card-compatible-with-mac-os-system-tv004"
     "evidence_type": "manufacturer"
+    "chipset": "GSV2001 + GL3510"
 "hdcp_claims": []
 "offers":
   - "seller": "ACASIS direct"

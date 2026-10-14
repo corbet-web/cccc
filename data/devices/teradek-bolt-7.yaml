@@ -20,7 +20,12 @@
   "audio": "Audio detail not stated in opened vendor sources"
   "os_support": "Standalone operation with Bolt app and manager; wired and 900 MHz-assisted pairing"
   "latency": "Zero-delay wireless video positioning; no seconds figure stated on opened pages"
-"chipset_claims": []
+"chipset_claims":
+  - "chipset": "Teradek BB3"
+    "statement": "The manufacturer explicitly lists Bolt 7 among the systems sharing the BB3 wireless-video chipset with Ace Micro TX. This is a series-level RF chipset identification; it does not establish every 750/1500/MAX board revision or video frontend."
+    "source_url": "https://teradek.com/products/ace-micro-tx"
+    "evidence_type": "manufacturer"
+    "checked_at": "2026-10-14"
 "hdcp_claims": []
 "offers": []
 "sources":
@@ -32,6 +37,11 @@
     "title": "Zero-delay overview with Bolt 7/6/Ace compare (750/1500/5000+ ft ranges, 4Kp60 tiers)"
     "kind": "manufacturer"
     "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/products/ace-micro-tx"
+    "title": "Ace Micro TX shared BB3 chipset compatibility statement"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-14"
+    "notes": "Checked specifically for the BB3 wireless-video chipset claim."
 "notes":
   - "Ranges 750 ft (228 m), 1500 ft and MAX (to 5000 ft/1.5 km); 5 GHz and 6 GHz video bands standard with a separate 900 MHz data pipeline that needs Bolt 7 on both ends."
   - "Backward compatible for video with BB3 systems (Bolt 4K, Bolt 6, current Ace) on 5/6 GHz; not compatible with older BB2 Bolts such as 500/1000/3000."

@@ -21,6 +21,7 @@
   - "statement": "Datasheet names SiFotonics SD1503/SD1513 chips."
     "source_url": "https://media.startech.com/cms/pdfs/st121hd20fxa2_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "SiFotonics SD1503 / SD1513"
 "hdcp_claims":
   - "statement": "Vendor lists the kit as HDMI 2.1 TMDS, HDCP 2.2 and DVI 1.0 compliant."
     "scope": "passthrough"

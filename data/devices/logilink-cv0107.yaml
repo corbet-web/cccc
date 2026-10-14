@@ -18,6 +18,7 @@
   - "statement": "Page states built-in conversion by the AG6200 chipset without reducing the digital-to-analog signal."
     "source_url": "https://web.archive.org/web/20180505104000/http://www.logilink.com:80/Produkte_LogiLink/Kabel_Adapter/HDMI_Konverter/HDMI_zu_VGA_Konverter_CV0107.htm"
     "evidence_type": "manufacturer"
+    "chipset": "AG6200"
 "hdcp_claims":
   - "statement": "Page states HDCP 1.0/1.1/1.2 support."
     "scope": "passthrough"

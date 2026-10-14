@@ -32,6 +32,7 @@
   - "statement": "Datasheet names an Mstar MST3367CMK chip."
     "source_url": "https://media.startech.com/cms/pdfs/echdcap_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Mstar MST3367CMK"
 "hdcp_claims":
   - "statement": "Vendor states the product will not record HDCP protected content."
     "scope": "capture"

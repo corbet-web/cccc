@@ -47,6 +47,7 @@
   - "statement": "The GN-1854 product page describes the GN-1846 as built on the HiSilicon Hi3531A HD encoding chip."
     "source_url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=368&FId=t3:85:3"
     "evidence_type": "manufacturer"
+    "chipset": "HiSilicon Hi3531A"
 "sources":
   - "url": "http://en.gospell.com/prod_view.aspx?TypeId=85&Id=384&FId=t3:85:3"
     "title": "Gospell GN-1846 High-Density H.264 HD Encoder product page"

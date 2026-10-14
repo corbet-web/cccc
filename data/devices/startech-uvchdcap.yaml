@@ -33,6 +33,7 @@
   - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
     "source_url": "https://media.startech.com/cms/pdfs/uvchdcap_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Mstar MST3363CNK-170"
 "hdcp_claims":
   - "statement": "Vendor states the device is HDCP compliant and will not capture copy protected video such as Blu-rays or Mac video output."
     "scope": "capture"

@@ -55,6 +55,7 @@
   - "statement": "Datasheet names ITE IT66021 and IT9323 chips."
     "source_url": "https://media.startech.com/cms/pdfs/4k30-hdmi-capture_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "ITE IT66021 + IT9323"
 "hdcp_claims":
   - "statement": "Vendor states the device is HDCP 1.4 compliant and will not capture copy protected video such as Blu-rays or Mac video output."
     "scope": "capture"

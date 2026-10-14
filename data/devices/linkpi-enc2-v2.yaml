@@ -37,6 +37,7 @@
   - "statement": "Vendor specs name the HI3531DV200 main chip with dual-core ARM Cortex A9 at 1.4 GHz."
     "source_url": "https://linkpi.cn/archives/1503"
     "evidence_type": "manufacturer"
+    "chipset": "HI3531DV200"
 "hdcp_claims":
   - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
     "scope": "capture"

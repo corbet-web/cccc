@@ -20,6 +20,7 @@
   - "statement": "Datasheet names Mstar MST3541-LF and Analog Devices ADV7610 chips."
     "source_url": "https://media.startech.com/cms/pdfs/vga2vid_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Mstar MST3541-LF + Analog Devices ADV7610"
 "hdcp_claims": []
 "offers": []
 "sources":

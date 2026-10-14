@@ -20,6 +20,7 @@
   - "statement": "Datasheet names a MacroSilicon MS9282 chip."
     "source_url": "https://media.startech.com/cms/pdfs/vga2hdu_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "MacroSilicon MS9282"
 "hdcp_claims": []
 "offers": []
 "sources":

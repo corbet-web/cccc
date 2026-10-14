@@ -59,7 +59,19 @@
   "dimensions": "87 x 32 x 13 mm"
   "audio": "HDMI audio stated"
   "uvc_uac": "UVC stated"
-"chipset_claims": []
+"chipset_claims":
+  - "chipset": "ezcap321 (package marking; silicon vendor unknown)"
+    "statement": "Cultists Network's 2022-10-09 review identifies the photographed board as an ezcap 331 Cam Link 4K and reports an ezcap321 package marking, which is visible in the photograph. The underlying silicon vendor and part number are not established. This observation applies to the photographed unit; its hardware revision is not specified."
+    "source_url": "https://cultists.network/9532/ezcap-gamedock-ultra-review/"
+    "evidence_type": "hands_on"
+    "scope": "photographed_unit"
+    "checked_at": "2026-10-14"
+  - "chipset": "ITE IT66021FN"
+    "statement": "The board photograph linked from Cultists Network's ezcap 331 discussion visibly shows an ITE chip marked IT66021FN. This identification is transcribed from the photograph, not from the article's prose or a manufacturer specification. It applies only to the pictured unit; the hardware revision is not specified."
+    "source_url": "https://cultists.network/wp-content/uploads/2022/10/6DAEDBFB-B438-4D31-B3FF-A2EE592D4A50-scaled.jpg"
+    "evidence_type": "hands_on"
+    "scope": "photographed_unit"
+    "checked_at": "2026-10-14"
 "hdcp_claims": []
 "offers": []
 "sources":
@@ -67,6 +79,17 @@
     "title": "ezcap331 Cam Link 4K official product page"
     "kind": "manufacturer"
     "checked_at": "2026-10-11"
+  - "url": "https://cultists.network/9532/ezcap-gamedock-ultra-review/"
+    "title": "Cultists Network: EZCap GameDock Ultra review, including an ezcap 331 board inspection"
+    "kind": "hands_on"
+    "published_at": "2022-10-09"
+    "checked_at": "2026-10-14"
+    "notes": "Used only for the explicitly identified ezcap 331 board and its package markings; GameDock Ultra performance claims are not transferred to this device."
+  - "url": "https://cultists.network/wp-content/uploads/2022/10/6DAEDBFB-B438-4D31-B3FF-A2EE592D4A50-scaled.jpg"
+    "title": "Cultists Network ezcap 331 board photograph: ezcap321 and ITE IT66021FN package markings"
+    "kind": "hands_on"
+    "checked_at": "2026-10-14"
+    "notes": "Photograph inspected at full resolution. Exact board revision and applicability to later units are not established. Image remains hosted by its publisher; it is not redistributed with the catalogue."
 "notes":
   - "A 331P variant with RGB24 recording up to 1080p60 is mentioned but not covered as a separate record."
   - "Brand marketed as ezcap; the company behind it trades as ForwardVideo."

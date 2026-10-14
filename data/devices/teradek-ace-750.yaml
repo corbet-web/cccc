@@ -17,7 +17,12 @@
   "audio": "Embedded HDMI audio transported with video"
   "os_support": "Standalone operation with Bolt app and manager"
   "latency": "Vendor quick-start states uncompressed zero-delay 4Kp30 HDR transport"
-"chipset_claims": []
+"chipset_claims":
+  - "chipset": "Teradek BB3"
+    "statement": "Teradek explicitly identifies the BB3 silicon chip inside Ace 750 and distinguishes it from the older Ace 500 architecture. This is the wireless-video chipset, not a host capture encoder."
+    "source_url": "https://teradek.com/pages/ace"
+    "evidence_type": "manufacturer"
+    "checked_at": "2026-10-14"
 "hdcp_claims": []
 "offers": []
 "sources":
@@ -29,6 +34,11 @@
     "title": "Ace 750 TX and RX system specifications (HDMI 4Kp30, up to 6 receivers, 5/6 GHz bands, Bolt 4K/6 interoperability)"
     "kind": "manufacturer"
     "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/pages/ace"
+    "title": "Ace 750 product page and RF architecture FAQ"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-14"
+    "notes": "Checked specifically for the BB3 wireless-video chipset claim."
 "notes":
   - "Cross-compatible with Bolt 4K and Bolt 6 in 5 GHz and 6 GHz modes."
   - "One TX to up to 6 RX per the system specifications table; the quick-start page states only pairing with multiple receivers."

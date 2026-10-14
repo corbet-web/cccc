@@ -18,6 +18,7 @@
   - "statement": "Page names Lontium LT86104SX as the chipset."
     "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/87497/merkmale.html"
     "evidence_type": "manufacturer"
+    "chipset": "Lontium LT86104SX"
 "hdcp_claims":
   - "statement": "Page states HDCP 1.4 support."
     "scope": "passthrough"

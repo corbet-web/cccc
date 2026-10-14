@@ -37,6 +37,7 @@
   - "statement": "Vendor specs name the Hi3531DV100 main chip."
     "source_url": "https://linkpi.cn/archives/639"
     "evidence_type": "manufacturer"
+    "chipset": "Hi3531DV100"
 "hdcp_claims": []
 "offers": []
 "sources":

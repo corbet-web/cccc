@@ -38,6 +38,7 @@
   - "statement": "Vendor specs name the Hi3531DV100 main chip."
     "source_url": "https://linkpi.cn/archives/681"
     "evidence_type": "manufacturer"
+    "chipset": "Hi3531DV100"
 "hdcp_claims":
   - "statement": "Page carries a generic note that most encoder models support HDCP input (examples PS4 and Blu-ray players); product-specific HDCP behavior is not stated."
     "scope": "capture"
