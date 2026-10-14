@@ -12,7 +12,7 @@ use the generated display overlay.
 Its default endpoint is the same-origin `/api/ai`, resolved to an absolute URL
 before use. An explicit HTTPS base URL remains supported.
 
-The panel is ccht's `AssistantPanel` (`@corbet-labs/ccht` 0.3.0, released package, nothing
+The panel is ccht's `AssistantPanel` (`@corbet-labs/ccht` 0.3.2, released package, nothing
 vendored). It runs the ccht browser agent in the page, renders the conversation, the
 provider settings and the "via <provider> · <model>" line under each answer. C4 supplies
 the providers (`providers.ts`), the tools and instructions (`tools.ts`), the view context,
@@ -80,16 +80,34 @@ restricted quotes in model context or tool activity.
 The page may still display current quotes under their transient source policy.
 Original source records and observations are never mutated by this projection.
 
-The conversation lives in memory in the panel and ends with the page. `AssistantPanel`
-has no way to restore earlier turns (it exposes `onEvent` to observe events, but nothing
-to load them back), so keeping history across reloads would mean re-implementing ccht's
-conversation handling; that is deliberately not done. Follow-up history uses
+Conversations persist in this browser through ccht's `history` option:
+`localStorageHistory('c4.chat', { maxConversations: 20, maxBytes: 1_000_000 })` (`history.ts`,
+values in `strings.chat.history`). The panel saves after every turn, restores the latest
+conversation on load, shows a conversation picker once something is saved and offers an
+Export button that downloads the conversation as JSON. The export snapshot comes from
+ccht's JavaScript fold: `conversationModel` is deliberately not passed, because that
+would ship the Wasm model in the page again. Quota or disabled storage never breaks the
+chat; the panel shows a one-line notice and keeps the conversation in memory.
+
+`persistFilter` (`createPersistFilter`) runs for every event before it is saved or
+exported. It applies the rule above to tool results: any `tool_call_update` whose output
+holds a price observation that is not history-safe (no display permission, no history
+permission, or a source-policy expiry at all, nested or in truncated tool text) keeps its
+place in the stream but its output is replaced by a notice. The tools already project
+prices with `historySafe`, so this is a second line of defence in front of storage and the
+export; every other event is kept unchanged. Assistant prose is not rewritten.
+`ChatPanel` removes the transcript key `cccc.chat.v1` of the chat before ccht 0.3 once on
+load (`removeObsoleteTranscript`); nothing reads it any more. Follow-up history uses
 `historyFromTurns` over the completed turns; cancellation aborts the browser request and
-ends the turn as cancelled; a failed delivery is never replayed automatically. Earlier
-transcripts stored under `cccc.chat.v1` by the previous chat are no longer read.
+ends the turn as cancelled; a failed delivery is never replayed automatically.
+
+The panel runs with `accountControls={false}`: Connect, Connected and Disconnect live in
+the header's Accounts panel only; the chat settings keep the "Allow models billed to my
+account" consent. Every label of the panel and of the provider settings is set in
+`strings.chat` (`copy`, `picker`), so the English wording is C4's own.
 
 Library source and notices: [ccht](https://git.corbet.ch/corbet-foss/ccht),
-[published package](https://www.npmjs.com/package/@corbet-labs/ccht/v/0.3.0).
+[published package](https://www.npmjs.com/package/@corbet-labs/ccht/v/0.3.2).
 ccht is LGPL-3.0-only WITH LGPL-3.0-linking-exception and is used unmodified.
 Deno cannot run the TypeScript the npm package ships, so `deno.json` maps the entry
 points to the identical JSR release for tests; the Vite build resolves the npm package.

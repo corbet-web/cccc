@@ -7,6 +7,7 @@
   import type { Entry } from '../filters.ts';
   import type { PriceSnapshot } from '../prices.ts';
   import { strings } from '../strings.ts';
+  import { chatHistory, createPersistFilter, removeObsoleteTranscript } from './history.ts';
   import { markdown } from './markdown.ts';
   import type { ChatProviders } from './providers.ts';
   import { chatInstructions, chatToolSource, createChatTools, type ChatContext } from './tools.ts';
@@ -24,6 +25,10 @@
   let errorCode = $state('');
   /** The provider choice stays in this tab when browser storage is disabled. */
   const storage = (() => { try { return localStorage; } catch { return undefined; } })();
+  // Conversations persist in this browser; restricted price data never reaches the saved history or the export.
+  // The JavaScript fold builds the export snapshot, so the Wasm model stays out of the page.
+  const history = chatHistory();
+  const persistFilter = createPersistFilter();
 
   // Tools read the compact index and single device files; the current view is read at the moment the agent asks.
   const tools = chatToolSource(async () => {
@@ -45,7 +50,7 @@
     await tick();
     await panel?.refresh();
   }
-  onMount(() => { void syncRelay(); });
+  onMount(() => { removeObsoleteTranscript(storage); void syncRelay(); });
   function onEvent(wire: WireEvent) {
     if (wire.event.kind === 'error') errorCode = wire.event.code;
     else if (wire.event.kind === 'completed') errorCode = '';
@@ -55,7 +60,8 @@
 <div class="catalogue-chat">
   <AssistantPanel bind:this={panel} providers={offered} {tools} instructions={chatInstructions} {contextLine}
     agentOptions={{ maxOutputTokens: 2048, rateLimitRetries: 2 }} bind:open onOpenChange={value => { if (value) void syncRelay(); }}
-    panelId="catalogue-chat-panel" copy={t.copy} {doorPrompt} mcpUrl={t.mcpUrl} mcpName={t.mcpName}
+    panelId="catalogue-chat-panel" copy={t.copy} pickerLabels={t.picker} accountControls={false}
+    {history} {persistFilter} {doorPrompt} mcpUrl={t.mcpUrl} mcpName={t.mcpName}
     {accounts} {storage} storageKey={t.storageKey} {onEvent}>
     {#snippet messageBody(message)}
       {#if message.role === 'assistant'}
@@ -87,7 +93,4 @@
   .catalogue-chat :global(.ccht-chat-kicker) { display: none; }
   .catalogue-chat :global(.ccht-chat-status > span:not([role])) { display: none; }
   .catalogue-chat :global(.ccht-chat-message) { min-width: 0; }
-  /* Signing in and out belongs to the Accounts button in the header; the settings only choose among providers. */
-  .catalogue-chat :global(.ccht-provider[data-state='needs_sign_in'] .ccht-provider-action),
-  .catalogue-chat :global(.ccht-provider-connected .ccht-provider-action) { display: none; }
 </style>

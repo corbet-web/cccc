@@ -5,6 +5,10 @@ function permitted(observation: PriceObservation, now: number, historySafe: bool
   if (!publicObservation(observation, now, historySafe)) return false;
   return !historySafe || observation.source_policy?.expires_at == null;
 }
+/** The rule behind persistent chat: display and history are permitted and the quote never expires. */
+export function historySafeObservation(observation: PriceObservation, now: number): boolean {
+  return permitted(observation, now, true);
+}
 /** Validate latest responses before policy projection; a malformed source never becomes repaired evidence. */
 export function publicPricesSnapshot(value: unknown, knownIds: ReadonlySet<string>, now: number, historySafe = false): PriceSnapshot {
   validatePriceSnapshot(value);

@@ -12,7 +12,20 @@ let loaded:(()=>void)|undefined;
 let seq=0;const pending=new Map<number,{resolve:(r:any)=>void;reject:(r:any)=>void;timer:ReturnType<typeof setTimeout>}>();
 const errors:unknown[]=[];
 let fulfillPrices:string|null=null;
-ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Page.loadEventFired')loaded?.();if(m.method==='Fetch.requestPaused'){const params:Record<string,unknown>=fulfillPrices===null?{requestId:m.params.requestId}:{requestId:m.params.requestId,responseCode:200,responseHeaders:[{name:'content-type',value:'application/json'}],body:Buffer.from(fulfillPrices).toString('base64')};ws.send(JSON.stringify({id:++seq,method:fulfillPrices===null?'Fetch.continueRequest':'Fetch.fulfillRequest',params}))}if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
+/** A stub provider for the chat: the free Pollinations endpoints answer from this fixture instead of the Internet. */
+let chatStub=false;
+const stubAnswer='Fixture answer: the card records 4K60.';
+const stubFor=(url:string):{type:string;body:string}|null=>{
+ if(fulfillPrices!==null&&url.includes('/api/v1/prices'))return {type:'application/json',body:fulfillPrices};
+ if(!chatStub)return null;
+ if(url==='https://text.pollinations.ai/models')return {type:'application/json',body:JSON.stringify([{name:'openai/gpt-oss-20b',description:'GPT-OSS 20B',tier:'anonymous',tools:true}])};
+ if(url.startsWith('https://text.pollinations.ai/openai')){
+  const chunk=(delta:unknown,finish_reason:string|null=null)=>'data: '+JSON.stringify({id:'fixture',model:'openai/gpt-oss-20b',created:1,object:'chat.completion.chunk',choices:[{index:0,delta,finish_reason}]})+'\n\n';
+  return {type:'text/event-stream',body:chunk({content:stubAnswer})+chunk({},'stop')+'data: [DONE]\n\n'};
+ }
+ return null;
+};
+ws.onmessage=message=>{const m=JSON.parse(String(message.data));if(m.method==='Page.loadEventFired')loaded?.();if(m.method==='Fetch.requestPaused'){const stub=m.params.request.method==='OPTIONS'&&chatStub?{type:'text/plain',body:''}:stubFor(m.params.request.url);const params:Record<string,unknown>=stub===null?{requestId:m.params.requestId}:{requestId:m.params.requestId,responseCode:200,responseHeaders:[{name:'content-type',value:stub.type},{name:'access-control-allow-origin',value:'*'},{name:'access-control-allow-headers',value:'*'},{name:'access-control-allow-methods',value:'GET,POST,OPTIONS'}],body:Buffer.from(stub.body).toString('base64')};ws.send(JSON.stringify({id:++seq,method:stub===null?'Fetch.continueRequest':'Fetch.fulfillRequest',params}))}if(m.method==='Runtime.exceptionThrown')errors.push(m.params);if(m.id&&pending.has(m.id)){const p=pending.get(m.id)!;clearTimeout(p.timer);pending.delete(m.id);m.error?p.reject(m.error):p.resolve(m.result)}};
 const call=(method:string,params:Record<string,unknown>={})=>new Promise<any>((resolve,reject)=>{const id=++seq,timer=setTimeout(()=>{pending.delete(id);reject(new Error(`CDP timeout ${method}`))},90000);pending.set(id,{resolve,reject,timer});ws.send(JSON.stringify({id,method,params}))});
 const evaluate=async(expression:string)=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(JSON.stringify(r.exceptionDetails));return r.result.value};
 async function dimensions(width:number,height:number){await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<700});await evaluate('new Promise(r=>setTimeout(r,150))')}
@@ -179,6 +192,40 @@ try{
  assert.equal(await evaluate('[...document.querySelectorAll(".ccht-assistant .ccht-provider-action")].filter(el=>el.getClientRects().length).length'),0,'account controls are still part of the chat settings');
  await evaluate('document.querySelector(".ccht-assistant input[name=ccht-provider][value=pollinations]").click()');await settle();
  await shot('chat-desktop');await click('.ccht-dock-close');
+ // Conversation history: one stubbed turn is saved, survives a reload and can be exported; the old transcript key is removed once.
+ await evaluate('Object.keys(localStorage).filter(key=>key.startsWith("c4.chat:")).forEach(key=>localStorage.removeItem(key));localStorage.setItem("cccc.chat.v1","[]")');
+ chatStub=true;await call('Fetch.enable',{patterns:[{urlPattern:'https://text.pollinations.ai/*'}]});
+ const reload=async()=>{const done=new Promise<void>((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('Reload timeout')),15000);loaded=()=>{clearTimeout(timeout);resolve()}});await call('Page.reload');await done;loaded=undefined};
+ const openChat=async()=>{await waitFor('document.querySelector(".ccht-dock-tab")','The chat tab did not appear');await click('.ccht-dock-tab');await waitFor('document.querySelector(".ccht-dock-panel[data-open=true]")','Chat did not open')};
+ await reload();await openChat();
+ assert.equal(await evaluate('localStorage.getItem("cccc.chat.v1")'),null,'the old transcript key was not removed on load');
+ assert.equal(await evaluate('document.querySelectorAll(".ccht-assistant-export").length'),0,'Export is offered before there is a conversation');
+ await waitFor('(()=>{const t=document.querySelector(".ccht-chat-composer textarea");return t&&!t.disabled})()','The chat composer did not become ready');
+ await evaluate('document.querySelector(".ccht-chat-composer textarea").focus()');
+ await call('Input.insertText',{text:'Which card records 4K60?'});await settle();
+ await evaluate('document.querySelector(".ccht-chat-composer").requestSubmit()');
+ await waitFor(`document.querySelector(".catalogue-chat")?.textContent.includes(${JSON.stringify(stubAnswer)})`,'The stubbed answer did not arrive');
+ await waitFor('document.querySelector(".ccht-assistant-export")','Export is not offered after a turn');
+ assert(await evaluate('document.querySelector(".ccht-assistant-export").getClientRects().length>0'),'the Export button is not visible');
+ assert(await evaluate('Object.keys(localStorage).some(key=>key.startsWith("c4.chat:c:"))'),'the conversation was not saved under c4.chat');
+ await evaluate('new Promise(r=>setTimeout(r,500))');
+ await reload();await openChat();
+ await waitFor(`document.querySelector(".catalogue-chat")?.textContent.includes(${JSON.stringify(stubAnswer)})`,'The conversation was not restored after a reload');
+ assert(await evaluate('document.querySelector(".catalogue-chat").textContent.includes("Which card records 4K60?")'),'the restored conversation lost the question');
+ await shot('chat-restored');
+ // Export hands the conversation to a download; capture the blob instead of writing a file.
+ await evaluate('window.__exported=null;const create=URL.createObjectURL.bind(URL);URL.createObjectURL=blob=>{blob.text().then(text=>{window.__exported=text});return create(blob)}');
+ await click('.ccht-assistant-export');
+ await waitFor('window.__exported!==null','Export did not produce a download');
+ const exported=JSON.parse(await evaluate('window.__exported'));
+ assert.equal(exported.format,'ccht.conversation');assert(exported.events.length>0,'the export holds no events');
+ assert(JSON.stringify(exported).includes(stubAnswer),'the export lacks the answer');
+ // The account sign-in belongs to the header button: the chat settings hold no Connect, Disconnect or Connected control.
+ await click('.ccht-assistant-settings:not(.ccht-assistant-export)');
+ assert.equal(await evaluate('document.querySelectorAll(".ccht-assistant .ccht-provider-action").length'),0,'account buttons are part of the chat settings');
+ await evaluate('Object.keys(localStorage).filter(key=>key.startsWith("c4.chat:")).forEach(key=>localStorage.removeItem(key))');
+ chatStub=false;await call('Fetch.disable');
+ await click('.ccht-dock-close');await evaluate('scrollTo(0,0)');
  // On a phone the chat is a full-screen sheet and the accounts panel opens over the page.
  await dimensions(375,812);
  assert(await evaluate('document.documentElement.scrollWidth<=window.innerWidth'),'the header overflows at 375px');
@@ -200,5 +247,5 @@ try{
  await idle();assert(await evaluate('document.querySelectorAll("#results [role=row][data-id]").length>0'),'no rows with live prices');
  fulfillPrices=null;await call('Fetch.disable');
  assert.deepEqual(errors,[]);
- console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, a live price feed, the accounts button and panel, the chat as a full-screen sheet on a phone, 1440/375/320px layouts; no runtime exceptions.');
+ console.log('Browser checks passed: prerendered rows, virtual list (DOM budget, ARIA table, keyboard paging), worker-backed filters, details, comparison, reset, price controls, deep links, lazy index/detail loading without a snapshot, country/language persistence, a live price feed, the accounts button and panel, the chat as a full-screen sheet on a phone, a stubbed chat turn restored after a reload with an Export download and no account buttons in the chat settings, 1440/375/320px layouts; no runtime exceptions.');
 }finally{if(originalPreferences!==undefined){try{await evaluate(originalPreferences===null?'localStorage.removeItem("cccc.preferences.v1")':`localStorage.setItem("cccc.preferences.v1",${JSON.stringify(originalPreferences)})`)}catch{/* Target may already be unavailable. */}}ws.close();await fetch(endpoint+'/json/close/'+target.id)}

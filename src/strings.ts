@@ -35,17 +35,25 @@ export const strings = {
     rowCount: (shown: number, total: number) => `${shown} of ${total} records`,
     possibleLeads: (count: number) => ` · ${count} possible leads`,
   },
-  /** The catalogue chat (ccht AssistantPanel); unlisted wording comes from the library's neutral defaults. */
+  /** The catalogue chat (ccht AssistantPanel); every label the panel shows is set here. */
   chat: {
     mcpUrl: 'https://c4.corbet.ch/mcp',
     mcpName: 'cccc',
     storageKey: 'cccc.chat.provider.v1',
+    /** Conversation history in this browser (ccht localStorageHistory); the key is C4's own, the limits keep it small. */
+    history: { key: 'c4.chat', maxConversations: 20, maxBytes: 1_000_000 },
+    /** The transcript key of the chat before ccht 0.3: nothing reads it any more, so it is removed once on load. */
+    obsoleteTranscriptKey: 'cccc.chat.v1',
+    /** Replaces tool output that must not be kept in saved history or in the export. */
+    withheldFromHistory: 'Withheld: this price data may not be kept in history or exports.',
     copy: {
-      kicker: 'cccc',
+      kicker: 'C4',
       title: 'Catalogue chat',
       tabLabel: 'Chat',
       tabSummary: 'catalogue',
       closeLabel: 'Close chat',
+      closeText: 'Close',
+      openLabel: (title: string, summary: string) => (summary ? `Open ${title}: ${summary}` : `Open ${title}`),
       composerLabel: 'Your question',
       composerPlaceholder: 'Compare devices, modes, prices or evidence…',
       sendLabel: 'Send',
@@ -55,8 +63,65 @@ export const strings = {
       newConversationLabel: 'New',
       settingsLabel: 'Settings',
       privacyNotice: 'Questions and the catalogue data the assistant reads go to the selected provider.',
-      mcpSummary: 'Use cccc in your own assistant (MCP)',
+      servedBy: (served: string) => `via ${served}`,
+      tokensLabel: (tokens: number) => `${tokens.toLocaleString('en')} tokens`,
+      doorsLabel: 'Ask your own assistant:',
+      copyPrompt: 'Copy prompt',
+      mcpSummary: 'Use C4 in your own assistant (MCP)',
+      mcpCopy: 'Copy address',
+      checking: 'Checking providers…',
       unavailable: 'No chat provider is available. Open Settings to choose one.',
+      connectFailed: 'Could not start the connection.',
+      prepareFailed: 'The download could not be completed.',
+      exportLabel: 'Export',
+      exportFailed: 'The conversation could not be exported.',
+      historyUnavailable: 'History could not be saved in this browser. This conversation stays in this tab only.',
+      moreLabel: 'More',
+      interrupted: 'This answer was interrupted.',
+      incompleteAnswer: 'The answer ended unexpectedly.',
+      answerFailed: 'The assistant could not answer.',
+      you: 'You',
+      stop: 'Stop',
+      copyMessage: 'Copy',
+      copied: 'Copied',
+      showActivity: 'Show activity',
+      reasoning: 'Reasoning',
+      plan: 'Plan',
+      conversationPicker: 'Conversation',
+      untitled: 'Untitled conversation',
+      messagesLabel: (title: string) => `${title} messages`,
+      contextUsage: (used: number, size: number | undefined) =>
+        `Context: ${used.toLocaleString('en')} / ${size === undefined ? '?' : size.toLocaleString('en')} tokens`,
+      permissionsPending: (ids: string[]) => `${ids.length} ${ids.length === 1 ? 'permission request' : 'permission requests'} pending: ${ids.join(', ')}`,
+      toolPending: 'pending',
+      errorLine: (error: { code: string; message: string }) => `${error.code}: ${error.message}`,
+      status: {
+        streaming: 'Responding…',
+        awaiting_permission: 'Needs approval',
+        completed: 'Done',
+        cancelled: 'Stopped',
+        refused: 'Declined',
+        failed: 'Failed',
+      },
+    },
+    /** The provider settings inside the chat; account sign-in lives in the header Accounts button. */
+    picker: {
+      legend: 'Assistant',
+      model: 'Model',
+      download: 'Download and use',
+      connect: 'Connect account',
+      disconnect: 'Disconnect',
+      allowPaid: 'Allow models billed to my account',
+      connected: 'Connected',
+      downloadProgress: 'Download progress',
+      downloadNote: (download: { approxMB?: number; memoryMB?: number; cached?: boolean }) => {
+        const size = (mb: number) => (mb >= 1000 ? `${(mb / 1000).toFixed(1)} GB` : `${Math.round(mb)} MB`);
+        return [
+          download.approxMB ? `Downloads about ${size(download.approxMB)} to this device` : 'Downloads a model to this device',
+          download.memoryMB ? `and needs about ${size(download.memoryMB)} of memory` : '',
+          download.cached ? '(already downloaded once)' : '',
+        ].filter(Boolean).join(' ') + '.';
+      },
     },
     /** One line under the conversation: what the assistant can currently see. */
     viewSummary: (selected: number, visible: number, checkedAt: string) =>
