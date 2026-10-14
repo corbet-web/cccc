@@ -28,22 +28,22 @@
   },
   "license": "FSL-1.1-ALv2",
   "dependencies": {
-    "@corbet-labs/ccht": "^0.3.0",
+    "@corbet-labs/ccht": "^0.3.2",
     "@modelcontextprotocol/server": "^2.3.1",
+    "@netlify/blobs": "11.1.4",
+    "@netlify/edge-functions": "4.0.2",
+    "@netlify/functions": "6.0.2",
     "ajv": "^8.20.0",
     "commander": "^15.0.0",
     "countries-and-timezones": "^3.10.0",
     "diff": "^9.0.0",
     "dompurify": "^3.4.16",
+    "iso-3166": "4.4.0",
     "jmespath": "^0.16.0",
+    "linkedom": "0.18.13",
     "marked": "^18.1.0",
-    "zod": "^4.6.5",
     "virtua": "^0.53.5",
     "yaml": "^2.9.1",
-    "@netlify/blobs": "11.1.4",
-    "@netlify/functions": "6.0.2",
-    "@netlify/edge-functions": "4.0.2",
-    "linkedom": "0.18.13",
-    "iso-3166": "4.4.0"
+    "zod": "^4.6.5"
   }
 }

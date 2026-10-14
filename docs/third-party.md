@@ -3,7 +3,7 @@
 The browser uses `@corbet-labs/ccht` 0.3.0, licensed
 `LGPL-3.0-only WITH LGPL-3.0-linking-exception`. Its browser agent, providers and Svelte components
 (assistant panel, accounts button and panel) are used without modification. Complete package source,
-build instructions and notices are included in the [published package](https://registry.npmjs.org/@corbet-labs/ccht/-/ccht-0.3.0.tgz).
+build instructions and notices are included in the [published package](https://registry.npmjs.org/@corbet-labs/ccht/-/ccht-0.3.2.tgz).
 Upstream source is [corbet-foss/ccht](https://git.corbet.ch/corbet-foss/ccht).
 
 The site serves the unmodified license and upstream dependency notices under
