@@ -7,8 +7,7 @@ import { filteredSearchSchema } from '../core/catalogue.ts';
 import { searchEntries, selectedDevices } from '../core/catalogue.ts';
 import { publicDatasetPrices, publicDevicePrices } from '../core/prices.ts';
 import { createCatalogueTools } from '../core/tools.ts';
-import type { LocalTool } from '../vendor/ccht/tools/local.ts';
-import { ToolError } from '../vendor/ccht/agent/errors.ts';
+import { ToolError, type LocalTool } from '@corbet-labs/ccht/tools';
 import type { ChatContext } from './transport.ts';
 
 export const chatInstructions = `You help compare capture hardware using the cccc catalogue.

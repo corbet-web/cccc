@@ -1,8 +1,8 @@
 {
   "version": "5",
   "specifiers": {
-    "npm:@corbet-labs/ccht@~0.2.10": "0.2.10_svelte@5.57.2",
-    "npm:@mlc-ai/web-llm@~0.2.86": "0.2.86",
+    "jsr:@corbet-labs/ccht@0.3.0": "0.3.0",
+    "npm:@corbet-labs/ccht@0.3": "0.3.0_svelte@5.57.2",
     "npm:@modelcontextprotocol/client@^2.3.1": "2.3.1",
     "npm:@modelcontextprotocol/server@*": "2.3.1",
     "npm:@modelcontextprotocol/server@^2.3.1": "2.3.1",
@@ -34,9 +34,14 @@
     "npm:zod@4.6.5": "4.6.5",
     "npm:zod@^4.6.5": "4.6.5"
   },
+  "jsr": {
+    "@corbet-labs/ccht@0.3.0": {
+      "integrity": "06458de2e326bc57023f0dfa7798a517fa822cd67ff0b3f5f33a33e5a4f3a844"
+    }
+  },
   "npm": {
-    "@corbet-labs/ccht@0.2.10_svelte@5.57.2": {
-      "integrity": "sha512-+knylURndWRmLLgFrmk/ZeDHcijEgoWrf9KiJScOknuGnxEHMS4RbNfE9cPAxnKT5ML/Fbv0aVflDeX955/NKQ==",
+    "@corbet-labs/ccht@0.3.0_svelte@5.57.2": {
+      "integrity": "sha512-YJD+HHna6nMJDvIclWjF4OM44RUdNZ+YxE1nidexDzyKRaD+02KiFD9xDV3JzMk4Z/s1aXx854Mr2ARiqZYDaQ==",
       "dependencies": [
         "svelte"
       ]
@@ -76,12 +81,6 @@
       "dependencies": [
         "@jridgewell/resolve-uri",
         "@jridgewell/sourcemap-codec"
-      ]
-    },
-    "@mlc-ai/web-llm@0.2.86": {
-      "integrity": "sha512-plciXBCYtY7iTKHzEcsqOfSO+s5u8NqMYFPnHmRbsN8CEdKcolgXIoGLPbzO6FtJHV43m7YP00x6qQ6Kb8CJJw==",
-      "dependencies": [
-        "loglevel"
       ]
     },
     "@modelcontextprotocol/client@2.3.1": {
@@ -780,9 +779,6 @@
     "locate-character@3.0.0": {
       "integrity": "sha512-SW13ws7BjaeJ6p7Q6CO2nchbYEc3X3J6WrmTTDto7yMPqVSZTUyY5Tjbid+Ab8gLnATtygYtiDIJGQRRn2ZOiA=="
     },
-    "loglevel@1.9.2": {
-      "integrity": "sha512-HgMmCqIJSAKqo68l0rS2AanEWfkxaZ5wNiEFb5ggm08lDs9Xl2KxBlX3PTcaD2chBM1gXAYf491/M2Rv8Jwayg=="
-    },
     "magic-string@0.30.21": {
       "integrity": "sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==",
       "dependencies": [
@@ -1051,7 +1047,7 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:@mlc-ai/web-llm@~0.2.86",
+      "jsr:@corbet-labs/ccht@0.3.0",
       "npm:@modelcontextprotocol/client@^2.3.1",
       "npm:@modelcontextprotocol/server@^2.3.1",
       "npm:@netlify/blobs@11.1.4",
@@ -1070,7 +1066,7 @@
     ],
     "packageJson": {
       "dependencies": [
-        "npm:@corbet-labs/ccht@~0.2.10",
+        "npm:@corbet-labs/ccht@0.3",
         "npm:@modelcontextprotocol/client@^2.3.1",
         "npm:@modelcontextprotocol/server@^2.3.1",
         "npm:@netlify/blobs@11.1.4",

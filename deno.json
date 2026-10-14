@@ -11,6 +11,12 @@
   },
   "nodeModulesDir": "auto",
   "imports": {
+    "@corbet-labs/ccht/agent": "jsr:@corbet-labs/ccht@0.3.0/agent",
+    "@corbet-labs/ccht/tools": "jsr:@corbet-labs/ccht@0.3.0/tools",
+    "@corbet-labs/ccht/providers": "jsr:@corbet-labs/ccht@0.3.0/providers",
+    "@corbet-labs/ccht/handoff": "jsr:@corbet-labs/ccht@0.3.0/handoff",
+    "@corbet-labs/ccht/assistant": "jsr:@corbet-labs/ccht@0.3.0/assistant",
+    "@corbet-labs/ccht/accounts": "jsr:@corbet-labs/ccht@0.3.0/accounts",
     "@modelcontextprotocol/server": "npm:@modelcontextprotocol/server@^2.3.1",
     "@modelcontextprotocol/server/": "npm:@modelcontextprotocol/server@^2.3.1/",
     "@modelcontextprotocol/client": "npm:@modelcontextprotocol/client@^2.3.1",
@@ -27,8 +33,7 @@
     "@netlify/functions": "npm:@netlify/functions@6.0.2",
     "@netlify/edge-functions": "npm:@netlify/edge-functions@4.0.2",
     "linkedom": "npm:linkedom@0.18.13",
-    "iso-3166": "npm:iso-3166@4.4.0",
-    "@mlc-ai/web-llm": "npm:@mlc-ai/web-llm@^0.2.86"
+    "iso-3166": "npm:iso-3166@4.4.0"
   },
   "compilerOptions": {
     "strict": true,

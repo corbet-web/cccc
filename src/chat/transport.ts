@@ -1,5 +1,5 @@
 import type { WireEvent } from '@corbet-labs/ccht';
-import type { ProviderEntry } from '../vendor/ccht/providers/inspect.ts';
+import type { ProviderEntry } from '@corbet-labs/ccht/providers';
 
 /** IDs describe the current catalogue view for browser-owned, read-only tools. */
 export interface ChatContext {

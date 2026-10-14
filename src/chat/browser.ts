@@ -1,10 +1,7 @@
 import type { WireEvent } from '@corbet-labs/ccht';
-import { createBrowserAgent, historyFromTurns } from '../vendor/ccht/agent/index.ts';
-import { builtin, openrouter, pollinations } from '../vendor/ccht/providers/index.ts';
-import { inspectProviders, type ProviderEntry } from '../vendor/ccht/providers/inspect.ts';
-import { openAiStream } from '../vendor/ccht/providers/openai.ts';
-import { localTools } from '../vendor/ccht/tools/local.ts';
-import type { ModelInfo, ModelProvider, ProviderAvailability } from '../vendor/ccht/agent/types.ts';
+import { createBrowserAgent, historyFromTurns, type ModelInfo, type ModelProvider, type ProviderAvailability } from '@corbet-labs/ccht/agent';
+import { builtin, inspectProviders, openAiStream, openrouter, pollinations, type ProviderEntry } from '@corbet-labs/ccht/providers';
+import { localTools } from '@corbet-labs/ccht/tools';
 import type { Dataset } from '../model.ts';
 import type { PriceSnapshot } from '../prices.ts';
 import type { ConversationFactory } from './state.ts';

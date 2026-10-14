@@ -4,9 +4,9 @@
   import wasmUrl from '@corbet-labs/ccht/ccht_bg.wasm?url';
   import Dock from '@corbet-labs/ccht/components/Dock.svelte';
   import ChatDock from '@corbet-labs/ccht/components/ChatDock.svelte';
-  import ProviderPicker from '../vendor/ccht/components/ProviderPicker.svelte';
-  import { pendingCallback } from '../vendor/ccht/providers/openrouter-oauth.ts';
-  import { assistantLinks, mcpConnector } from '../vendor/ccht/handoff.ts';
+  import ProviderPicker from '@corbet-labs/ccht/components/ProviderPicker.svelte';
+  import { pendingCallback } from '@corbet-labs/ccht/providers';
+  import { assistantLinks, mcpConnector } from '@corbet-labs/ccht/handoff';
   import type { Dataset, Device } from '../model.ts';
   import type { Entry } from '../filters.ts';
   import type { PriceSnapshot } from '../prices.ts';

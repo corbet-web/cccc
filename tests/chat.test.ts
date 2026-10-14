@@ -5,7 +5,7 @@ import { createConversation } from '@corbet-labs/ccht';
 import { browserTransport } from '../src/chat/browser.ts';
 import { ChatController, chatMessages } from '../src/chat/state.ts';
 import { createChatTools } from '../src/chat/tools.ts';
-import type { LocalTool } from '../src/vendor/ccht/tools/local.ts';
+import type { LocalTool } from '@corbet-labs/ccht/tools';
 import type { PriceSnapshot, PriceObservation } from '../src/prices.ts';
 import type { ChatContext } from '../src/chat/transport.ts';
 import type { Dataset, Device } from '../src/model.ts';
