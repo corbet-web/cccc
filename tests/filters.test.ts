@@ -5,11 +5,40 @@ import {readFileSync} from 'node:fs';
 import {prepare,query,defaults,modeFormats,modePaths,peak, type State} from '../src/filters.ts';
 import {modeLabel,type Dataset} from '../src/model.ts';
 import {priceSummary} from '../src/render.ts';
+import {groups} from '../src/controls.ts';
 const data=(await loadCatalogue('data')).data as Dataset;
 const entries=prepare(data.devices);
 const find=(change:Partial<State>)=>query(entries,{...defaults,...change});
 const has=(rows:ReturnType<typeof find>,id:string)=>rows.some(r=>r.entry.device.id===id);
 test('default and reset preserve every device and partial lead',()=>assert.equal(find({}).length,data.devices.length));
+test('chip selection matches the recorded part exactly and combines with device filters',()=>{
+ const rows=find({chip:'MacroSilicon MS2130',category:'usb_capture'});
+ assert(has(rows,'hagibis-uhc07p'));
+ assert(has(rows,'hagibis-uhc10'));
+ assert(!has(rows,'hagibis-uhc08')); // MS2130S is a different part.
+ assert(!has(rows,'macrosilicon-ms2130')); // Reference platform, not a USB product.
+ assert(!has(rows,'ezcap-401')); // An unknown chip is not a match.
+ assert(has(find({chip:'MacroSilicon MS2130',chipset:true}),'hagibis-uhc07p'));
+ assert.equal(find({chip:'nonexistent-chip'}).length,0);
+ assert(has(find({chip:''}),'ezcap-401'));
+});
+test('chip options preserve qualified labels and ignore unknowns and incidental mentions',()=>{
+ const device=structuredClone(data.devices.find(d=>d.id==='ezcap-401')!);
+ device.chipset_claims=[
+  {chipset:' EJ511 + unspecified HDMI-TRX ',statement:'Reference platform only'},
+  {chipset:'EJ511 + unspecified HDMI-TRX',statement:'Repeated source'},
+  ...['Unknown','Unspecified','Not established','   '].map(chipset=>({chipset,statement:'Unknown part'})),
+  {statement:'A related model mentions MS2130; this device has no identification'},
+ ];
+ device.notes.push('MS2130');
+ const records=prepare([device]);
+ const options=groups([device]).flatMap(group=>group.controls).find(control=>control.key==='chip')!.options;
+ assert.deepEqual(options,[['','All chips'],['EJ511 + unspecified HDMI-TRX','EJ511 + unspecified HDMI-TRX']]);
+ assert.equal(query(records,{...defaults,chip:'EJ511 + unspecified HDMI-TRX'}).length,1);
+ assert.equal(query(records,{...defaults,chip:'EJ511'}).length,0);
+ assert.equal(query(records,{...defaults,chip:'MS2130'}).length,0);
+ assert.equal(query(records,{...defaults,search:'MS2130'}).length,1);
+});
 test('an unknown 4K frame rate remains unknown rather than zero or a lower capture tier',()=>{
  const device=structuredClone(data.devices.find(d=>d.id==='ezcap-401')!);
  device.specs.capture_modes=[{width:3840,height:2160,fps:null,format:'NV12',source_url:device.sources[0].url}];

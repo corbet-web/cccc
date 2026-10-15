@@ -29,6 +29,7 @@
   - "statement": "Page names an MS2130 high-performance chip."
     "source_url": "https://www.acasis.com/products/acasis-4k-hdmi-capture-card-usb-3-0-hdmi-to-usb-a-c-1080p-60fps-vc-002"
     "evidence_type": "manufacturer"
+    "chipset": "MS2130"
 "hdcp_claims": []
 "offers":
   - "seller": "ACASIS direct"

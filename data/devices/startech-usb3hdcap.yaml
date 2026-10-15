@@ -46,6 +46,7 @@
   - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
     "source_url": "https://media.startech.com/cms/pdfs/usb3hdcap_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Mstar MST3363CNK-170"
 "hdcp_claims":
   - "statement": "Vendor states the device will not record digitally encrypted content."
     "scope": "capture"

@@ -31,6 +31,7 @@
   - "statement": "Datasheet names an Mstar MST3363CNK-170 chip."
     "source_url": "https://media.startech.com/cms/pdfs/usbc2dvcapro_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Mstar MST3363CNK-170"
 "hdcp_claims": []
 "offers": []
 "sources":

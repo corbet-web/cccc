@@ -45,6 +45,7 @@
   - "statement": "Datasheet names an Analog Devices ADV7513 chip."
     "source_url": "https://media.startech.com/cms/pdfs/usb2hdcaps_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Analog Devices ADV7513"
 "hdcp_claims":
   - "statement": "Vendor states the device will not record digitally encrypted content."
     "scope": "capture"

@@ -42,6 +42,7 @@
   - "statement": "Datasheet names an EM28281 chip."
     "source_url": "https://media.startech.com/cms/pdfs/svid2usb232_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "EM28281"
 "hdcp_claims": []
 "offers": []
 "sources":

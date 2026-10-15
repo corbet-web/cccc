@@ -36,6 +36,7 @@
   - "statement": "Vendor page names the HiSilicon Hi3519V101 HD encoding chip."
     "source_url": "https://web.archive.org/web/20191205173602/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=369&FId=t3:85:3"
     "evidence_type": "manufacturer"
+    "chipset": "HiSilicon Hi3519V101"
 "sources":
   - "url": "https://web.archive.org/web/20191205173602/http://en.gospell.com/prod_view.aspx?TypeId=85&Id=369&FId=t3:85:3"
     "title": "Archived Gospell GN-1866 Multi-Channel HEVC Encoder product page"

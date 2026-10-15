@@ -20,6 +20,7 @@
   - "statement": "Datasheet names an MSTAR MST35H1-LF chip."
     "source_url": "https://media.startech.com/cms/pdfs/cpnta2hdmi_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Mstar MST35H1-LF"
 "hdcp_claims":
   - "statement": "Vendor lists the converter as HDCP 1.1 and DVI 1.0 compliant."
     "scope": "passthrough"

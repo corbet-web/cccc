@@ -70,8 +70,8 @@ export function createQueryClient(transport: QueryTransport = browserTransport()
   };
   transport.onmessage = response => {
     switch (response.type) {
-      case 'ready': loading?.resolve({total: response.total, brands: response.brands, currencies: response.currencies}); loading = null; break;
-      case 'choices': client.onChoices?.({brands: response.brands, currencies: response.currencies}); break;
+      case 'ready': loading?.resolve({total: response.total, brands: response.brands, currencies: response.currencies, chips: response.chips}); loading = null; break;
+      case 'choices': client.onChoices?.({brands: response.brands, currencies: response.currencies, chips: response.chips}); break;
       case 'result': {
         const resolve = waiting.get(response.seq);
         if (resolve) {waiting.delete(response.seq); resolve({order: response.order, possible: response.possible, possibleCount: response.possibleCount, total: response.total});}

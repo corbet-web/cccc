@@ -17,13 +17,13 @@ export interface QueryResult {
   /** Records in the catalogue, matching or not. */
   total: number;
 }
-export interface Choices {brands: string[]; currencies: string[]}
+export interface Choices {brands: string[]; currencies: string[]; chips: string[]}
 
 export class QueryEngine {
   #base: Entry[] = [];
   #positions = new Map<string, number>();
   #entries: Entry[] | null = null;
-  #choices: Choices = {brands: [], currencies: []};
+  #choices: Choices = {brands: [], currencies: [], chips: []};
   #prices: {snapshot: PriceSnapshot | null; now: number; maxAgeMs: number} = {snapshot: null, now: Date.now(), maxAgeMs: 0};
   #country: string | null = null;
 
@@ -42,11 +42,11 @@ export class QueryEngine {
     if (this.#entries) return this.#entries;
     const {snapshot, now, maxAgeMs} = this.#prices, overlay = priceOverlay(snapshot, now, maxAgeMs);
     const priced = this.#base.map(entry => overlay(entry.device));
-    this.#choices = choicesOf(priced);
+    this.#choices = choicesOf(priced, this.#base.flatMap(entry => entry.facets.chipsets));
     this.#entries = withDevices(this.#base, priced.map(device => ({...device, offers: offersForCountry(device.offers, this.#country)})));
     return this.#entries;
   }
-  /** Brand and currency choices for the filter controls; currencies include live price observations. */
+  /** Brand, chip and currency choices for the controls; currencies include live price observations. */
   get choices(): Choices {void this.entries; return this.#choices;}
   run(state: State): QueryResult {
     const matches = query(this.entries, state), order: number[] = new Array(matches.length), possible = new Uint8Array(matches.length);

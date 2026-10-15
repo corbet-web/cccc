@@ -1,4 +1,5 @@
 import {type State} from './filters.ts';
+import {chipsetLabels} from './facets.ts';
 import {categoryLabels, inputLabels, type Device} from './model.ts';
 export interface Control {key:keyof State;label:string;options?:[string,string][];type?:'check'|'number';help?:string}
 export interface Group {title:string;open?:boolean;help?:string;controls:Control[]}
@@ -13,15 +14,15 @@ export const presets:{id:string;label:string;changes:Partial<State>}[]=[
  {id:'local',label:'Local H.265',changes:{path: 'local', format: 'h265'}},
  {id:'hdcp',label:'HDCP observations',changes:{hdcp: 'forum'}},
 ];
-/** Brand and currency choices of a set of devices, sorted; everything else about the controls is static. */
-export function choicesOf(devices:Pick<Device,'brand'|'offers'>[]):{brands:string[];currencies:string[]}{
- return {brands:[...new Set(devices.map(d=>d.brand))].sort(),currencies:[...new Set(devices.flatMap(d=>d.offers.map(o=>o.currency).filter((x):x is string=>!!x)))].sort()};
+/** Sorted choices; chip labels come from the records or the compact index's facets. */
+export function choicesOf(devices:Pick<Device,'brand'|'offers'>[],chipsets:string[]):{brands:string[];currencies:string[];chips:string[]}{
+ return {brands:[...new Set(devices.map(d=>d.brand))].sort(),currencies:[...new Set(devices.flatMap(d=>d.offers.map(o=>o.currency).filter((x):x is string=>!!x)))].sort(),chips:[...new Set(chipsets)].sort((a,b)=>a.localeCompare(b))};
 }
-export const groups=(devices:Pick<Device,'brand'|'offers'>[]):Group[]=>controlGroups(choicesOf(devices));
-export function controlGroups({brands:brandNames,currencies:currencyNames}:{brands:string[];currencies:string[]}):Group[]{
- const brands=brandNames.map(x=>[x,x] as [string,string]),currencies=currencyNames.map(x=>[x,x] as [string,string]);
+export const groups=(devices:Device[]):Group[]=>controlGroups(choicesOf(devices,devices.flatMap(chipsetLabels)));
+export function controlGroups({brands:brandNames,currencies:currencyNames,chips:chipNames}:{brands:string[];currencies:string[];chips:string[]}):Group[]{
+ const brands=brandNames.map(x=>[x,x] as [string,string]),currencies=currencyNames.map(x=>[x,x] as [string,string]),chips=chipNames.map(x=>[x,x] as [string,string]);
  return [
- {title:'Device & origin',open:true,controls:[{key:'category',label:'Device category',options:any(Object.entries(categoryLabels),'All categories')},{key:'input',label:'Input interface',options:any(Object.entries(inputLabels),'Any input'),help:'Together with capture-mode conditions, the same mode must use this input.'},{key:'brand',label:'Brand',options:any(brands,'All brands')},{key:'origin',label:'Origin stated in research',options:any([['china','China'],['taiwan','Taiwan'],['other','Other origin'],['unknown','Unknown / mixed origin']]),help:'Brand or supplier origin as recorded; not seller country or proof of manufacturing location.'}]},
+ {title:'Device & origin',open:true,controls:[{key:'category',label:'Device category',options:any(Object.entries(categoryLabels),'All categories')},{key:'input',label:'Input interface',options:any(Object.entries(inputLabels),'Any input'),help:'Together with capture-mode conditions, the same mode must use this input.'},{key:'brand',label:'Brand',options:any(brands,'All brands')},{key:'chip',label:'Chip / chipset',options:any(chips,'All chips'),help:'Recorded chip or family labels. See chipset evidence for sources and variant caveats.'},{key:'origin',label:'Origin stated in research',options:any([['china','China'],['taiwan','Taiwan'],['other','Other origin'],['unknown','Unknown / mixed origin']]),help:'Brand or supplier origin as recorded; not seller country or proof of manufacturing location.'}]},
  {title:'Capture mode',open:true,help:'These conditions must match one published mode. Unknown modes are possible leads, not confirmed matches.',controls:[
  {key:'resolution',label:'Minimum resolution',options:any([['2160','4K / 2160p'],['1440','1440p'],['1080','1080p']])},
  {key:'fps',label:'Minimum frame rate',options:any([['30','30 fps'],['60','60 fps'],['61','Above 60 fps'],['120','120 fps'],['144','144 fps'],['240','240 fps']])},

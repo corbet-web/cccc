@@ -19,6 +19,7 @@
   - "statement": "Page names CS4344, 24-bit/192 kHz, as the chipset."
     "source_url": "https://web.archive.org/web/2025/https://www.delock.com/produkt/62692/merkmale.html"
     "evidence_type": "manufacturer"
+    "chipset": "CS4344"
 "hdcp_claims":
   - "statement": "Page states High Speed HDMI, 3D and HDCP 1.4 support."
     "scope": "passthrough"

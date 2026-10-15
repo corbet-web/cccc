@@ -38,6 +38,7 @@
   - "statement": "Vendor specs name the Hi3516EV300 main chip."
     "source_url": "https://linkpi.cn/archives/1188"
     "evidence_type": "manufacturer"
+    "chipset": "Hi3516EV300"
 "hdcp_claims": []
 "offers": []
 "sources":

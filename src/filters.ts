@@ -6,10 +6,10 @@ export interface State {
  format:string; path:string; bitDepth:string; modeHDR:string; unknownModes:boolean;
  passthrough:string; loopKind:string; unknownLoop:boolean; matchingLoop:boolean;
  encoding:string; hdrCapture:string; hdrPassthrough:string; hdcp:string; os:string;
- uvc:boolean; vrr:boolean; chipset:boolean; status:string; input:string;
+ uvc:boolean; vrr:boolean; chipset:boolean; chip:string; status:string; input:string;
  currency:string; priceType:string; minPrice:string; maxPrice:string; sort:string;
 }
-export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,status:'',input:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'evidence'};
+export const defaults:State={search:'',tier:'',category:'',brand:'',origin:'',resolution:'',fps:'',format:'',path:'',bitDepth:'',modeHDR:'',unknownModes:false,passthrough:'',loopKind:'',unknownLoop:false,matchingLoop:false,encoding:'',hdrCapture:'',hdrPassthrough:'',hdcp:'',os:'',uvc:false,vrr:false,chipset:false,chip:'',status:'',input:'',currency:'',priceType:'',minPrice:'',maxPrice:'',sort:'evidence'};
 export interface Entry {device:Device; facets:Facets; search:string; modes:Mode[]; peak4k:number|null}
 export interface Match {entry:Entry; matchingModes:Mode[]; possible:boolean; matchingOffers:Offer[]; matchingIndicators:Indicator[]}
 export function prepare(devices:Device[],searchOf:(d:Device,f:Facets)=>string=d=>normalize(JSON.stringify(d))):Entry[]{return devices.map(device=>{const facets=deriveFacets(device);return {device,facets,search:searchOf(device,facets),modes:device.specs.capture_modes??[],peak4k:peak(device.specs.capture_modes??[])}})}
@@ -96,6 +96,7 @@ export function matchEntry(e:Entry,s:State):Match|null{
  if(s.encoding==='silicon'&&!f.encodingPaths.includes('silicon'))return null;
  if(s.hdrCapture&&f.hdrCapture!==s.hdrCapture||s.hdrPassthrough&&f.hdrPassthrough!==s.hdrPassthrough)return null;
  if(s.hdcp&&!f.hdcp.includes(s.hdcp)||s.os&&!f.hostOS.includes(s.os)||s.uvc&&!f.uvc||s.vrr&&f.vrr!=='claimed'||s.chipset&&!f.chipset)return null;
+ if(s.chip&&!f.chipsets.includes(s.chip))return null;
  if(s.loopKind&&f.passthroughKind!==s.loopKind)return null;
  let possible=false;
  if(s.input&&!f.inputs.includes(s.input)){if(f.inputs.length||!s.unknownModes)return null;possible=true}

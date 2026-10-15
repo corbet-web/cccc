@@ -35,6 +35,7 @@
   - "statement": "Datasheet names an Mstar MST3367CMK-IF-170 chip."
     "source_url": "https://media.startech.com/cms/pdfs/pexhdcap2_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "Mstar MST3367CMK-IF-170"
 "hdcp_claims":
   - "statement": "Vendor states the card will not record digitally encrypted content."
     "scope": "capture"

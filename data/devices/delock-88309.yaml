@@ -43,6 +43,7 @@
   - "statement": "Page names MS2109 as the chipset."
     "source_url": "https://web.archive.org/web/20260414094801/https://www.delock.com/produkt/88309/merkmale.html"
     "evidence_type": "manufacturer"
+    "chipset": "MS2109"
 "hdcp_claims":
   - "statement": "Page states videos with HDCP copy protection cannot be recorded."
     "scope": "capture"

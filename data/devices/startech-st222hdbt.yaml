@@ -21,6 +21,7 @@
   - "statement": "Datasheet names VS2310TX and VS2310RX chips."
     "source_url": "https://media.startech.com/cms/pdfs/st222hdbt_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "VS2310TX + VS2310RX"
 "hdcp_claims": []
 "offers": []
 "sources":

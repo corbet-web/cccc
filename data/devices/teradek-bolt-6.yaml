@@ -19,7 +19,12 @@
   "audio": "48 kHz 24-bit PCM embedded 2-channel audio"
   "os_support": "Standalone operation with Bolt app and manager"
   "latency": "Vendor states under 0.001 s TX to RX without format conversions"
-"chipset_claims": []
+"chipset_claims":
+  - "chipset": "Teradek BB3"
+    "statement": "The manufacturer explicitly lists Bolt 6 among the systems sharing the BB3 wireless-video chipset with Ace Micro TX. This is a series-level RF chipset identification; it does not establish every XT/LT board revision or video frontend."
+    "source_url": "https://teradek.com/products/ace-micro-tx"
+    "evidence_type": "manufacturer"
+    "checked_at": "2026-10-14"
 "hdcp_claims": []
 "offers": []
 "sources":
@@ -39,6 +44,11 @@
     "title": "Zero-delay overview (10K RX 10000 ft option, tier ranges)"
     "kind": "manufacturer"
     "checked_at": "2026-10-11"
+  - "url": "https://teradek.com/products/ace-micro-tx"
+    "title": "Ace Micro TX shared BB3 chipset compatibility statement"
+    "kind": "manufacturer"
+    "checked_at": "2026-10-14"
+    "notes": "Checked specifically for the BB3 wireless-video chipset claim."
 "notes":
   - "Ranges 750 ft, 1500 ft and MAX (3000 ft, 5000 ft with panel antenna; 10000 ft with XT 10K RX); 5 GHz plus 6 GHz U-NII-5 where regionally allowed; one TX to up to 6 RX, unlimited in MAX broadcast mode."
   - "XT adds processing LT lacks (3D LUTs, scaling, frame-rate conversion, desqueeze); LT-HDMI and SmallHD Smart 7 monitor modules are HDMI-only LT-class variants."

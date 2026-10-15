@@ -42,6 +42,7 @@
   - "statement": "Datasheet names an eMPIA EM2861 chip."
     "source_url": "https://media.startech.com/cms/pdfs/svid2usb23_datasheet.pdf"
     "evidence_type": "manufacturer"
+    "chipset": "eMPIA EM2861"
 "hdcp_claims": []
 "offers": []
 "sources":

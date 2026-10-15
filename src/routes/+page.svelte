@@ -141,7 +141,7 @@
       // The worker parses its own copy of the text; this thread parses the one it draws rows from.
       const searchable = client!.load(text);
       index = JSON.parse(text) as CatalogueIndex;
-      choices = await searchable.then(({brands, currencies}) => ({brands, currencies}));
+      choices = await searchable.then(({brands, currencies, chips}) => ({brands, currencies, chips}));
       engineReady = true;
       restoreHash(); ready = true; loadState = 'ready';
     } catch {if (fresh) loadState = 'error'; else return loadIndex(true);}
@@ -279,7 +279,7 @@
     chat = {providers, accounts: createAccounts([providers.openrouter])};
     const loadChat = () => void import('../chat/ChatPanel.svelte').then(module => {ChatPanel = module.default;});
     if ('requestIdleCallback' in window) requestIdleCallback(loadChat, {timeout: 4000}); else setTimeout(loadChat, 1500);
-    client.onChoices = next => {if (next.currencies.join() !== choices.currencies.join() || next.brands.join() !== choices.brands.join()) choices = next;};
+    client.onChoices = next => {if (next.currencies.join() !== choices.currencies.join() || next.brands.join() !== choices.brands.join() || next.chips.join() !== choices.chips.join()) choices = next;};
     void loadIndex();
     if (preferences.country === 'auto') void detectCountry();
     let disposed = false;

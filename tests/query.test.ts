@@ -44,6 +44,10 @@ test('the worker protocol answers exactly what query() answers over the index, i
   const [ready] = handleRequest(engine, {type: 'load', index: indexJson});
   assert.equal(ready.type, 'ready');
   assert.equal(ready.type === 'ready' && ready.total, data.devices.length);
+  const chips = groups(data.devices).flatMap(group => group.controls).find(control => control.key === 'chip')!.options!.map(([value]) => value).filter(Boolean);
+  assert(ready.type === 'ready');
+  assert.deepEqual(ready.chips, chips, 'the worker must retain chip choices from the index even though slim devices omit claims');
+  assert(ready.chips.includes('MacroSilicon MS2130'));
   for (const [label, change] of states) {
     const state = {...defaults, ...change};
     const result = answer(handleRequest(engine, {type: 'query', seq: 7, state}));
@@ -82,6 +86,7 @@ test('live prices and the market filter apply inside the worker exactly as the p
   const [choices] = handleRequest(engine, {type: 'prices', snapshot: prices, now: NOW, maxAgeMs: PRICE_MAX_AGE_MS});
   assert.equal(choices.type, 'choices');
   assert(choices.type === 'choices' && choices.currencies.includes('CHF'), 'a live currency joins the choices');
+  assert(choices.type === 'choices' && choices.chips.includes('MacroSilicon MS2130'), 'price updates preserve chip choices');
   for (const country of [null, 'CH', 'US', 'DE']) {
     handleRequest(engine, {type: 'market', country});
     const entries = pageEntries(prices, country);
