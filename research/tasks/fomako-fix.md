@@ -1,0 +1,9 @@
+Finish records that a fact-checker held back. Keep each record's existing "research_group" and origin.
+
+These drafts are in data/devices/ (some are new, some are edited versions of accepted records): fomako-kc601-pro, fomako-kc602-4k, fomako-kc800, fomako-m5.
+Re-check every claim in these files against the cited sources (open each one), fix what's wrong, set unknown values to null rather than guessing, and keep "input_interfaces" and per-mode "input" correct. Don't touch any other file.
+
+Fact-checker findings ("same issue in" means the same problem appears in those records too):
+- fomako-kc602-4k · capture_modes 1920x1080p60 YUY2 · unsupported · record claims 1080p60 YUY2 UVC capture cited to the product page → page names "YUY2 (USB3.0) with image optimize" / "YUY2 16bit UVC capture" but states no UVC rate; 1080p60 on the page is HDMI Output Resolution and USB H.264 recording rate (https://www.fomako.net/product/fomako-kc602-4k-hdmi-video-mixer-switcher-recorder.html); same issue in: fomako-kc800 (both RGB24 and YUY2 1080p60 modes)
+- fomako-kc601-pro · specs.passthrough · overstated · record claims "HDMI PGM and multiview outputs to 1920x1080p60" → page gives a single Output Resolution row "Up to 1920x1080p60" scoped to no named output, so the multiview 1080p60 rate is inferred rather than stated (https://www.fomako.net/product/fomako-kc601-pro-hdmi-video-switch-recorder.html); same issue in: fomako-kc602-4k, fomako-kc800
+- fomako-m5 · specs.passthrough/notes · omission · record lists only HDMI PGM + AUX (AUX rate unstated) with no contradiction noted → page intro bullet claims outputs "including SDI PGM, HDMI PGM, and HDMI AUX outputs" while the spec table is HDMI-only, and the conflicting SDI PGM claim is missing from the record (https://www.fomako.net/product/fomako-m5-4k-hdmi-video-mixer-switcher.html)

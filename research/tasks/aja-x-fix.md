@@ -1,0 +1,11 @@
+Finish records that a fact-checker held back. Keep each record's existing "research_group" and origin.
+
+These drafts are in data/devices/ (some are new, some are edited versions of accepted records): aja-bridge-live-ip, aja-bridge-ndi-3g, aja-corvid-44, aja-corvid-88, aja-ki-pro-ultra-plus, aja-kona-x, aja-kona-xm.
+Re-check every claim in these files against the cited sources (open each one), fix what's wrong, set unknown values to null rather than guessing, and keep "input_interfaces" and per-mode "input" correct. Don't touch any other file.
+
+Fact-checker findings ("same issue in" means the same problem appears in those records too):
+- aja-bridge-live-ip · summary · overstated · record says bidirectional encode/decode/transcode "to 4x UHD or 16x HD streams" → source says single unit does "up to 8x simultaneous 60p HD NDI encodes/decodes or 4x 60p UHD NDI"; "up to 4x UHD or 16x HD" describes multi-unit (Tx plus 2+ Rx) end-to-end synchronicity, not single-device capacity (https://www.aja.com/products/bridge-live-ip)
+- aja-bridge-ndi-3g · encoded_host_output · wrong · record says "(redundant) discovery server compatible" → source says an external discovery server may be used; "dual, redundant" on the page/spec applies to the power supplies, not the discovery server (https://www.aja.com/products/bridge-ndi-3g)
+- aja-corvid-44 · capture_modes · omission · explicit (4K) 4096x2160 to 60 and (UltraHD) 3840x2160 to 60 table entries plus page "4K/UltraHD HFR 48/50/60p" not recorded as modes though summary claims linked 4K ingest; same issue in: aja-corvid-88 (https://www.aja.com/products/corvid-44, https://www.aja.com/products/corvid-44-bnc/spec-sheet.pdf, https://www.aja.com/products/corvid-88, https://www.aja.com/products/corvid-88/spec-sheet.pdf)
+- aja-ki-pro-ultra-plus · hdr_capture · unsupported · record says "HLG and HDR10 playback plus HDR10 and HLG recording in single-channel mode" → page and spec sheet state only "HDR Infoframe generation as defined in CTA-861.3 and HDMI v2.0a", no HLG/HDR10 playback/recording (https://www.aja.com/products/ki-pro-ultra-plus)
+- aja-kona-x · capture_modes · omission · explicit HDMI (4K CEA) 4096x2160 to 60 table entry not recorded (only SDI 4K60 is); same issue in: aja-kona-xm (https://www.aja.com/products/kona-x, https://www.aja.com/products/kona-xm)

@@ -1,0 +1,1 @@
+Apply the brief's rules to every record you added or changed, in particular: "hdr" only when the source states it for that mode, "bit_depth" only when stated or fixed by the pixel format, standard names keep standard sizes, no values copied from sibling products, and "input_interfaces" on every record with per-mode "input" when a device has several inputs.

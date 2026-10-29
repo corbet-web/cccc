@@ -1,0 +1,76 @@
+## Records whose notes mention a possible duplicate
+- hauppauge-hd-pvr-2-gaming-edition | Hauppauge | HD PVR 2 Gaming Edition 1480 | usb_capture | https://www.hauppauge.com/pages/products/data_hdpvr2-ge.html
+  note: Model 01488 with English and French manual is a documentation variant of the same hardware.
+- avermedia-gc513 | AVerMedia | Live Gamer Portable 2 PLUS GC513 | standalone_recorder | https://www.avermedia.com/product-detail/GC513
+  note: Sold in Japan under the model number AVT-C878 PLUS; same hardware, so no separate record was created.
+- mirabox-hsv3217 | Mirabox | HSV3217-4K | usb_capture | https://web.archive.org/web/20231208060848/https://miraboxbuy.com/collections/capture-card/products/mirabox-4k-60fps-game-capture-card-usb3-1-type-c-hdmi-capture-card-1080p-60fps-hd-audio-video-capture-device-for-ps4-switch-obs-youtube-streaming-and-recording-compatible-with-windows-mac-os-linux
+  note: A second vendor listing with the same five feature bullets and no model number appears to describe the same hardware and is treated as a duplicate listing, not 
+- acasis-vc-009pro [original] | ACASIS | VC-009Pro | usb_capture | https://www.acasis.com/products/vc009pro
+  note: Possible duplicate of acasis-catalogue-8171446272229; separate official pages list 109 USD and 119 USD variants. Hardware identity is not established.
+- hdfury-splitter-4k | HDFury | Splitter 4K UHD | hdmi_processor | https://hdfury.com/product/splitter-4k/
+  note: An earlier 1:2 splitter product page in the web archive describes the same hardware line.
+- acasis-catalogue-8171446272229 [original] | ACASIS | AC-VS009 / VC-009PRO | usb_capture | https://www.acasis.com/products/acasis-hdmi-compatible-to-type-c-video-external-capture-card-4k-hd-video-recorder-for-ipad-laptop-pc-phone-game-live-streaming
+  note: Possible duplicate of acasis-vc-009pro; kept as a separate record pending hardware identity check.
+- hdfury-splitter-4k-pro | HDFury | Splitter 4K UHD/PRO | hdmi_processor | https://hdfury.com/product/splitter-4k-uhdpro/
+  note: An earlier 1:2 PRO splitter product page in the web archive describes the same hardware line.
+- avermedia-gc570 | AVerMedia | Live Gamer HD 2 GC570 | pcie_capture | https://www.avermedia.com/product-detail/GC570
+  note: Sold in Japan under the model number C988; same hardware, so no separate record was created.
+- avermedia-gc551 | AVerMedia | Live Gamer EXTREME 2 GC551 | usb_capture | https://www.avermedia.com/product-detail/GC551
+  note: Sold in Japan under the model number GC550 PLUS; same hardware and 1080p60 capture with 4K60 non-HDR passthrough, so no separate record was created.
+- avermedia-gc510 | AVerMedia | Live Gamer Portable 2 GC510 | standalone_recorder | https://www.avermedia.com/product-detail/GC510
+  note: Sold in Japan under the model number AVT-C878; same hardware, so no separate record was created.
+- avermedia-gc530 | AVerMedia | Game Recorder HD II GC530 | standalone_recorder | https://www.avermedia.com/tw/product-detail/C285
+  note: Sold in Japan as Game Recorder HD II AVT-C285; same hardware, so no separate record was created.
+- avermedia-gl510e | AVerMedia | Live Gamer HD Lite GL510E | pcie_capture | https://www.avermedia.com/en/product-detail/GL510E
+  note: Sold in Japan under the model number C985L; same hardware, so no separate record was created.
+## Near-identical model numbers (one character apart)
+- osprey-og-3g-2fsc | Osprey Video | OG-3G-2FSC | extender | https://www.ospreyvideo.com/opengear-workflow
+  osprey-og-3g-2sfc | Osprey Video | OG-3G-2SFC | extender | https://www.ospreyvideo.com/opengear-workflow
+- osprey-og-12g-2fsc | Osprey Video | OG-12G-2FSC | extender | https://www.ospreyvideo.com/opengear-workflow
+  osprey-og-12g-2sfc | Osprey Video | OG-12G-2SFC | extender | https://www.ospreyvideo.com/opengear-workflow
+- osprey-hscsa-2 | Osprey Video | HSCSA-2 | converter | https://www.ospreyvideo.com/converters
+  osprey-shcsa-2 | Osprey Video | SHCSA-2 | converter | https://www.ospreyvideo.com/converters
+- j5create-jvaw56 | j5create | JVAW56 | ip_decoder | https://en.j5create.com/products/jvaw56
+  j5create-jvaw65 | j5create | JVAW65 | extender | https://en.j5create.com/products/jvaw65
+## Category "other" and possible out-of-scope names
+- blackmagic-intensity-extreme | Blackmagic Design | Intensity Extreme | other | https://web.archive.org/web/2012id_/http://www.blackmagicdesign.com/products/intensity/techspecs
+- osprey-210 | Osprey Video | 210 | other | http://web.archive.org/web/20170417000300/https://www.ospreyvideo.com/index.php/products/capture-cards/legacy-series
+- blackmagic-ultrastudio-mini-recorder-12g | Blackmagic Design | UltraStudio Mini Recorder 12G | other | https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs
+- blackmagic-atem-monitoring-rack-panel-20 | Blackmagic Design | ATEM Monitoring Rack Panel 20 | ip_decoder | https://www.blackmagicdesign.com/products/atemconstellationip/techspecs
+- osprey-230 | Osprey Video | 230 | other | http://web.archive.org/web/20170417000300/https://www.ospreyvideo.com/index.php/products/capture-cards/legacy-series
+- blackmagic-atem-monitoring-rack-panel-40 | Blackmagic Design | ATEM Monitoring Rack Panel 40 | ip_decoder | https://www.blackmagicdesign.com/products/atemconstellationip/techspecs
+- avmatrix-sd1121-12g | AVMATRIX | SD1121-12G | other | https://www.avmatrix.com/products/12g-sdi-repeater/
+- osprey-440 | Osprey Video | 440 | other | http://web.archive.org/web/20170417000300/https://www.ospreyvideo.com/index.php/products/capture-cards/legacy-series
+- avermedia-c127 | AVerMedia | DarkCrystal HD Capture Pro (C127 model number unconfirmed) | other | https://www.manualslib.com/manual/2606434/Avermedia-Darkcrystal-Hd-Capture-Pro.html
+- blackmagic-ultrastudio-hd-mini | Blackmagic Design | UltraStudio HD Mini | other | https://www.blackmagicdesign.com/products/ultrastudio/techspecs
+- aja-io-xt | AJA Video Systems | Io XT | other | https://www.aja.com/products/io-xt
+- osprey-sdar-4 | Osprey Video | SDAR-4 | other | https://www.ospreyvideo.com/sdi-da
+- avmatrix-sd1151-12g | AVMATRIX | SD1151-12G | other | https://www.avmatrix.com/products/12g-sdi-da-sd1151-12g/
+- blackmagic-intensity-shuttle-thunderbolt | Blackmagic Design | Intensity Shuttle for Thunderbolt | other | https://web.archive.org/web/2016id_/https://www.blackmagicdesign.com/products/intensity/techspecs
+- blackmagic-ultrastudio-4k-extreme-3 | Blackmagic Design | UltraStudio 4K Extreme 3 | other | https://www.blackmagicdesign.com/products/ultrastudio/techspecs
+- avmatrix-sd1141 | AVMATRIX | SD1141 | other | https://www.avmatrix.com/products/sdi-reclocking-distribution-amplifier/
+- blackmagic-camera-fiber-converter | Blackmagic Design | Camera Fiber Converter | extender | https://www.blackmagicdesign.com/products/blackmagicfiberconverters/techspecs
+- epiphan-vga-printer | Epiphan Video | VGA Printer | other | https://www.epiphan.com/products/vga-printer/
+- osprey-sdad-4 | Osprey Video | SDAD-4 | other | https://www.ospreyvideo.com/sdi-da
+- aja-io-hd | AJA Video Systems | Io HD | other | https://www.aja.com/products/io-hd
+- matrox-mxo2-mini | Matrox Video | MXO2 Mini (HDMI/analog I/O) | other | https://www.spectratech.gr/Web/Matrox/pdf/MXO2-MINI-MAX-D.pdf
+- avermedia-gc555 | AVerMedia | Live Gamer BOLT GC555 | other | https://www.avermedia.com/product-detail/GC555
+- osprey-og-12g-4da | Osprey Video | OG-12G-4DA | other | https://www.ospreyvideo.com/opengear-workflow
+- blackmagic-ultrastudio-4k | Blackmagic Design | UltraStudio 4K | other | https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs
+- blackmagic-ultrastudio-4k-mini | Blackmagic Design | UltraStudio 4K Mini | other | https://www.blackmagicdesign.com/products/ultrastudio/techspecs
+- epiphan-livescrypt | Epiphan Video | LiveScrypt | other | https://www.epiphan.com/products/livescrypt/tech-specs
+- blackmagic-ultrastudio-mini-recorder | Blackmagic Design | UltraStudio Mini Recorder | other | https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs
+- blackmagic-ultrastudio-mini-replay-12g | Blackmagic Design | UltraStudio Mini Replay 12G | other | https://www.blackmagicdesign.com/products/ultrastudiomini/techspecs
+- aja-io-4k-plus | AJA Video Systems | Io 4K Plus | other | https://www.aja.com/products/io-4k-plus
+- matrox-mxo2-le | Matrox Video | MXO2 LE (HDMI/SDI/analog I/O) | other | https://video.matrox.com/wp-content/uploads/2026/08/en_mxo2_le_datasheet.pdf
+- avmatrix-sd1191 | AVMATRIX | SD1191 | other | https://www.avmatrix.com/products/1x9-sdi-reclocking-distribution-amplifier/
+- osprey-530 | Osprey Video | 530 | other | http://web.archive.org/web/20141016201704/http://www.ospreyvideo.com/products/osprey-cards/osprey-530
+- aja-io-4k | AJA Video Systems | Io 4K | other | https://www.aja.com/products/io-4k
+- blackmagic-media-player-10g | Blackmagic Design | Media Player 10G | other | https://www.blackmagicdesign.com/products/blackmagicmediaplayer/techspecs
+- acasis-catalogue-8171499454693 [original] | ACASIS | AC-VS023 | other | https://www.acasis.com/products/acasis-usb3-0-screen-card-sdi-hdmi-compatible-1-in-3-out-hd-video-card-1080p60hz-for-monitor-big-screen-director-station
+- startech-echdcap | StarTech.com | ECHDCAP | other | https://www.startech.com/en-eu/audio-video-products/echdcap
+- aja-io-x3 | AJA Video Systems | Io X3 | other | https://www.aja.com/products/io-x3
+- osprey-12sdard-4 | Osprey Video | 12SDARD-4 | other | https://www.ospreyvideo.com/sdi-da
+- osprey-100 | Osprey Video | 100 | other | http://web.archive.org/web/20170417000300/https://www.ospreyvideo.com/index.php/products/capture-cards/legacy-series
+- osprey-sdard-4 | Osprey Video | SDARD-4 | other | https://www.ospreyvideo.com/sdi-da
+- blackmagic-ultrastudio-4k-extreme | Blackmagic Design | UltraStudio 4K Extreme | other | https://web.archive.org/web/20171110124658/https://www.blackmagicdesign.com/products/ultrastudio/techspecs

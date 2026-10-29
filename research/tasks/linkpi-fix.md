@@ -1,0 +1,13 @@
+Finish records that a fact-checker held back. Keep each record's existing "research_group" and origin.
+
+These drafts are in data/devices/ (some are new, some are edited versions of accepted records): linkpi-dp01, linkpi-enc1-v3, linkpi-enc2, linkpi-enc4s, linkpi-enc4sp, linkpi-enc5-v2, linkpi-enc8, linkpi-encs1, linkpi-encsh, linkpi-mzb01, linkpi-ndi-1, linkpi-tinyenc1, linkpi-vga1.
+Re-check every claim in these files against the cited sources (open each one), fix what's wrong, set unknown values to null rather than guessing, and keep "input_interfaces" and per-mode "input" correct. Don't touch any other file.
+
+Fact-checker findings ("same issue in" means the same problem appears in those records too):
+- linkpi-enc2 · hdcp_claims · omission · record has `hdcp_claims: []` plus note "no HDCP statement was found in the opened vendor page" → page carries the same generic footer note as all sibling encoder pages ("大部分编码器机型已支持HDCP，可以接入PS4、蓝光播放机等设备") (https://linkpi.cn/archives/639)
+- linkpi-enc8 · capture_modes fps / capture_summary · omission · record has 1920x1080 null-fps with "tier counts not stated" → both chassis pages headline an explicit `8x1080p@60` encode claim with 8x HDMI 1.3 1080P60 inputs; mode should be 1080P60 (x8), not null fps (https://linkpi.cn/archives/2094, https://linkpi.cn/archives/2064)
+- linkpi-enc8 · passthrough · overstated · record "HDMI output up to 4K60" as passthrough → neither page states a loop, and all 8 inputs are 1080P60 HDMI 1.3, so the 4K60 output is a scaled monitor output, not a loop; same issue in: linkpi-enc1-v3, linkpi-enc5-v2, linkpi-enc4s, linkpi-enc4sp, linkpi-encs1, linkpi-encsh (HDMI part), linkpi-mzb01 (HDMI part), linkpi-dp01 (HDMI part) — outputs quoted as passthrough with no stated loop (https://linkpi.cn/archives/2094)
+- linkpi-mzb01 · capture_modes · omission · record has only an HDMI 4K null-fps mode → page also has a 3G-SDI 1080P60 input with 1080P encode resolution, the same layout as ENCSH-V2 which records both an HDMI and an SDI null-fps mode; the SDI 1080P mode is missing (https://linkpi.cn/archives/1514)
+- linkpi-ndi-1 · sdi_input · omission · record "3G-SDI input up to 1080P with audio" →特性 headline states "最高1080P60带环出" (1080P60 with loop); the 60 fps is dropped (https://linkpi.cn/archives/1577)
+- linkpi-tinyenc1 · onboard_encoding · omission · record "up to 60 Mbps" (product page) → the cited official English model table lists TinyENC1 max bitrate as 20 Mbps per stream; contradiction not preserved (https://linkpi.gitbook.io/encoder)
+- linkpi-vga1 · passthrough · omission · record "VGA output up to 1080P60" → page title states 支持VGA环出 (VGA loop-out); the loop nature is not recorded (https://linkpi.cn/archives/2232)

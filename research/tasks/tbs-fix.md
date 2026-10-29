@@ -1,0 +1,9 @@
+Finish records that a fact-checker held back. Keep each record's existing "research_group" and origin.
+
+These drafts are in data/devices/ (some are new, some are edited versions of accepted records): tbs-2600, tbs-2600v2, tbs-2603-poe, tbs-2603au, tbs-2603se, tbs-2604-poe, tbs-2605, tbs-2631au, tbs-2631se, tbs-2808, tbs-2816, tbs-6301t, tbs-6311r.
+Re-check every claim in these files against the cited sources (open each one), fix what's wrong, set unknown values to null rather than guessing, and keep "input_interfaces" and per-mode "input" correct. Don't touch any other file.
+
+Fact-checker findings ("same issue in" means the same problem appears in those records too):
+- tbs-6301t · 3840x2160p60 capture mode · overstated · record claims 4K60 H.264/H.265 hardware encode → page states only "max 3840x2160P@60fps input and H.265 & H.264 encoding" plus a global 20/24/25/30/50/60fps list, with no explicit 4K60 encode/output pairing (sibling 6302t page has explicit "Video Output 3840x2160@60/50/30fps") (https://www.tbsdtv.com/products/tbs6301t-h.265-or-h.264-4k-60hz-hdmi-encoding-card.html)
+- tbs-2604-poe · dimensions · omission · record has no dimensions field → page states Dimension 136mm x 82mm x 27mm, Net Weight 360g, Power Consumption 6 Watt (https://www.tbsdtv.com/products/tbs2604-poe-video-encoder-or-decoder.html); same issue in: tbs-2603-poe (page: 100*60*31.5mm, <6W), tbs-2603au (page: 100*60*31.5mm, <6W), tbs-2603se (page: 98*61*15mm, <6W), tbs-2605 (page: 185*119*36mm, <15W), tbs-2808 (page: 313x220x48mm, 2.64kg, <45W), tbs-2816 (page: 410x270x125mm, 2.83kg, <82W), tbs-6311r (page: 155x68.9mm, 70g); tbs-2631au and tbs-2631se omit the page's 4kg weight from dimensions
+- tbs-2600 · passthrough · omission · record has no passthrough field → page says the device "has SDI output which can output original data directly" (https://www.tbsdtv.com/products/tbs2600v1-hd-sdi-video-encoder.html); same issue in: tbs-2600v2

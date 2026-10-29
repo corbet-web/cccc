@@ -1,0 +1,7 @@
+Scope extension: **Hauppauge**. Use "research_group": "root-benchmarks" and origin "United States" for new records.
+
+The catalogue used to cover only HDMI capture. It now covers all hardware that captures, records, encodes, decodes, converts or extends a wired video signal: HDMI, SDI, DisplayPort, DVI, VGA and analog. A previous pass already added these Hauppauge records: hauppauge-colossus-2, hauppauge-colossus, hauppauge-hd-pvr-2-gaming-edition-plus, hauppauge-hd-pvr-2-gaming-edition, hauppauge-hd-pvr-2, hauppauge-hd-pvr-60, hauppauge-hd-pvr-pro-60, hauppauge-hd-pvr-rocket, hauppauge-streameez-pro.
+
+1. Add every Hauppauge product in the expanded scope that has no record yet (id: "hauppauge-<model-slug>"): SDI capture cards and recorders, DisplayPort/DVI/VGA/analog capture, encoders and streaming boxes, decoders, converters, extenders. Known skipped earlier: HD PVR 1212 (component), ImpactVCB/ImpactVCB-e, USB-Live2 (analog).
+2. Add "input_interfaces" to every existing Hauppauge record listed above, from its sources (most are ["hdmi"]; check for SDI, DVI or other inputs). Where a device has more than one input, give each capture mode an "input". Don't change anything else in those records unless a source shows it is wrong.
+Establish the product list from the vendor's own website and web.archive.org; don't rely on memory. Skip webcams and cameras, monitors/displays that don't record, microphones, lights, cables and accessories, and RF TV tuners.

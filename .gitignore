@@ -17,3 +17,6 @@ static/api/
 pkg/
 .deno/
 .cache/
+research/wt/
+research/out/
+research/.merge.lock

@@ -1,0 +1,4 @@
+Complete the **ACASIS** lineup. Use "research_group": "Chinese consumer brands" and origin "China" for new records.
+
+Existing ACASIS records (don't modify them) cover these models: AC-VS2583;AC-4SDI;AC-4HDMI;AC-HD33;AC-VS007;TP4HD-US / TP4HD-UK / TP4HD-EU;TP4SD-US / TP4SD-EU / TP4SD-UK;AC-4SDIPlus;AC-4HDMIPlus;AC-2584;AC-VS009 / VC-009PRO;AC-VS026;AC-VS023;AC-U3SDH;TV004;AC-VS2851;VC-002;VC-003;VC-002Pro;VS047;VC-007Pro;VC-009Pro;VC-003Pro;VC-018MAX;AC-TP3H1S-US / AC-TP3H1S-EU / AC-TP3H1S-UK;VC-009;VC-009Air.
+Add every other ACASIS product in scope that has no record yet (id: "acasis-<model-slug>"): USB and PCIe capture cards, HDMI/SDI capture boxes, game capture, recorders, encoders, video converters and extenders. Work from acasis.com (all collections and product pages), its regional stores, and web.archive.org. Check each candidate's model number against the list above so you don't add a duplicate.
