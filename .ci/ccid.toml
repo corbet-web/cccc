@@ -3,7 +3,8 @@ project = "cptr"
 repository = "https://git.corbet.ch/julian-corbet/cptr.git"
 
 [render]
-tool_revision = "b6efb8e612fb3bcca806286bf3927dae8ea6167f"
+tool_revision = "edacc6cef5e18921691a3cb7faae57640289ab9e"
+tool_sha256 = "a5047bcdd4920979fa37ff1c29aa9097af7ddef52d5c2ac35aa0425802d5df47"
 
 [checks.verify]
 kind = "javascript"
@@ -13,8 +14,9 @@ install = true
 cache_tools = [["node", "--version"], ["npm", "--version"]]
 
 [jobs.verify]
-scheduler = "crow"
+scheduler = "forgejo"
+runs_on = "heavy-box"
 checks = ["verify"]
-workflow = "repository-jobs"
+workflow = "ci"
 command = ["bash", ".ci/run-job.sh"]
 environment = { CI_JOBS = "2", CI_TEST_THREADS = "2", CI_TIMEOUT = "600" }
