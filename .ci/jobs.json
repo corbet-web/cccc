@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "generator": "ccid render v1",
-  "tool_revision": "edacc6cef5e18921691a3cb7faae57640289ab9e",
-  "manifest_sha256": "f8cce29f11d08cb8b582a3d18e2887d0b7204bae5c6efea617d7a90f4555a098",
+  "tool_revision": "2db9dddd5e43d48b6cdbb2728818957db65acf5e",
+  "manifest_sha256": "13d0bcad264fb21c9f0303c91841d932580e9a219e696ccb4a7452b6645dcf66",
   "jobs": {
     "verify": {
       "job": "verify",
@@ -20,7 +20,8 @@
         "CI_TEST_THREADS": "2",
         "CI_TIMEOUT": "600"
       },
-      "runs_on": "heavy-box"
+      "runs_on": "heavy-box",
+      "archive_inputs": true
     }
   }
 }
