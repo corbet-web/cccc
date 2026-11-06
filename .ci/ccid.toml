@@ -3,8 +3,7 @@ project = "cptr"
 repository = "https://git.corbet.ch/julian-corbet/cptr.git"
 
 [render]
-tool_revision = "2db9dddd5e43d48b6cdbb2728818957db65acf5e"
-tool_sha256 = "f5a672c714ca91a87e230713086379f06ad6df6d0ccd9112ee5fbf0cd44f95e7"
+render_schema = 2
 
 [checks.verify]
 kind = "javascript"
