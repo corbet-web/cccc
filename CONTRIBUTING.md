@@ -19,6 +19,6 @@ Every external contribution must include this exact affirmation in its pull/merg
 
 > I have read and agree to version 1.0 of the Individual Contributor License
 > Agreement at
-> https://github.com/corbet-web/.github/blob/cla-v1.0/CLA.md.
+> https://git.corbet.ch/corbet-legal/cla/src/tag/cla-v1.0/CLA.md.
 
 That immutable agreement is incorporated here. The request record, including identity, affirmation, timestamp and contribution, is the acceptance record. Maintainers must retain it and must not merge without the affirmation. Contributors retain copyright. Identify the source and license of third-party material, omit secrets/personal data, and obtain employer permission when necessary.
