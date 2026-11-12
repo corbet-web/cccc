@@ -14,7 +14,7 @@ cache_tools = [["node", "--version"], ["npm", "--version"]]
 
 [jobs.verify]
 scheduler = "forgejo"
-runs_on = "heavy-box"
+runs_on = "linux"
 checks = ["verify"]
 workflow = "ci"
 command = ["bash", ".ci/run-job.sh"]

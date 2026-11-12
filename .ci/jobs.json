@@ -2,7 +2,7 @@
   "schema": 1,
   "generator": "ccid render v1",
   "tool_revision": "",
-  "manifest_sha256": "1ab230bb4ad26385ba7f6079254b48e5dc22a07be7cb5694588df0432ee0bd03",
+  "manifest_sha256": "eadb894b2fe630a66629aa15e6ab85c95f44d277c9795b2502436d36bb507956",
   "jobs": {
     "verify": {
       "job": "verify",
@@ -20,7 +20,7 @@
         "CI_TEST_THREADS": "2",
         "CI_TIMEOUT": "600"
       },
-      "runs_on": "heavy-box",
+      "runs_on": "linux",
       "archive_inputs": true
     }
   }
