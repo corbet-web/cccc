@@ -32,7 +32,7 @@
     "zod/": "npm:zod@^4.6.5/",
     "@netlify/blobs": "npm:@netlify/blobs@11.1.4",
     "@netlify/functions": "npm:@netlify/functions@7.1.1",
-    "@netlify/edge-functions": "npm:@netlify/edge-functions@4.0.2",
+    "@netlify/edge-functions": "npm:@netlify/edge-functions@5.1.1",
     "linkedom": "npm:linkedom@0.18.13",
     "iso-3166": "npm:iso-3166@4.4.0"
   },
