@@ -32,7 +32,7 @@
     "@modelcontextprotocol/server": "^2.3.1",
     "@netlify/blobs": "11.1.4",
     "@netlify/edge-functions": "4.0.2",
-    "@netlify/functions": "6.0.2",
+    "@netlify/functions": "7.1.1",
     "ajv": "^8.20.0",
     "commander": "^15.0.0",
     "countries-and-timezones": "^3.10.0",
