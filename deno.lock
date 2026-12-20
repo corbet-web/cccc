@@ -8,7 +8,7 @@
     "npm:@modelcontextprotocol/server@^2.3.1": "2.3.1",
     "npm:@netlify/blobs@11.1.4": "11.1.4",
     "npm:@netlify/edge-functions@4.0.2": "4.0.2",
-    "npm:@netlify/functions@6.0.2": "6.0.2",
+    "npm:@netlify/edge-functions@5.1.1": "5.1.1",
     "npm:@netlify/functions@7.1.1": "7.1.1",
     "npm:@sveltejs/adapter-static@4": "4.0.0_@sveltejs+kit@3.1.1_@opentelemetry+api@1.9.1",
     "npm:@sveltejs/kit@*": "3.1.1_@opentelemetry+api@1.9.1_svelte@5.57.2_typescript@6.0.3_vite@8.3.4",
@@ -144,10 +144,10 @@
         "@netlify/types@3.2.0"
       ]
     },
-    "@netlify/functions@6.0.2": {
-      "integrity": "sha512-JqbPgAOt2GAwzCEitdEWAHOn6AkZ0Rna401wdAyuDIBiDv9M03b3Cu5mGH7/eHOmIXfZIcN1pG35flHjfu6asQ==",
+    "@netlify/edge-functions@5.1.1": {
+      "integrity": "sha512-OiCXjWl423lYJKylIsNb/yv2JFllVGSKhVuOOqyRtg2yOBM0nZUL0DDdsR5X90HfAUZ38JavtKFgViMGsQh7UQ==",
       "dependencies": [
-        "@netlify/types@3.2.0"
+        "@netlify/types@4.1.0"
       ]
     },
     "@netlify/functions@7.1.1": {
@@ -1072,7 +1072,7 @@
       "npm:@modelcontextprotocol/client@^2.3.1",
       "npm:@modelcontextprotocol/server@^2.3.1",
       "npm:@netlify/blobs@11.1.4",
-      "npm:@netlify/edge-functions@4.0.2",
+      "npm:@netlify/edge-functions@5.1.1",
       "npm:@netlify/functions@7.1.1",
       "npm:@types/jmespath@~0.15.2",
       "npm:@types/node@26.6.5",
@@ -1092,7 +1092,7 @@
         "npm:@modelcontextprotocol/server@^2.3.1",
         "npm:@netlify/blobs@11.1.4",
         "npm:@netlify/edge-functions@4.0.2",
-        "npm:@netlify/functions@6.0.2",
+        "npm:@netlify/functions@7.1.1",
         "npm:@sveltejs/adapter-static@4",
         "npm:@sveltejs/kit@^3.0.1",
         "npm:@types/jmespath@~0.15.2",
