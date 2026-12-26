@@ -11,6 +11,8 @@ npm run build
 ```
 
 The lockfile determines dependencies. Dependency lifecycle scripts remain disabled.
+The `build` task clears `NODE_OPTIONS`: Deno's Node workers refuse an option they do not know, and the job may set one.
+
 The job records Node and npm versions, reuses the supplied persistent npm cache,
 and checks generated adapter consistency before running the declared checks.
 Its ccid budget is two jobs, two test threads and a ten-minute command deadline.
