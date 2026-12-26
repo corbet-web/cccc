@@ -26,7 +26,7 @@ ccid check --repo . --check verify --plan
 ci-job plan --repo . --branch main --job verify
 ```
 
-Commit `.ci/ccid.toml`, `.ci/jobs.json`, `.ci/run-job.sh` and the generated
+Commit `.ci/ccid.toml`, `.ci/jobs.json` and the generated
 `.crow/repository-jobs.yaml` together. A registered scheduler submits committed
 source; local edits are not remote validation. The job supplies no publishing or
 deployment credentials and does not deploy the site. Scheduler registration and

@@ -17,5 +17,9 @@ scheduler = "forgejo"
 runs_on = "linux"
 checks = ["verify"]
 workflow = "ci"
-command = ["bash", ".ci/run-job.sh"]
+command = ["ccid:run-declared-checks"]
 environment = { CI_JOBS = "2", CI_TEST_THREADS = "2", CI_TIMEOUT = "600" }
+
+# The npm and Deno download caches outlive the checkout, in the repository's job state.
+[runtime]
+state_env = { NPM_CONFIG_CACHE = "npm", DENO_DIR = "deno" }
